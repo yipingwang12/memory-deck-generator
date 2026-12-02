@@ -1,0 +1,951 @@
+# City: St Petersburg x 1762 to 1855 (Catherine II's city to the death of Nicholas I). DRAFT 2026-12-02.
+# Area: federal city of St Petersburg with Peterhof, Kronstadt, Pushkin (Tsarskoye Selo), Pavlovsk, Lomonosov
+# (Oranienbaum), Strelna, Kolpino, Gatchina and Shlisselburg (cities.md, St Petersburg section).
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"). Court and national events -> out_refs.
+# Julian dates converted to Gregorian (+11 days in the 18th century, +12 in the 19th): the Petrashevsky mock execution
+# of 22 December 1849 (Old Style) is 3 January 1850. World-grid events -> world_refs.
+# Dates: memory pass + web check (45 of 45 searches; no unauthorised book copies). Main sources: en/ru Wikipedia
+# (wikipedia.org), encspb.ru (Saint Petersburg encyclopaedia) and search summaries ("Search: ...").
+# A building -> its opening or completion (or a named first stone); a work -> its first public appearance; a phase -> its start.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1762, peg: chain, confidence: high, source: "ru.WP: Stone Building Commission (11 Dec 1762 OS)",
+     event: "Catherine II sets up the Commission for the Stone Building of Saint Petersburg and Moscow",
+     place: "Winter Palace",
+     scene: "A heavy iron CHAIN measures every street of Petersburg for the new Stone Building Commission, and wooden houses must give way."}
+  - {year: 1764, peg: cherry, confidence: high, source: "encspb: Mirovich V. Y. (15 Sep)",
+     event: "Lieutenant Mirovich is beheaded on Sytny Market square for his attempt to free Ivan VI",
+     place: "Sytny Market square",
+     scene: "A giant CHERRY rolls off the block on Sytny Market square: it is Lieutenant Mirovich's head, cut off for his plot."}
+  - {year: 1779, peg: cowboy, confidence: high, source: "ru.WP: Peter and Paul Fortress (granite 1779-1785)",
+     event: "Work begins to face the Neva walls of the Peter and Paul Fortress with granite",
+     place: "Peter and Paul Fortress",
+     scene: "A COWBOY lassoes granite blocks from Finland and drags them up onto the fortress walls along the Neva."}
+  - {year: 1780, peg: vase, confidence: high, source: "ru.WP: St Petersburg Governorate (ukase 1 Jan 1780)",
+     event: "The Saint Petersburg Governorate gets a new provincial government under Catherine's reform",
+     place: "Governorate offices",
+     scene: "A VASE is broken open, and the new provincial government of Petersburg steps out with its seals and clerks."}
+  - {year: 1786, peg: fish, confidence: high, source: "ru.WP: Saint Petersburg City Duma",
+     event: "The first Saint Petersburg City Duma is set up under the Charter to the Towns",
+     place: "Nevsky Prospect",
+     scene: "Merchants elect a talking FISH as head of the new City Duma, and it opens the first session on Nevsky."}
+  - {year: 1787, peg: fox, confidence: high, source: "ru.WP: Lithuanian Castle (1782-1787)",
+     event: "Starov's Lithuanian Castle barracks with round towers are completed",
+     place: "Lithuanian Castle, Kryukov Canal",
+     scene: "A FOX digs out the last round tower for Starov's Lithuanian Castle barracks beside the Kryukov Canal."}
+  - {year: 1789, peg: fob, confidence: high, source: "Search: encspb, Main Post Office (1782-1789)",
+     event: "Lvov's Main Post Office building on Pochtamtskaya Street is completed",
+     place: "Pochtamtskaya Street",
+     scene: "A huge watch FOB becomes the clock over the gate as Lvov's Main Post Office on Pochtamtskaya is finished."}
+  - {year: 1792, peg: piano, confidence: high, source: "ru.WP: Novikov (decree 1 Aug 1792)",
+     event: "Catherine II has the publisher Novikov locked in Shlisselburg fortress for fifteen years without trial",
+     place: "Shlisselburg fortress",
+     scene: "A PIANO lid slams on publisher Novikov's fingers and locks him in a Shlisselburg cell for fifteen years without trial."}
+  - {year: 1797, peg: pig, confidence: high, source: "Search: encspb, Alekseevsky Ravelin (1797)",
+     event: "A stone prison of twenty cells, the Secret House, replaces the wooden jail in the Alekseevsky Ravelin",
+     place: "Peter and Paul Fortress",
+     scene: "A PIG mason walls up twenty stone cells in the Alekseevsky Ravelin and names the new prison the Secret House."}
+  - {year: 1798, peg: beehive, confidence: high, source: "ru.WP: Saint Petersburg City Duma (1798)",
+     event: "Paul I abolishes the City Duma and puts a Rathaus in its place",
+     place: "City Duma, Nevsky Prospect",
+     scene: "Paul I smashes the City Duma's BEEHIVE and puts a German Rathaus in its place on Nevsky Prospect."}
+  - {year: 1802, peg: sun, confidence: high, source: "ru.WP: Saint Petersburg City Duma (1802)",
+     event: "The City Duma is restored in place of Paul's Rathaus",
+     place: "City Duma, Nevsky Prospect",
+     scene: "A bright SUN melts Paul's Rathaus sign, and the old City Duma takes back its chairs on Nevsky."}
+  - {year: 1804, peg: sewer, confidence: high, source: "ru.WP: City Duma (tower 1799-1804)",
+     event: "Ferrari's tower on the City Duma building on Nevsky is completed",
+     place: "City Duma tower",
+     scene: "Out of a SEWER under Nevsky, Ferrari's Duma tower grows upward stone by stone until it is complete."}
+  - {year: 1823, peg: gnome, confidence: high, source: "en.WP: Admiralty building (1806-1823)",
+     event: "Zakharov's rebuilt Admiralty with its gilded spire is completed",
+     place: "Admiralty",
+     scene: "A GNOME climbs the gilded spire and fits the last ship weathervane on Zakharov's rebuilt Admiralty."}
+  - {year: 1823, peg: gnome, confidence: high, source: "ru.WP: Lithuanian Castle (prison 1823)",
+     event: "The Lithuanian Castle barracks become the Saint Petersburg city prison",
+     place: "Lithuanian Castle",
+     scene: "A GNOME jailer turns the key in the round tower, and the Lithuanian Castle barracks become the city prison."}
+  - {year: 1834, peg: hammer, confidence: high, source: "en.WP: Senate and Synod Building",
+     event: "Rossi's Senate and Synod building on Senate Square is completed",
+     place: "Senate Square",
+     scene: "A HAMMER drives the last bolt into the arch that joins Rossi's Senate and Synod buildings on Senate Square."}
+  - {year: 1843, peg: ram, confidence: medium, source: "Search: encspb, Guards Corps HQ (1837-43)",
+     event: "Bryullov's Guards Corps Headquarters on Palace Square is completed",
+     place: "Palace Square",
+     scene: "A RAM butts the last column into place, and Bryullov's Guards Corps Headquarters closes the east side of Palace Square."}
+  - {year: 1844, peg: warrior, confidence: high, source: "en.WP: Winter Palace (1844 order)",
+     event: "Nicholas I orders that private houses stay lower than the Winter Palace",
+     place: "Winter Palace",
+     scene: "A WARRIOR with a measuring rod cuts down every new roof so that none rises above the Winter Palace."}
+  - {year: 1845, peg: railway, confidence: high, source: "Search: en.WP Fort Alexander (27 Jul)",
+     event: "Nicholas I commissions the round Fort Emperor Alexander I off Kronstadt",
+     place: "Fort Alexander I, Kronstadt",
+     scene: "A RAILWAY of piles runs out into the sea, and on its end Nicholas I opens the round Fort Alexander off Kronstadt."}
+  - {year: 1846, peg: roach, confidence: high, source: "ru.WP: City Duma (1846 statute)",
+     event: "A new city statute gives Saint Petersburg an executive Distributive Duma of twelve members",
+     place: "City Duma, Nevsky Prospect",
+     scene: "A ROACH counts twelve chairs in the Duma hall: the new statute gives Petersburg a twelve-member executive council."}
+  - {year: 1849, peg: rope, confidence: high, source: "WP: Petrashevsky Circle (22 Apr OS = 4 May NS)",
+     event: "Police arrest the Petrashevsky circle, Dostoevsky among them, and hold them in the Peter and Paul Fortress",
+     place: "Peter and Paul Fortress",
+     scene: "A police ROPE ties Petrashevsky's discussion circle, Dostoevsky too, together and drags them into the Peter and Paul Fortress."}
+  - {year: 1850, peg: lasso, confidence: high, source: "ru.WP: Petrashevtsy (22 Dec OS = 3 Jan NS)",
+     event: "The Petrashevsky prisoners, Dostoevsky among them, face a mock execution on Semyonovsky parade ground",
+     place: "Semyonovsky parade ground",
+     scene: "A LASSO yanks the rifles up at the last second on Semyonovsky parade ground, and Dostoevsky lives."}
+  - {year: 1854, peg: lawyer, confidence: medium, source: "Search: Napier at Kronstadt (26 Jun)",
+     event: "Napier's British fleet comes to Kronstadt, but the Russian fleet stays in harbour",
+     place: "Kronstadt roads",
+     scene: "A LAWYER on Napier's flagship reads the Kronstadt forts and advises no attack; the Russian fleet stays in harbour."}
+  - {year: 1855, peg: lily, confidence: high, source: "ru.WP: Kronstadt Fortress (8/20 Jul)",
+     event: "Jacobi's sea mines damage British steamers off Kronstadt and stop the attack",
+     place: "Kronstadt",
+     scene: "A giant LILY floats off Kronstadt; it is a Jacobi mine, and it blows a hole in a British steamer."}
+  # science
+  - {year: 1762, peg: chain, confidence: high, source: "ru.WP: Palace Embankment (July decree)",
+     event: "A decree orders stone embankments along the Neva in front of the palaces",
+     place: "Palace Embankment",
+     scene: "A CHAIN of granite blocks drags across the mud as Catherine's decree turns the Neva bank by the palaces to stone."}
+  - {year: 1764, peg: cherry, confidence: high, source: "ru.WP: Griboyedov Canal (1764-1790)",
+     event: "Work starts to deepen the Catherine Canal and give it granite banks",
+     place: "Catherine Canal",
+     scene: "A CHERRY tree is torn from the muddy Krivusha, and workers start to cut the Catherine Canal into granite banks."}
+  - {year: 1769, peg: ship, confidence: high, source: "ru.WP: Obvodny Canal (1769-1780)",
+     event: "Carbonnier starts the first Obvodny Canal between the Yekateringofka and the Ligovsky Canal",
+     place: "Obvodny Canal",
+     scene: "A SHIP ploughs its own way across the southern fields: the first cut of Carbonnier's Obvodny Canal."}
+  - {year: 1780, peg: vase, confidence: high, source: "ru.WP: Fontanka (1780-1789)",
+     event: "Work starts to face the Fontanka with granite embankments",
+     place: "Fontanka",
+     scene: "A VASE of granite dust spills over the Fontanka banks, and thousands of men start to line the river with granite."}
+  - {year: 1780, peg: vase, confidence: high, source: "ru.WP: Obukhov Hospital (16/27 Aug)",
+     event: "The Obukhov city hospital opens on the Fontanka",
+     place: "Fontanka, Obukhov Bridge",
+     scene: "A VASE of medicine stands on each bed as the Obukhov city hospital opens its doors on the Fontanka."}
+  - {year: 1785, peg: waffle, confidence: medium, source: "ru.WP: Anichkov Bridge (1783/4-1785)",
+     event: "The Anichkov Bridge is rebuilt in stone with towers",
+     place: "Anichkov Bridge",
+     scene: "A WAFFLE grid of stone arches replaces the wooden Anichkov Bridge, with four towers that lift the middle span."}
+  - {year: 1798, peg: beehive, confidence: high, source: "ru.WP: Moika (1798-1811)",
+     event: "Work starts on granite embankments along the Moika",
+     place: "Moika",
+     scene: "A BEEHIVE of masons swarms the Moika banks and starts to face them with granite."}
+  - {year: 1804, peg: sewer, confidence: high, source: "ru.WP: Obvodny Canal (23 Dec)",
+     event: "Ivan Gerard starts the eastern section of the Obvodny Canal",
+     place: "Obvodny Canal",
+     scene: "A SEWER spade cuts the first trench east of the Ligovsky Canal: Gerard starts the eastern Obvodny Canal."}
+  - {year: 1805, peg: seal, confidence: high, source: "ru.WP: Mariinsky Hospital (2 Jul)",
+     event: "Quarenghi's Mariinsky Hospital for the poor opens on Liteyny Prospect",
+     place: "Liteyny Prospect",
+     scene: "A SEAL in a nurse's cap carries the first poor patient into Quarenghi's new Mariinsky Hospital on Liteyny."}
+  - {year: 1806, peg: sushi, confidence: high, source: "en.WP: Timeline of Saint Petersburg",
+     event: "The Police Bridge over the Moika on Nevsky is rebuilt in cast iron",
+     place: "Police Bridge, Nevsky Prospect",
+     scene: "A SUSHI chef bolts the first cast-iron arch across the Moika, and the Police Bridge on Nevsky reopens."}
+  - {year: 1813, peg: tomb, confidence: high, source: "en.WP: Timeline of Saint Petersburg",
+     event: "The cast-iron Red Bridge over the Moika is built",
+     place: "Red Bridge, Moika",
+     scene: "A red TOMB lid is laid across the Moika and becomes the deck of the new cast-iron Red Bridge."}
+  - {year: 1817, peg: dog, confidence: high, source: "Search: prlib, Mineralogical society (Jan)",
+     event: "The Mineralogical Society is founded at a meeting in the Mikhailovsky Castle",
+     place: "Mikhailovsky Castle",
+     scene: "A DOG digs up a crystal in the Mikhailovsky Castle, and Pansner's guests found the Mineralogical Society around it."}
+  - {year: 1818, peg: dove, confidence: high, source: "en.WP: Timeline of Saint Petersburg",
+     event: "The wide Blue Bridge over the Moika is built at St Isaac's Square",
+     place: "Blue Bridge, Moika",
+     scene: "A blue DOVE spreads its wings so wide over the Moika that they become the broad Blue Bridge."}
+  - {year: 1823, peg: gnome, confidence: high, source: "Search: binran, Imperial Botanical Garden (22 Mar)",
+     event: "The Apothecary Garden becomes the Imperial Botanical Garden on Aptekarsky Island",
+     place: "Aptekarsky Island",
+     scene: "A GNOME gardener throws out the medicine pots and plants rare palms: the Imperial Botanical Garden is born."}
+  - {year: 1824, peg: hanger, confidence: high, source: "ru.WP: Panteleimonovsky Bridge (4 Nov)",
+     event: "Tretter's Panteleimon chain bridge over the Fontanka opens",
+     place: "Fontanka at the Summer Garden",
+     scene: "A coat HANGER hooks the iron chains, and Tretter's chain bridge hangs across the Fontanka by the Summer Garden."}
+  - {year: 1824, peg: hanger, confidence: high, source: "Search: encspb, optical telegraph (1824)",
+     event: "The first optical telegraph line runs from Saint Petersburg to Shlisselburg",
+     place: "Shlisselburg",
+     scene: "A HANGER on each tower waves its wooden arms, signal by signal, from Petersburg to Shlisselburg."}
+  - {year: 1826, peg: nacho, confidence: high, source: "ru.WP: Bank Bridge (24 Jul)",
+     event: "The Bank Bridge with four gilded-wing griffins opens over the Catherine Canal",
+     place: "Catherine Canal, Assignation Bank",
+     scene: "A griffin crunches a NACHO and grips the bridge chain in its jaws, and the Bank Bridge opens over the Catherine Canal."}
+  - {year: 1826, peg: nacho, confidence: high, source: "ru.WP: Egyptian Bridge (25 Sep)",
+     event: "The Egyptian chain bridge with sphinxes opens over the Fontanka",
+     place: "Fontanka",
+     scene: "A NACHO-shaped pyramid gate rises on each bank, and the Egyptian chain bridge hangs between them over the Fontanka."}
+  - {year: 1828, peg: knife, confidence: high, source: "ru.WP: Obukhov Hospital (1828)",
+     event: "The asylum of the Obukhov Hospital moves to the Peterhof Road as the Hospital of All Who Sorrow",
+     place: "Peterhof Road",
+     scene: "A KNIFE cuts the asylum ward off the Obukhov Hospital, and it rides out to the Peterhof Road under a new name."}
+  - {year: 1833, peg: mummy, confidence: high, source: "en.WP: Timeline of Saint Petersburg",
+     event: "The Obvodny Canal is completed and becomes the southern edge of the city",
+     place: "Obvodny Canal",
+     scene: "A MUMMY unrolls its long bandage along the south of the city, and it becomes the finished Obvodny Canal."}
+  - {year: 1833, peg: mummy, confidence: medium, source: "Search: 3dnews, optical telegraph to Kronstadt",
+     event: "An optical telegraph line links Saint Petersburg with Kronstadt",
+     place: "Kronstadt",
+     scene: "A MUMMY on the Kronstadt signal tower flaps its arms and sends the first semaphore message to Petersburg."}
+  - {year: 1834, peg: hammer, confidence: high, source: "Search: encspb, Nikolaevskaya Children's Hospital",
+     event: "The first children's hospital in Russia opens in Kolomna",
+     place: "Kolomna",
+     scene: "Doctor Fridenburg's HAMMER nails up the sign of Russia's first children's hospital in Kolomna."}
+  - {year: 1836, peg: match, confidence: high, source: "en.WP: Tsarskoye Selo Railway (27 Sep)",
+     event: "Horses pull the first test train between Tsarskoye Selo and Pavlovsk",
+     place: "Tsarskoye Selo",
+     scene: "A MATCH-thin horse pulls the first test train along Gerstner's new rails from Tsarskoye Selo to Pavlovsk."}
+  - {year: 1836, peg: match, confidence: high, source: "en.WP: Tsarskoye Selo Railway (Nov)",
+     event: "Gerstner runs the first steam locomotive trials between Pavlovsk and Kuzmino",
+     place: "Pavlovsk",
+     scene: "Gerstner strikes a MATCH under the boiler, and the first steam locomotive puffs from Pavlovsk toward Kuzmino."}
+  - {year: 1838, peg: movie, confidence: high, source: "en.WP: Tsarskoye Selo Railway (May)",
+     event: "Trains of the Tsarskoye Selo Railway start to run on to Pavlovsk",
+     place: "Pavlovsk station",
+     scene: "A MOVIE projector on the engine shows Pavlovsk come nearer as the first trains run on past Tsarskoye Selo."}
+  - {year: 1839, peg: map, confidence: high, source: "Search: encspb, gas street lighting",
+     event: "The first gas street lamps light Palace Square and Nevsky Prospect",
+     place: "Nevsky Prospect",
+     scene: "A MAP of Nevsky glows as gas flows through new pipes, and a hundred and sixty-seven lamps light the avenue."}
+  - {year: 1839, peg: map, confidence: high, source: "Search: encspb, first gas plant",
+     event: "The first gas works in Russia is completed near the Obvodny Canal",
+     place: "Obvodny Canal",
+     scene: "A MAP of gas pipes unrolls from the new works by the Obvodny Canal, the first gas plant in Russia."}
+  - {year: 1839, peg: map, confidence: high, source: "Search: encspb, Petersburg-Warsaw optical line",
+     event: "The optical telegraph line from Saint Petersburg to Warsaw opens, the longest in the world",
+     place: "Winter Palace",
+     scene: "A MAP of the Empire lights up tower by tower as a signal from the Winter Palace roof reaches Warsaw."}
+  - {year: 1840, peg: horse, confidence: high, source: "Search: Kronstadt tide gauge (1840)",
+     event: "Mean sea level is marked on the Blue Bridge at Kronstadt, the zero for heights in Russia",
+     place: "Blue Bridge, Kronstadt",
+     scene: "A HORSE stands in the Kronstadt canal up to the line cut on the Blue Bridge: sea level zero for all Russia."}
+  - {year: 1841, peg: radio, confidence: high, source: "ru.WP: Anichkov Bridge (20 Nov)",
+     event: "The widened stone Anichkov Bridge reopens to traffic",
+     place: "Anichkov Bridge",
+     scene: "A RADIO mast is pulled down with the old towers, and the wide new Anichkov Bridge carries Nevsky over the Fontanka."}
+  - {year: 1845, peg: railway, confidence: high, source: "en.WP: Russian Geographical Society (6/18 Aug)",
+     event: "The Russian Geographical Society is founded in Saint Petersburg",
+     place: "Saint Petersburg",
+     scene: "A RAILWAY map is torn up, and the founders of the Geographical Society draw a new map of the Empire."}
+  - {year: 1845, peg: railway, confidence: high, source: "en.WP: Tsarskoye Selo Railway (1845)",
+     event: "An electric telegraph is laid along the Tsarskoye Selo Railway",
+     place: "Tsarskoye Selo Railway",
+     scene: "The RAILWAY to Tsarskoye Selo sprouts humming wires: an electric telegraph now runs beside the track."}
+  - {year: 1846, peg: roach, confidence: medium, source: "Leiden thesis; Voenno-med. journal: formed 1846",
+     event: "Pirogov's Anatomical Institute opens at the Medical-Surgical Academy",
+     place: "Medical-Surgical Academy",
+     scene: "A ROACH lies on the first table of Pirogov's new Anatomical Institute at the Medical-Surgical Academy."}
+  - {year: 1849, peg: rope, confidence: high, source: "ru.WP: Main Geophysical Observatory (1 Apr)",
+     event: "Kupffer's Main Physical Observatory is founded",
+     place: "Vasilievsky Island",
+     scene: "A ROPE hoists Kupffer's wind gauge up the mast, and the Main Physical Observatory starts to measure the weather."}
+  - {year: 1850, peg: lasso, confidence: high, source: "en.WP: Blagoveshchensky Bridge (12 Nov)",
+     event: "Kerbedz's Annunciation Bridge, the first permanent bridge across the Neva, opens",
+     place: "Blagoveshchensky Bridge",
+     scene: "A LASSO thrown from Vasilievsky Island pulls an iron bridge across the Neva: the first permanent crossing opens."}
+  - {year: 1851, peg: wallet, confidence: high, source: "en.WP: Timeline of Saint Petersburg",
+     event: "Thon's Nikolaevsky station opens at the city end of the Moscow line",
+     place: "Znamenskaya Square",
+     scene: "A WALLET full of tickets opens at the counter of Thon's new Nikolaevsky station on Znamenskaya Square."}
+  - {year: 1852, peg: lion, confidence: disputed, source: "Search: 1851 (13 Nov) vs 1852 (1 Oct)",
+     event: "The electric telegraph line from Saint Petersburg to Moscow opens",
+     place: "Nikolaevsky station",
+     scene: "A LION roars into the wire in Petersburg, and the new telegraph carries the roar to Moscow along the railway."}
+  - {year: 1853, peg: llama, confidence: high, source: "Search: en.WP Warsaw railway (31 Oct OS)",
+     event: "The first section of the Warsaw railway opens from Saint Petersburg to Gatchina",
+     place: "Warsaw station, Obvodny Canal",
+     scene: "A LLAMA pulls the first daily train from the new Warsaw station on the Obvodny Canal to Gatchina."}
+  # religion
+  - {year: 1762, peg: chain, confidence: medium, source: "en.WP: St Nicholas Naval Cathedral (1753-62)",
+     event: "Chevakinsky's St Nicholas Naval Cathedral is completed",
+     place: "St Nicholas Naval Cathedral",
+     scene: "A CHAIN of sailors hauls the last gold dome onto Chevakinsky's St Nicholas Naval Cathedral."}
+  - {year: 1763, peg: gem, confidence: high, source: "ru.WP: Trinity-Sergius Hermitage (Aug)",
+     event: "The Trinity Cathedral of the Trinity-Sergius Hermitage at Strelna is consecrated",
+     place: "Strelna",
+     scene: "A GEM in the new icon screen flashes as Catherine II watches the Trinity Cathedral at Strelna consecrated."}
+  - {year: 1764, peg: cherry, confidence: high, source: "ru.WP: Trinity-Sergius Hermitage (1764)",
+     event: "The Trinity-Sergius Hermitage at Strelna becomes a separate monastery under its own archimandrite",
+     place: "Strelna",
+     scene: "A CHERRY drops off the Moscow branch: the Strelna Hermitage becomes its own monastery under its own archimandrite."}
+  - {year: 1768, peg: chef, confidence: high, source: "ru.WP: St Isaac's Cathedral (8 Aug)",
+     event: "The foundation stone of Rinaldi's marble St Isaac's Church is laid",
+     place: "St Isaac's Square",
+     scene: "A CHEF lays the first marble block of Rinaldi's St Isaac's Church as if it were the base of a cake."}
+  - {year: 1779, peg: cowboy, confidence: high, source: "ru.WP: Annenkirche (24 Oct)",
+     event: "Felten's Lutheran St Anne's Church on Kirochnaya Street is consecrated",
+     place: "Kirochnaya Street",
+     scene: "A COWBOY rings the bell of Felten's round St Anne's Lutheran church on Kirochnaya Street for its consecration."}
+  - {year: 1780, peg: vase, confidence: high, source: "en.WP: Chesme Church (1777-1780)",
+     event: "Felten's Gothic Chesme Church is completed and consecrated",
+     place: "Chesme Church",
+     scene: "A VASE shaped like a Gothic tower turns pink and white, and Felten's Chesme Church is consecrated."}
+  - {year: 1780, peg: vase, confidence: high, source: "en.WP: Timeline of Saint Petersburg",
+     event: "St Andrew's Cathedral on Vasilievsky Island is consecrated",
+     place: "Vasilievsky Island",
+     scene: "A VASE of holy water is poured over the altar of the new St Andrew's Cathedral on Vasilievsky Island."}
+  - {year: 1780, peg: vase, confidence: high, source: "ru.WP: St Catherine Armenian Church (18 Feb 1780)",
+     event: "Felten's Armenian Church of St Catherine on Nevsky is consecrated",
+     place: "Nevsky Prospect",
+     scene: "An Armenian merchant gives a blue VASE to the altar of Felten's new Church of St Catherine on Nevsky."}
+  - {year: 1783, peg: foam, confidence: high, source: "ru.WP: Vladimir Cathedral (9 Apr)",
+     event: "The Vladimir Church on Vladimirskaya Square is consecrated",
+     place: "Vladimirskaya Square",
+     scene: "A cloud of holy FOAM washes the floor clean, and the Vladimir Church is consecrated after years of waiting."}
+  - {year: 1783, peg: foam, confidence: high, source: "en.WP: Church of St Catherine (7 Oct)",
+     event: "The Catholic Church of St Catherine on Nevsky is completed",
+     place: "Nevsky Prospect",
+     scene: "White plaster FOAM drips off the great arch as the Catholic church of St Catherine on Nevsky is finished."}
+  - {year: 1790, peg: bees, confidence: high, source: "en.WP: Alexander Nevsky Lavra (1778-1790)",
+     event: "Starov's Holy Trinity Cathedral of the Alexander Nevsky Monastery is completed",
+     place: "Alexander Nevsky Lavra",
+     scene: "A swarm of BEES builds Starov's twin-towered Trinity Cathedral at the far end of Nevsky."}
+  - {year: 1791, peg: boot, confidence: high, source: "ru.WP: Vladimir Cathedral (bell tower)",
+     event: "Quarenghi finishes the bell tower of the Vladimir Church",
+     place: "Vladimirskaya Square",
+     scene: "A BOOT kicks the last bell up into Quarenghi's new tower beside the Vladimir Church."}
+  - {year: 1797, peg: pig, confidence: high, source: "en.WP: Alexander Nevsky Lavra (1797)",
+     event: "The Alexander Nevsky Monastery is raised to the rank of lavra",
+     place: "Alexander Nevsky Lavra",
+     scene: "A PIG in a mitre crowns the Alexander Nevsky Monastery a lavra, the third in Russia."}
+  - {year: 1800, peg: sauce, confidence: high, source: "ru.WP: Maltese Chapel (17 Jun)",
+     event: "Quarenghi's Maltese Chapel at the Vorontsov Palace is consecrated",
+     place: "Vorontsov Palace, Sadovaya Street",
+     scene: "A SAUCE boat of holy water blesses the chapel that Quarenghi built for the Knights of Malta at the Vorontsov Palace."}
+  - {year: 1801, peg: soda, confidence: medium, source: "en.WP: Kazan Cathedral (begun 1801)",
+     event: "Work begins on Voronikhin's Kazan Cathedral on Nevsky",
+     place: "Nevsky Prospect",
+     scene: "A SODA bottle is broken over the first stone, and Voronikhin starts the curved colonnade of the Kazan Cathedral."}
+  - {year: 1802, peg: sun, confidence: high, source: "ru.WP: St Isaac's Cathedral (30 May)",
+     event: "The third St Isaac's Church, finished in brick by Brenna, is consecrated",
+     place: "St Isaac's Square",
+     scene: "A SUN shines on the marble base and brick top of Brenna's St Isaac's as the priest consecrates it."}
+  - {year: 1809, peg: soap, confidence: high, source: "ru.WP: Trinity-Sergius Hermitage (21 Jun)",
+     event: "Zubov's church and almshouse at the Strelna Hermitage are consecrated",
+     place: "Strelna",
+     scene: "A SOAP bar scrubs the new almshouse floor, and Valerian Zubov's church at Strelna is consecrated."}
+  - {year: 1809, peg: soap, confidence: high, source: "WP: St Petersburg Theological Academy (17 Feb)",
+     event: "The Saint Petersburg Theological Academy is reorganised at the Alexander Nevsky Lavra",
+     place: "Alexander Nevsky Lavra",
+     scene: "A SOAP-scrubbed sign is rehung: the Lavra school becomes the Saint Petersburg Theological Academy."}
+  - {year: 1817, peg: dog, confidence: high, source: "ru.WP: St Andrew's Cathedral Kronstadt (26 Aug)",
+     event: "Zakharov's stone St Andrew's Cathedral in Kronstadt is consecrated",
+     place: "Kronstadt",
+     scene: "A sea DOG rings the bell of Zakharov's new St Andrew's Cathedral in Kronstadt for its consecration."}
+  - {year: 1819, peg: tuba, confidence: high, source: "ru.WP: St Isaac's Cathedral (26 Jun)",
+     event: "The foundation stone of Montferrand's St Isaac's Cathedral is laid",
+     place: "St Isaac's Square",
+     scene: "A TUBA blasts as Montferrand lowers the foundation stone of the new St Isaac's into the marsh."}
+  - {year: 1822, peg: nun, confidence: high, source: "ru.WP: Trinity-Sergius Hermitage (18 Jun)",
+     event: "The rebuilt St Sergius Church at the Strelna Hermitage is consecrated",
+     place: "Strelna",
+     scene: "A NUN sprinkles water on the rebuilt St Sergius Church at Strelna as the bishop consecrates it."}
+  - {year: 1828, peg: knife, confidence: high, source: "ru.WP: St Isaac's Cathedral (20 Mar)",
+     event: "The first granite column of St Isaac's north portico is raised",
+     place: "St Isaac's Square",
+     scene: "A KNIFE-edged lever tips the first huge granite column of St Isaac's north portico upright."}
+  - {year: 1829, peg: knob, confidence: high, source: "ru.WP: Transfiguration Cathedral (5/17 Aug)",
+     event: "Stasov's rebuilt Transfiguration Cathedral is consecrated",
+     place: "Preobrazhenskaya Square",
+     scene: "A brass door KNOB turns, and Stasov's rebuilt Transfiguration Cathedral opens for its consecration."}
+  - {year: 1833, peg: mummy, confidence: high, source: "ru.WP: Transfiguration Cathedral (1832-33)",
+     event: "Stasov's fence of captured Ottoman cannon barrels is set round the Transfiguration Cathedral",
+     place: "Preobrazhenskaya Square",
+     scene: "A MUMMY plants captured Turkish cannon barrels muzzle-down to make Stasov's fence round the Transfiguration Cathedral."}
+  - {year: 1834, peg: hammer, confidence: high, source: "ru.WP: Trinity-Sergius Hermitage (1834)",
+     event: "Ignatius Brianchaninov becomes abbot of the Trinity-Sergius Hermitage at Strelna",
+     place: "Strelna",
+     scene: "A HAMMER is handed to young Ignatius Brianchaninov, the new abbot, and he starts to rebuild the Strelna Hermitage."}
+  - {year: 1835, peg: mill, confidence: high, source: "en.WP: Smolny Convent (22 Jul)",
+     event: "Stasov completes Rastrelli's Smolny Cathedral and it is consecrated",
+     place: "Smolny",
+     scene: "A MILL wheel turns for seventy years, and at last Stasov's men finish Rastrelli's Smolny Cathedral for consecration."}
+  - {year: 1835, peg: mill, confidence: high, source: "en.WP: Trinity Cathedral (May)",
+     event: "Stasov's blue-domed Trinity-Izmailovsky Cathedral is consecrated",
+     place: "Izmailovsky Prospect",
+     scene: "A MILL grinds blue paint for the five domes of Stasov's Trinity-Izmailovsky Cathedral, consecrated in May."}
+  - {year: 1837, peg: mug, confidence: high, source: "ru.WP: St Isaac's Cathedral (1837)",
+     event: "Workers start to set the twenty-four columns round the drum of St Isaac's",
+     place: "St Isaac's Square",
+     scene: "A giant MUG becomes the drum of St Isaac's, and workers start to set twenty-four columns round it."}
+  - {year: 1838, peg: movie, confidence: high, source: "ru.WP: Petrikirche (31 Oct)",
+     event: "Bryullov's Lutheran Church of St Peter and St Paul on Nevsky is consecrated on Reformation Day",
+     place: "Nevsky Prospect",
+     scene: "A MOVIE of Luther's theses plays on the wall as Bryullov's new Petrikirche on Nevsky is consecrated."}
+  - {year: 1845, peg: railway, confidence: high, source: "ru.WP: Novodevichy Convent SPb (14/26 Mar)",
+     event: "Nicholas I restores the Novodevichy Resurrection Convent on the Moscow road",
+     place: "Moskovsky Prospect",
+     scene: "A RAILWAY of nuns' carts rolls down the Moscow road as Nicholas I restores the Novodevichy Convent."}
+  - {year: 1849, peg: rope, confidence: high, source: "ru.WP: Novodevichy Convent SPb (15 Nov)",
+     event: "Nicholas I lays the first brick of the new Novodevichy Convent",
+     place: "Moskovsky Prospect",
+     scene: "A ROPE lowers the first brick, and Nicholas I sets it in the ground of the new Novodevichy Convent."}
+  - {year: 1854, peg: lawyer, confidence: high, source: "ru.WP: Novodevichy Convent SPb (1854)",
+     event: "The nuns move into the completed Novodevichy Convent buildings",
+     place: "Moskovsky Prospect",
+     scene: "A LAWYER hands the keys to the abbess, and the nuns move into the finished Novodevichy buildings."}
+  # arts
+  - {year: 1766, peg: judge, confidence: high, source: "en.WP: Hermitage Museum (1764-1766)",
+     event: "Felten completes the southern pavilion of the Small Hermitage",
+     place: "Small Hermitage",
+     scene: "A JUDGE inspects Felten's new pavilion beside the Winter Palace and passes it: the Small Hermitage begins."}
+  - {year: 1768, peg: chef, confidence: high, source: "Search: peterhofmuseum, Chinese Palace",
+     event: "Rinaldi's Chinese Palace at Oranienbaum is completed",
+     place: "Oranienbaum",
+     scene: "A CHEF paints Chinese dragons on the last wall, and Rinaldi's palace at Oranienbaum is complete."}
+  - {year: 1769, peg: ship, confidence: high, source: "en.WP: Hermitage Museum (1767-1769)",
+     event: "Vallin de la Mothe completes the northern pavilion of the Small Hermitage on the Neva",
+     place: "Palace Embankment",
+     scene: "A SHIP's mast becomes the corner post of Vallin de la Mothe's northern pavilion on Palace Embankment."}
+  - {year: 1769, peg: ship, confidence: high, source: "en.WP: Hermitage Museum (1769)",
+     event: "The Brühl collection of over six hundred paintings is bought for the Hermitage",
+     place: "Small Hermitage",
+     scene: "A SHIP from Dresden unloads Count Brühl's six hundred paintings into the Hermitage galleries."}
+  - {year: 1771, peg: cat, confidence: high, source: "en.WP: Timeline of Saint Petersburg",
+     event: "The Chicherin House on Nevsky is built",
+     place: "Nevsky Prospect at the Moika",
+     scene: "A CAT stretches along the long new facade of the Chicherin House on Nevsky by the Moika."}
+  - {year: 1772, peg: coin, confidence: medium, source: "en.WP: Hermitage Museum (c. 1772)",
+     event: "Catherine buys the Crozat paintings in Paris with Diderot's help for the Hermitage",
+     place: "Hermitage",
+     scene: "Diderot pays with a gold COIN, and the Crozat paintings sail from Paris to the Hermitage."}
+  - {year: 1774, peg: car, confidence: high, source: "Search: peterhofmuseum, Sliding Hill",
+     event: "Rinaldi's Sliding Hill pavilion at Oranienbaum is completed",
+     place: "Oranienbaum",
+     scene: "A CAR without wheels slides down Rinaldi's long wooden hill from the finished pavilion at Oranienbaum."}
+  - {year: 1777, peg: cake, confidence: high, source: "en.WP: Timeline of Saint Petersburg",
+     event: "Karl Knipper founds his public theatre company",
+     place: "Tsaritsyn Meadow",
+     scene: "A CAKE is cut on stage as Karl Knipper founds his new public theatre company."}
+  - {year: 1778, peg: cave, confidence: medium, source: "Search: en.WP Chesme Column (1774-1778)",
+     event: "Rinaldi's Chesme Column is completed in the Catherine Park at Tsarskoye Selo",
+     place: "Tsarskoye Selo, Great Pond",
+     scene: "A CAVE in the Great Pond holds the base as Rinaldi's Chesme Column rises from the water."}
+  - {year: 1779, peg: cowboy, confidence: high, source: "en.WP: Hermitage Museum (1779)",
+     event: "The Walpole collection of nearly two hundred paintings is bought for the Hermitage",
+     place: "Hermitage",
+     scene: "A COWBOY rounds up Robert Walpole's paintings in Norfolk and drives them to the Hermitage."}
+  - {year: 1779, peg: cowboy, confidence: high, source: "en.WP: Timeline of Saint Petersburg",
+     event: "The Free Russian Theatre opens on Tsaritsyn Meadow",
+     place: "Tsaritsyn Meadow",
+     scene: "A COWBOY sells the first ticket at the door of the Free Russian Theatre on Tsaritsyn Meadow."}
+  - {year: 1781, peg: foot, confidence: high, source: "en.WP: Gatchina Palace (1766-1781)",
+     event: "Rinaldi's Gatchina Palace for Grigory Orlov is completed",
+     place: "Gatchina",
+     scene: "A FOOT stamps the last stone into place, and Rinaldi's Gatchina Palace for Orlov stands complete."}
+  - {year: 1781, peg: foot, confidence: high, source: "en.WP: Hermitage Museum (1781)",
+     event: "Catherine buys the Baudouin collection of over a hundred paintings in Paris",
+     place: "Hermitage",
+     scene: "Count Baudouin's paintings march on FOOT from Paris to the Hermitage walls."}
+  - {year: 1783, peg: foam, confidence: high, source: "en.WP: Bolshoi Kamenny Theatre (24 Sep)",
+     event: "Rinaldi's Stone Theatre opens with Paisiello's Il mondo della luna",
+     place: "Theatre Square",
+     scene: "Clouds of FOAM roll over the stage as the Stone Theatre opens with Paisiello's opera of the moon."}
+  - {year: 1784, peg: fairy, confidence: high, source: "Search: booksite, Summer Garden railing",
+     event: "Felten's iron railing of the Summer Garden on the Neva side is completed",
+     place: "Summer Garden",
+     scene: "A FAIRY taps the last gilded vase onto Felten's iron railing of the Summer Garden."}
+  - {year: 1785, peg: waffle, confidence: high, source: "en.WP: Marble Palace (1768-1785)",
+     event: "Rinaldi's Marble Palace for Grigory Orlov is completed",
+     place: "Marble Palace",
+     scene: "A WAFFLE of pink marble slabs covers the last wall of Rinaldi's Marble Palace."}
+  - {year: 1785, peg: waffle, confidence: high, source: "en.WP: Timeline of Saint Petersburg",
+     event: "Quarenghi's Hermitage Theatre opens",
+     place: "Winter Canal",
+     scene: "With a WAFFLE cone on each seat, the court watches the first play in Quarenghi's Hermitage Theatre."}
+  - {year: 1787, peg: fox, confidence: medium, source: "Search: encspb, Agate Rooms (1780-1787/88)",
+     event: "Cameron's Agate Rooms and Cold Bath at Tsarskoye Selo are completed",
+     place: "Tsarskoye Selo",
+     scene: "A FOX polishes the jasper walls of Cameron's Agate Rooms in the Cold Bath at Tsarskoye Selo."}
+  - {year: 1789, peg: fob, confidence: high, source: "Search: spbran, Academy of Sciences building",
+     event: "Quarenghi's main building of the Academy of Sciences on the Neva is completed",
+     place: "University Embankment",
+     scene: "A watch FOB swings from Quarenghi's portico as the Academy of Sciences building on the Neva is completed."}
+  - {year: 1792, peg: piano, confidence: high, source: "en.WP: Hermitage Museum (1787-1792)",
+     event: "Quarenghi's wing with the Raphael Loggias is completed",
+     place: "Winter Canal",
+     scene: "A PIANO plays in the long gallery as painters finish the copies of Raphael's Loggias in Quarenghi's wing."}
+  - {year: 1795, peg: bell, confidence: high, source: "en.WP: Winter Palace (1787-1795)",
+     event: "Quarenghi's east wing with St George's Hall is added to the Winter Palace",
+     place: "Winter Palace",
+     scene: "A BELL rings the opening of Quarenghi's St George's Hall, the new throne hall of the Winter Palace."}
+  - {year: 1796, peg: peach, confidence: high, source: "en.WP: Alexander Palace (1792-1796)",
+     event: "Quarenghi's Alexander Palace at Tsarskoye Selo is completed",
+     place: "Tsarskoye Selo",
+     scene: "A PEACH ripens on the colonnade as Quarenghi completes the Alexander Palace at Tsarskoye Selo."}
+  - {year: 1799, peg: pipe, confidence: high, source: "Search: encspb, Rumyantsev obelisk",
+     event: "Brenna's obelisk to Rumyantsev's victories is set up on the Field of Mars",
+     place: "Field of Mars",
+     scene: "A black PIPE rises from the Field of Mars and turns into Brenna's obelisk for Rumyantsev's victories."}
+  - {year: 1800, peg: sauce, confidence: high, source: "en.WP: Saint Michael's Castle (8 Nov)",
+     event: "Paul I's Mikhailovsky Castle is consecrated",
+     place: "Mikhailovsky Castle",
+     scene: "A red SAUCE paints the walls of Paul's new Mikhailovsky Castle on the day priests consecrate it."}
+  - {year: 1800, peg: sauce, confidence: high, source: "en.WP: Saint Michael's Castle (1800)",
+     event: "Rastrelli's equestrian statue of Peter I is set up in front of the Mikhailovsky Castle",
+     place: "Mikhailovsky Castle",
+     scene: "Peter I's bronze horse trots out of a SAUCE pot and takes its place before the Mikhailovsky Castle."}
+  - {year: 1801, peg: soda, confidence: high, source: "Search: encspb, Suvorov monument (5/17 May)",
+     event: "Kozlovsky's monument to Suvorov as Mars is unveiled on the Field of Mars",
+     place: "Field of Mars",
+     scene: "A SODA fountain sprays the cover off Kozlovsky's Suvorov as Mars on the Field of Mars."}
+  - {year: 1802, peg: sun, confidence: high, source: "Search: peterhofmuseum, Samson (1802)",
+     event: "Kozlovsky's bronze Samson replaces the old lead figure on the Grand Cascade at Peterhof",
+     place: "Peterhof, Grand Cascade",
+     scene: "A SUN-gold bronze Samson tears the lion's jaws apart and replaces the lead figure on the Peterhof cascade."}
+  - {year: 1802, peg: sun, confidence: high, source: "en.WP: Saint Petersburg Philharmonia (1802)",
+     event: "The Philharmonic Society is founded in Saint Petersburg",
+     place: "Saint Petersburg",
+     scene: "A SUN conducts the first meeting of the Philharmonic Society, with its rays as the baton."}
+  - {year: 1802, peg: sun, confidence: high, source: "en.WP: Bolshoi Kamenny Theatre (1802)",
+     event: "Thomas de Thomon rebuilds the Stone Theatre, and it becomes the Bolshoi",
+     place: "Theatre Square",
+     scene: "A SUN rises over Thomon's new portico, and the Stone Theatre gets its new name, the Bolshoi."}
+  - {year: 1807, peg: ski, confidence: medium, source: "Search: mdwiki Ozerov (1807)",
+     event: "Ozerov's patriotic tragedy Dmitry Donskoy premieres",
+     place: "Bolshoi Kamenny Theatre",
+     scene: "Prince Dmitry's army charges on SKI across the stage, and the audience cheers Ozerov's premiere."}
+  - {year: 1807, peg: ski, confidence: medium, source: "en.WP: Konstantinovsky Palace (1803-1807)",
+     event: "Voronikhin and Rusca finish the Konstantinovsky Palace at Strelna after the fire",
+     place: "Strelna",
+     scene: "A SKI jump of new steps leads to the belvedere as the Strelna palace is rebuilt after its fire."}
+  - {year: 1811, peg: tattoo, confidence: high, source: "en.WP: Old St Petersburg Stock Exchange",
+     event: "Thomon's two Rostral Columns on the Spit of Vasilievsky Island are completed",
+     place: "Spit of Vasilievsky Island",
+     scene: "A TATTOO of ship prows covers each of Thomon's Rostral Columns on the Spit of Vasilievsky Island."}
+  - {year: 1814, peg: tower, confidence: high, source: "en.WP: Narva Triumphal Arch (1814)",
+     event: "A wooden Narva Triumphal Arch is set up for the Guards who return from Paris",
+     place: "Narva Gate",
+     scene: "A TOWER of timber becomes the wooden Narva arch, and the Guards march home through it from Paris."}
+  - {year: 1815, peg: doll, confidence: high, source: "en.WP: Hermitage Museum (1815)",
+     event: "Alexander I buys pictures and four Canova statues from Joséphine's heirs for the Hermitage",
+     place: "Hermitage",
+     scene: "A marble Canova DOLL rides in from Malmaison with Joséphine's paintings for the Hermitage."}
+  - {year: 1818, peg: dove, confidence: high, source: "en.WP: Timeline of Saint Petersburg",
+     event: "The Asiatic Museum of the Academy of Sciences is founded",
+     place: "Kunstkamera",
+     scene: "A DOVE carries Persian and Chinese manuscripts into the Academy and founds the Asiatic Museum."}
+  - {year: 1818, peg: dove, confidence: high, source: "Search: encspb, Suvorov monument (1818)",
+     event: "Rossi moves Suvorov's monument to the new Suvorov Square by the Neva",
+     place: "Suvorov Square",
+     scene: "A DOVE lifts the bronze Suvorov off the Field of Mars and sets him down on Rossi's new square by the Neva."}
+  - {year: 1820, peg: nose, confidence: high, source: "Search: encspb, Society Encouragement Artists",
+     event: "The Society for the Encouragement of Artists is founded",
+     place: "Saint Petersburg",
+     scene: "A NOSE for talent sniffs out young painters, and the Society for the Encouragement of Artists is founded."}
+  - {year: 1822, peg: nun, confidence: high, source: "en.WP: Yelagin Palace (1822)",
+     event: "Rossi's Yelagin Palace on Yelagin Island is completed",
+     place: "Yelagin Island",
+     scene: "A NUN rows across to Yelagin Island and finds Rossi's white palace finished."}
+  - {year: 1823, peg: gnome, confidence: disputed, source: "memory 1823 vs en.WP (Cui opera) 1825",
+     event: "Didelot's ballet The Prisoner of the Caucasus, after Pushkin, premieres",
+     place: "Bolshoi Kamenny Theatre",
+     scene: "A mountain GNOME captures the dancing prisoner in Didelot's new ballet after Pushkin."}
+  - {year: 1824, peg: hanger, confidence: high, source: "Search: IMSLP, Missa solemnis (7 Apr)",
+     event: "Beethoven's Missa solemnis has its first complete performance at the Philharmonic Society",
+     place: "Saint Petersburg",
+     scene: "Prince Golitsyn hangs Beethoven's score on a HANGER, and the Philharmonic Society sings the whole Missa solemnis first."}
+  - {year: 1824, peg: hanger, confidence: high, source: "en.WP: Pavlovsk Palace (1822-1824)",
+     event: "Rossi's library above the Gonzago Gallery at Pavlovsk is completed",
+     place: "Pavlovsk",
+     scene: "A HANGER holds each of twenty thousand books as Rossi completes the library above Pavlovsk's Gonzago Gallery."}
+  - {year: 1825, peg: nail, confidence: high, source: "en.WP: Mikhailovsky Palace (11 Sep)",
+     event: "Rossi's Mikhailovsky Palace is completed and given to Grand Duke Michael",
+     place: "Mikhailovsky Palace",
+     scene: "A golden NAIL fixes the last capital, and Rossi's Mikhailovsky Palace is handed to Grand Duke Michael."}
+  - {year: 1826, peg: nacho, confidence: high, source: "en.WP: Winter Palace (25 Oct)",
+     event: "The Military Gallery of the Winter Palace, with Dawe's portraits of the generals of the war of liberation, opens",
+     place: "Winter Palace",
+     scene: "A NACHO-shaped gold frame holds each general in the new Military Gallery as it opens in the Winter Palace."}
+  - {year: 1829, peg: knob, confidence: high, source: "BRE: Alexandria, Cottage (1826-1829)",
+     event: "The Gothic Cottage Palace in the Alexandria Park at Peterhof is completed",
+     place: "Peterhof, Alexandria Park",
+     scene: "A Gothic iron door KNOB opens the finished Cottage in the Alexandria Park for Empress Alexandra."}
+  - {year: 1832, peg: moon, confidence: high, source: "Search: sphinxes (1832)",
+     event: "Two Egyptian sphinxes of Amenhotep III arrive in Saint Petersburg from Thebes",
+     place: "Academy of Arts",
+     scene: "A crescent MOON lights the barge as two sphinxes from Thebes are hoisted ashore at the Academy of Arts."}
+  - {year: 1832, peg: moon, confidence: high, source: "en.WP: Timeline of Saint Petersburg",
+     event: "The Zoological Museum of the Academy of Sciences is established",
+     place: "Spit of Vasilievsky Island",
+     scene: "A MOON bear is the first animal on its stand in the new Zoological Museum of the Academy."}
+  - {year: 1833, peg: mummy, confidence: high, source: "en.WP: Mikhailovsky Theatre (1833)",
+     event: "Bryullov's Mikhailovsky Theatre is founded",
+     place: "Arts Square",
+     scene: "A MUMMY wakes up on stage as Bryullov's new Mikhailovsky Theatre opens on Arts Square."}
+  - {year: 1833, peg: mummy, confidence: high, source: "en.WP: Winter Palace (1833)",
+     event: "Montferrand creates the Small Throne Room of the Winter Palace",
+     place: "Winter Palace",
+     scene: "A MUMMY of Peter the Great is seated on the throne of Montferrand's new Small Throne Room."}
+  - {year: 1834, peg: hammer, confidence: high, source: "en.WP: Narva Triumphal Arch (1827-1834)",
+     event: "Stasov's stone Narva Triumphal Gate replaces the wooden arch",
+     place: "Narva Gate",
+     scene: "A HAMMER beats the last plate onto Stasov's Narva Gate, and the wooden arch is gone."}
+  - {year: 1834, peg: hammer, confidence: high, source: "Search: Quay with Sphinxes (1834)",
+     event: "The sphinxes from Thebes are set on Thon's new granite quay before the Academy of Arts",
+     place: "University Embankment",
+     scene: "A mason's HAMMER sets the two sphinxes on Thon's granite quay before the Academy of Arts."}
+  - {year: 1834, peg: hammer, confidence: high, source: "Search: Russian Museum, Last Day of Pompeii",
+     event: "Bryullov's Last Day of Pompeii arrives and is shown in the Hermitage",
+     place: "Hermitage",
+     scene: "Vesuvius strikes like a HAMMER on Bryullov's canvas as the Last Day of Pompeii goes on show in the Hermitage."}
+  - {year: 1837, peg: mug, confidence: high, source: "Search: Taglioni debut (6 Sep)",
+     event: "Marie Taglioni dances La Sylphide in her Petersburg debut at the Bolshoi Stone Theatre",
+     place: "Bolshoi Kamenny Theatre",
+     scene: "Taglioni floats out of a MUG of steam as the Sylphide in her first Petersburg performance."}
+  - {year: 1837, peg: mug, confidence: high, source: "Search: Kutuzov and Barclay monuments (1837)",
+     event: "Orlovsky's statues of Kutuzov and Barclay de Tolly are unveiled before the Kazan Cathedral",
+     place: "Kazan Cathedral",
+     scene: "Kutuzov and Barclay raise a bronze MUG together on their new pedestals before the Kazan Cathedral."}
+  - {year: 1838, peg: movie, confidence: high, source: "en.WP: Moscow Triumphal Gate (16 Oct)",
+     event: "Stasov's cast-iron Moscow Triumphal Gate opens",
+     place: "Moskovsky Prospect",
+     scene: "A MOVIE crew films the troops who march through Stasov's cast-iron Moscow Gate on its opening day."}
+  - {year: 1839, peg: map, confidence: high, source: "Search: Winter Palace restoration (Easter)",
+     event: "The Winter Palace reopens after its rebuilding by Stasov and Bryullov",
+     place: "Winter Palace",
+     scene: "Nicholas I unrolls a MAP of the burnt rooms, and Stasov's rebuilt Winter Palace opens again for Easter."}
+  - {year: 1839, peg: map, confidence: high, source: "en.WP: Saint Petersburg Philharmonia (1839)",
+     event: "The Hall of the Assembly of the Nobility, by Jacquot with Rossi's facade, is completed",
+     place: "Mikhailovskaya Street",
+     scene: "A MAP of the nobles' estates hangs in Jacquot's new white-columned hall on Mikhailovskaya Street."}
+  - {year: 1842, peg: rhino, confidence: high, source: "Search: WPR, Liszt (8 Apr)",
+     event: "Liszt gives his first Petersburg concert on two pianos in the Hall of the Nobility",
+     place: "Hall of the Nobility",
+     scene: "A RHINO pushes the second piano onto the stage, and Liszt plays both in the Hall of the Nobility."}
+  - {year: 1842, peg: rhino, confidence: high, source: "Search: Giselle St Petersburg (18/30 Dec)",
+     event: "Giselle has its Russian premiere with Andreyanova at the Bolshoi Stone Theatre",
+     place: "Bolshoi Kamenny Theatre",
+     scene: "Andreyanova's Giselle dances a heavy RHINO into the grave on the Bolshoi stage at the Russian premiere."}
+  - {year: 1842, peg: rhino, confidence: high, source: "Search: Marriage (play) premiere (9 Dec)",
+     event: "Gogol's comedy Marriage premieres at the Alexandrinsky Theatre",
+     place: "Alexandrinsky Theatre",
+     scene: "Podkolesin escapes his wedding through the window onto a RHINO at the Alexandrinsky premiere of Gogol's Marriage."}
+  - {year: 1843, peg: ram, confidence: high, source: "Search: Viardot (1843)",
+     event: "Pauline Viardot sings Rosina with the Italian opera, and Turgenev falls in love",
+     place: "Bolshoi Kamenny Theatre",
+     scene: "A RAM bleats in time as Viardot sings Rosina, and young Turgenev falls in love in the stalls."}
+  - {year: 1843, peg: ram, confidence: high, source: "ru.WP: Anichkov Bridge (9 Oct)",
+     event: "Bronze Klodt horse groups replace the plaster ones on the east side of the Anichkov Bridge",
+     place: "Anichkov Bridge",
+     scene: "A RAM butts the plaster horses into the Fontanka, and bronze Klodt groups take their place on the east piers."}
+  - {year: 1844, peg: warrior, confidence: high, source: "en.WP: Mariinsky Palace (1839-1844)",
+     event: "Stackenschneider's Mariinsky Palace on St Isaac's Square is completed",
+     place: "St Isaac's Square",
+     scene: "A WARRIOR takes his post at the door of Stackenschneider's new Mariinsky Palace for Grand Duchess Maria."}
+  - {year: 1848, peg: reef, confidence: high, source: "en.WP: Timeline of Saint Petersburg",
+     event: "The Beloselsky-Belozersky Palace on Nevsky is enlarged",
+     place: "Nevsky Prospect at the Fontanka",
+     scene: "A REEF of red stone grows along the Fontanka as the Beloselsky-Belozersky Palace is enlarged."}
+  - {year: 1849, peg: rope, confidence: high, source: "Search: encspb, Cavos circus (Jan 1849)",
+     event: "Cavos's stone theatre-circus opens on Theatre Square",
+     place: "Theatre Square",
+     scene: "A ROPE dancer opens Cavos's stone circus on Theatre Square, the first in the city."}
+  - {year: 1850, peg: lasso, confidence: high, source: "en.WP: Gatchina Palace (1 Aug)",
+     event: "A monument to Paul I is set up on the parade ground at Gatchina",
+     place: "Gatchina",
+     scene: "A LASSO pulls the bronze Paul I onto his pedestal on the Gatchina parade ground."}
+  - {year: 1851, peg: wallet, confidence: high, source: "ru.WP: Anichkov Bridge (1851)",
+     event: "The Anichkov Bridge receives its full set of four Klodt horse groups",
+     place: "Anichkov Bridge",
+     scene: "A bronze WALLET buys the fourth horse, and all four Klodt horse tamers now stand on the Anichkov Bridge."}
+  - {year: 1852, peg: lion, confidence: high, source: "en.WP: Hermitage Museum (5 Feb)",
+     event: "Klenze's New Hermitage opens to the public as the Imperial Hermitage Museum",
+     place: "Millionnaya Street",
+     scene: "A LION opens the door between the granite Atlantes, and the public walks into Klenze's New Hermitage."}
+  - {year: 1855, peg: lily, confidence: high, source: "Search: igardens, Krylov monument (May)",
+     event: "Klodt's monument to the fabulist Krylov is unveiled in the Summer Garden",
+     place: "Summer Garden",
+     scene: "A LILY sprouts among the fable animals on the pedestal as Klodt's Krylov is unveiled in the Summer Garden."}
+  # economy
+  - {year: 1770, peg: goose, confidence: low, source: "Search: petersburg24, Demuth's (1770s)",
+     event: "Philipp Jakob Demuth opens his inn, later the best hotel of the city",
+     place: "Moika, Bolshaya Konyushennaya",
+     scene: "A GOOSE turns on Demuth's spit as he opens his inn by the Moika for rich travellers."}
+  - {year: 1785, peg: waffle, confidence: high, source: "en.WP: Great Gostiny Dvor (1757-1785)",
+     event: "Vallin de la Mothe's Great Gostiny Dvor on Nevsky is completed",
+     place: "Nevsky Prospect",
+     scene: "A WAFFLE grid of arcades closes the last block of the Great Gostiny Dvor, and shopkeepers move in."}
+  - {year: 1785, peg: waffle, confidence: high, source: "ru.WP: Kronstadt Fortress (18/29 Jan)",
+     event: "Catherine II orders the naval Admiralty moved from Saint Petersburg to Kronstadt",
+     place: "Kronstadt",
+     scene: "A WAFFLE iron stamps Catherine's decree: the naval Admiralty must leave the city for Kronstadt."}
+  - {year: 1790, peg: bees, confidence: high, source: "Search: Assignation Bank (1783-1790)",
+     event: "Quarenghi's Assignation Bank building on Sadovaya Street is completed",
+     place: "Sadovaya Street",
+     scene: "BEES fill the honeycomb vaults of Quarenghi's new Assignation Bank on Sadovaya with paper money."}
+  - {year: 1792, peg: piano, confidence: medium, source: "Search: Grace's Guide, Baird Works (1792)",
+     event: "Charles Baird and Francis Morgan form the partnership of the Baird Works",
+     place: "Neva mouth",
+     scene: "Baird and Morgan sign their partnership on a PIANO lid, and the Baird foundry starts at the Neva mouth."}
+  - {year: 1799, peg: pipe, confidence: medium, source: "Search: Assignation Bank (mint 1799-1805)",
+     event: "The city mint moves from the Peter and Paul Fortress into the Assignation Bank",
+     place: "Sadovaya Street",
+     scene: "A PIPE of molten silver runs from the fortress to Sadovaya as the mint moves into the Assignation Bank."}
+  - {year: 1801, peg: soda, confidence: medium, source: "en.WP: Russian-American Company (1801)",
+     event: "The Russian-American Company moves its head office from Irkutsk to Saint Petersburg",
+     place: "Moika",
+     scene: "A SODA crate full of Alaska furs arrives on the Moika: the Russian-American Company now runs from here."}
+  - {year: 1806, peg: sushi, confidence: medium, source: "Search: Okhta shipyard (1806; one says 1807)",
+     event: "The Admiralty takes land at Okhta for a new shipyard",
+     place: "Okhta",
+     scene: "A SUSHI knife carves out the Okhta bank, and the Admiralty starts its new shipyard there."}
+  - {year: 1810, peg: dice, confidence: high, source: "en.WP: Old St Petersburg Stock Exchange",
+     event: "Thomon's Stock Exchange on the Spit of Vasilievsky Island is completed",
+     place: "Spit of Vasilievsky Island",
+     scene: "A DICE throw on the steps of Thomon's new Stock Exchange sets the first grain price on the Spit."}
+  - {year: 1811, peg: tattoo, confidence: medium, source: "Search: Okhta shipyard (first launch 1811)",
+     event: "The Okhta Admiralty yard launches its first ship",
+     place: "Okhta",
+     scene: "A TATTOO of the Admiralty anchor is painted on the bow of the first ship launched from the Okhta yard."}
+  - {year: 1813, peg: tomb, confidence: high, source: "ru.WP: Yeliseyev merchants (shop 1813)",
+     event: "Pyotr Yeliseyev opens his wine and fruit shop, the start of the Yeliseyev firm",
+     place: "Nevsky Prospect",
+     scene: "A TOMB-sized crate of oranges opens on Nevsky as Pyotr Yeliseyev starts the family shop."}
+  - {year: 1832, peg: moon, confidence: high, source: "Search: petersburg24, Customs House (8 Sep)",
+     event: "Lucchini's Customs House with a watch tower is completed on the Spit of Vasilievsky Island",
+     place: "Makarova Embankment",
+     scene: "A MOON rises behind the new Customs House tower, from which officers watch the incoming ships."}
+  - {year: 1832, peg: moon, confidence: high, source: "Search: encspb, Smirdin (Nevsky 22)",
+     event: "Smirdin moves his bookshop and lending library to Nevsky Prospect",
+     place: "Nevsky Prospect",
+     scene: "A MOON lamp lights Smirdin's new bookshop on Nevsky, and Pushkin and Krylov come to the housewarming."}
+  # society
+  - {year: 1764, peg: cherry, confidence: high, source: "ru.WP: Floods in St Petersburg (20 Nov/1 Dec)",
+     event: "A Neva flood raises the water about two and a half metres",
+     place: "Neva",
+     scene: "A giant CHERRY bobs down Nevsky as the November flood lifts the Neva over two metres."}
+  - {year: 1771, peg: cat, confidence: unverified,
+     event: "A great fire burns part of Vasilievsky Island",
+     place: "Vasilievsky Island",
+     scene: "A CAT knocks over a candle on Vasilievsky Island, and fire burns whole Lines of wooden houses."}
+  - {year: 1777, peg: cake, confidence: high, source: "en.WP: Pavlovsk Palace (1777)",
+     event: "Catherine II gives Paul the lands on the Slavyanka, the start of Pavlovsk",
+     place: "Pavlovsk",
+     scene: "A CAKE with the Slavyanka river in icing is handed to Paul: the estate that becomes Pavlovsk."}
+  - {year: 1783, peg: foam, confidence: medium, source: "en.WP: Gatchina Palace (1783)",
+     event: "After Orlov's death Catherine buys Gatchina and gives it to Paul",
+     place: "Gatchina",
+     scene: "Orlov's horse is still covered in FOAM when Catherine hands the Gatchina keys to her son Paul."}
+  - {year: 1788, peg: fife, confidence: high, source: "ru.WP: Floods (29 Sep/10 Oct)",
+     event: "An autumn Neva flood raises the water nearly two and a half metres",
+     place: "Neva",
+     scene: "A FIFE shrills from the Admiralty as the October flood sends the Neva over its banks."}
+  - {year: 1795, peg: bell, confidence: high, source: "en.WP: National Library of Russia (16/27 May)",
+     event: "Catherine II founds the Imperial Public Library",
+     place: "Nevsky Prospect at Sadovaya",
+     scene: "A BELL rings as Catherine signs the plan of the Imperial Public Library at the corner of Nevsky."}
+  - {year: 1796, peg: peach, confidence: high, source: "en.WP: Gatchina Palace (1796)",
+     event: "Paul I makes Gatchina a town",
+     place: "Gatchina",
+     scene: "Paul I tosses a PEACH to the Gatchina villagers and declares their village an imperial town."}
+  - {year: 1796, peg: peach, confidence: high, source: "Search: kupibilet, Pavlovsk (1796)",
+     event: "Paul I makes Pavlovsk a town",
+     place: "Pavlovsk",
+     scene: "A PEACH stone planted at Pavlovsk grows into a town hall: Paul gives the village town rank."}
+  - {year: 1800, peg: sauce, confidence: high, source: "Search: encspb, Commercial School (1800)",
+     event: "The Commercial School moves from Moscow to Saint Petersburg",
+     place: "Chernyshev Lane",
+     scene: "A SAUCE-stained ledger arrives from Moscow as Demidov's Commercial School moves into Chernyshev Lane."}
+  - {year: 1801, peg: soda, confidence: high, source: "en.WP: Timeline of Saint Petersburg",
+     event: "Tsaritsyn Meadow is renamed the Field of Mars",
+     place: "Field of Mars",
+     scene: "Soldiers shake SODA bottles in salute as Tsaritsyn Meadow gets its new name, the Field of Mars."}
+  - {year: 1802, peg: sun, confidence: high, source: "ru.WP: Floods (1802)",
+     event: "An autumn Neva flood raises the water over two metres",
+     place: "Neva",
+     scene: "The SUN hides as a September flood lifts the Neva over two metres into the streets."}
+  - {year: 1803, peg: sumo, confidence: high, source: "Search: pnp, first fire brigade (1803)",
+     event: "The first professional fire brigade in Russia starts work in Saint Petersburg",
+     place: "City police stations",
+     scene: "A SUMO wrestler in a brass helmet drags the hose for the city's first professional fire brigade."}
+  - {year: 1803, peg: sumo, confidence: high, source: "en.WP: Pavlovsk Palace (1803)",
+     event: "A fire from a faulty chimney destroys much of the interior of Pavlovsk Palace",
+     place: "Pavlovsk",
+     scene: "A SUMO wrestler pumps water in vain as fire from a bad chimney guts the rooms of Pavlovsk Palace."}
+  - {year: 1803, peg: sumo, confidence: high, source: "Search: en.WP Forestry University (19 May)",
+     event: "A practical forestry school is set up at Tsarskoye Selo",
+     place: "Tsarskoye Selo",
+     scene: "A SUMO wrestler pulls up a pine tree to teach the first students of the forestry school at Tsarskoye Selo."}
+  - {year: 1804, peg: sewer, confidence: high, source: "en.WP: Timeline of Saint Petersburg",
+     event: "The Pedagogical Institute is set up to train teachers",
+     place: "Saint Petersburg",
+     scene: "A SEWER rat learns its letters at the new Pedagogical Institute that trains the city's teachers."}
+  - {year: 1806, peg: sushi, confidence: high, source: "ru.WP: St Petersburg deaf school (Pavlovsk)",
+     event: "The first school for deaf children in Russia opens at Pavlovsk",
+     place: "Pavlovsk",
+     scene: "A SUSHI chef signs 'fish' with his hands to the deaf pupils of the new Pavlovsk school."}
+  - {year: 1807, peg: ski, confidence: high, source: "Search: calend, Catherine Institute (1804-1807)",
+     event: "The Catherine Institute for noble girls moves into Quarenghi's building on the Fontanka",
+     place: "Fontanka",
+     scene: "Noble girls SKI along the polished floor of Quarenghi's new Catherine Institute on the Fontanka."}
+  - {year: 1808, peg: sofa, confidence: high, source: "en.WP: Timeline of Saint Petersburg",
+     event: "Quarenghi's Smolny Institute building is completed",
+     place: "Smolny",
+     scene: "The noble girls carry their SOFA into Quarenghi's new Smolny Institute beside the convent."}
+  - {year: 1809, peg: soap, confidence: high, source: "en.WP: Petersburg Transport Univ. (2 Dec)",
+     event: "Alexander I founds the Institute of the Corps of Railway Engineers",
+     place: "Yusupov Palace, Fontanka",
+     scene: "A SOAP bubble floats a bridge plan to the tsar, and Alexander I founds the Institute of Railway Engineers."}
+  - {year: 1810, peg: dice, confidence: high, source: "Search: encspb, Page Corps (1810)",
+     event: "The Page Corps moves into the Vorontsov Palace on Sadovaya Street",
+     place: "Vorontsov Palace",
+     scene: "Pages throw DICE for their beds as the Page Corps moves into the Vorontsov Palace."}
+  - {year: 1810, peg: dice, confidence: high, source: "Search: encspb, engineering school (1810)",
+     event: "The military engineering school that becomes the Main Engineering School is founded",
+     place: "Saint Petersburg",
+     scene: "A DICE carved with bastions picks the first class of the new military engineering school."}
+  - {year: 1811, peg: tattoo, confidence: high, source: "en.WP: Bolshoi Kamenny Theatre (1811)",
+     event: "The Bolshoi Stone Theatre burns down",
+     place: "Theatre Square",
+     scene: "A TATTOO of flames spreads across the Bolshoi Stone Theatre until it burns down to its walls."}
+  - {year: 1811, peg: tattoo, confidence: high, source: "Search: en.WP Forestry University (Jan 1811)",
+     event: "The Forestry Institute moves from Tsarskoye Selo to Lesnoy on the Vyborg Side",
+     place: "Lesnoy",
+     scene: "Each student gets a pine-tree TATTOO as the Forestry Institute moves to Lesnoy on the Vyborg Side."}
+  - {year: 1813, peg: tomb, confidence: high, source: "en.WP: Kazan Cathedral (1813)",
+     event: "Field Marshal Kutuzov is buried in the Kazan Cathedral",
+     place: "Kazan Cathedral",
+     scene: "Kutuzov's TOMB is set in the floor of the Kazan Cathedral among the captured French standards."}
+  - {year: 1814, peg: tower, confidence: high, source: "en.WP: National Library of Russia (2/14 Jan)",
+     event: "The Imperial Public Library opens to readers",
+     place: "Nevsky Prospect",
+     scene: "A TOWER of books opens its doors on Nevsky, and the first readers walk into the Imperial Public Library."}
+  - {year: 1822, peg: nun, confidence: high, source: "ru.WP: Floods (24 Jan/4 Feb)",
+     event: "A winter flood raises the Neva over two and a half metres",
+     place: "Neva",
+     scene: "A NUN skates on the February flood water as the Neva rises over its icy banks."}
+  - {year: 1823, peg: gnome, confidence: high, source: "Search: School of Guards Sub-Ensigns (1823)",
+     event: "The School of Guards Sub-Ensigns opens",
+     place: "Saint Petersburg",
+     scene: "A GNOME in a cadet's cap salutes at the opening of the School of Guards Sub-Ensigns."}
+  - {year: 1825, peg: nail, confidence: high, source: "ru.WP: Transfiguration Cathedral (8/20 Aug)",
+     event: "Fire destroys the Transfiguration Cathedral of the Preobrazhensky Guards",
+     place: "Preobrazhenskaya Square",
+     scene: "A NAIL glows red as fire eats the Transfiguration Cathedral down to its walls."}
+  - {year: 1828, peg: knife, confidence: high, source: "en.WP: St Petersburg Institute of Technology",
+     event: "The Technological Institute is founded",
+     place: "Zagorodny Prospect",
+     scene: "A KNIFE grinder becomes the first teacher of the new Technological Institute."}
+  - {year: 1831, peg: moth, confidence: high, source: "Search: Quaestio Rossica, cholera (13 Jun)",
+     event: "Cholera reaches Saint Petersburg for the first time",
+     place: "Saint Petersburg",
+     scene: "A grey MOTH of sickness flies in on the barges, and cholera strikes Petersburg for the first time."}
+  - {year: 1831, peg: moth, confidence: high, source: "ru.WP: Floods (20 Aug/1 Sep)",
+     event: "A late summer flood raises the Neva over two and a half metres",
+     place: "Neva",
+     scene: "A MOTH drowns at night as the late summer flood covers the low streets by the Neva."}
+  - {year: 1831, peg: moth, confidence: high, source: "ru.WP: Mitrofanievskoe cemetery (1831)",
+     event: "The Mitrofanievskoe cemetery opens",
+     place: "Mitrofanievskoe cemetery",
+     scene: "A MOTH settles on the first cross of the new Mitrofanievskoe cemetery beyond the Obvodny Canal."}
+  - {year: 1832, peg: moon, confidence: high, source: "Search: prlib, General Staff Academy (26 Nov)",
+     event: "The Imperial Military Academy of the General Staff opens",
+     place: "Saint Petersburg",
+     scene: "A MOON lights the officers' maps on the first night of the new General Staff Academy."}
+  - {year: 1835, peg: mill, confidence: high, source: "en.WP: Imperial School of Jurisprudence",
+     event: "Duke Peter of Oldenburg founds the Imperial School of Jurisprudence",
+     place: "Fontanka",
+     scene: "A MILL grinds law books into lessons at Duke Oldenburg's new School of Jurisprudence on the Fontanka."}
+  - {year: 1837, peg: mug, confidence: high, source: "Search: Winter Palace fire (17/29 Dec)",
+     event: "Fire guts the Winter Palace for three days",
+     place: "Winter Palace",
+     scene: "A MUG of hot coals tips over in a chimney, and fire guts the Winter Palace for three days."}
+  - {year: 1840, peg: horse, confidence: high, source: "en.WP: Tsarskoye Selo Railway (11 Aug)",
+     event: "Two trains collide head-on on the Tsarskoye Selo Railway",
+     place: "Tsarskoye Selo Railway",
+     scene: "A HORSE screams as two trains meet head-on on the single track to Tsarskoye Selo."}
+  - {year: 1842, peg: rhino, confidence: high, source: "en.WP: Timeline of Saint Petersburg",
+     event: "Alexander Park is laid out on the Petersburg Side",
+     place: "Kronverk, Petrogradskaya Side",
+     scene: "A RHINO grazes in the newly laid-out Alexander Park beside the Kronverk."}
+  - {year: 1844, peg: warrior, confidence: high, source: "sobory.ru: community founded 9 March 1844",
+     event: "The Holy Trinity Community of Sisters of Mercy, the first in Russia, is founded",
+     place: "Saint Petersburg",
+     scene: "A wounded WARRIOR is nursed by the first Russian sisters of mercy of the Holy Trinity Community."}
+  - {year: 1845, peg: railway, confidence: high, source: "ru.WP: Novodevichy Convent SPb (1845)",
+     event: "The Novodevichy cemetery is founded beside the convent",
+     place: "Moskovsky Prospect",
+     scene: "A RAILWAY hearse brings the first coffin to the new Novodevichy cemetery on the Moscow road."}
+  - {year: 1846, peg: roach, confidence: high, source: "ru.WP: Imperial Yacht Club (opened 1 May)",
+     event: "The Imperial Saint Petersburg Yacht Club is founded",
+     place: "Neva",
+     scene: "A ROACH in a commodore's cap raises the first flag of the new Imperial Yacht Club over the Neva."}
+  - {year: 1848, peg: reef, confidence: medium, source: "Search: Crawford, cholera in St Petersburg 1848",
+     event: "A second great cholera epidemic strikes Saint Petersburg",
+     place: "Saint Petersburg",
+     scene: "The city's health runs onto a REEF a second time as cholera sweeps Petersburg in summer."}
+world_refs:
+  - {year: 1762, event: "Rastrelli's Winter Palace is completed", cell: eastern_europe_arts_1500_1800}
+  - {year: 1762, event: "Elizabeth dies; Peter III becomes emperor", cell: eastern_europe_politics_1500_1800}
+  - {year: 1762, event: "Catherine II's guards coup against Peter III", cell: eastern_europe_politics_1500_1800}
+  - {year: 1764, event: "Catherine II buys the Gotzkowsky paintings: start of the Hermitage", cell: eastern_europe_arts_1500_1800}
+  - {year: 1764, event: "Ivan VI killed in Shlisselburg fortress", cell: eastern_europe_politics_1500_1800}
+  - {year: 1764, event: "Smolny Institute for noble girls", cell: eastern_europe_society_1500_1800}
+  - {year: 1765, event: "Free Economic Society founded", cell: eastern_europe_economy_1500_1800}
+  - {year: 1769, event: "Kulibin takes over the Academy workshop", cell: eastern_europe_science_1500_1800}
+  - {year: 1770, event: "Saint Petersburg Foundling Home opens", cell: eastern_europe_society_1500_1800}
+  - {year: 1773, event: "Mining School founded", cell: eastern_europe_science_1500_1800}
+  - {year: 1776, event: "Kulibin's Neva bridge model passes its test", cell: eastern_europe_science_1500_1800}
+  - {year: 1777, event: "Neva flood covers Saint Petersburg", cell: eastern_europe_society_1500_1800}
+  - {year: 1779, event: "Pashkevich's Misfortune from a Coach first performed", cell: eastern_europe_arts_1500_1800}
+  - {year: 1782, event: "Paisiello's Barber of Seville first performed", cell: western_europe_arts_1500_1800}
+  - {year: 1782, event: "Falconet's Bronze Horseman unveiled", cell: eastern_europe_arts_1500_1800}
+  - {year: 1782, event: "Fonvizin's The Minor first performed", cell: eastern_europe_arts_1500_1800}
+  - {year: 1783, event: "Dashkova founds the Russian Academy", cell: eastern_europe_arts_1500_1800}
+  - {year: 1783, event: "Dashkova becomes director of the Academy of Sciences", cell: eastern_europe_science_1500_1800}
+  - {year: 1786, event: "Bortniansky's Le Faucon premieres at Gatchina", cell: eastern_europe_arts_1500_1800}
+  - {year: 1787, event: "Felten completes the Old Hermitage", cell: eastern_europe_arts_1500_1800}
+  - {year: 1789, event: "Starov completes the Tauride Palace", cell: eastern_europe_arts_1500_1800}
+  - {year: 1789, event: "Academy of Arts building opens", cell: eastern_europe_arts_1500_1800}
+  - {year: 1791, event: "Kozlovsky's polonaise at Potemkin's ball", cell: eastern_europe_arts_1500_1800}
+  - {year: 1793, event: "Kulibin's elevator in the Winter Palace", cell: eastern_europe_science_1500_1800}
+  - {year: 1798, event: "Medical-Surgical Academy founded", cell: eastern_europe_science_1500_1800}
+  - {year: 1801, event: "Putilov ironworks founded as a state foundry", cell: eastern_europe_economy_1800_1945}
+  - {year: 1801, event: "Paul I murdered in the Mikhailovsky Castle", cell: eastern_europe_politics_1800_1945}
+  - {year: 1802, event: "Petrov's continuous electric arc", cell: eastern_europe_science_1800_1945}
+  - {year: 1811, event: "Kazan Cathedral consecrated", cell: eastern_europe_arts_1800_1945}
+  - {year: 1811, event: "Tsarskoye Selo Lyceum opens", cell: eastern_europe_society_1800_1945}
+  - {year: 1812, event: "Schilling fires an underwater mine by wire", cell: eastern_europe_science_1800_1945}
+  - {year: 1812, event: "Russian Bible Society chartered", cell: eastern_europe_religion_1800_1945}
+  - {year: 1815, event: "Baird launches the steamship Elizaveta", cell: eastern_europe_economy_1800_1945}
+  - {year: 1815, event: "Jesuits expelled from Saint Petersburg and Moscow", cell: eastern_europe_religion_1800_1945}
+  - {year: 1816, event: "Union of Salvation founded", cell: eastern_europe_politics_1800_1945}
+  - {year: 1818, event: "Montferrand starts St Isaac's Cathedral", cell: eastern_europe_arts_1800_1945}
+  - {year: 1819, event: "Saint Petersburg University formed", cell: eastern_europe_society_1800_1945}
+  - {year: 1820, event: "Semyonovsky Guards mutiny", cell: eastern_europe_politics_1800_1945}
+  - {year: 1824, event: "Greatest flood of Saint Petersburg", cell: eastern_europe_society_1800_1945}
+  - {year: 1825, event: "Decembrist revolt on Senate Square", cell: eastern_europe_politics_1800_1945}
+  - {year: 1826, event: "Decembrist leaders hanged", cell: eastern_europe_politics_1800_1945}
+  - {year: 1829, event: "Rossi's General Staff Building and arch complete", cell: eastern_europe_arts_1800_1945}
+  - {year: 1831, event: "Cholera riot on Sennaya Square", cell: eastern_europe_society_1800_1945}
+  - {year: 1831, event: "Woe from Wit: first full stage performance", cell: eastern_europe_arts_1800_1945}
+  - {year: 1832, event: "Rossi's Alexandrinsky Theatre opens", cell: eastern_europe_arts_1800_1945}
+  - {year: 1832, event: "Schilling demonstrates his needle telegraph", cell: eastern_europe_science_1800_1945}
+  - {year: 1834, event: "Alexander Column unveiled on Palace Square", cell: eastern_europe_arts_1800_1945}
+  - {year: 1836, event: "Glinka's A Life for the Tsar premieres", cell: eastern_europe_arts_1800_1945}
+  - {year: 1836, event: "Gogol's The Government Inspector premieres", cell: eastern_europe_arts_1800_1945}
+  - {year: 1837, event: "Pushkin dies after his duel with d'Anthes", cell: eastern_europe_arts_1800_1945}
+  - {year: 1837, event: "Tsarskoye Selo Railway opens", cell: eastern_europe_economy_1800_1945}
+  - {year: 1838, event: "Jacobi: electrotyping", cell: eastern_europe_science_1800_1945}
+  - {year: 1839, event: "Jacobi's electric boat on the Neva", cell: eastern_europe_science_1800_1945}
+  - {year: 1839, event: "Pulkovo Observatory opens", cell: eastern_europe_science_1800_1945}
+  - {year: 1842, event: "Glinka's Ruslan and Lyudmila premieres", cell: eastern_europe_arts_1800_1945}
+  - {year: 1847, event: "Petipa arrives for the Imperial Theatres", cell: eastern_europe_arts_1800_1945}
+  - {year: 1847, event: "Pirogov: first operations under ether", cell: eastern_europe_science_1800_1945}
+  - {year: 1848, event: "Fedotov shows The Major's Marriage Proposal", cell: eastern_europe_arts_1800_1945}
+  - {year: 1851, event: "Moscow to Saint Petersburg railway opens", cell: eastern_europe_economy_1800_1945}
+out_refs:
+  - {year: 1768, event: "Legislative Commission moves from Moscow to the city", reason: "national assembly"}
+  - {year: 1773, event: "Diderot visits Catherine II", reason: "court visit"}
+  - {year: 1777, event: "Gustav III of Sweden visits and lays the Chesme Church stone", reason: "royal visit"}
+  - {year: 1790, event: "Radishchev arrested for his Journey", reason: "national court case"}
+  - {year: 1790, event: "Battle of Krasnaya Gorka off Kronstadt", reason: "naval battle outside the area"}
+  - {year: 1796, event: "Catherine II dies in the Winter Palace", reason: "imperial death"}
+  - {year: 1798, event: "Stanislaw August buried in St Catherine's Church", reason: "foreign royal funeral"}
+  - {year: 1802, event: "Ministries replace the colleges", reason: "national government"}
+  - {year: 1810, event: "State Council created", reason: "national government"}
+  - {year: 1826, event: "Third Section secret police created", reason: "national government"}
+  - {year: 1833, event: "God Save the Tsar adopted as anthem", reason: "national anthem"}
+  - {year: 1855, event: "Nicholas I dies in the Winter Palace", reason: "imperial death"}

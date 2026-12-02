@@ -1,0 +1,818 @@
+# City: St Petersburg x 1941 to 1991 (the siege to the end of the Soviet Union; the city is Leningrad). DRAFT 2026-12-02.
+# Area: the federal city of St Petersburg with Peterhof, Kronstadt, Pushkin, Pavlovsk, Lomonosov (Oranienbaum),
+# Sestroretsk, Zelenogorsk, Kolpino, plus Gatchina and Shlisselburg (Oreshek). Rest of Leningrad Oblast is OUT
+# (the Road of Life across Lake Ladoga, Nevsky Pyatachok, Sosnovy Bor).
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"). Moscow is the capital: Soviet
+# decrees made in Moscow -> out_refs, unless the city is the subject (Hero City, renaming) or the main stage
+# (the siege, the coup rally). Leningrad Soviet and Party acts are city government -> IN.
+# World-grid events -> world_refs. Dates: memory pass + web check (45 searches; no unauthorised book copies).
+# Main sources: wikipedia.org (Siege of Leningrad, metro station list, palaces, ru: Leningrad, History of
+# Saint Petersburg), prlib.ru, encspb.ru, Mariinsky, Kommersant, Papers Past, Nuremberg media.
+# A work -> first public appearance (premiere, opening); a building -> its opening or completion.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1941, peg: radio, confidence: high, source: "WP: Siege of Leningrad",
+     event: "Leningrad Soviet sets up first response groups of civilians for air defence",
+     place: "Smolny",
+     scene: "A Smolny RADIO barks the order, and housewives in first response groups climb to the roofs with sand buckets."}
+  - {year: 1941, peg: radio, confidence: high, source: "ru.WP: Leningrad People's Militia Army",
+     event: "Leningrad's people's militia forms volunteer divisions from the city's factories and institutes",
+     place: "Kirov works gate",
+     scene: "A RADIO at the Kirov works gate drafts lathe workers into the people's militia, and they march off with old rifles."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP: Siege of Leningrad",
+     event: "First mass German air raid on Leningrad starts many fires across the city",
+     scene: "A burning RADIO tower lights the first mass raid on Leningrad, and fires spread over the rooftops."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP: Siege of Leningrad",
+     event: "German air attack with hundreds of bombers kills about a thousand civilians in one day",
+     place: "Gostiny Dvor",
+     scene: "Hundreds of bombers drop a giant RADIO on Gostiny Dvor, and a thousand Leningraders die in one day."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP: Shlisselburg",
+     event: "Small Soviet garrison holds the Oreshek fortress opposite German-held Shlisselburg for five hundred days",
+     place: "Oreshek fortress",
+     scene: "Soviet soldiers in the Oreshek fortress shoot a German RADIO set off the Shlisselburg bank and hold the island for five hundred days."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP: Pavlovsk Palace",
+     event: "Last Soviet soldiers leave Pavlovsk and German troops occupy the palace",
+     place: "Pavlovsk Palace",
+     scene: "A German RADIO operator sets up in the empty throne room of Pavlovsk Palace as the last Soviet soldiers leave."}
+  - {year: 1941, peg: radio, confidence: high, source: "ru.WP: Pushkin (occupied 18 Sep 1941)",
+     event: "German troops take Pushkin, the former Tsarskoye Selo",
+     place: "Catherine Park, Pushkin",
+     scene: "German tanks crush a park RADIO in Catherine Park and roll into Pushkin, the old Tsarskoye Selo."}
+  - {year: 1941, peg: radio, confidence: medium, source: "WP: Gatchina Palace",
+     event: "German troops occupy Gatchina and its palace",
+     place: "Gatchina Palace",
+     scene: "A German RADIO mast rises over the Gatchina Palace tower when the Wehrmacht occupies the town."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP: Peterhof Palace",
+     event: "German troops capture Peterhof",
+     place: "Peterhof, Grand Cascade",
+     scene: "A German soldier smashes the Peterhof museum RADIO on the dry Grand Cascade, and Peterhof falls."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP: Peterhof Palace",
+     event: "Soviet marines land at Peterhof to retake the town, and the Germans destroy the landing force",
+     place: "Peterhof shore",
+     scene: "A marine's RADIO sinks in the surf at Peterhof as German guns wipe out the landing party on the beach."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP: Soviet battleship Marat",
+     event: "German dive bombers sink the battleship Marat at her moorings in Kronstadt",
+     place: "Kronstadt harbour",
+     scene: "A Stuka bomb drops down the funnel of Marat in Kronstadt, and her RADIO room goes under with the bow."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP: Russian cruiser Aurora",
+     event: "German guns damage the cruiser Aurora and she sinks in the harbour of Oranienbaum",
+     place: "Oranienbaum harbour",
+     scene: "The cruiser Aurora's RADIO aerial sinks below the water of Oranienbaum harbour after German shells hit her."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP: Oranienbaum Bridgehead",
+     event: "Soviet forces hold the Oranienbaum bridgehead on the coast west of Leningrad",
+     place: "Oranienbaum",
+     scene: "A field RADIO in Oranienbaum keeps the coastal pocket alive, calling Kronstadt's guns onto the German lines."}
+  - {year: 1941, peg: radio, confidence: medium, source: "WP: Siege of Leningrad",
+     event: "German advance stops about ten kilometres from the city centre, on the Pulkovo Heights",
+     place: "Pulkovo Heights",
+     scene: "A shattered Pulkovo Observatory RADIO dish marks where the German advance stops, ten kilometres from the city."}
+  - {year: 1941, peg: radio, confidence: high, source: "ru.WP: Izhora battalion (first fight 4 Sep)",
+     event: "Izhora works battalion of factory workers holds the front line at Kolpino",
+     place: "Izhora works, Kolpino",
+     scene: "Izhora steelworkers weld a RADIO onto armour plate and hold the Kolpino front at their own factory gate."}
+  - {year: 1942, peg: rhino, confidence: high, source: "WP: Siege of Leningrad",
+     event: "Operation Eisstoss: German bombers fail to sink the Baltic Fleet's ships frozen in the Neva",
+     place: "Neva near the Lieutenant Schmidt Bridge",
+     scene: "A RHINO standing on the Neva ice shrugs off German bombs and keeps the frozen Baltic Fleet afloat."}
+  - {year: 1942, peg: rhino, confidence: medium, source: "WP: Siege of Leningrad",
+     event: "German railway guns bombard Leningrad through the summer and autumn",
+     place: "Kirov works",
+     scene: "A German railway gun shaped like a RHINO fires shell after shell into the Kirov works all summer."}
+  - {year: 1942, peg: rhino, confidence: high, source: "WP: Siege of Leningrad",
+     event: "Medal For the Defence of Leningrad is set up for the city's defenders",
+     place: "Smolny",
+     scene: "A RHINO in a general's coat pins the new Medal for the Defence of Leningrad on a starving fireman at the Smolny."}
+  - {year: 1943, peg: ram, confidence: high, source: "WP: Shlisselburg",
+     event: "Operation Iskra: the Red Army retakes Shlisselburg and opens a land corridor to Leningrad",
+     place: "Shlisselburg",
+     scene: "A RAM batters through the German line at Shlisselburg and opens a corridor of snow to Leningrad."}
+  - {year: 1943, peg: ram, confidence: medium, source: "WP: Siege of Leningrad",
+     event: "German artillery shelling of Leningrad reaches its heaviest level of the siege",
+     place: "Nevsky Prospekt",
+     scene: "A RAM butts shells like a catapult onto Nevsky Prospekt in the year of the heaviest German shelling."}
+  - {year: 1943, peg: ram, confidence: high, source: "ru.WP: shelling warning sign (summer 1943)",
+     event: "Signs on Nevsky Prospekt warn that one side of the street is the most dangerous during shelling",
+     place: "Nevsky Prospekt",
+     scene: "A RAM with a paint brush writes the shelling warning on a Nevsky Prospekt wall, and people cross to the safe side."}
+  - {year: 1944, peg: warrior, confidence: high, source: "Rambler; WP: Nevsky Prospect",
+     event: "Leningrad city executive committee gives back historic names such as Nevsky Prospekt",
+     place: "Nevsky Prospekt",
+     scene: "A WARRIOR from the Leningrad committee tears down the old Soviet street sign and nails up Nevsky Prospekt again."}
+  - {year: 1944, peg: warrior, confidence: high, source: "WP: Krasnoye Selo-Ropsha offensive (19 Jan)",
+     event: "Red Army retakes Peterhof and Krasnoye Selo",
+     place: "Peterhof",
+     scene: "A Soviet WARRIOR runs up the burnt Peterhof steps and finds the Grand Palace a shell."}
+  - {year: 1944, peg: warrior, confidence: high, source: "WP: Pavlovsk Palace",
+     event: "Red Army retakes Pavlovsk and finds the palace burning",
+     place: "Pavlovsk Palace",
+     scene: "A WARRIOR runs into burning Pavlovsk Palace and beats out the flames that the Germans set three days before."}
+  - {year: 1944, peg: warrior, confidence: high, source: "ru.WP: Pushkin (freed 24 Jan 1944)",
+     event: "Red Army retakes Pushkin",
+     place: "Catherine Palace, Pushkin",
+     scene: "A WARRIOR raises the red flag over the gutted Catherine Palace when Pushkin is free again."}
+  - {year: 1944, peg: warrior, confidence: high, source: "ru.WP: Leningrad-Novgorod offensive (26 Jan)",
+     event: "Red Army retakes Gatchina",
+     place: "Gatchina",
+     scene: "A WARRIOR kicks open the burnt doors of Gatchina Palace as the last Germans leave the town."}
+  - {year: 1944, peg: warrior, confidence: medium, source: "WP: Shlisselburg",
+     event: "Shlisselburg is renamed Petrokrepost",
+     place: "Shlisselburg",
+     scene: "A WARRIOR chisels the new name Petrokrepost over the old Shlisselburg name on the town gate."}
+  - {year: 1945, peg: railway, confidence: high, source: "ru WP: Leningrad",
+     event: "Stalin's order first names Leningrad a Hero City",
+     place: "Palace Square",
+     scene: "A RAILWAY of guns on Palace Square salutes as Stalin's order names Leningrad a Hero City."}
+  - {year: 1945, peg: railway, confidence: low, source: "Wikipedia search summary: Order of Lenin to city",
+     event: "Leningrad receives the Order of Lenin for its defence",
+     place: "Smolny",
+     scene: "A RAILWAY carriage brings the Order of Lenin to the Smolny, and the city leaders pin it on the city banner."}
+  - {year: 1945, peg: railway, confidence: high, source: "encspb: guards corps enters city 8 July",
+     event: "Guards troops come home from the war and march into Leningrad through the Narva Gate",
+     place: "Narva Gate",
+     scene: "A RAILWAY signal at the Narva Gate turns green, and the guards corps marches home under the arch through cheering crowds."}
+  - {year: 1946, peg: roach, confidence: high, source: "Nuremberg media; Fontanka: Leningrad trial",
+     event: "Leningrad trial: German soldiers are hanged in public on Kalinin Square, the only public execution in the city's history",
+     place: "Kalinin Square",
+     scene: "A ROACH crawls up the gallows rope on Kalinin Square as crowds watch the German war criminals hang."}
+  - {year: 1950, peg: lasso, confidence: high, source: "WP: Leningrad affair",
+     event: "Leningrad Affair: former city leaders Kuznetsov and Popkov are sentenced and shot",
+     place: "Officers' House, Liteyny Prospekt",
+     scene: "A LASSO drags Kuznetsov and Popkov from the dock to the firing squad after the Leningrad Affair trial."}
+  - {year: 1951, peg: wallet, confidence: medium, source: "ru WP: Leningrad",
+     event: "City adopts a new general plan for the development of Leningrad",
+     place: "Leningrad executive committee",
+     scene: "A WALLET bulging with blueprints opens on the city planners' desk, and the new general plan spreads over Leningrad."}
+  - {year: 1957, peg: log, confidence: high, source: "Net-film newsreel; WP: 250th anniversary medal",
+     event: "Leningrad receives a second Order of Lenin for its two hundred and fiftieth anniversary",
+     place: "Moscow Station square",
+     scene: "A LOG carved with the city's birthday carries the Order of Lenin into Moscow Station for the anniversary."}
+  - {year: 1965, peg: jelly, confidence: high, source: "ru WP: Leningrad",
+     event: "Leningrad receives the Gold Star medal of a Hero City",
+     place: "Smolny",
+     scene: "A gold JELLY star wobbles onto the city banner at the Smolny as Leningrad becomes a Hero City by decree."}
+  - {year: 1966, peg: judge, confidence: medium, source: "ru WP: Leningrad",
+     event: "Last Soviet general plan for Leningrad is approved",
+     place: "Leningrad executive committee",
+     scene: "A JUDGE stamps the last Soviet general plan for Leningrad, and new districts spread across the map."}
+  - {year: 1984, peg: fairy, confidence: medium, source: "WP: Timeline of Saint Petersburg",
+     event: "Leningrad and Los Angeles become sister cities",
+     place: "Mariinsky Palace",
+     scene: "A FAIRY ties a ribbon between Leningrad and Los Angeles in the Mariinsky Palace and makes them sister cities."}
+  - {year: 1986, peg: fish, confidence: high, source: "ru WP: History of Saint Petersburg",
+     event: "Rally on Vladimir Square protests the demolition of the Delvig House",
+     place: "Vladimir Square",
+     scene: "Protesters wave a dead FISH at the bulldozer outside the Delvig House on Vladimir Square."}
+  - {year: 1987, peg: fox, confidence: high, source: "WP: Hotel Angleterre",
+     event: "Protesters on St Isaac's Square fail to stop the demolition of the Angleterre hotel, an early unpunished Soviet protest",
+     place: "St Isaac's Square",
+     scene: "A FOX leads the crowd on St Isaac's Square against the wreckers, but the Angleterre falls anyway."}
+  - {year: 1990, peg: bees, confidence: high, source: "ru.WP: Lensovet (4 and 18 March 1990)",
+     event: "Democratic candidates win most seats in the election to the Leningrad city soviet",
+     place: "Mariinsky Palace",
+     scene: "BEES swarm into the Mariinsky Palace and take most of the city soviet's seats from the Communist Party."}
+  - {year: 1990, peg: bees, confidence: high, source: "encspb; WP: Anatoly Sobchak",
+     event: "Anatoly Sobchak becomes chairman of the Leningrad city soviet",
+     place: "Mariinsky Palace",
+     scene: "A queen of the BEES lands on Sobchak at the Mariinsky Palace, and the deputies make him chairman."}
+  - {year: 1991, peg: boot, confidence: high, source: "ru WP: Leningrad",
+     event: "Referendum: most Leningrad voters choose to bring back the name Saint Petersburg",
+     place: "Polling stations",
+     scene: "Voters drop a BOOT marked Saint Petersburg into the ballot box, and the old name wins the referendum."}
+  - {year: 1991, peg: boot, confidence: high, source: "WP: 1991 Leningrad municipal election",
+     event: "Anatoly Sobchak wins the first election for mayor of Leningrad",
+     place: "Smolny",
+     scene: "Sobchak kicks a giant BOOT through the Smolny doors and becomes the city's first elected mayor."}
+  - {year: 1991, peg: boot, confidence: high, source: "Britannica: Soviet coup of 1991",
+     event: "General Samsonov heads a Leningrad emergency committee for the coup leaders but keeps troops out of the city",
+     place: "Leningrad Military District HQ",
+     scene: "General Samsonov pulls his army BOOT back from the city line, and no coup tanks enter Leningrad."}
+  - {year: 1991, peg: boot, confidence: high, source: "Kommersant: Sobchak and the August coup",
+     event: "Sobchak leads Kirov works staff to a mass rally on Palace Square against the August coup",
+     place: "Palace Square",
+     scene: "A giant workman's BOOT marches at the head of the Kirov works column to Palace Square to defy the coup."}
+  - {year: 1991, peg: boot, confidence: high, source: "ru WP: Leningrad",
+     event: "Decree of the Russian Supreme Soviet gives the city back the name Saint Petersburg",
+     place: "Mariinsky Palace",
+     scene: "A BOOT kicks the Leningrad letters off the city gate, and the decree sets Saint Petersburg in their place."}
+  # science
+  - {year: 1941, peg: radio, confidence: high, source: "encspb: Metro (works stop after war began)",
+     event: "Work on the first Leningrad Metro line stops because of the war",
+     place: "Ploshchad Vosstaniya shaft",
+     scene: "A metro builder switches off his RADIO in the Ploshchad Vosstaniya shaft, and the tunnel works stop for the war."}
+  - {year: 1942, peg: rhino, confidence: high, source: "Presidential Library (prlib.ru): siege tram",
+     event: "Passenger trams run again in besieged Leningrad after the winter stop",
+     place: "Nevsky Prospekt",
+     scene: "A RHINO pushes the frozen tram car along Nevsky Prospekt, and passenger trams ring their bells again."}
+  - {year: 1943, peg: ram, confidence: high, source: "ru WP: History of Saint Petersburg",
+     event: "Low-water railway bridge across the Neva is built at Shlisselburg",
+     place: "Neva at Shlisselburg",
+     scene: "A RAM drives the last pile into the Neva at Shlisselburg, and a low railway bridge crosses the ice."}
+  - {year: 1943, peg: ram, confidence: high, source: "WP: Shlisselburg",
+     event: "First supply train through the new Shlisselburg corridor reaches Leningrad",
+     place: "Finland Station",
+     scene: "A steam engine with a RAM's horns on its front pulls the first supply train through Shlisselburg into Leningrad."}
+  - {year: 1943, peg: ram, confidence: high, source: "ru WP: History of Saint Petersburg",
+     event: "High-water railway bridge is built on the Neva at Shlisselburg, near the low bridge",
+     place: "Neva at Shlisselburg",
+     scene: "A RAM climbs onto tall wooden trestles and opens a high railway bridge beside the low one at Shlisselburg."}
+  - {year: 1944, peg: warrior, confidence: high, source: "ru WP: History of Saint Petersburg",
+     event: "Direct rail traffic between Leningrad and Moscow starts again",
+     place: "Moskovsky station",
+     scene: "A WARRIOR waves the first through train out of Moskovsky station toward Moscow after the siege."}
+  - {year: 1948, peg: reef, confidence: high, source: "WP: Pulkovo Airport",
+     event: "Scheduled passenger flights start again from Leningrad airport",
+     place: "Shosseynaya airport, Pulkovo",
+     scene: "A coral REEF grows on the bombed runway at Shosseynaya until the first scheduled airliner lands again."}
+  - {year: 1951, peg: wallet, confidence: high, source: "WP: Pulkovo Airport",
+     event: "Building of the new terminal of Leningrad airport at Pulkovo is complete",
+     place: "Pulkovo",
+     scene: "A giant WALLET opens like doors to form the new Pulkovo terminal, and passengers walk inside."}
+  - {year: 1954, peg: lawyer, confidence: high, source: "prlib.ru; Britannica: Pulkovo Observatory",
+     event: "Pulkovo Observatory opens again after its rebuilding",
+     place: "Pulkovo Heights",
+     scene: "A LAWYER signs the deed, and the rebuilt Pulkovo Observatory opens its domes to the stars again."}
+  - {year: 1955, peg: lily, confidence: high, source: "WP: List of Saint Petersburg Metro stations",
+     event: "First Leningrad Metro line opens, from Ploshchad Vosstaniya to Avtovo",
+     place: "Avtovo station",
+     scene: "A LILY of glass grows on each column of Avtovo station on the day the first metro line opens."}
+  - {year: 1956, peg: leech, confidence: high, source: "WP: List of Saint Petersburg Metro stations",
+     event: "Pushkinskaya metro station opens",
+     place: "Pushkinskaya station",
+     scene: "A LEECH clings to Pushkin's statue in the new Pushkinskaya metro station on its opening day."}
+  - {year: 1958, peg: wolf, confidence: high, source: "WP: List of Saint Petersburg Metro stations",
+     event: "Metro line one reaches Ploshchad Lenina at the Finland Station",
+     place: "Ploshchad Lenina station",
+     scene: "A WOLF runs out of the metro tunnel into Ploshchad Lenina, the new station under the Finland Station."}
+  - {year: 1958, peg: wolf, confidence: high, source: "WP: List of Saint Petersburg Metro stations",
+     event: "Chernyshevskaya metro station opens",
+     place: "Chernyshevskaya station",
+     scene: "A WOLF cuts the ribbon with its teeth at the new Chernyshevskaya station."}
+  - {year: 1959, peg: elbow, confidence: low, source: "WP: Pulkovo Airport (citation needed)",
+     event: "First jet airliner, a Tupolev, takes off on a passenger flight from Leningrad airport",
+     place: "Pulkovo",
+     scene: "A jet airliner takes off from Pulkovo with its pilot's ELBOW on the throttle, the first jet passenger flight from the city."}
+  - {year: 1959, peg: elbow, confidence: medium, source: "GEM: Serpukhov-Leningrad pipeline (1959)",
+     event: "Natural gas from the Serpukhov pipeline reaches Leningrad",
+     place: "Gas works, Obvodny Canal",
+     scene: "An ELBOW joint of steel pipe joins the Serpukhov gas line to Leningrad, and kitchens burn natural gas."}
+  - {year: 1960, peg: cheese, confidence: high, source: "Finland Station search summary (encspb, WP)",
+     event: "New building of the Finland Station opens",
+     place: "Finland Station",
+     scene: "A CHEESE wheel the size of the new Finland Station hall rolls aside to show the opened building."}
+  - {year: 1961, peg: jet, confidence: high, source: "WP: List of Saint Petersburg Metro stations; ru WP",
+     event: "Second metro line opens from Tekhnologichesky Institut to Park Pobedy",
+     place: "Park Pobedy station",
+     scene: "A JET roars through the new tunnel from Tekhnologichesky Institut to Park Pobedy, opening the second metro line."}
+  - {year: 1962, peg: chain, confidence: high, source: "WP: Saint Petersburg TV Tower; ru WP",
+     event: "Television tower on Aptekarsky Island is completed",
+     place: "Aptekarsky Island",
+     scene: "A CHAIN of steel links is pulled up into the sky to form the new TV tower on Aptekarsky Island."}
+  - {year: 1963, peg: gem, confidence: high, source: "WP: List of Saint Petersburg Metro stations",
+     event: "Metro line two crosses under the Neva to Petrogradskaya and Gorkovskaya",
+     place: "Gorkovskaya station",
+     scene: "A GEM drill bores under the Neva, and metro line two opens to Gorkovskaya and Petrogradskaya."}
+  - {year: 1965, peg: jelly, confidence: high, source: "Mostotrest; WP: Alexander Nevsky Bridge",
+     event: "Alexander Nevsky Bridge, the longest in the city, opens across the Neva",
+     place: "Alexander Nevsky Bridge",
+     scene: "A JELLY road wobbles across the Neva and sets hard as the new Alexander Nevsky Bridge."}
+  - {year: 1965, peg: jelly, confidence: medium, source: "Structurae: Tuchkov Bridge",
+     event: "New Tuchkov Bridge is complete",
+     place: "Tuchkov Bridge",
+     scene: "A JELLY mould shapes the new steel spans of Tuchkov Bridge between Vasilievsky and Petrogradsky islands."}
+  - {year: 1965, peg: jelly, confidence: medium, source: "WP: Pulkovo Airport",
+     event: "Leningrad airport meets international standards and can take international flights",
+     place: "Pulkovo",
+     scene: "An inspector puts a JELLY stamp of approval on the Pulkovo runway, and foreign flights may land."}
+  - {year: 1967, peg: jockey, confidence: high, source: "WP: List of Saint Petersburg Metro stations",
+     event: "Third metro line opens from Vasileostrovskaya to Ploshchad Alexandra Nevskogo",
+     place: "Gostiny Dvor station",
+     scene: "A JOCKEY rides a train from Vasileostrovskaya to Ploshchad Alexandra Nevskogo on the new third line."}
+  - {year: 1967, peg: jockey, confidence: high, source: "ru.WP: Liteyny Bridge (rebuilt 1966-1967)",
+     event: "Rebuilt Liteyny Bridge opens",
+     place: "Liteyny Bridge",
+     scene: "A JOCKEY gallops across the new spans of Liteyny Bridge on opening day."}
+  - {year: 1969, peg: ship, confidence: high, source: "WP: List of Saint Petersburg Metro stations",
+     event: "Moskovskaya metro station opens",
+     place: "Moskovskaya station",
+     scene: "A SHIP sails down the escalator into the new Moskovskaya station on Moskovsky Prospekt."}
+  - {year: 1970, peg: goose, confidence: high, source: "WP: List of Saint Petersburg Metro stations",
+     event: "Yelizarovskaya and Lomonosovskaya metro stations open",
+     place: "Lomonosovskaya station",
+     scene: "A GOOSE waddles from Yelizarovskaya to Lomonosovskaya along the new metro tunnel."}
+  - {year: 1971, peg: cat, confidence: high, source: "PNPI: History",
+     event: "Gatchina branch of the Ioffe Institute becomes the Leningrad Institute of Nuclear Physics",
+     place: "Gatchina",
+     scene: "A CAT walks out of the Gatchina reactor hall wearing the badge of the new nuclear physics institute."}
+  - {year: 1972, peg: coin, confidence: high, source: "WP: List of Saint Petersburg Metro stations",
+     event: "Zvyozdnaya and Kupchino metro stations open",
+     place: "Kupchino station",
+     scene: "A COIN-operated gate at Kupchino lets the first riders into the new southern metro stations."}
+  - {year: 1973, peg: comb, confidence: high, source: "WP: Pulkovo Airport",
+     event: "Pulkovo-one terminal opens and the airport takes the name Pulkovo",
+     place: "Pulkovo",
+     scene: "A COMB of five glass towers rises on the Pulkovo-one terminal roof when the airport opens."}
+  - {year: 1975, peg: eagle, confidence: high, source: "WP: List of Saint Petersburg Metro stations",
+     event: "Metro line one reaches Lesnaya and Vyborgskaya",
+     place: "Vyborgskaya station",
+     scene: "An EAGLE flies north through the tunnel to Lesnaya and Vyborgskaya on the Vyborg Side."}
+  - {year: 1975, peg: eagle, confidence: high, source: "WP: List of Saint Petersburg Metro stations",
+     event: "Metro line one reaches Akademicheskaya, Politekhnicheskaya and Ploshchad Muzhestva",
+     place: "Ploshchad Muzhestva station",
+     scene: "An EAGLE carries the last tunnel ring to Ploshchad Muzhestva on New Year's Eve, and three stations open."}
+  - {year: 1975, peg: eagle, confidence: high, source: "ru.WP: Grenadersky Bridge (1971-1975)",
+     event: "New Grenadersky Bridge opens over the Bolshaya Nevka",
+     place: "Grenadersky Bridge",
+     scene: "An EAGLE spreads its wings over the Bolshaya Nevka and becomes the new Grenadersky Bridge."}
+  - {year: 1977, peg: cake, confidence: high, source: "WP: List of Saint Petersburg Metro stations",
+     event: "Leninsky Prospekt and Prospekt Veteranov metro stations open",
+     place: "Prospekt Veteranov station",
+     scene: "A CAKE with veterans' medals on it is cut at the new Prospekt Veteranov station."}
+  - {year: 1978, peg: cave, confidence: high, source: "WP: List of Saint Petersburg Metro stations",
+     event: "Metro line one reaches Grazhdansky Prospekt and Devyatkino",
+     place: "Grazhdansky Prospekt station",
+     scene: "A CAVE opens under Grazhdanka, and metro trains run out to Devyatkino."}
+  - {year: 1979, peg: cowboy, confidence: high, source: "WP: List of Saint Petersburg Metro stations",
+     event: "Primorskaya metro station opens on Vasilievsky Island",
+     place: "Primorskaya station",
+     scene: "A COWBOY ropes the end of line three and drags it west to the new Primorskaya station."}
+  - {year: 1979, peg: cowboy, confidence: high, source: "dp.ru; WP: Saint Petersburg Dam",
+     event: "Construction of the flood barrier across the Gulf of Finland through Kronstadt starts",
+     place: "Kronstadt",
+     scene: "A COWBOY ropes a line of stone dams from shore to Kronstadt to keep the floods out of Leningrad."}
+  - {year: 1981, peg: foot, confidence: high, source: "WP: List of Saint Petersburg Metro stations",
+     event: "Proletarskaya and Obukhovo metro stations open",
+     place: "Obukhovo station",
+     scene: "A giant FOOT stamps open the ground at Obukhovo, and two new metro stations appear."}
+  - {year: 1982, peg: oven, confidence: high, source: "WP: List of Saint Petersburg Metro stations",
+     event: "Udelnaya, Pionerskaya and Chyornaya Rechka metro stations open",
+     place: "Chyornaya Rechka station",
+     scene: "An OVEN bakes three new stations, and line two runs north to Udelnaya."}
+  - {year: 1982, peg: oven, confidence: medium, source: "petersburg24: Kantemirovsky Bridge",
+     event: "Kantemirovsky Bridge opens between the Vyborg Side and Aptekarsky Island",
+     place: "Kantemirovsky Bridge",
+     scene: "An OVEN door swings down across the Bolshaya Nevka and becomes the new Kantemirovsky Bridge."}
+  - {year: 1984, peg: fairy, confidence: high, source: "WP: List of Saint Petersburg Metro stations",
+     event: "Rybatskoye metro station opens",
+     place: "Rybatskoye station",
+     scene: "A FAIRY taps the riverside at Rybatskoye with her wand, and the end station of line three opens."}
+  - {year: 1985, peg: waffle, confidence: high, source: "WP: List of Saint Petersburg Metro stations",
+     event: "Fourth metro line opens from Ploshchad Alexandra Nevskogo to Prospekt Bolshevikov",
+     place: "Ladozhskaya station",
+     scene: "A WAFFLE pattern of tunnels carries the new fourth line under the Neva to Prospekt Bolshevikov."}
+  - {year: 1986, peg: fish, confidence: medium, source: "WP: Pulkovo Airport",
+     event: "New international departure and arrival halls double Pulkovo-one's passenger capacity",
+     place: "Pulkovo",
+     scene: "A FISH swims through the new international halls of Pulkovo, and twice as many passengers follow."}
+  - {year: 1987, peg: fox, confidence: high, source: "WP: List of Saint Petersburg Metro stations",
+     event: "Ulitsa Dybenko metro station opens",
+     place: "Ulitsa Dybenko station",
+     scene: "A FOX digs the last metres of tunnel to Ulitsa Dybenko, the new end of line four."}
+  - {year: 1988, peg: fife, confidence: high, source: "WP: List of Saint Petersburg Metro stations",
+     event: "Metro line two reaches Prospekt Prosveshcheniya and Ozerki",
+     place: "Ozerki station",
+     scene: "A FIFE plays at Ozerki as line two opens its two new northern stations."}
+  - {year: 1991, peg: boot, confidence: high, source: "WP: List of Saint Petersburg Metro stations",
+     event: "Sadovaya, Dostoevskaya and Ligovsky Prospekt metro stations open",
+     place: "Dostoevskaya station",
+     scene: "A BOOT steps off the escalator at Dostoevskaya, one of three new stations that open at the end of the year."}
+  # religion
+  - {year: 1941, peg: radio, confidence: high, source: "ru.WP: Znamenskaya church (taken down 1941)",
+     event: "The Znamenskaya Church on Vosstaniya Square is taken down",
+     place: "Vosstaniya Square",
+     scene: "Workers lower a giant RADIO mast onto Vosstaniya Square in place of the Znamenskaya Church dome they take down."}
+  - {year: 1946, peg: roach, confidence: medium, source: "OrthodoxWiki; spbstu article: Leningrad Theological Academy",
+     event: "Leningrad Theological Academy and Seminary open again on the Obvodny Canal",
+     place: "Obvodny Canal",
+     scene: "A ROACH gives way to a line of students who carry icons into the reopened Theological Academy on the Obvodny Canal."}
+  - {year: 1956, peg: leech, confidence: high, source: "WP: Saint Petersburg Mosque",
+     event: "Leningrad mosque returns to the Muslim community after President Sukarno asks for it",
+     place: "Kronverksky Prospekt",
+     scene: "A LEECH lets go of the blue dome when Sukarno's request gives the mosque back to the Muslims."}
+  - {year: 1980, peg: vase, confidence: medium, source: "WP: Saint Petersburg Mosque",
+     event: "Major restoration of the Leningrad mosque is carried out",
+     place: "Kronverksky Prospekt",
+     scene: "Workers paint the turquoise mosque dome with a VASE of glaze in the great restoration."}
+  - {year: 1988, peg: fife, confidence: high, source: "WP: Xenia of Saint Petersburg (6 Jun 1988)",
+     event: "The Russian Orthodox Church canonises Xenia of Petersburg, buried in the Smolensky Cemetery",
+     place: "Smolensky Cemetery",
+     scene: "A FIFE plays at Xenia's chapel in the Smolensky Cemetery as the Church names the holy fool a saint."}
+  - {year: 1990, peg: bees, confidence: high, source: "WP: John of Kronstadt (Moscow Patriarchate)",
+     event: "The Moscow Patriarchate canonises John of Kronstadt",
+     place: "Ioannovsky convent",
+     scene: "BEES build a golden honeycomb halo over John of Kronstadt's tomb in the Ioannovsky convent when he becomes a saint."}
+  - {year: 1991, peg: boot, confidence: medium, source: "OCA; Gazeta.ru: relics of Seraphim of Sarov",
+     event: "Relics of Seraphim of Sarov are found in the museum of religion in the Kazan Cathedral and given to the Church",
+     place: "Kazan Cathedral",
+     scene: "A museum keeper opens a crate in the Kazan Cathedral crypt and finds Seraphim's relics in an old BOOT box."}
+  # arts
+  - {year: 1941, peg: radio, confidence: high, source: "WP: Hermitage Museum",
+     event: "Two trains carry a large part of the Hermitage collections to Sverdlovsk",
+     place: "Winter Palace",
+     scene: "Hermitage curators pack Rembrandts into crates beside a RADIO, and two trains carry them to the Urals."}
+  - {year: 1941, peg: radio, confidence: high, source: "Anichkov Bridge search summary (WP, encspb)",
+     event: "Horse Tamer statues are taken off the Anichkov Bridge and buried in the palace garden",
+     place: "Anichkov Bridge",
+     scene: "A RADIO plays as workers lower Klodt's bronze horses from the Anichkov Bridge into pits in the palace garden."}
+  - {year: 1941, peg: radio, confidence: medium, source: "RBTH; WP: Bronze Horseman",
+     event: "Bronze Horseman is hidden under sandbags and a wooden shelter",
+     place: "Senate Square",
+     scene: "Sandbags bury the Bronze Horseman up to Peter's head, and a RADIO on top warns of the air raid."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP: Amber Room",
+     event: "German soldiers take the Amber Room apart in the Catherine Palace and send it to Konigsberg",
+     place: "Catherine Palace, Pushkin",
+     scene: "German soldiers pack the Amber Room panels around a looted RADIO and ship them out of the Catherine Palace."}
+  - {year: 1942, peg: rhino, confidence: medium, source: "WP: Timeline of Saint Petersburg",
+     event: "Museum of Military Medicine is founded",
+     place: "Lazaretny Lane",
+     scene: "A RHINO in a surgeon's coat lays out siege scalpels in the new Museum of Military Medicine."}
+  - {year: 1944, peg: warrior, confidence: high, source: "Ellison Center; Google Arts: Siege Museum",
+     event: "Exhibition The Heroic Defence of Leningrad opens in Solyanoy Lane",
+     place: "Solyanoy Lane",
+     scene: "A WARRIOR rolls a captured German tank into the Solyanoy Lane hall for the Heroic Defence exhibition."}
+  - {year: 1944, peg: warrior, confidence: high, source: "WP: Siege of Leningrad",
+     event: "Retreating Germans loot and burn the Catherine, Peterhof, Gatchina and Strelna palaces",
+     place: "Catherine Palace, Pushkin",
+     scene: "A retreating German WARRIOR throws a torch into the Catherine Palace, and Peterhof and Gatchina burn too."}
+  - {year: 1944, peg: warrior, confidence: medium, source: "WP: Timeline of Saint Petersburg",
+     event: "State Puppet Theatre of Fairy Tales is set up",
+     place: "Moskovsky Prospekt",
+     scene: "A puppet WARRIOR dances on strings on the first night of the new Puppet Theatre of Fairy Tales."}
+  - {year: 1945, peg: railway, confidence: high, source: "Anichkov Bridge search summary (WP, encspb)",
+     event: "Horse Tamer statues are dug up and put back on the Anichkov Bridge",
+     place: "Anichkov Bridge",
+     scene: "A RAILWAY crane lifts Klodt's bronze horses out of the garden and sets them back on the Anichkov Bridge."}
+  - {year: 1945, peg: railway, confidence: high, source: "WP: Hermitage Museum",
+     event: "Hermitage collections come back from Sverdlovsk and the museum opens again",
+     place: "Winter Palace",
+     scene: "A RAILWAY train backs up to the Winter Palace with the Hermitage crates, and the doors open to visitors."}
+  - {year: 1945, peg: railway, confidence: medium, source: "WP: Peterhof Palace",
+     event: "Lower Park of Peterhof opens to the public again",
+     place: "Lower Park, Peterhof",
+     scene: "A miniature RAILWAY carries the first visitors through the cleared Lower Park of Peterhof."}
+  - {year: 1946, peg: roach, confidence: high, source: "WP: Moskovsky Victory Park",
+     event: "Moskovsky Victory Park opens on the site of a brickworks used as a siege crematorium",
+     place: "Moskovsky Prospekt",
+     scene: "A ROACH flees as Leningraders plant trees over the old brickworks kilns in the new Moskovsky Victory Park."}
+  - {year: 1947, peg: rock, confidence: high, source: "WP: Peterhof Palace",
+     event: "New gilded Samson fountain is put in place at Peterhof",
+     place: "Grand Cascade, Peterhof",
+     scene: "A gilded Samson tears open a ROCK lion's jaws, and the water jet shoots up at Peterhof again."}
+  - {year: 1948, peg: reef, confidence: medium, source: "WP: Russian cruiser Aurora",
+     event: "Cruiser Aurora leaves active service and is moored for good in Leningrad as a training ship",
+     place: "Petrogradskaya Embankment",
+     scene: "The cruiser Aurora runs onto a REEF of chains at the Petrogradskaya Embankment and stays there for good."}
+  - {year: 1950, peg: lasso, confidence: high, source: "WP: Pavlovsk Palace",
+     event: "Parts of the restored Pavlovsk park open to the public",
+     place: "Pavlovsk Park",
+     scene: "A gardener's LASSO pulls the fallen trees out of Pavlovsk Park, and the first paths open to visitors."}
+  - {year: 1955, peg: lily, confidence: medium, source: "WP: Pavlovsk Palace",
+     event: "Restoration of the Pavlovsk Palace facades is complete and the interiors start",
+     place: "Pavlovsk Palace",
+     scene: "A LILY of plaster blooms again on the Pavlovsk facade as restorers move inside."}
+  - {year: 1956, peg: leech, confidence: disputed, source: "WP: Russian cruiser Aurora (1956 infobox, 1957 text)",
+     event: "Cruiser Aurora opens as a museum ship",
+     place: "Petrogradskaya Embankment",
+     scene: "A LEECH sucks the guns dry, and the cruiser Aurora opens to visitors as a museum."}
+  - {year: 1956, peg: leech, confidence: high, source: "WP: Bolshoi Drama Theater",
+     event: "Georgy Tovstonogov becomes artistic director of the Bolshoi Drama Theatre",
+     place: "Fontanka Embankment",
+     scene: "A LEECH lets go of the empty BDT stage, and Tovstonogov takes over the theatre on the Fontanka."}
+  - {year: 1957, peg: log, confidence: high, source: "Mariinsky: The Stone Flower",
+     event: "Grigorovich's version of the ballet The Stone Flower premieres at the Kirov Theatre",
+     place: "Kirov Theatre",
+     scene: "Grigorovich's dancer carves a stone flower from a malachite LOG on the Kirov stage."}
+  - {year: 1957, peg: log, confidence: high, source: "Pushkin monument search summary (WP, petersburg24)",
+     event: "Anikushin's statue of Pushkin is unveiled on Arts Square",
+     place: "Arts Square",
+     scene: "Anikushin's bronze Pushkin stands on a LOG pedestal and opens his arm to Arts Square."}
+  - {year: 1957, peg: log, confidence: high, source: "Presidential Library (prlib.ru): Eternal Flame",
+     event: "First Eternal Flame in the Soviet Union is lit on the Field of Mars from a Kirov works furnace",
+     place: "Field of Mars",
+     scene: "A burning LOG from the Kirov works furnace lights the first Eternal Flame on the Field of Mars."}
+  - {year: 1957, peg: log, confidence: high, source: "WP: Pavlovsk Palace",
+     event: "First seven restored rooms of Pavlovsk Palace open to visitors",
+     place: "Pavlovsk Palace",
+     scene: "A LOG fire warms the first seven restored rooms of Pavlovsk Palace as visitors come in."}
+  - {year: 1957, peg: log, confidence: high, source: "WP: Catherine Palace",
+     event: "Reconstruction of the Catherine Palace starts under Alexander Kedrinsky",
+     place: "Catherine Palace, Pushkin",
+     scene: "Kedrinsky lays the first LOG of new scaffolding against the burnt Catherine Palace."}
+  - {year: 1957, peg: log, confidence: high, source: "WP: Bolshoi Drama Theater",
+     event: "Tovstonogov's The Idiot opens at the Bolshoi Drama Theatre, the first Soviet Dostoevsky staging",
+     place: "Fontanka Embankment",
+     scene: "Prince Myshkin sits on a LOG on the BDT stage in the first Soviet staging of Dostoevsky."}
+  - {year: 1957, peg: log, confidence: high, source: "Finland Station search summary (WP, railgallery)",
+     event: "Finland gives the city locomotive number two hundred and ninety-three, which carried Lenin in the revolution",
+     place: "Finland Station",
+     scene: "Lenin's old locomotive chugs into Leningrad with a LOG tender as Finland's gift to the city."}
+  - {year: 1958, peg: wolf, confidence: high, source: "WP: Bolshoi Drama Theater",
+     event: "Volodin's play Five Evenings opens at the Bolshoi Drama Theatre",
+     place: "Fontanka Embankment",
+     scene: "A lonely WOLF howls for five evenings on the BDT stage in Volodin's new play."}
+  - {year: 1961, peg: jet, confidence: medium, source: "Mariinsky; Bolshoi: The Legend of Love",
+     event: "Grigorovich's ballet The Legend of Love premieres at the Kirov Theatre",
+     place: "Kirov Theatre",
+     scene: "A JET of silk carries Queen Mekhmene Banu across the Kirov stage in The Legend of Love."}
+  - {year: 1962, peg: chain, confidence: high, source: "WP: Bolshoi Drama Theater",
+     event: "Tovstonogov's staging of Woe from Wit opens at the Bolshoi Drama Theatre",
+     place: "Fontanka Embankment",
+     scene: "Chatsky drags a CHAIN of salon guests across the BDT stage in Woe from Wit."}
+  - {year: 1965, peg: jelly, confidence: high, source: "WP: Bolshoi Drama Theater",
+     event: "Tovstonogov's Three Sisters opens at the Bolshoi Drama Theatre",
+     place: "Fontanka Embankment",
+     scene: "Three sisters share one JELLY on the BDT stage and dream of Moscow."}
+  - {year: 1967, peg: jockey, confidence: medium, source: "ru WP: Leningrad",
+     event: "Oktyabrsky Big Concert Hall opens on Ligovsky Prospekt",
+     place: "Ligovsky Prospekt",
+     scene: "A JOCKEY rides onto the stage of the new Oktyabrsky concert hall for its first concert."}
+  - {year: 1967, peg: jockey, confidence: medium, source: "WP: Timeline of Saint Petersburg",
+     event: "Museum of Electrical Transport opens",
+     place: "Vasilievsky Island tram depot",
+     scene: "A JOCKEY rides an old tram car into the tram depot that becomes the Museum of Electrical Transport."}
+  - {year: 1970, peg: goose, confidence: high, source: "Pushkin monument search summary (WP, soviet-art)",
+     event: "Anikushin's Lenin monument goes up on Moskovskaya Square",
+     place: "Moskovskaya Square",
+     scene: "A bronze Lenin points his arm at a GOOSE flying over the new Moskovskaya Square."}
+  - {year: 1971, peg: cat, confidence: medium, source: "WP: Timeline of Saint Petersburg",
+     event: "Dostoevsky Museum opens in the writer's last flat",
+     place: "Kuznechny Lane",
+     scene: "A CAT sleeps on Dostoevsky's desk in his last flat on Kuznechny Lane, now a museum."}
+  - {year: 1971, peg: cat, confidence: medium, source: "WP: Timeline of Saint Petersburg",
+     event: "Rimsky-Korsakov memorial museum is set up",
+     place: "Zagorodny Prospekt",
+     scene: "A CAT plays Rimsky-Korsakov's piano in his old flat on Zagorodny Prospekt, now a museum."}
+  - {year: 1972, peg: coin, confidence: high, source: "WP: Aquarium (band)",
+     event: "Boris Grebenshchikov and Anatoly Gunitsky form the rock band Aquarium",
+     scene: "Grebenshchikov drops a COIN into a fish tank, and the band Aquarium is born."}
+  - {year: 1974, peg: car, confidence: high, source: "Culture of dissent; Zimmerli: Gaza Palace exhibition",
+     event: "Unofficial artists show their work at the Gaza Palace of Culture",
+     place: "Gaza Palace of Culture",
+     scene: "A CAR full of forbidden paintings parks at the Gaza Palace of Culture, and fifty artists hang them."}
+  - {year: 1974, peg: car, confidence: medium, source: "WP: Timeline of Saint Petersburg",
+     event: "Na Fontanke Youth Theatre is founded",
+     place: "Fontanka",
+     scene: "A CAR full of young actors parks on the Fontanka and opens a youth theatre."}
+  - {year: 1975, peg: eagle, confidence: high, source: "WP: Siege of Leningrad",
+     event: "Monument to the Heroic Defenders of Leningrad opens on Victory Square",
+     place: "Victory Square",
+     scene: "A bronze EAGLE lands on top of the new obelisk of the Heroic Defenders on Victory Square."}
+  - {year: 1975, peg: eagle, confidence: high, source: "Culture of dissent; WP search: Nevsky Palace exhibition",
+     event: "Second unofficial art exhibition opens at the Nevsky Palace of Culture",
+     place: "Nevsky Palace of Culture",
+     scene: "An EAGLE flies eighty forbidden paintings into the Nevsky Palace of Culture."}
+  - {year: 1975, peg: eagle, confidence: high, source: "WP: Bolshoi Drama Theater",
+     event: "Tovstonogov's Story of a Horse, after Tolstoy, opens at the Bolshoi Drama Theatre",
+     place: "Fontanka Embankment",
+     scene: "An old horse with an EAGLE's eye tells his life on the BDT stage in Story of a Horse."}
+  - {year: 1976, peg: cage, confidence: medium, source: "WP: Gatchina Palace",
+     event: "Restoration of the Gatchina Palace interiors starts",
+     place: "Gatchina Palace",
+     scene: "A CAGE of scaffolding goes up inside Gatchina Palace as restorers begin the interiors."}
+  - {year: 1979, peg: cowboy, confidence: high, source: "WP: Amber Room",
+     event: "Craftsmen start to rebuild the Amber Room in the Catherine Palace",
+     place: "Catherine Palace, Pushkin",
+     scene: "A COWBOY lassoes a lump of amber and carves the first new panel of the Amber Room."}
+  - {year: 1983, peg: foam, confidence: high, source: "WP: Leningrad Rock Club",
+     event: "Leningrad Rock Club holds its first festival",
+     place: "Rubinstein Street",
+     scene: "A guitar sprays FOAM over the crowd at the first Leningrad Rock Club festival."}
+  - {year: 1985, peg: waffle, confidence: high, source: "WP: Gatchina Palace",
+     event: "First restored interiors of Gatchina Palace open to visitors",
+     place: "Gatchina Palace",
+     scene: "A WAFFLE parquet floor shines in the first restored halls of Gatchina Palace as visitors enter."}
+  - {year: 1985, peg: waffle, confidence: high, source: "Moscow Times; CSM: Brothers and Sisters",
+     event: "Lev Dodin's Brothers and Sisters premieres at the Maly Drama Theatre",
+     place: "Rubinstein Street",
+     scene: "Northern villagers share one WAFFLE in Dodin's Brothers and Sisters at the Maly Drama Theatre."}
+  - {year: 1987, peg: fox, confidence: medium, source: "WP: Russian cruiser Aurora",
+     event: "Cruiser Aurora returns to her mooring after a full rebuild at the Admiralty Shipyard",
+     place: "Petrogradskaya Embankment",
+     scene: "A FOX tows the rebuilt cruiser Aurora from the Admiralty Shipyard back to her mooring."}
+  - {year: 1987, peg: fox, confidence: high, source: "WP: Petersburg Sports and Concert Complex",
+     event: "Billy Joel plays concerts at the Lenin Sports and Concert Complex",
+     place: "Lenin Sports and Concert Complex",
+     scene: "Billy Joel throws a FOX-fur hat into the crowd at the Leningrad sports complex."}
+  - {year: 1987, peg: fox, confidence: medium, source: "WP: Timeline of Saint Petersburg",
+     event: "Zazerkalie children's music theatre opens",
+     place: "Rubinstein Street",
+     scene: "A FOX steps through a mirror onto the stage of the new Zazerkalie theatre."}
+  - {year: 1988, peg: fife, confidence: high, source: "WP: Mariinsky Theatre",
+     event: "Valery Gergiev becomes head of the Kirov Theatre",
+     place: "Kirov Theatre",
+     scene: "Gergiev takes the FIFE from Temirkanov and leads the Kirov Theatre."}
+  - {year: 1988, peg: fife, confidence: high, source: "WP: Petersburg Sports and Concert Complex",
+     event: "German band Scorpions plays a series of concerts in Leningrad",
+     place: "Lenin Sports and Concert Complex",
+     scene: "A FIFE solo turns into a guitar scream as the Scorpions play Leningrad."}
+  - {year: 1989, peg: fob, confidence: high, source: "Ellison Center; Google Arts: Siege Museum",
+     event: "Museum of the Defence and Siege of Leningrad opens again in Solyanoy Lane",
+     place: "Solyanoy Lane",
+     scene: "A FOB key on a siege-ration string unlocks the Solyanoy Lane museum again after thirty-six years."}
+  - {year: 1989, peg: fob, confidence: medium, source: "WP: Timeline of Saint Petersburg",
+     event: "Anna Akhmatova Museum opens in the Fountain House",
+     place: "Fountain House, Fontanka",
+     scene: "Akhmatova's FOB watch ticks again in the Fountain House when her museum opens."}
+  - {year: 1990, peg: bees, confidence: high, source: "ru WP: History of Saint Petersburg; Leningrad",
+     event: "UNESCO puts the historic centre of Leningrad and its palaces on the World Heritage List",
+     place: "Palace Square",
+     scene: "BEES build a UNESCO honeycomb over the whole historic centre and its palace towns."}
+  # economy
+  - {year: 1941, peg: radio, confidence: high, source: "Tank factory search summary (prlib, kzgroup)",
+     event: "Kirov works sends its tank production and about fifteen thousand workers to Chelyabinsk",
+     place: "Kirov works",
+     scene: "A RADIO announcer reads the order, and Kirov tank workers load their lathes onto trains for Chelyabinsk."}
+  - {year: 1948, peg: reef, confidence: high, source: "WP: Hotel Angleterre",
+     event: "Angleterre hotel opens again as Hotel Leningradskaya",
+     place: "St Isaac's Square",
+     scene: "A REEF of new carpets covers the old Angleterre floors when it reopens as Hotel Leningradskaya."}
+  - {year: 1962, peg: chain, confidence: high, source: "LOMO search summary (WP, CIA)",
+     event: "Optical works merge into the Leningrad optical association, later named LOMO",
+     place: "Vyborg Side",
+     scene: "A CHAIN of lenses links the Leningrad optical works into one association, later named LOMO."}
+  - {year: 1962, peg: chain, confidence: high, source: "Kirovets history; WP: Kirovets",
+     event: "Kirov works builds its first Kirovets heavy tractor",
+     place: "Kirov works",
+     scene: "The first Kirovets tractor drags a CHAIN of ploughs out of the Kirov works gate."}
+  - {year: 1970, peg: goose, confidence: high, source: "WP: Saint Petersburg Hotel",
+     event: "Hotel Leningrad opens on the Vyborg embankment",
+     place: "Pirogovskaya Embankment",
+     scene: "A GOOSE checks in first at the new Hotel Leningrad on the Neva embankment."}
+  - {year: 1972, peg: coin, confidence: high, source: "RGO; WP: Arktika",
+     event: "Baltic Shipyard launches the nuclear icebreaker Arktika",
+     place: "Baltic Shipyard",
+     scene: "A COIN smashed on the bow launches the nuclear icebreaker Arktika at the Baltic Shipyard."}
+  - {year: 1977, peg: cake, confidence: medium, source: "WP: Kirov battlecruiser",
+     event: "Baltic Shipyard launches the nuclear cruiser Kirov",
+     place: "Baltic Shipyard",
+     scene: "A CAKE the size of a turret slides down the Baltic Shipyard slip with the nuclear cruiser Kirov."}
+  - {year: 1978, peg: cave, confidence: medium, source: "encspb; Pribaltiyskaya search",
+     event: "Swedish builders finish the Hotel Pribaltiyskaya on Vasilievsky Island",
+     place: "Vasilievsky Island",
+     scene: "Swedish builders hollow a CAVE of a thousand rooms out of the Pribaltiyskaya hotel on the Gulf shore."}
+  - {year: 1982, peg: oven, confidence: high, source: "ru WP: Leningrad",
+     event: "Marine Passenger Terminal opens in Gavan on Vasilievsky Island",
+     place: "Gavan",
+     scene: "An OVEN-hot cruise ship docks at the new Marine Passenger Terminal in Gavan."}
+  - {year: 1990, peg: bees, confidence: high, source: "CSM: Leningrad free enterprise zone",
+     event: "Russian parliament declares Leningrad a free economic zone",
+     place: "Mariinsky Palace",
+     scene: "BEES carry dollars into Leningrad when the Russian parliament makes it a free economic zone."}
+  - {year: 1990, peg: bees, confidence: high, source: "WP: Bank Saint Petersburg",
+     event: "Lenbank, later Bank Saint Petersburg, is founded as a joint-stock company",
+     scene: "BEES store their honey in the new Lenbank, the first share bank of Leningrad."}
+  - {year: 1991, peg: boot, confidence: high, source: "WP: Hotel Angleterre",
+     event: "Rebuilt Angleterre opens as a wing of the Hotel Astoria",
+     place: "St Isaac's Square",
+     scene: "A doorman's BOOT props open the rebuilt Angleterre as the new wing of the Astoria."}
+  # society
+  - {year: 1941, peg: radio, confidence: high, source: "WP: Siege of Leningrad",
+     event: "More than three hundred thousand refugees from the west reach Leningrad",
+     place: "Vitebsky station",
+     scene: "Refugees crowd Vitebsky station around a RADIO that reports the German advance from the west."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP: Siege of Leningrad",
+     event: "Mass evacuation of Leningraders by train begins",
+     place: "Finland Station",
+     scene: "A station RADIO calls the children to the trains as the evacuation of Leningrad begins."}
+  - {year: 1941, peg: radio, confidence: medium, source: "WP: Siege of Leningrad (12 Sep)",
+     event: "German bombs burn the Badayev food warehouses, the city's largest food store",
+     place: "Badayev warehouses",
+     scene: "A RADIO melts in the burning sugar of the Badayev warehouses as the city's food stores go up in flames."}
+  - {year: 1941, peg: radio, confidence: high, source: "History Today; museumstudiesabroad: Leningrad Zoo",
+     event: "German bomb kills Betty the elephant in the Leningrad Zoo",
+     place: "Leningrad Zoo",
+     scene: "A bomb shaped like a RADIO hits the elephant house, and Betty the elephant dies in the ruins of the zoo."}
+  - {year: 1941, peg: radio, confidence: high, source: "History.com; Siege diaries: bread ration",
+     event: "Bread ration for dependants falls to one hundred and twenty-five grams a day, the lowest of the siege",
+     scene: "A baker cuts the bread ration to the size of a pocket RADIO, the smallest of the siege."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP: Siege of Leningrad",
+     event: "NKVD records the first cases of cannibalism in the starving city",
+     scene: "An NKVD officer types the first report of cannibalism next to a silent RADIO in the frozen city."}
+  - {year: 1942, peg: rhino, confidence: high, source: "Zenit; calend.ru: siege football match",
+     event: "Dynamo and a factory team play the first football match of the siege at Dynamo Stadium",
+     place: "Dynamo Stadium, Krestovsky Island",
+     scene: "A RHINO kicks off the first siege football match at the Dynamo Stadium, and starving players run."}
+  - {year: 1942, peg: rhino, confidence: high, source: "WP: Tanya Savicheva",
+     event: "Tanya Savicheva writes the last entry of her siege diary when her mother dies",
+     place: "2nd Line, Vasilievsky Island",
+     scene: "A RHINO bows its head as Tanya writes that only Tanya is left, in her flat on Vasilievsky Island."}
+  - {year: 1942, peg: rhino, confidence: high, source: "IGPS journal: cleanup 27 Mar-8 Apr 1942",
+     event: "Leningraders clean the streets of ice, dirt and bodies in the spring to stop epidemics",
+     place: "Nevsky Prospekt",
+     scene: "A RHINO pushes a snow plough down Nevsky Prospekt as citizens clear the winter filth to stop disease."}
+  - {year: 1944, peg: warrior, confidence: high, source: "WP: FC Zenit Saint Petersburg",
+     event: "Zenit Leningrad wins the Soviet Cup, the club's first trophy",
+     scene: "A WARRIOR in Zenit blue lifts the Soviet Cup, the club's first trophy."}
+  - {year: 1946, peg: roach, confidence: high, source: "WP: Kurortny District",
+     event: "Kurortny District is set up, with Sestroretsk and Zelenogorsk",
+     place: "Sestroretsk",
+     scene: "A ROACH runs along the beach at Sestroretsk as the new Kurortny District is drawn on the map."}
+  - {year: 1950, peg: lasso, confidence: high, source: "WP: Kirov Stadium",
+     event: "Kirov Stadium opens on Krestovsky Island",
+     place: "Krestovsky Island",
+     scene: "A LASSO pulls the first football into the net at the new Kirov Stadium on Krestovsky Island."}
+  - {year: 1951, peg: wallet, confidence: high, source: "WP: Kirov Stadium",
+     event: "Record crowd of about a hundred and ten thousand watches Zenit play at Kirov Stadium",
+     place: "Krestovsky Island",
+     scene: "A fan's WALLET is squeezed flat in the record crowd of the Kirov Stadium."}
+  - {year: 1954, peg: lawyer, confidence: high, source: "WP: Vsevolozhsk District",
+     event: "Pargolovsky District is abolished and Pargolovo becomes part of Leningrad",
+     place: "Pargolovo",
+     scene: "A LAWYER stamps the transfer, and Pargolovo village becomes part of Leningrad."}
+  - {year: 1955, peg: lily, confidence: high, source: "WP: Floods in Saint Petersburg; encspb",
+     event: "Flood raises the Neva nearly three metres above normal",
+     place: "Vasilievsky Island",
+     scene: "A LILY floats down a flooded Vasilievsky Island street as the Neva rises nearly three metres."}
+  - {year: 1960, peg: cheese, confidence: high, source: "WP: Piskarevskoye Memorial Cemetery",
+     event: "Piskaryovskoye Memorial Cemetery opens over the mass graves of the siege",
+     place: "Piskaryovskoye",
+     scene: "A wheel of CHEESE, a siege dream of food, lies under the Motherland statue at Piskaryovskoye."}
+  - {year: 1963, peg: gem, confidence: high, source: "WP: Aeroflot Flight 366",
+     event: "Airliner with a failed nose wheel lands on the Neva in the city centre, and all on board live",
+     place: "Neva near Bolsheokhtinsky Bridge",
+     scene: "A GEM-bright airliner skims onto the Neva near the Bolsheokhtinsky Bridge, and a tug tows everyone ashore."}
+  - {year: 1964, peg: cherry, confidence: high, source: "Vigdorova transcript; pravo.ru: Brodsky trial",
+     event: "Dzerzhinsky district court tries the poet Joseph Brodsky for parasitism and sends him into exile",
+     place: "Dzerzhinsky district court",
+     scene: "The judge throws a CHERRY at Brodsky in the Leningrad court and sends the poet north for parasitism."}
+  - {year: 1967, peg: jockey, confidence: high, source: "WP: Yubileyny Sports Palace",
+     event: "Yubileyny Sports Palace opens",
+     place: "Petrogradsky Island",
+     scene: "A JOCKEY skates around the ice on opening day of the Yubileyny Sports Palace."}
+  - {year: 1970, peg: goose, confidence: high, source: "WP: Yubileyny Sports Palace",
+     event: "European Figure Skating Championships take place at the Yubileyny Sports Palace",
+     place: "Yubileyny Sports Palace",
+     scene: "A GOOSE spins a triple jump at the European skating championships in Yubileyny."}
+  - {year: 1970, peg: goose, confidence: high, source: "WP: Dymshits-Kuznetsov hijacking affair",
+     event: "Hijacking affair: KGB arrests Jewish refuseniks at Smolnoye airfield before they can take a plane to the West",
+     place: "Smolnoye airfield",
+     scene: "KGB men grab a GOOSE-shaped plane ticket from the refuseniks at Smolnoye airfield before the hijack."}
+  - {year: 1970, peg: goose, confidence: high, source: "WP: Dymshits-Kuznetsov hijacking affair",
+     event: "Leningrad court sentences Dymshits and Kuznetsov to death for the hijacking plot",
+     place: "Leningrad city court",
+     scene: "The judge hangs a GOOSE over the dock as he sentences Dymshits and Kuznetsov to death."}
+  - {year: 1975, peg: eagle, confidence: high, source: "WP: Floods in Saint Petersburg; HMDB marker",
+     event: "Flood raises the Neva nearly three metres above normal",
+     place: "Vasilievsky Island",
+     scene: "An EAGLE perches on a lamp post above a flooded Vasilievsky Island as the Neva spills over."}
+  - {year: 1980, peg: vase, confidence: high, source: "WP: Petersburg Sports and Concert Complex",
+     event: "Lenin Sports and Concert Complex opens",
+     place: "Yuri Gagarin Prospekt",
+     scene: "A giant VASE-shaped dome opens as the Lenin Sports and Concert Complex."}
+  - {year: 1980, peg: vase, confidence: medium, source: "WP: Kirov Stadium",
+     event: "Kirov Stadium hosts Olympic football matches",
+     place: "Krestovsky Island",
+     scene: "A VASE trophy stands at Kirov Stadium as Olympic football teams play in Leningrad."}
+  - {year: 1984, peg: fairy, confidence: high, source: "WP: FC Zenit Saint Petersburg",
+     event: "Zenit Leningrad wins the Soviet football championship for the first time",
+     place: "Kirov Stadium",
+     scene: "A FAIRY in Zenit blue waves her wand, and Zenit wins its first Soviet title."}
+  - {year: 1985, peg: waffle, confidence: high, source: "WP: Hermitage Museum",
+     event: "Man throws acid on Rembrandt's Danae in the Hermitage and cuts the canvas",
+     place: "Hermitage",
+     scene: "A visitor hurls acid from a WAFFLE cup onto Rembrandt's Danae in the Hermitage and slashes the canvas."}
+  - {year: 1988, peg: fife, confidence: high, source: "WP: Library of the Russian Academy of Sciences",
+     event: "Fire in the Library of the Academy of Sciences destroys hundreds of thousands of books",
+     place: "Birzhevaya Line, Vasilievsky Island",
+     scene: "A FIFE of flame whistles through the Academy library on Birzhevaya Line and burns hundreds of thousands of books."}
+  - {year: 1988, peg: fife, confidence: medium, source: "ru WP: Leningrad",
+     event: "City's five-millionth resident is born",
+     scene: "A FIFE band plays for the newborn five-millionth Leningrader."}
+  - {year: 1991, peg: boot, confidence: high, source: "WP: Saint Petersburg Hotel; Kommersant",
+     event: "Fire in the Hotel Leningrad kills sixteen people, among them nine firefighters",
+     place: "Pirogovskaya Embankment",
+     scene: "A firefighter's BOOT melts on the burning floors of Hotel Leningrad, where nine firemen die."}
+  - {year: 1991, peg: boot, confidence: high, source: "WP: Yubileyny Sports Palace",
+     event: "Singer Igor Talkov is shot dead backstage at the Yubileyny Sports Palace",
+     place: "Yubileyny Sports Palace",
+     scene: "A BOOT kicks open the backstage door at Yubileyny, and a shot kills Igor Talkov."}
+world_refs:
+  - {year: 1941, event: "Siege of Leningrad begins", cell: eastern_europe_politics_1800_1945}
+  - {year: 1941, event: "Siege of Leningrad: famine begins in the blockaded city", cell: eastern_europe_society_1800_1945}
+  - {year: 1941, event: "Road of Life: ice road over Lake Ladoga brings food to Leningrad", cell: eastern_europe_society_1800_1945}
+  - {year: 1942, event: "Leningrad Symphony is played in the besieged city", cell: eastern_europe_arts_1800_1945}
+  - {year: 1944, event: "Siege of Leningrad ends", cell: eastern_europe_politics_1800_1945}
+  - {year: 1945, event: "Shostakovich's Ninth Symphony premieres in Leningrad", cell: eastern_europe_arts_1945_present}
+  - {year: 1946, event: "Prokofiev's War and Peace is first staged, in part, in Leningrad", cell: eastern_europe_arts_1945_present}
+  - {year: 1946, event: "Zhdanov decree attacks the magazines Zvezda and Leningrad", cell: eastern_europe_arts_1945_present}
+  - {year: 1949, event: "Shostakovich's Song of the Forests premieres in Leningrad", cell: eastern_europe_arts_1945_present}
+  - {year: 1949, event: "Leningrad Affair purge begins", cell: eastern_europe_politics_1945_present}
+  - {year: 1953, event: "Shostakovich's Tenth Symphony premieres in Leningrad", cell: eastern_europe_arts_1945_present}
+  - {year: 1955, event: "Oistrakh premieres Shostakovich's First Violin Concerto in Leningrad", cell: eastern_europe_arts_1945_present}
+  - {year: 1956, event: "Khachaturian's Spartacus premieres at the Kirov Theatre", cell: eastern_europe_arts_1945_present}
+  - {year: 1957, event: "Nuclear icebreaker Lenin is launched at the Admiralty yard", cell: eastern_europe_science_1945_present}
+  - {year: 1960, event: "Shostakovich's Eighth String Quartet premieres in Leningrad", cell: eastern_europe_arts_1945_present}
+  - {year: 1961, event: "Shostakovich's Twelfth Symphony premieres in Leningrad", cell: eastern_europe_arts_1945_present}
+  - {year: 1963, event: "Alferov and Kazarinov patent the heterostructure laser idea at the Ioffe Institute", cell: eastern_europe_science_1945_present}
+  - {year: 1969, event: "Shostakovich's Fourteenth Symphony premieres in Leningrad", cell: eastern_europe_arts_1945_present}
+  - {year: 1970, event: "Alferov's room-temperature heterostructure laser at the Ioffe Institute", cell: eastern_europe_science_1945_present}
+  - {year: 1981, event: "Leningrad Rock Club opens", cell: eastern_europe_arts_1945_present}
+  - {year: 1989, event: "Saint Petersburg Buddhist temple returns to the Buddhist community", cell: eastern_europe_religion_1945_present}
+out_refs:
+  - {year: 1941, event: "Zhukov takes command of the Leningrad Front", reason: "national army command"}
+  - {year: 1941, event: "Leningrad Front is formed", reason: "national army"}
+  - {year: 1946, event: "Writers' Union expels Zoshchenko and Akhmatova", reason: "national union decision"}
+  - {year: 1953, event: "Battleship Petropavlovsk (ex-Marat) is struck from the navy list", reason: "national navy"}
+  - {year: 1972, event: "Brodsky is expelled from the Soviet Union", reason: "national government act"}
+  - {year: 1978, event: "Metropolitan Nikodim of Leningrad dies in the Vatican", reason: "church official abroad"}
