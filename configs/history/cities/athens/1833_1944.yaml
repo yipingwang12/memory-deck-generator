@@ -1,0 +1,796 @@
+# City: Athens x 1833 to 1944 (the Ottoman garrison leaves, the capital and its plans, the neoclassical city,
+# the railways and trams, the 1896 Games, the refugee suburbs, the Marathon dam, the occupation). DRAFT 2026-12-01.
+# Area: Attica as decided in cities.md (Athens, Piraeus, Eleusis, Marathon, Laurion, Sounion, Salamis,
+# Kifissia, Psychiko, Kaisariani, Kokkinia (Nikaia), Haidari, Tatoi, ...). Aegina, Megara and Oropos are OUT.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"). Acts of the Greek state seated
+# in Athens from December 1834 -> out_refs. World-grid events -> world_refs.
+# Dates: memory pass + web check (searches within the 45 budget; no unauthorised book copies).
+# Greece used the Julian calendar to February 1923: dates are given in the year the sources name.
+# Main sources: Wikipedia (Timeline of Athens and about 70 articles), EIE Archaeologia, cultureisathens.gr,
+# protothema.gr, CDC Emerging Infectious Diseases, ww2wrecks, paperspast, Yad Vashem.
+# Range -> conventional c. date; a phase -> its start.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1833, peg: mummy, confidence: high, source: "WP Athens; EIE Archaeologia (March)",
+     event: "The Ottoman garrison leaves the Acropolis and Bavarian troops take it over",
+     place: "Acropolis",
+     scene: "A MUMMY in a turban leads the last Ottoman soldiers down the Acropolis steps and hands the gate keys to Bavarian troops."}
+  - {year: 1835, peg: mill, confidence: high, source: "WP Piraeus",
+     event: "Piraeus becomes a municipality again; Kyriakos Serfiotis is its first mayor",
+     place: "Piraeus",
+     scene: "A MILL wheel on the empty Piraeus shore starts to turn and grinds out the new town's charter for Mayor Serfiotis."}
+  - {year: 1836, peg: match, confidence: high, source: "WP List of mayors of Athens",
+     event: "Anargyros Petrakis becomes the first mayor of the municipality of Athens",
+     scene: "Anargyros Petrakis strikes a giant MATCH and lights the first lamp of the new Athens town council."}
+  - {year: 1847, peg: rock, confidence: high, source: "WP Don Pacifico affair (4 April)",
+     event: "Easter riot: a crowd loots and burns Don Pacifico's house in Athens",
+     scene: "An Easter crowd hurls a ROCK through Don Pacifico's window, then loots and burns his Athens house."}
+  - {year: 1850, peg: lasso, confidence: medium, source: "WP Don Pacifico affair (Parker report Jan)",
+     event: "British fleet blockades Piraeus over the Pacifico claims",
+     place: "Piraeus",
+     scene: "A British LASSO of warships ropes off Piraeus harbour and holds every Greek ship until Pacifico gets his money."}
+  - {year: 1854, peg: lawyer, confidence: high, source: "WP Timeline of Athens",
+     event: "British and French troops occupy Piraeus and Athens in the Crimean War",
+     place: "Piraeus",
+     scene: "A French LAWYER in uniform reads the occupation order on the Piraeus quay as British and French troops march ashore."}
+  - {year: 1858, peg: wolf, confidence: high, source: "WP Old Parliament House (15 Aug)",
+     event: "Queen Amalia lays the foundation stone of the parliament house on Stadiou Street",
+     place: "Stadiou Street",
+     scene: "A WOLF digs the foundation trench, and Queen Amalia drops the first stone of the parliament house into it."}
+  - {year: 1863, peg: gem, confidence: high, source: "WP Old Parliament House",
+     event: "Parliament moves into a temporary brick hall, the Shanty",
+     place: "Stadiou Street",
+     scene: "Deputies trade a GEM for a pile of cheap bricks and build the Shanty, their temporary parliament hall."}
+  - {year: 1863, peg: gem, confidence: unverified,
+     event: "Iouniana: rival army units fight in the streets of Athens",
+     scene: "Two army factions fight over a stolen GEM across Athens streets until the June shooting stops."}
+  - {year: 1874, peg: car, confidence: unverified,
+     event: "Athens City Hall by Panagis Kalkos is complete",
+     place: "Kotzia Square",
+     scene: "A CAR tows Panagis Kalkos's last column into place, and the new Athens City Hall is complete."}
+  - {year: 1875, peg: eagle, confidence: high, source: "WP Old Parliament House (11 Aug)",
+     event: "Parliament opens in its new building on Stadiou Street",
+     place: "Stadiou Street",
+     scene: "A bronze EAGLE swings open the doors of the finished Stadiou Street building, and the deputies take their seats."}
+  - {year: 1896, peg: peach, confidence: medium, source: "Project MUSE: Athens/Averof Prison",
+     event: "Averof prison is complete on Alexandras Avenue",
+     place: "Alexandras Avenue",
+     scene: "Georgios Averof locks a PEACH-coloured iron door on the first cell of his new prison on Alexandras Avenue."}
+  - {year: 1898, peg: beehive, confidence: high, source: "WP George I of Greece (27 Feb)",
+     event: "Two gunmen fire on King George's carriage on the Phaleron road",
+     place: "Phaleron road",
+     scene: "Two riflemen burst from a BEEHIVE beside the Phaleron road and fire at King George's open carriage."}
+  - {year: 1901, peg: soda, confidence: high, source: "WP Gospel riots (8 Nov OS)",
+     event: "Gospel riots: troops kill eight protesters against a spoken-Greek Gospel",
+     scene: "A SODA bottle flies at the troops as students riot over the Gospel in spoken Greek; eight protesters die."}
+  - {year: 1903, peg: sumo, confidence: medium, source: "WP Oresteia riots; APGRD (deaths differ)",
+     event: "Oresteia riots against a plain-Greek Aeschylus at the Royal Theatre",
+     place: "Royal Theatre",
+     scene: "A SUMO-sized student blocks the Royal Theatre door to stop a plain-Greek Oresteia, and soldiers fire into the crowd."}
+  - {year: 1905, peg: seal, confidence: high, source: "WP Old Parliament House; WP Deligiannis",
+     event: "A gambler stabs Prime Minister Deligiannis on the parliament steps",
+     place: "Stadiou Street",
+     scene: "A SEAL flops up the parliament steps with a gambler's dagger and stabs Prime Minister Deligiannis in the stomach."}
+  - {year: 1920, peg: nose, confidence: high, source: "WP Ion Dragoumis (31 July)",
+     event: "Venizelist soldiers stop Ion Dragoumis's car and shoot him in Athens",
+     place: "Vasilissis Sofias Avenue",
+     scene: "A giant NOSE sniffs out Ion Dragoumis's car, and Venizelist soldiers drag him out and shoot him."}
+  - {year: 1926, peg: nacho, confidence: high, source: "Spectator 18 Sep 1926; paperspast (9 Sep wires)",
+     event: "Government troops fight the Republican Guard in Athens for hours until the Guard surrenders",
+     place: "Republican Guard barracks, Athens",
+     scene: "Government troops pelt the Republican Guard barracks with a storm of NACHO shells until the Guards surrender."}
+  - {year: 1935, peg: mill, confidence: medium, source: "WP Old Royal Palace (Senate 1934, Assembly 1935)",
+     event: "Parliament moves into the Old Royal Palace on Syntagma Square",
+     place: "Syntagma Square",
+     scene: "A water MILL wheel rolls the deputies' benches out of Stadiou Street and into the Old Royal Palace."}
+  - {year: 1933, peg: mummy, confidence: high, source: "Greek Reporter; paperspast (6 June)",
+     event: "Gunmen in a car attack Venizelos on Kifissias Avenue; he escapes",
+     place: "Kifissias Avenue",
+     scene: "A MUMMY drives a dark Cadillac into Venizelos's car on Kifissias Avenue while gunmen shoot; Venizelos escapes with a bruise."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP Clan Fraser (6 April raid)",
+     event: "German bombs blow up the ammunition ship Clan Fraser and wreck Piraeus port",
+     place: "Piraeus",
+     scene: "A German bomb hits the RADIO mast of the ammunition ship Clan Fraser, and the blast wrecks Piraeus port."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP Manolis Glezos; WP Great Famine (27 April)",
+     event: "German troops enter Athens and raise the swastika on the Acropolis",
+     place: "Acropolis",
+     scene: "A German RADIO truck leads the tanks into empty Athens, and soldiers hoist the swastika on the Acropolis."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP Manolis Glezos (30 May)",
+     event: "Glezos and Santas tear the swastika flag down from the Acropolis",
+     place: "Acropolis",
+     scene: "Two students hook a RADIO aerial on the Acropolis flagpole at night and rip the swastika down."}
+  - {year: 1943, peg: ram, confidence: high, source: "WP Kostis Palamas; fhw.gr (28 Feb)",
+     event: "Palamas's funeral turns into a protest against the occupation",
+     place: "First Cemetery",
+     scene: "A RAM's horn sounds over Palamas's grave, and thousands sing the anthem at the German wreath-layers."}
+  - {year: 1943, peg: ram, confidence: high, source: "WP 1943 protests against labour mobilization",
+     event: "Mass march in Athens stops the forced labour draft for Germany",
+     scene: "A RAM charges at the head of a vast snowy march on the Labour Ministry, and the labour draft for Germany dies."}
+  - {year: 1943, peg: ram, confidence: high, source: "WP 22 July 1943 Athens protest",
+     event: "Athens march against the Bulgarian zone; troops kill twenty-two",
+     scene: "A RAM leads the crowd from Omonia toward Syntagma until German armoured cars run down twenty-two marchers."}
+  - {year: 1943, peg: ram, confidence: high, source: "WP Haidari concentration camp (3 Sept)",
+     event: "Haidari barracks become a prison camp; the Germans take it over",
+     place: "Haidari",
+     scene: "A RAM herds the first six hundred prisoners from Larissa through the gate of the Haidari barracks."}
+  - {year: 1944, peg: warrior, confidence: high, source: "ww2wrecks; protothema (11 Jan, toll differs)",
+     event: "Allied bombers hit Piraeus and kill hundreds of civilians",
+     place: "Piraeus",
+     scene: "An American WARRIOR pilot drops bombs on the German ships in Piraeus, and the town around the harbour burns."}
+  - {year: 1944, peg: warrior, confidence: high, source: "WP Kaisariani (1 May)",
+     event: "Germans shoot two hundred communist prisoners at the Kaisariani rifle range",
+     place: "Kaisariani",
+     scene: "A German WARRIOR firing squad shoots two hundred communist prisoners in rows at the Kaisariani rifle range."}
+  - {year: 1944, peg: warrior, confidence: high, source: "cultureisathens.gr; protothema (17 Aug)",
+     event: "Kokkinia blockade: Germans and collaborators round up and shoot men",
+     place: "Kokkinia",
+     scene: "A hooded WARRIOR points at men in Kokkinia's square, and German soldiers shoot each one he picks."}
+  - {year: 1944, peg: warrior, confidence: medium, source: "paperspast Oct 1944 wire reports",
+     event: "Retreating Germans blow up the port of Piraeus and scuttle ships",
+     place: "Piraeus",
+     scene: "A retreating German WARRIOR lights the fuses that blow up Piraeus quays and sink ships across the harbour mouth."}
+  # science
+  - {year: 1835, peg: mill, confidence: medium, source: "WP Temple of Athena Nike",
+     event: "Nike temple parapet: the Sandalbinder relief is found",
+     place: "Acropolis",
+     scene: "A MILL stone rolls off the Turkish bastion and uncovers the Sandalbinder relief from the Nike temple parapet."}
+  - {year: 1836, peg: match, confidence: medium, source: "EIE Archaeologia: neoclassical buildings",
+     event: "Weiler's military hospital is built at Makrygianni",
+     place: "Makrygianni",
+     scene: "A MATCH lights the first lamp in Weiler's new military hospital below the Acropolis at Makrygianni."}
+  - {year: 1837, peg: mug, confidence: high, source: "WP Archaeological Society of Athens",
+     event: "Archaeological Society of Athens is founded",
+     scene: "Scholars clink a MUG of coffee over a broken column and found the Archaeological Society of Athens."}
+  - {year: 1842, peg: rhino, confidence: high, source: "protothema: benefactors of public health",
+     event: "Elpis municipal hospital opens on Akadimias Street",
+     place: "Akadimias Street",
+     scene: "A RHINO carries the first sick Athenians on its back into the new municipal hospital on Akadimias Street."}
+  - {year: 1846, peg: roach, confidence: high, source: "WP French School at Athens",
+     event: "French School at Athens is founded, the first foreign institute",
+     scene: "A French ROACH in a beret opens the first foreign archaeology school in Athens."}
+  - {year: 1847, peg: rock, confidence: low, source: "Atlas Obscura: Hadrian's reservoir",
+     event: "Work starts to restore Hadrian's aqueduct for the city water",
+     place: "Dexameni",
+     scene: "Workers chisel ROCK out of Hadrian's blocked tunnel, and water flows again into the Dexameni reservoir."}
+  - {year: 1852, peg: lion, confidence: unverified,
+     event: "Beulé uncovers the late Roman gate below the Propylaia",
+     place: "Acropolis",
+     scene: "A LION digs below the Propylaia and uncovers the gate that the Frenchman Beulé names."}
+  - {year: 1854, peg: lawyer, confidence: medium, source: "List of hospitals in Greece; EIE gives 1847",
+     event: "Athens Eye Hospital opens on Panepistimiou Street",
+     place: "Panepistimiou Street",
+     scene: "A LAWYER with bandaged eyes is the first patient in the new Eye Hospital on Panepistimiou Street."}
+  - {year: 1857, peg: log, confidence: high, source: "WP Gazi, Athens",
+     event: "The Athens gasworks is founded at Gazi",
+     place: "Gazi",
+     scene: "A burning LOG fires the first coal retort of the new Athens gasworks, and gas lamps begin to glow."}
+  - {year: 1863, peg: gem, confidence: high, source: "WP Kerameikos (April)",
+     event: "Kerameikos is found again when a worker digs up a grave stele",
+     place: "Kerameikos",
+     scene: "A worker's spade strikes a GEM-studded grave stele, and the lost Kerameikos cemetery comes back to light."}
+  - {year: 1870, peg: goose, confidence: high, source: "WP Kerameikos",
+     event: "Archaeological Society starts to dig the Kerameikos",
+     place: "Kerameikos",
+     scene: "A GOOSE pecks the first trench of the Archaeological Society's dig through the Kerameikos graves."}
+  - {year: 1873, peg: comb, confidence: high, source: "protothema: benefactors of public health",
+     event: "Tzaneio hospital opens in Piraeus",
+     place: "Piraeus",
+     scene: "A nurse runs a giant COMB through a sailor's hair on the first ward day of the Tzaneio hospital in Piraeus."}
+  - {year: 1874, peg: car, confidence: high, source: "WP Timeline of Athens",
+     event: "German Archaeological Institute at Athens is founded",
+     scene: "A German CAR unloads trowels and books, and the German Archaeological Institute opens its Athens branch."}
+  - {year: 1881, peg: foot, confidence: high, source: "WP Timeline of Athens",
+     event: "American School of Classical Studies at Athens is founded",
+     scene: "An American FOOT steps off the boat in Piraeus and plants the American School of Classical Studies in Athens."}
+  - {year: 1882, peg: oven, confidence: high, source: "WP Trams in Athens",
+     event: "Horse trams start to run in Athens streets",
+     scene: "A horse pulls a tram car shaped like an OVEN along the Athens streets, the first trams in the city."}
+  - {year: 1882, peg: oven, confidence: medium, source: "WP Line 1 Athens Metro (9 Aug)",
+     event: "Faliro and Moschato stations open on the Piraeus railway",
+     place: "Faliro",
+     scene: "Station masters bake a welcome OVEN loaf as Faliro and Moschato stations open on the Piraeus line."}
+  - {year: 1882, peg: oven, confidence: high, source: "WP Ancient Agora of Athens (1882 to 1888)",
+     event: "Dorpfeld starts to dig for the ancient Agora",
+     place: "Agora",
+     scene: "Wilhelm Dorpfeld opens an OVEN door in the Agora soil and digs for the lost market square."}
+  - {year: 1884, peg: fairy, confidence: high, source: "WP Evangelismos Hospital (16 April)",
+     event: "Evangelismos Hospital opens",
+     place: "Kolonaki",
+     scene: "A FAIRY nurse waves her wand and opens the doors of the new Evangelismos Hospital to its first patients."}
+  - {year: 1884, peg: fairy, confidence: high, source: "WP Athens railway station (30 June)",
+     event: "Peloponnese Station opens for the line to Patras",
+     scene: "A FAIRY blows a whistle, and the first train for Patras leaves the new Peloponnese Station."}
+  - {year: 1885, peg: waffle, confidence: high, source: "WP Line 1 Athens Metro (4 Feb)",
+     event: "Attica Railways open the line from Lavriou Square to Kifissia",
+     place: "Lavriou Square",
+     scene: "A steam engine rolls on WAFFLE-pattern rails from Lavriou Square north to the summer houses of Kifissia."}
+  - {year: 1885, peg: waffle, confidence: medium, source: "WP Panagiotis Kavvadias (1885 to 1890)",
+     event: "Kavvadias begins the great excavation of the Acropolis",
+     place: "Acropolis",
+     scene: "Kavvadias pries a medieval house off the Acropolis rock like a WAFFLE from its iron and starts the great dig."}
+  - {year: 1886, peg: fish, confidence: high, source: "WP Timeline of Athens",
+     event: "British School at Athens is founded",
+     scene: "A British FISH in a tweed jacket swims into Athens and founds the British School beside the American one."}
+  - {year: 1886, peg: fish, confidence: unverified,
+     event: "Acropolis dig finds the buried archaic korai near the Erechtheion",
+     place: "Acropolis",
+     scene: "Diggers net a FISH-shoal of painted archaic korai from the fill beside the Erechtheion."}
+  - {year: 1887, peg: fox, confidence: high, source: "WP Trams in Athens",
+     event: "Steam tram to Faliro starts to run",
+     place: "Faliro",
+     scene: "A FOX stokes the boiler of the new steam tram puffing from Athens down to the Faliro beach."}
+  - {year: 1887, peg: fox, confidence: high, source: "Annals of General Psychiatry; protothema",
+     event: "Dromokaiteio psychiatric hospital is founded at Haidari",
+     place: "Haidari",
+     scene: "A calm FOX unlocks the gate of the new Dromokaiteio asylum at Haidari for the city's mentally ill."}
+  - {year: 1887, peg: fox, confidence: high, source: "WP Archaeological Society of Athens",
+     event: "Valerios Stais excavates Thorikos",
+     place: "Thorikos",
+     scene: "A FOX burrows into the Thorikos hill, and Valerios Stais follows it into the ancient theatre and tombs."}
+  - {year: 1889, peg: fob, confidence: high, source: "WP Line 1 Athens Metro",
+     event: "Work starts on the railway tunnel from Thiseio to Omonia",
+     place: "Thiseio",
+     scene: "An engineer swings a watch FOB like a pickaxe and starts the railway tunnel from Thiseio to Omonia."}
+  - {year: 1890, peg: bees, confidence: unverified,
+     event: "Stais excavates the Soros, the burial mound of the Athenians at Marathon",
+     place: "Marathon",
+     scene: "BEES swarm out of the Marathon mound as Stais digs in and finds the ashes of the fallen Athenians."}
+  - {year: 1895, peg: bell, confidence: high, source: "WP Line 1 Athens Metro (17 May)",
+     event: "Underground line reaches Omonia; Monastiraki station opens",
+     place: "Omonia",
+     scene: "A BELL rings under Omonia Square as the first train comes out of the tunnel from Monastiraki."}
+  - {year: 1898, peg: beehive, confidence: high, source: "protothema: benefactors of public health",
+     event: "Aretaieio university hospital opens",
+     scene: "Surgeons open a BEEHIVE of new operating rooms at the Aretaieio, the university's teaching hospital."}
+  - {year: 1900, peg: sauce, confidence: medium, source: "protothema (22 March); hospital list 1901",
+     event: "Agia Sofia children's hospital opens",
+     place: "Goudi",
+     scene: "A nurse spoons tomato SAUCE into sick children's bowls on the first day of the Agia Sofia children's hospital."}
+  - {year: 1902, peg: sun, confidence: disputed, source: "Hospital list 1902; protothema first wing 1905",
+     event: "Sotiria sanatorium for tuberculosis opens",
+     place: "Goudi",
+     scene: "The SUN shines on rows of tuberculosis patients in deck chairs at the new Sotiria sanatorium."}
+  - {year: 1904, peg: sewer, confidence: high, source: "WP Athens railway station (8 March)",
+     event: "Larissa Station opens for the line to the north",
+     scene: "A train climbs out of a SEWER grate and into the new Larissa Station, ready to run north."}
+  - {year: 1904, peg: sewer, confidence: high, source: "WP Line 1 Athens Metro (16 Sept)",
+     event: "Electric trains replace steam on the Piraeus to Omonia line",
+     scene: "Electric cables snake out of a SEWER and spark the first electric train from Piraeus to Omonia."}
+  - {year: 1905, peg: seal, confidence: medium, source: "protothema (13 March); hospital list 1904",
+     event: "Aiginiteio hospital opens",
+     scene: "A SEAL balances the first patient's chart on its nose as the Aiginiteio hospital opens beside the Aretaieio."}
+  - {year: 1906, peg: sushi, confidence: unverified,
+     event: "Stais finds the archaic kouroi at Sounion",
+     place: "Sounion",
+     scene: "Stais lifts a marble kouros out of a pit at Sounion like a giant piece of SUSHI on a plate."}
+  - {year: 1908, peg: sofa, confidence: high, source: "WP Trams in Athens (30 Oct)",
+     event: "Electric trams start to run in Athens",
+     scene: "Passengers ride a SOFA on rails as the first electric tram hums through Athens."}
+  - {year: 1908, peg: sofa, confidence: medium, source: "List of hospitals in Greece",
+     event: "Ippokrateion hospital opens",
+     scene: "A doctor rolls a SOFA bed into the first ward of the new Ippokrateion hospital on Vasilissis Sofias Avenue."}
+  - {year: 1910, peg: dice, confidence: high, source: "protothema (4 Jan); hospital list",
+     event: "Andreas Syngros hospital for skin and venereal disease opens",
+     scene: "Andreas Syngros throws DICE that land on a new hospital for skin and venereal disease, and it opens."}
+  - {year: 1913, peg: tomb, confidence: high, source: "WP Kerameikos",
+     event: "German Archaeological Institute takes over the Kerameikos dig",
+     place: "Kerameikos",
+     scene: "A German archaeologist climbs into a Kerameikos TOMB and takes over the dig from the Greek society."}
+  - {year: 1924, peg: hanger, confidence: high, source: "WP Marathon Dam (22 Dec)",
+     event: "Ulen company signs the contract for the Athens water works",
+     scene: "An American signs the Ulen water contract and hangs it on a coat HANGER in the minister's office."}
+  - {year: 1926, peg: nacho, confidence: high, source: "WP Marathon Dam (October)",
+     event: "Zaimis lays the foundation stone of the Marathon dam",
+     place: "Marathon",
+     scene: "Zaimis lays a NACHO-shaped foundation stone across the Charadros gorge for the Marathon dam."}
+  - {year: 1926, peg: nacho, confidence: high, source: "WP Academy of Athens (18 March)",
+     event: "Academy of Athens is founded in Hansen's building",
+     scene: "Scholars dip a NACHO in ink and sign the founding act of the Academy of Athens in Hansen's hall."}
+  - {year: 1928, peg: knife, confidence: high, source: "WP Line 1 Athens Metro (30 June)",
+     event: "New Piraeus railway station opens",
+     place: "Piraeus",
+     scene: "A KNIFE cuts the ribbon across the platform of the new iron-roofed Piraeus station."}
+  - {year: 1929, peg: knob, confidence: high, source: "WP Marathon Dam",
+     event: "Marathon dam is complete and its reservoir starts to fill",
+     place: "Marathon",
+     scene: "An engineer turns a KNOB on the marble Marathon dam, and the reservoir behind it starts to fill."}
+  - {year: 1929, peg: knob, confidence: high, source: "PPC history; in.gr (began 1926)",
+     event: "Agios Georgios power station at Keratsini starts work",
+     place: "Keratsini",
+     scene: "A KNOB on the Keratsini control board turns, and the Agios Georgios power station lights Athens."}
+  - {year: 1930, peg: mouse, confidence: high, source: "WP Line 1 Athens Metro (21 July)",
+     event: "Underground station at Omonia opens",
+     place: "Omonia",
+     scene: "A MOUSE runs down the new stairs into the underground Omonia station on its first day."}
+  - {year: 1931, peg: moth, confidence: high, source: "WP Marathon Dam (May)",
+     event: "Marathon water works and the city network are complete",
+     scene: "A MOTH flies out of the first tap as Marathon water reaches Athens homes through the finished network."}
+  - {year: 1931, peg: moth, confidence: high, source: "WP Ancient Agora of Athens",
+     event: "American School starts the Agora excavation",
+     place: "Agora",
+     scene: "A MOTH flies out of an old Vrysaki house as the American School knocks it down to dig the ancient Agora."}
+  - {year: 1932, peg: moon, confidence: high, source: "WP Ancient Agora of Athens",
+     event: "Agora dig finds the Royal Stoa and the Great Drain",
+     place: "Agora",
+     scene: "The MOON lights the Great Drain and the Royal Stoa that the Agora diggers uncover."}
+  - {year: 1934, peg: hammer, confidence: high, source: "WP Ancient Agora of Athens",
+     event: "Agora dig finds the Tholos and the Altar of the Twelve Gods",
+     place: "Agora",
+     scene: "A HAMMER knocks away earth to show the round Tholos and the Altar of the Twelve Gods."}
+  - {year: 1936, peg: match, confidence: high, source: "WP Ancient Agora of Athens",
+     event: "Agora dig finds the Odeon of Agrippa",
+     place: "Agora",
+     scene: "A MATCH lights a lantern in the trench and shows the stage of the Odeon of Agrippa."}
+  - {year: 1936, peg: match, confidence: high, source: "protothema (6 Dec)",
+     event: "Foundation stone of the Sismanogleio hospital is laid",
+     place: "Marousi",
+     scene: "A builder strikes a MATCH on the foundation stone of the Sismanogleio hospital at Marousi."}
+  - {year: 1938, peg: movie, confidence: high, source: "WP Hellinikon International Airport",
+     event: "Kalamaki airfield, later Hellinikon airport, opens",
+     place: "Hellinikon",
+     scene: "A MOVIE crew films the first planes landing on the new Kalamaki airfield by the sea."}
+  - {year: 1938, peg: movie, confidence: high, source: "protothema (27 April)",
+     event: "Kyriakou children's hospital opens at Goudi",
+     place: "Goudi",
+     scene: "Children watch a MOVIE in the ward on the opening day of the Kyriakou children's hospital at Goudi."}
+  - {year: 1939, peg: map, confidence: high, source: "WP Ancient Agora of Athens",
+     event: "Agora dig finds a Mycenaean chamber tomb on the Areopagus slope",
+     place: "Areopagus",
+     scene: "An old MAP leads the diggers into a Mycenaean chamber tomb in the Areopagus slope."}
+  # religion
+  - {year: 1838, peg: movie, confidence: medium, source: "EIE Archaeologia (Anglican Church)",
+     event: "St Paul's Anglican Church is built on Amalias Avenue",
+     place: "Amalias Avenue",
+     scene: "A MOVIE projector shows English hymns on the walls of the new Anglican church of St Paul."}
+  - {year: 1842, peg: rhino, confidence: high, source: "WP Metropolitan Cathedral of Athens (25 Dec)",
+     event: "Otto and Amalia lay the cornerstone of the Metropolitan Cathedral",
+     scene: "A RHINO pushes the cornerstone into place as King Otto and Queen Amalia start the Metropolitan Cathedral."}
+  - {year: 1843, peg: ram, confidence: medium, source: "WP Acropolis of Athens",
+     event: "The small mosque inside the Parthenon is pulled down",
+     place: "Parthenon",
+     scene: "A RAM butts down the walls of the small mosque that stands inside the Parthenon."}
+  - {year: 1844, peg: warrior, confidence: high, source: "rizarios.gr (opens 15 May)",
+     event: "Rizarios Ecclesiastical School opens for future priests",
+     scene: "A WARRIOR of faith unlocks the Rizarios school, and the first students for the priesthood walk in."}
+  - {year: 1847, peg: rock, confidence: medium, source: "thisisathens.org; Monumenta (1847 to 1850)",
+     event: "Kaftanzoglou's church of Agia Irini is built on Aiolou Street",
+     place: "Aiolou Street",
+     scene: "Builders reuse a ROCK from the Acropolis in the walls of Kaftanzoglou's new church of Agia Irini."}
+  - {year: 1847, peg: rock, confidence: high, source: "WP Church of the Holy Trinity, Athens",
+     event: "Tsar Nicholas gets the ruined Lykodimou church for the Russian community",
+     place: "Filellinon Street",
+     scene: "Tsar Nicholas buys the ruined Lykodimou church with a ROCK of Russian gold for the Athens Russians."}
+  - {year: 1853, peg: llama, confidence: high, source: "WP Cathedral Basilica of St Dionysius",
+     event: "Work starts on the Catholic cathedral of St Dionysius",
+     place: "Panepistimiou Street",
+     scene: "A LLAMA carries the first stones of Klenze's Catholic cathedral of St Dionysius to Panepistimiou Street."}
+  - {year: 1855, peg: lily, confidence: medium, source: "WP Church of the Holy Trinity (1850 to 1855)",
+     event: "Restoration of the Russian church is complete",
+     place: "Filellinon Street",
+     scene: "A Russian priest lays a LILY under the new dome of the restored Lykodimou church."}
+  - {year: 1862, peg: chain, confidence: high, source: "WP Metropolitan Cathedral of Athens (21 May)",
+     event: "Metropolitan Cathedral is dedicated",
+     scene: "A golden CHAIN of censers swings as the King and Queen dedicate the finished Metropolitan Cathedral."}
+  - {year: 1865, peg: jelly, confidence: high, source: "WP Cathedral Basilica of St Dionysius (4 Aug)",
+     event: "Catholic cathedral of St Dionysius opens",
+     place: "Panepistimiou Street",
+     scene: "A bishop blesses a wobbling JELLY altar cake as the Catholic cathedral of St Dionysius opens."}
+  - {year: 1898, peg: beehive, confidence: medium, source: "WP Piraeus",
+     event: "Evangelistria church is built in Piraeus",
+     place: "Piraeus",
+     scene: "A BEEHIVE dome rises over the new Evangelistria church in Piraeus."}
+  - {year: 1935, peg: mill, confidence: high, source: "WP Beth Shalom Synagogue (Athens)",
+     event: "Beth Shalom synagogue is complete on Melidoni Street",
+     place: "Melidoni Street",
+     scene: "A MILL of white marble grinds into shape the new Beth Shalom synagogue on Melidoni Street."}
+  # arts
+  - {year: 1834, peg: hammer, confidence: unverified,
+     event: "Klenze's ceremony on the Acropolis starts the clearing of the monuments",
+     place: "Acropolis",
+     scene: "Klenze strikes a HAMMER on a Parthenon drum and starts the clearing of the Acropolis."}
+  - {year: 1836, peg: match, confidence: high, source: "WP Old Royal Palace (6 Feb NS)",
+     event: "Foundation stone of the Royal Palace is laid with King Ludwig present",
+     place: "Syntagma Square",
+     scene: "King Ludwig of Bavaria lights a MATCH over the foundation stone of his son's Royal Palace."}
+  - {year: 1836, peg: match, confidence: medium, source: "WP Temple of Athena Nike",
+     event: "Temple of Athena Nike is set up again from its stones",
+     place: "Acropolis",
+     scene: "Ross, Schaubert and Hansen fit the Nike temple stones together like MATCH sticks after the bastion comes down."}
+  - {year: 1838, peg: movie, confidence: medium, source: "WP Iliou Melathron (Numismatic Museum)",
+     event: "Numismatic Museum is founded",
+     scene: "A MOVIE camera films ancient silver owls rolling into the cases of the new Numismatic Museum."}
+  - {year: 1839, peg: map, confidence: high, source: "WP National and Kapodistrian University",
+     event: "Work starts on Christian Hansen's University building",
+     place: "Panepistimiou Street",
+     scene: "Christian Hansen spreads his MAP on the ground and starts the University building on Panepistimiou Street."}
+  - {year: 1840, peg: horse, confidence: high, source: "WP Timeline of Athens",
+     event: "Queen Amalia's Royal Garden is planted",
+     place: "National Garden",
+     scene: "A HORSE pulls a cart of palm trees, and Queen Amalia plants the Royal Garden beside the palace."}
+  - {year: 1841, peg: radio, confidence: high, source: "WP National and Kapodistrian University (Nov)",
+     event: "University moves into Hansen's building",
+     place: "Panepistimiou Street",
+     scene: "A RADIO plays as professors carry their books into Hansen's new University building."}
+  - {year: 1848, peg: reef, confidence: high, source: "WP Byzantine and Christian Museum",
+     event: "Kleanthis builds Villa Ilissia for the Duchess of Plaisance",
+     place: "Vasilissis Sofias Avenue",
+     scene: "The Duchess of Plaisance sails over a coral REEF of marble to her new Villa Ilissia by Kleanthis."}
+  - {year: 1859, peg: elbow, confidence: high, source: "WP Academy of Athens (2 Aug)",
+     event: "Foundation stone of Hansen's Academy building is laid",
+     place: "Panepistimiou Street",
+     scene: "Theophil Hansen pushes the first marble block of the Academy into place with his ELBOW."}
+  - {year: 1866, peg: judge, confidence: high, source: "WP National Archaeological Museum",
+     event: "Work starts on the National Archaeological Museum",
+     place: "Patission Street",
+     scene: "A JUDGE in a wig chooses the plan, and builders start the National Archaeological Museum on Patission Street."}
+  - {year: 1871, peg: cat, confidence: high, source: "WP Athens Conservatoire",
+     event: "Athens Conservatoire is founded with the first drama school",
+     scene: "A CAT plays scales on a piano at the opening class of the new Athens Conservatoire."}
+  - {year: 1874, peg: car, confidence: high, source: "WP Zappeion (20 Jan)",
+     event: "Cornerstone of the Zappeion is laid",
+     place: "Zappeion",
+     scene: "A CAR-sized cornerstone rolls into the gardens, and work begins on Hansen's Zappeion hall."}
+  - {year: 1875, peg: eagle, confidence: high, source: "WP Acropolis of Athens",
+     event: "The Frankish tower on the Acropolis is pulled down",
+     place: "Acropolis",
+     scene: "An EAGLE pecks out the last stones of the tall Frankish tower beside the Propylaia, and it falls."}
+  - {year: 1878, peg: cave, confidence: high, source: "WP National Technical University of Athens",
+     event: "The Averof building of the Polytechnic is complete",
+     place: "Patission Street",
+     scene: "Students carry their drawing boards out of a CAVE into the finished marble Averof building on Patission Street."}
+  - {year: 1878, peg: cave, confidence: high, source: "WP National Gallery (Athens)",
+     event: "National Gallery begins as a collection at the University",
+     scene: "A CAVE of paintings opens in the University, and its hundred works become the start of the National Gallery."}
+  - {year: 1880, peg: vase, confidence: high, source: "WP Iliou Melathron",
+     event: "Ziller's Iliou Melathron is complete for Schliemann",
+     place: "Panepistimiou Street",
+     scene: "Schliemann puts a Trojan VASE on the roof of his finished Iliou Melathron mansion by Ziller."}
+  - {year: 1880, peg: vase, confidence: unverified,
+     event: "The Varvakeion Athena statuette is found near the Varvakeion school",
+     scene: "Workers dig up a small marble Athena holding a VASE near the Varvakeion school."}
+  - {year: 1882, peg: oven, confidence: high, source: "WP Old Parliament House",
+     event: "Historical and Ethnological Society is founded",
+     scene: "Founders bake old flags and weapons in an OVEN-dry case and start the Historical and Ethnological Society."}
+  - {year: 1884, peg: fairy, confidence: high, source: "WP Tatoi Palace (1884 to 1886)",
+     event: "Ziller's royal palace at Tatoi is built",
+     place: "Tatoi",
+     scene: "A FAIRY waves a wand in the Tatoi woods, and Ziller's summer palace for King George rises."}
+  - {year: 1888, peg: fife, confidence: high, source: "WP National Library of Greece (16 March)",
+     event: "Foundation stone of the National Library building is laid",
+     place: "Panepistimiou Street",
+     scene: "A FIFE plays as the Vallianos brothers lay the first stone of Hansen's National Library."}
+  - {year: 1888, peg: fife, confidence: high, source: "Ariadne journal; protothema",
+     event: "Ziller's Municipal Theatre opens",
+     place: "Kotzia Square",
+     scene: "A FIFE player opens the first night of Ziller's Municipal Theatre paid for by Andreas Syngros."}
+  - {year: 1889, peg: fob, confidence: high, source: "WP National Archaeological Museum",
+     event: "National Archaeological Museum building is complete",
+     place: "Patission Street",
+     scene: "A curator hangs his watch FOB on the last door of the finished National Archaeological Museum."}
+  - {year: 1891, peg: boot, confidence: high, source: "WP Presidential Mansion, Athens",
+     event: "Work starts on Ziller's Crown Prince's Palace",
+     place: "Irodou Attikou Street",
+     scene: "Crown Prince Constantine digs the first trench of his new palace with a royal BOOT."}
+  - {year: 1895, peg: bell, confidence: high, source: "WP Municipal Theatre of Piraeus (9 April)",
+     event: "Lazarimos's Municipal Theatre of Piraeus opens",
+     place: "Piraeus",
+     scene: "A BELL rings the first curtain at the new Municipal Theatre of Piraeus by Lazarimos."}
+  - {year: 1895, peg: bell, confidence: disputed, source: "Unveiled 20 July 1895; others give 1896",
+     event: "Statue group of Greece crowning Lord Byron is set up",
+     place: "Zappeion Gardens",
+     scene: "A marble Greece rings a BELL and lays a crown on Lord Byron's head in the new statue group."}
+  - {year: 1895, peg: bell, confidence: medium, source: "WP Panathenaic Stadium (works under way)",
+     event: "Averof pays to rebuild the Panathenaic Stadium in marble",
+     place: "Panathenaic Stadium",
+     scene: "Georgios Averof rings a BELL of gold coins, and masons rebuild the Panathenaic Stadium in white marble."}
+  - {year: 1896, peg: peach, confidence: high, source: "WP Panathenaic Stadium (5 April)",
+     event: "Statue of Georgios Averof is unveiled at the stadium",
+     place: "Panathenaic Stadium",
+     scene: "Workers pull a PEACH silk cover off the statue of Georgios Averof in front of his marble stadium."}
+  - {year: 1897, peg: pig, confidence: high, source: "WP Presidential Mansion, Athens",
+     event: "Crown Prince's Palace is complete",
+     place: "Irodou Attikou Street",
+     scene: "A royal PIG trots into the finished Crown Prince's Palace ahead of Constantine and Sophia."}
+  - {year: 1900, peg: sauce, confidence: high, source: "WP National Gallery (Athens)",
+     event: "National Gallery opens to the public",
+     scene: "Georgios Jakobides pours SAUCE on his palette and opens the National Gallery to the public."}
+  - {year: 1901, peg: soda, confidence: high, source: "n-t.gr; WP National Theatre (24 Nov)",
+     event: "Ziller's Royal Theatre opens on Agiou Konstantinou Street",
+     place: "Agiou Konstantinou Street",
+     scene: "A SODA cork pops, and the curtain rises on the first night of Ziller's Royal Theatre."}
+  - {year: 1902, peg: sun, confidence: high, source: "Mallouchou lecture; WP Balanos (1902 to 1909)",
+     event: "Balanos begins to restore the Erechtheion",
+     place: "Acropolis",
+     scene: "The SUN heats iron clamps as Balanos fits the fallen Erechtheion blocks back into place."}
+  - {year: 1903, peg: sumo, confidence: medium, source: "WP National Library of Greece",
+     event: "National Library moves into the finished Vallianeio building",
+     place: "Panepistimiou Street",
+     scene: "A SUMO wrestler carries the library's books up the steps of the finished Vallianeio building."}
+  - {year: 1904, peg: sewer, confidence: high, source: "cultureisathens.gr; WP Old Parliament House",
+     event: "Sochos's equestrian statue of Kolokotronis is set up",
+     place: "Stadiou Street",
+     scene: "Kolokotronis rides his bronze horse out of a SEWER and onto a pedestal on Stadiou Street."}
+  - {year: 1914, peg: tower, confidence: high, source: "WP Byzantine and Christian Museum",
+     event: "Byzantine Museum is founded",
+     scene: "A stack of icons forms a TOWER in the Academy rooms where the new Byzantine Museum begins."}
+  - {year: 1916, peg: dish, confidence: high, source: "WP Panathenaic Stadium (April)",
+     event: "Verdi's Aida is staged in the Panathenaic Stadium",
+     place: "Panathenaic Stadium",
+     scene: "Aida sings from a giant DISH-shaped stage on the marble track of the Panathenaic Stadium."}
+  - {year: 1923, peg: gnome, confidence: medium, source: "Cos article; Mallouchou gives 1922",
+     event: "Balanos begins to set up the north colonnade of the Parthenon again",
+     place: "Parthenon",
+     scene: "A GNOME crane lifts fallen drums back onto the north colonnade of the Parthenon for Balanos."}
+  - {year: 1926, peg: nacho, confidence: high, source: "WP Gennadius Library (23 April)",
+     event: "Gennadius Library opens",
+     place: "Kolonaki",
+     scene: "Joannes Gennadius stacks his books on a NACHO platter and opens the Gennadius Library."}
+  - {year: 1930, peg: mouse, confidence: medium, source: "historyhit; Byzantine Museum (1926 or 1930)",
+     event: "Byzantine Museum moves into Villa Ilissia",
+     place: "Vasilissis Sofias Avenue",
+     scene: "A MOUSE carries icons from the Academy into Villa Ilissia, the new home of the Byzantine Museum."}
+  - {year: 1931, peg: moth, confidence: medium, source: "WP Benaki Museum (house given 1931)",
+     event: "Benaki Museum opens in the Benakis family house",
+     place: "Vasilissis Sofias Avenue",
+     scene: "A MOTH flutters over Islamic tiles as the Benakis family house opens as the Benaki Museum."}
+  - {year: 1931, peg: moth, confidence: unverified,
+     event: "Athens Conference writes the Athens Charter for the restoration of monuments",
+     scene: "A MOTH eats the old rules as experts in Athens write the Charter for the restoration of monuments."}
+  - {year: 1932, peg: moon, confidence: high, source: "WP Old Royal Palace (25 March)",
+     event: "Tomb of the Unknown Soldier is unveiled at the Old Palace",
+     place: "Syntagma Square",
+     scene: "The MOON lights the carved dying hoplite of the new Tomb of the Unknown Soldier below the Old Palace."}
+  - {year: 1933, peg: mummy, confidence: high, source: "WP Athens Charter (3 to 10 Aug)",
+     event: "CIAM congress of modern architects comes to Athens on the ship Patris",
+     scene: "A MUMMY of old architecture is thrown overboard as Le Corbusier's CIAM congress reaches Athens on the Patris."}
+  - {year: 1939, peg: map, confidence: high, source: "WP National Theatre of Greece",
+     event: "Greek National Opera is founded in the National Theatre",
+     scene: "A MAP of opera houses hangs backstage as the National Theatre founds the Greek National Opera."}
+  - {year: 1940, peg: horse, confidence: disputed, source: "Ariadne journal 1940/41; IbsenStage 1939",
+     event: "Ziller's Municipal Theatre is pulled down for Kotzia Square",
+     place: "Kotzia Square",
+     scene: "Mayor Kotzias sends a HORSE team to pull down Ziller's Municipal Theatre and opens a square."}
+  # economy
+  - {year: 1834, peg: hammer, confidence: medium, source: "EIE Archaeologia (built 1834 to 1835)",
+     event: "Royal Mint and Royal Printing House are built at Klafthmonos",
+     place: "Klafthmonos Square",
+     scene: "A minter's HAMMER strikes the first drachma coins in the new Royal Mint at Klafthmonos."}
+  - {year: 1864, peg: cherry, confidence: high, source: "WP Fix (beer)",
+     event: "Karl Fix founds the Fix brewery in Athens",
+     scene: "Karl Fix drops a CHERRY into the first vat of beer at his new Athens brewery."}
+  - {year: 1873, peg: comb, confidence: high, source: "greeknewsagenda; Greek Reporter",
+     event: "Lavrion Metallurgical Company is set up with Syngros's money",
+     place: "Lavrion",
+     scene: "Andreas Syngros runs a COMB through the old slag heaps and sets up the Lavrion Metallurgical Company."}
+  - {year: 1874, peg: car, confidence: medium, source: "WP Grande Bretagne 1874; Timeline gives 1878",
+     event: "Lampsas buys the Dimitriou mansion and makes it the Hotel Grande Bretagne",
+     place: "Syntagma Square",
+     scene: "Lampsas parks a CAR of luggage at the Dimitriou mansion and hangs out the Grande Bretagne hotel sign."}
+  - {year: 1875, peg: eagle, confidence: high, source: "greeknewsagenda; entreprises-coloniales.fr",
+     event: "Serpieri founds the French Laurium Mines Company",
+     place: "Lavrion",
+     scene: "A French EAGLE carries silver-lead ore out of Kamariza for Serpieri's new Laurium Mines Company."}
+  - {year: 1876, peg: cage, confidence: high, source: "WP Athens Stock Exchange",
+     event: "Athens Stock Exchange starts to trade",
+     scene: "Brokers shout from a CAGE in the first trading room of the Athens Stock Exchange."}
+  - {year: 1886, peg: fish, confidence: unverified,
+     event: "Varvakios central market opens on Athinas Street",
+     place: "Athinas Street",
+     scene: "A FISH seller slaps the first catch on the marble counter of the new Varvakios central market."}
+  - {year: 1893, peg: palm, confidence: unverified,
+     event: "Bank of Athens is founded",
+     scene: "A banker counts gold coins into the PALM of his hand at the counter of the new Bank of Athens."}
+  - {year: 1902, peg: sun, confidence: medium, source: "WP Titan Cement (plant not stated)",
+     event: "Titan cement company is founded and builds a kiln at Eleusis",
+     place: "Eleusis",
+     scene: "The SUN bakes grey cement as Kanellopoulos fires the first Titan kiln at Eleusis."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "WP Piraeus",
+     event: "Piraeus Port Committee is set up",
+     place: "Piraeus",
+     scene: "A sailor gets a TATTOO of an anchor as the new Piraeus Port Committee takes charge of the harbour."}
+  - {year: 1919, peg: tuba, confidence: high, source: "WP Timeline of Athens",
+     event: "Athens Chamber of Commerce and Industry is founded",
+     scene: "A TUBA blasts as merchants sign the founding charter of the Athens Chamber of Commerce and Industry."}
+  - {year: 1922, peg: nun, confidence: high, source: "WP Timeline of Athens",
+     event: "To Vima newspaper starts to publish in Athens",
+     scene: "A NUN buys the first copy of To Vima from a newsboy in Syntagma Square."}
+  - {year: 1923, peg: gnome, confidence: high, source: "WP Timeline of Athens",
+     event: "Vradyni evening newspaper starts to publish",
+     scene: "A GNOME rolls the first evening edition of Vradyni off the press."}
+  - {year: 1926, peg: nacho, confidence: high, source: "WP Hellenic Electric Railways",
+     event: "British Power group buys the Piraeus railway; it becomes Hellenic Electric Railways",
+     scene: "A British financier pays for the Piraeus railway with a NACHO, and it becomes Hellenic Electric Railways."}
+  - {year: 1930, peg: mouse, confidence: high, source: "WP Piraeus",
+     event: "Piraeus Port Authority is set up",
+     place: "Piraeus",
+     scene: "A ship's MOUSE signs the papers that set up the Piraeus Port Authority."}
+  - {year: 1930, peg: mouse, confidence: high, source: "WP Hotel Grande Bretagne (November)",
+     event: "Grande Bretagne opens its new wing on Panepistimiou Street",
+     place: "Syntagma Square",
+     scene: "A MOUSE in a bellboy's cap opens the doors of the new Grande Bretagne wing on Panepistimiou Street."}
+  - {year: 1938, peg: movie, confidence: high, source: "WP: Athens Radio Station (1938, Zappeion)",
+     event: "The Athens Radio Station starts to broadcast from studios in the Zappeion",
+     place: "Zappeion",
+     scene: "A MOVIE soundtrack crackles out of the new microphones in the Zappeion as Athens Radio goes on air."}
+  # society
+  - {year: 1833, peg: mummy, confidence: high, source: "ucm.es; Patras paper (29 June OS)",
+     event: "Kleanthis and Schaubert's plan for the new Athens is adopted",
+     scene: "Kleanthis and Schaubert unroll their city plan over a MUMMY of old Ottoman lanes, and the king adopts it."}
+  - {year: 1834, peg: hammer, confidence: high, source: "EIE Archaeologia (18 Sept)",
+     event: "Klenze's cheaper revision of the city plan is approved",
+     scene: "Leo von Klenze takes a HAMMER to the wide avenues of the first plan and approves a cheaper city."}
+  - {year: 1837, peg: mug, confidence: high, source: "WP First Cemetery of Athens",
+     event: "First Cemetery of Athens opens",
+     place: "Mets",
+     scene: "A gravedigger leaves a MUG of wine on the first grave in the new First Cemetery of Athens."}
+  - {year: 1837, peg: mug, confidence: high, source: "WP National Technical University of Athens",
+     event: "Royal School of Arts, later the Polytechnic, is founded",
+     scene: "A craftsman stamps a clay MUG at the first Sunday class of the Royal School of Arts."}
+  - {year: 1846, peg: roach, confidence: high, source: "WP Timeline of Athens",
+     event: "Omonia Square is laid out as Palace Square",
+     place: "Omonia",
+     scene: "A ROACH runs around the stakes as surveyors lay out Palace Square, later Omonia."}
+  - {year: 1854, peg: lawyer, confidence: high, source: "WP Old Parliament House (October)",
+     event: "The Kontostavlos house, seat of parliament, burns down",
+     place: "Stadiou Street",
+     scene: "A LAWYER's candle tips over, and the Kontostavlos house where parliament sits burns to the ground."}
+  - {year: 1854, peg: lawyer, confidence: high, source: "Lausanne Project; hrcak.srce.hr (toll differs)",
+     event: "Cholera from the French troops kills thousands in Piraeus and Athens",
+     place: "Piraeus",
+     scene: "A French army LAWYER drinks from a Piraeus well and spreads cholera that kills thousands."}
+  - {year: 1857, peg: log, confidence: medium, source: "EIE Archaeologia (Varvakeio Lyceum)",
+     event: "Varvakeio school building is built",
+     scene: "Students sit on a LOG bench in the first class of the new Varvakeio school building."}
+  - {year: 1891, peg: boot, confidence: high, source: "WP Panellinios G.S. (20 Feb)",
+     event: "Panellinios gymnastics club is founded",
+     scene: "A gymnast vaults over a giant BOOT at the founding of the Panellinios club."}
+  - {year: 1893, peg: palm, confidence: high, source: "WP Ethnikos G.S. Athens (23 May)",
+     event: "Ethnikos gymnastics club is founded",
+     scene: "An athlete does a handstand on one PALM to mark the founding of the Ethnikos gymnastics club."}
+  - {year: 1895, peg: bell, confidence: high, source: "WP Karaiskakis Stadium",
+     event: "Neo Faliro velodrome is built, later the Karaiskakis Stadium",
+     place: "Neo Faliro",
+     scene: "A cyclist rings his BELL on the first lap of the new Neo Faliro velodrome."}
+  - {year: 1896, peg: peach, confidence: high, source: "WP Lavrio",
+     event: "Lavrion miners strike; company guards kill two workers",
+     place: "Lavrion",
+     scene: "Lavrion miners throw a PEACH at the company guards, guards shoot two strikers, and the miners wreck the offices."}
+  - {year: 1909, peg: soap, confidence: high, source: "WP Presidential Mansion (Christmas Eve)",
+     event: "Fire destroys much of the Royal Palace",
+     place: "Syntagma Square",
+     scene: "A SOAP fire on Christmas Eve races through the halls of the Royal Palace and guts them."}
+  - {year: 1916, peg: dish, confidence: high, source: "WP Tatoi Palace (July)",
+     event: "Arson fire at Tatoi kills sixteen people",
+     place: "Tatoi",
+     scene: "An arsonist throws a burning DISH of oil into the Tatoi woods; the fire kills sixteen people."}
+  - {year: 1922, peg: nun, confidence: high, source: "WP Kaisariani",
+     event: "A refugee camp is set up at Kaisariani",
+     place: "Kaisariani",
+     scene: "A NUN pitches the first tent for Asia Minor refugees on the slopes of Kaisariani."}
+  - {year: 1922, peg: nun, confidence: high, source: "WP Leoforos Alexandras Stadium (8 March)",
+     event: "Leoforos Alexandras stadium opens in Ampelokipoi",
+     place: "Ampelokipoi",
+     scene: "A NUN kicks off the first match at the new Leoforos Alexandras stadium."}
+  - {year: 1923, peg: gnome, confidence: high, source: "WP Nea Ionia",
+     event: "Refugees from Pisidia found Nea Ionia",
+     place: "Nea Ionia",
+     scene: "A GNOME weaves the first carpet on a loom in the new refugee town of Nea Ionia."}
+  - {year: 1923, peg: gnome, confidence: medium, source: "openedition CEB (April)",
+     event: "First refugee housing at Vyronas on the slope of Hymettus",
+     place: "Vyronas",
+     scene: "A GNOME hands out keys to the first refugee houses on the slopes of Hymettus at Vyronas."}
+  - {year: 1923, peg: gnome, confidence: high, source: "WP Piraeus",
+     event: "Ethnikos Piraeus football club is founded",
+     place: "Piraeus",
+     scene: "A GNOME in blue and white founds the Ethnikos Piraeus football club."}
+  - {year: 1924, peg: hanger, confidence: high, source: "WP AEK Athens F.C. (13 April)",
+     event: "Refugees from Constantinople found AEK in a shop near Omonia",
+     place: "Omonia",
+     scene: "Constantinople refugees hang the first yellow-black AEK shirt on a HANGER in a sports shop near Omonia."}
+  - {year: 1925, peg: nail, confidence: disputed, source: "WP Piraeus 1925; WP Olympiacos 16 May 1924",
+     event: "Olympiacos football club is founded in Piraeus",
+     place: "Piraeus",
+     scene: "Founders NAIL a red and white crest to a Piraeus cafe wall and found Olympiacos."}
+  - {year: 1925, peg: nail, confidence: high, source: "WP Athens College (October)",
+     event: "Athens College opens in a rented house on Androu Street",
+     scene: "A teacher hammers a NAIL to hang the bell of the new Athens College on Androu Street."}
+  - {year: 1926, peg: nacho, confidence: high, source: "WP Nea Smyrni",
+     event: "Building of the Nea Smyrni refugee settlement starts",
+     place: "Nea Smyrni",
+     scene: "Smyrna refugees share a NACHO as they lay the first foundations of Nea Smyrni."}
+  - {year: 1927, peg: ink, confidence: medium, source: "WP Nikaia, Attica",
+     event: "Proodeftiki football club is founded in Kokkinia",
+     place: "Kokkinia",
+     scene: "Refugee boys sign the Proodeftiki club rules in INK in a Kokkinia coffee house."}
+  - {year: 1928, peg: knife, confidence: high, source: "CDC Emerging Infectious Diseases (Louis 2012)",
+     event: "Dengue epidemic: most of Athens falls ill and over a thousand die",
+     scene: "A mosquito as big as a KNIFE stabs half of Athens with dengue fever, and over a thousand people die."}
+  - {year: 1929, peg: knob, confidence: high, source: "WP Athens College",
+     event: "Athens College moves to Psychiko; Venizelos opens Benaki Hall",
+     place: "Psychiko",
+     scene: "Venizelos turns the door KNOB of Benaki Hall and opens the new Athens College campus at Psychiko."}
+  - {year: 1929, peg: knob, confidence: medium, source: "WP Timeline of Athens",
+     event: "Garden suburb of Psychiko is laid out",
+     place: "Psychiko",
+     scene: "A gardener turns a KNOB on a sprinkler, and green villa plots of Psychiko spread over the hill."}
+  - {year: 1930, peg: mouse, confidence: high, source: "WP AEK Athens F.C. (November)",
+     event: "AEK plays its first home game at Nea Filadelfeia",
+     place: "Nea Filadelfeia",
+     scene: "A MOUSE runs onto the pitch in the first AEK home game at Nea Filadelfeia, a draw with Olympiacos."}
+  - {year: 1932, peg: moon, confidence: medium, source: "WP Timeline of Athens",
+     event: "Garden suburb of Filothei is laid out",
+     place: "Filothei",
+     scene: "The MOON rises over new villa plots as Filothei is laid out north of the city."}
+  - {year: 1933, peg: mummy, confidence: high, source: "WP Kaisariani; WP Nikaia, Attica",
+     event: "Kaisariani and Nea Kokkinia become separate municipalities",
+     place: "Kaisariani",
+     scene: "A MUMMY unwraps two new town seals, and Kaisariani and Nea Kokkinia become municipalities of their own."}
+  - {year: 1935, peg: mill, confidence: high, source: "WP Timeline of Athens",
+     event: "Refugee flats, the Prosfygika, are built on Alexandras Avenue",
+     place: "Alexandras Avenue",
+     scene: "A concrete MILL pours the modern refugee blocks of the Prosfygika on Alexandras Avenue."}
+  - {year: 1938, peg: movie, confidence: medium, source: "WP Piraeus",
+     event: "School that becomes the University of Piraeus is founded",
+     place: "Piraeus",
+     scene: "Students watch a MOVIE about trade in the first lecture of the new Piraeus school of commerce."}
+  - {year: 1940, peg: horse, confidence: high, source: "WP Nikaia, Attica",
+     event: "Kokkinia takes the new name Nikaia",
+     place: "Kokkinia",
+     scene: "A HORSE carries the new town sign NIKAIA into Kokkinia and kicks the old sign down."}
+  - {year: 1944, peg: warrior, confidence: high, source: "JTA; Jewish Virtual Library (24 March)",
+     event: "Germans trap Athens Jews in the synagogue and send them to Haidari",
+     place: "Melidoni Street",
+     scene: "A German WARRIOR locks the synagogue doors on Jews who come for matzah flour and trucks them to Haidari."}
+world_refs:
+  - {year: 1834, event: "Athens becomes the capital of Greece", cell: eastern_europe_politics_1800_1945}
+  - {year: 1836, event: "Society for the Promotion of Education; Arsakeion", cell: eastern_europe_society_1800_1945}
+  - {year: 1837, event: "University of Athens opens", cell: eastern_europe_society_1800_1945}
+  - {year: 1841, event: "National Bank of Greece opens in Athens", cell: eastern_europe_economy_1800_1945}
+  - {year: 1842, event: "Foundation stone of the Athens Observatory", cell: eastern_europe_science_1800_1945}
+  - {year: 1843, event: "Revolution of 3 September in front of the palace", cell: eastern_europe_politics_1800_1945}
+  - {year: 1843, event: "Gartner's Royal Palace is complete", cell: eastern_europe_arts_1800_1945}
+  - {year: 1846, event: "Athens Observatory building complete", cell: eastern_europe_science_1800_1945}
+  - {year: 1859, event: "First Zappas Olympics in Athens", cell: eastern_europe_society_1800_1945}
+  - {year: 1862, event: "King Otto is deposed", cell: eastern_europe_politics_1800_1945}
+  - {year: 1864, event: "Lavrion mining boom from old slag", cell: eastern_europe_economy_1800_1945}
+  - {year: 1869, event: "Athens to Piraeus railway opens", cell: eastern_europe_economy_1800_1945}
+  - {year: 1870, event: "Second Zappas Olympics in the Panathenaic Stadium", cell: eastern_europe_society_1800_1945}
+  - {year: 1875, event: "Third Zappas Olympics in Athens", cell: eastern_europe_society_1800_1945}
+  - {year: 1885, event: "Hansen's Academy of Athens building complete", cell: eastern_europe_arts_1800_1945}
+  - {year: 1888, event: "Zappeion opens", cell: eastern_europe_arts_1800_1945}
+  - {year: 1896, event: "First modern Olympic Games open in Athens", cell: eastern_europe_society_1800_1945}
+  - {year: 1896, event: "Spyridon Louis wins the Olympic marathon", cell: eastern_europe_society_1800_1945}
+  - {year: 1896, event: "Hajos wins the Olympic swim in the bay at Piraeus", cell: eastern_europe_society_1800_1945}
+  - {year: 1896, event: "Olympic Hymn first sung in Athens", cell: eastern_europe_arts_1800_1945}
+  - {year: 1902, event: "Stais sees a gear in the Antikythera bronze", cell: eastern_europe_science_1800_1945}
+  - {year: 1906, event: "Intercalated Olympic Games in Athens", cell: eastern_europe_society_1800_1945}
+  - {year: 1908, event: "Panathinaikos founded", cell: eastern_europe_society_1800_1945}
+  - {year: 1909, event: "Goudi coup", cell: eastern_europe_politics_1800_1945}
+  - {year: 1915, event: "Golfo, first Greek feature film, premieres", cell: eastern_europe_arts_1800_1945}
+  - {year: 1916, event: "Noemvriana", cell: eastern_europe_politics_1800_1945}
+  - {year: 1922, event: "Execution of the Six", cell: eastern_europe_politics_1800_1945}
+  - {year: 1922, event: "Refugees from Asia Minor flood into Athens", cell: eastern_europe_society_1800_1945}
+  - {year: 1923, event: "Refugee Settlement Commission", cell: eastern_europe_economy_1800_1945}
+  - {year: 1928, event: "Bank of Greece opens", cell: eastern_europe_economy_1800_1945}
+  - {year: 1932, event: "National Theatre opens", cell: eastern_europe_arts_1800_1945}
+  - {year: 1940, event: "Italy invades Greece; Metaxas says No", cell: eastern_europe_politics_1800_1945}
+  - {year: 1941, event: "Great Famine begins in occupied Athens", cell: eastern_europe_society_1800_1945}
+  - {year: 1941, event: "SS Kurtulus brings Turkish food to Athens", cell: eastern_europe_society_1800_1945}
+  - {year: 1942, event: "Swedish Red Cross wheat ships", cell: eastern_europe_society_1800_1945}
+  - {year: 1944, event: "German forces leave Athens", cell: eastern_europe_politics_1800_1945}
+  - {year: 1944, event: "Dekemvriana", cell: eastern_europe_politics_1800_1945}
+out_refs:
+  - {year: 1835, event: "King Otto comes of age and the regency ends", reason: "royal court"}
+  - {year: 1844, event: "First Greek constitution adopted", reason: "national law"}
+  - {year: 1863, event: "George I arrives as king of the Greeks", reason: "royal accession"}
+  - {year: 1893, event: "Trikoupis declares Greece bankrupt", reason: "national finance"}
+  - {year: 1917, event: "Venizelos returns to power in Athens", reason: "national government"}
+  - {year: 1924, event: "Republic proclaimed in the parliament house", reason: "national government"}
+  - {year: 1929, event: "Building code and law on flats (horizontal ownership)", reason: "national law"}
+  - {year: 1933, event: "Plastiras coup attempt after the election", reason: "national coup"}
+  - {year: 1934, event: "Balkan Pact signed in Athens", reason: "treaty"}
+  - {year: 1935, event: "Venizelist coup attempt", reason: "national coup"}
+  - {year: 1935, event: "Monarchy restored; George II returns", reason: "royal court"}
+  - {year: 1936, event: "Metaxas sets up the Fourth of August regime", reason: "national coup"}
