@@ -1,0 +1,712 @@
+# City: Vienna x 1529 to 1683 (first Ottoman siege to second siege). DRAFT 2026-12-02.
+# Area: the city of Vienna, all 23 districts (Innere Stadt, Leopoldstadt, Wieden, Hernals, Simmering, Floridsdorf, ...),
+# plus Klosterneuburg abbey. Mayerling, Laxenburg, Wiener Neustadt, Baden and Bratislava are out.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"). Court and national events -> out_refs.
+# World-grid events -> world_refs. Dates: memory pass + web check (16 of 45 searches; no unauthorised book copies).
+# Main sources: Wien Geschichte Wiki (city archive, Czeike lexicon; WGW), de.wikipedia.org (WP de), en.wikipedia.org,
+# University of Vienna history site, Austria-Forum, Getty, Wellcome Collection.
+# Calendar: Gregorian from October 1583; no card here sits on a year edge.
+# A building -> its opening, consecration or completion; a work -> its first public appearance; a phase -> its start.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1529, peg: knob, confidence: high, source: "WGW: Niederbrennung der Vorstädte (1529)",
+     event: "Defenders burn the suburbs before the Ottoman army arrives",
+     place: "Kärntnertor suburbs",
+     scene: "A flaming KNOB rolls out of the Kärntnertor through the suburbs and burns every house, so the Ottomans find no cover."}
+  - {year: 1531, peg: moth, confidence: high, source: "WGW: Ordnung der Wächter auf den Stadtmauern",
+     event: "City order sets paid watchmen on the walls and gates",
+     place: "Stubentor",
+     scene: "A MOTH in a watchman's helmet takes its post on the Stubentor wall, hired under the new council order to guard gates."}
+  - {year: 1531, peg: moth, confidence: high, source: "WP de: Dominikanerbastei; WGW: Burgtor",
+     event: "First bastions begun as earthworks at the Dominican convent and the Hofburg",
+     place: "Dominican convent",
+     scene: "A giant MOTH shovels earth into the first bastion beside the Dominican convent, the start of a new ring of bastions."}
+  - {year: 1544, peg: warrior, confidence: high, source: "WP de: Dominikanerbastei; Wiener Stadtmauer",
+     event: "The Dominican bastion is faced with masonry and the Löwelbastei is built",
+     place: "Löwelbastei",
+     scene: "A WARRIOR mason faces the Dominican earth bank with stone, then walls up the new Löwelbastei by the Landhaus."}
+  - {year: 1546, peg: roach, confidence: medium, source: "WGW: Burgtor (Stadtbefestigung) (1546/47)",
+     event: "Burgbastei strengthened; the Burgtor gate cut through it",
+     place: "Burgbastei",
+     scene: "A ROACH bores a gate through the strengthened Burgbastei, and the new Burgtor takes the place of the old Widmertor."}
+  - {year: 1558, peg: wolf, confidence: high, source: "WGW: Neutor; Neutorbastei",
+     event: "Neutor gate built; new Elend and Neutor bastions begun by the arsenal",
+     place: "Neutor",
+     scene: "A WOLF digs the new Neutor gate through the Danube-side wall, and two new bastions rise around it."}
+  - {year: 1561, peg: jet, confidence: high, source: "WGW: Stubenbastei",
+     event: "Long curtain wall built from the Dominican bastion to the Braunbastei",
+     place: "Stubentor",
+     scene: "A JET drags a long brick curtain wall from the Dominican bastion to the Braunbastei and pins it at the Stubentor."}
+  - {year: 1569, peg: ship, confidence: high, source: "WGW: Stadtguardia",
+     event: "The day and night watches merge into the Stadtguardia, a paid city garrison",
+     place: "Salzgries",
+     scene: "A SHIP unloads paid soldiers on the Salzgries quay, and they march in as the new Stadtguardia of Vienna."}
+  - {year: 1579, peg: cowboy, confidence: high, source: "WGW: Sturmpetition und Bürgerlibell (1579)",
+     event: "Thousands of citizens crowd the Burghof with a petition for Protestant worship",
+     place: "Burghof",
+     scene: "A COWBOY herds thousands of burghers into the Hofburg courtyard to hand Archduke Ernst their petition for Lutheran sermons."}
+  - {year: 1581, peg: foot, confidence: medium, source: "WGW: Kaiserliches Zeughaus (Unteres Arsenal)",
+     event: "Two new imperial gun arsenals stand by the Seilerstätte",
+     place: "Seilerstätte",
+     scene: "A giant FOOT stamps out two new gun-making halls by the Seilerstätte: the lower imperial arsenal."}
+  - {year: 1584, peg: fairy, confidence: high, source: "WGW: Kaiserliches Zeughaus (Oberes Arsenal)",
+     event: "Work begins on the upper imperial arsenal on the Renngasse",
+     place: "Renngasse",
+     scene: "A FAIRY waves cannons into the new upper arsenal on the Renngasse, built on the site of the Salzburger Hof."}
+  - {year: 1602, peg: sun, confidence: high, source: "WGW: Judenschanze",
+     event: "First ravelin of Vienna built before the Biberbastei",
+     place: "Biberbastei",
+     scene: "The SUN bakes the first free-standing ravelin of Vienna hard in front of the Biberbastei, later named the Judenschanze."}
+  - {year: 1619, peg: tuba, confidence: high, source: "WGW: Sturmpetition (1619)",
+     event: "Protestant lords of the estates press Ferdinand II in the Hofburg (Sturmpetition)",
+     place: "Hofburg",
+     scene: "A TUBA blasts in Ferdinand's Hofburg room as Protestant lords crowd round him and demand freedom of worship."}
+  - {year: 1619, peg: tuba, confidence: high, source: "WGW: Blockade durch Graf Thurn (1619)",
+     event: "Count Thurn's Bohemian army blockades Vienna",
+     place: "Kaiserebersdorf",
+     scene: "Count Thurn's TUBA sounds from his Kaiserebersdorf headquarters as the Bohemian army camps before the walls and cuts the roads."}
+  - {year: 1619, peg: tuba, confidence: high, source: "WGW: Kämpfe vor den Toren Wiens (Oktober 1619)",
+     event: "Bethlen's and Thurn's armies fight imperial troops before the city gates",
+     place: "Danube bridges",
+     scene: "A TUBA calls Hungarians and Bohemians to the autumn skirmish against imperial troops in the fields before the city gates."}
+  - {year: 1637, peg: mug, confidence: medium, source: "WGW: Ravelins; Augustinerravelin (c. date)",
+     event: "Work begins on the ring of eleven ravelins (Augustinerravelin)",
+     place: "Augustinerbastei",
+     scene: "A MUG of mortar seals the first stones of the Augustinerravelin, the start of a ring of ravelins around the walls."}
+  - {year: 1645, peg: railway, confidence: high, source: "WP de: Geschichte Wiens; WGW: Brigittakapelle",
+     event: "Torstensson's Swedes take the Wolfsschanze at the Danube bridges",
+     place: "Wolfsschanze, Floridsdorf",
+     scene: "A Swedish RAILWAY train rams the Wolfsschanze at the Danube bridges, and Torstensson's troops take the fort in sight of Vienna."}
+  - {year: 1646, peg: roach, confidence: high, source: "WGW: Rumorwache",
+     event: "The Rumorwache, a new watch corps, starts to patrol the streets",
+     place: "Innere Stadt",
+     scene: "A ROACH in a guard's helmet leads the new Rumorwache patrol through the night lanes to stop brawls."}
+  - {year: 1646, peg: roach, confidence: high, source: "WGW: Wasserschanze",
+     event: "Wasserschanze ravelin built, with a bridge to the Fischertor",
+     place: "Fischertor",
+     scene: "A ROACH crawls over the new bridge from the Fischertor to the Wasserschanze, the ravelin by the Danube arm."}
+  - {year: 1660, peg: cheese, confidence: high, source: "WGW: Burgtor (Stadtbefestigung)",
+     event: "New Burgtor gate opens in the curtain beside the Burgravelin",
+     place: "Burgtor",
+     scene: "A giant CHEESE wheel rolls through the new brick-faced Burgtor in the curtain wall beside the finished Burgravelin."}
+  - {year: 1662, peg: chain, confidence: medium, source: "WP de: Rotenturmtor",
+     event: "New outworks with two main gates built before the Rotenturmtor",
+     place: "Rotenturmtor",
+     scene: "A CHAIN locks the two new outer gates of the Rotenturmtor works by the Danube channel."}
+  - {year: 1671, peg: cat, confidence: high, source: "WGW: Zucht- und Arbeitshaus (2)",
+     event: "Workhouse and house of correction set up in the emptied ghetto",
+     place: "Leopoldstadt",
+     scene: "A CAT locks the door of the new workhouse in the Leopoldstadt, three empty ghetto houses joined into one prison of labour."}
+  - {year: 1671, peg: cat, confidence: high, source: "WP de: Franz III. Nadasdy (30 April 1671, Altes Rathaus)",
+     event: "Count Ferenc Nadasdy is beheaded in the Vienna town hall for the magnate conspiracy",
+     place: "Altes Rathaus, Wipplingerstrasse",
+     scene: "A black CAT swings the executioner's sword in the old town hall on Wipplingerstrasse and beheads the conspirator Count Nadasdy."}
+  - {year: 1673, peg: comb, confidence: medium, source: "WGW: Kärntner Schanze",
+     event: "Kärntner ravelin completed before the Kärntnertor curtain",
+     place: "Kärntnertor",
+     scene: "A giant COMB rakes the earth into the Kärntner ravelin before the Kärntnertor curtain and pats its brick face smooth."}
+  - {year: 1677, peg: cake, confidence: high, source: "WGW: Kaiserliches Zeughaus (Unteres Arsenal)",
+     event: "Montecuccoli rebuilds the lower imperial arsenal",
+     place: "Seilerstätte",
+     scene: "Montecuccoli cuts a CAKE shaped like a gun foundry and rebuilds the old lower arsenal by the Seilerstätte."}
+  - {year: 1680, peg: vase, confidence: high, source: "WP de: Johann Andreas von Liebenberg",
+     event: "Johann Andreas von Liebenberg becomes mayor",
+     place: "Old town hall, Wipplingerstrasse",
+     scene: "A VASE rolls the mayor's chain onto Liebenberg's neck in the old town hall on the Wipplingerstrasse."}
+  - {year: 1683, peg: foam, confidence: high, source: "en.wikipedia.org: Battle of Vienna (14 July)",
+     event: "Kara Mustafa's army surrounds Vienna and opens the siege",
+     place: "Wienerberg",
+     scene: "A wave of FOAM rolls Ottoman tents around Vienna from the Wienerberg to the Danube, and Kara Mustafa opens the siege."}
+  - {year: 1683, peg: foam, confidence: high, source: "WGW: Schwarzspanierkloster",
+     event: "Starhemberg burns the suburbs and the Schwarzspanier monastery to clear the glacis",
+     place: "Schottentor glacis",
+     scene: "Starhemberg sprays burning FOAM over the suburbs and the Schwarzspanier monastery so the Ottomans find no cover on the glacis."}
+  - {year: 1683, peg: foam, confidence: high, source: "WP de: Leopoldstadt; Leopoldskirche",
+     event: "Ottomans overrun and burn the Leopoldstadt",
+     place: "Leopoldstadt",
+     scene: "Ottoman soldiers ride a FOAM flood over the Danube arm into the Leopoldstadt and burn its houses and the Leopold church."}
+  - {year: 1683, peg: foam, confidence: high, source: "WGW: Kaiserliches Zeughaus (Unteres Arsenal)",
+     event: "An Ottoman bomb falls into the arsenal yard but does not explode",
+     place: "Lower arsenal",
+     scene: "A bomb lands in the arsenal yard and sinks deep, and wet FOAM chokes its fuse, so the powder store does not blow up."}
+  - {year: 1683, peg: foam, confidence: high, source: "WGW: Türkenhaus; Burgravelin",
+     event: "Janissaries storm the Löwelbastei and plant standards on it",
+     place: "Löwelbastei",
+     scene: "Janissaries surf a wave of FOAM up the Löwelbastei and plant two standards on top before the defenders throw them back."}
+  - {year: 1683, peg: foam, confidence: high, source: "WP de: Johann Andreas von Liebenberg",
+     event: "Mayor Liebenberg dies of illness during the siege",
+     place: "Old town hall",
+     scene: "Mayor Liebenberg sinks under a FOAM of sickness and dies inside the besieged city two days before the relief."}
+  - {year: 1683, peg: foam, confidence: high, source: "Austria-Forum: Kolschitzky (scout in the siege)",
+     event: "Kolschitzky slips through the Ottoman lines as a scout and messenger",
+     place: "Siege lines",
+     scene: "Kolschitzky in Turkish dress hides under a FOAM of camp smoke, slips through the siege lines and brings Lorraine's answer back."}
+  # science
+  - {year: 1530, peg: mouse, confidence: high, source: "WP de: Bürgerspital (Wien)",
+     event: "The citizens' hospital moves into the empty St Clare convent inside the walls",
+     place: "St Clare convent",
+     scene: "A MOUSE carries the sick from the burnt hospital outside the Kärntnertor into the empty St Clare convent within the walls."}
+  - {year: 1537, peg: mug, confidence: high, source: "WP de: Kaiserspital; Austria-Forum",
+     event: "Court hospital (later Kaiserspital) founded beside the Hofburg",
+     place: "Ballhausplatz",
+     scene: "A steaming MUG of broth opens the new court hospital in a house between the Minorite church and the Hofburg."}
+  - {year: 1537, peg: mug, confidence: medium, source: "WGW: Lusthaus (1537/38); WP de: Prater (1538)",
+     event: "The straight Hauptallee is laid out through the Prater",
+     place: "Prater",
+     scene: "A rolling MUG cuts a straight line through the Prater woods and leaves the long Hauptallee behind it."}
+  - {year: 1540, peg: horse, confidence: high, source: "WGW: Lazarett (Pfarre)",
+     event: "Plague hospital (Lazarett) set up in the fields of the Alsergrund",
+     place: "Alsergrund",
+     scene: "A HORSE cart brings plague victims to the new Lazarett in the Alsergrund fields, which replaces the old hospital."}
+  - {year: 1544, peg: warrior, confidence: high, source: "WGW: St. Ulrich, Hofwasserleitung",
+     event: "Court water pipe from St Ulrich feeds fountains in the Hofburg garden",
+     place: "St Ulrich",
+     scene: "A WARRIOR digs a pipe trench from the springs of St Ulrich to the Hofburg pleasure garden, and water games start to play."}
+  - {year: 1547, peg: rock, confidence: high, source: "WP de: Augustin Hirschvogel; WGW: Neutorbastei",
+     event: "Hirschvogel and Wolmuet draw the first measured plans of Vienna",
+     place: "Glacis",
+     scene: "Augustin Hirschvogel climbs a ROCK on the glacis and measures every wall angle for the first exact plan of Vienna."}
+  - {year: 1552, peg: lion, confidence: high, source: "WP de: Soliman (Elefant); Kaiserebersdorf",
+     event: "Soliman, the first elephant in Vienna, arrives for the Kaiserebersdorf menagerie",
+     place: "Kaiserebersdorf",
+     scene: "A LION in the new Kaiserebersdorf menagerie roars as Soliman, the first elephant in Vienna, walks in through the gate."}
+  - {year: 1553, peg: llama, confidence: high, source: "Search: wien.gv.at water history (Siebenbrunn)",
+     event: "Siebenbrunn court water pipe brings spring water to the Hofburg",
+     place: "Siebenbrunn, Margareten",
+     scene: "A LLAMA trots beside the new Siebenbrunn pipe and carries spring water from Margareten to the Hofburg."}
+  - {year: 1565, peg: jelly, confidence: high, source: "Search: wien.gv.at Hernalser Wasserleitung",
+     event: "Hernals water pipe, the first city water pipe, reaches the Hoher Markt",
+     place: "Hoher Markt",
+     scene: "JELLY wobbles in the well-house on the Hoher Markt as the first city water pipe pours in spring water from Hernals."}
+  - {year: 1573, peg: comb, confidence: high, source: "WGW: Alpengarten; WP de: Carolus Clusius",
+     event: "Clusius lays out the first alpine garden in Austria",
+     place: "Court garden",
+     scene: "Clusius uses a COMB to rake the beds of the first alpine garden in Vienna, full of mountain plants for Maximilian II."}
+  - {year: 1576, peg: cage, confidence: high, source: "Search: zobodat Sydowia / OeBoZ (Clusius)",
+     event: "Clusius plants the first horse chestnut in Vienna, from Constantinople",
+     place: "Court garden",
+     scene: "Clusius opens a CAGE of seeds sent from Constantinople and plants the first horse chestnut tree in Vienna."}
+  - {year: 1598, peg: beehive, confidence: high, source: "WP de: Donaukanal (1598 to 1600)",
+     event: "The Danube channel beside the city is regulated for the first time",
+     place: "Donaukanal",
+     scene: "A BEEHIVE of workers digs and straightens the Danube channel beside the city walls for the first time."}
+  - {year: 1614, peg: tower, confidence: high, source: "WP de: Krankenhaus der Barmherzigen Brüder Wien",
+     event: "Brothers of Mercy open their hospital with twelve beds",
+     place: "Taborstrasse",
+     scene: "A TOWER of twelve beds rises in the Taborstrasse as Brother Gabriel Ferrara opens the hospital of the Brothers of Mercy."}
+  - {year: 1638, peg: movie, confidence: high, source: "WP de: Graben (Wien)",
+     event: "New fire ordinance; pipe fountains built on the Freyung and the Graben",
+     place: "Freyung",
+     scene: "A MOVIE projector sprays water from the new pipe fountains on the Freyung and the Graben under the fire ordinance."}
+  - {year: 1650, peg: lasso, confidence: high, source: "WGW: Schottenfelder Hofwasserleitung",
+     event: "Schottenfeld court water pipe supplies the Hofburg and city palaces",
+     place: "Schottenfeld",
+     scene: "A LASSO of lead pipe loops from the Schottenfeld springs to the Hofburg and the Scots abbey on the Freyung."}
+  - {year: 1657, peg: log, confidence: high, source: "WGW: Kontumazhof",
+     event: "The city builds the Kontumazhof quarantine house",
+     place: "Alsergrund",
+     scene: "A LOG raft carries plague suspects to the new Kontumazhof, the quarantine house the city pays for in the Alsergrund."}
+  - {year: 1670, peg: goose, confidence: high, source: "WGW: Abensperg-Traun-Palais",
+     event: "Abensperg-Traun palace gets the first private house water pipe",
+     place: "Abensperg-Traun palace",
+     scene: "A GOOSE drinks from the first private water tap in Vienna, inside the new Abensperg-Traun palace near the Freyung."}
+  # religion
+  - {year: 1530, peg: mouse, confidence: high, source: "WP de: Johann Fabri",
+     event: "Johann Fabri becomes bishop of Vienna",
+     place: "St Stephen's",
+     scene: "A MOUSE carries the mitre up the aisle of St Stephen's to Johann Fabri, the hammer of heretics."}
+  - {year: 1531, peg: moth, confidence: medium, source: "WP de: Annakirche (Wien)",
+     event: "Poor Clares move into the St Anne house after losing their convent",
+     place: "Annagasse",
+     scene: "A MOTH leads the Poor Clares from their lost St Clare convent to their new home in the St Anne house."}
+  - {year: 1532, peg: moon, confidence: high, source: "WGW: Pauluskapelle",
+     event: "Mayor Wolfgang Treu's St Paul chapel is finished beside the citizens' hospital",
+     place: "Bürgerspital",
+     scene: "A MOON-faced mason sets the last stone of Mayor Treu's St Paul chapel beside the citizens' hospital."}
+  - {year: 1541, peg: radio, confidence: high, source: "WP de: Friedrich Nausea",
+     event: "Friedrich Nausea succeeds Fabri as bishop of Vienna",
+     place: "St Stephen's",
+     scene: "A RADIO in St Stephen's announces Friedrich Nausea, Fabri's coadjutor, as the new bishop of Vienna."}
+  - {year: 1551, peg: wallet, confidence: high, source: "WGW: Jesuiten; WP de: Jesuitenkolleg Wien",
+     event: "The first Jesuits arrive in Vienna",
+     place: "Innere Stadt",
+     scene: "Ferdinand pays from his WALLET, and the first Jesuit fathers arrive in Vienna to fight the Reformation."}
+  - {year: 1554, peg: lawyer, confidence: high, source: "WP de: Kirche am Hof (Wien)",
+     event: "The Jesuits receive the empty Carmelite church Am Hof",
+     place: "Am Hof",
+     scene: "A LAWYER hands the keys of the empty Carmelite church Am Hof to the Jesuits."}
+  - {year: 1558, peg: wolf, confidence: high, source: "WGW: Pummerin",
+     event: "The great bell Pummerin is hung in St Stephen's tower",
+     place: "St Stephen's tower",
+     scene: "A WOLF howls with the deep voice of the new great bell, the Pummerin, hung in the tower of St Stephen's."}
+  - {year: 1572, peg: coin, confidence: medium, source: "WGW: Ausweisung der Juden (mandate Dec.)",
+     event: "Maximilian II orders the Jews to leave Vienna",
+     place: "Innere Stadt",
+     scene: "A COIN buys no mercy: Maximilian II's mandate orders all Jews out of Vienna by Palm Sunday."}
+  - {year: 1574, peg: car, confidence: high, source: "WGW: Ausweisung Josua Opitz",
+     event: "Josua Opitz preaches Lutheran sermons in the Landhaus",
+     place: "Landhaus, Herrengasse",
+     scene: "A CAR brings Josua Opitz to the Landhaus in the Herrengasse, where he preaches Lutheran sermons to crowds of burghers."}
+  - {year: 1577, peg: cake, confidence: high, source: "WGW: Ausweisung Josua Opitz; WP de",
+     event: "Rudolf II bans public Protestant services in Vienna",
+     place: "Landhaus",
+     scene: "A CAKE stamped with Rudolf II's seal is nailed on the Landhaus chapel door, and public Protestant services in Vienna stop."}
+  - {year: 1578, peg: cave, confidence: high, source: "WGW: Ausweisung Josua Opitz",
+     event: "Josua Opitz is expelled from Vienna",
+     place: "Landhaus",
+     scene: "Josua Opitz hides in a CAVE beyond the walls after Rudolf II expels him from the Landhaus pulpit and the city."}
+  - {year: 1579, peg: cowboy, confidence: high, source: "WP de: Melchior Khlesl",
+     event: "Melchior Khlesl becomes provost of St Stephen's",
+     place: "St Stephen's",
+     scene: "A COWBOY ropes the young Melchior Khlesl into the provost's stall of St Stephen's cathedral chapter."}
+  - {year: 1582, peg: oven, confidence: high, source: "WGW: Königinkloster",
+     event: "Queen Elisabeth lays the first stone of her Poor Clares' convent",
+     place: "Dorotheergasse",
+     scene: "Queen Elisabeth bakes a foundation stone in an OVEN and lays it for her convent of Poor Clares on the Dorotheergasse."}
+  - {year: 1582, peg: oven, confidence: high, source: "WGW: Stanislaus-Kostka-Kapelle",
+     event: "Stanislaus Kostka's sickroom is made into a chapel",
+     place: "Kurrentgasse",
+     scene: "An OVEN warms the Kurrentgasse room where Stanislaus Kostka lay sick, now turned into a chapel."}
+  - {year: 1589, peg: fob, confidence: high, source: "WP de: Franziskanerkirche (Wien)",
+     event: "The city gives the empty penitents' convent to the Franciscans",
+     place: "Franziskanerplatz",
+     scene: "The council hangs a FOB key on a Franciscan's belt and gives him the empty penitents' convent near the Singerstrasse."}
+  - {year: 1590, peg: bees, confidence: high, source: "WGW: St. Ulrich (Pfarre)",
+     event: "St Ulrich becomes a parish for the western suburbs",
+     place: "St Ulrich",
+     scene: "BEES swarm into St Ulrich's church as it becomes a parish of its own for the western suburbs."}
+  - {year: 1602, peg: sun, confidence: disputed, source: "WP de: Khlesl bishop 1602 (WGW: 1598)",
+     event: "Melchior Khlesl becomes bishop of Vienna",
+     place: "St Stephen's",
+     scene: "The SUN rises over St Stephen's as Melchior Khlesl takes the bishop's throne and drives the Counter-Reformation."}
+  - {year: 1611, peg: tattoo, confidence: high, source: "WGW: Franziskanerkirche (WP de: finished 1607)",
+     event: "The new Franciscan church is consecrated",
+     place: "Franziskanerplatz",
+     scene: "The bishop paints a cross TATTOO on each pillar of the new Franciscan church on its consecration day."}
+  - {year: 1622, peg: nun, confidence: high, source: "WGW: Kapuzinerkirche (first stone Sept.)",
+     event: "Capuchin church begun on the Neuer Markt from Empress Anna's bequest",
+     place: "Neuer Markt",
+     scene: "A NUN lays the first stone of the Capuchin church on the Neuer Markt with money that Empress Anna left."}
+  - {year: 1622, peg: nun, confidence: high, source: "WP de: Ruprechtskirche (Wien)",
+     event: "Salt officer Georg Nagl repairs St Ruprecht's church",
+     place: "Ruprechtsplatz",
+     scene: "A NUN scrubs the cracked walls of St Ruprecht's as salt officer Georg Nagl pays to repair the old church."}
+  - {year: 1624, peg: hanger, confidence: high, source: "WGW: Verbot des Besuches nichtkatholischer Predigten",
+     event: "Decree bans all non-Catholic worship in the city and suburbs",
+     place: "Innere Stadt",
+     scene: "Ferdinand II hangs every Lutheran hymn book on a HANGER and bans all non-Catholic worship in city and suburbs."}
+  - {year: 1625, peg: nail, confidence: high, source: "WGW: Verbot ... Predigten (1624)",
+     event: "Hernals, the Protestant refuge, is confiscated and given to the cathedral chapter",
+     place: "Hernals",
+     scene: "A NAIL fixes the cathedral chapter's sign on the Jörger castle in Hernals, and the Protestant refuge ends."}
+  - {year: 1626, peg: nacho, confidence: high, source: "WP de: Michaelerkirche (Wien)",
+     event: "The Barnabites take over St Michael's church",
+     place: "Michaelerplatz",
+     scene: "Barnabite fathers share a NACHO at the door of St Michael's church as they take over its parish."}
+  - {year: 1627, peg: ink, confidence: high, source: "WGW: Loretokapelle",
+     event: "Empress Eleonore founds the Loreto chapel in the Augustinian church",
+     place: "Augustinerkirche",
+     scene: "Empress Eleonore signs in INK the founding of the Loreto chapel inside the Augustinian church."}
+  - {year: 1629, peg: knob, confidence: high, source: "WGW: Josefskirche (19); Kamaldulenser-Eremitage",
+     event: "Camaldolese monks lay the first stone of their church on the Kahlenberg",
+     place: "Kahlenberg",
+     scene: "A KNOB turns on the door of the new Camaldolese hermitage on the Kahlenberg as the monks lay their church stone."}
+  - {year: 1631, peg: moth, confidence: high, source: "WP de: Jesuitenkirche (Wien) (1623 to 1631)",
+     event: "The Jesuit church by the university is completed",
+     place: "Dr.-Ignaz-Seipel-Platz",
+     scene: "A MOTH flies into the finished Jesuit church beside the new university buildings."}
+  - {year: 1631, peg: moth, confidence: high, source: "WP de: Liste der Bischöfe von Wien",
+     event: "The bishops of Vienna become princes of the Empire",
+     place: "Bishop's court",
+     scene: "A MOTH lands on the bishop of Vienna's mitre and turns it into a prince's hat."}
+  - {year: 1632, peg: moon, confidence: high, source: "WGW: Kapuzinerkirche; WP de: Neuer Markt",
+     event: "The Capuchin church on the Neuer Markt is completed and consecrated",
+     place: "Neuer Markt",
+     scene: "A MOON-shaped lamp is lit in the finished Capuchin church on the Neuer Markt, above the new crypt."}
+  - {year: 1633, peg: mummy, confidence: high, source: "WGW: Schwarzspanierkloster",
+     event: "Ferdinand II founds the Schwarzspanier monastery in memory of Lützen",
+     place: "Schottentor glacis",
+     scene: "A MUMMY in black Benedictine robes founds the Schwarzspanier monastery near the Schottentor as a memorial for Lützen."}
+  - {year: 1634, peg: hammer, confidence: high, source: "WP de: Dominikanerkirche (Wien)",
+     event: "The new Dominican church is consecrated",
+     place: "Postgasse",
+     scene: "A HAMMER strikes the last nail in the new Dominican church on the Postgasse, and its consecration follows."}
+  - {year: 1638, peg: movie, confidence: high, source: "WP de: Servitenkirche (Wien)",
+     event: "Ferdinand III lets the Servite friars settle in Vienna",
+     place: "Rossau",
+     scene: "A MOVIE shows Ferdinand III signing the permit that lets the Servite friars from Florence settle in Vienna."}
+  - {year: 1638, peg: movie, confidence: high, source: "WGW: Totenbruderschaft",
+     event: "Brotherhood of the Dead confirmed to walk the condemned to execution",
+     place: "Augustinerkirche",
+     scene: "A MOVIE camera follows the new Brotherhood of the Dead as it walks a condemned man from the Augustinian church to the gallows."}
+  - {year: 1639, peg: map, confidence: high, source: "WP de: Karmeliterkirche (Leopoldstadt)",
+     event: "The Carmelite church in the Lower Werd is consecrated",
+     place: "Karmeliterplatz",
+     scene: "A MAP of the Lower Werd marks the new Carmelite church, consecrated on land the emperor gave the friars."}
+  - {year: 1639, peg: map, confidence: high, source: "WGW: Heilig-Grab-Kapelle (Hernals)",
+     event: "Holy Sepulchre chapel at Hernals ends a new pilgrim way from St Stephen's",
+     place: "Hernals",
+     scene: "A pilgrim's MAP traces the new way of the cross from St Stephen's to the Holy Sepulchre chapel in Hernals."}
+  - {year: 1639, peg: map, confidence: high, source: "WGW: Mariabrunner Kirche",
+     event: "Discalced Augustinians found the friary of Mariabrunn",
+     place: "Mariabrunn",
+     scene: "A MAP leads Discalced Augustinian friars into the Wienerwald, where they found a friary at Mariabrunn."}
+  - {year: 1648, peg: reef, confidence: high, source: "WP de: Schottenkirche (Wien)",
+     event: "The rebuilt Scots church is consecrated",
+     place: "Freyung",
+     scene: "A coral REEF grows over the rebuilt Scots church on the Freyung as Bishop Breuner consecrates it."}
+  - {year: 1651, peg: wallet, confidence: high, source: "WP de: Paulanerkirche (Wien)",
+     event: "The Paulaner church on the Wieden is consecrated",
+     place: "Wiedner Hauptstrasse",
+     scene: "A WALLET of alms pays the last bricks of the Paulaner church on the Wiedner Hauptstrasse before its consecration."}
+  - {year: 1651, peg: wallet, confidence: high, source: "WGW: Brigittakapelle",
+     event: "Lucchese's octagonal St Brigid chapel is finished in the Danube meadows",
+     place: "Brigittenau",
+     scene: "A toll man drops his WALLET in the new octagonal St Brigid chapel that Lucchese finishes in the Danube meadows."}
+  - {year: 1660, peg: cheese, confidence: high, source: "WP de: Mariahilfer Kirche",
+     event: "The Mariahilf picture is consecrated in a wooden cemetery chapel",
+     place: "Mariahilf",
+     scene: "A CHEESE seller's cart carries the Mariahilf picture to the wooden cemetery chapel, where Bishop Breuner consecrates it."}
+  - {year: 1660, peg: cheese, confidence: high, source: "WGW: Ursulinen",
+     event: "Empress Eleonore calls the Ursuline nuns to Vienna",
+     place: "Johannesgasse",
+     scene: "A CHEESE wheel rolls the first Ursuline nuns into Vienna, called by Empress Eleonore to teach girls."}
+  - {year: 1670, peg: goose, confidence: high, source: "WP de: Servitenkirche (Wien)",
+     event: "The Servite church in the Rossau is consecrated",
+     place: "Rossau",
+     scene: "A GOOSE flies through the oval nave of the new Servite church in the Rossau on its consecration day."}
+  - {year: 1671, peg: cat, confidence: high, source: "WP de: Leopoldskirche (Leopoldstadt)",
+     event: "Leopold church consecrated on the site of the ghetto synagogue",
+     place: "Leopoldstadt",
+     scene: "A CAT sits on the old synagogue stones as the new Leopold church is consecrated in the emptied ghetto."}
+  - {year: 1673, peg: comb, confidence: high, source: "WGW: Margaretenkirchlein",
+     event: "First church of the Weissgerber suburb is built",
+     place: "Weissgerber",
+     scene: "A tanner's COMB scrapes hides clean to pay for the first church of the Weissgerber suburb by the Wien river."}
+  - {year: 1675, peg: eagle, confidence: high, source: "WGW: Ursulinenkirche",
+     event: "The Ursuline church is consecrated",
+     place: "Johannesgasse",
+     scene: "An EAGLE perches on the new Ursuline church in the Johannesgasse as the Scots abbot consecrates it."}
+  - {year: 1679, peg: cowboy, confidence: high, source: "WP de: Kirche am Leopoldsberg",
+     event: "Leopold I builds a plague-vow chapel to Saint Leopold on the Leopoldsberg",
+     place: "Leopoldsberg",
+     scene: "A COWBOY rides up the Kahlenberg crest and builds Leopold I's plague-vow chapel to Saint Leopold."}
+  - {year: 1680, peg: vase, confidence: high, source: "Search: Wellcome Collection (Vienna, 1680)",
+     event: "Abraham a Sancta Clara's plague sermon Mercks Wienn is printed",
+     place: "Augustinerkirche",
+     scene: "Abraham a Sancta Clara smashes a VASE in his plague sermon Mercks Wienn, printed to shake the city awake."}
+  - {year: 1683, peg: foam, confidence: high, source: "WGW: Kamaldulenser-Eremitage (July)",
+     event: "Ottoman raiders burn the Camaldolese hermitage on the Kahlenberg",
+     place: "Kahlenberg",
+     scene: "Raiders set the Kahlenberg hermitage on fire, and its unfinished church disappears under a FOAM of smoke."}
+  - {year: 1683, peg: foam, confidence: disputed, source: "WP de: Zweite Türkenbelagerung (1683; Dom: 1686)",
+     event: "Star and crescent on St Stephen's spire replaced by a cross",
+     place: "St Stephen's spire",
+     scene: "Workers scrub the star and crescent off St Stephen's spire with FOAM and set up a cross in their place."}
+  # arts
+  - {year: 1530, peg: mouse, confidence: high, source: "WP de: Niklas Meldeman",
+     event: "Meldeman's round view of the siege is printed in Nuremberg",
+     place: "St Stephen's",
+     scene: "A MOUSE runs round Niklas Meldeman's circular view of the siege, with St Stephen's tower at its centre."}
+  - {year: 1546, peg: roach, confidence: high, source: "WP de: Wolfgang Lazius",
+     event: "Wolfgang Lazius publishes the first history of Vienna",
+     place: "University",
+     scene: "A ROACH reads Wolfgang Lazius's Vienna Austriae aloud, the first printed history of the city."}
+  - {year: 1547, peg: rock, confidence: high, source: "Search: NDB / Austria-Forum (Schmeltzl)",
+     event: "Wolfgang Schmeltzl's rhymed Praise of the City of Vienna is printed",
+     place: "Schottenstift",
+     scene: "Schoolmaster Schmeltzl stands on a ROCK by the Scots abbey and sings his rhymed praise of Vienna."}
+  - {year: 1552, peg: lion, confidence: high, source: "WP de: Hofburg; WGW: Schweizertor",
+     event: "Pietro Ferrabosco builds the painted Swiss Gate and its fountain in the Hofburg",
+     place: "Schweizerhof",
+     scene: "A painted LION guards the new Swiss Gate that Ferrabosco builds into the old Hofburg."}
+  - {year: 1558, peg: wolf, confidence: high, source: "WP de: Hofburg (Kunstkammer, 1558 to 1563)",
+     event: "Ferdinand I begins a Kunstkammer building, first museum building north of the Alps",
+     place: "Michaelerplatz",
+     scene: "A WOLF guards the rarities in Ferdinand I's new Kunstkammer near the Michaelerplatz, the first museum building north of the Alps."}
+  - {year: 1565, peg: jelly, confidence: high, source: "WGW: Stallburg (built 1563 to 1565)",
+     event: "Ferrabosco's Stallburg residence is finished",
+     place: "Stallburg",
+     scene: "Ferrabosco seals the arcades of the finished Stallburg with JELLY instead of mortar."}
+  - {year: 1569, peg: ship, confidence: high, source: "WP de: Schloss Neugebäude",
+     event: "Maximilian II begins the Neugebäude pleasure palace",
+     place: "Simmering",
+     scene: "A stone SHIP of a palace, the Neugebäude, rises on the Simmering field where legend puts Suleiman's tent."}
+  - {year: 1569, peg: ship, confidence: high, source: "WP de: Schloss Schönbrunn",
+     event: "Maximilian II buys the Katterburg estate for a deer park, the seed of Schönbrunn",
+     place: "Katterburg",
+     scene: "A SHIP's crew fences the Katterburg mill estate for Maximilian II's new deer park, the seed of Schönbrunn."}
+  - {year: 1571, peg: cat, confidence: high, source: "WP de: Palais Niederösterreich",
+     event: "Renaissance marble portal of the Landhaus is finished",
+     place: "Herrengasse",
+     scene: "A CAT wearing an archducal hat climbs the new marble portal of the Landhaus in the Herrengasse."}
+  - {year: 1575, peg: eagle, confidence: high, source: "WP de: Hugo Blotius; ÖNB",
+     event: "Hugo Blotius becomes the first librarian of the court library",
+     place: "Minorite convent",
+     scene: "An EAGLE flies books into the Minorite convent as Hugo Blotius becomes the first librarian of the court library."}
+  - {year: 1578, peg: cave, confidence: high, source: "WP de: Stephansdom",
+     event: "A Renaissance cap is set on St Stephen's unfinished north tower",
+     place: "St Stephen's north tower",
+     scene: "Hans Saphoy carves a CAVE for bells on the stump of St Stephen's north tower and tops it with a Renaissance cap."}
+  - {year: 1582, peg: oven, confidence: medium, source: "WGW: Amalienburg (1582 to 1585; WP de: from 1575)",
+     event: "Archduke Ernst begins his residence on the Cilli court site, the later Amalienburg",
+     place: "Amalienburg",
+     scene: "Archduke Ernst bakes bricks in an OVEN on the ruins of the Cilli court and builds the residence later named the Amalienburg."}
+  - {year: 1609, peg: soap, confidence: high, source: "WP de: Jakob Hoefnagel",
+     event: "Jacob Hoefnagel's bird's-eye view of Vienna",
+     place: "Graben",
+     scene: "Jacob Hoefnagel floats over Vienna in a SOAP bubble and draws his bird's-eye view of the walled city."}
+  - {year: 1614, peg: tower, confidence: high, source: "WP de: Augarten",
+     event: "Matthias builds a hunting lodge in the Wolfsau, start of the Augarten",
+     place: "Augarten",
+     scene: "A hunting TOWER rises in the Wolfsau meadow as Matthias builds the lodge that starts the Augarten."}
+  - {year: 1615, peg: doll, confidence: medium, source: "WGW: Holzhofkaserne (Favorita begun)",
+     event: "Matthias begins the Favorita palace on the Wieden",
+     place: "Wieden",
+     scene: "A DOLL's house grows into a real palace on the Wieden: the new Favorita that Matthias begins."}
+  - {year: 1616, peg: dish, confidence: high, source: "WP de: Stift Klosterneuburg; Erzherzogshut",
+     event: "Archduke Maximilian III gives the archducal hat to Klosterneuburg abbey",
+     place: "Klosterneuburg",
+     scene: "Archduke Maximilian III lays the archducal hat on a gold DISH at the Leopold feast in Klosterneuburg."}
+  - {year: 1621, peg: ant, confidence: high, source: "Search: WGW Ordinari Zeitung; Falter",
+     event: "The Ordinari Zeitung, the first newspaper printed in Vienna, appears",
+     place: "Innere Stadt",
+     scene: "An ANT carries the first issue of the Ordinari Zeitung, the earliest newspaper printed in Vienna."}
+  - {year: 1625, peg: nail, confidence: high, source: "WP de: Theater auf der Cortina",
+     event: "First Italian opera performed in Vienna, for Ferdinand II's birthday",
+     place: "Hofburg",
+     scene: "A singer hammers a NAIL into the Hofburg stage for the first Italian opera in Vienna, sung for Ferdinand II's birthday."}
+  - {year: 1629, peg: knob, confidence: medium, source: "WGW: Kanzleitrakt (Hofburg) (1629/30)",
+     event: "Chancery wing built on the Hofburg square",
+     place: "Hofburg",
+     scene: "A brass KNOB opens the new chancery wing on the Hofburg square, built over three old houses."}
+  - {year: 1634, peg: hammer, confidence: high, source: "WP de: Stift Klosterneuburg",
+     event: "Baroque rebuilding of the Klosterneuburg abbey church begins",
+     place: "Klosterneuburg",
+     scene: "A HAMMER rings in the Klosterneuburg abbey church as the canons start the north tower and the baroque decoration."}
+  - {year: 1641, peg: radio, confidence: high, source: "WP de: Erzbischöfliches Palais (Wien)",
+     event: "The new bishop's palace by St Stephen's is finished",
+     place: "Wollzeile",
+     scene: "A RADIO plays in the new bishop's palace on the Wollzeile corner, finished on the site of the burnt parsonage."}
+  - {year: 1642, peg: rhino, confidence: high, source: "WP de: Franziskanerkirche (Wien)",
+     event: "Wöckherl organ built in the Franciscan church, now the oldest playable organ in Vienna",
+     place: "Franziskanerkirche",
+     scene: "A RHINO pumps the bellows of Wöckherl's new organ in the Franciscan church."}
+  - {year: 1642, peg: rhino, confidence: high, source: "WP de: Stift Klosterneuburg",
+     event: "Johann Freundt builds the great organ of Klosterneuburg abbey",
+     place: "Klosterneuburg",
+     scene: "A RHINO stamps the pedals of Johann Freundt's great new organ in the Klosterneuburg abbey church."}
+  - {year: 1643, peg: ram, confidence: high, source: "WP de: Schloss Schönbrunn (1638 to 1643)",
+     event: "Empress Eleonora's Gonzaga palace at Schönbrunn is finished",
+     place: "Schönbrunn",
+     scene: "A RAM butts open the gates of Empress Eleonora's new Gonzaga palace beside the old Katterburg."}
+  - {year: 1647, peg: rock, confidence: high, source: "WGW: Mariensäule (1)",
+     event: "Marble Virgin's column Am Hof consecrated after the Swedish danger",
+     place: "Am Hof",
+     scene: "A ROCK of marble shapes itself into the Virgin's column Am Hof, consecrated for the escape from the Swedes."}
+  - {year: 1647, peg: rock, confidence: high, source: "WP de: Stephansdom",
+     event: "New baroque high altar of St Stephen's by the Pock brothers",
+     place: "St Stephen's",
+     scene: "Tobias Pock paints Saint Stephen struck by a ROCK on the new marble high altar of the cathedral."}
+  - {year: 1652, peg: lion, confidence: high, source: "WGW: Heinrich-Jasomirgott-Brunnen",
+     event: "Abbot Heister's fountain with Duke Henry Jasomirgott in the Schottenhof",
+     place: "Schottenhof",
+     scene: "A LION drinks from the new Schottenhof fountain, with Duke Henry Jasomirgott in armour above it."}
+  - {year: 1659, peg: elbow, confidence: high, source: "WP de: Stallburg",
+     event: "Archduke Leopold Wilhelm's picture gallery moves into the Stallburg",
+     place: "Stallburg",
+     scene: "An ELBOW pushes Archduke Leopold Wilhelm's paintings into the Stallburg, the new home of his gallery."}
+  - {year: 1660, peg: cheese, confidence: high, source: "Search: uibk AIA / WP (1660 to 1666)",
+     event: "Lucchese begins the Leopoldine wing of the Hofburg",
+     place: "Hofburg",
+     scene: "A CHEESE wheel of bricks rolls in as Lucchese begins the long Leopoldine wing of the Hofburg."}
+  - {year: 1662, peg: chain, confidence: high, source: "WP de: Kirche am Hof (Wien)",
+     event: "Work begins on the baroque facade of the church Am Hof",
+     place: "Am Hof",
+     scene: "A CHAIN of stone saints climbs the new facade of the Jesuit church Am Hof, with its balcony over the square."}
+  - {year: 1667, peg: jockey, confidence: high, source: "Search: Getty CONA (24 January)",
+     event: "Horse ballet The Contest of Air and Water in the Hofburg courtyard",
+     place: "Burghof",
+     scene: "A JOCKEY leads hundreds of dancing horses through the horse ballet of air and water in the Hofburg courtyard."}
+  - {year: 1667, peg: jockey, confidence: high, source: "WP de: Mariensäule (Wien) (8 Dec.)",
+     event: "Bronze Virgin's column cast from captured cannon replaces the marble one Am Hof",
+     place: "Am Hof",
+     scene: "A JOCKEY drags the old marble column away, and a bronze Virgin's column cast from captured cannon stands Am Hof."}
+  - {year: 1668, peg: chef, confidence: high, source: "WGW: Theater (Hofburg, Kurtine) (12 July)",
+     event: "Premiere of Cesti's Il pomo d'oro in Burnacini's Theatre on the Cortina",
+     place: "Theatre on the Cortina",
+     scene: "A CHEF serves the golden apple on Burnacini's stage in the Theatre on the Cortina at the premiere of Il pomo d'oro."}
+  - {year: 1677, peg: cake, confidence: medium, source: "WP de: Augarten (c. date)",
+     event: "Leopold I makes the Trautson garden house in the Augarten into the Favorita",
+     place: "Augarten",
+     scene: "A CAKE of a palace, the imperial Favorita, rises from the Trautson garden house in the Augarten."}
+  - {year: 1679, peg: cowboy, confidence: high, source: "Search: uni-muenster; Austria-Forum (Pestsäule)",
+     event: "A wooden Trinity column for the plague vow stands on the Graben",
+     place: "Graben",
+     scene: "A COWBOY carves the wooden Trinity column for Leopold's plague vow and plants it in the middle of the Graben."}
+  - {year: 1680, peg: vase, confidence: high, source: "WP de: Graben (Wien)",
+     event: "Statues of Saints Joseph and Leopold set on the Graben fountains",
+     place: "Graben",
+     scene: "A VASE of flowers tips over as Frühwirth sets the saints Joseph and Leopold on the two Graben fountains."}
+  - {year: 1683, peg: foam, confidence: high, source: "WGW: Theater (Hofburg, Kurtine)",
+     event: "The wooden Theatre on the Cortina is pulled down as a fire risk",
+     place: "Theatre on the Cortina",
+     scene: "Defenders tear down the wooden Theatre on the Cortina and drown its timber in FOAM so Ottoman fire bombs find no fuel."}
+  - {year: 1683, peg: foam, confidence: high, source: "WP de: Daniel Suttinger",
+     event: "Daniel Suttinger's engraved plan of the siege",
+     place: "Siege lines",
+     scene: "Daniel Suttinger cuts the Ottoman trenches into white FOAM on copper, and his engraved plan shows the whole siege."}
+  # economy
+  - {year: 1530, peg: mouse, confidence: high, source: "WP de: Leopoldstadt (1530 and 1536)",
+     event: "Breweries are set up in the Lower Werd",
+     place: "Malzgasse",
+     scene: "A MOUSE brews the first barrel of beer in a new brewhouse in the Lower Werd across the Danube arm."}
+  - {year: 1548, peg: reef, confidence: high, source: "WP de: Ueberreuter",
+     event: "Printers Köhler and Adler found the press that becomes Ueberreuter",
+     place: "Innere Stadt",
+     scene: "Two printers from Regensburg and Ghent pull sheets from a REEF of paper: the press that grows into Ueberreuter."}
+  - {year: 1564, peg: cherry, confidence: high, source: "WP de: Graben (Wien)",
+     event: "The butchers' meat benches are moved off the Graben",
+     place: "Graben",
+     scene: "A CHERRY-red butcher's cart drags the meat benches off the Graben on the council's order."}
+  - {year: 1636, peg: match, confidence: high, source: "WGW: Fragstube",
+     event: "Sumaran asks for a privilege for a public inquiry and address office",
+     place: "Innere Stadt",
+     scene: "Sumaran strikes a MATCH to light his public inquiry office, where Viennese can sell houses and find goods."}
+  - {year: 1667, peg: jockey, confidence: medium, source: "WP de: Georg Franz Kolschitzky",
+     event: "The first Oriental Trading Company of Vienna is founded",
+     place: "Innere Stadt",
+     scene: "A JOCKEY gallops to Constantinople with silk orders for the new Oriental Trading Company of Vienna."}
+  - {year: 1676, peg: cage, confidence: unverified,
+     event: "Becher's manufactory house at the Tabor opens",
+     place: "Tabor",
+     scene: "Becher locks looms in a CAGE-like hall at the Tabor: the new manufactory house for silk and wool."}
+  # society
+  - {year: 1540, peg: horse, confidence: high, source: "WP de: Jüdischer Friedhof Seegasse",
+     event: "Jewish cemetery in the Rossau (Seegasse) receives its first burials",
+     place: "Seegasse",
+     scene: "A HORSE cart brings the first burial to the Jewish cemetery in the Rossau."}
+  - {year: 1540, peg: horse, confidence: high, source: "WGW: Ballhaus (Hofburg, Lustgarten)",
+     event: "Ferdinand I builds a ball-game house in the lower Hofburg garden",
+     place: "Ballhausplatz",
+     scene: "A HORSE kicks a ball across Ferdinand's new ball-game house at the edge of the lower Hofburg garden."}
+  - {year: 1541, peg: radio, confidence: medium, source: "WP de: Pest in Wien",
+     event: "Plague kills a large part of Vienna's people",
+     place: "Innere Stadt",
+     scene: "A RADIO reads out the plague dead street by street as the sickness kills a large part of Vienna."}
+  - {year: 1553, peg: llama, confidence: high, source: "WP de: Akademisches Gymnasium (Wien)",
+     event: "The Jesuits open their grammar school, later the Akademisches Gymnasium",
+     place: "Jesuit college",
+     scene: "A LLAMA carries satchels into the new Jesuit grammar school, the later Akademisches Gymnasium."}
+  - {year: 1554, peg: lawyer, confidence: high, source: "Search: geschichte.univie.ac.at",
+     event: "Ferdinand I's Reformatio nova gives the university a new charter",
+     place: "University",
+     scene: "A LAWYER reads the Reformatio nova to the university, which now takes its professors' pay from the ruler's purse."}
+  - {year: 1560, peg: cheese, confidence: high, source: "WP de: Wiener Prater; Lusthaus (Wien)",
+     event: "The Prater is fenced as an imperial hunting park, with the green lodge",
+     place: "Prater",
+     scene: "A CHEESE wedge marks every fence post as Maximilian closes the Prater as his hunting park."}
+  - {year: 1560, peg: cheese, confidence: high, source: "WGW: Tanzsaal (Burgbastei)",
+     event: "Great tournament of many days on the Burgbastei",
+     place: "Burgbastei",
+     scene: "A knight's lance spears a giant CHEESE in the great Vienna tournament on the Burgbastei."}
+  - {year: 1565, peg: jelly, confidence: high, source: "WGW: Rosstummelplatz; WP de",
+     event: "Riding ground for the Spanish horses laid out in the Hofburg garden",
+     place: "Josefsplatz",
+     scene: "Spanish stallions dance on JELLY on the new riding ground in the Hofburg garden, the start of the Spanish Riding School."}
+  - {year: 1569, peg: ship, confidence: high, source: "WP de: Leopoldstadt",
+     event: "Imperial woodcutters and huntsmen may settle in the Lower Werd (Jägerzeile)",
+     place: "Jägerzeile",
+     scene: "A SHIP lands Maximilian's woodcutters and huntsmen in the Lower Werd, where they build the Jägerzeile houses."}
+  - {year: 1583, peg: foam, confidence: high, source: "WGW: Wiener Hexenprozess; WP de: Plainacher",
+     event: "Elsa Plainacher, the only woman burnt as a witch in Vienna, is executed",
+     place: "Gänseweide, Erdberg",
+     scene: "Elsa Plainacher is dragged on a board to the Gänseweide, where the stake burns her in a FOAM of flames."}
+  - {year: 1588, peg: fife, confidence: medium, source: "WP de: Pest in Wien",
+     event: "Plague strikes Vienna again",
+     place: "Innere Stadt",
+     scene: "A FIFE plays the dance of death through the Vienna lanes as plague strikes again."}
+  - {year: 1590, peg: bees, confidence: high, source: "WP de: Erdbeben von Neulengbach 1590",
+     event: "The Neulengbach earthquake damages Vienna",
+     place: "Michaelerkirche",
+     scene: "A swarm of BEES shakes St Michael's tower until its crown breaks: the Neulengbach earthquake hits Vienna."}
+  - {year: 1607, peg: ski, confidence: high, source: "WP de: Kirche am Hof (Wien)",
+     event: "Fire guts the Jesuit church Am Hof",
+     place: "Am Hof",
+     scene: "A burning SKI slides through the Jesuit church Am Hof and sets the old nave on fire."}
+  - {year: 1623, peg: gnome, confidence: high, source: "WP de: Jesuitenkolleg Wien",
+     event: "The Jesuits take over the university by imperial order",
+     place: "University",
+     scene: "A GNOME hands the university keys to the Jesuits, who join it to their college by imperial order."}
+  - {year: 1623, peg: gnome, confidence: high, source: "WP de: Collegium Pazmanianum",
+     event: "Cardinal Pázmány founds the Pazmaneum seminary for Hungarian priests",
+     place: "Annagasse",
+     scene: "A GNOME carries Cardinal Pázmány's purse to the Annagasse to found a seminary for Hungarian priests."}
+  - {year: 1624, peg: hanger, confidence: high, source: "WP de: Alte Universität (Wien)",
+     event: "First stone laid for the new university buildings",
+     place: "Dr.-Ignaz-Seipel-Platz",
+     scene: "Students hang their gowns on a HANGER at the first stone of the new university buildings by the Jesuit college."}
+  - {year: 1625, peg: nail, confidence: high, source: "WGW: Übersiedlung der Juden in das 2. Ghetto",
+     event: "Jews must move into a new ghetto in the Lower Werd",
+     place: "Unterer Werd",
+     scene: "A NAIL fixes the gate of the new Jewish town in the Lower Werd, across the Danube arm from the city."}
+  - {year: 1627, peg: ink, confidence: high, source: "WGW: Erzbischöfliches Palais",
+     event: "A city fire burns down the bishop's parsonage",
+     place: "Stephansplatz",
+     scene: "Black INK smoke pours from the bishop's parsonage as a city fire burns it to the ground."}
+  - {year: 1647, peg: rock, confidence: high, source: "WGW: Kontumazhof",
+     event: "Plague cemetery with a St Roch chapel opens at the quarantine ground",
+     place: "Alsergrund",
+     scene: "A ROCK marks the first grave in the new plague cemetery by the quarantine ground in the Alsergrund."}
+  - {year: 1653, peg: llama, confidence: medium, source: "WGW: Pestepidemie 1679 (plague 1653 to 1656)",
+     event: "Plague returns to Vienna for several years",
+     place: "Innere Stadt",
+     scene: "A sick LLAMA staggers through the Vienna lanes and spreads the plague that returns for three years."}
+  - {year: 1658, peg: wolf, confidence: high, source: "WGW: Landschaftsreitschule",
+     event: "Riding school of the estates built in the Rossau",
+     place: "Rossau",
+     scene: "A WOLF chases horses round the new riding school of the estates in the Rossau."}
+  - {year: 1660, peg: cheese, confidence: high, source: "WGW: Rosaliakapelle",
+     event: "Starhemberg builds the Freihaus on the Wieden with a St Rosalia chapel",
+     place: "Wieden",
+     scene: "A giant CHEESE of a building, Starhemberg's Freihaus, rises on the Wieden with its own St Rosalia chapel."}
+  - {year: 1661, peg: jet, confidence: high, source: "WP de: Peterskirche (Wien)",
+     event: "Fire burns out St Peter's church",
+     place: "Petersplatz",
+     scene: "A JET of fire shoots from St Peter's church near the Graben and burns it out."}
+  - {year: 1668, peg: chef, confidence: high, source: "Search: WP Hofburg fire (23 February)",
+     event: "Fire guts the new Leopoldine wing of the Hofburg",
+     place: "Hofburg",
+     scene: "A CHEF beats at the flames with a pan as fire guts the new Leopoldine wing, and Leopold I escapes."}
+  - {year: 1674, peg: car, confidence: high, source: "WP de: Kaisermühlen",
+     event: "Kaisermühlen, the settlement of the Danube ship mills, is first named",
+     place: "Kaisermühlen",
+     scene: "A CAR drives out to the Danube ship mills of the new Kaisermühlen settlement across the river."}
+world_refs:
+  - {year: 1529, event: "First Ottoman siege of Vienna", cell: western_europe_politics_1500_1800}
+  - {year: 1555, event: "Peter Canisius: Catholic catechism, in Vienna", cell: western_europe_religion_1500_1800}
+  - {year: 1558, event: "Bornemisza's Hungarian Electra printed in Vienna", cell: eastern_europe_arts_1500_1800}
+  - {year: 1651, event: "Zrinyi's Siren of the Adriatic printed in Vienna", cell: eastern_europe_arts_1500_1800}
+  - {year: 1670, event: "Leopold I expels the Jews from Vienna", cell: western_europe_society_1500_1800}
+  - {year: 1679, event: "Great Plague of Vienna", cell: western_europe_society_1500_1800}
+  - {year: 1683, event: "Second Ottoman siege of Vienna is broken (Kahlenberg)", cell: western_europe_politics_1500_1800}
+out_refs:
+  - {year: 1556, event: "Ferdinand I makes Vienna the imperial residence", reason: "imperial court"}
+  - {year: 1563, event: "Maximilian II's entry into Vienna as King of the Romans", reason: "royal entry"}
+  - {year: 1568, event: "Klosterrat set up to supervise the monasteries of Lower Austria", reason: "provincial government"}
+  - {year: 1571, event: "Religionsassekuration for the Lutheran nobles", reason: "provincial law"}
+  - {year: 1578, event: "Court chamber archive founded", reason: "imperial administration"}
+  - {year: 1585, event: "Khlesl's Counter-Reformation campaign across Lower Austria", reason: "provincial religious policy"}
+  - {year: 1606, event: "Peace of Vienna with Bocskai", reason: "treaty"}
+  - {year: 1611, event: "Archduke Matthias marries Anna of Tyrol", reason: "court wedding"}
+  - {year: 1618, event: "Cardinal Khlesl arrested in the Hofburg", reason: "court politics"}
+  - {year: 1620, event: "First known estates' homage on the Graben", reason: "court ceremony"}
+  - {year: 1624, event: "Peace of Vienna with Bethlen", reason: "treaty"}
+  - {year: 1634, event: "Augustinian church becomes the court parish church", reason: "court church"}
+  - {year: 1666, event: "Leopold I marries Margarita Teresa; festivities in Vienna", reason: "court wedding"}
+  - {year: 1668, event: "Order of the Starry Cross founded after the Hofburg fire", reason: "court order"}
+  - {year: 1677, event: "Abraham a Sancta Clara becomes court preacher", reason: "court office"}
+  - {year: 1683, event: "Leopold I and the court flee to Passau", reason: "imperial court"}
+  - {year: 1683, event: "Lorraine defeats Thököly at Bisamberg", reason: "field battle; no source puts it inside Vienna"}

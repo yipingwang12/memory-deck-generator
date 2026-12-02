@@ -1,0 +1,727 @@
+# City: Vienna x 1684 to 1814 (baroque Vienna: Schönbrunn, the Belvedere, the Karlskirche, the 1713 plague, the
+# Linienwall, Maria Theresa's and Joseph II's city, Mozart, Haydn and Beethoven, the French occupations, the Congress opens).
+# DRAFT 2026-12-02.
+# Area: the city of Vienna (all 23 districts) plus Klosterneuburg, Carnuntum and Deutsch-Wagram.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"). Court, imperial and state acts -> out_refs;
+# the city as main stage (riots, executions, occupations, bombardment) -> cards. World-grid events -> world_refs (world year).
+# Dates: memory pass + web check (24 of 45 searches; no unauthorised book copies). Main sources: Wien Geschichte Wiki
+# (WGW, geschichtewiki.wien.gv.at, after Czeike's Historisches Lexikon Wien), wikipedia.org (en: Timeline of Vienna and
+# per-work and per-building articles), habsburger.net, wien.gv.at, schoenbrunn.at, belvedere.at, univie, Wien Museum.
+# Calendar: Gregorian throughout (Austria changed in 1583).
+# A work -> first public appearance (premiere, opening, consecration); a building -> its opening or completion, or its start
+# when only the start is on record (event text says which). A phase -> its start.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1700, peg: sauce, confidence: high, source: "WGW: Plünderung Haus Samuel Oppenheimer",
+     event: "Riot: a crowd plunders the house of the court banker Samuel Oppenheimer",
+     scene: "Rioters pour hot SAUCE down Samuel Oppenheimer's stairs and carry the banker's silver out into the street."}
+  - {year: 1704, peg: sewer, confidence: high, source: "WGW: Kuruzzeneinfall",
+     event: "Kuruc rebels from Hungary raid the eastern suburbs of the city",
+     scene: "Kuruc horsemen climb out of a SEWER in the eastern suburbs and set the farmhouses on fire."}
+  - {year: 1704, peg: sewer, confidence: high, source: "WGW: Linienwall; WP: Linienwall",
+     event: "Linienwall: an earth wall and ditch is built around all the suburbs",
+     scene: "Thousands of diggers cut a giant SEWER ditch in a ring around every suburb and heap the Linienwall behind it."}
+  - {year: 1706, peg: sushi, confidence: high, source: "WGW: Stadtguardia",
+     event: "A night entry gate opens at the Schottentor",
+     scene: "A guard serves SUSHI to late travellers at the Schottentor, the first gate that lets people in at night."}
+  - {year: 1721, peg: ant, confidence: high, source: "WGW: Schuhknechtrevolte 1721",
+     event: "Shoemaker journeymen revolt against their masters over pay",
+     scene: "A giant ANT in a leather apron leads the journeymen into the shoemaker masters' hall to demand higher pay."}
+  - {year: 1722, peg: nun, confidence: high, source: "WGW: Schuhknechtrevolte 1721",
+     event: "Two leaders of the shoemaker revolt are hanged; the other prisoners must watch",
+     scene: "A stern NUN leads two rebel shoemakers to the gallows while their jailed comrades must watch."}
+  - {year: 1723, peg: gnome, confidence: high, source: "WGW: Leopoldstädter Kaserne; Salzgrieskaserne",
+     event: "Leopoldstadt barracks, the first true barracks of the city, takes in dragoons",
+     scene: "A GNOME bugler wakes four companies of dragoons in the new Leopoldstadt barracks, the first barracks of the city."}
+  - {year: 1731, peg: moth, confidence: high, source: "WGW: Bürgermeister",
+     event: "Charles VI orders the mayor and the city judge to swap posts every two years",
+     scene: "A MOTH flutters between two chairs in the Old Town Hall, and the mayor and the city judge swap seats."}
+  - {year: 1741, peg: radio, confidence: high, source: "WGW: Stadtguardia; Polizei",
+     event: "The Stadtguardia, the old city guard, is dissolved; its huts on the bastions are pulled down",
+     scene: "A RADIO announces the end of the Stadtguardia, and old soldiers pull down their huts on the bastions."}
+  - {year: 1745, peg: railway, confidence: high, source: "WGW: Salzgrieskaserne",
+     event: "Salzgries barracks: work starts on the only barracks inside the city walls",
+     scene: "A RAILWAY carries stone blocks into the Salzgries, where the only barracks inside the walls goes up."}
+  - {year: 1746, peg: roach, confidence: high, source: "WGW: Theresientor",
+     event: "Theresientor: a new carriage gate is cut through the ravelin before the Biber bastion",
+     scene: "A giant ROACH bores the new Theresientor gate through the ravelin in front of the Biber bastion."}
+  - {year: 1749, peg: rope, confidence: medium, source: "WGW: Wirtschaftskommission (decree 1748, reform 1749)",
+     event: "Haugwitz reform puts the city finance commission under a court commission, with state commissioners beside the mayor",
+     place: "Altes Rathaus",
+     scene: "State commissioners tie the mayor's money chest shut with a court ROPE, and the new city finance council answers to Haugwitz."}
+  - {year: 1751, peg: wallet, confidence: high, source: "WGW: Polizei",
+     event: "District and street commissioners: the first step to a state police in the city",
+     scene: "Each new street commissioner gets a WALLET of orders and starts to patrol his own quarter of the city."}
+  - {year: 1753, peg: llama, confidence: high, source: "WGW: Getreidemarktkaserne",
+     event: "Getreidemarkt barracks: Prince Eugene's dragoons move in (the 'dragoon barracks')",
+     scene: "A LLAMA leads Prince Eugene's dragoons through the gate of the new Getreidemarkt barracks."}
+  - {year: 1753, peg: llama, confidence: high, source: "WGW: Alser Kaserne",
+     event: "Alser barracks opens on the site of the old estates' academy in Alser Strasse",
+     scene: "A LLAMA kicks down the old estates' academy in Alser Strasse, and the Alser barracks rises in its place."}
+  - {year: 1757, peg: log, confidence: high, source: "WGW: Polizei",
+     event: "Joseph de Carriere becomes the first head of the Vienna police",
+     scene: "Joseph de Carriere bangs a LOG on his desk like a gavel and takes command as the first police chief."}
+  - {year: 1770, peg: goose, confidence: medium, source: "WGW: Hauptmauttor (built 1767-1772)",
+     event: "Hauptmauttor: a new customs gate opens in the Dominican bastion",
+     scene: "A GOOSE waddles through the new Hauptmauttor in the Dominican bastion and pays the customs toll."}
+  - {year: 1773, peg: comb, confidence: high, source: "WGW: Polizei",
+     event: "The Rumorwache, the old night watch at St Peter's, is dissolved",
+     scene: "A big COMB sweeps the last Rumorwache guards out of their guard room beside St Peter's."}
+  - {year: 1773, peg: comb, confidence: high, source: "WGW: Josef Georg Hörl; Bürgermeister",
+     event: "Josef Georg Hörl becomes mayor (to the reign of Francis II)",
+     scene: "A giant COMB parts the councillors in the Old Town Hall so Josef Georg Hörl can walk to the mayor's chair."}
+  - {year: 1775, peg: eagle, confidence: high, source: "WGW: Militärstabstockhaus",
+     event: "A new garrison prison is built inside the Neutor",
+     scene: "An EAGLE locks drunken soldiers into the new garrison prison at the Neutor."}
+  - {year: 1782, peg: oven, confidence: high, source: "WGW: Polizei",
+     event: "A central police office with district commissariats is set up in the city",
+     scene: "An OVEN in the new central police office bakes tin badges for the commissariats of every suburb."}
+  - {year: 1783, peg: foam, confidence: high, source: "WGW: Magistratsreform 1783",
+     event: "Magistrat reform: the city council becomes one Magistrat with three senates",
+     scene: "Joseph II whips the old councils into one bowl of FOAM, and a single Magistrat with three senates floats up."}
+  - {year: 1788, peg: fife, confidence: high, source: "WGW: Bürgermeister",
+     event: "Decree: after four years the mayor must be confirmed or a new mayor elected",
+     scene: "A FIFE shrills in the Town Hall after four years, and the mayor must stand again or go."}
+  - {year: 1793, peg: palm, confidence: high, source: "WGW: Bürgermeister",
+     event: "Francis II makes the mayor's office a post for life",
+     scene: "Francis II hands the mayor a golden PALM for life after the burghers stop his plan to end mayoral elections."}
+  - {year: 1794, peg: bear, confidence: high, source: "WGW: Jakobiner",
+     event: "Police uncover the Jacobin conspiracy in Vienna",
+     scene: "A police BEAR sniffs out the secret Jacobin circle in a Vienna back room and drags its members to jail."}
+  - {year: 1795, peg: bell, confidence: high, source: "habsburger.net; Wien Museum flysheet",
+     event: "The Jacobin Franz Hebenstreit is hanged before the Schottentor",
+     scene: "A death BELL tolls at the Schottentor as the Jacobin Franz Hebenstreit hangs before a huge crowd."}
+  - {year: 1797, peg: pig, confidence: high, source: "WGW: Rennweger Kaserne",
+     event: "The Rennweg orphanage becomes an artillery barracks",
+     scene: "A PIG drags a cannon into the empty Rennweg orphanage and turns it into an artillery barracks."}
+  - {year: 1798, peg: beehive, confidence: high, source: "WGW: Fahnentumult",
+     event: "Flag riot: a crowd attacks the French embassy of Bernadotte after he flies the tricolour",
+     scene: "Angry Viennese swarm like a BEEHIVE at Bernadotte's embassy in Wallnerstrasse and tear down the French tricolour."}
+  - {year: 1804, peg: sewer, confidence: high, source: "WGW: Bürgermeister; Woebersche Wasserleitung",
+     event: "Old mayor Hörl must resign; Stephan von Wohlleben becomes mayor",
+     scene: "Stephan von Wohlleben climbs out of a SEWER, the water engineer who becomes mayor as old Hörl steps down."}
+  - {year: 1805, peg: seal, confidence: medium, source: "WP: Timeline of Vienna; Wien Museum (Taborbrücke)",
+     event: "French troops seize the Tabor bridge and occupy Vienna for the first time",
+     scene: "A SEAL slides across the Tabor bridge before the Austrians can burn it, and French troops pour into Vienna."}
+  - {year: 1805, peg: seal, confidence: medium, source: "WGW: Bäckerrummel",
+     event: "Bäckerrummel: crowds attack and loot the bakers' shops",
+     scene: "Hungry crowds ride a SEAL through the streets and smash the windows of the bakers' shops."}
+  - {year: 1809, peg: soap, confidence: high, source: "WGW: Spittelberg; Wiener Almanach (12 May)",
+     event: "General Bertrand's howitzers on the Spittelberg bombard the inner city",
+     scene: "Howitzer shells full of SOAP arc from the Spittelberg and burst over the roofs of the inner city."}
+  - {year: 1809, peg: soap, confidence: high, source: "historyofwar.org; napoleon.org",
+     event: "The city capitulates and the French occupy Vienna a second time",
+     scene: "A white flag of SOAP suds waves from the bastion as Vienna capitulates and French columns march in."}
+  - {year: 1809, peg: soap, confidence: high, source: "WP: Friedrich Staps",
+     event: "Friedrich Staps tries to stab Napoleon at a parade at Schönbrunn",
+     scene: "Friedrich Staps hides a kitchen knife in a bar of SOAP and lunges at Napoleon at the Schönbrunn parade."}
+  - {year: 1809, peg: soap, confidence: high, source: "WGW: Burggarten; Mölker Bastei",
+     event: "Before they leave, the French blow up the Burg bastion and other works",
+     scene: "French sappers pack the Burg bastion with SOAP-wrapped powder kegs and blow it up as they march out."}
+  - {year: 1812, peg: tongue, confidence: high, source: "WGW: Franzenstor; Mölker Bastei",
+     event: "Franzenstor: a new city gate opens between the Mölker and Löwel bastions",
+     scene: "A giant TONGUE licks a hole through the wall between the Mölker and Löwel bastions: the new Franzenstor."}
+  # science
+  - {year: 1688, peg: fife, confidence: medium, source: "ORF Wien (first lamps); WGW: trial in early",
+     event: "Street lighting: the first oil lanterns light the streets of the inner city",
+     scene: "A FIFE player marches down Dorotheergasse at dusk and lights the first oil lanterns of the city one by one."}
+  - {year: 1698, peg: beehive, confidence: high, source: "WGW: Jüdisches Spital",
+     event: "Samuel Oppenheimer founds the Jewish hospital in Seegasse, Rossau",
+     scene: "Samuel Oppenheimer builds a BEEHIVE of sick wards in Seegasse, the first Jewish hospital of the city."}
+  - {year: 1700, peg: dog, confidence: medium, source: "WGW: Liechtensteinsche Wasserleitungen",
+     event: "Liechtenstein water mains carry spring water from Währing to the Rossau (approximate)",
+     scene: "A DOG drinks at the new Liechtenstein pipe that carries Währing spring water to the Rossau palace."}
+  - {year: 1718, peg: dove, confidence: high, source: "WGW: Spanisches Spital",
+     event: "Work starts on the Spanish Hospital in the Alservorstadt for Spanish exiles",
+     scene: "A DOVE carries the first brick to the Alser Strasse site of the Spanish Hospital for the king's Spanish followers."}
+  - {year: 1722, peg: nun, confidence: medium, source: "WGW: Schönbornsche Wasserleitung",
+     event: "Schönborn water line brings Ottakring spring water to the Schönborn palace in the Josefstadt (approximate)",
+     scene: "A NUN pumps spring water down the Schönborn pipe into the garden fountains of the Josefstadt palace."}
+  - {year: 1725, peg: nail, confidence: medium, source: "WGW: Prinz-Eugen-Wasserleitung",
+     event: "Prince Eugene's water line to the Belvedere gardens is mostly complete (approximate)",
+     scene: "Prince Eugene hammers the last NAIL into the pipe that carries water to the Belvedere fountains."}
+  - {year: 1727, peg: ink, confidence: high, source: "WGW: Johannes-Nepomuk-Spital; Invalidenhaus",
+     event: "Cardinal Kollonitsch leads the poor in procession into the new St John Nepomuk hospital, Landstrasse",
+     scene: "Cardinal Kollonitsch writes the poor into his hospital book with INK and leads them to the new Landstrasse home."}
+  - {year: 1737, peg: mug, confidence: high, source: "WGW: Dreifaltigkeitsspital",
+     event: "Charles VI founds the Trinity Hospital on the Rennweg",
+     scene: "Charles VI lifts a MUG to toast the new Trinity Hospital on the Rennweg."}
+  - {year: 1744, peg: warrior, confidence: high, source: "WGW: Lainzer Wasserleitung",
+     event: "Lainz water line is built to feed the greenhouses and menagerie of Schönbrunn",
+     scene: "A WARRIOR digs the Lainz trench and sends water to the Schönbrunn greenhouses."}
+  - {year: 1752, peg: lion, confidence: high, source: "WGW: Tiergarten Schönbrunn; WP: Schönbrunn Zoo",
+     event: "Schönbrunn menagerie opens, now the oldest zoo still in use",
+     scene: "A LION roars from its cage in the new round menagerie at Schönbrunn, the oldest zoo still open."}
+  - {year: 1754, peg: lawyer, confidence: high, source: "WGW: Botanischer Garten",
+     event: "Maria Theresa lays out the medical botanical garden on the Rennweg on van Swieten's advice",
+     scene: "A LAWYER signs over the Rennweg garden, and van Swieten plants it with medical herbs."}
+  - {year: 1755, peg: lily, confidence: medium, source: "univie astronomy history (WP: built 1753-1754)",
+     event: "University observatory founded on the university roof; Maximilian Hell is its first director",
+     scene: "Maximilian Hell climbs the university roof with a telescope tied to a LILY stem and starts the observatory."}
+  - {year: 1756, peg: leech, confidence: high, source: "WGW: Ottakringer Hofwasserleitung",
+     event: "Ottakring court water line carries spring water to the Josefstadt and the Neuer Markt",
+     scene: "A LEECH sucks spring water from Ottakring and spits it into the fountains of the Neuer Markt."}
+  - {year: 1765, peg: jelly, confidence: high, source: "WGW: Mariahilfer Wasserleitung",
+     event: "Mariahilf water line: a horse-driven water engine feeds the Esterházy palace and public fountains",
+     scene: "Horses turn a wheel of red JELLY that pumps water into the Esterházy palace at Mariahilf."}
+  - {year: 1780, peg: vase, confidence: medium, source: "WGW: Dornbacher Hofwasserleitung",
+     event: "Dornbach court water line is built (approximate)",
+     scene: "A VASE pours Dornbach spring water into the new court pipe to the city."}
+  - {year: 1782, peg: oven, confidence: high, source: "WGW: Augartenbrücke",
+     event: "A new wooden bridge over the Danube canal links the Augarten road with the Rossau",
+     scene: "An OVEN door swings open over the Danube canal and becomes a wooden bridge from the Augarten to the Rossau."}
+  - {year: 1784, peg: fairy, confidence: high, source: "WGW: Narrenturm",
+     event: "Narrenturm: a round tower for the mentally ill opens at the General Hospital",
+     scene: "A FAIRY spins round the new Narrenturm and locks the mentally ill into its round cells."}
+  - {year: 1784, peg: fairy, confidence: high, source: "WGW: Landesgebäranstalt",
+     event: "Joseph II opens a public maternity clinic at the General Hospital",
+     scene: "A FAIRY midwife catches a newborn baby in Joseph II's new maternity clinic in the Alservorstadt."}
+  - {year: 1784, peg: fairy, confidence: medium, source: "WGW: Flugwesen; Scheutz (Wiener Diarium)",
+     event: "Johann Georg Stuwer sends up a tethered hot-air balloon from his Prater firework ground",
+     scene: "Johann Georg Stuwer blows a FAIRY into a hot-air balloon and lifts it off his Prater firework ground."}
+  - {year: 1785, peg: waffle, confidence: high, source: "WGW: Josephinum",
+     event: "Josephinum: Joseph II's academy for army surgeons opens on Währinger Strasse",
+     scene: "Army surgeons cut a WAFFLE with scalpels in their first lesson at the new Josephinum."}
+  - {year: 1787, peg: fox, confidence: high, source: "WGW: Kinder-Krankeninstitut",
+     event: "Joseph Mastalier opens the children's clinic for poor children in Steindlgasse",
+     scene: "A FOX carries a sick child to Mastalier's new clinic for poor children in Steindlgasse."}
+  - {year: 1787, peg: fox, confidence: medium, source: "WGW: Garnisonsspital I (built from earlier)",
+     event: "Garrison Hospital I is completed beside the General Hospital",
+     scene: "A FOX in a soldier's coat limps into the new Garrison Hospital beside the General Hospital."}
+  - {year: 1791, peg: boot, confidence: high, source: "habsburger.net; Wien Museum print",
+     event: "Blanchard flies a gas balloon from the Prater to Gross-Enzersdorf",
+     scene: "Blanchard ties his BOOT to a gas balloon in the Prater and floats over the Danube to Gross-Enzersdorf."}
+  - {year: 1799, peg: pipe, confidence: high, source: "WGW: Franzensbrücke",
+     event: "The wooden Weissgerber bridge over the Danube canal collapses",
+     scene: "A PIPE snaps under the wooden Weissgerber bridge, and the bridge falls into the Danube canal."}
+  - {year: 1799, peg: pipe, confidence: high, source: "WGW: Woebersche Wasserleitung",
+     event: "Woeber water line starts to supply the suburbs with Ottakring and Hernals water",
+     scene: "An iron PIPE carries water from Hernals to Mariahilf and the Wieden as the Woeber line opens."}
+  - {year: 1803, peg: sumo, confidence: high, source: "WGW: Franzensbrücke",
+     event: "Franzensbrücke opens over the Danube canal to the Prater",
+     scene: "A SUMO wrestler walks first across the new Franzensbrücke from the Weissgerber quarter to the Prater."}
+  - {year: 1803, peg: sumo, confidence: high, source: "WGW: Wiener Neustädter Kanal; WP",
+     event: "Wiener Neustadt Canal opens from a harbour at the Landstrasse",
+     scene: "A SUMO wrestler tows the first barge out of the canal harbour at the Landstrasse toward Wiener Neustadt."}
+  - {year: 1804, peg: sewer, confidence: high, source: "WGW: Albertinische Wasserleitung",
+     event: "Albertine water line, paid by Duke Albert, brings clean spring water to the suburbs",
+     scene: "Duke Albert opens a clean SEWER of spring water that runs to the public fountains of the suburbs."}
+  - {year: 1808, peg: sofa, confidence: high, source: "WGW: Jakob Degen",
+     event: "Jakob Degen tests his flapping-wing flying machine in the Riding School and the Prater",
+     scene: "Jakob Degen flaps wings on a SOFA in the Riding School and hops into the air."}
+  - {year: 1810, peg: dice, confidence: high, source: "WGW: Jakob Degen",
+     event: "Degen flies with a balloon and wings from the Prater to Himberg",
+     scene: "Jakob Degen throws DICE from his winged balloon as he drifts from the Prater to Himberg."}
+  # religion
+  - {year: 1686, peg: fish, confidence: high, source: "WGW: Mariahilfer Kirche",
+     event: "Bishop Trautson lays the foundation stone of the Mariahilf church",
+     scene: "Bishop Trautson lays a stone FISH as the first stone of the new Mariahilf church."}
+  - {year: 1688, peg: fife, confidence: high, source: "WGW: Trinitarierkloster",
+     event: "Work starts on the Trinitarian monastery and church on Alser Strasse",
+     scene: "A FIFE calls the Trinitarian friars to dig the foundations of their monastery on Alser Strasse."}
+  - {year: 1690, peg: bees, confidence: high, source: "WGW: Schwarzspanierkirche",
+     event: "Leopold I lays the foundation stone of the Black Spaniards' church",
+     scene: "BEES swarm round Leopold I as he lays the first stone of the Black Spaniards' church."}
+  - {year: 1693, peg: palm, confidence: high, source: "WGW: Leopoldskirche (19); WP: Leopoldsberg",
+     event: "The St Leopold chapel on the Leopoldsberg is finished; the hill takes its name",
+     scene: "A PALM tree sprouts on the hilltop chapel of St Leopold, and the hill is called the Leopoldsberg."}
+  - {year: 1698, peg: beehive, confidence: high, source: "WGW: Maria Treu",
+     event: "Leopold I lays the foundation stone of the Piarist chapel in the Josefstadt",
+     scene: "A BEEHIVE of Piarist fathers buzzes round Leopold I as he lays their chapel stone in the Josefstadt."}
+  - {year: 1702, peg: sun, confidence: medium, source: "WGW: Peterskirche (WP: from about the year before)",
+     event: "Work starts on the new baroque St Peter's church",
+     scene: "The SUN shines through the gap where the old St Peter's falls and the new domed church begins."}
+  - {year: 1709, peg: soap, confidence: high, source: "WGW: Elisabethinen; Elisabethinenkirche",
+     event: "The Elisabethine nursing nuns come from Graz to the Landstrasse",
+     scene: "Elisabethine nuns wash sick patients with SOAP in their first house in Ungargasse."}
+  - {year: 1711, peg: tattoo, confidence: high, source: "WGW: Pummerin (WP: some say earlier)",
+     event: "The new Pummerin bell is cast from captured Turkish cannon for St Stephen's",
+     scene: "A TATTOO of Turkish cannon is melted down and poured into the giant Pummerin bell for St Stephen's."}
+  - {year: 1716, peg: dish, confidence: high, source: "WGW: Maria Treu",
+     event: "Foundation stone of the Piarist church Maria Treu in the Josefstadt",
+     scene: "A DISH of mortar seals the foundation stone of Maria Treu, the Piarist church in the Josefstadt."}
+  - {year: 1717, peg: dog, confidence: high, source: "WGW: Salesianerinnenkirche",
+     event: "Foundation stone of the Salesian nuns' church on the Rennweg",
+     scene: "A DOG digs up the Rennweg garden where the widowed empress lays the stone of the Salesian nuns' church."}
+  - {year: 1717, peg: dog, confidence: medium, source: "WGW: Leopoldskirche (19); WP: Leopoldsberg",
+     event: "The Leopoldsberg chapel is rebuilt as a domed church by Antonio Beduzzi",
+     scene: "A DOG carries Beduzzi's dome plan up the Leopoldsberg and the chapel grows into a church."}
+  - {year: 1722, peg: nun, confidence: high, source: "WGW: Erhebung Wiens zum Erzbistum",
+     event: "The see of Vienna becomes an archbishopric; St Stephen's becomes a metropolitan church",
+     scene: "A NUN crowns the Bishop of Vienna with an archbishop's mitre in St Stephen's."}
+  - {year: 1733, peg: mummy, confidence: high, source: "WGW: Peterskirche; WP: Peterskirche",
+     event: "Cardinal Kollonitsch consecrates the finished St Peter's church",
+     scene: "A MUMMY rises from the crypt to watch Cardinal Kollonitsch bless the finished St Peter's."}
+  - {year: 1737, peg: mug, confidence: medium, source: "WP: Karlskirche (WGW: finished later)",
+     event: "The Karlskirche, the plague-vow church, is completed",
+     scene: "A MUG of holy water is poured over the green dome as the Karlskirche is finished."}
+  - {year: 1739, peg: map, confidence: high, source: "WGW: Schwarzspanierkirche",
+     event: "Cardinal Kollonitsch consecrates the Black Spaniards' church",
+     scene: "Cardinal Kollonitsch unrolls a MAP of the parish and consecrates the Black Spaniards' church."}
+  - {year: 1763, peg: gem, confidence: high, source: "WGW: Gardekirche",
+     event: "Consecration of the court hospital church on the Rennweg (later the Guards' church)",
+     scene: "A GEM glints on Pacassi's new dome as the court hospital church on the Rennweg is consecrated."}
+  - {year: 1771, peg: cat, confidence: high, source: "WGW: Josefskirche (5)",
+     event: "Archbishop Migazzi consecrates the St Joseph church in Margareten",
+     scene: "A CAT purrs on the altar as Archbishop Migazzi consecrates St Joseph's church in Margareten."}
+  - {year: 1782, peg: oven, confidence: high, source: "WP: Minoritenkirche; WP: Lutheran City Church",
+     event: "Joseph II closes monasteries in the city, among them the Queen's convent and the Minorites",
+     scene: "Joseph II shoves the Queen's convent and the Minorite friars into an OVEN and shuts the door."}
+  - {year: 1783, peg: foam, confidence: high, source: "WP: Lutheran City Church; WGW",
+     event: "The Lutheran City Church opens in the former Queen's convent in Dorotheergasse",
+     scene: "Lutherans wash the old convent walls in Dorotheergasse with FOAM and open their first church."}
+  - {year: 1783, peg: foam, confidence: medium, source: "WGW: parish list (many Pfarren founded)",
+     event: "Joseph II's parish reform creates many new parishes in the suburbs",
+     scene: "Joseph II cuts the suburbs into new parishes with a knife of FOAM, each with its own priest."}
+  - {year: 1784, peg: fairy, confidence: high, source: "WGW: Leopoldskirche (19)",
+     event: "Joseph II closes the church on the Leopoldsberg",
+     scene: "A FAIRY blows out the candles and locks the church on the Leopoldsberg on Joseph II's order."}
+  - {year: 1785, peg: waffle, confidence: high, source: "WGW: Reformierte Stadtkirche",
+     event: "The Reformed City Church in Dorotheergasse is consecrated",
+     scene: "A WAFFLE stamp presses the Reformed cross on the new church door in Dorotheergasse."}
+  - {year: 1787, peg: fox, confidence: high, source: "WGW: Griech.-orient. Kirche (Fleischmarkt); WP",
+     event: "Peter Mollner turns a house on the Fleischmarkt into the Greek Orthodox Holy Trinity church",
+     scene: "A FOX in Greek robes lights icons in the new Holy Trinity church on the Fleischmarkt."}
+  - {year: 1798, peg: beehive, confidence: high, source: "WGW: Leopoldskirche (19)",
+     event: "Provost Floridus Leeb of Klosterneuburg consecrates the Leopoldsberg church again",
+     scene: "A BEEHIVE hums back to life as Provost Leeb reopens the church on the Leopoldsberg."}
+  - {year: 1803, peg: sumo, confidence: high, source: "WGW: Griech.-orient. Kirche (Griechengasse)",
+     event: "Foundation stone of the Greek Orthodox St George church in Griechengasse",
+     scene: "A SUMO wrestler lowers the first stone of St George's Greek church into Griechengasse."}
+  - {year: 1808, peg: sofa, confidence: high, source: "erzdioezese-wien.at; deutsche-biographie.de",
+     event: "Clemens Maria Hofbauer comes to Vienna and preaches at the Minorite church",
+     scene: "Clemens Maria Hofbauer preaches from a SOFA in the Minorite church to crowds of young Viennese."}
+  - {year: 1811, peg: tattoo, confidence: disputed, source: "WP, austria-forum: settle; WGW gives an earlier year",
+     event: "The Armenian Mechitarist monks settle in the former Capuchin house in St Ulrich",
+     scene: "Armenian Mechitarist monks paint a TATTOO of their cross on the empty Capuchin house in St Ulrich."}
+  # arts
+  - {year: 1689, peg: fob, confidence: disputed, source: "WGW: Lobkowitzpalais (WP: from earlier)",
+     event: "Count Dietrichstein begins the palace later called Palais Lobkowitz",
+     scene: "Count Dietrichstein turns a FOB key and the first big baroque palace after the siege goes up."}
+  - {year: 1691, peg: boot, confidence: high, source: "WGW: Liechtensteinsches Sommerpalais",
+     event: "Prince Liechtenstein begins his garden palace in the Rossau",
+     scene: "Prince Liechtenstein kicks off a BOOT, and his garden palace in the Rossau starts to rise."}
+  - {year: 1693, peg: palm, confidence: high, source: "WGW: Dreifaltigkeitssäule (1)",
+     event: "The Plague Column on the Graben is consecrated on Trinity Sunday",
+     scene: "A golden PALM crowns the Plague Column on the Graben as it is consecrated."}
+  - {year: 1694, peg: bear, confidence: high, source: "WGW: Liechtensteinsches Majoratshaus",
+     event: "Work begins on the Liechtenstein city palace in Bankgasse",
+     scene: "A BEAR hauls the first stones into Bankgasse for the Liechtenstein city palace."}
+  - {year: 1697, peg: pig, confidence: high, source: "WP: Winter Palace of Prince Eugene",
+     event: "Fischer von Erlach begins Prince Eugene's winter palace in Himmelpfortgasse",
+     scene: "A PIG roots up Himmelpfortgasse where Fischer von Erlach starts Prince Eugene's winter palace."}
+  - {year: 1697, peg: pig, confidence: medium, source: "WGW: Palais Schwarzenberg; WP",
+     event: "Garden plan and start of the Mansfeld-Fondi palace, later Palais Schwarzenberg",
+     scene: "A PIG tramples the vineyards on the Rennweg where Mansfeld-Fondi plans his summer palace."}
+  - {year: 1699, peg: pipe, confidence: high, source: "WGW: Batthyány-Schönborn-Palais",
+     event: "Fischer von Erlach starts the Batthyány palace in Renngasse",
+     scene: "Fischer von Erlach smokes a PIPE and sketches the Batthyány palace in Renngasse."}
+  - {year: 1705, peg: seal, confidence: medium, source: "WGW: Schlosspark Schönbrunn",
+     event: "Jean Trehet lays out the Schönbrunn gardens (approximate)",
+     scene: "A SEAL balances hedges on its nose as Jean Trehet lays out the gardens of Schönbrunn."}
+  - {year: 1707, peg: ski, confidence: high, source: "WGW: Vermählungsbrunnen",
+     event: "A wooden votive temple for St Joseph is set up on the Hoher Markt",
+     scene: "A SKI is nailed into the wooden temple to St Joseph on the Hoher Markt."}
+  - {year: 1709, peg: soap, confidence: high, source: "WGW: Kärntnertortheater; WP",
+     event: "The Kärntnertor theatre opens near the city gate",
+     scene: "SOAP bubbles float over the stage as Italian actors open the new Kärntnertor theatre."}
+  - {year: 1712, peg: tongue, confidence: medium, source: "WGW: Kärntnertortheater (WP: a year earlier)",
+     event: "Stranitzky's German troupe and its Hanswurst take over the Kärntnertor theatre",
+     scene: "Hanswurst sticks out his TONGUE at the audience as Stranitzky's German troupe takes over the Kärntnertor theatre."}
+  - {year: 1712, peg: tongue, confidence: high, source: "WGW: Trautsonpalais (7); WP",
+     event: "Palais Trautson is built to plans by Fischer von Erlach",
+     scene: "A long TONGUE of stone stairs rolls out of the new Palais Trautson."}
+  - {year: 1713, peg: tomb, confidence: high, source: "WP: Palais Kinsky",
+     event: "Hildebrandt begins the Daun palace on the Freyung, later Palais Kinsky",
+     scene: "Hildebrandt carves a TOMB-like stair hall into the new Daun palace on the Freyung."}
+  - {year: 1716, peg: dish, confidence: high, source: "WGW: Unteres Belvedere",
+     event: "Hildebrandt completes the Lower Belvedere for Prince Eugene",
+     scene: "Prince Eugene eats from a silver DISH in the finished Lower Belvedere."}
+  - {year: 1723, peg: gnome, confidence: high, source: "WGW: Reichskanzleitrakt",
+     event: "Foundation stone of the Imperial Chancellery wing of the Hofburg",
+     scene: "A GNOME lays the first stone of the Imperial Chancellery wing on the Hofburg square."}
+  - {year: 1726, peg: nacho, confidence: high, source: "WGW: Josefsplatz; Michaelertrakt",
+     event: "The court library hall (Prunksaal) is completed",
+     scene: "A NACHO crumbs on the marble floor of the finished court library hall."}
+  - {year: 1730, peg: mouse, confidence: high, source: "WGW: Klosterneuburg; WP: Klosterneuburg Monastery",
+     event: "Charles VI begins the imperial monastery palace at Klosterneuburg",
+     scene: "Charles VI draws a MOUSE-sized Escorial on the plans for Klosterneuburg abbey."}
+  - {year: 1732, peg: moon, confidence: high, source: "WGW: Vermählungsbrunnen",
+     event: "Cardinal Kollonitsch consecrates the marble Wedding Fountain on the Hoher Markt",
+     scene: "A MOON of white marble rises over the Hoher Markt as the Wedding Fountain is consecrated."}
+  - {year: 1735, peg: mill, confidence: high, source: "WGW: Winterreitschule; WP: Spanish Riding School",
+     event: "The Winter Riding School of the Hofburg is finished",
+     scene: "A white horse turns a MILL wheel in the finished Winter Riding School."}
+  - {year: 1739, peg: map, confidence: high, source: "WGW: Donnerbrunnen",
+     event: "Georg Raphael Donner's fountain on the Neuer Markt is unveiled",
+     scene: "A MAP of Austria's rivers flows into Donner's new fountain on the Neuer Markt."}
+  - {year: 1741, peg: radio, confidence: medium, source: "WGW: Andromedabrunnen",
+     event: "Donner's Andromeda fountain is set into the courtyard of the Old Town Hall",
+     scene: "A RADIO plays as Perseus frees Andromeda in Donner's lead relief at the Old Town Hall."}
+  - {year: 1743, peg: ram, confidence: medium, source: "schoenbrunn.at; germanhistorydocs",
+     event: "Pacassi begins to rebuild Schönbrunn for Maria Theresa",
+     scene: "A RAM butts down old walls at Schönbrunn so Pacassi can rebuild it for Maria Theresa."}
+  - {year: 1747, peg: rock, confidence: high, source: "WP: Schlosstheater Schönbrunn; WGW",
+     event: "The Schönbrunn palace theatre opens",
+     scene: "A ROCK rolls aside as the curtain rises in the new Schönbrunn palace theatre."}
+  - {year: 1748, peg: reef, confidence: high, source: "WGW: Burgtheater; Altes Burgtheater",
+     event: "The rebuilt theatre beside the Burg reopens with Gluck's Semiramide riconosciuta",
+     scene: "Gluck dives off a REEF of stage scenery as his Semiramide opens the rebuilt Burgtheater."}
+  - {year: 1756, peg: leech, confidence: high, source: "WGW: Aula",
+     event: "Jadot's new university hall on the university square opens",
+     scene: "A LEECH clings to the new loggia as Jadot's university hall opens."}
+  - {year: 1761, peg: jet, confidence: medium, source: "fanpage.it; Berliner Philharmoniker (venue differs)",
+     event: "Gluck and Angiolini's ballet Don Juan premieres in Vienna",
+     scene: "Don Juan dances with a JET engine on his back in Gluck's new ballet."}
+  - {year: 1761, peg: jet, confidence: high, source: "WP: Theater am Kärntnertor; habsburger.net",
+     event: "The Kärntnertor theatre burns down",
+     scene: "A JET of flame bursts through the roof of the Kärntnertor theatre."}
+  - {year: 1763, peg: gem, confidence: high, source: "WP: Theater am Kärntnertor; austria-forum",
+     event: "The rebuilt Kärntnertor theatre reopens as a court theatre",
+     scene: "A GEM sparkles over Pacassi's rebuilt Kärntnertor theatre as it reopens for the court."}
+  - {year: 1770, peg: goose, confidence: high, source: "WP: Paride ed Elena",
+     event: "Gluck's opera Paride ed Elena premieres at the Burgtheater",
+     scene: "Paris carries Helen off on a GOOSE in Gluck's new opera at the Burgtheater."}
+  - {year: 1771, peg: cat, confidence: high, source: "WGW: Wiener Tonkünstler-Societät",
+     event: "Gassmann founds the Tonkünstler-Societät, the first concert society of Vienna",
+     scene: "A CAT plays the fiddle at the first concert of Gassmann's Tonkünstler-Societät."}
+  - {year: 1775, peg: eagle, confidence: high, source: "WGW: Gloriette; WP: Gloriette",
+     event: "The Gloriette on the hill above Schönbrunn is completed",
+     scene: "An EAGLE lands on top of the new Gloriette on the hill above Schönbrunn."}
+  - {year: 1776, peg: cage, confidence: high, source: "WGW: Burgtheater",
+     event: "Joseph II makes the Burgtheater the German National Theatre",
+     scene: "Joseph II locks the Italian singers in a CAGE and names the Burgtheater the German National Theatre."}
+  - {year: 1777, peg: cake, confidence: high, source: "WGW: Schlosspark Schönbrunn; Obeliskbrunnen",
+     event: "Hohenberg sets up the Obelisk fountain in the Schönbrunn park",
+     scene: "A CAKE shaped like an obelisk rises over the new fountain in the Schönbrunn park."}
+  - {year: 1778, peg: cave, confidence: high, source: "WGW: Schlosspark Schönbrunn",
+     event: "Hohenberg builds the Roman Ruin in the Schönbrunn park",
+     scene: "A CAVE opens beneath the half-sunk Roman Ruin that Hohenberg builds at Schönbrunn."}
+  - {year: 1780, peg: vase, confidence: high, source: "WGW: Schlosspark Schönbrunn; Neptunbrunnen",
+     event: "Zauner and Beyer finish the Neptune fountain at Schönbrunn",
+     scene: "Neptune smashes a VASE into the basin of his new fountain below the Gloriette."}
+  - {year: 1781, peg: foot, confidence: high, source: "WP: Timeline of Vienna",
+     event: "Mozart leaves Salzburg and settles in Vienna",
+     scene: "Mozart kicks his FOOT free of Salzburg service and walks into Vienna to stay."}
+  - {year: 1781, peg: foot, confidence: high, source: "WGW: Carltheater; WP",
+     event: "Marinelli opens the Leopoldstadt theatre, home of the Kasperl comedies",
+     scene: "Kasperl tickles Marinelli's FOOT on the opening night of the Leopoldstadt theatre."}
+  - {year: 1781, peg: foot, confidence: high, source: "belvedere.at; WP: Belvedere",
+     event: "The imperial picture gallery in the Upper Belvedere opens to the public",
+     scene: "A FOOT kicks the gate of the Upper Belvedere open, and the public walks into the imperial picture gallery."}
+  - {year: 1782, peg: oven, confidence: medium, source: "WP: Jahn's Hall",
+     event: "Ignaz Jahn opens a concert hall beside his Augarten restaurant",
+     scene: "Ignaz Jahn bakes concert tickets in an OVEN behind his Augarten restaurant hall."}
+  - {year: 1784, peg: fairy, confidence: high, source: "WGW: Figarohaus",
+     event: "Mozart moves into the Domgasse flat where he writes The Marriage of Figaro",
+     scene: "A FAIRY carries Mozart's piano up the stairs of the Domgasse flat behind St Stephen's."}
+  - {year: 1784, peg: fairy, confidence: high, source: "WP: Palais Pallavicini; WGW",
+     event: "Count Fries has Hohenberg build the Palais Pallavicini on Josefsplatz",
+     scene: "A FAIRY lights the caryatids on the new Fries palace on Josefsplatz."}
+  - {year: 1786, peg: fish, confidence: high, source: "WP: Der Schauspieldirektor",
+     event: "Mozart's Der Schauspieldirektor and Salieri's Prima la musica premiere in the Schönbrunn orangery",
+     scene: "Mozart and Salieri fight over a FISH at a court party in the Schönbrunn orangery."}
+  - {year: 1787, peg: fox, confidence: high, source: "WP: Theater auf der Wieden; WGW",
+     event: "The Freihaus theatre on the Wieden opens",
+     scene: "A FOX opens the barn doors of the new theatre in the courtyard of the Freihaus on the Wieden."}
+  - {year: 1788, peg: fife, confidence: high, source: "WGW: Theater in der Josefstadt; WP",
+     event: "Karl Mayer opens the Theater in der Josefstadt",
+     scene: "A FIFE plays the overture as Karl Mayer opens the Theater in der Josefstadt."}
+  - {year: 1790, peg: bees, confidence: high, source: "WGW: Theater auf der Landstraße",
+     event: "The Landstrasse theatre opens in the former Augustinian garden",
+     scene: "BEES swarm from the old monastery garden as the Landstrasse theatre opens."}
+  - {year: 1793, peg: palm, confidence: high, source: "WGW: Haydnhaus",
+     event: "Haydn buys the house in Gumpendorf where he lives to his death",
+     scene: "Haydn plants a PALM in front of the quiet house he buys in Gumpendorf."}
+  - {year: 1793, peg: palm, confidence: high, source: "WP: Jahn's Hall; WP: Requiem (Mozart)",
+     event: "Mozart's Requiem has its first public performance at Jahn's hall, for his widow",
+     scene: "Constanze holds a funeral PALM as van Swieten conducts Mozart's Requiem at Jahn's hall."}
+  - {year: 1797, peg: pig, confidence: high, source: "WGW: Franz Schubert",
+     event: "Franz Schubert is born in the house 'Zum roten Krebs', Himmelpfortgrund",
+     scene: "A PIG squeals in the courtyard of the house Zum roten Krebs as baby Schubert is born."}
+  - {year: 1800, peg: sauce, confidence: high, source: "WP: Symphony No. 1 (Beethoven)",
+     event: "Beethoven's First Symphony premieres at the Burgtheater",
+     scene: "Beethoven stirs a pot of SAUCE with his baton as his First Symphony starts at the Burgtheater."}
+  - {year: 1801, peg: soda, confidence: high, source: "WP: The Creatures of Prometheus",
+     event: "Beethoven's ballet The Creatures of Prometheus premieres at the Burgtheater",
+     scene: "Prometheus brings fire in a SODA bottle to Beethoven's dancers at the Burgtheater."}
+  - {year: 1801, peg: soda, confidence: high, source: "WP: The Seasons (Haydn)",
+     event: "Haydn's oratorio The Seasons premieres in Palais Schwarzenberg",
+     scene: "Haydn shakes a SODA bottle, and spring, summer, autumn and winter spray over Palais Schwarzenberg."}
+  - {year: 1801, peg: soda, confidence: high, source: "WGW: Theater an der Wien; WP",
+     event: "Schikaneder opens the Theater an der Wien",
+     scene: "Schikaneder breaks a SODA bottle on the Papageno gate and opens the Theater an der Wien."}
+  - {year: 1803, peg: sumo, confidence: high, source: "WP: Symphony No. 2, Piano Concerto No. 3 (Beethoven)",
+     event: "Beethoven's Second Symphony and Third Piano Concerto premiere at the Theater an der Wien",
+     scene: "A SUMO wrestler turns the pages as Beethoven plays his Third Piano Concerto at the Theater an der Wien."}
+  - {year: 1805, peg: seal, confidence: high, source: "WP: Fidelio",
+     event: "Beethoven's opera Fidelio premieres at the Theater an der Wien",
+     scene: "Leonore hides her gun behind a SEAL and saves Florestan at the Theater an der Wien."}
+  - {year: 1805, peg: seal, confidence: high, source: "WP: Augustinian Church, Vienna",
+     event: "Canova's tomb of Archduchess Maria Christina is set up in the Augustinian church",
+     scene: "A marble SEAL follows the mourners into Canova's pyramid tomb in the Augustinian church."}
+  - {year: 1806, peg: sushi, confidence: high, source: "WP: Violin Concerto (Beethoven)",
+     event: "Beethoven's Violin Concerto premieres at the Theater an der Wien",
+     scene: "Clement plays Beethoven's Violin Concerto with a bow made of SUSHI at the Theater an der Wien."}
+  - {year: 1806, peg: sushi, confidence: high, source: "WGW: Rasumofskypalais",
+     event: "Montoyer builds the Palais Rasumofsky for the Russian envoy on the Landstrasse",
+     scene: "Count Rasumofsky serves SUSHI in the columned hall of his new palace on the Landstrasse."}
+  - {year: 1807, peg: ski, confidence: high, source: "habsburger/wienbibliothek (day varies)",
+     event: "Zauner's equestrian statue of Joseph II is unveiled on Josefsplatz",
+     scene: "Joseph II rides his bronze horse down a giant SKI ramp onto his new plinth in Josefsplatz."}
+  - {year: 1807, peg: ski, confidence: high, source: "WP: Symphony No. 4 (Beethoven)",
+     event: "Beethoven's Fourth Symphony premieres privately in the palace of Prince Lobkowitz",
+     scene: "Prince Lobkowitz's guests slide down a SKI jump into his palace hall to hear Beethoven's Fourth Symphony."}
+  - {year: 1807, peg: ski, confidence: medium, source: "WGW: Liechtensteinsches Sommerpalais",
+     event: "The Liechtenstein picture gallery moves to the garden palace in the Rossau",
+     scene: "Footmen pull the Liechtenstein paintings on a SKI sledge to the garden palace in the Rossau."}
+  - {year: 1808, peg: sofa, confidence: high, source: "WGW: Alte Universität",
+     event: "Old Haydn attends a festive Creation in the university hall, his last public appearance",
+     scene: "Old Haydn sits in a SOFA carried into the university hall to hear his Creation one last time."}
+  - {year: 1809, peg: soap, confidence: high, source: "WGW: Joseph Haydn; Haydnhaus",
+     event: "Haydn dies in his Gumpendorf house during the French occupation",
+     scene: "Haydn's last SOAP bubble floats over Gumpendorf as he dies under French occupation."}
+  - {year: 1812, peg: tongue, confidence: high, source: "WGW: Gesellschaft der Musikfreunde",
+     event: "After Handel's Timotheus in the Riding School, the Gesellschaft der Musikfreunde is founded",
+     scene: "Joseph Sonnleithner rolls out a TONGUE of applause in the Riding School and founds the Musikfreunde."}
+  - {year: 1813, peg: tomb, confidence: high, source: "WP: Symphony No. 7, Wellington's Victory",
+     event: "Beethoven's Seventh Symphony and Wellington's Victory premiere in the university hall",
+     scene: "Beethoven drums on a TOMB for wounded soldiers as his Seventh Symphony starts in the university hall."}
+  - {year: 1814, peg: tower, confidence: high, source: "WP: Symphony No. 8 (Beethoven)",
+     event: "Beethoven's Eighth Symphony premieres in the Redoutensaal",
+     scene: "A clock TOWER ticks the beat of Beethoven's Eighth Symphony in the Redoutensaal."}
+  - {year: 1814, peg: tower, confidence: high, source: "WP: Fidelio",
+     event: "The final version of Fidelio premieres at the Kärntnertor theatre",
+     scene: "Florestan climbs out of a prison TOWER in the revised Fidelio at the Kärntnertor theatre."}
+  - {year: 1814, peg: tower, confidence: high, source: "WP: Der glorreiche Augenblick",
+     event: "Beethoven's cantata Der glorreiche Augenblick is sung for the Congress monarchs",
+     scene: "Beethoven sings from a TOWER of kings and emperors in his Congress cantata."}
+  # economy
+  - {year: 1685, peg: waffle, confidence: high, source: "WGW: Kaffeehaus",
+     event: "Johannes Diodato receives the first privilege to serve coffee in public",
+     scene: "Johannes Diodato pours the first public coffee of Vienna over a WAFFLE."}
+  - {year: 1693, peg: palm, confidence: medium, source: "ganz-wien.at; austria-forum (Fiaker)",
+     event: "The first licence for a hired coach (Fiaker) is granted",
+     scene: "Leopold I hands a PALM-leaf whip to the first licensed Fiaker driver."}
+  - {year: 1703, peg: sumo, confidence: high, source: "WGW: Wiener Zeitung; WP: Wiener Zeitung",
+     event: "The Wiennerisches Diarium, later the Wiener Zeitung, starts to appear",
+     scene: "A SUMO wrestler waves the first Wiennerisches Diarium in the street."}
+  - {year: 1705, peg: seal, confidence: high, source: "WGW: Wiener Stadt-Banco",
+     event: "The Wiener Stadt-Banco, a city bank, is founded at the Old Town Hall",
+     scene: "A SEAL balances gold coins on its nose at the new Stadt-Banco in the Old Town Hall."}
+  - {year: 1707, peg: ski, confidence: high, source: "WGW: Dorotheum; Fragamt; WP: Dorotheum",
+     event: "The state pawn office (later Dorotheum) and the Fragamt agency are founded",
+     scene: "A pawnbroker takes a SKI as a pledge at the new pawn office, the later Dorotheum."}
+  - {year: 1714, peg: tower, confidence: medium, source: "WGW: Kaffeehaus",
+     event: "Charles VI grants the coffee makers a privilege; eleven coffee makers now trade",
+     scene: "Eleven coffee makers stack cups into a TOWER to celebrate their new privilege."}
+  - {year: 1714, peg: tower, confidence: high, source: "WGW: Schottenfeld",
+     event: "Matthias Hengstberger sets up silk weaving on the Schottenfeld",
+     scene: "Matthias Hengstberger spins a silk TOWER on the Schottenfeld fields."}
+  - {year: 1721, peg: ant, confidence: high, source: "WGW: Wiener Porzellanmanufaktur",
+     event: "Du Paquier's porcelain works moves into the Breuner summer house in the Rossau",
+     scene: "An ANT carries porcelain cups into the Breuner summer house, the new porcelain works in the Rossau."}
+  - {year: 1744, peg: warrior, confidence: high, source: "WGW: Wiener Porzellanmanufaktur",
+     event: "The state takes over the Vienna porcelain manufactory from Du Paquier",
+     scene: "A WARRIOR of Maria Theresa seizes Du Paquier's porcelain kilns for the state."}
+  - {year: 1753, peg: llama, confidence: high, source: "WGW: Hoher Markt",
+     event: "The fish market moves from the Hoher Markt to the Danube bank (the Schanzel)",
+     scene: "A LLAMA drags the fish stalls from the Hoher Markt to the Danube bank."}
+  - {year: 1770, peg: goose, confidence: high, source: "WGW: Verlag Artaria & Co",
+     event: "Carlo and Francesco Artaria found the art and music publisher Artaria & Co",
+     scene: "A GOOSE quill signs the contract of Artaria and Company in the Tuchlauben."}
+  - {year: 1772, peg: coin, confidence: high, source: "WGW: Kleine Post",
+     event: "The Kleine Post, a local mail service, starts between city and suburbs",
+     scene: "A postman rattles a wooden clapper and drops a COIN in the box of the new Kleine Post."}
+  - {year: 1772, peg: coin, confidence: disputed, source: "wien.gv.at (WGW gives an earlier year)",
+     event: "The St Nicholas and Christmas market moves to the Freyung",
+     scene: "Stall keepers push their Christmas COIN boxes from the Graben to the Freyung."}
+  - {year: 1780, peg: vase, confidence: high, source: "WGW: Naschmarkt",
+     event: "The Naschmarkt moves in front of the Starhemberg Freihaus on the Wieden",
+     scene: "A VASE of milk tips over as the Naschmarkt moves in front of the Freihaus."}
+  - {year: 1786, peg: fish, confidence: medium, source: "WP: Demel",
+     event: "Dehne's confectionery, later Demel, opens",
+     scene: "A FISH-shaped cake of sugar glints in the window of Dehne's new confectionery, later Demel."}
+  - {year: 1793, peg: palm, confidence: high, source: "WGW: Naschmarkt",
+     event: "Order: all fruit and vegetables brought by cart must be sold on the Naschmarkt",
+     scene: "Every cart of fruit must stop at the Naschmarkt under a PALM tree sign."}
+  - {year: 1804, peg: sewer, confidence: high, source: "WGW: Staatsdruckerei",
+     event: "Francis II founds the Court and State Printing Office",
+     scene: "Printing presses roll banknotes out of a SEWER grate in the new State Printing Office."}
+  # society
+  - {year: 1686, peg: fish, confidence: high, source: "WGW: Feuerwehr",
+     event: "The city hires its first paid fire servants with a fire pump",
+     scene: "Paid fire servants spray water from a FISH-mouthed pump onto a burning roof."}
+  - {year: 1692, peg: piano, confidence: disputed, source: "WGW: Akademie der bildenden Künste (WP: earlier)",
+     event: "Peter Strudel opens a private academy of painting, the start of the Academy of Fine Arts",
+     scene: "Peter Strudel teaches drawing on a PIANO lid in his new academy."}
+  - {year: 1693, peg: palm, confidence: high, source: "WGW: Großarmenhaus",
+     event: "Work starts on the great poor house in Alser Strasse",
+     scene: "A PALM shelter rises on Alser Strasse as the great poor house begins."}
+  - {year: 1693, peg: palm, confidence: high, source: "WGW: Spittelberg",
+     event: "The Bürgerspital buys the Krowotendörfel, which becomes the Spittelberg",
+     scene: "Hospital clerks plant a PALM on the hill they buy, and it becomes the Spittelberg."}
+  - {year: 1699, peg: pipe, confidence: high, source: "WGW: Liechtensteinsches Sommerpalais",
+     event: "Prince Liechtenstein founds the new quarter of Lichtental",
+     scene: "Prince Liechtenstein lights a PIPE and marks out the streets of the new Lichtental quarter."}
+  - {year: 1700, peg: sauce, confidence: high, source: "WGW: Josefstadt (Vorstadt)",
+     event: "The city buys the new suburb and names it Josefstadt after the crown prince",
+     scene: "The city pays with a pot of SAUCE and names the new suburb Josefstadt."}
+  - {year: 1700, peg: dog, confidence: medium, source: "WGW: Neulerchenfeld",
+     event: "Neulerchenfeld is laid out as a planned village (approximate)",
+     scene: "A DOG runs along the straight new street of Neulerchenfeld, the planned village of Ottakring refugees."}
+  - {year: 1701, peg: soda, confidence: high, source: "WGW: Josefstadt (Vorstadt); WGW org list",
+     event: "The Piarists open a school in the Josefstadt",
+     scene: "Piarist teachers hand a SODA to each pupil at their new school in the Josefstadt."}
+  - {year: 1706, peg: sushi, confidence: medium, source: "WGW: Sechshaus",
+     event: "Sechshaus begins as a row of houses on the road west of the Linienwall (approximate)",
+     scene: "Six houses grow up like SUSHI rolls in a row west of the Linienwall: Sechshaus."}
+  - {year: 1713, peg: tomb, confidence: high, source: "WGW: Pestepidemie 1713",
+     event: "Last great plague in Vienna; the Leopoldstadt workhouse becomes a plague hospital",
+     scene: "A plague TOMB opens in the Leopoldstadt workhouse as the last great plague kills thousands."}
+  - {year: 1717, peg: dog, confidence: medium, source: "WGW: Savoyische Adelige Akademie",
+     event: "An engineering academy is founded at the request of Prince Eugene",
+     scene: "A DOG fetches compasses for the cadets of Prince Eugene's new engineering academy."}
+  - {year: 1732, peg: moon, confidence: high, source: "WGW: Stephansfreithof (1732-1784)",
+     event: "A new St Stephen's cemetery opens on part of the old shooting ground",
+     scene: "Gravediggers work by MOON light on the new St Stephen's cemetery at the old shooting ground."}
+  - {year: 1740, peg: horse, confidence: high, source: "WGW: Eisstoß 1740",
+     event: "Ice jam: the frozen Danube and Wien rivers threaten a great flood until spring",
+     scene: "A frozen HORSE stands on the Danube ice jam that threatens to flood the city."}
+  - {year: 1742, peg: rhino, confidence: high, source: "WGW: Waisenhaus (3)",
+     event: "Johann Michael von Kienmayer gives a house on the Rennweg for an orphanage",
+     scene: "A RHINO guards the orphan girls in Kienmayer's house on the Rennweg."}
+  - {year: 1746, peg: roach, confidence: high, source: "WGW: Theresianische Akademie; WP",
+     event: "The Theresianum, a Jesuit school for young nobles, opens in the Favorita palace",
+     scene: "A ROACH runs along the desks of the young nobles in the new Theresianum."}
+  - {year: 1752, peg: lion, confidence: high, source: "WGW: Keuschheitskommission",
+     event: "Maria Theresa sets up the Chastity Commission against public immorality",
+     scene: "A LION of the Chastity Commission chases courting couples off the city walls."}
+  - {year: 1754, peg: lawyer, confidence: high, source: "WGW: Erste Volkszählung",
+     event: "The first census of Vienna",
+     scene: "A LAWYER counts every head in the city for the first census."}
+  - {year: 1754, peg: lawyer, confidence: high, source: "WGW: Orientalische Akademie; WP: Theresianum",
+     event: "Maria Theresa founds the Oriental Academy for interpreters and diplomats",
+     scene: "A LAWYER learns Turkish and Persian at the new Oriental Academy."}
+  - {year: 1755, peg: lily, confidence: high, source: "WP: Hetztheater; austria-forum",
+     event: "Carl Defraine's Hetz amphitheatre for animal baiting opens below the Weissgerber",
+     scene: "A LILY falls into the arena as bears and bulls fight in Defraine's new Hetz amphitheatre."}
+  - {year: 1759, peg: elbow, confidence: high, source: "WGW: Feuerwehr",
+     event: "Maria Theresa's fire police order sets up a fire crew under the city",
+     scene: "Fire servants spray water from a hose shaped like an ELBOW under the new fire order."}
+  - {year: 1766, peg: judge, confidence: high, source: "WGW: Prater; WP: Prater",
+     event: "Joseph II opens the Prater to all people; the first inns and booths appear",
+     scene: "A JUDGE in the imperial hunting ground bangs his gavel: the Prater is open to everybody."}
+  - {year: 1767, peg: jockey, confidence: medium, source: "WGW: Veterinärmed. Universität (founded earlier)",
+     event: "The school for army farriers and vets opens, the later Veterinary University",
+     scene: "A JOCKEY leads a lame horse into the new veterinary school."}
+  - {year: 1771, peg: cat, confidence: high, source: "WGW: Prater",
+     event: "Girandolini fires the first firework display in the Prater",
+     scene: "A CAT on a rocket lights the first firework display over the Prater."}
+  - {year: 1771, peg: cat, confidence: high, source: "WGW: Normalschule",
+     event: "The Normal School, the model school for teacher training, opens",
+     scene: "A CAT in a mortarboard teaches the teachers in the new Normal School."}
+  - {year: 1775, peg: eagle, confidence: high, source: "WGW: Augarten; WP: Augarten",
+     event: "Joseph II opens the Augarten to the public",
+     scene: "An EAGLE flies over the Augarten gate as Joseph II opens the park to the public."}
+  - {year: 1777, peg: cake, confidence: high, source: "WGW: Schottenfeld",
+     event: "Schottenfeld becomes a suburb of its own",
+     scene: "A CAKE is cut in two, and the Schottenfeld becomes a suburb of its own."}
+  - {year: 1779, peg: cowboy, confidence: high, source: "WGW: Nußdorfer Linie",
+     event: "The powder magazine at the Nussdorf line catches fire and explodes",
+     scene: "A COWBOY drops a lit match, and the powder magazine at the Nussdorf line explodes."}
+  - {year: 1779, peg: cowboy, confidence: high, source: "WGW: Taubstummeninstitut",
+     event: "A school for deaf children opens, first in rooms of the Bürgerspital",
+     scene: "A COWBOY teaches deaf children sign language in the first school for the deaf."}
+  - {year: 1784, peg: fairy, confidence: high, source: "WGW: Währinger Allg. Friedhof; WP: St. Marx",
+     event: "Cemeteries inside the Linienwall close; new cemeteries such as St Marx open outside",
+     scene: "A FAIRY carries the dead out past the Linienwall to the new cemetery at St Marx."}
+  - {year: 1784, peg: fairy, confidence: high, source: "WGW: Israelitischer Friedhof Währing",
+     event: "The Jewish cemetery in Währing opens outside the Linienwall",
+     scene: "A FAIRY lays a stone on the first grave in the new Jewish cemetery in Währing."}
+  - {year: 1784, peg: fairy, confidence: high, source: "WGW: Findelhaus",
+     event: "The orphan and foundling house moves into the Strudelhof",
+     scene: "A FAIRY rocks the cradles of foundlings in the new home in the Strudelhof."}
+  - {year: 1785, peg: waffle, confidence: high, source: "WGW: Hochwasser 1785",
+     event: "Summer flood: the Danube, the Als and the Wien rivers flood the suburbs",
+     scene: "A giant WAFFLE floats down the flooded Wien river past the drowned suburbs."}
+  - {year: 1786, peg: fish, confidence: high, source: "WGW: Klosterneuburg; WP: Floridsdorf",
+     event: "Provost Floridus Leeb settles colonists by the Danube: Floridsdorf",
+     scene: "Provost Floridus Leeb catches a FISH and gives the land beside the Danube to settlers: Floridsdorf."}
+  - {year: 1791, peg: boot, confidence: high, source: "wien.gv.at; mozartways",
+     event: "Mozart dies in Rauhensteingasse and is buried in St Marx cemetery",
+     scene: "Mozart's BOOT is the last thing seen as his coffin rides to St Marx cemetery."}
+  - {year: 1795, peg: bell, confidence: high, source: "WGW: Spittelberg",
+     event: "The Bürgerspital sells the Spittelberg to the city",
+     scene: "A BELL rings over the Spittelberg as the hospital sells it to the city."}
+  - {year: 1796, peg: peach, confidence: high, source: "austria-forum: Hetztheater; WP",
+     event: "The Hetz amphitheatre burns down; animal baiting ends",
+     scene: "A burning PEACH rolls into the Hetz amphitheatre, which burns with its lions and bears."}
+  - {year: 1804, peg: sewer, confidence: high, source: "WGW: Blindeninstitut",
+     event: "Johann Wilhelm Klein opens a school for blind children",
+     scene: "Johann Wilhelm Klein guides a blind child past an open SEWER to his new school."}
+  - {year: 1807, peg: ski, confidence: high, source: "WP: Schottenstift",
+     event: "The Schottengymnasium is founded at the Scots' abbey",
+     scene: "Pupils race on a single SKI down the Freyung to enrol at the new Schottengymnasium."}
+  - {year: 1813, peg: tomb, confidence: high, source: "WGW: Forstakademie Mariabrunn",
+     event: "The forestry school moves to the old monastery at Mariabrunn",
+     scene: "Forestry students plant trees round an old TOMB at Mariabrunn."}
+  - {year: 1813, peg: tomb, confidence: high, source: "WGW: Rennweger Kaserne",
+     event: "The robber chief Johann Georg Grasel escapes from the Rennweg barracks prison",
+     scene: "Grasel climbs out of a TOMB-dark cell and escapes from the Rennweg barracks prison."}
+  - {year: 1814, peg: tower, confidence: high, source: "habsburger.net",
+     event: "Congress carousel: a knightly tournament in the Winter Riding School",
+     scene: "Knights spear Turks' heads from a wooden TOWER in the Congress carousel in the Riding School."}
+  - {year: 1814, peg: tower, confidence: high, source: "WP: Andrey Razumovsky; austria-forum",
+     event: "Fire destroys much of the Palais Rasumofsky and its art the day of its New Year ball",
+     scene: "A TOWER of flames rises from the ballroom of the Palais Rasumofsky before the Tsar's ball."}
+world_refs:
+  - {year: 1696, event: "Fischer von Erlach begins Schönbrunn Palace", cell: western_europe_arts_1500_1800}
+  - {year: 1716, event: "Karlskirche foundation stone", cell: western_europe_arts_1500_1800}
+  - {year: 1718, event: "Vienna porcelain manufactory founded by Du Paquier", cell: western_europe_economy_1500_1800}
+  - {year: 1723, event: "Upper Belvedere finished", cell: western_europe_arts_1500_1800}
+  - {year: 1741, event: "Burgtheater opens", cell: western_europe_arts_1500_1800}
+  - {year: 1761, event: "Auenbrugger: percussion of the chest", cell: western_europe_science_1500_1800}
+  - {year: 1762, event: "Gluck's Orfeo ed Euridice", cell: western_europe_arts_1500_1800}
+  - {year: 1762, event: "Stadt-Banco issues the first paper money, the Bancozettel", cell: western_europe_economy_1500_1800}
+  - {year: 1767, event: "Gluck's Alceste", cell: western_europe_arts_1500_1800}
+  - {year: 1769, event: "Kempelen shows his chess Turk to Maria Theresa", cell: eastern_europe_science_1500_1800}
+  - {year: 1771, event: "Vienna Stock Exchange founded", cell: western_europe_economy_1500_1800}
+  - {year: 1774, event: "Mesmer: animal magnetism", cell: western_europe_science_1500_1800}
+  - {year: 1782, event: "Edict of Tolerance for the Jews", cell: western_europe_religion_1500_1800}
+  - {year: 1782, event: "Mozart's Die Entführung aus dem Serail", cell: western_europe_arts_1500_1800}
+  - {year: 1782, event: "Pope Pius VI visits Vienna", cell: western_europe_religion_1500_1800}
+  - {year: 1784, event: "General Hospital (Allgemeines Krankenhaus) opens", cell: western_europe_science_1500_1800}
+  - {year: 1786, event: "Mozart's The Marriage of Figaro", cell: western_europe_arts_1500_1800}
+  - {year: 1790, event: "Mozart's Così fan tutte", cell: western_europe_arts_1500_1800}
+  - {year: 1791, event: "Mozart's The Magic Flute", cell: western_europe_arts_1500_1800}
+  - {year: 1792, event: "Beethoven moves to Vienna", cell: western_europe_arts_1500_1800}
+  - {year: 1795, event: "Beethoven's Op. 1 piano trios", cell: western_europe_arts_1500_1800}
+  - {year: 1797, event: "Haydn's Emperor's Hymn", cell: western_europe_arts_1500_1800}
+  - {year: 1798, event: "Haydn's The Creation", cell: western_europe_arts_1500_1800}
+  - {year: 1805, event: "Beethoven's Eroica, first public performance", cell: western_europe_arts_1800_1945}
+  - {year: 1808, event: "Beethoven's Fifth and Sixth Symphonies", cell: western_europe_arts_1800_1945}
+  - {year: 1809, event: "Battle of Aspern-Essling", cell: western_europe_politics_1800_1945}
+  - {year: 1809, event: "Battle of Wagram; Treaty of Schönbrunn", cell: western_europe_politics_1800_1945}
+  - {year: 1814, event: "Congress of Vienna opens", cell: western_europe_politics_1800_1945}
+out_refs:
+  - {year: 1689, event: "Grand Alliance against Louis XIV signed in Vienna", reason: "treaty"}
+  - {year: 1713, event: "Pragmatic Sanction proclaimed in the Hofburg", reason: "law for all Habsburg lands"}
+  - {year: 1725, event: "Treaty of Vienna between Austria and Spain", reason: "treaty"}
+  - {year: 1731, event: "Second Treaty of Vienna", reason: "treaty"}
+  - {year: 1736, event: "Maria Theresa marries Francis Stephen in the Augustinian church", reason: "court wedding"}
+  - {year: 1738, event: "Treaty of Vienna ends the War of the Polish Succession", reason: "treaty"}
+  - {year: 1740, event: "Charles VI dies; Maria Theresa succeeds", reason: "imperial succession"}
+  - {year: 1749, event: "Haugwitz reforms of the central administration", reason: "state reform"}
+  - {year: 1760, event: "Joseph II marries Isabella of Parma", reason: "court wedding"}
+  - {year: 1774, event: "General school ordinance for the Austrian lands", reason: "law for all Habsburg lands"}
+  - {year: 1780, event: "Maria Theresa dies in the Hofburg", reason: "imperial death"}
+  - {year: 1781, event: "Patent of Toleration", reason: "law for all Habsburg lands"}
+  - {year: 1787, event: "Josephine penal code ends the death penalty for most crimes", reason: "law for all Habsburg lands"}
+  - {year: 1790, event: "Joseph II dies; Leopold II succeeds", reason: "imperial succession"}
+  - {year: 1804, event: "Francis II takes the title Emperor of Austria", reason: "imperial act"}
+  - {year: 1806, event: "Francis II lays down the crown of the Holy Roman Empire", reason: "imperial act"}
+  - {year: 1810, event: "Proxy wedding of Marie Louise and Napoleon in the Augustinian church", reason: "court wedding"}
+  - {year: 1811, event: "Austrian state bankruptcy", reason: "state finance"}

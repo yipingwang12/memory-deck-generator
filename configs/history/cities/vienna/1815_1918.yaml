@@ -1,0 +1,960 @@
+# City: Vienna x 1815 to 1918 (Biedermeier, 1848, the Ringstrasse, the Gruenderzeit, Vienna 1900, the war and the Republic). DRAFT 2026-12-02.
+# Area: the city of Vienna (all 23 districts) plus Klosterneuburg, Carnuntum and Deutsch-Wagram (cities.md, Vienna section).
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject").
+# Imperial, court and national events -> out_refs; the city as main stage (1848 fighting, riots, strikes, attacks,
+# the November 1918 shooting) -> cards. World-grid events -> world_refs (world cell year).
+# Dates: memory pass + web check (searches within the 45 budget; no unauthorised book copies). Main sources:
+# en.wikipedia.org (Timeline of Vienna, History of Vienna, per-site and per-work articles), Wien Geschichte Wiki
+# (event list with dates), Austria-Forum, habsburger.net, Wien Museum, City of Vienna.
+# A work -> first public appearance (opening, premiere, first exhibition). A phase -> its start.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1822, peg: nun, confidence: medium, source: "Wien Geschichte Wiki: Schusterrevolte (event list)",
+     event: "Schusterrevolte: the shoemaker journeymen revolt against their masters",
+     scene: "A NUN leads the angry shoemaker journeymen through the Vienna streets and nails their demands to the guild house door."}
+  - {year: 1835, peg: mill, confidence: medium, source: "WP: List of mayors of Vienna",
+     event: "Anton Leeb becomes mayor of Vienna",
+     place: "Old Town Hall, Wipplingerstrasse",
+     scene: "A water MILL grinds out a new chain of office, and Anton Leeb hangs it on his neck as mayor in the Old Town Hall."}
+  - {year: 1838, peg: movie, confidence: medium, source: "WP: List of mayors of Vienna",
+     event: "Ignaz Czapka becomes mayor of Vienna",
+     place: "Old Town Hall, Wipplingerstrasse",
+     scene: "A MOVIE camera rolls in the Old Town Hall as Ignaz Czapka swears his oath as the new mayor."}
+  - {year: 1848, peg: reef, confidence: high, source: "Wien Geschichte Wiki: Maerzrevolution (13 March 1848); WP: Vienna Uprising",
+     event: "March revolution: troops fire on the crowd at the Lower Austrian Landhaus in Herrengasse",
+     place: "Landhaus, Herrengasse",
+     scene: "Soldiers' bullets smash into a coral REEF of students packed in Herrengasse, and the March revolution flares at the Landhaus."}
+  - {year: 1848, peg: reef, confidence: high, source: "Wien Geschichte Wiki: Sturmpetition (15 May 1848)",
+     event: "Storm petition: armed students, guards and workers march on the Hofburg and force new election rules",
+     place: "Hofburg",
+     scene: "Students carry a whole coral REEF up to the Hofburg gate as their storm petition, and the frightened court gives in."}
+  - {year: 1848, peg: reef, confidence: high, source: "Wien Geschichte Wiki: Mairevolution (May 1848)",
+     event: "May revolution: the Viennese build barricades in the inner city",
+     place: "Graben",
+     scene: "Workers drag a jagged REEF of cobbles across the Graben and block the soldiers with a May barricade."}
+  - {year: 1848, peg: reef, confidence: high, source: "Wien Geschichte Wiki: Praterschlacht (23 August 1848)",
+     event: "Prater battle: the civic guard attacks unemployed earthwork workers who protest a wage cut",
+     place: "Prater",
+     scene: "Civic guards beat the earthwork labourers back onto a muddy REEF of spoil heaps in the Prater, and many workers fall."}
+  - {year: 1848, peg: reef, confidence: high, source: "WP: Vienna Uprising (6 October 1848)",
+     event: "October rising: a crowd lynches the war minister Latour at the War Ministry on Am Hof",
+     place: "Am Hof",
+     scene: "The crowd hangs war minister Latour from a lamp post at Am Hof, and his body swings above a REEF of rioters."}
+  - {year: 1848, peg: reef, confidence: high, source: "Wien Geschichte Wiki: Gefecht an der Taborbruecke (6 October 1848)",
+     event: "Fight at the Tabor bridge: the crowd stops a battalion that leaves to fight Hungary",
+     place: "Taborbruecke",
+     scene: "Rebels pile a REEF of planks on the Tabor bridge, and the grenadiers bound for Hungary cannot cross."}
+  - {year: 1848, peg: reef, confidence: high, source: "Wien Geschichte Wiki: Konstituierung des Gemeinderats (7 October 1848)",
+     event: "First elected city council of Vienna meets",
+     scene: "The first elected city councillors sit down on a dry REEF of stone benches and open Vienna's new Gemeinderat."}
+  - {year: 1848, peg: reef, confidence: medium, source: "Wienbibliothek 1848 prints (assault of 31 October)",
+     event: "Windischgraetz's army storms the city; the roof of the court library burns",
+     place: "Burgtor",
+     scene: "Imperial cannon blast the Burgtor, and the flaming court library roof drops onto a REEF of barricades below."}
+  - {year: 1848, peg: reef, confidence: high, source: "Wien Geschichte Wiki: Erschiessung Robert Blums (9 November 1848)",
+     event: "Robert Blum, deputy of the Frankfurt parliament, is shot by firing squad in the Brigittenau",
+     place: "Brigittenau",
+     scene: "A firing squad shoots Robert Blum against a sandbank REEF in the Brigittenau, and Germany mourns him."}
+  - {year: 1848, peg: reef, confidence: high, source: "Wien Geschichte Wiki: Erschiessung Messenhausers (16 November 1848)",
+     event: "Wenzel Messenhauser, commander of the National Guard, is shot in the Stadtgraben",
+     place: "Stadtgraben",
+     scene: "Messenhauser stands on a REEF of rubble in the city moat and gives the order to his own firing squad."}
+  - {year: 1848, peg: reef, confidence: high, source: "Wien Geschichte Wiki: Erschiessung Bechers / Jellineks (23 November 1848)",
+     event: "Radical journalists Becher and Jellinek are shot after the October rising",
+     scene: "Two journalists' pens snap on a REEF of rocks as the firing squad shoots Becher and Jellinek together."}
+  - {year: 1850, peg: lasso, confidence: high, source: "WP: Margareten; WP: Ringstrasse",
+     event: "Provisional municipal law joins the suburbs inside the Linienwall to Vienna as districts two to eight",
+     place: "Linienwall",
+     scene: "A cowboy's LASSO loops round all the walled suburbs and pulls them into the city as districts two to eight."}
+  - {year: 1851, peg: wallet, confidence: medium, source: "WP: List of mayors of Vienna",
+     event: "Johann Kaspar von Seiller becomes the first mayor under the new city statute",
+     place: "Old Town Hall",
+     scene: "Seiller fills a WALLET with the new city statute and steps into the Old Town Hall as its first mayor."}
+  - {year: 1853, peg: llama, confidence: high, source: "WP: Janos Libenyi; WP: Votivkirche",
+     event: "Janos Libenyi stabs Emperor Franz Joseph on the Kaerntnertor bastion; the emperor survives",
+     place: "Kaerntnertor bastion",
+     scene: "Libenyi's knife glances off a stiff collar like a LLAMA's thick wool, and Franz Joseph lives on the Kaerntnertor bastion."}
+  - {year: 1853, peg: llama, confidence: high, source: "WP: Janos Libenyi (died Vienna, 26 February 1853)",
+     event: "Libenyi is hanged in public for the attack",
+     scene: "A LLAMA pulls the cart with Libenyi to the gallows, and the crowd watches the hangman do his work."}
+  - {year: 1856, peg: leech, confidence: medium, source: "WP: Vienna Arsenal (built 1848-1856)",
+     event: "Arsenal is complete: a fortress barracks on the hill outside the city",
+     place: "Arsenal",
+     scene: "A giant LEECH clamps onto the hill above Landstrasse and turns into the red brick Arsenal, cannons aimed at the city."}
+  - {year: 1857, peg: log, confidence: high, source: "WP: Ringstrasse",
+     event: "Emperor's decree 'It is my will' orders the city walls to come down",
+     scene: "Franz Joseph rolls a LOG against the old bastion wall and signs 'It is my will', and the walls start to fall."}
+  - {year: 1858, peg: wolf, confidence: medium, source: "WP: History of Vienna; WP: Vienna City Hall",
+     event: "Demolition of the bastions starts",
+     place: "Rotenturmtor",
+     scene: "Workers swing a heavy WOLF-head ram against the Rotenturm bastion, and the first stones of the walls crash into the moat."}
+  - {year: 1861, peg: jet, confidence: medium, source: "WP: History of Vienna; WP: List of mayors of Vienna",
+     event: "Liberals win the city council election; Andreas Zelinka becomes mayor",
+     scene: "A Liberal JET roars over the Old Town Hall and drops Andreas Zelinka into the mayor's chair."}
+  - {year: 1868, peg: chef, confidence: medium, source: "WP: List of mayors of Vienna",
+     event: "Cajetan Felder becomes mayor of Vienna",
+     scene: "A CHEF serves Cajetan Felder the mayor's chain on a silver plate in the Old Town Hall."}
+  - {year: 1868, peg: chef, confidence: high, source: "Wien Geschichte Wiki: Rathaus-Wettbewerb (22 May 1868); WP: Vienna City Hall",
+     event: "Competition for a new city hall; Friedrich Schmidt wins",
+     scene: "A CHEF judges the city hall plans like cakes and gives first prize to Schmidt's Gothic tower."}
+  - {year: 1872, peg: coin, confidence: high, source: "WP: Vienna City Hall (work starts May 1872)",
+     event: "Work starts on the new City Hall on the former parade ground",
+     place: "Rathausplatz",
+     scene: "A gold COIN sinks into the old parade ground as the foundation, and the City Hall walls start to rise."}
+  - {year: 1878, peg: cave, confidence: medium, source: "WP: List of mayors of Vienna",
+     event: "Julius Newald becomes mayor of Vienna",
+     scene: "A CAVE door opens in the Old Town Hall cellar, and Julius Newald climbs out as the new mayor."}
+  - {year: 1881, peg: foot, confidence: high, source: "Wien Geschichte Wiki: Justizpalast (built 1875-1881)",
+     event: "Palace of Justice is complete on the Schmerlingplatz",
+     place: "Schmerlingplatz",
+     scene: "A judge's FOOT stamps on the last floor tile, and the Palace of Justice opens on the Schmerlingplatz."}
+  - {year: 1882, peg: oven, confidence: medium, source: "WP: List of mayors of Vienna",
+     event: "Eduard Uhl becomes mayor of Vienna",
+     scene: "Eduard Uhl bakes the mayor's chain in an OVEN and puts it on hot in the City Hall."}
+  - {year: 1883, peg: foam, confidence: high, source: "WP: Vienna City Hall (12 September 1883)",
+     event: "Keystone of the new City Hall is set on the bicentenary of the Turkish siege",
+     place: "Rathaus",
+     scene: "A FOAM of beer flows from the Rathausmann's tower as the last stone of the new City Hall goes in."}
+  - {year: 1883, peg: foam, confidence: high, source: "WP: Austrian Parliament Building (1874-1883)",
+     event: "Hansen's Parliament building on the Ring is complete",
+     place: "Ringstrasse",
+     scene: "Hansen's Greek columns rise out of white FOAM on the Ring, and the Parliament building stands complete."}
+  - {year: 1889, peg: fob, confidence: medium, source: "WP: List of mayors of Vienna",
+     event: "Johann Prix becomes mayor of Vienna",
+     scene: "Johann Prix hangs the mayor's chain on his FOB watch and takes the chair at the City Hall."}
+  - {year: 1889, peg: fob, confidence: medium, source: "Wien Geschichte Wiki: Tramwaykutscherstreik (1889)",
+     event: "Strike of the tram coachmen; crowds riot in the streets",
+     scene: "Striking tram coachmen pawn every FOB watch for bread, and their angry supporters smash tram cars in the streets."}
+  - {year: 1890, peg: bees, confidence: high, source: "Austria-Forum / dewiki: Erster Mai (1 May 1890)",
+     event: "First May Day: more than a hundred thousand workers march into the Prater",
+     place: "Prater",
+     scene: "A swarm of BEES follows more than a hundred thousand workers into the Prater on the first May Day."}
+  - {year: 1894, peg: bear, confidence: medium, source: "WP: List of mayors of Vienna",
+     event: "Raimund Gruebl becomes mayor of Vienna",
+     scene: "A BEAR hugs Raimund Gruebl into the mayor's chair at the City Hall."}
+  - {year: 1896, peg: peach, confidence: medium, source: "WP: List of mayors of Vienna",
+     event: "Josef Strobach becomes mayor and holds the seat for Lueger",
+     scene: "Josef Strobach warms the mayor's chair with a PEACH for one year until Lueger may take it."}
+  - {year: 1897, peg: pig, confidence: high, source: "WP: Karl Lueger",
+     event: "Emperor confirms Karl Lueger as mayor after he refused four times",
+     place: "Rathaus",
+     scene: "Franz Joseph finally lets a PIG with Lueger's face trot into the City Hall as mayor."}
+  - {year: 1897, peg: pig, confidence: medium, source: "Search: Badeni crisis (Austria-Forum, Britannica)",
+     event: "Badeni riots: mass street protests in Vienna over the language decrees; Badeni falls",
+     place: "Ringstrasse",
+     scene: "A PIG tears down Badeni's language decree poster on the Ring, and the crowd chases the minister out."}
+  - {year: 1905, peg: seal, confidence: high, source: "habsburger.net: Lechner photo, 28 November 1905",
+     event: "Mass march for universal suffrage on the Ringstrasse",
+     place: "Ringstrasse",
+     scene: "A giant SEAL claps its flippers at the head of a quarter million workers as they march past Parliament for the vote."}
+  - {year: 1910, peg: dice, confidence: medium, source: "WP: List of mayors of Vienna",
+     event: "Josef Neumayer becomes mayor after Lueger's death",
+     scene: "Josef Neumayer picks up the mayor's DICE from Lueger's desk and takes his turn at the City Hall."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "WP: Vienna inflation riot; Wien Geschichte Wiki: Teuerungsrevolte",
+     event: "Inflation riot: hungry crowds smash Ottakring's schools and shops; troops fire",
+     place: "Ottakring",
+     scene: "A TATTOO of high meat prices burns on every arm, and Ottakring's crowd smashes the school windows."}
+  - {year: 1911, peg: tattoo, confidence: medium, source: "Wien Geschichte Wiki: Internationaler Frauentag (1911)",
+     event: "First International Women's Day: women march on the Ringstrasse for the vote",
+     place: "Ringstrasse",
+     scene: "Thousands of women march on the Ring with the word VOTE as a TATTOO on their banners."}
+  - {year: 1912, peg: tongue, confidence: medium, source: "WP: List of mayors of Vienna",
+     event: "Richard Weiskirchner becomes mayor of Vienna",
+     scene: "Richard Weiskirchner wags his TONGUE in a speech and wins the mayor's chair at the City Hall."}
+  - {year: 1913, peg: tomb, confidence: high, source: "WP: Ringstrasse (Ministry of War 1913)",
+     event: "War Ministry on the Stubenring is complete, the last great Ring building",
+     place: "Stubenring",
+     scene: "A double eagle perches on a TOMB-like roof as the War Ministry ends the Ringstrasse building work."}
+  - {year: 1915, peg: doll, confidence: medium, source: "WP: Timeline of Vienna (April 1915)",
+     event: "Socialists of the Central Powers hold a war conference in Vienna",
+     scene: "Socialist delegates set a DOLL of peace on the table and argue about the war in Vienna."}
+  - {year: 1916, peg: dish, confidence: high, source: "WP: Karl von Stuergkh",
+     event: "Friedrich Adler shoots Prime Minister Stuergkh in the Meissl und Schadn restaurant",
+     place: "Hotel Meissl und Schadn",
+     scene: "Friedrich Adler's pistol shot cracks a DISH of soup, and Prime Minister Stuergkh falls at his table."}
+  - {year: 1917, peg: dog, confidence: high, source: "WP: Friedrich Adler (politician) (May 1917)",
+     event: "Friedrich Adler's trial for the Stuergkh murder: he attacks the war in court and is sentenced to death",
+     place: "Landesgericht",
+     scene: "A DOG in a judge's wig sentences Friedrich Adler to death after Adler turns his murder trial into a speech against the war."}
+  - {year: 1918, peg: dove, confidence: high, source: "WP: Austro-Hungarian strike of January 1918",
+     event: "January strike starts in Vienna and Wiener Neustadt against the war and hunger",
+     scene: "A white DOVE of peace flies over the silent Vienna factories as the January strike starts."}
+  - {year: 1918, peg: dove, confidence: high, source: "WP: Flight over Vienna",
+     event: "Flight over Vienna: d'Annunzio's planes drop leaflets on the city",
+     place: "Graben",
+     scene: "A paper DOVE flutters down from an Italian plane onto the Graben, one leaflet of thousands."}
+  - {year: 1918, peg: dove, confidence: medium, source: "Wien Geschichte Wiki: Soldatenraete (1 November 1918)",
+     event: "Soldiers' councils form in the Vienna barracks",
+     scene: "A DOVE lands on each barrack gate, and the soldiers elect their own councils."}
+  - {year: 1918, peg: dove, confidence: medium, source: "Search: Austria-Forum, Falter (12 November 1918)",
+     event: "Shots and panic at Parliament during the proclamation; two people die in the crush",
+     place: "Parliament ramp",
+     scene: "A Red Guard rifle fires at a DOVE on the Parliament ramp, and the panic leaves two dead in the crush."}
+  # science
+  - {year: 1831, peg: moth, confidence: high, source: "Wienbibliothek: Trentsensky print (autumn 1831)",
+     event: "Work starts on the cholera sewers along the Wien river",
+     place: "Wien river",
+     scene: "A MOTH flies into the new brick sewer along the Wien river as workers wall off the cholera water."}
+  - {year: 1835, peg: mill, confidence: high, source: "WP: Geological Survey of Austria",
+     event: "Montanistisches Museum opens at the Heumarkt",
+     place: "Heumarkt",
+     scene: "A MILL crushes ore samples at the Heumarkt, and the new mining museum puts them on its shelves."}
+  - {year: 1837, peg: mug, confidence: high, source: "WP: Emperor Ferdinand Northern Railway",
+     event: "Northern Railway: first steam train in Austria runs from Floridsdorf to Deutsch-Wagram",
+     place: "Floridsdorf",
+     scene: "A steam engine smashes through a giant MUG of beer as the first train runs from Floridsdorf to Deutsch-Wagram."}
+  - {year: 1838, peg: movie, confidence: high, source: "WP: Wien Praterstern railway station (6 January 1838)",
+     event: "Northern Railway reaches Vienna; the first Nordbahnhof opens",
+     place: "Nordbahnhof",
+     scene: "The first train rolls onto a MOVIE screen at the new Nordbahnhof near the Prater."}
+  - {year: 1840, peg: horse, confidence: high, source: "WP: Trams in Vienna (1840-1842)",
+     event: "Horse railway runs from the Danube Canal to the Kolosseum in the Brigittenau",
+     place: "Brigittenau",
+     scene: "A HORSE pulls the first rail car from the Danube Canal to the Kolosseum dance hall."}
+  - {year: 1841, peg: radio, confidence: medium, source: "WP: Vienna Stadtbahn (Suedbahn 1841)",
+     event: "Gloggnitz railway opens its first section from Vienna to Baden",
+     place: "Gloggnitzer Bahnhof",
+     scene: "A RADIO announces the first train from the Gloggnitz station to Baden, and the passengers cheer."}
+  - {year: 1847, peg: rock, confidence: high, source: "WP: Austrian Academy of Sciences (14 May 1847)",
+     event: "Imperial Academy of Sciences is founded in Vienna",
+     scene: "A ROCK falls on the table of the scholars, and they found the Academy of Sciences to study it."}
+  - {year: 1849, peg: rope, confidence: high, source: "WP: Geological Survey of Austria (15 November 1849)",
+     event: "Geological Imperial Institute (Geologische Reichsanstalt) is founded",
+     scene: "Haidinger hits a ROPE ladder against a cliff and founds the Geological Institute to map the rocks."}
+  - {year: 1851, peg: wallet, confidence: high, source: "WP: Central Institution for Meteorology (23 July 1851)",
+     event: "Central Institute for Meteorology and Earth Magnetism is founded",
+     scene: "A WALLET full of rain gauges opens, and Karl Kreil founds Vienna's weather institute."}
+  - {year: 1857, peg: log, confidence: high, source: "WP: Stadtpark, Vienna",
+     event: "Karolinenbruecke is built over the Wien river",
+     place: "Stadtpark",
+     scene: "A LOG falls across the Wien river and turns into the Karolinen bridge."}
+  - {year: 1858, peg: wolf, confidence: high, source: "WP: Wien Westbahnhof railway station",
+     event: "Westbahnhof opens for the Empress Elisabeth railway to Linz",
+     place: "Westbahnhof",
+     scene: "A WOLF howls at the Westbahnhof as the first Empress Elisabeth train leaves for Linz."}
+  - {year: 1858, peg: wolf, confidence: high, source: "Wien Geschichte Wiki: Ringstrassenwettbewerb (31 January 1858)",
+     event: "Competition for the plan of the Ringstrasse",
+     scene: "A WOLF draws the winning circle on the city map, and the Ringstrasse plan is chosen."}
+  - {year: 1859, peg: elbow, confidence: medium, source: "WP: Vienna Stadtbahn",
+     event: "Connecting railway (Verbindungsbahn) links the northern and southern lines",
+     scene: "A giant ELBOW joins the Nordbahn and Suedbahn tracks into one connecting railway."}
+  - {year: 1862, peg: chain, confidence: high, source: "Wien Geschichte Wiki: Gruendung der Wasserversorgungskommission (21 November 1862)",
+     event: "City council sets up the water supply commission",
+     scene: "Councillors fill a CHAIN of buckets and set up the water supply commission."}
+  - {year: 1865, peg: jelly, confidence: high, source: "Wien Geschichte Wiki: Ringstrasse (opened 1865)",
+     event: "Ringstrasse opens on the line of the old walls",
+     place: "Ringstrasse",
+     scene: "A wobbling JELLY ring falls round the old town, and the emperor rides along the new Ringstrasse."}
+  - {year: 1865, peg: jelly, confidence: high, source: "Wien Geschichte Wiki: Schenkung der Quelle Kaiserbrunn (1 May 1865)",
+     event: "Emperor gives the Kaiserbrunn spring to the city for its water",
+     scene: "Franz Joseph pours the Kaiserbrunn spring into a JELLY mould and hands it to the city."}
+  - {year: 1865, peg: jelly, confidence: high, source: "WP: Trams in Vienna (October 1865)",
+     event: "First horse tram runs from Schottentor to Hernals",
+     place: "Schottentor",
+     scene: "A tram slides on a JELLY track from Schottentor to Hernals, pulled by two horses."}
+  - {year: 1865, peg: jelly, confidence: high, source: "WP: Wien Praterstern railway station (15 November 1865)",
+     event: "New Nordbahnhof station building opens at the Praterstern",
+     place: "Praterstern",
+     scene: "A JELLY of glass and iron sets into the new Nordbahnhof hall at the Praterstern."}
+  - {year: 1866, peg: judge, confidence: high, source: "Wien Geschichte Wiki: Beschluss des Bauprojekts (19 June 1866)",
+     event: "City council decides to build the first mountain spring water main",
+     scene: "A JUDGE bangs his gavel in the council and orders the first mountain water main."}
+  - {year: 1870, peg: goose, confidence: high, source: "WP: Vienna Danube regulation; Wien Geschichte Wiki: Donauregulierung 1870-1876",
+     event: "Danube regulation starts: workers dig a new straight river bed",
+     scene: "A GOOSE waddles along the line where the dredgers dig the new straight bed of the Danube."}
+  - {year: 1870, peg: goose, confidence: high, source: "Wien Geschichte Wiki: Offizieller Baubeginn (21 April 1870)",
+     event: "Work starts on the first mountain spring water main",
+     scene: "A GOOSE drinks the first water as the workers start the long main from the Rax to Vienna."}
+  - {year: 1870, peg: goose, confidence: medium, source: "WP: Vienna Stadtbahn (Franz-Josefs-Bahn 1870)",
+     event: "Franz-Josefs-Bahn opens to Bohemia from its Vienna station",
+     place: "Franz-Josefs-Bahnhof",
+     scene: "A GOOSE flies north from the new Franz-Josefs-Bahnhof, and the trains follow it to Bohemia."}
+  - {year: 1872, peg: coin, confidence: medium, source: "WP: Wien Praterstern; WP: Vienna Stadtbahn",
+     event: "Nordwestbahnhof opens for the Northwest railway",
+     place: "Nordwestbahnhof",
+     scene: "A COIN drops into the ticket box at the new Nordwestbahnhof, and trains leave for Germany."}
+  - {year: 1873, peg: comb, confidence: high, source: "Wien Geschichte Wiki: Eroeffnung der Ersten Hochquellenleitung (24 October 1873)",
+     event: "First mountain spring water main opens; the Hochstrahlbrunnen fountain shoots up",
+     place: "Schwarzenbergplatz",
+     scene: "A COMB of jets bursts up at Schwarzenbergplatz as the first mountain spring water reaches Vienna."}
+  - {year: 1873, peg: comb, confidence: high, source: "WP: Donaukanal (1873)",
+     event: "Floating flood gate at the head of the Danube Canal enters service",
+     place: "Nussdorf",
+     scene: "A huge COMB of iron bars floats at Nussdorf and keeps the ice out of the Danube Canal."}
+  - {year: 1874, peg: car, confidence: high, source: "Austria-Forum: Zahnradbahnweg (7 March 1874)",
+     event: "Kahlenberg rack railway opens from Nussdorf",
+     place: "Nussdorf",
+     scene: "A CAR with cog wheels climbs from Nussdorf up the Kahlenberg on the new rack railway."}
+  - {year: 1875, peg: eagle, confidence: high, source: "WP: Vienna Danube regulation",
+     event: "Regulated Danube flows into its new bed",
+     scene: "A golden EAGLE cuts the ribbon, and the Danube flows into its new straight bed."}
+  - {year: 1876, peg: cage, confidence: high, source: "WP: Reichsbruecke (21 August 1876)",
+     event: "Crown Prince Rudolf Bridge (later Reichsbruecke) opens over the new Danube",
+     place: "Reichsbruecke",
+     scene: "A CAGE of iron girders spans the new Danube as the Crown Prince Rudolf Bridge opens."}
+  - {year: 1883, peg: foam, confidence: medium, source: "WP: Trams in Vienna",
+     event: "Steam tramway of Krauss and Company starts to run in the southwest",
+     place: "Hietzing",
+     scene: "A steam tram puffs FOAM from its funnel on its first run from Hietzing."}
+  - {year: 1883, peg: foam, confidence: high, source: "Austria-Forum: Rotunde (1883 exhibition)",
+     event: "International Electrical Exhibition in the Rotunde",
+     place: "Rotunde",
+     scene: "Electric FOAM sparkles over the Rotunde as the International Electrical Exhibition lights up."}
+  - {year: 1885, peg: waffle, confidence: medium, source: "Wien Museum: Kahlenbergbahn station (July 1885)",
+     event: "Steam tram runs from Schottenring to Nussdorf",
+     place: "Nussdorf",
+     scene: "A WAFFLE iron on wheels steams from Schottenring to Nussdorf as the new tram line."}
+  - {year: 1886, peg: fish, confidence: high, source: "WP: Kuffner Observatory",
+     event: "Kuffner Observatory in Ottakring makes its first observations",
+     place: "Ottakring",
+     scene: "Moriz von Kuffner's telescope catches a silver FISH swimming among the stars over Ottakring."}
+  - {year: 1886, peg: fish, confidence: medium, source: "WP: Trams in Vienna",
+     event: "Steam tram line opens from the Danube Canal to Stammersdorf",
+     place: "Stammersdorf",
+     scene: "A FISH swims up the new tram rails from the Danube Canal to Stammersdorf."}
+  - {year: 1894, peg: bear, confidence: high, source: "WP: Otto Wagner (April 1894)",
+     event: "Otto Wagner becomes artistic adviser for the new Stadtbahn",
+     scene: "Otto Wagner opens a BEAR's sketchbook and draws the Stadtbahn bridges and stations."}
+  - {year: 1894, peg: bear, confidence: medium, source: "Wien Geschichte Wiki: Wienflussregulierung 1894-1906",
+     event: "Wien river regulation starts: the river gets a walled bed",
+     place: "Wien river",
+     scene: "A BEAR builds the walls of the Wien river bed and stops the floods."}
+  - {year: 1894, peg: bear, confidence: high, source: "WP: Donaukanal (1894-1899)",
+     event: "Work starts on the Nussdorf weir and lock",
+     place: "Nussdorf",
+     scene: "A BEAR holds back the Danube at Nussdorf while workers build the weir and lock."}
+  - {year: 1897, peg: pig, confidence: high, source: "WP: Trams in Vienna (28 January 1897)",
+     event: "First electric tram runs in Vienna",
+     scene: "A PIG gets an electric shock and runs as fast as the first electric tram in Vienna."}
+  - {year: 1898, peg: beehive, confidence: high, source: "WP: Vienna Stadtbahn (9 May 1898)",
+     event: "Stadtbahn opens its first line",
+     scene: "A BEEHIVE hums inside the first Stadtbahn train as it opens with the emperor on board."}
+  - {year: 1899, peg: pipe, confidence: high, source: "Search: Wien Geschichte Wiki, Gaserzeugung (1896-1899)",
+     event: "City gasworks at Simmering starts with four giant gasometers",
+     place: "Simmering",
+     scene: "Four giant gasometers puff out of a PIPE at Simmering, and the city gasworks starts."}
+  - {year: 1902, peg: sun, confidence: high, source: "WGW: Elektrizitaetswerk Simmering (8 April 1902)",
+     event: "City electricity works makes its first power delivery",
+     place: "Simmering",
+     scene: "A SUN of electric light flows down the first cables of the new city electricity works."}
+  - {year: 1903, peg: sumo, confidence: high, source: "WP: Trams in Vienna (26 June 1903)",
+     event: "Last horse tram makes its farewell run",
+     scene: "A SUMO wrestler lifts the last horse tram off its rails as Vienna says goodbye to it."}
+  - {year: 1906, peg: sushi, confidence: high, source: "WP: Wien (river) (15 November 1906)",
+     event: "Jugendstil river gate in the Stadtpark opens",
+     place: "Stadtpark",
+     scene: "A SUSHI roll of green stone curls into the Wien river gate in the Stadtpark."}
+  - {year: 1907, peg: ski, confidence: high, source: "WP: Kirche am Steinhof (hospital 1904-1907)",
+     event: "Am Steinhof psychiatric hospital opens",
+     place: "Steinhof",
+     scene: "A SKI slope runs down Steinhof hill past the new pavilions of the psychiatric hospital."}
+  - {year: 1910, peg: dice, confidence: high, source: "City of Vienna: Second Spring Water Main (2 December 1910)",
+     event: "Second mountain spring water main opens",
+     place: "Rathaus",
+     scene: "The emperor rolls a pair of DICE in the City Hall, and the Hochschwab water starts to flow."}
+  - {year: 1912, peg: tongue, confidence: medium, source: "WP: Timeline of Vienna (1912)",
+     event: "Aspern airfield opens with a flight meeting",
+     place: "Aspern",
+     scene: "A long TONGUE of runway licks across Aspern as the airfield opens with a flight show."}
+  # religion
+  - {year: 1829, peg: knob, confidence: medium, source: "WP: Timeline of Vienna",
+     event: "Leopoldine Society is founded to fund missions in America",
+     scene: "A KNOB on the Leopoldine Society's money box turns, and coins flow to American missions."}
+  - {year: 1856, peg: leech, confidence: high, source: "Wien Geschichte Wiki: Votivkirche (24 April 1856); WP: Votivkirche",
+     event: "Foundation stone of the Votivkirche is laid",
+     place: "Votivkirche",
+     scene: "Cardinal Rauscher sets the first stone of the Votivkirche on a soft LEECH."}
+  - {year: 1858, peg: wolf, confidence: high, source: "WP: Leopoldstaedter Tempel",
+     event: "Leopoldstaedter Tempel opens: Vienna's largest synagogue",
+     place: "Tempelgasse",
+     scene: "A WOLF carves Moorish horseshoe arches into the new Leopoldstaedter Tempel, the biggest synagogue in Vienna."}
+  - {year: 1861, peg: jet, confidence: high, source: "Search: Wien Geschichte Wiki, Altlerchenfelder Kirche (29 September 1861)",
+     event: "Altlerchenfelder Kirche is consecrated",
+     place: "Lerchenfelder Strasse",
+     scene: "A JET of holy water from the bishop's hand consecrates the red brick Altlerchenfelder Kirche."}
+  - {year: 1864, peg: cherry, confidence: medium, source: "WP: Timeline of Vienna (1860-1864)",
+     event: "Rebuilt spire of St Stephen's Cathedral is complete",
+     place: "Stephansplatz",
+     scene: "Masons hoist a giant stone CHERRY onto St Stephen's and finish the rebuilt top of the spire."}
+  - {year: 1894, peg: bear, confidence: high, source: "WP: Vienna Central Cemetery",
+     event: "Russian Orthodox Saint Lazarus chapel opens in the Central Cemetery",
+     place: "Zentralfriedhof",
+     scene: "A BEAR sets a gold onion dome on the new Russian Orthodox Saint Lazarus chapel in the Central Cemetery."}
+  - {year: 1899, peg: pipe, confidence: high, source: "WGW: Russisch-orthodoxe Kathedrale (16 April 1899)",
+     event: "Russian Orthodox Cathedral of Saint Nicholas is consecrated",
+     place: "Jauresgasse",
+     scene: "A PIPE of incense smokes under the five gold domes as the Russian Cathedral of Saint Nicholas is consecrated."}
+  - {year: 1907, peg: ski, confidence: high, source: "WP: Kirche am Steinhof (8 October 1907)",
+     event: "Otto Wagner's Church of Saint Leopold am Steinhof opens",
+     place: "Steinhof",
+     scene: "A golden SKI flies up and lands as the dome of Wagner's church am Steinhof."}
+  - {year: 1910, peg: dice, confidence: high, source: "WP: Vienna Central Cemetery (1908-1910)",
+     event: "Karl Borromaeus church at the Central Cemetery is complete",
+     place: "Zentralfriedhof",
+     scene: "A giant DICE rolls through the Central Cemetery gate and opens up as the domed church of Saint Charles Borromeo."}
+  - {year: 1912, peg: tongue, confidence: high, source: "Wien Geschichte Wiki: Internationaler Eucharistischer Kongress (12 September 1912)",
+     event: "International Eucharistic Congress meets in Vienna",
+     place: "Ringstrasse",
+     scene: "The papal legate lays the host on a giant TONGUE as the Eucharistic Congress procession fills the Ring."}
+  - {year: 1913, peg: tomb, confidence: high, source: "Search: Erzdioezese Wien church guide (2 November 1913)",
+     event: "Emperor Franz Joseph Jubilee Church (Saint Francis of Assisi) is blessed",
+     place: "Mexikoplatz",
+     scene: "A priest blesses a red brick TOMB on the Danube bank, and it opens as the Jubilee Church of Saint Francis."}
+  # arts
+  - {year: 1817, peg: dog, confidence: high, source: "WP: Theater an der Wien (premieres)",
+     event: "Grillparzer's The Ancestress premieres at the Theater an der Wien",
+     place: "Theater an der Wien",
+     scene: "A ghost DOG leads Grillparzer's Ancestress across the stage of the Theater an der Wien."}
+  - {year: 1818, peg: dove, confidence: medium, source: "WP: Franz Grillparzer",
+     event: "Grillparzer's Sappho premieres at the Burgtheater",
+     place: "Burgtheater",
+     scene: "A DOVE flies to Sappho's hand on the Burgtheater stage."}
+  - {year: 1818, peg: dove, confidence: medium, source: "WP: Franz Schubert (February 1818)",
+     event: "First public performance of a Schubert secular work, an overture",
+     scene: "A DOVE carries Schubert's overture to the concert stand, and the critics praise him."}
+  - {year: 1820, peg: nose, confidence: medium, source: "WP: Franz Schubert",
+     event: "Schubert's opera The Twin Brothers is staged at the Kaerntnertor theatre",
+     place: "Kaerntnertortheater",
+     scene: "Two twin NOSE masks sing Schubert's opera at the Kaerntnertor theatre."}
+  - {year: 1821, peg: ant, confidence: medium, source: "WP: Franz Grillparzer",
+     event: "Grillparzer's trilogy The Golden Fleece premieres",
+     place: "Burgtheater",
+     scene: "An ANT carries the Golden Fleece onto the Burgtheater stage."}
+  - {year: 1823, peg: gnome, confidence: high, source: "Search: Burghauptmannschaft, Austria-Forum (Volksgarten 1823)",
+     event: "Volksgarten opens with Nobile's Theseus temple",
+     place: "Volksgarten",
+     scene: "A GNOME opens the Volksgarten gate and points to Canova's Theseus in his temple."}
+  - {year: 1823, peg: gnome, confidence: high, source: "WP: Theater an der Wien (20 December 1823)",
+     event: "Rosamunde with music by Schubert premieres at the Theater an der Wien",
+     place: "Theater an der Wien",
+     scene: "A GNOME conducts Schubert's Rosamunde music at the Theater an der Wien."}
+  - {year: 1826, peg: nacho, confidence: medium, source: "WP: Ferdinand Raimund",
+     event: "Raimund's The Peasant as Millionaire premieres in the Leopoldstadt theatre",
+     place: "Leopoldstaedter Theater",
+     scene: "A NACHO turns to gold in the peasant's hand in Raimund's play."}
+  - {year: 1828, peg: knife, confidence: medium, source: "WP: Ferdinand Raimund",
+     event: "Raimund's The Alpine King and the Misanthrope premieres",
+     scene: "The Alpine King cuts a misanthrope's grumpy face with a KNIFE of mountain light."}
+  - {year: 1828, peg: knife, confidence: high, source: "WP: Franz Schubert (March 1828)",
+     event: "Schubert gives the only public concert of his own works",
+     scene: "Schubert plays a KNIFE-sharp sonata at his one public concert, and the hall cheers."}
+  - {year: 1831, peg: moth, confidence: medium, source: "WP: Franz Grillparzer",
+     event: "Grillparzer's The Waves of Sea and Love premieres",
+     place: "Burgtheater",
+     scene: "A MOTH flies to Hero's lamp on the Burgtheater stage as the waves swallow Leander."}
+  - {year: 1833, peg: mummy, confidence: medium, source: "WP: Johann Nestroy",
+     event: "Nestroy's Lumpazivagabundus premieres at the Theater an der Wien",
+     place: "Theater an der Wien",
+     scene: "Three drunk journeymen dance with a MUMMY in Nestroy's Lumpazivagabundus."}
+  - {year: 1834, peg: hammer, confidence: medium, source: "WP: Ferdinand Raimund",
+     event: "Raimund's The Spendthrift premieres at the Theater in der Josefstadt",
+     place: "Theater in der Josefstadt",
+     scene: "The spendthrift smashes his gold with a HAMMER on the Josefstadt stage."}
+  - {year: 1834, peg: hammer, confidence: medium, source: "WP: Franz Grillparzer",
+     event: "Grillparzer's A Dream is Life premieres",
+     place: "Burgtheater",
+     scene: "A dream HAMMER knocks Rustan asleep on the Burgtheater stage."}
+  - {year: 1838, peg: movie, confidence: high, source: "WP: Franz Grillparzer (6 March 1838)",
+     event: "Grillparzer's comedy Woe to the Liar fails at its premiere",
+     place: "Burgtheater",
+     scene: "The audience throws MOVIE tickets at the stage as Grillparzer's comedy fails."}
+  - {year: 1842, peg: rhino, confidence: high, source: "WP: Einen Jux will er sich machen (10 March 1842)",
+     event: "Nestroy's He Will Go on a Spree premieres at the Theater an der Wien",
+     place: "Theater an der Wien",
+     scene: "Two shop clerks ride a RHINO into the city for a spree in Nestroy's farce."}
+  - {year: 1844, peg: warrior, confidence: high, source: "WP: Theater an der Wien (9 April 1844)",
+     event: "Nestroy's The Torn Man premieres at the Theater an der Wien",
+     place: "Theater an der Wien",
+     scene: "A WARRIOR tears a rich man in two on the stage in Nestroy's The Torn Man."}
+  - {year: 1844, peg: warrior, confidence: high, source: "WP: Johann Strauss II (October 1844)",
+     event: "Johann Strauss II makes his debut at Dommayer's casino in Hietzing",
+     place: "Dommayer, Hietzing",
+     scene: "Young Strauss leads his band like a WARRIOR at Dommayer's casino in Hietzing."}
+  - {year: 1846, peg: roach, confidence: medium, source: "Wien Geschichte Wiki: Albrecht-Duerer-Fest (1846)",
+     event: "Albrecht Duerer festival of the Vienna artists",
+     scene: "A ROACH paints a Duerer rabbit at the artists' Duerer festival."}
+  - {year: 1847, peg: rock, confidence: high, source: "WP: Carltheater",
+     event: "Carltheater opens in the Leopoldstadt",
+     place: "Praterstrasse",
+     scene: "Carl Carl smashes the old Leopoldstadt theatre with a ROCK and builds the new Carltheater on its rubble."}
+  - {year: 1848, peg: reef, confidence: high, source: "WP: Carltheater (1 July 1848)",
+     event: "Nestroy's Freedom in Kraehwinkel premieres at the Carltheater",
+     place: "Carltheater",
+     scene: "A free REEF of joke flags waves in Kraehwinkel on the Carltheater stage."}
+  - {year: 1848, peg: reef, confidence: high, source: "WP: Radetzky March (31 August 1848)",
+     event: "Strauss I's Radetzky March is first played at the Wasserglacis",
+     place: "Wasserglacis",
+     scene: "Soldiers march over a REEF of drums at the Wasserglacis as Strauss plays the Radetzky March."}
+  - {year: 1862, peg: chain, confidence: high, source: "WP: Stadtpark, Vienna (21 August 1862)",
+     event: "Stadtpark opens: the first public city park",
+     place: "Stadtpark",
+     scene: "A CHAIN of flower beds unrolls along the Wien river as the Stadtpark opens."}
+  - {year: 1864, peg: cherry, confidence: high, source: "WP: Museum of Applied Arts (12 May 1864)",
+     event: "Museum of Art and Industry opens in the Ballhaus",
+     place: "Ballhaus",
+     scene: "A CHERRY made of majolica stands in the first case of the Museum of Art and Industry."}
+  - {year: 1865, peg: jelly, confidence: high, source: "WP: Carltheater (9 September 1865)",
+     event: "Suppe's The Beautiful Galatea premieres at the Carltheater",
+     place: "Carltheater",
+     scene: "A statue made of JELLY comes alive as Galatea on the Carltheater stage."}
+  - {year: 1865, peg: jelly, confidence: high, source: "WP: Symphony No. 8 (Schubert) (17 December 1865)",
+     event: "Schubert's Unfinished Symphony premieres under Herbeck",
+     scene: "Herbeck lifts the lid of a JELLY jar and Schubert's lost Unfinished Symphony pours out."}
+  - {year: 1866, peg: judge, confidence: high, source: "WP: Carltheater (21 March 1866)",
+     event: "Suppe's Light Cavalry premieres at the Carltheater",
+     place: "Carltheater",
+     scene: "A JUDGE rides with the light cavalry on the Carltheater stage."}
+  - {year: 1867, peg: jockey, confidence: high, source: "WP: Stadtpark, Vienna (8 May 1867)",
+     event: "Kursalon opens in the Stadtpark",
+     place: "Stadtpark",
+     scene: "A JOCKEY rides into the new Kursalon and orders a coffee."}
+  - {year: 1868, peg: chef, confidence: high, source: "Search: WP Vienna Kuenstlerhaus (1 September 1868)",
+     event: "Kuenstlerhaus opens on the Karlsplatz",
+     place: "Karlsplatz",
+     scene: "A CHEF hangs paintings like hams in the new Kuenstlerhaus."}
+  - {year: 1870, peg: goose, confidence: high, source: "WP: Musikverein (6 January 1870)",
+     event: "Musikverein concert hall opens",
+     place: "Musikverein",
+     scene: "A GOOSE with a golden voice sings in the gilded hall of the Musikverein."}
+  - {year: 1870, peg: goose, confidence: high, source: "WP: The Priest of Kirchfeld (5 November 1870)",
+     event: "Anzengruber's The Priest of Kirchfeld premieres at the Theater an der Wien",
+     place: "Theater an der Wien",
+     scene: "A GOOSE in a cassock preaches tolerance in Anzengruber's play, and the village bishop drives it out."}
+  - {year: 1871, peg: cat, confidence: high, source: "WP: Museum of Applied Arts (15 November 1871)",
+     event: "Museum of Art and Industry opens its building on the Stubenring",
+     place: "Stubenring",
+     scene: "A CAT opens the red brick museum on the Stubenring and puts the first majolica plate in its case."}
+  - {year: 1872, peg: coin, confidence: high, source: "WP: Ronacher (15 September 1872)",
+     event: "Vienna Stadttheater opens with Schiller's Demetrius",
+     place: "Seilerstaette",
+     scene: "A COIN pays for the first ticket at the new Stadttheater."}
+  - {year: 1873, peg: comb, confidence: high, source: "Austria-Forum: Rotunde",
+     event: "Rotunde in the Prater, the largest dome of the world fair",
+     place: "Prater",
+     scene: "A COMB of iron ribs forms the dome of the Rotunde in the Prater."}
+  - {year: 1877, peg: cake, confidence: high, source: "WP: Academy of Fine Arts Vienna (3 April 1877)",
+     event: "Academy of Fine Arts opens its building on the Schillerplatz",
+     place: "Schillerplatz",
+     scene: "A CAKE shaped like Hansen's palace is served at the Academy's opening on the Schillerplatz."}
+  - {year: 1877, peg: cake, confidence: high, source: "WP: Gustav Mahler (16 December 1877)",
+     event: "Bruckner's Third Symphony fails at its premiere",
+     scene: "The audience walks out and leaves Bruckner alone with a CAKE as his Third Symphony fails."}
+  - {year: 1877, peg: cake, confidence: high, source: "WP: Symphony No. 2 (Brahms) (30 December 1877)",
+     event: "Brahms's Second Symphony premieres under Hans Richter",
+     scene: "Hans Richter cuts a CAKE as the Philharmonic plays Brahms's Second Symphony."}
+  - {year: 1879, peg: cowboy, confidence: high, source: "WP: Boccaccio (operetta) (1 February 1879)",
+     event: "Suppe's Boccaccio premieres at the Carltheater",
+     place: "Carltheater",
+     scene: "A COWBOY rides into Boccaccio's Florence on the Carltheater stage."}
+  - {year: 1879, peg: cowboy, confidence: high, source: "Wien Geschichte Wiki: Makartfestzug (27 April 1879)",
+     event: "Makart's parade on the Ringstrasse for the imperial silver wedding",
+     place: "Ringstrasse",
+     scene: "A COWBOY rides in Makart's parade of guilds along the Ringstrasse."}
+  - {year: 1881, peg: foot, confidence: high, source: "WP: Symphony No. 4 (Bruckner) (20 February 1881)",
+     event: "Bruckner's Fourth Symphony, the Romantic, premieres",
+     scene: "A FOOT kicks open the castle gate in Bruckner's Romantic symphony."}
+  - {year: 1882, peg: oven, confidence: high, source: "WP: Palmenhaus Schoenbrunn (19 June 1882)",
+     event: "Palm house in the Schoenbrunn park opens",
+     place: "Schoenbrunn",
+     scene: "Palm trees grow out of a hot OVEN of glass at Schoenbrunn."}
+  - {year: 1882, peg: oven, confidence: high, source: "WP: Der Bettelstudent (6 December 1882)",
+     event: "Millocker's The Beggar Student premieres at the Theater an der Wien",
+     place: "Theater an der Wien",
+     scene: "A beggar student cooks his last potato in an OVEN on the stage."}
+  - {year: 1883, peg: foam, confidence: high, source: "WP: Symphony No. 3 (Brahms) (2 December 1883)",
+     event: "Brahms's Third Symphony premieres",
+     place: "Musikverein",
+     scene: "Brahms whips the Philharmonic into a FOAM of brass, and his Third Symphony is heard for the first time."}
+  - {year: 1885, peg: waffle, confidence: high, source: "WP: The Gypsy Baron (24 October 1885)",
+     event: "Johann Strauss II's The Gypsy Baron premieres at the Theater an der Wien",
+     place: "Theater an der Wien",
+     scene: "The gypsy baron eats a WAFFLE stuffed with gold on the Theater an der Wien stage."}
+  - {year: 1886, peg: fish, confidence: high, source: "WP: Te Deum (Bruckner) (10 January 1886)",
+     event: "Bruckner's Te Deum premieres with full orchestra",
+     place: "Musikverein",
+     scene: "A FISH jumps out of the organ as Bruckner's Te Deum fills the Musikverein."}
+  - {year: 1886, peg: fish, confidence: high, source: "WP: Hermesvilla (1882-1886)",
+     event: "Hermesvilla in the Lainzer Tiergarten is complete for Empress Elisabeth",
+     place: "Lainzer Tiergarten",
+     scene: "Empress Elisabeth catches a FISH in the pond of her new Hermesvilla in the Lainz game park."}
+  - {year: 1888, peg: fife, confidence: high, source: "WP: Burgtheater (14 October 1888)",
+     event: "New Burgtheater on the Ring opens",
+     place: "Ringstrasse",
+     scene: "A FIFE player marches the actors from the old house into the new Burgtheater on the Ring."}
+  - {year: 1888, peg: fife, confidence: high, source: "Search: Wien Geschichte Wiki, Maria-Theresien-Denkmal (13 May 1888)",
+     event: "Maria Theresa monument is unveiled between the two court museums",
+     place: "Maria-Theresien-Platz",
+     scene: "A giant FIFE pulls the cloth off the Maria Theresa monument between the two court museums."}
+  - {year: 1889, peg: fob, confidence: high, source: "WP: Natural History Museum, Vienna (10 August 1889)",
+     event: "Natural History Museum opens",
+     place: "Maria-Theresien-Platz",
+     scene: "A dinosaur skeleton swallows a FOB watch, and the Natural History Museum opens with it in the first case."}
+  - {year: 1889, peg: fob, confidence: medium, source: "WP: Volkstheater, Vienna",
+     event: "Deutsches Volkstheater opens",
+     place: "Volkstheater",
+     scene: "Citizens pay with a gold FOB watch each and open their own Deutsches Volkstheater."}
+  - {year: 1891, peg: boot, confidence: high, source: "WP: Der Vogelhaendler (10 January 1891)",
+     event: "Zeller's The Bird Seller premieres at the Theater an der Wien",
+     place: "Theater an der Wien",
+     scene: "Girardi pulls on a bird seller's BOOT and sings on the Theater an der Wien stage."}
+  - {year: 1891, peg: boot, confidence: medium, source: "WP: Kunsthistorisches Museum; WP: Timeline of Vienna",
+     event: "Kunsthistorisches Museum opens",
+     place: "Maria-Theresien-Platz",
+     scene: "A painter's BOOT steps into the Kunsthistorisches Museum on its opening day."}
+  - {year: 1892, peg: piano, confidence: high, source: "Wien Geschichte Wiki: Musik- und Theaterausstellung (7 May 1892)",
+     event: "International music and theatre exhibition opens in the Prater",
+     place: "Prater",
+     scene: "A PIANO is the first exhibit at the music and theatre exhibition in the Prater."}
+  - {year: 1892, peg: piano, confidence: high, source: "WP: Symphony No. 8 (Bruckner) (18 December 1892)",
+     event: "Bruckner's Eighth Symphony premieres in the Musikverein",
+     place: "Musikverein",
+     scene: "Bruckner's Eighth Symphony thunders from a PIANO in the Musikverein."}
+  - {year: 1893, peg: palm, confidence: high, source: "WP: Raimund Theater (28 November 1893)",
+     event: "Raimund Theater opens, fully lit by electricity",
+     place: "Raimund Theater",
+     scene: "A PALM tree lights up with electric lamps at the Raimund Theater's opening."}
+  - {year: 1895, peg: bell, confidence: high, source: "WP: Liebelei (play) (9 October 1895)",
+     event: "Schnitzler's Liebelei premieres at the Burgtheater",
+     place: "Burgtheater",
+     scene: "A BELL rings for the duel in Schnitzler's Liebelei at the Burgtheater."}
+  - {year: 1897, peg: pig, confidence: high, source: "WP: Wiener Riesenrad",
+     event: "Giant Ferris wheel (Riesenrad) is built in the Prater",
+     place: "Prater",
+     scene: "A PIG runs inside the giant Ferris wheel and turns it high above the Prater."}
+  - {year: 1897, peg: pig, confidence: high, source: "WP: Gustav Mahler",
+     event: "Gustav Mahler becomes director of the Court Opera",
+     place: "Hofoper",
+     scene: "Mahler conducts a PIG band at the Court Opera on his first day as director."}
+  - {year: 1898, peg: beehive, confidence: high, source: "WP: Theater an der Wien (5 January 1898)",
+     event: "Heuberger's The Opera Ball premieres at the Theater an der Wien",
+     place: "Theater an der Wien",
+     scene: "Masked dancers swarm round a BEEHIVE at Heuberger's Opera Ball."}
+  - {year: 1898, peg: beehive, confidence: high, source: "WP: Vienna Volksoper",
+     event: "Emperor Jubilee City Theatre (later Volksoper) opens",
+     place: "Waehringer Strasse",
+     scene: "A BEEHIVE crown sits on the new Jubilee City Theatre for the emperor's jubilee."}
+  - {year: 1899, peg: pipe, confidence: high, source: "WP: Karlsplatz Stadtbahn Station",
+     event: "Otto Wagner's Stadtbahn pavilions on the Karlsplatz open",
+     place: "Karlsplatz",
+     scene: "A PIPE of gold sunflowers grows on the green pavilions on the Karlsplatz."}
+  - {year: 1900, peg: sauce, confidence: medium, source: "WP: Gustav Klimt",
+     event: "Klimt's university ceiling painting Philosophy causes a scandal",
+     scene: "Professors throw SAUCE at Klimt's Philosophy painting in protest."}
+  - {year: 1902, peg: sun, confidence: high, source: "WP: Beethoven Frieze",
+     event: "Klimt's Beethoven Frieze is shown at the 14th Secession exhibition",
+     place: "Secession",
+     scene: "A golden SUN shines on Klimt's Beethoven Frieze at the Secession."}
+  - {year: 1902, peg: sun, confidence: high, source: "WP: Verklaerte Nacht (18 March 1902)",
+     event: "Schoenberg's Transfigured Night premieres in the Musikverein",
+     place: "Musikverein",
+     scene: "The moon turns into a SUN in Schoenberg's Transfigured Night."}
+  - {year: 1902, peg: sun, confidence: high, source: "WP: Austrian Parliament Building (1898-1902)",
+     event: "Pallas Athena fountain in front of Parliament is complete",
+     place: "Parliament",
+     scene: "Pallas Athena lifts a stone SUN onto her fountain in front of Parliament."}
+  - {year: 1905, peg: seal, confidence: high, source: "WP: Kindertotenlieder (29 January 1905)",
+     event: "Mahler's Songs on the Death of Children premiere",
+     scene: "A SEAL cries as Mahler's Kindertotenlieder premiere in Vienna."}
+  - {year: 1905, peg: seal, confidence: high, source: "WP: Vienna Secession (14 June 1905)",
+     event: "Klimt group leaves the Secession",
+     place: "Secession",
+     scene: "Klimt pushes a SEAL out of the Secession door and leaves with his friends."}
+  - {year: 1905, peg: seal, confidence: high, source: "WP: The Merry Widow (30 December 1905)",
+     event: "Lehar's The Merry Widow premieres at the Theater an der Wien",
+     place: "Theater an der Wien",
+     scene: "The merry widow dances with a SEAL at the Theater an der Wien."}
+  - {year: 1907, peg: ski, confidence: high, source: "WP: Chamber Symphony No. 1 (Schoenberg) (8 February 1907)",
+     event: "Schoenberg's First Chamber Symphony premieres",
+     scene: "Fifteen players slide down a SKI slope as Schoenberg's Chamber Symphony premieres."}
+  - {year: 1908, peg: sofa, confidence: high, source: "WP: Theater an der Wien (14 November 1908)",
+     event: "Oscar Straus's The Chocolate Soldier premieres",
+     place: "Theater an der Wien",
+     scene: "A chocolate soldier sleeps on a SOFA at the Theater an der Wien."}
+  - {year: 1909, peg: soap, confidence: high, source: "WP: Theater an der Wien (12 November 1909)",
+     event: "Lehar's The Count of Luxembourg premieres",
+     place: "Theater an der Wien",
+     scene: "The Count of Luxembourg washes his gold away with SOAP."}
+  - {year: 1912, peg: tongue, confidence: high, source: "WP: Looshaus",
+     event: "Adolf Loos's plain building on the Michaelerplatz is complete",
+     place: "Michaelerplatz",
+     scene: "A TONGUE sticks out from the bare walls of the Looshaus on the Michaelerplatz."}
+  - {year: 1912, peg: tongue, confidence: high, source: "WP: Symphony No. 9 (Mahler) (26 June 1912)",
+     event: "Mahler's Ninth Symphony premieres under Bruno Walter",
+     scene: "Bruno Walter lifts his baton like a TONGUE of fire at Mahler's Ninth Symphony."}
+  - {year: 1913, peg: tomb, confidence: high, source: "WP: Timeline of Vienna (23 February 1913)",
+     event: "Schoenberg's Gurre-Lieder premieres",
+     place: "Musikverein",
+     scene: "A TOMB opens and King Waldemar's ghosts sing Schoenberg's Gurre-Lieder."}
+  - {year: 1913, peg: tomb, confidence: high, source: "Wien Geschichte Wiki: Watschenkonzert (31 March 1913)",
+     event: "Slap concert: a fight in the Musikverein ends a Schoenberg concert",
+     place: "Musikverein",
+     scene: "A TOMB lid falls on the stage as the audience fights at Schoenberg's slap concert."}
+  - {year: 1913, peg: tomb, confidence: high, source: "WP: Konzerthaus, Vienna",
+     event: "Konzerthaus opens",
+     place: "Konzerthaus",
+     scene: "Builders lift a TOMB-sized organ into the new Konzerthaus, and the hall opens."}
+  - {year: 1915, peg: doll, confidence: high, source: "Search: Vienna Review, Austria-Forum (6 March 1915)",
+     event: "Iron Soldier (Wehrmann in Eisen): people pay to hammer nails into a wooden knight",
+     place: "Schwarzenbergplatz",
+     scene: "People hammer nails into a wooden DOLL soldier at Schwarzenbergplatz."}
+  # economy
+  - {year: 1828, peg: knife, confidence: high, source: "WP: Boesendorfer",
+     event: "Ignaz Boesendorfer founds his piano factory",
+     scene: "Ignaz Boesendorfer cuts piano strings with a KNIFE in his new piano workshop."}
+  - {year: 1829, peg: knob, confidence: high, source: "WP: Donaudampfschiffahrtsgesellschaft",
+     event: "First Danube Steamship Company (DDSG) is founded",
+     scene: "A KNOB on a steamship's wheel turns as the DDSG is founded."}
+  - {year: 1832, peg: moon, confidence: medium, source: "WP: Sachertorte",
+     event: "Franz Sacher makes the first Sachertorte",
+     scene: "Franz Sacher spreads a MOON of chocolate on the first Sachertorte."}
+  - {year: 1835, peg: mill, confidence: high, source: "Wien Geschichte Wiki: Gewerbeproduktenausstellung (1835)",
+     event: "First Austrian trade products exhibition",
+     scene: "A MILL shows its goods at the first Austrian trade exhibition."}
+  - {year: 1837, peg: mug, confidence: high, source: "WP: Ottakringer",
+     event: "Ottakring brewery is founded",
+     place: "Ottakring",
+     scene: "A MUG of beer foams over at the new Ottakring brewery."}
+  - {year: 1847, peg: rock, confidence: high, source: "WP: Cafe Griensteidl",
+     event: "Cafe Griensteidl opens on the Michaelerplatz",
+     place: "Michaelerplatz",
+     scene: "Young writers sit on a ROCK in the new Cafe Griensteidl and write all day over one coffee."}
+  - {year: 1862, peg: chain, confidence: high, source: "WP: Julius Meinl",
+     event: "Julius Meinl starts to sell ready-roasted coffee",
+     scene: "A CHAIN of coffee beans rolls out of Julius Meinl's new shop."}
+  - {year: 1864, peg: cherry, confidence: high, source: "WP: Neue Freie Presse (1 September 1864)",
+     event: "Neue Freie Presse newspaper starts",
+     scene: "A CHERRY stamp prints the masthead of the first Neue Freie Presse."}
+  - {year: 1872, peg: coin, confidence: high, source: "WP: Trams in Vienna",
+     event: "New Vienna Tramway Company is founded",
+     scene: "A COIN pays for a ticket on the New Vienna Tramway."}
+  - {year: 1873, peg: comb, confidence: high, source: "WP: 1873 Vienna World's Fair",
+     event: "World's Fair opens in the Prater",
+     place: "Prater",
+     scene: "A COMB of flags flies over the Rotunde as the World's Fair opens in the Prater."}
+  - {year: 1873, peg: comb, confidence: high, source: "WP: 1873 Vienna World's Fair",
+     event: "Hotel Imperial opens in a former palace on the Kaerntner Ring",
+     place: "Kaerntner Ring",
+     scene: "A COMB of crystal chandeliers lights the new Hotel Imperial."}
+  - {year: 1873, peg: comb, confidence: high, source: "WP: Cafe Landtmann (1 October 1873)",
+     event: "Cafe Landtmann opens",
+     place: "Cafe Landtmann",
+     scene: "Franz Landtmann combs his hair with a COMB before he opens his cafe."}
+  - {year: 1876, peg: cage, confidence: high, source: "WP: Hotel Sacher",
+     event: "Hotel Sacher opens behind the Opera",
+     place: "Philharmonikerstrasse",
+     scene: "A CAGE of Sachertorte boxes stands in the lobby of the new Hotel Sacher."}
+  - {year: 1876, peg: cage, confidence: high, source: "WP: Cafe Central",
+     event: "Cafe Central opens",
+     place: "Herrengasse",
+     scene: "A chess player opens a CAGE of pieces in the new Cafe Central."}
+  - {year: 1880, peg: vase, confidence: high, source: "WP: Cafe Sperl",
+     event: "Cafe Sperl (first Cafe Ronacher) opens on the Gumpendorfer Strasse",
+     place: "Gumpendorfer Strasse",
+     scene: "A coffee VASE stands on the billiard table at the new Cafe Sperl."}
+  - {year: 1885, peg: waffle, confidence: medium, source: "WP: Timeline of Vienna",
+     event: "Goldscheider porcelain and majolica works is founded",
+     scene: "A WAFFLE made of porcelain comes out of the new Goldscheider works."}
+  - {year: 1901, peg: soda, confidence: medium, source: "WP: Timeline of Vienna",
+     event: "Universal Edition music publisher is founded",
+     scene: "A can of SODA sprays music notes onto the first Universal Edition score."}
+  - {year: 1902, peg: sun, confidence: high, source: "WP: Trams in Vienna (4 April 1902)",
+     event: "City tramways company is entered in the company register",
+     scene: "The city hangs a SUN on every tram as the city tramways company starts."}
+  - {year: 1902, peg: sun, confidence: medium, source: "WP: Timeline of Vienna",
+     event: "Freudenau harbour is built",
+     place: "Freudenau",
+     scene: "A SUN shines on the first barges in the new Freudenau harbour."}
+  - {year: 1903, peg: sumo, confidence: high, source: "WP: Wiener Werkstaette",
+     event: "Wiener Werkstaette is founded by Hoffmann, Moser and Waerndorfer",
+     scene: "A SUMO wrestler carries the first chairs of the Wiener Werkstaette to the shop."}
+  - {year: 1903, peg: sumo, confidence: medium, source: "WP: Timeline of Vienna",
+     event: "Kuchelau harbour is built",
+     place: "Kuchelau",
+     scene: "A SUMO wrestler pushes the barges into the new Kuchelau harbour."}
+  - {year: 1906, peg: sushi, confidence: high, source: "WP: Austrian Postal Savings Bank (17 December 1906)",
+     event: "Otto Wagner's Postal Savings Bank opens",
+     place: "Georg-Coch-Platz",
+     scene: "A SUSHI roll of aluminium bolts holds the facade of Wagner's Postal Savings Bank."}
+  - {year: 1913, peg: tomb, confidence: high, source: "Wien Geschichte Wiki: Adriaausstellung (3 May 1913)",
+     event: "Adriatic exhibition opens in the Prater",
+     place: "Prater",
+     scene: "A TOMB of seashells stands at the gate of the Adriatic exhibition in the Prater."}
+  # society
+  - {year: 1815, peg: doll, confidence: high, source: "WP: TU Wien",
+     event: "Polytechnic Institute is founded",
+     scene: "A DOLL with a slide rule enters the new Polytechnic Institute."}
+  - {year: 1817, peg: dog, confidence: high, source: "WP: University of Music and Performing Arts Vienna",
+     event: "Conservatory of the Society of Friends of Music is founded",
+     scene: "A DOG howls in tune at the first lesson of the new Conservatory."}
+  - {year: 1830, peg: mouse, confidence: high, source: "Wien Geschichte Wiki: Hochwasser 1830; WP: History of Vienna",
+     event: "Great ice-jam flood of the Danube floods the Leopoldstadt and the Rossau",
+     place: "Leopoldstadt",
+     scene: "A MOUSE rides an ice floe through the flooded Leopoldstadt after the Danube ice jam breaks."}
+  - {year: 1831, peg: moth, confidence: high, source: "Austria-Forum: Cholera (about 2,000 dead)",
+     event: "Cholera epidemic kills about two thousand people",
+     scene: "A MOTH lands on each house where the cholera kills."}
+  - {year: 1836, peg: match, confidence: high, source: "WP: Joseph Lanner",
+     event: "Strauss I and Lanner become honorary citizens of Vienna",
+     scene: "Strauss and Lanner strike a MATCH together and take the citizen's oath."}
+  - {year: 1839, peg: map, confidence: high, source: "Search: Austria-Forum, Galopprennbahn Freudenau (4 May 1839)",
+     event: "First horse race at the Freudenau racecourse",
+     place: "Freudenau",
+     scene: "A MAP of the Freudenau track shows the first horse race."}
+  - {year: 1848, peg: reef, confidence: high, source: "Wien Geschichte Wiki: Beisetzung der Maerzgefallenen (17 March 1848)",
+     event: "Burial of the March dead at the Schmelz",
+     place: "Schmelz",
+     scene: "A REEF of flowers covers the graves of the March dead at the Schmelz."}
+  - {year: 1851, peg: wallet, confidence: medium, source: "Wien Geschichte Wiki: Jahrhunderthochwasser 1851",
+     event: "Flood of the century",
+     scene: "A WALLET floats down the flooded streets in the flood of the century."}
+  - {year: 1861, peg: jet, confidence: high, source: "WP: Margareten",
+     event: "Margareten splits from Wieden as the fifth district",
+     place: "Margareten",
+     scene: "A JET flies between Wieden and Margareten and splits them into two districts."}
+  - {year: 1863, peg: gem, confidence: high, source: "Wien Geschichte Wiki: Concordiaball (1863)",
+     event: "First Concordia ball of the Vienna press club",
+     scene: "Journalists dance around a GEM at the first Concordia ball."}
+  - {year: 1864, peg: cherry, confidence: high, source: "Wien Geschichte Wiki: Internationaler Tierschutzkongress (23 May 1864)",
+     event: "International animal protection congress meets in Vienna",
+     scene: "Delegates free a dog tied to a CHERRY cart and open the animal protection congress in Vienna."}
+  - {year: 1874, peg: car, confidence: high, source: "WP: Favoriten",
+     event: "Favoriten becomes the tenth district",
+     place: "Favoriten",
+     scene: "A CAR drives into Favoriten as it becomes the tenth district."}
+  - {year: 1874, peg: car, confidence: high, source: "WP: Vienna Central Cemetery (31 October 1874)",
+     event: "Central Cemetery opens in Simmering",
+     place: "Zentralfriedhof",
+     scene: "A hearse CAR drives through the gate of the new Central Cemetery."}
+  - {year: 1878, peg: cave, confidence: high, source: "Search: WP Trabrennbahn Krieau (29 September 1878)",
+     event: "Krieau trotting track opens in the Prater",
+     place: "Krieau",
+     scene: "A CAVE in the Prater turns into the Krieau trotting track."}
+  - {year: 1882, peg: oven, confidence: high, source: "WP: Favoriten",
+     event: "Bohemian Prater amusement park opens on the Laaer Berg",
+     place: "Laaer Berg",
+     scene: "An OVEN bakes pastries for the visitors of the new Bohemian Prater."}
+  - {year: 1884, peg: fairy, confidence: high, source: "Search: BMI magazine, Hugo Schenk (22 April 1884)",
+     event: "Murderer of maids Hugo Schenk is hanged in the court prison yard",
+     place: "Landesgericht",
+     scene: "A FAIRY ties the hangman's rope for maid-killer Hugo Schenk in the court prison yard."}
+  - {year: 1884, peg: fairy, confidence: high, source: "WP: University of Vienna (1877-1884)",
+     event: "University main building on the Ring opens",
+     place: "Ringstrasse",
+     scene: "A FAIRY opens the doors of the new university building on the Ring."}
+  - {year: 1888, peg: fife, confidence: high, source: "WP: Vienna Central Cemetery",
+     event: "Beethoven and Schubert are reburied in the Central Cemetery",
+     place: "Zentralfriedhof",
+     scene: "A FIFE plays as Beethoven and Schubert move to the Central Cemetery."}
+  - {year: 1890, peg: bees, confidence: high, source: "Wien Geschichte Wiki: Ball der Stadt Wien (12 February 1890)",
+     event: "First Ball of the City of Vienna in the City Hall",
+     place: "Rathaus",
+     scene: "Couples dance between BEES at the first city ball in the City Hall."}
+  - {year: 1892, peg: piano, confidence: high, source: "WGW: Gemeindebezirk (law 1890, in force 1892)",
+     event: "Outer suburbs join Vienna as districts eleven to nineteen",
+     scene: "A PIANO rolls over the Linienwall, and the outer suburbs join Vienna as districts eleven to nineteen."}
+  - {year: 1894, peg: bear, confidence: high, source: "WP: First Vienna FC (22 August 1894)",
+     event: "First Vienna Football Club is founded in Doebling",
+     place: "Doebling",
+     scene: "A BEAR kicks the first football in Doebling."}
+  - {year: 1897, peg: pig, confidence: high, source: "WP: University of Vienna",
+     event: "University admits women as full students in philosophy",
+     place: "University",
+     scene: "A PIG holds the door open for the first women students."}
+  - {year: 1897, peg: pig, confidence: high, source: "Wien Geschichte Wiki: Challenge Cup (1897)",
+     event: "Challenge Cup football competition starts",
+     scene: "A PIG kicks the ball for the first Challenge Cup."}
+  - {year: 1898, peg: beehive, confidence: high, source: "Wien Geschichte Wiki: Kaiser-Franz-Joseph-Jubilaeumsfussballturnier (18 September 1898)",
+     event: "Emperor's jubilee football tournament",
+     scene: "A BEEHIVE trophy goes to the winners of the jubilee football tournament."}
+  - {year: 1899, peg: pipe, confidence: high, source: "WP: SK Rapid Wien (8 January 1899)",
+     event: "Workers' football club takes the name Sportklub Rapid",
+     place: "Rudolfsheim",
+     scene: "A PIPE paints the name Rapid on the shirts of the workers' football club."}
+  - {year: 1900, peg: sauce, confidence: high, source: "WP: Brigittenau",
+     event: "Brigittenau splits from Leopoldstadt as the twentieth district",
+     place: "Brigittenau",
+     scene: "A SAUCE line divides Brigittenau from Leopoldstadt."}
+  - {year: 1904, peg: sewer, confidence: medium, source: "WP: Floridsdorf (law of 28 December 1904)",
+     event: "Law joins Floridsdorf to Vienna as the twenty-first district",
+     place: "Floridsdorf",
+     scene: "A SEWER pipe joins Floridsdorf to Vienna as the twenty-first district."}
+  - {year: 1907, peg: ski, confidence: high, source: "Wien Geschichte Wiki: Hochwasser 1907 (17 July 1907)",
+     event: "Flood of the Danube",
+     scene: "A SKI boat moves through the flooded streets."}
+  - {year: 1907, peg: ski, confidence: high, source: "WP: Academy of Fine Arts Vienna; History.com (October)",
+     event: "Academy of Fine Arts rejects the young Hitler at its entrance exam",
+     place: "Schillerplatz",
+     scene: "The Academy jury on the Schillerplatz sends young Hitler's sample drawings down a SKI jump and out of the door: rejected."}
+  - {year: 1909, peg: soap, confidence: high, source: "WP: Hakoah Vienna",
+     event: "Hakoah Jewish sports club is founded",
+     scene: "Zionists blow a SOAP bubble with the word 'Strength' and found the Hakoah sports club."}
+  - {year: 1913, peg: tomb, confidence: high, source: "Wien Geschichte Wiki: Leichenbegaengnis Franz Schuhmeier (16 February 1913)",
+     event: "Social Democrat Franz Schuhmeier is shot; a huge crowd follows his coffin",
+     place: "Ottakring",
+     scene: "A TOMB opens for Franz Schuhmeier, shot at the Nordwestbahnhof, and a huge crowd follows his coffin."}
+  - {year: 1913, peg: tomb, confidence: high, source: "WP: Alfred Redl (25 May 1913); WP de (Hotel Klomser)",
+     event: "Colonel Redl, unmasked as a Russian spy, shoots himself in the Hotel Klomser",
+     place: "Hotel Klomser, Herrengasse",
+     scene: "Colonel Redl, unmasked as a Russian spy, lies down on a TOMB slab in his Hotel Klomser room on Herrengasse and shoots himself."}
+  - {year: 1918, peg: dove, confidence: high, source: "Wien Geschichte Wiki: Spanische Grippe (September 1918)",
+     event: "Spanish flu reaches Vienna",
+     scene: "A sick DOVE coughs the Spanish flu over the hungry city, and the hospitals fill."}
+
+world_refs:
+  - {year: 1815, event: "Final Act of the Congress of Vienna", cell: western_europe_politics_1800_1945}
+  - {year: 1815, event: "Schubert sets Goethe's Erlking to music", cell: western_europe_arts_1800_1945}
+  - {year: 1816, event: "Austrian National Bank founded", cell: western_europe_economy_1800_1945}
+  - {year: 1819, event: "Erste savings bank founded in Vienna", cell: western_europe_economy_1800_1945}
+  - {year: 1824, event: "Beethoven's Ninth Symphony premieres", cell: western_europe_arts_1800_1945}
+  - {year: 1826, event: "Stadttempel consecrated", cell: western_europe_religion_1800_1945}
+  - {year: 1827, event: "Schubert's Winter Journey", cell: western_europe_arts_1800_1945}
+  - {year: 1830, event: "Danube steamship service links Vienna and Pest", cell: eastern_europe_economy_1800_1945}
+  - {year: 1842, event: "Vienna Philharmonic first concert", cell: western_europe_arts_1800_1945}
+  - {year: 1847, event: "Semmelweis introduces handwashing", cell: western_europe_science_1800_1945}
+  - {year: 1848, event: "Metternich resigns in Vienna", cell: western_europe_politics_1800_1945}
+  - {year: 1855, event: "Creditanstalt founded", cell: western_europe_economy_1800_1945}
+  - {year: 1865, event: "Loschmidt estimates molecule size", cell: western_europe_science_1800_1945}
+  - {year: 1867, event: "The Blue Danube waltz", cell: western_europe_arts_1800_1945}
+  - {year: 1869, event: "Court Opera opens on the Ringstrasse", cell: western_europe_arts_1800_1945}
+  - {year: 1872, event: "Boltzmann equation stated in Vienna", cell: western_europe_science_1800_1945}
+  - {year: 1873, event: "Vienna Stock Exchange crash", cell: western_europe_economy_1800_1945}
+  - {year: 1874, event: "Die Fledermaus premieres", cell: western_europe_arts_1800_1945}
+  - {year: 1876, event: "Loschmidt's reversibility paradox", cell: western_europe_science_1800_1945}
+  - {year: 1879, event: "Stefan's radiation law", cell: western_europe_science_1800_1945}
+  - {year: 1879, event: "Votivkirche consecrated", cell: western_europe_religion_1800_1945}
+  - {year: 1881, event: "Billroth's stomach resection", cell: western_europe_science_1800_1945}
+  - {year: 1881, event: "Ringtheater fire", cell: western_europe_society_1800_1945}
+  - {year: 1881, event: "Tchaikovsky's Violin Concerto premieres in Vienna", cell: eastern_europe_arts_1800_1945}
+  - {year: 1885, event: "Auer von Welsbach gas mantle and rare earths", cell: western_europe_science_1800_1945}
+  - {year: 1893, event: "Israelitisch-Theologische Lehranstalt opens", cell: western_europe_religion_1800_1945}
+  - {year: 1895, event: "Karl Lueger elected mayor", cell: western_europe_politics_1800_1945}
+  - {year: 1897, event: "Vienna Secession founded", cell: western_europe_arts_1800_1945}
+  - {year: 1898, event: "Secession Building opens", cell: western_europe_arts_1800_1945}
+  - {year: 1900, event: "Freud's The Interpretation of Dreams", cell: western_europe_science_1800_1945}
+  - {year: 1901, event: "Landsteiner discovers blood groups", cell: western_europe_science_1800_1945}
+  - {year: 1906, event: "Pirquet coins the word allergy", cell: western_europe_science_1800_1945}
+  - {year: 1908, event: "Klimt's The Kiss at the Kunstschau", cell: western_europe_arts_1800_1945}
+  - {year: 1908, event: "Landsteiner and Popper isolate the polio virus", cell: western_europe_science_1800_1945}
+  - {year: 1917, event: "Wagner-Jauregg's malaria fever therapy", cell: western_europe_science_1800_1945}
+  - {year: 1918, event: "Republic proclaimed in front of Parliament", cell: western_europe_politics_1800_1945}
+
+out_refs:
+  - {year: 1820, event: "Vienna Final Act of the German Confederation", reason: "treaty signed in the city"}
+  - {year: 1848, event: "Constituent Reichstag opens in the Winter Riding School", reason: "imperial parliament"}
+  - {year: 1851, event: "Sylvester Patent ends the constitution", reason: "imperial act"}
+  - {year: 1854, event: "Franz Joseph marries Elisabeth in the Augustinerkirche", reason: "court wedding"}
+  - {year: 1857, event: "Vienna coinage treaty", reason: "treaty signed in the city"}
+  - {year: 1864, event: "Peace of Vienna ends the Second Schleswig War", reason: "treaty signed in the city"}
+  - {year: 1867, event: "December Constitution", reason: "imperial law"}
+  - {year: 1873, event: "Schoenbrunn Convention of Austria-Hungary and Russia", reason: "treaty signed in the city"}
+  - {year: 1879, event: "Silver wedding of Franz Joseph and Elisabeth", reason: "court ceremony"}
+  - {year: 1898, event: "Golden jubilee of Franz Joseph", reason: "court ceremony"}
+  - {year: 1907, event: "First Reichsrat election by universal male suffrage", reason: "national election"}
+  - {year: 1912, event: "Islam law recognises Muslims", reason: "imperial law"}
+  - {year: 1914, event: "Funeral of Franz Ferdinand in the Hofburg chapel", reason: "court funeral"}
+  - {year: 1916, event: "Funeral of Franz Joseph and burial in the Imperial Crypt", reason: "court funeral"}
+  - {year: 1916, event: "Karl I becomes emperor", reason: "accession"}
+  - {year: 1918, event: "Provisional National Assembly meets in the Lower Austrian Landhaus", reason: "national assembly"}
+  - {year: 1918, event: "Karl I gives up power at Schoenbrunn", reason: "imperial act"}
