@@ -273,8 +273,8 @@ Group B, then Group C. Historic cities give many world_refs and fewer cards (Rom
 
 - **A, historic cities, not major today**: Kano, Marrakech, Jerusalem, Athens, Kyoto, Xi'an, Venice,
   Vienna, St Petersburg, Isfahan, Samarkand, Damascus.
-- **B, regional gaps**: Addis Ababa, Timbuktu, Kinshasa, Lima (Cusco in or separate), Havana, Hanoi,
-  Manila, Lahore or Varanasi, Boston, Quebec City.
+- **B, regional gaps**: Addis Ababa, Timbuktu, Kinshasa, Lima (Cusco separate, in C), Havana, Hanoi,
+  Manila, Lahore, Varanasi, Boston, Quebec City.
 - **C, more depth**: Florence, Amsterdam, Prague, Lisbon, Kyiv, Edinburgh, Kraków, Budapest, Barcelona;
   Alexandria, Carthage–Tunis, Cape Town, Zanzibar or Mombasa; Rio de Janeiro, Philadelphia, Cusco,
   Montreal, Washington; Nanjing, Hangzhou, Hong Kong, Kathmandu, Yangon; Melbourne.
@@ -324,6 +324,41 @@ first era, 90–140 before 1800 (lower where the world grid holds much of the ci
 
 Venice to 1797 is a city-state (the doges' acts IN; wars and treaties abroad OUT). The court OUT rule applies
 to the other seats of government.
+
+### Group B areas (decided 2026-12-02)
+
+User choices 2026-12-02: Lahore and Varanasi both in Group B; Boston with Lexington and Concord; Lima without
+Cusco (Cusco stays in Group C); Timbuktu in four eras.
+
+| City | Area | Region |
+|---|---|---|
+| Addis Ababa (`addis_ababa`) | the chartered city (the 11 sub-cities incl. Entoto) + Sululta and Burayu; Debre Libanos OUT | subsaharan_africa |
+| Timbuktu (`timbuktu`) | Timbuktu town + Kabara port + the Djinguereber, Sankore and Sidi Yahya mosques; the rest of the Niger bend OUT | subsaharan_africa |
+| Kinshasa (`kinshasa`) | Kinshasa province (24 communes incl. Kintambo, N'djili, N'sele, Maluku); Brazzaville OUT | subsaharan_africa |
+| Lima (`lima`) | Lima Metropolitan + Callao + Pachacamac; Cusco OUT (Group C) | latin_america |
+| Havana (`havana`) | Havana province (15 municipalities incl. Regla, Guanabacoa, Marianao, Habana del Este) | latin_america |
+| Hanoi (`hanoi`) | Hanoi municipality, post-2008 borders (incl. Co Loa, Son Tay, Ha Dong) | southeast_asia |
+| Manila (`manila`) | Metro Manila (17 LGUs incl. Intramuros, Quezon City, Makati); Cavite naval base OUT | southeast_asia |
+| Lahore (`lahore`) | Lahore district + Shahdara (Jahangir's tomb) + the Wagah border post | south_asia |
+| Varanasi (`varanasi`) | Varanasi city (ghats, Kashi Vishwanath, Gyanvapi, BHU) + Sarnath + Ramnagar; Chunar and Mirzapur OUT | south_asia |
+| Boston (`boston`) | Boston (with annexed towns) + Cambridge + Brookline + Boston Harbor Islands + Lexington + Concord + the Battle Road in Lincoln | north_america |
+| Quebec City (`quebec_city`) | Quebec City (incl. Sainte-Foy, Beauport, Montmorency Falls) + Wendake + Lévis + Île d'Orléans | north_america |
+
+### Group B eras (approved 2026-12-02; Varanasi eras proposed by Claude)
+
+Budgets as before: first era 25–35 searches, later eras 45.
+
+- **Addis Ababa (`addis_ababa`)**: `pre1886`, `1886_1935`, `1936_1974`, `1975_present`
+- **Timbuktu (`timbuktu`)**: `pre1468`, `1468_1590`, `1591_1893`, `1894_present`
+- **Kinshasa (`kinshasa`)**: `pre1881`, `1881_1959`, `1960_1996`, `1997_present`
+- **Lima (`lima`)**: `pre1535`, `1535_1820`, `1821_1918`, `1919_1979`, `1980_present`
+- **Havana (`havana`)**: `pre1607`, `1607_1761`, `1762_1898`, `1899_1958`, `1959_present`
+- **Hanoi (`hanoi`)**: `pre1010`, `1010_1427`, `1428_1872`, `1873_1954`, `1955_present`
+- **Manila (`manila`)**: `pre1571`, `1571_1761`, `1762_1897`, `1898_1945`, `1946_present`
+- **Lahore (`lahore`)**: `pre1186`, `1186_1524`, `1525_1798`, `1799_1946`, `1947_present`
+- **Varanasi (`varanasi`)**: `pre1194`, `1194_1737`, `1738_1856`, `1857_1946`, `1947_present`
+- **Boston (`boston`)**: `pre1630`, `1630_1774`, `1775_1865`, `1866_1945`, `1946_present`
+- **Quebec City (`quebec_city`)**: `pre1608`, `1608_1759`, `1760_1866`, `1867_present`
 
 ## Cities and eras
 
@@ -2096,3 +2131,430 @@ Zabadani, Bludan, Quneitra and Homs are OUT. Region: west_asia.
 
 Expected cards are a guide, not a target. The world grid holds much of Umayyad and Ayyubid Damascus in the
 west_asia cells, so yields may be lower than the expected counts.
+
+### Addis Ababa (2026-12-02)
+
+Area: the chartered city as decided (the 11 sub-cities: Addis Ketema with the Merkato, Arada with Piazza and St
+George's Cathedral, Kirkos, Lideta, Gulele with Entoto, Yeka with the Entoto Maryam and Raguel churches,
+Bole with the airport, Kolfe Keranio, Nifas Silk-Lafto, Akaky Kaliti, Lemi-Kura; the Menelik palace (Gebbi),
+the Jubilee palace, Holy Trinity Cathedral, Addis Ababa University (Sidist Kilo), Meskel Square, the Africa
+Hall and the AU headquarters, the Djibouti railway station (La Gare)) plus Sululta and Burayu. Debre Libanos,
+Debre Zeit (Bishoftu), Ankober and Adwa are OUT. Region: subsaharan_africa.
+
+- Dates: the Ethiopian calendar is 7–8 years behind CE and its year starts on 11 September (12 in a year before
+  a Gregorian leap year): convert per policy.md, and write the Ethiopian year in the event only when the source
+  gives no CE date. Check edge events at 1886 (the founding: some sources give 1886, some 1887 or 1889 for the
+  name or the move from Entoto), 1936 (the Italian entry, 5 May) and 1974/1975.
+- The OUT rule covers each court and government seated in the city: Menelik II's court (Entoto from about 1881,
+  Addis Ababa from 1886/1887), Zewditu and Haile Selassie, the Italian East Africa government (1936–1941), the
+  Derg (1974–1987), the PDRE, the transitional and federal governments: accessions, coronations held for the
+  whole empire (unsure: list), national laws, cabinets, wars abroad (Adwa is OUT), national elections. A
+  ruler's palace, church, school, hospital, road, water supply, bank building or city law is IN.
+- The OAU and AU, the UN Economic Commission for Africa and other bodies seated in the city: the founding
+  conference of the OAU (May 1963), the building of Africa Hall (1961) and the AU headquarters (2012) are IN;
+  each annual summit is OUT unless it is a landmark held in the city (the 2002 AU launch is in Durban: OUT).
+- Main stage (IN as cards): the Italian entry (5 May 1936), the Yekatit 12 massacre (19 February 1937), the
+  return of Haile Selassie (5 May 1941), the December 1960 coup attempt and the fighting in the city, the 1969
+  student protests, the Derg's execution of the 60 officials (November 1974), the Red Terror in the city
+  (1977–1978), the EPRDF entry (28 May 1991), the 2005 post-election killings, the 2016 and 2018 protests in the
+  city, the 2018 Meskel Square grenade attack, the 2020 Hachalu Hundessa killing and the riots, the 2017 Koshe
+  landfill collapse.
+- International congresses and games held in the area are IN as city events (the 1963 OAU conference, the 2015
+  Financing for Development conference).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1886` | Stone Age finds near the city (Melka Kunture is OUT), the medieval Entoto and Yerer sites, Zara Yaqob's and Lebna Dengel's camps (unsure: list), the Oromo settlement of the Finfinne hot springs, Menelik at Entoto (about 1881), the Entoto churches | 25 | ~25 |
+| `1886_1935` | Taytu's founding at Finfinne, the Gebbi, St George's (1896) and the Adwa victory celebrations, the eucalyptus, the Djibouti railway reaching the city (1917), the Bank of Abyssinia (1905), Menelik II School (1908), Zewditu's coronation in the city, Ras Tafari's works, the Tafari Makonnen school (1925), the 1930 coronation, Holy Trinity, the first parliament building (1931), the radio station | 45 | ~110 |
+| `1936_1974` | the May 1936 looting and the Italian entry, Yekatit 12, the Italian city plan and Merkato, the 1941 return, Addis Ababa University (1950), Ethiopian Airlines (1945), the Jubilee palace (1955), Africa Hall (1961), the 1960 coup attempt, the OAU founding (1963), the Haile Selassie I stadium, the 1974 revolution in the city | 45 | ~140 |
+| `1975_present` | the Derg's land and urban house nationalisation (1975), the kebeles, the Red Terror, the 1984 Derg anniversary, the 1991 EPRDF entry, the Bole airport terminals, the 2005 killings, the ring road, the AU headquarters (2012), the light rail (2015), the 2017 Koshe collapse, the 2018 protests and grenade attack, the 2020 Hachalu riots, the Sheger and Entoto parks, the corridor demolitions (2024) | 45 | ~180 |
+
+Expected cards are a guide, not a target. Much of 1886–1974 national history happened in the city: apply the
+OUT rule strictly and list unsure items in the report.
+
+### Timbuktu (2026-12-02)
+
+Area: Timbuktu town as decided (the Djinguereber, Sankore and Sidi Yahya mosques, the Ahmed Baba Institute, the
+mausoleums of the 333 saints, the manuscript libraries (Mamma Haidara, Fondo Kati), the Badjindé, Sareikeina and
+Bella Farandja quarters, the houses of Laing, Caillié and Barth, the market) plus the Kabara port and the
+Timbuktu airport. Djenné, Gao, Goundam, Lake Faguibine, Araouane and Taoudenni are OUT. Region:
+subsaharan_africa.
+
+- Dates: the Ta'rikh al-Sudan and Ta'rikh al-Fattash give Hijri dates: convert per policy.md and give a
+  chronicle-only date confidence `medium` (`low` where the chronicles disagree). Check edge events at 1468 (Sonni
+  Ali's capture, some sources 1469), 1591 (the Moroccan entry, 30 May 1591) and 1893/1894 (Boiteux's flotilla
+  reaches Kabara in December 1893; Bonnier enters and is killed in January 1894; Joffre arrives in February
+  1894).
+- The town is ruled from elsewhere for most of its history (Mali, Songhay, Morocco, the Tuareg, the Fulani of
+  Massina, France, Mali): the acts of these states for their whole realm are OUT; their governors of Timbuktu
+  (the Timbuktu-koi, the Arma pashas, the French commandants) and the qadis and imams of the town are city
+  officials and their acts are IN.
+- Main stage (IN as cards): Mansa Musa's Djinguereber (about 1325), the Mossi sack (about 1329/1333, by the
+  chronicles), the Tuareg takeover (1433/1434), Sonni Ali's capture and the persecution of the scholars, the
+  Moroccan entry (1591), the arrest and exile of Ahmad Baba and the scholars (1593), the Arma revolts in the town,
+  the Massina Fulani occupation (1826) and the Tuareg and Kunta years, Laing's stay and death (1826; the death is
+  near the town: date as the source), Caillié (1828), Barth (1853–1854), the French entry, the 1990s Tuareg
+  rebellion at Timbuktu, the 1996 Flame of Peace, the 2012 occupation by MNLA, Ansar Dine and AQIM, the 2012
+  mausoleum and mosque-door destruction, the manuscript burning and the rescue, the January 2013 liberation, the
+  2023 blockade and attacks on the town.
+- International events held in the town are IN as city events (the 1988 UNESCO listing; the ICC trial of Ahmad
+  al-Faqi al-Mahdi (2016) is held in The Hague: unsure, list).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1468` | the Tuareg camp (about 1100, by the chronicles), the well of Buktu, Malian rule, Mansa Musa and al-Sahili's Djinguereber, the Sankore mosque, the Mossi sack, Ibn Battuta's visit (1353), the Tuareg takeover under Akil | 30 | ~30 |
+| `1468_1590` | Sonni Ali's capture, Askia Muhammad and the scholars, Leo Africanus's visit (about 1510), the Sankore scholars (Mahmud Aqit, al-Wangari), the Djinguereber rebuilding (1570s), the qadis, Ahmad Baba's early works | 35 | ~50 |
+| `1591_1893` | the Moroccan entry and the Kasbah, the 1593 arrests, the Arma pashas, the Ta'rikh al-Sudan (about 1655), the Tuareg sieges (1737 and after), the Kunta family, the Massina occupation, Laing, Caillié, Barth, the Toucouleur attacks, Boiteux's flotilla at Kabara | 45 | ~70 |
+| `1894_present` | Bonnier and the Tuareg attack, Joffre, the French fort, the camel corps, the Ahmed Baba Institute (1973), the 1988 UNESCO listing, the 1990 and 1994 rebellions, the 1996 Flame of Peace, the 2006 Mamma Haidara library, the 2012 occupation and destruction, the 2013 liberation, the 2015–2016 mausoleum rebuilding, MINUSMA's base (2013–2023), the 2023 blockade | 45 | ~90 |
+
+Expected cards are a guide, not a target. Timbuktu is thin: do not pad.
+
+### Kinshasa (2026-12-02)
+
+Area: Kinshasa province as decided (the 24 communes: Gombe with the Boulevard du 30 Juin, the Palais de la
+Nation and the central station; Kintambo with Stanley's station; Lingwala, Kinshasa, Barumbu, Kasa-Vubu,
+Bandalungwa, Ngiri-Ngiri, Matonge in Kalamu, Lemba with the University of Kinshasa, Limete, Ngaliema with Mont
+Ngaliema, Masina, N'djili with the airport, N'sele with the N'sele domain, Maluku and the others; the Stade des
+Martyrs, the Stade Tata Raphaël, the Pool Malebo and the Kinshasa side of the Congo river). Brazzaville, Matadi
+and the Inga dams are OUT. Region: subsaharan_africa.
+
+- Dates: check edge events at 1881 (Stanley founds Léopoldville station, December 1881), 1959/1960 and
+  1996/1997 (the AFDL entry, 17 May 1997).
+- The OUT rule covers each government seated in the city: the Belgian Congo government (moved from Boma to
+  Léopoldville, decided 1923, done 1929), the Republic of the Congo and Zaire, the DRC: national laws, cabinets,
+  elections, inaugurations, treaties, wars fought elsewhere. A government's palace, ministry building, stadium,
+  university, road, bridge, airport, city law or epidemic relief is IN. The Teke and Humbu chiefs at the pool
+  (Ngaliema, Nchuvila) are city rulers: IN.
+- Main stage (IN as cards): the 4 January 1959 riots, the 30 June 1960 independence ceremony and Lumumba's
+  speech in the Palais de la Nation (unsure: list), Lumumba's arrest in the city (unsure: list), the 1966
+  Pentecost hangings, the 1969 student massacre at Lovanium, the 1974 Rumble in the Jungle, the 1991 and 1993
+  pillages, the 1997 AFDL entry, the 1998 Battle of Kinshasa, Laurent-Désiré Kabila's assassination at the
+  Palais de Marbre (2001, unsure: list), the 2006 fighting between Kabila and Bemba forces, the 2007 Bemba
+  fighting, the 2016 and 2018 protests and killings, the 2024 coup attempt at the Palais de la Nation, the
+  January 2025 embassy attacks.
+- International congresses and games held in the area are IN as city events (the 2012 Francophonie summit, the
+  1974 fight, the 2023 Jeux de la Francophonie).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1881` | Stone Age finds on the Pool and Mont Ngaliema, the Teke and Humbu villages (Nshasa, Ntamo), the Pool Malebo trade, the Portuguese reports of the pool, Stanley's 1877 passage | 25 | ~20 |
+| `1881_1959` | Stanley founds Léopoldville (1881), the Kinshasa trading post, the Matadi–Léopoldville railway (1898), sleeping sickness, the capital move (1923–1929), the cités indigènes, Sabena and the airfield, the Second World War boom, Lovanium University (1954), the African jazz bands (Kabasele, Franco), the ABAKO meeting and the 4 January 1959 riots | 45 | ~110 |
+| `1960_1996` | independence in the city, the 1960–1965 crisis in Léopoldville, the 1966 renaming as Kinshasa, the Pentecost hangings, the N'djili airport, the Stade du 20 Mai, the 1969 massacre, the N'sele domain, the 1974 fight, the Sozacom tower, Papa Wemba and the sapeurs, the 1990 democratisation in the city, the 1991 and 1993 pillages | 45 | ~150 |
+| `1997_present` | the AFDL entry, the 1998 battle, Kabila's assassination, the 2006 and 2007 fighting, the Cinquantenaire hospital, the Boulevard du 30 Juin rebuilding (2010), the 2012 Francophonie summit, the 2016–2018 protests, the 2019 floods, the 2023 Pope Francis visit, the 2023 Francophonie Games, the 2024 coup attempt, the 2025 embassy attacks, the April 2025 floods | 45 | ~150 |
+
+Expected cards are a guide, not a target.
+
+### Lima (2026-12-02)
+
+Area: Lima Metropolitan as decided (the historic centre with the Plaza Mayor, the Cathedral, the Government
+Palace, San Francisco and its catacombs, Santo Domingo, the Torre Tagle palace; Rímac with the Alameda de los
+Descalzos and the Plaza de Acho; Barranco, Miraflores and the Huaca Pucllana; San Isidro with the Huaca
+Huallamarca; Pueblo Libre; Chorrillos, Villa El Salvador, Comas and the other districts; the Rímac river) plus
+Callao (the port, the Real Felipe fortress, La Punta, San Lorenzo Island) and Pachacamac. Ancón (in Lima
+province) is IN; Cusco, Paracas, Huacho and Caral are OUT. Region: latin_america.
+
+- Dates: check edge events at 1535 (the founding, 18 January 1535), 1820/1821 (San Martín lands at Paracas in
+  1820, OUT; he enters Lima in July 1821 and proclaims independence on 28 July 1821) and 1979/1980.
+- The OUT rule covers each government seated in the city: the viceroys of Peru (1544–1824), the Audiencia, the
+  Inquisition's acts for the viceroyalty (an auto-da-fé held in the city is IN), the archbishops' acts for the
+  province, the Republic's presidents, congress and governments: accessions, national laws, wars fought
+  elsewhere, treaties, national elections. A viceroy's or president's building, wall, bridge, water supply,
+  hospital, university, city law or earthquake relief is IN. The cabildo and the mayors of Lima are city
+  government: IN.
+- Main stage (IN as cards): the 1536 Inca siege of Lima, the 1615 Spilbergen raid and the Dutch blockade of
+  Callao (1624), the 1687 and 1746 earthquakes and the Callao tsunami, the 1821 proclamation in the Plaza Mayor,
+  the Rodil siege of Callao (1824–1826), the 1866 Battle of Callao (2 May), the Battles of San Juan and
+  Miraflores and the Chilean occupation (1881–1883), the 1914 Benavides coup in the palace (unsure: list), the
+  1919 general strike, the 1940 earthquake, the 1975 police strike and riots (Limazo), the 1992 Tarata bombing,
+  the 1996–1997 Japanese embassy hostage crisis, the 2000 Four Suyos march, the 2020 protests, the 2023 Toma de
+  Lima.
+- International congresses and games held in the area are IN as city events (the 1847 and 1864 American
+  congresses, the 1938 Pan-American Conference, APEC 2008, 2016 and 2024, COP20 (2014), the 2019 Pan American
+  Games).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1535` | the Lithic and Archaic sites (Chivateros), El Paraíso, Garagay, the Lima culture and the huacas (Pucllana, Maranga), Pachacamac's temples and oracle, the Ychsma, the Inca conquest of the valley, Hernando Pizarro at Pachacamac (1533) | 30 | ~50 |
+| `1535_1820` | the founding, the 1536 siege, the University of San Marcos (1551), the Cathedral, the Inquisition (1570), Santa Rosa and San Martín de Porres, the Callao and Lima walls (1684–1687), the 1687 and 1746 earthquakes, the Real Felipe, the Plaza de Acho (1766), the Alameda, the bullfights and the Amancaes feast | 45 | ~140 |
+| `1821_1918` | the 1821 proclamation, the Rodil siege, the guano boom, the railway to Callao (1851), the 1866 battle, the 1868 yellow fever, the Exposition Park, the Chilean occupation, the Crisis of the 1890s in the city, the Paseo Colón, the 1904 electric trams, the University reform | 45 | ~150 |
+| `1919_1979` | Leguía's Oncenio works in the city (Plaza San Martín, Avenida Leguía), the 1919 strike, the 1940 earthquake, the barriadas and the 1971 Villa El Salvador invasion, the Estadio Nacional disaster (1964), the 1970 earthquake effects in Lima (unsure: list), the Limazo (1975) | 45 | ~160 |
+| `1980_present` | Shining Path in the city (the 1980 dead dogs, Tarata 1992, Guzmán's capture in Surquillo 1992), the 1996 hostage crisis, the 1991 cholera, the 2000 march, the Metropolitano (2010), Lima Metro Line 1 (2011) and Line 2, the 2019 Pan American Games, the 2020 protests, the 2023 protests, APEC 2024, the Chancay port is OUT | 45 | ~200 |
+
+Expected cards are a guide, not a target.
+
+### Havana (2026-12-02)
+
+Area: Havana province as decided (the 15 municipalities: La Habana Vieja with the Plaza de Armas, El Templete,
+the Castillo de la Real Fuerza, the Cathedral, the Capitolio, the city walls; Centro Habana with the Malecón;
+Plaza de la Revolución with Vedado and the University; Playa with Miramar; Marianao with Camp Columbia (Ciudad
+Libertad); Regla; Guanabacoa; La Habana del Este with El Morro, La Cabaña, Casablanca and Cojímar; San Miguel
+del Padrón; Boyeros with the José Martí airport; Arroyo Naranjo; Cotorro; Diez de Octubre; Cerro; La Lisa).
+Mariel, Matanzas and the Isle of Youth are OUT. Region: latin_america.
+
+- Dates: check edge events at 1514/1519 (the San Cristóbal founding on the south coast and the move to the
+  harbour: date per source; the south-coast site is OUT), 1607 (the capital is fixed at Havana by royal decree,
+  the captain-general resides there), 1762/1763 and 1898/1899 (the US takes over on 1 January 1899).
+- The OUT rule covers each government seated in the city: the captains-general and governors (from 1607), the
+  US military governments (1899–1902, 1906–1909), the Republic of Cuba, the revolutionary government (from
+  1959): national laws, cabinets, elections, wars fought elsewhere, treaties. A government's fortress, wall,
+  palace, aqueduct, road, school, hospital, city law or epidemic relief is IN. The cabildo and the mayors of
+  Havana are city government: IN.
+- Main stage (IN as cards): the 1538 French raid, Jacques de Sores's sack (1555), the 1762 British siege and
+  occupation, the 1871 execution of the eight medical students, the Maine explosion (15 February 1898), the
+  1933 Sergeants' Revolt at Camp Columbia, the 1957 Presidential Palace attack, Castro's entry (8 January
+  1959), the La Coubre explosion (4 March 1960), the 1961 Bay of Pigs air raids on the city, the 1980 Peruvian
+  embassy crisis, the 1994 Maleconazo, the 1998 papal visit, the 2016 Obama visit and the Rolling Stones
+  concert, the 11 July 2021 protests in the city, the 2022 Hotel Saratoga explosion, the 2024 blackouts and
+  protests.
+- International congresses and games held in the area are IN as city events (the 1928 Pan-American Conference,
+  the 1946 mafia conference at the Hotel Nacional, the 1966 Tricontinental, the 1979 and 2006 Non-Aligned
+  summits, the 1991 Pan American Games, the 2012–2016 Colombian peace talks, the 2016 Francis–Kirill meeting at
+  the airport).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1607` | the Taíno sites in the area, the move to the harbour, the 1538 and 1555 raids, the Castillo de la Real Fuerza (1558–1577), the fleet system and Havana as its port, El Morro and La Punta begun (1589), the Zanja Real (1592), the city title (1592) | 30 | ~45 |
+| `1607_1761` | the captain-general's seat, the shipyard, the city walls (1674–1740), the Cathedral's Jesuit church, the University (1728), the Tobacco Factory and the 1717 vegueros revolt in the city, El Templete's ceiba, the 1740s Royal Company | 45 | ~90 |
+| `1762_1898` | the British siege and occupation (1762–1763), La Cabaña (1763–1774), the Palacio de los Capitanes Generales, the Paseo del Prado, the 1837 railway to Bejucal, the Tacón theatre (1838), the demolition of the walls (from 1863), the 1871 execution, the cigar factories, the 1898 Maine | 45 | ~150 |
+| `1899_1958` | the US occupation's city works (the Malecón, from 1901), the 1902 Republic flag at El Morro, the University hill, the Capitolio (1929), the 1928 conference, the 1933 revolts in the city, the Hotel Nacional siege (1933), the casinos and the mafia, the FOCSA building, the 1957 palace attack, the 1958 kidnapping of Fangio | 45 | ~160 |
+| `1959_present` | the 1959 entry, the La Coubre explosion, the 1961 raids, the Plaza de la Revolución rallies, the 1966 Tricontinental, the 1980 embassy crisis and Mariel exodus in the city, the 1982 Old Havana UNESCO listing, the 1994 Maleconazo, the 1998 papal visit, the 2016 Obama visit, the 2019 500th anniversary and the Capitolio reopening, the 2021 protests, the 2022 Saratoga explosion, the 2024 blackouts | 45 | ~200 |
+
+Expected cards are a guide, not a target.
+
+### Hanoi (2026-12-02)
+
+Area: Hanoi municipality, post-2008 borders as decided (Hoàn Kiếm with the lake and the Old Quarter, Ba Đình with
+the Thăng Long citadel, the Ho Chi Minh mausoleum and the One Pillar Pagoda, Đống Đa with the Temple of
+Literature and the Đống Đa mound, Hai Bà Trưng, Tây Hồ with the West Lake, Long Biên with the Long Biên bridge,
+Gia Lâm, Cầu Giấy, Hà Đông, Sơn Tây with the old citadel and Đường Lâm, Đông Anh with Cổ Loa, Sóc Sơn with Nội
+Bài airport and the Sóc temple, Ba Vì, Mỹ Đức with the Perfume Pagoda, and the rest). Hải Phòng, Bắc Ninh (the
+Dâu and Bút Tháp pagodas) and Hoa Lư are OUT. Region: southeast_asia.
+
+- Dates: the chronicles (Đại Việt sử ký toàn thư, Khâm định Việt sử) use the Vietnamese lunar calendar and
+  reign years: convert per policy.md and check lunar 11th- and 12th-month dates at era edges (1010, 1427/1428,
+  1872/1873, 1954/1955). Legendary dates (the Hùng kings, An Dương Vương's Cổ Loa) are `low` or `disputed`.
+- The OUT rule covers each court and government seated in the area: An Dương Vương at Cổ Loa, the Chinese
+  protectorate seats (Tống Bình, Đại La; the governors' acts for all of Annam are OUT, works in the city are
+  IN), the Lý, Trần, Hồ (in Thăng Long until 1397), Lê and Mạc courts, the Lê–Trịnh courts in Thăng Long, the
+  French Indochina government (seat Hanoi from 1902), the DRV and the SRV: accessions, national laws, wars
+  fought elsewhere, treaties, national elections, party congresses. A ruler's citadel, wall, pagoda, temple,
+  school, dyke, bridge, market, city law or flood relief is IN; so are the court examinations held in the city
+  (dated per source).
+- Main stage (IN as cards): the founding move of Lý Thái Tổ (1010), the Song attack on the Như Nguyệt line
+  (1077, OUT: outside the area), the Mongol occupations of Thăng Long (1258, 1285, 1288), the Ming occupation
+  of Đông Quan (1407–1427) and the siege of 1426–1427, Lê Lợi's entry (1428), the Mạc taking of the city
+  (1527) and the Lê–Trịnh recapture (1592), the Tây Sơn entry (1786) and the Battle of Ngọc Hồi–Đống Đa (1789),
+  Garnier's capture (1873), Rivière's capture and death (1882–1883), the 1908 poisoning plot, the August 1945
+  revolution in the city and the 2 September 1945 Ba Đình declaration, the December 1946 battle, the 1954
+  takeover (10 October), the US bombing (1966–1972) and the Christmas bombing (1972), Ho Chi Minh's funeral
+  (1969).
+- International congresses and summits held in the area are IN as city events (the 1997 Francophonie summit,
+  the 2006 APEC, the 2010 ASEAN summits, the 2019 Trump–Kim summit, the SEA Games 2003 and 2021/2022).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1010` | the Đông Sơn finds in the area, Cổ Loa (An Dương Vương, the spiral walls), the Trưng sisters' rising (40 CE: Mê Linh, IN if in the area), the Chinese seats Tống Bình and Đại La (Gao Pian's walls, 866), the Phùng Hưng rising (about 791), the Sóc temple | 30 | ~45 |
+| `1010_1427` | the Thăng Long move, the One Pillar Pagoda (1049), the Temple of Literature (1070) and the Imperial Academy (1076), the first examinations (1075), the dykes, the Mongol occupations, the Trần city, the Hồ move, the Ming Đông Quan, the 1426–1427 siege | 45 | ~110 |
+| `1428_1872` | Lê Lợi's entry and the Lake of the Returned Sword legend, the Lê city, the Mạc and Trịnh wars in the city, the Trịnh palace, the 1786 and 1789 battles, the Nguyễn move to Huế (1802), the new Hanoi citadel (1805), the city named Hà Nội (1831), the Ngọc Sơn temple and The Húc bridge | 45 | ~110 |
+| `1873_1954` | Garnier and Rivière, the French concession, the demolition of the citadel walls (1894–1897), the Doumer bridge (1902), the Opera House (1911), the 1902 exhibition, the Indochina University (1906), the 1908 plot, the Japanese occupation and the 1945 famine in the city, the August Revolution, the 1946 battle, the 1954 takeover | 45 | ~150 |
+| `1955_present` | the DRV capital's city works, the Ba Đình rallies, the 1966–1972 bombing, the Ho Chi Minh mausoleum (1975), the Đổi Mới city, the Old Quarter, the 2008 merger, Nội Bài terminals, the 2010 Thăng Long millennium, the Hanoi Metro (2021), the 2019 summit, the 2024 Typhoon Yagi floods | 45 | ~180 |
+
+Expected cards are a guide, not a target.
+
+### Manila (2026-12-02)
+
+Area: Metro Manila as decided (the 17 local government units: Manila with Intramuros, Fort Santiago, San
+Agustín church, the Manila Cathedral, Binondo, Tondo, Quiapo, Malacañang, Rizal Park (Luneta), Ermita and the
+Pasig river; Quezon City with Pugad Lawin, the University of the Philippines and the EDSA shrine; Makati;
+Pasay with the airport and the Cultural Center; Taguig with Fort Bonifacio; Caloocan; Pasig; Mandaluyong; San
+Juan with the Pinaglabanan shrine; Parañaque; Las Piñas with the Bamboo Organ; Muntinlupa; Marikina;
+Valenzuela; Malabon; Navotas; Pateros) and Manila Bay by the city. Cavite (the naval base, Kawit and Imus),
+Corregidor and Bataan are OUT. Region: southeast_asia.
+
+- Dates: check edge events at 1570/1571 (Goiti's attack on Maynila, 1570; Legazpi's founding, 24 June 1571),
+  1761/1762, 1897/1898 and 1945/1946. Dates in the islands before 31 December 1844 follow the American side
+  of the date line: use the date the source gives, and note any one-day shift.
+- The OUT rule covers each government seated in the city: the Spanish governors-general and the Audiencia
+  (1571–1898), the US Insular Government (1901–1935), the Commonwealth, the Republic: national laws, cabinets,
+  elections, inaugurations, wars fought elsewhere, treaties. A government's wall, fort, church, palace,
+  bridge, school, hospital, city law or fire and earthquake relief is IN. The archbishops' acts for the
+  province are OUT unless the city is the subject.
+- Main stage (IN as cards): the 1570 battle and the founding, Limahong's attack (1574), the Chinese uprisings
+  and massacres (1603, 1639, 1662, 1686, 1762), the 1645 earthquake, the British occupation (1762–1764), the
+  1872 GomBurZa execution at Bagumbayan, the Cry of Pugad Lawin (1896), the Battle of San Juan del Monte (1896),
+  Rizal's execution (30 December 1896), the 1898 Battle of Manila, the 1899 outbreak of war at San Juan
+  bridge, the Japanese entry (2 January 1942), the Battle of Manila (1945), the First Quarter Storm (1970), the
+  Plaza Miranda bombing (1971), the Aquino assassination at the airport (1983), the 1986 EDSA revolution, the
+  1989 coup attempt in Makati, EDSA II (2001), the 2007 Manila Peninsula siege, the 2010 hostage crisis, the
+  2009 Typhoon Ketsana floods, the papal visits (1970, 1981, 1995 with World Youth Day, 2015).
+- International congresses and games held in the area are IN as city events (the 1954 SEATO conference, the
+  1966 Manila Summit, the 1976 IMF–World Bank meetings, the 1975 Thrilla in Manila, APEC 1996 (Subic is OUT;
+  the Manila meetings IN) and 2015, the 2017 ASEAN summits, the 2019 SEA Games events in the area).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1571` | the Laguna copperplate (900: found at Lumban, OUT; it names Tondo: unsure, list), the kingdoms of Tondo and Maynila, the Brunei link, Rajah Sulayman, the 1570 battle | 25 | ~25 |
+| `1571_1761` | the founding, Limahong, Intramuros's walls (from 1590), Fort Santiago, San Agustín (1607), the Manila galleon, the Parián, the Chinese massacres, the University of Santo Tomas (1611), the 1645 earthquake, the Las Piñas, Quiapo and Binondo churches | 45 | ~110 |
+| `1762_1897` | the British occupation, the Royal Philippine Company, the 1863 earthquake, the Puente de España, the Suez-route boom, the trams (1888), GomBurZa, the Katipunan founding in Tondo (7 July 1892), the Cry of Pugad Lawin, Rizal's execution | 45 | ~120 |
+| `1898_1945` | the 1898 battle, the 1899 outbreak, the Burnham plan (1905), the Manila Hotel (1912), the University of the Philippines (1908), the Metropolitan Theater (1931), Quezon City (1939), the Japanese occupation, the Battle of Manila and the destruction of Intramuros | 45 | ~150 |
+| `1946_present` | the 1946 independence day ceremony at Luneta (unsure: list), Quezon City as capital (1948–1976), Metro Manila (1975), the CCP, the 1970–1971 protests, the Aquino assassination, EDSA 1986, the 1989 coup attempt, the LRT (1984) and MRT, EDSA II, the 2010 hostage crisis, the 2013 and 2015 papal events, the 2023 NAIA outage, the 2024 floods | 45 | ~200 |
+
+Expected cards are a guide, not a target.
+
+### Lahore (2026-12-02)
+
+Area: Lahore district as decided (the walled city with its 13 gates, the Lahore Fort with the Sheesh Mahal and
+Alamgiri Gate, the Badshahi Mosque, the Wazir Khan Mosque, the Sunehri Mosque, Ranjit Singh's samadhi, the Data
+Darbar, Anarkali and the Mall, the Shalimar Gardens, the Lahore Museum, Government College, Minar-e-Pakistan
+in the Iqbal Park, Model Town, Gulberg, Cantonment, Defence, the Ravi by the city, the BRB canal) plus Shahdara
+(the tombs of Jahangir, Nur Jahan and Asif Khan) and the Wagah border post. Kasur, Sheikhupura, Amritsar and
+Harappa are OUT. Region: south_asia.
+
+- Dates: convert Hijri, Vikram Samvat and Nanakshahi dates per policy.md. Check edge events at 1186 (Muhammad
+  of Ghor takes Lahore from Khusrau Malik: some sources give 1186, others 1187), 1524 (Babur burns the city),
+  1799 (Ranjit Singh takes Lahore, 7 July 1799) and 1946/1947.
+- The OUT rule covers each court and government seated in the city: the Ghaznavid court at Lahore (about
+  1163–1186), the Mughal court while resident (Akbar 1585–1598, Jahangir and Shah Jahan at times), the Sikh
+  Empire's court (1799–1849), the Punjab provincial government (seat Lahore from 1849), and the Punjab
+  government of Pakistan: accessions, laws for the whole realm or province, campaigns abroad, treaties,
+  provincial and national elections. A ruler's fort, mosque, garden, tomb, gate, school, canal, city law or
+  famine relief is IN. The Mughal governors of Lahore and the Sikh misl chiefs who held the city (the three
+  "Bhangi" rulers, 1765–1799) are city rulers: IN.
+- Main stage (IN as cards): the Ghaznavid capture (about 1021), the Mongol sack (1241), Timur's army at Lahore
+  (1398, unsure: list), Babur's sack (1524), Guru Arjan's death in Lahore (1606), Nadir Shah's entry (1739),
+  the Durrani invasions and the Sikh captures of the city, the 1846 British entry and the Treaty of Lahore
+  (signed in the city: unsure, list), the 1849 annexation durbar, the 1928 Simon Commission protest and Lala
+  Lajpat Rai, the Saunders killing (1928), the trial and execution of Bhagat Singh, Rajguru and Sukhdev (1931),
+  the 1940 Lahore Resolution, the 1947 Partition riots and fires, the 1953 anti-Ahmadi riots and martial law in
+  the city, the 1965 Battle of Lahore at the BRB canal, the 1999 Lahore Declaration and the bus, the 2009 Sri
+  Lanka team attack, the 2010 Ahmadi mosque attacks, the 2016 Gulshan-e-Iqbal park bombing, the 9 May 2023
+  attack on the Corps Commander's house.
+- International congresses and games held in the area are IN as city events (the 1929 Lahore session of the
+  Indian National Congress (Purna Swaraj), the 1974 OIC summit, the 1996 Cricket World Cup final, the
+  1999 Lahore summit).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1186` | the legends of Lava, the Hindu Shahi city, the Ghaznavid capture, Ayaz's governorship and the walls, Ali Hujwiri (Data Ganj Bakhsh, died about 1072), Masud Sa'd Salman, the Ghaznavid capital | 30 | ~40 |
+| `1186_1524` | Muhammad of Ghor, Qutb al-Din Aibak's death at polo in Lahore (1210) and his tomb, the Mongol sack (1241), the Khokhar and Mongol raids, the Tughluq and Sayyid governors, the Lodi governors (Daulat Khan Lodi), Babur's sack | 35 | ~50 |
+| `1525_1798` | Kamran's baradari, Akbar's fort and walls, Jahangir's and Shah Jahan's works, Guru Arjan, the Wazir Khan Mosque (1641), the Shalimar Gardens (1641–1642), the Badshahi Mosque (1673), the tombs at Shahdara, the Mughal governors, Nadir Shah, the Durrani wars, the Bhangi rule | 45 | ~110 |
+| `1799_1946` | Ranjit Singh's city, the Hazuri Bagh, the samadhi, the 1846 entry, annexation, the Mall and the Lahore Museum (1865), Government College (1864), Mayo School, Punjab University (1882), Kipling's city, the Lahore Railway Station (1860), the 1919 martial law in Lahore, the 1928–1931 events, Iqbal in Lahore, the 1940 resolution | 45 | ~160 |
+| `1947_present` | Partition in the city, the refugees and the Walton camp, Minar-e-Pakistan (1968), the 1953 riots, the 1965 battle, the 1974 OIC summit, Gaddafi Stadium, the 1999 summit, the 2009, 2010 and 2016 attacks, the Lahore Metrobus (2013), the Orange Line (2020), the smog crises, the May 2023 attack | 45 | ~200 |
+
+Expected cards are a guide, not a target.
+
+### Varanasi (2026-12-02)
+
+Area: Varanasi city (Kashi, Banaras) as proposed (the ghats from Assi to Raj Ghat with Dashashwamedh and
+Manikarnika, the Kashi Vishwanath temple and corridor, the Gyanvapi mosque, Alamgir (Dharhara) Mosque, the
+Annapurna, Durga and Sankat Mochan temples, the Kashi Karvat, Man Mandir and its observatory, Raj Ghat
+(the Rajghat plateau excavations), Lahartara, Kabir Chaura, Banaras Hindu University, Sampurnanand Sanskrit
+University, the Malviya bridge, the Cantonment, the Varuna and Assi rivers) plus Sarnath and Ramnagar (the
+fort and the Ramlila grounds). Chunar, Mirzapur, Ghazipur and Kaushambi are OUT. Region: south_asia.
+
+- Dates: the traditional dates of the Buddha's first sermon at Sarnath and of Kabir and Tulsidas are disputed:
+  write the source's year and mark the event `disputed`. Convert Vikram Samvat, Hijri and Fasli dates per
+  policy.md. Check edge events at 1194 (the Ghurid sack after the Battle of Chandawar), 1737/1738 (Mansa Ram
+  gets the zamindari of Banaras), 1856/1857 and 1946/1947.
+- The OUT rule covers each court seated in the area: the Kashi mahajanapada court, the Gahadavala kings (who
+  held Varanasi and Kannauj as capitals: their land grants and acts for the realm are OUT, their works in the
+  city IN). The rajas of Banaras (1738–1949, seat at Ramnagar) are city rulers: their acts in the city are IN,
+  their acts for the whole state OUT. The Mughal, Awadh, British and Uttar Pradesh governments are not seated
+  in the city: their acts are OUT unless Varanasi is the subject.
+- Main stage (IN as cards): the Buddha's first sermon (by tradition), Ashoka's pillar at Sarnath, Xuanzang's
+  visit (about 637), the Ghurid sack (1194), the destruction and rebuilding of the Vishwanath temple (1194,
+  1585 under Todar Mal and Narayan Bhatt, 1669 under Aurangzeb), the Gyanvapi mosque, Ahilyabai Holkar's
+  Vishwanath temple (1780), Chait Singh's revolt against Hastings at Shivala (1781), Wazir Ali's 1799 killing
+  of Cherry, the 1809 riots, the 1857 mutiny at Benares (4 June), the BHU founding and Gandhi's speech (1916),
+  the 1991 Gyanvapi suit, the 2006 Sankat Mochan and Cantonment bombings, the 2010 Sheetla Ghat bombing, the
+  Gyanvapi survey and the 2024 puja order (unsure: list), the Kashi Vishwanath corridor (2021).
+- International congresses held in the area are IN as city events (the 2023 G20 development ministers'
+  meeting).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1194` | the Rajghat and Aktha excavations, Kashi in the Vedic and Buddhist texts, the Buddha at Sarnath, Ashoka's pillar and the Dhamek stupa, the Mauryan, Kushan and Gupta finds, the Sarnath Buddha (5th century), Xuanzang, Adi Shankara by tradition, the Gahadavala city | 30 | ~45 |
+| `1194_1737` | the Ghurid sack, the Delhi Sultanate and Jaunpur governors, Kabir and Ravidas by tradition, Tulsidas and the Ramcharitmanas (begun 1574 by tradition), Raja Man Singh's ghat and temple, the 1585 Vishwanath, Jai Singh's observatory (1737, edge), the 1669 demolition and the Gyanvapi mosque, the Alamgir Mosque | 35 | ~70 |
+| `1738_1856` | Mansa Ram and Balwant Singh, the Ramnagar fort (1750), the Benares cession to the Company (1775), the Chait Singh revolt, Ahilyabai's temple, Jonathan Duncan's Sanskrit College (1791), Wazir Ali's attack, the ghats rebuilt by the Marathas, James Prinsep's census and map (1820s), Ranjit Singh's gold for the temple (1835) | 45 | ~90 |
+| `1857_1946` | the 1857 mutiny, the Dufferin bridge (1887), the municipality, BHU (1916), the Kashi Vidyapith (1921), the 1931 and 1939 riots in the city, the Sarnath excavations and the Mulagandhakuti Vihara (1931), Premchand and Jaishankar Prasad in the city, the Bharat Mata temple (1936) | 45 | ~110 |
+| `1947_present` | Banaras state merged into Uttar Pradesh (1949: unsure, list), the city renamed Varanasi (1956), the Sankat Mochan Music Festival, the 1991 suit, the 2006 and 2010 bombings, the Ganga cleaning, the 2021 corridor, the Gyanvapi court rulings (2022–2024), the 2023 G20 meeting, the Ganga ropeway | 45 | ~150 |
+
+Expected cards are a guide, not a target. Many old dates are traditional: mark them `disputed` and do not pad.
+
+### Boston (2026-12-02)
+
+Area: Boston as decided, with the annexed towns (the North End with the Old North Church and Paul Revere House,
+the Old State House, Faneuil Hall, the Common and the Public Garden, Beacon Hill with the State House, the Back
+Bay with Copley Square and Trinity Church, the South End, Charlestown with Bunker Hill and the Navy Yard, East
+Boston with Logan Airport, South Boston with Dorchester Heights, Roxbury, Dorchester, Jamaica Plain, West
+Roxbury, Brighton, Hyde Park, Fenway, Mission Hill) plus Cambridge (Harvard, MIT, the Common), Brookline, the
+Boston Harbor Islands, Lexington (the Green), Concord (the North Bridge, Walden Pond, Sleepy Hollow cemetery)
+and the Battle Road in Lincoln (Minute Man National Historical Park). Somerville, Quincy, Salem and Plymouth
+are OUT. Region: north_america.
+
+- Dates: dates before 1752 are Old Style: use the year the source gives with the year starting 1 January, and
+  note double years (1689/90). Check edge events at 1629/1630 (the Winthrop fleet arrives June–September 1630)
+  and 1774/1775.
+- The OUT rule covers each government seated in the city: the Massachusetts Bay Colony's governors and General
+  Court, the Dominion of New England (1686–1689), the royal governors, the Commonwealth of Massachusetts:
+  colony-wide or state-wide laws, elections, wars fought elsewhere, treaties. A government's State House,
+  fort, wall, harbour work, school, city law or epidemic relief is IN. Boston's selectmen and mayors (from
+  1822) and the towns' governments are city government: IN. Harvard's and MIT's acts are IN.
+- Main stage (IN as cards): the 1689 revolt against Andros, the Knowles riot (1747), the Stamp Act riots
+  (1765), the Boston Massacre (5 March 1770), the Tea Party (16 December 1773), the Port Act closing (1774),
+  Paul Revere's ride and the Battles of Lexington and Concord (19 April 1775), the Siege of Boston and Bunker
+  Hill (17 June 1775), Washington taking command in Cambridge, Evacuation Day (17 March 1776), the 1837 Broad
+  Street riot, the Burns and Sims fugitive slave cases (1851, 1854), the 54th Massachusetts's departure (1863),
+  the Great Fire (1872), the Molasses Flood (1919), the police strike (1919), the Sacco and Vanzetti trial
+  (Dedham: OUT) and the Boston protests, the Cocoanut Grove fire (1942), the Brink's robbery (1950), the
+  busing crisis (1974–1976), the Marathon bombing (2013).
+- International congresses and games held in the area are IN as city events (the 2004 Democratic National
+  Convention, the Boston Marathon from 1897, the Head of the Charles from 1965, the 1999 Ryder Cup in
+  Brookline).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1630` | the Massachusett and the Shawmut peninsula, the Boylston Street fishweir, Champlain's and John Smith's charts, William Blaxton (about 1625), the Wessagusset and Merrymount neighbours are OUT | 25 | ~20 |
+| `1630_1774` | the founding (7 September 1630), Boston Latin (1635), Harvard (1636), the Hutchinson trial in Cambridge (1637), the first printing press in Cambridge (1638), Concord (1635) and Lexington (1713), the Old State House (1713), Faneuil Hall (1742), the smallpox inoculation (1721), the fires, the 1765–1774 events | 45 | ~150 |
+| `1775_1865` | the 1775 battles, the siege, Evacuation Day, the State House (1798), the Navy Yard (1800), USS Constitution, the 1822 city charter, the Quincy Market (1826), the Bunker Hill Monument, the Transcendentalists at Concord, Walden (1845–1847), the Liberator (1831), the 1846 ether demonstration, the Public Garden, MIT (1861), the 54th | 45 | ~190 |
+| `1866_1945` | the Back Bay fill, the annexations (1868–1874), the Great Fire, the Museum of Fine Arts (1876), the Emerald Necklace, the first subway (1897), the Boston Symphony (1881), Fenway Park (1912), the Molasses Flood, the police strike, Curley, the Cocoanut Grove fire | 45 | ~210 |
+| `1946_present` | the West End demolition, the Brink's robbery, the Prudential Center (1964), City Hall (1968), the Boston Strangler (1962–1964), the busing crisis, the Big Dig (1991–2007), the Red Sox (2004) and Celtics titles, the 2004 convention, the Marathon bombing, the Seaport, the 2020s Mass and Cass, the Wu mayoralty | 45 | ~225 |
+
+Expected cards are a guide, not a target.
+
+### Quebec City (2026-12-02)
+
+Area: Quebec City as decided (Old Quebec with the Château Frontenac, the Citadel, the fortifications and the
+gates, the Place Royale and Notre-Dame-des-Victoires, the Notre-Dame cathedral, the Séminaire and Laval
+University's first site, the Ursuline convent, the Hôtel-Dieu, the Parliament Building; the Plains of Abraham
+and the Battlefields Park; Saint-Roch and Saint-Sauveur; Sainte-Foy; Sillery; Charlesbourg; Beauport with the
+Montmorency Falls; Cap-Rouge; the Jean Lesage airport) plus Wendake, Lévis (Pointe-Lévy, the Lévis forts) and
+the Île d'Orléans. Montreal, Trois-Rivières, Tadoussac and Sainte-Anne-de-Beaupré are OUT. Region:
+north_america.
+
+- Dates: check edge events at 1608 (Champlain's habitation, 3 July 1608), 1759/1760 (the capitulation is 18
+  September 1759; the Battle of Sainte-Foy is 28 April 1760) and 1866/1867.
+- The OUT rule covers each government seated in the city: the governors-general and the Sovereign Council of
+  New France, the British governors of the Province of Quebec and Lower Canada, the Province of Canada while it
+  sits in Quebec (1851–1855, 1859–1865), and the Government and National Assembly of Quebec (from 1867):
+  colony-wide or province-wide laws, elections, wars fought elsewhere, treaties. A government's fort, wall,
+  church, palace, parliament building, school, hospital, city law or fire relief is IN. The city council and
+  mayors (from 1833) and the bishops' works in the city are IN; the bishops' acts for the diocese are OUT.
+- Main stage (IN as cards): the Kirke capture (1629) and return (1632), Phips's siege (1690) and Frontenac's
+  "mouths of my cannon", the 1759 siege and the Battle of the Plains of Abraham (13 September), the Battle of
+  Sainte-Foy (1760), the American assault (31 December 1775), the 1832 cholera, the 1845 Saint-Roch and
+  Saint-Jean fires, the 1864 Quebec Conference, the 1889 rock slide, the Quebec Bridge collapses (1907, 1916),
+  the 1918 conscription riots (Easter), the 1943 and 1944 Quebec Conferences, the 2001 Summit of the Americas
+  and the protests, the 2008 400th anniversary, the 2017 mosque shooting, the 2020 Halloween sword attack.
+- International congresses and games held in the area are IN as city events (the 1864 conference, the 1943 and
+  1944 conferences, the 1987 Francophonie summit, the 2001 Summit of the Americas, the 2008 Francophonie
+  summit, the Winter Carnival from 1955, the Festival d'été from 1968).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1608` | the Iroquoian Stadacona, Cartier's winters (1535–1536, 1541–1542 at Cap-Rouge), Roberval's colony (1542–1543), Donnacona's capture, the Laurentian Iroquoians' disappearance | 25 | ~20 |
+| `1608_1759` | the habitation, Louis Hébert's farm, the Kirke capture, the Jesuit college (1635), the Ursulines and the Hôtel-Dieu (1639), the Huron-Wendat at Sillery and Lorette, the Séminaire (1663), Notre-Dame-des-Victoires (1688), Phips's siege, the fortifications, the 1759 siege | 45 | ~120 |
+| `1760_1866` | Sainte-Foy, the capitulation, the 1775 assault, the Citadel (1820–1850), Laval University (1852), the 1832 cholera, the 1845 fires, the timber trade and shipyards, the Province of Canada sessions in the city, the 1864 conference, the Lévis forts (1865–1872) | 45 | ~130 |
+| `1867_present` | the Parliament Building (1877–1886), Dufferin Terrace (1879), the Château Frontenac (1893), the 1889 rock slide, the Quebec Bridge, the 1908 tercentenary, the 1918 riots, the 1943 and 1944 conferences, the Winter Carnival, the 1985 UNESCO listing, the Nordiques (1972–1995), the 2001 summit, the 2008 400th, the Videotron Centre (2015), the 2017 shooting, the tramway project | 45 | ~210 |
+
+Expected cards are a guide, not a target.
