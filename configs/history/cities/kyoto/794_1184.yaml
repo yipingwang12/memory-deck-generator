@@ -1,0 +1,952 @@
+# City: Kyoto x 794 to 1184 (Heian-kyo laid out, To-ji and Sai-ji, Mount Hiei and the Tendai and Shingon temples,
+# the Kebiishi, the goryoe and the Gion festival, the Fujiwara villas and Byodo-in at Uji, the six Sho temples at
+# Okazaki, the Toba and Hojuji palaces, the monks' armed descents, Hogen and Heiji, the Genpei fighting to the Battle
+# of Uji, 1184). DRAFT 2026-12-02.
+# Area: Kyoto city (all 11 wards) plus Uji, Nagaokakyo and Muko, and Mount Hiei with Enryaku-ji. The rest of Otsu
+# (Onjo-ji, Awazu), Lake Biwa, Nara, Osaka, Iwashimizu (Yawata) and Fukuhara are OUT. Region: east_asia.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"). The imperial court is seated in
+# the city: accessions, court ritual, court ranks for gods and men, imperial visits and funerals -> out_refs.
+# Palaces, gates, temples, shrines, fires, floods, police, markets and fighting in the streets -> cards.
+# World-grid events -> world_refs (world year kept).
+# Dates: memory pass + web check (19 of 45 searches; fetches of ja.wikipedia and en.wikipedia at wikipedia.org;
+# no mirrors, no unauthorised book copies). Main sources: ja.wikipedia (Heian-kyo, Heian-kyu, Rashomon,
+# Daigokuden, To-ji, Sai-ji, Kiyomizu-dera, Enryaku-ji, Byodo-in, Hojo-ji, Rokushoji, Hossho-ji, Daigo-ji,
+# Ninna-ji, Koryu-ji, Jingo-ji, Yasaka, Kitano, Kebiishi, Goso, Hogen, Heiji, Hojuji kassen and about 40 other
+# articles); en.wikipedia (Timeline of Kyoto, List of typhoons in Japan pre-1600); bunka.go.jp; MLIT.
+# Lunisolar dates -> the Julian year of the day: Heiji 1/12/17 = January 1160; Chokan 2/12/17 (Rengeo-in) =
+# January 1165; Kao 1/12/23 = January 1170; Juei 2/11/19 (Hojuji battle) = January 1184.
+# Traditional founding dates are kept and marked; a building -> its completion or dedication unless the text
+# says "starts". Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 805, peg: seal, confidence: high, source: "ja WP: Tokusei soron (Enryaku 24/12/7, Julian Dec 31)",
+     event: "Tokusei debate: Kanmu stops the building of Heian-kyo to spare the people",
+     place: "Heian Palace",
+     scene: "A SEAL slaps the drawing board of Heian-kyo shut with its flipper, and Kanmu's carpenters stop work on the half-built city."}
+  - {year: 816, peg: dish, confidence: high, source: "ja WP: Kebiishi (Konin 7, first record)",
+     event: "The Kebiishi police first appear to keep order in Heian-kyo",
+     place: "Suzaku-oji",
+     scene: "The first Kebiishi officer swings a heavy DISH like a club and pins a thief to the ground on Suzaku-oji."}
+  - {year: 834, peg: hammer, confidence: high, source: "ja WP: Heian-kyo (Jowa 1 edict)",
+     event: "The council acts against violent market men; the Kyoshiki asks for more power to punish",
+     place: "East Market",
+     scene: "A Kyoshiki official raises a HAMMER over the East Market stalls and drives out the bullies who threaten the traders."}
+  - {year: 864, peg: cherry, confidence: high, source: "ja WP: Kebiishi (offices at the markets)",
+     event: "The Kebiishi set up offices at the East and West Markets",
+     place: "East and West Markets",
+     scene: "Kebiishi police nail a CHERRY-wood signboard over a new office door in each of the two city markets."}
+  - {year: 895, peg: bell, confidence: high, source: "ja WP: Kebiishi (Kanpyo 7)",
+     event: "Left and right Kebiishi-cho offices open inside the gate guard headquarters",
+     place: "Saemon-fu and Uemon-fu",
+     scene: "A BELL rings twice as two Kebiishi-cho offices open, one in the left and one in the right gate guard headquarters."}
+  - {year: 947, peg: rock, confidence: high, source: "ja WP: Kebiishi (Tenryaku 1)",
+     event: "The two Kebiishi-cho offices merge; only the left office stays",
+     place: "Saemon-fu",
+     scene: "A ROCK falls on the right Kebiishi-cho office and crushes it, so only the left office now polices the city."}
+  - {year: 1017, peg: dog, confidence: high, source: "ja WP: Goso (Kannin 1/6/22)",
+     event: "Kofuku-ji monks carry the Kasuga sacred tree into the capital",
+     place: "Heian-kyo streets",
+     scene: "A DOG pulls the Kasuga sacred tree on a cart through Heian-kyo, and Kofuku-ji monks march behind it to the court."}
+  - {year: 1066, peg: judge, confidence: high, source: "ja WP: Goso (Jiryaku 2/1/7)",
+     event: "Kofuku-ji monks again carry the Kasuga sacred tree into the capital",
+     place: "Heian-kyo streets",
+     scene: "A JUDGE in red robes rides the Kasuga sacred tree into the capital as Kofuku-ji monks push it through the gate."}
+  - {year: 1095, peg: bell, confidence: high, source: "ja WP: Goso (Kaho 2/10/24)",
+     event: "First Hie mikoshi descent: Enryaku-ji monks march on the city, and Minamoto no Yoriharu's men shoot them",
+     place: "Heian-kyo, at the Kamo river",
+     scene: "Enryaku-ji monks carry a BELL-hung Hie mikoshi down into the city for the first time, and Yoriharu's archers shoot at them."}
+  - {year: 1102, peg: sun, confidence: high, source: "ja WP: Goso (Kowa 4/9/28)",
+     event: "Todai-ji monks carry their Hachiman mikoshi into the capital against Kofuku-ji",
+     place: "Heian-kyo streets",
+     scene: "A burning SUN rides on Todai-ji's Hachiman mikoshi as the monks carry it into the capital to accuse Kofuku-ji."}
+  - {year: 1105, peg: seal, confidence: high, source: "ja WP: Goso (Choji 2/1/1)",
+     event: "Enryaku-ji monks carry the Gion mikoshi into the capital on New Year's Day",
+     place: "Gion to the palace",
+     scene: "A SEAL balances the Gion mikoshi on its nose and slides it into the capital on New Year's Day for the Enryaku-ji monks."}
+  - {year: 1108, peg: sofa, confidence: high, source: "ja WP: Goso (Tennin 1/4/1)",
+     event: "Several thousand Enryaku-ji monks march in with a mikoshi; Minamoto and Taira warriors guard the city",
+     place: "Heian-kyo gates",
+     scene: "Minamoto and Taira warriors drag a huge SOFA across the city gate to block several thousand Enryaku-ji monks."}
+  - {year: 1113, peg: tomb, confidence: medium, source: "japanese-wiki-corpus: Eikyu no goso (dates differ)",
+     event: "Eikyu goso: Kofuku-ji demands a new Kiyomizu abbot; Enryaku-ji monks wreck Kiyomizu's monk quarters",
+     place: "Kiyomizu-dera",
+     scene: "Enryaku-ji monks smash Kiyomizu's monk quarters into a TOMB of broken timber in their fight with Kofuku-ji."}
+  - {year: 1147, peg: rock, confidence: high, source: "ja WP: Gion toran jiken (Kyuan 3/6/15)",
+     event: "Gion incident: Taira no Kiyomori's men fight Gion shrine men, and an arrow hits the treasure hall",
+     place: "Gion shrine",
+     scene: "Kiyomori's guards hurl a ROCK at the Gion shrine men, and in the brawl an arrow sticks in the shrine's treasure hall."}
+  - {year: 1147, peg: rock, confidence: high, source: "ja WP: Gion toran jiken (Kyuan 3/6/28)",
+     event: "Enryaku-ji monks bring mikoshi to the court and demand the exile of Tadamori and Kiyomori",
+     place: "Heian-kyo, the cloister palace",
+     scene: "Enryaku-ji monks build a ROCK pile at the cloister palace gate and refuse to leave until Kiyomori is exiled."}
+  - {year: 1156, peg: leech, confidence: high, source: "ja WP: Hogen no ran (7/28 and 7/30)",
+     event: "After the Hogen fighting, Taira no Tadamasa and Minamoto no Tameyoshi are beheaded with their kin",
+     place: "Heian-kyo execution grounds",
+     scene: "A LEECH as long as a sword sucks the life out of Tameyoshi and Tadamasa on the Heian-kyo execution ground."}
+  - {year: 1160, peg: cheese, confidence: medium, source: "ja WP: Heiji no ran (12/17; 12/9 = Jan 19)",
+     event: "Heiji fighting: Shinzei's head is carried along the avenues and hung at the prison gate",
+     place: "Prison gate, Heian-kyo",
+     scene: "A wheel of CHEESE hangs beside Shinzei's head on the prison gate, and crowds on the avenue stare at both."}
+  - {year: 1161, peg: jet, confidence: high, source: "ja WP: Goso (Oho 1/10/12)",
+     event: "Enryaku-ji monks bring the Hie mikoshi into the capital to demand punishment of two Sugawara officials",
+     place: "Heian-kyo streets",
+     scene: "A JET roars low over Heian-kyo carrying the Hie mikoshi, and Enryaku-ji monks shout for the Sugawara officials' punishment."}
+  - {year: 1165, peg: jelly, confidence: high, source: "ja WP: Kiyomizu-dera (Eiman 1)",
+     event: "Enryaku-ji monks storm Kiyomizu-dera and burn it after a quarrel with Kofuku-ji",
+     place: "Kiyomizu-dera, Higashiyama",
+     scene: "Enryaku-ji monks throw burning JELLY onto the Kiyomizu stage, and the whole hillside temple goes up in flames."}
+  - {year: 1170, peg: goose, confidence: medium, source: "ja WP: Goso (Kao 1/12/23 = Jan 1170)",
+     event: "Kao goso: Enryaku-ji monks force their way into the imperial palace over Fujiwara no Narichika",
+     place: "Imperial palace (Dairi)",
+     scene: "A GOOSE flock of Enryaku-ji monks honks through the Dairi gates and demands Narichika's exile."}
+  - {year: 1177, peg: cake, confidence: high, source: "ja WP: Goso (Angen 3/4/13)",
+     event: "Angen goso: Enryaku-ji carries the Hie and Hakusan mikoshi in, and a soldier's arrow hits a mikoshi",
+     place: "Heian-kyo palace gates",
+     scene: "A guard's arrow pierces a CAKE-shaped Hie mikoshi at the palace gate, and the Enryaku-ji monks howl."}
+  - {year: 1180, peg: vase, confidence: high, source: "ja WP: Mochihito-o no kyohei (Jisho 4/5/15)",
+     event: "Prince Mochihito escapes his Sanjo Takakura house in women's clothes",
+     place: "Sanjo Takakura",
+     scene: "Prince Mochihito hides under a woman's veil, carries a flower VASE, and walks out of Sanjo Takakura past the Taira guards."}
+  - {year: 1180, peg: vase, confidence: high, source: "ja WP: Mochihito-o no kyohei (Jisho 4/5/26)",
+     event: "Battle at the Uji bridge: the Minamoto pull up the planks, but the Taira ford the river",
+     place: "Uji bridge",
+     scene: "A giant VASE floats the Taira horsemen across the Uji river after the Minamoto pull the planks off the bridge."}
+  - {year: 1180, peg: vase, confidence: high, source: "ja WP: Byodo-in (Jisho 4/5)",
+     event: "Minamoto no Yorimasa kills himself at Byodo-in after the Uji bridge battle",
+     place: "Ogi-no-shiba, Byodo-in",
+     scene: "Old Yorimasa writes a death poem on a VASE on the Byodo-in lawn, then falls on his sword beside it."}
+  - {year: 1183, peg: foam, confidence: high, source: "ja WP: Rokuhara (Juei 2)",
+     event: "The Taira flee the capital and burn their Rokuhara mansions",
+     place: "Rokuhara",
+     scene: "Taira lords spray burning FOAM over their own Rokuhara mansions and ride west out of the capital."}
+  - {year: 1183, peg: foam, confidence: high, source: "ja WP: Minamoto no Yoshinaka (Juei 2/7/28)",
+     event: "Kiso Yoshinaka enters the capital",
+     place: "Heian-kyo",
+     scene: "Kiso Yoshinaka surfs into the capital on a wave of FOAM, his mountain warriors behind him."}
+  - {year: 1183, peg: foam, confidence: high, source: "ja WP: Minamoto no Yoshinaka (Juei 2/7/30)",
+     event: "Two days after entry, Yoshinaka's men loot the city's shrines and temples",
+     place: "Heian-kyo shrines and temples",
+     scene: "Yoshinaka's soldiers fill sacks with temple bells and shrine mirrors and leave only FOAM on the bare altars."}
+  - {year: 1184, peg: fairy, confidence: high, source: "ja WP: Hojuji kassen (Juei 2/11/19 = Jan 3)",
+     event: "Hojuji battle: Yoshinaka burns Go-Shirakawa's palace, and the Tendai head abbot Myoun dies",
+     place: "Hojuji-dono, Higashiyama",
+     scene: "A FAIRY with a torch sets all four sides of Hojuji-dono alight, and abbot Myoun falls in the smoke."}
+  - {year: 1184, peg: fairy, confidence: high, source: "ja WP: Hojuji kassen (11/20)",
+     event: "Yoshinaka shows more than a hundred heads at the Gojo riverbank",
+     place: "Gojo riverbank, Kamo river",
+     scene: "A FAIRY lines up more than a hundred heads on the Gojo riverbank, and Yoshinaka's men shout their victory cry."}
+  - {year: 1184, peg: fairy, confidence: high, source: "ja WP: Ujigawa no tatakai (Juei 3/1/20)",
+     event: "Battle of Uji: Yoshitsune's army crosses the Uji river; Sasaki and Kajiwara race to be first",
+     place: "Uji river",
+     scene: "A FAIRY waves the starting flag, and Sasaki and Kajiwara gallop into the Uji river to be first across."}
+  - {year: 1184, peg: fairy, confidence: high, source: "ja WP: Ujigawa no tatakai (Juei 3/1/20)",
+     event: "Yoshitsune's men rush into the capital and secure Go-Shirakawa's palace",
+     place: "Rokujo palace",
+     scene: "Yoshitsune bursts into the capital and puts a FAIRY guard at the gate of Go-Shirakawa's palace."}
+  - {year: 1184, peg: fairy, confidence: medium, source: "Osaka Univ. paper on oji-watashi (Gyokuyo)",
+     event: "After Ichi-no-Tani, Taira heads are paraded along the avenues against Kanezane's objection",
+     place: "Heian-kyo avenues",
+     scene: "A FAIRY drives a cart of Taira heads along the avenues while Kanezane protests from his gate."}
+  # science
+  - {year: 824, peg: hanger, confidence: high, source: "ja WP: Kamogawa (Kyoto) (Tencho 1)",
+     event: "The court creates the Bokamogawa-shi, an office against the Kamo river floods",
+     place: "Kamo river",
+     scene: "A Bokamogawa-shi officer hangs a giant coat HANGER across the Kamo river to hold back the flood water."}
+  - {year: 896, peg: peach, confidence: high, source: "ja WP: Hiden-in (Kanpyo 8)",
+     event: "The court orders a check of the Seyakuin and the east and west Hiden-in charity houses",
+     place: "East and west Hiden-in",
+     scene: "An inspector counts sick orphans in the Hiden-in and hands each one a PEACH from his basket."}
+  # religion
+  - {year: 794, peg: bear, confidence: high, source: "ja WP: Hirano Jinja (Enryaku 13)",
+     event: "Hirano shrine moves to its Heian-kyo site with the new capital",
+     place: "Hirano shrine, Kita",
+     scene: "A BEAR carries the Hirano shrine gods on its back from Nagaoka to their new Kita site."}
+  - {year: 794, peg: bear, confidence: medium, source: "ja WP: Koryu-ji (one theory)",
+     event: "Koryu-ji moves to Uzumasa when the capital comes to Heian",
+     place: "Uzumasa, Ukyo",
+     scene: "A BEAR drags Koryu-ji's halls to Uzumasa on a timber sledge as the new capital rises."}
+  - {year: 796, peg: peach, confidence: high, source: "ja WP: To-ji (Enryaku 15)",
+     event: "To-ji is founded beside the Rashomon to guard the capital",
+     place: "To-ji, south of the city",
+     scene: "A PEACH stone splits beside Rashomon and To-ji's first hall grows up out of it to guard the capital."}
+  - {year: 796, peg: peach, confidence: high, source: "ja WP: Kurama-dera (Enryaku 15)",
+     event: "Fujiwara no Isehito founds Kurama-dera after a dream",
+     place: "Mount Kurama",
+     scene: "Fujiwara no Isehito dreams of a PEACH tree on Mount Kurama and builds Kurama-dera where it grows."}
+  - {year: 797, peg: pig, confidence: high, source: "ja WP: Sai-ji (Enryaku 16/4/4)",
+     event: "Sai-ji, the West Temple: first record of a deputy for its building",
+     place: "Sai-ji site, Kujo",
+     scene: "A PIG wearing a builder's sash takes the post of deputy for Sai-ji and digs its first foundation."}
+  - {year: 798, peg: beehive, confidence: medium, source: "ja WP: Kiyomizu-dera (Enryaku 17, said)",
+     event: "Sakanoue no Tamuramaro rebuilds the Kiyomizu main hall on a large scale",
+     place: "Kiyomizu-dera",
+     scene: "Tamuramaro sets a huge BEEHIVE on the Otowa cliff, and the bees build Kiyomizu's great main hall around it."}
+  - {year: 802, peg: sun, confidence: high, source: "ja WP: Jingo-ji (Enryaku 21)",
+     event: "Saicho lectures on the Lotus Sutra at Takaosan-ji",
+     place: "Takaosan-ji, Takao",
+     scene: "Saicho preaches the Lotus Sutra at Takaosan-ji while the morning SUN lights each page he turns."}
+  - {year: 805, peg: seal, confidence: high, source: "ja WP: Kiyomizu-dera (Enryaku 24)",
+     event: "A council decree grants Tamuramaro the Kiyomizu temple site",
+     place: "Kiyomizu-dera",
+     scene: "A SEAL presses the council's red seal onto the Kiyomizu deed and hands the hillside to Tamuramaro."}
+  - {year: 810, peg: dice, confidence: medium, source: "ja WP: Kiyomizu-dera (Konin 1, said)",
+     event: "Kiyomizu-dera becomes an official temple, Kita Kannon-ji",
+     place: "Kiyomizu-dera",
+     scene: "A DICE roll lands on Kannon, and Saga's clerk writes Kiyomizu into the list of official temples."}
+  - {year: 812, peg: tongue, confidence: high, source: "ja WP: Jingo-ji (Konin 3)",
+     event: "Kukai gives the esoteric initiation at Takaosan-ji; his list of initiates survives",
+     place: "Takaosan-ji, Takao",
+     scene: "Kukai touches each initiate's TONGUE with holy water at Takaosan-ji and writes every name into his list."}
+  - {year: 815, peg: doll, confidence: medium, source: "ja WP: Sai-ji (Konin 6)",
+     event: "An office for building Sai-ji is named; the temple is nearly complete",
+     place: "Sai-ji, Kujo",
+     scene: "A wooden DOLL of the builder sits on Sai-ji's finished roof as the new office takes charge."}
+  - {year: 823, peg: gnome, confidence: high, source: "ja WP: Enryaku-ji (Konin 14)",
+     event: "The temple on Mount Hiei receives the name Enryaku-ji",
+     place: "Mount Hiei",
+     scene: "A GNOME nails the new Enryaku-ji name board over the gate of the Mount Hiei temple."}
+  - {year: 824, peg: hanger, confidence: high, source: "ja WP: Jingo-ji (Tencho 1)",
+     event: "Takaosan-ji and Jingan-ji merge as Jingo-ji",
+     place: "Jingo-ji, Takao",
+     scene: "Two temples hang their name boards on one HANGER and become the single temple Jingo-ji."}
+  - {year: 824, peg: hanger, confidence: high, source: "ja WP: Shinsen-en (Tencho 1)",
+     event: "Kukai beats Shubin of Sai-ji in a rain-prayer contest at Shinsen-en",
+     place: "Shinsen-en",
+     scene: "Kukai hangs a dragon on a HANGER over the Shinsen-en pond, and rain pours down while Shubin's prayers fail."}
+  - {year: 824, peg: hanger, confidence: disputed, source: "MLIT: Gishin founds it 824; tabi-mag: 828",
+     event: "Enryaku-ji: Gishin builds the Kaidan-in, the hall of the ordination platform",
+     place: "Kaidan-in, Mount Hiei",
+     scene: "Gishin hangs the precepts scroll on a HANGER inside the new Kaidan-in and ordains the first monks."}
+  - {year: 825, peg: nail, confidence: high, source: "ja WP: To-ji (Tencho 2)",
+     event: "Kukai starts the To-ji lecture hall",
+     place: "To-ji",
+     scene: "Kukai drives the first NAIL into the main beam of the To-ji lecture hall."}
+  - {year: 826, peg: nacho, confidence: medium, source: "ja WP: To-ji (Tencho 3; built late 9th c.)",
+     event: "Kukai starts the To-ji five-storey pagoda",
+     place: "To-ji",
+     scene: "Kukai lays a giant NACHO as the base stone and starts the To-ji five-storey pagoda on it."}
+  - {year: 832, peg: moon, confidence: high, source: "ja WP: Sai-ji (Tencho 9)",
+     event: "Sai-ji's lecture hall is completed",
+     place: "Sai-ji, Kujo",
+     scene: "A full MOON rises behind the finished Sai-ji lecture hall as the monks hold the first lecture."}
+  - {year: 836, peg: match, confidence: high, source: "ja WP: Koryu-ji (Jowa 3)",
+     event: "Dosho, a pupil of Kukai, starts to rebuild the burnt Koryu-ji",
+     place: "Koryu-ji, Uzumasa",
+     scene: "Dosho strikes a MATCH to light the first lamp in the rebuilt Koryu-ji hall."}
+  - {year: 848, peg: reef, confidence: high, source: "ja WP: Enryaku-ji (Kasho 1)",
+     event: "Ennin builds the Yokawa Chudo on Mount Hiei",
+     place: "Yokawa, Mount Hiei",
+     scene: "Ennin builds the Yokawa Chudo on a stone REEF that juts out of the Hiei forest."}
+  - {year: 850, peg: lasso, confidence: high, source: "ja WP: Enryaku-ji (Kasho 3)",
+     event: "Ennin founds the Shuryogon-in, the start of the Yokawa area",
+     place: "Yokawa, Mount Hiei",
+     scene: "Ennin throws a LASSO around a Yokawa ridge and ties the Shuryogon-in onto it."}
+  - {year: 859, peg: elbow, confidence: high, source: "ja WP: Yoshida Jinja (Jogan 1/4)",
+     event: "Fujiwara no Yamakage founds Yoshida shrine for the four Kasuga gods",
+     place: "Yoshida hill, Sakyo",
+     scene: "Yamakage carries the four Kasuga gods up Yoshida hill in the crook of his ELBOW and sets them in a new shrine."}
+  - {year: 863, peg: gem, confidence: high, source: "ja WP: Shinsen-en (Jogan 5)",
+     event: "A goryoe rite at Shinsen-en calms the angry spirits during an epidemic",
+     place: "Shinsen-en",
+     scene: "Priests drop a glowing GEM into the Shinsen-en pond, and the angry spirits of the epidemic fall quiet."}
+  - {year: 865, peg: jelly, confidence: high, source: "ja WP: Enryaku-ji (Jogan 7)",
+     event: "So-o founds the Mudo-ji Myo-o hall, base of the thousand-day mountain walk",
+     place: "Mudo-ji, Mount Hiei",
+     scene: "So-o walks the Hiei paths in JELLY sandals and founds the Mudo-ji Myo-o hall at the end of his route."}
+  - {year: 876, peg: cage, confidence: medium, source: "ja WP: Yasaka Jinja (second founding account)",
+     event: "Gion: Enjo builds a hall, and the Gion god comes down to the forest of Higashiyama (traditional date)",
+     place: "Gion forest, Higashiyama",
+     scene: "The Gion god steps out of a CAGE in the sky and lands in Enjo's new hall in the Higashiyama forest."}
+  - {year: 876, peg: cage, confidence: medium, source: "ja WP: Daikaku-ji (Jogan 18, said)",
+     event: "Princess Seishi turns Saga's villa into the temple Daikaku-ji",
+     place: "Daikaku-ji, Saga",
+     scene: "Princess Seishi opens a bird CAGE in Saga's villa, and monks fly in and make it the temple Daikaku-ji."}
+  - {year: 876, peg: cage, confidence: high, source: "ja WP: Daigo-ji (Jogan 18)",
+     event: "Shobo builds the Juntei hall and the Nyoirin hall on Kami-Daigo",
+     place: "Kami-Daigo, Fushimi",
+     scene: "Shobo carries two small halls up Kami-Daigo in a CAGE on his back and sets them on the peak."}
+  - {year: 877, peg: cake, confidence: high, source: "ja WP: Yasaka Jinja (Gangyo 1)",
+     event: "A goryoe rite is held at the Gion shrine; Fujiwara no Mototsune gives his house to it",
+     place: "Gion shrine",
+     scene: "Mototsune carries his whole house like a CAKE box up to the Gion shrine and leaves it there."}
+  - {year: 886, peg: fish, confidence: high, source: "ja WP: Ninna-ji (Ninna 2)",
+     event: "Work starts on Ninna-ji on Koko's vow",
+     place: "Ninna-ji, Omuro",
+     scene: "A FISH flops out of the Omuro pond and marks the spot where Ninna-ji's first post goes in."}
+  - {year: 887, peg: fox, confidence: high, source: "bunka.go.jp: Enryaku-ji (887 first built)",
+     event: "The large Konpon Chudo of Enryaku-ji is first built",
+     place: "Konpon Chudo, Mount Hiei",
+     scene: "A FOX lays out the eleven bays of the great Konpon Chudo with its tail on the Hiei slope."}
+  - {year: 888, peg: fife, confidence: high, source: "ja WP: Ninna-ji (Ninna 4)",
+     event: "Uda completes Ninna-ji",
+     place: "Ninna-ji, Omuro",
+     scene: "Uda plays a FIFE on the steps of the finished Ninna-ji, and the monks file in."}
+  - {year: 888, peg: fife, confidence: medium, source: "ja WP: Sekizan Zen-in (Ninna 4, said)",
+     event: "Anne founds Sekizan Zen-in at the west foot of Mount Hiei on Ennin's wish",
+     place: "Sekizan Zen-in, Shugakuin",
+     scene: "Anne plays a FIFE at the west foot of Hiei, and Sekizan Zen-in rises where Ennin wished."}
+  - {year: 900, peg: sauce, confidence: high, source: "ja WP: Kaju-ji (Shotai 3)",
+     event: "Kaju-ji is founded in Yamashina for Daigo's mother",
+     place: "Kaju-ji, Yamashina",
+     scene: "Daigo pours a sweet SAUCE into his mother's memorial bowl, and Kaju-ji is founded around it."}
+  - {year: 904, peg: sewer, confidence: high, source: "ja WP: Ninna-ji (Engi 4)",
+     event: "Uda builds the Omuro living quarters at Ninna-ji",
+     place: "Omuro, Ninna-ji",
+     scene: "Retired Uda lays a SEWER pipe to his new Omuro quarters and moves in beside the main hall."}
+  - {year: 906, peg: sushi, confidence: medium, source: "ja WP: Sai-ji (Engi 6, Daigo-ji Engi)",
+     event: "Shobo becomes head of Sai-ji and repairs it",
+     place: "Sai-ji, Kujo",
+     scene: "Shobo patches the Sai-ji roof with SUSHI rolls of straw and becomes its new head."}
+  - {year: 907, peg: ski, confidence: medium, source: "ja WP: Daigo-ji (907; 913 elsewhere)",
+     event: "A Yakushi hall is built at Daigo-ji at Emperor Daigo's request",
+     place: "Daigo-ji",
+     scene: "A monk rides a SKI down from Kami-Daigo with Daigo's order for a new Yakushi hall."}
+  - {year: 908, peg: sofa, confidence: high, source: "ja WP: Fushimi Inari Taisha (Engi 8)",
+     event: "Fujiwara no Tokihira pays to build the Inari shrine halls",
+     place: "Fushimi Inari",
+     scene: "Tokihira carries a SOFA full of gold up Inari hill and pays for three shrine halls."}
+  - {year: 911, peg: tattoo, confidence: high, source: "ja WP: Daigo-ji (Engi 11)",
+     event: "Kangen founds the Kaisan hall on Kami-Daigo",
+     place: "Kami-Daigo",
+     scene: "Kangen paints a TATTOO of Shobo on the door of the new Kaisan hall on Kami-Daigo."}
+  - {year: 913, peg: tomb, confidence: high, source: "ja WP: Daigo-ji (Engi 13)",
+     event: "The Godai hall on Kami-Daigo is founded to protect the state",
+     place: "Kami-Daigo",
+     scene: "Five guardian kings rise out of a TOMB on Kami-Daigo and take their places in the new Godai hall."}
+  - {year: 924, peg: hanger, confidence: medium, source: "Tani, 'Kujo-ke to Hossho-ji' (Teishinkoki, Encho 2)",
+     event: "Hossho-ji of Fujiwara no Tadahira first appears in the records",
+     place: "Hossho-ji site (now Tofuku-ji)",
+     scene: "Tadahira hangs the new Hossho-ji bell on a coat HANGER and rings it, the first sound in his diary."}
+  - {year: 926, peg: nacho, confidence: high, source: "ja WP: Daigo-ji (Encho 4)",
+     event: "The Shaka hall (later the Kondo) is built at Shimo-Daigo",
+     place: "Shimo-Daigo",
+     scene: "Monks roll a giant NACHO to Shimo-Daigo and use it as the floor of the new Shaka hall."}
+  - {year: 931, peg: moth, confidence: high, source: "ja WP: Daigo-ji (Johei 1)",
+     event: "Prince Yoakira vows to build the Daigo-ji five-storey pagoda",
+     place: "Shimo-Daigo",
+     scene: "A MOTH lands on Prince Yoakira's hand as he vows a five-storey pagoda for Daigo-ji."}
+  - {year: 934, peg: hammer, confidence: high, source: "ja WP: Yasaka Jinja (Johei 4)",
+     event: "Kanshin-in is founded and soon runs the Gion shrine",
+     place: "Gion",
+     scene: "A HAMMER knocks the Kanshin-in sign onto the Gion gate, and the new temple takes over the shrine."}
+  - {year: 938, peg: movie, confidence: high, source: "bunka.go.jp: Enryaku-ji (938 rebuilt)",
+     event: "The Konpon Chudo of Enryaku-ji is rebuilt",
+     place: "Konpon Chudo, Mount Hiei",
+     scene: "A MOVIE runs backward, and the Konpon Chudo rises again from its ruins on Mount Hiei."}
+  - {year: 940, peg: horse, confidence: high, source: "ja WP: Kurama-dera (Tengyo 3)",
+     event: "Yuki shrine is set up at the foot of Mount Kurama to guard the north of the capital",
+     place: "Yuki shrine, Kurama",
+     scene: "A HORSE gallops up the Kurama valley with the Yuki god and sets the shrine at the mountain foot."}
+  - {year: 945, peg: railway, confidence: medium, source: "ja WP: Seiryo-ji (Tengyo 8, one theory)",
+     event: "Prince Shigeakira's consort builds a Shaka hall at Seika-ji in Saga",
+     place: "Seika-ji, Saga",
+     scene: "A RAILWAY car brings a life-size Shaka statue to Seika-ji, and the consort builds a hall for it."}
+  - {year: 949, peg: rope, confidence: high, source: "ja WP: Daigo-ji (Tenryaku 3)",
+     event: "A Hokke sanmai hall is founded at Shimo-Daigo",
+     place: "Shimo-Daigo",
+     scene: "Monks tie the new Hokke sanmai hall to the Daigo pagoda site with a ROPE."}
+  - {year: 951, peg: wallet, confidence: high, source: "ja WP: Rokuharamitsu-ji (Tenryaku 5, Fuso Ryakki)",
+     event: "Kuya makes an eleven-faced Kannon; his hall becomes Saiko-ji, later Rokuharamitsu-ji",
+     place: "Rokuhara",
+     scene: "Kuya pays for the eleven-faced Kannon from his own WALLET and sets it in a small hall at Rokuhara."}
+  - {year: 959, peg: elbow, confidence: medium, source: "ja WP: Kitano Tenmangu (Tentoku 3, usual view)",
+     event: "Fujiwara no Morosuke rebuilds Kitano shrine on a grand scale",
+     place: "Kitano Tenmangu",
+     scene: "Morosuke lifts the Kitano shrine roof with his ELBOW and builds a grand new hall under it."}
+  - {year: 963, peg: gem, confidence: high, source: "ja WP: Rokuharamitsu-ji (Owa 3/8)",
+     event: "Kuya holds a great sutra service on the Kamo riverbank with six hundred monks",
+     place: "Kamo riverbank",
+     scene: "Kuya holds up a shining GEM on the Kamo riverbank, and six hundred monks chant the great sutra."}
+  - {year: 970, peg: goose, confidence: high, source: "ja WP: Yasaka Jinja (Tenroku 1); en WP: Timeline of Kyoto",
+     event: "The Gion goryoe becomes a yearly festival",
+     place: "Gion shrine",
+     scene: "A GOOSE leads the Gion float down the street, and from now the festival comes back every year."}
+  - {year: 974, peg: car, confidence: high, source: "ja WP: Yasaka Jinja (Ten'en 2)",
+     event: "Gion shrine becomes a branch of Enryaku-ji; the Omandokoro otabisho is set up",
+     place: "Gion; Omandokoro otabisho",
+     scene: "A CAR carries the Gion gods to the new Omandokoro otabisho, flying Enryaku-ji's flag."}
+  - {year: 977, peg: cake, confidence: high, source: "ja WP: Rokuharamitsu-ji (Jogen 2)",
+     event: "Chushin renames Saiko-ji as Rokuharamitsu-ji, a Tendai temple",
+     place: "Rokuharamitsu-ji",
+     scene: "Chushin writes 'Rokuharamitsu-ji' in icing on a CAKE and sets it on Saiko-ji's altar."}
+  - {year: 980, peg: vase, confidence: high, source: "bunka.go.jp: Enryaku-ji (980)",
+     event: "Konpon Chudo gets wider eaves, a corridor and a middle gate",
+     place: "Konpon Chudo, Mount Hiei",
+     scene: "Monks set a giant VASE in the new middle gate of the Konpon Chudo and run a corridor around it."}
+  - {year: 980, peg: vase, confidence: medium, source: "ja WP: To-ji (Bishamonten tradition)",
+     event: "A Bishamonten statue from the fallen Rashomon is taken to To-ji",
+     place: "To-ji",
+     scene: "Monks dig a Bishamonten statue out of the Rashomon rubble, wrap it in a VASE, and carry it to To-ji."}
+  - {year: 984, peg: fairy, confidence: high, source: "ja WP: Shinsho Gokuraku-ji (Eikan 2)",
+     event: "Kaisan sets an Amida statue in a villa: the start of Shinnyo-do",
+     place: "Shinnyo-do, Sakyo",
+     scene: "A FAIRY flies Kaisan's Amida statue into a Kagura-oka villa, and Shinnyo-do begins."}
+  - {year: 987, peg: fox, confidence: high, source: "ja WP: Seiryo-ji (Eien 1)",
+     event: "Chonen brings his Shaka statue from Song China; it waits at Rendai-ji on Funaoka",
+     place: "Rendai-ji, Funaokayama",
+     scene: "A FOX carries Chonen's Song Shaka statue up Funaoka hill to wait at Rendai-ji."}
+  - {year: 988, peg: fife, confidence: high, source: "ja WP: Hojuji-dono (Eien 2, Fuso Ryakki)",
+     event: "Fujiwara no Tamemitsu dedicates the temple Hoju-ji",
+     place: "Hoju-ji, Higashiyama",
+     scene: "Tamemitsu plays a FIFE at the dedication of his new temple Hoju-ji."}
+  - {year: 991, peg: boot, confidence: high, source: "ja WP: Mibu-dera (Shoryaku 2)",
+     event: "Kaiken founds Mibu-dera with a Jizo by Jocho",
+     place: "Mibu-dera",
+     scene: "Kaiken puts a red BOOT on Jocho's Jizo and sets it in the new Mibu-dera."}
+  - {year: 991, peg: boot, confidence: high, source: "ja WP: Zuishin-in (Shoryaku 2)",
+     event: "Ningai builds Mandara-ji in Ono, the start of Zuishin-in",
+     place: "Ono, Yamashina",
+     scene: "Ningai kicks a BOOT into the Ono soil and builds Mandara-ji where it lands."}
+  - {year: 992, peg: piano, confidence: medium, source: "ja WP: Shinsho Gokuraku-ji (Shoryaku 3)",
+     event: "Shinnyo-do's main hall is built with imperial leave",
+     place: "Shinnyo-do",
+     scene: "A PIANO plays as the roof goes on the main hall of Shinnyo-do."}
+  - {year: 994, peg: bear, confidence: high, source: "ja WP: Imamiya Jinja (Shoryaku 5)",
+     event: "Murasakino goryoe: plague gods go by mikoshi to Funaoka and out to Naniwa",
+     place: "Funaokayama, Murasakino",
+     scene: "A BEAR carries the plague gods' mikoshi up Funaoka hill and throws them down the river to Naniwa."}
+  - {year: 1001, peg: soda, confidence: high, source: "ja WP: Imamiya Jinja (Choho 3)",
+     event: "Imamiya shrine is founded during a new epidemic",
+     place: "Imamiya shrine, Murasakino",
+     scene: "Priests pour SODA on the Murasakino ground to wash away the plague and build Imamiya shrine there."}
+  - {year: 1004, peg: sewer, confidence: medium, source: "ja WP: Gyogan-ji (Kanko 1, traditional)",
+     event: "Gyoen founds Gyogan-ji (Kodo) in the city",
+     place: "Gyogan-ji, Ichijo",
+     scene: "Gyoen, the monk in deerskin, climbs out of a SEWER and builds Gyogan-ji on the street above."}
+  - {year: 1005, peg: seal, confidence: high, source: "ja WP: Mibu-dera (Kanko 2)",
+     event: "Mibu-dera's hall is dedicated",
+     place: "Mibu-dera",
+     scene: "A SEAL balances the dedication scroll on its nose in front of the new Mibu-dera hall."}
+  - {year: 1007, peg: ski, confidence: high, source: "ja WP: Seimei Jinja (Kanko 4)",
+     event: "Seimei shrine is founded for the diviner Abe no Seimei",
+     place: "Seimei shrine, Horikawa Ichijo",
+     scene: "Abe no Seimei's ghost rides a SKI down Horikawa street and stops where his shrine is built."}
+  - {year: 1010, peg: dice, confidence: high, source: "ja WP: Ninna-ji (Kanko 7)",
+     event: "The Kannon-in Kanjo hall is built at Ninna-ji",
+     place: "Ninna-ji",
+     scene: "Minamoto no Rinshi rolls DICE for her vow and builds the Kannon-in Kanjo hall at Ninna-ji."}
+  - {year: 1016, peg: dish, confidence: high, source: "ja WP: Seiryo-ji (Chowa 5)",
+     event: "Josan sets Chonen's Shaka in Seika-ji; the temple becomes Seiryo-ji",
+     place: "Seiryo-ji, Saga",
+     scene: "Josan carries Chonen's Shaka statue into Seika-ji on a DISH, and the temple takes the name Seiryo-ji."}
+  - {year: 1020, peg: nose, confidence: high, source: "ja WP: Byodo-in; Hojo-ji",
+     event: "Michinaga completes his nine-Amida hall, Muryoju-in, beside Tsuchimikado-dono",
+     place: "Muryoju-in, Kyogoku",
+     scene: "Michinaga pulls nine golden Amidas out of his NOSE, one after another, and sets them in Muryoju-in."}
+  - {year: 1022, peg: nun, confidence: high, source: "ja WP: Hojo-ji (Jian 2)",
+     event: "Muryoju-in becomes Hojo-ji; the Kondo and Godai hall are dedicated",
+     place: "Hojo-ji, Kyogoku",
+     scene: "A NUN rings the bell as the Hojo-ji Kondo and Godai hall are dedicated."}
+  - {year: 1030, peg: mouse, confidence: high, source: "ja WP: Hojo-ji (Chogen 3)",
+     event: "Jotomon-in founds the Tohoku-in at Hojo-ji",
+     place: "Tohoku-in, Hojo-ji",
+     scene: "A MOUSE runs to the north-east corner of Hojo-ji, and Jotomon-in founds the Tohoku-in there."}
+  - {year: 1051, peg: wallet, confidence: high, source: "ja WP: Hokai-ji (Eisho 6)",
+     event: "Hino Sukenari builds a Yakushi hall: the start of Hokai-ji",
+     place: "Hokai-ji, Hino",
+     scene: "Sukenari opens his WALLET and pays for a Yakushi hall in Hino, the first building of Hokai-ji."}
+  - {year: 1056, peg: leech, confidence: high, source: "ja WP: Byodo-in (Tengi 4)",
+     event: "Yorimichi builds the Hokke hall at Byodo-in",
+     place: "Byodo-in, Uji",
+     scene: "A LEECH crawls up the post of Yorimichi's new Hokke hall at Byodo-in."}
+  - {year: 1060, peg: cheese, confidence: high, source: "ja WP: Ujigami Jinja (tree rings, c. date)",
+     event: "Ujigami shrine's main hall is built (approximate)",
+     place: "Ujigami shrine, Uji",
+     scene: "Carpenters set a wheel of CHEESE on each post of the Ujigami main hall, now the oldest shrine hall."}
+  - {year: 1061, peg: jet, confidence: high, source: "ja WP: Byodo-in (Kohei 4)",
+     event: "Empress Kanshi builds the Taho pagoda at Byodo-in",
+     place: "Byodo-in, Uji",
+     scene: "A JET lowers the Taho pagoda onto the Byodo-in grounds for Empress Kanshi."}
+  - {year: 1066, peg: judge, confidence: high, source: "ja WP: Byodo-in (Jiryaku 2)",
+     event: "Fujiwara no Morozane builds the Godai hall at Byodo-in",
+     place: "Byodo-in, Uji",
+     scene: "A JUDGE bangs his gavel five times, and five guardian kings move into Morozane's Godai hall at Byodo-in."}
+  - {year: 1073, peg: comb, confidence: high, source: "ja WP: Byodo-in (Enkyu 5)",
+     event: "The Fudo hall is built at Byodo-in",
+     place: "Byodo-in, Uji",
+     scene: "Fudo combs his flaming hair with a COMB as he moves into the new Fudo hall at Byodo-in."}
+  - {year: 1077, peg: cake, confidence: high, source: "ja WP: Hossho-ji; Rokushoji (Joryaku 1)",
+     event: "Shirakawa dedicates Hossho-ji, first of the six Sho temples at Okazaki",
+     place: "Hossho-ji, Okazaki",
+     scene: "Shirakawa cuts a CAKE shaped like Hossho-ji at its dedication in Okazaki."}
+  - {year: 1083, peg: foam, confidence: high, source: "ja WP: Hossho-ji (Eiho 3)",
+     event: "The eight-sided nine-storey pagoda of Hossho-ji is dedicated",
+     place: "Hossho-ji, Okazaki",
+     scene: "The nine-storey Hossho-ji pagoda rises out of a sea of FOAM, taller than any building in the city."}
+  - {year: 1088, peg: fife, confidence: medium, source: "ja WP: Daigo-ji (Kanji 2/12)",
+     event: "The Seiryu shrine hall is founded on Kami-Daigo to guard the temple",
+     place: "Kami-Daigo",
+     scene: "A FIFE player leads the Seiryu goddess up to her new guardian hall on Kami-Daigo."}
+  - {year: 1102, peg: sun, confidence: high, source: "ja WP: Rokushoji (Kowa 4)",
+     event: "Sonsho-ji is dedicated at Okazaki",
+     place: "Sonsho-ji, Okazaki",
+     scene: "The SUN shines on the dedication day of Sonsho-ji in Okazaki."}
+  - {year: 1109, peg: soap, confidence: high, source: "ja WP: Raigo-in (Tennin 2)",
+     event: "Ryonin revives Raigo-in at Ohara",
+     place: "Raigo-in, Ohara",
+     scene: "Ryonin scrubs the old Raigo-in at Ohara with SOAP and brings it back to life."}
+  - {year: 1115, peg: doll, confidence: high, source: "ja WP: Daigo-ji (Eikyu 3)",
+     event: "Shokaku founds the Sanbo-in at Daigo-ji",
+     place: "Sanbo-in, Daigo",
+     scene: "Shokaku sets a DOLL on the Sanbo-in altar as he founds the new sub-temple."}
+  - {year: 1117, peg: dog, confidence: high, source: "ja WP: Yuzu Nembutsu-shu (Eikyu 5/5/15)",
+     event: "Ryonin receives the Yuzu nembutsu verse from Amida at Raigo-in, Ohara",
+     place: "Raigo-in, Ohara",
+     scene: "A DOG barks at Raigo-in as Amida hands Ryonin the Yuzu nembutsu verse."}
+  - {year: 1118, peg: dove, confidence: high, source: "ja WP: Rokushoji (Gen'ei 1)",
+     event: "Saisho-ji is founded at Okazaki",
+     place: "Saisho-ji, Okazaki",
+     scene: "A DOVE lands on the first beam of Saisho-ji in Okazaki."}
+  - {year: 1121, peg: ant, confidence: high, source: "ja WP: Daigo-ji (Hoan 2)",
+     event: "The Yakushi hall on Kami-Daigo is rebuilt; it still stands",
+     place: "Kami-Daigo",
+     scene: "An ANT carries each beam up Kami-Daigo, and the Yakushi hall is rebuilt."}
+  - {year: 1128, peg: knife, confidence: high, source: "ja WP: Rokushoji (Daiji 3)",
+     event: "Ensho-ji, the fourth Sho temple, is completed at Okazaki",
+     place: "Ensho-ji, Okazaki",
+     scene: "A KNIFE cuts the ribbon on the new Ensho-ji in Okazaki."}
+  - {year: 1137, peg: mug, confidence: high, source: "ja WP: Anrakuju-in (Hoen 3)",
+     event: "Toba founds a Buddhist hall at Toba palace, the start of Anrakuju-in",
+     place: "Anrakuju-in, Fushimi",
+     scene: "Toba raises a MUG of tea in his new Buddhist hall at Toba palace, the first hall of Anrakuju-in."}
+  - {year: 1139, peg: map, confidence: high, source: "ja WP: Rokushoji (Hoen 5)",
+     event: "Josho-ji is dedicated at Okazaki",
+     place: "Josho-ji, Okazaki",
+     scene: "A builder spreads a MAP of Okazaki and marks the spot of the new Josho-ji."}
+  - {year: 1139, peg: map, confidence: high, source: "ja WP: Anrakuju-in (Hoen 5)",
+     event: "A three-storey pagoda for Toba's tomb is built at Anrakuju-in",
+     place: "Anrakuju-in, Fushimi",
+     scene: "Ienari folds a MAP into a three-storey pagoda for Toba's grave at Anrakuju-in."}
+  - {year: 1144, peg: warrior, confidence: high, source: "ja WP: Ninna-ji (Ten'yo 1)",
+     event: "The Kujaku Myo-o hall is built at Ninna-ji on Toba's vow",
+     place: "Ninna-ji",
+     scene: "A WARRIOR rides a peacock into Ninna-ji, and Toba builds the Kujaku Myo-o hall for it."}
+  - {year: 1147, peg: rock, confidence: high, source: "ja WP: Anrakuju-in (Kyuan 3)",
+     event: "Fujiwara no Akiyori builds the nine-Amida Shin-Mido at Anrakuju-in",
+     place: "Anrakuju-in, Fushimi",
+     scene: "Akiyori carves nine Amidas out of one ROCK for the Shin-Mido at Anrakuju-in."}
+  - {year: 1148, peg: reef, confidence: high, source: "ja WP: Sanzen-in (Kyuan 4 inscription)",
+     event: "The Amida triad of the Ojo Gokuraku-in at Ohara is made",
+     place: "Ojo Gokuraku-in, Ohara",
+     scene: "The Ohara Amida triad sits on a coral REEF of clouds inside the Ojo Gokuraku-in."}
+  - {year: 1149, peg: rope, confidence: high, source: "ja WP: Rokushoji (Kyuan 5)",
+     event: "Ensho-ji, the last of the six Sho temples, is dedicated",
+     place: "Ensho-ji, Okazaki",
+     scene: "A ROPE ties the sixth and last Sho temple, Ensho-ji, to the other five in Okazaki."}
+  - {year: 1154, peg: lawyer, confidence: high, source: "ja WP: Yasurai matsuri (Ninpei 4, Hyakurensho)",
+     event: "First record of the Yasurai rite at Murasakino shrine",
+     place: "Imamiya shrine, Murasakino",
+     scene: "A LAWYER in red wig dances the Yasurai under the flower umbrella at Murasakino, the first time the record notes it."}
+  - {year: 1155, peg: lily, confidence: high, source: "ja WP: Anrakuju-in (Kyuju 2)",
+     event: "Fujiwara no Tadazane builds a Fudo hall at Anrakuju-in",
+     place: "Anrakuju-in, Fushimi",
+     scene: "Tadazane lays a LILY on the altar of the new Fudo hall at Anrakuju-in."}
+  - {year: 1160, peg: cheese, confidence: high, source: "ja WP: Hojuji-dono (Eiryaku 1)",
+     event: "Go-Shirakawa founds the Shin-Hie and Shin-Kumano shrines at Hoju-ji",
+     place: "Shin-Hie and Imakumano, Higashiyama",
+     scene: "Go-Shirakawa carries Hie and Kumano gods on a CHEESE board and sets them in two new Higashiyama shrines."}
+  - {year: 1165, peg: jelly, confidence: medium, source: "ja WP: Sanjusangen-do (Chokan 2/12/17 = Jan 30)",
+     event: "Rengeo-in (Sanjusangen-do), built with Kiyomori's help, is completed for Go-Shirakawa",
+     place: "Sanjusangen-do",
+     scene: "Kiyomori pours JELLY into a long mould, and it sets as the thirty-three bays of Rengeo-in."}
+  - {year: 1165, peg: jelly, confidence: high, source: "ja WP: Koryu-ji (Eiman 1)",
+     event: "Koryu-ji's rebuilt halls, with the lecture hall, are dedicated",
+     place: "Koryu-ji, Uzumasa",
+     scene: "A pot of JELLY glues the new lecture hall of Koryu-ji together for its dedication."}
+  - {year: 1168, peg: chef, confidence: high, source: "ja WP: Jingo-ji (Nin'an 3)",
+     event: "Mongaku sees the ruined Jingo-ji and starts to raise money for it",
+     place: "Jingo-ji, Takao",
+     scene: "Mongaku, a CHEF, cooks rice for every visitor to raise money for the ruined Jingo-ji."}
+  - {year: 1178, peg: cave, confidence: high, source: "ja WP: Sanjusangen-do (Jisho 2)",
+     event: "Go-Shirakawa builds a five-storey pagoda at Rengeo-in",
+     place: "Rengeo-in",
+     scene: "Go-Shirakawa digs a CAVE under Rengeo-in and raises a five-storey pagoda over it."}
+  # arts
+  - {year: 818, peg: dove, confidence: high, source: "ja WP: Heian-kyu (Konin 9)",
+     event: "The palace gates get Chinese-style names",
+     place: "Heian Palace gates",
+     scene: "A DOVE flies to each palace gate and pins a new Chinese-style name board above it."}
+  - {year: 875, peg: eagle, confidence: high, source: "ja WP: Jingo-ji (Jogan 17)",
+     event: "Jingo-ji's bronze bell, later one of the three finest, is cast",
+     place: "Jingo-ji, Takao",
+     scene: "An EAGLE drops molten bronze into the mould, and Jingo-ji's great bell is cast."}
+  - {year: 879, peg: cowboy, confidence: unverified,
+     event: "The Daigokuden is rebuilt after the fire",
+     place: "Daigokuden, Heian Palace",
+     scene: "A COWBOY ropes the beams and hauls the Daigokuden back up after the fire."}
+  - {year: 961, peg: jet, confidence: high, source: "ja WP: Heian-kyu (Owa 1)",
+     event: "The Dairi is rebuilt, and Murakami moves back from the Reizei-in",
+     place: "Dairi, Heian Palace",
+     scene: "A JET drops the rebuilt Dairi into place, and Murakami walks back from the Reizei-in."}
+  - {year: 969, peg: ship, confidence: medium, source: "ja WP: Higashi-sanjo-dono (Anna 2)",
+     event: "Fujiwara no Kaneie remodels the Higashi-sanjo mansion",
+     place: "Higashi-sanjo-dono",
+     scene: "Kaneie moors a SHIP in the Higashi-sanjo pond and rebuilds the halls around it."}
+  - {year: 987, peg: fox, confidence: high, source: "ja WP: Higashi-sanjo-dono (Eien 1)",
+     event: "Kaneie rebuilds the main hall of Higashi-sanjo-dono",
+     place: "Higashi-sanjo-dono",
+     scene: "A FOX lays the new main beam of Higashi-sanjo-dono, and Kaneie moves in."}
+  - {year: 998, peg: beehive, confidence: high, source: "ja WP: Byodo-in (Chotoku 4)",
+     event: "The villa at Uji, later Byodo-in, becomes Fujiwara no Michinaga's",
+     place: "Uji villa (Byodo-in)",
+     scene: "Michinaga hangs a BEEHIVE on the gate of his new villa on the Uji river."}
+  - {year: 1005, peg: seal, confidence: high, source: "ja WP: Higashi-sanjo-dono (Kanko 2)",
+     event: "Michinaga completes the renovation of Higashi-sanjo-dono",
+     place: "Higashi-sanjo-dono",
+     scene: "A SEAL claps as Michinaga opens the renovated Higashi-sanjo-dono for his housewarming."}
+  - {year: 1012, peg: tongue, confidence: high, source: "ja WP: Koryu-ji (Kanko 9 inscription)",
+     event: "Koryu-ji's seated thousand-armed Kannon gets its eye-opening rite",
+     place: "Koryu-ji, Uzumasa",
+     scene: "A monk paints the eyes on Koryu-ji's thousand-armed Kannon, and its TONGUE speaks its first blessing."}
+  - {year: 1021, peg: ant, confidence: medium, source: "ja WP: Kaya-in (era name garbled; Jian 1)",
+     event: "Fujiwara no Yorimichi doubles the Kaya-in mansion and builds it anew",
+     place: "Kaya-in, Nakamikado",
+     scene: "An ANT army carries new halls to the Kaya-in, and Yorimichi doubles its grounds."}
+  - {year: 1043, peg: ram, confidence: high, source: "ja WP: Higashi-sanjo-dono (Chokyu 4)",
+     event: "Rebuilding of Higashi-sanjo-dono is finally completed",
+     place: "Higashi-sanjo-dono",
+     scene: "A RAM butts the last beam into place, and Higashi-sanjo-dono stands again after years of work."}
+  - {year: 1064, peg: cherry, confidence: high, source: "ja WP: Koryu-ji (Kohei 7, Koryuji Raiyuki)",
+     event: "Chosei carves Koryu-ji's Twelve Divine Generals",
+     place: "Koryu-ji, Uzumasa",
+     scene: "Chosei carves twelve generals out of one CHERRY trunk for Koryu-ji."}
+  - {year: 1072, peg: coin, confidence: high, source: "ja WP: Daigokuden (Enkyu 4)",
+     event: "The Daigokuden is rebuilt",
+     place: "Daigokuden, Heian Palace",
+     scene: "Go-Sanjo pays one gold COIN per pillar, and the Daigokuden is rebuilt."}
+  - {year: 1086, peg: fish, confidence: high, source: "ja WP: Anrakuju-in (Otoku 3)",
+     event: "Shirakawa starts building the Toba palace south of the city",
+     place: "Toba-dono, Fushimi",
+     scene: "Shirakawa nets a giant FISH in the Toba marshes and builds his palace on the spot."}
+  - {year: 1096, peg: peach, confidence: high, source: "ja WP: Eicho no daidengaku (Kaho 3)",
+     event: "Eicho dengaku craze: courtiers and commoners dance dengaku through the city",
+     place: "Heian-kyo streets",
+     scene: "Courtiers and commoners dance dengaku through the streets, each with a PEACH on a stick, and the whole city seems mad."}
+  - {year: 1100, peg: sauce, confidence: high, source: "ja WP: Heian-kyu (Kowa 2)",
+     event: "The Dairi is rebuilt after nineteen years",
+     place: "Dairi, Heian Palace",
+     scene: "Carpenters pour SAUCE over the new Dairi roof to mark its rebuilding after nineteen years."}
+  - {year: 1101, peg: soda, confidence: high, source: "ja WP: Byodo-in (Kowa 3)",
+     event: "Byodo-in's wooden roof is replaced with clay tiles",
+     place: "Byodo-in, Uji",
+     scene: "Workers pour SODA over the new clay tiles of the Byodo-in roof to cool them."}
+  - {year: 1120, peg: nose, confidence: high, source: "ja WP: Koryu-ji (Gen'ei 3 inscription)",
+     event: "Koryu-ji's wooden statue of Prince Shotoku is made",
+     place: "Koryu-ji, Uzumasa",
+     scene: "The carver finishes Prince Shotoku's NOSE last, and the Koryu-ji statue is complete."}
+  - {year: 1134, peg: hammer, confidence: high, source: "ja WP: Daigo-ji (Chosho 3)",
+     event: "The Nio guardian statues for Daigo-ji's south gate are made",
+     place: "Daigo-ji west gate",
+     scene: "A Nio guardian swings a HAMMER at the Daigo-ji gate the day the statues are made."}
+  - {year: 1157, peg: log, confidence: high, source: "ja WP: Heian-kyu (Hogen 2)",
+     event: "Shinzei rebuilds parts of the Daidairi, the Chodoin and the Suzaku gate",
+     place: "Chodoin and Suzaku gate",
+     scene: "Shinzei floats a LOG down the Kamo and turns it into the new pillars of the Chodoin and Suzaku gate."}
+  - {year: 1161, peg: jet, confidence: high, source: "ja WP: Hojuji-dono (Eiryaku 2)",
+     event: "Go-Shirakawa moves into his new Hojuji palace in Higashiyama",
+     place: "Hojuji-dono, Higashiyama",
+     scene: "A JET lands Go-Shirakawa at the doors of his new Hojuji palace."}
+  - {year: 1167, peg: jockey, confidence: high, source: "ja WP: Hojuji-dono (Nin'an 2)",
+     event: "A palace is built at Yamashina for Go-Shirakawa",
+     place: "Yamashina",
+     scene: "A JOCKEY gallops to Yamashina with the plans of Go-Shirakawa's new palace."}
+  # economy
+  - {year: 794, peg: bear, confidence: high, source: "ja WP: Heian-kyo (Enryaku 13/7/1)",
+     event: "The East and West Markets move to the new capital",
+     place: "East and West Markets",
+     scene: "A BEAR hauls the market stalls from Nagaoka to Heian-kyo and sets up the East and West Markets."}
+  - {year: 842, peg: rhino, confidence: high, source: "ja WP: Heian-kyo (Jowa 9/10)",
+     event: "Merchants crowd the East Market; seventeen goods are kept for the empty West Market",
+     place: "East and West Markets",
+     scene: "A RHINO herds merchants back across the city to the empty West Market, which now alone sells seventeen goods."}
+  - {year: 864, peg: cherry, confidence: high, source: "ja WP: Heian-kyo (Jogan 6)",
+     event: "Market people may no longer serve offices and noble houses",
+     place: "East and West Markets",
+     scene: "A market official throws a CHERRY at each trader who tries to work for a noble house."}
+  - {year: 879, peg: cowboy, confidence: high, source: "ja WP: Yasaka Jinja (Gangyo 3)",
+     event: "Three hundred and sixty Horikawa timber merchants become Gion shrine men",
+     place: "Horikawa",
+     scene: "A COWBOY ropes the Horikawa logs, and the three hundred and sixty timber merchants swear to the Gion god."}
+  # society
+  - {year: 816, peg: dish, confidence: high, source: "ja WP: Rashomon (Konin 7/8/16)",
+     event: "A strong wind blows down the Rashomon",
+     place: "Rashomon, Suzaku-oji",
+     scene: "A strong wind flips a giant DISH onto the Rashomon at night and flattens the city gate."}
+  - {year: 818, peg: dove, confidence: high, source: "ja WP: Koryu-ji (Konin 9)",
+     event: "Koryu-ji burns down",
+     place: "Koryu-ji, Uzumasa",
+     scene: "A burning DOVE falls onto the Koryu-ji roof, and the whole temple burns down."}
+  - {year: 847, peg: rock, confidence: high, source: "ja WP: Gakkan-in (Jowa 14)",
+     event: "Tachibana no Kachiko opens the Gakkan-in school for the Tachibana clan",
+     place: "Gakkan-in, Nijo Nishi-Omiya",
+     scene: "Kachiko sets a ROCK as the doorstep of the Gakkan-in school for Tachibana boys."}
+  - {year: 860, peg: cheese, confidence: high, source: "en WP: List of typhoons in Japan (pre-1600)",
+     event: "A typhoon breaks trees and houses; the Katsura and Kamo rivers overflow",
+     place: "Katsura and Kamo rivers",
+     scene: "The typhoon pours the Katsura and Kamo rivers into the streets like melted CHEESE."}
+  - {year: 865, peg: jelly, confidence: high, source: "en WP: List of typhoons in Japan (pre-1600)",
+     event: "A typhoon blows two doors off the Kenrei gate of the Dairi",
+     place: "Kenrei gate, Dairi",
+     scene: "The typhoon tears the Kenrei gate doors off and sticks them to the wall like JELLY."}
+  - {year: 874, peg: car, confidence: high, source: "en WP: List of typhoons in Japan (pre-1600)",
+     event: "A typhoon floods Heian-kyo; the Kamo, Katsura and Takase rivers break out and bridges wash away",
+     place: "Heian-kyo",
+     scene: "The flood carries a CAR down Suzaku-oji and smashes the bridges as three rivers break their banks."}
+  - {year: 876, peg: cage, confidence: high, source: "ja WP: Angen no taika (Jogan 18)",
+     event: "The Daigokuden burns",
+     place: "Daigokuden, Heian Palace",
+     scene: "Flames burst out of a bird CAGE in the Daigokuden, and the great hall burns."}
+  - {year: 930, peg: mouse, confidence: high, source: "ja WP: Kitano Tenmangu (Encho 8/6)",
+     event: "Lightning strikes the Seiryoden of the palace",
+     place: "Seiryoden, Dairi",
+     scene: "Lightning strikes a MOUSE on the Seiryoden roof, and the bolt runs down into the palace hall."}
+  - {year: 938, peg: movie, confidence: high, source: "ja WP: Nihon no jishin nenpyo (Johei 8/4/15)",
+     event: "An earthquake shakes Kyoto and kills people",
+     place: "Heian-kyo",
+     scene: "The earthquake shakes Kyoto like a MOVIE camera on a moving cart, and houses fall on people."}
+  - {year: 944, peg: warrior, confidence: high, source: "en WP: List of typhoons in Japan (pre-1600)",
+     event: "A typhoon destroys many palace offices and houses",
+     place: "Daidairi",
+     scene: "The typhoon knocks the palace offices down like a WARRIOR swinging a great club."}
+  - {year: 960, peg: cheese, confidence: high, source: "ja WP: Heian-kyu (Tentoku 4)",
+     event: "The Dairi burns for the first time in the Heian age",
+     place: "Dairi, Heian Palace",
+     scene: "A lamp tips over a block of CHEESE in the Dairi kitchen, and the palace burns for the first time."}
+  - {year: 964, peg: cherry, confidence: high, source: "ja WP: Gakkan-in (Koho 1)",
+     event: "The Gakkan-in becomes an official annex of the university",
+     place: "Gakkan-in",
+     scene: "The university head ties a CHERRY branch to the Gakkan-in gate to make it his annex."}
+  - {year: 973, peg: comb, confidence: high, source: "ja WP: Kitano Tenmangu (Ten'en 3)",
+     event: "Fire destroys the Kitano shrine hall",
+     place: "Kitano Tenmangu",
+     scene: "A burning COMB falls from a priest's hair, and the Kitano shrine hall goes up in flames."}
+  - {year: 976, peg: cage, confidence: medium, source: "ja WP: Heian-kyu (Jogen 1; page gives 978)",
+     event: "The rebuilt Dairi burns again",
+     place: "Dairi, Heian Palace",
+     scene: "Sparks fly out of a CAGE of fireflies, and the rebuilt Dairi burns again."}
+  - {year: 976, peg: cage, confidence: high, source: "ja WP: Nihon no jishin nenpyo (Ten'en 4/6/18)",
+     event: "The Yamashiro-Omi earthquake kills more than fifty people",
+     place: "Heian-kyo",
+     scene: "The Yamashiro-Omi earthquake shakes the city like a CAGE in a giant's hand, and fifty people die."}
+  - {year: 980, peg: vase, confidence: high, source: "ja WP: Rashomon (Tengen 3/7/9); Heian-kyo",
+     event: "A storm brings down the rebuilt Rashomon; it is never rebuilt",
+     place: "Rashomon, Suzaku-oji",
+     scene: "A storm knocks the Rashomon over like a VASE, and nobody ever puts the gate back up."}
+  - {year: 984, peg: fairy, confidence: high, source: "ja WP: Higashi-sanjo-dono (Eikan 2/3)",
+     event: "Higashi-sanjo-dono burns down",
+     place: "Higashi-sanjo-dono",
+     scene: "A FAIRY drops her torch, and Higashi-sanjo-dono burns down."}
+  - {year: 989, peg: fob, confidence: high, source: "en WP: List of typhoons in Japan; ja WP: Gyogan-ji",
+     event: "Eiso typhoon: many buildings in Heian-kyo fall and many people die",
+     place: "Heian-kyo",
+     scene: "The Eiso typhoon spins the city like a watch FOB on its chain, and halls crash down on many people."}
+  - {year: 990, peg: bees, confidence: high, source: "ja WP: Sai-ji (Shoryaku 1)",
+     event: "Fire breaks out at Sai-ji",
+     place: "Sai-ji, Kujo",
+     scene: "Angry BEES knock over a lamp in Sai-ji, and fire spreads through the West Temple."}
+  - {year: 994, peg: bear, confidence: high, source: "ja WP: Jingo-ji (Shoryaku 5)",
+     event: "Fire destroys Jingo-ji",
+     place: "Jingo-ji, Takao",
+     scene: "A BEAR knocks over the temple brazier, and Jingo-ji burns on Mount Takao."}
+  - {year: 1000, peg: sauce, confidence: high, source: "ja WP: Burakuin (Choho 2, Gonki)",
+     event: "A lightning fire badly damages the Burakuin hall",
+     place: "Burakuin, Heian Palace",
+     scene: "Lightning strikes a pot of boiling SAUCE in the Burakuin banquet hall, and the fire wrecks it."}
+  - {year: 1005, peg: seal, confidence: high, source: "ja WP: Heian-kyu (Kanko 2)",
+     event: "The Dairi burns; rebuilding takes six years",
+     place: "Dairi, Heian Palace",
+     scene: "A SEAL slips on a lamp in the Dairi, and the palace burns for six years of rebuilding."}
+  - {year: 1006, peg: sushi, confidence: high, source: "ja WP: Higashi-sanjo-dono (Kanko 3/10)",
+     event: "The south house of Higashi-sanjo-dono burns again",
+     place: "Higashi-sanjo-dono",
+     scene: "A plate of SUSHI on a hot brazier sets the south house of Higashi-sanjo-dono alight."}
+  - {year: 1013, peg: tomb, confidence: high, source: "ja WP: Higashi-sanjo-dono (Chowa 2/1)",
+     event: "Higashi-sanjo-dono burns down",
+     place: "Higashi-sanjo-dono",
+     scene: "A TOMB lamp left burning in the shrine room sets Higashi-sanjo-dono on fire."}
+  - {year: 1015, peg: doll, confidence: high, source: "ja WP: Heian-kyu (Chowa 4)",
+     event: "The rebuilt Dairi burns two months after it is completed",
+     place: "Dairi, Heian Palace",
+     scene: "Sanjo's DOLL falls into a lamp two months after he moves back, and the new Dairi burns."}
+  - {year: 1016, peg: dish, confidence: high, source: "ja WP: Tsuchimikado-dono (Chowa 5)",
+     event: "Fire destroys Michinaga's Tsuchimikado-dono",
+     place: "Tsuchimikado-dono",
+     scene: "A burning DISH of oil slides across Michinaga's floor, and Tsuchimikado-dono burns down."}
+  - {year: 1017, peg: dog, confidence: high, source: "ja WP: Hiden-in (Kannin 1/7/2, Sakyoki)",
+     event: "A Kamo river flood carries away more than three hundred sick people of the Hiden-in",
+     place: "Hiden-in, Kamo riverbank",
+     scene: "A DOG swims in the Kamo flood but cannot save the three hundred sick people of the Hiden-in."}
+  - {year: 1028, peg: knife, confidence: high, source: "en WP: List of typhoons in Japan (pre-1600)",
+     event: "A typhoon floods eastern Heian-kyo, Tsuchimikado-dono and Hojo-ji among it",
+     place: "Tsuchimikado-dono and Hojo-ji",
+     scene: "The typhoon slices the eastern city like a KNIFE, and water fills Tsuchimikado-dono and Hojo-ji."}
+  - {year: 1031, peg: moth, confidence: high, source: "ja WP: Tsuchimikado-dono (Chogen 4); Higashi-sanjo-dono",
+     event: "Tsuchimikado-dono and Higashi-sanjo-dono both burn",
+     place: "Tsuchimikado-dono",
+     scene: "A MOTH flies from one candle to another and sets both Tsuchimikado-dono and Higashi-sanjo-dono alight."}
+  - {year: 1032, peg: moon, confidence: high, source: "ja WP: Hojuji-dono (Chogen 5, Shoyuki)",
+     event: "Tamemitsu's old temple Hoju-ji burns",
+     place: "Hoju-ji",
+     scene: "The MOON reflects the flames as Tamemitsu's old Hoju-ji burns."}
+  - {year: 1034, peg: hammer, confidence: high, source: "en WP: List of typhoons in Japan (pre-1600)",
+     event: "A typhoon razes palace offices, shrines and houses; the Kamo river breaks its banks",
+     place: "Daidairi and Kamo river",
+     scene: "The typhoon swings like a HAMMER across the palace offices, and the Kamo river breaks through its banks."}
+  - {year: 1039, peg: map, confidence: high, source: "ja WP: Kaya-in (Choryaku 3)",
+     event: "The Kaya-in burns and is rebuilt",
+     place: "Kaya-in",
+     scene: "A burning MAP of the estate drops from Yorimichi's desk, and the Kaya-in burns."}
+  - {year: 1040, peg: horse, confidence: high, source: "ja WP: Tsuchimikado-dono (Chokyu 1/9)",
+     event: "Tsuchimikado-dono burns while it serves as the town palace",
+     place: "Tsuchimikado-dono",
+     scene: "A frightened HORSE kicks over a lamp in the stable, and the town palace at Tsuchimikado burns."}
+  - {year: 1054, peg: lawyer, confidence: high, source: "ja WP: Tsuchimikado-dono (Tengi 2/12)",
+     event: "Tsuchimikado-dono burns while it serves as Go-Reizei's town palace",
+     place: "Tsuchimikado-dono",
+     scene: "A LAWYER's candle burns his papers and then Go-Reizei's town palace at Tsuchimikado."}
+  - {year: 1054, peg: lawyer, confidence: high, source: "ja WP: Kaya-in (Tengi 2)",
+     event: "The Kaya-in burns again",
+     place: "Kaya-in",
+     scene: "A drunk LAWYER drops his torch at a party, and the Kaya-in burns again."}
+  - {year: 1055, peg: lily, confidence: unverified,
+     event: "Lightning burns the To-ji five-storey pagoda",
+     place: "To-ji",
+     scene: "Lightning strikes a LILY on the To-ji pagoda top, and the pagoda burns down."}
+  - {year: 1058, peg: wolf, confidence: high, source: "ja WP: Hojo-ji (Tengi 6/2/23)",
+     event: "Fire destroys Hojo-ji with its Buddhist canon from Song China",
+     place: "Hojo-ji, Kyogoku",
+     scene: "A WOLF knocks over a lamp in Hojo-ji, and the Song Buddhist canon burns with the temple."}
+  - {year: 1058, peg: wolf, confidence: high, source: "ja WP: Angen no taika (Tengi 6)",
+     event: "The Daigokuden burns for the second time",
+     place: "Daigokuden, Heian Palace",
+     scene: "A WOLF howls as the Daigokuden burns for the second time."}
+  - {year: 1063, peg: gem, confidence: high, source: "ja WP: Burakuin (Kohei 6)",
+     event: "The Burakuin burns down and is never rebuilt",
+     place: "Burakuin, Heian Palace",
+     scene: "A GEM lamp falls in the Burakuin, the banquet hall burns, and no one rebuilds it."}
+  - {year: 1063, peg: gem, confidence: high, source: "ja WP: Kiyomizu-dera (Kohei 6, Fuso Ryakki)",
+     event: "Fire destroys the Kiyomizu-dera buildings",
+     place: "Kiyomizu-dera",
+     scene: "A GEM in the Kiyomizu altar focuses the sunlight, and the temple halls catch fire."}
+  - {year: 1070, peg: goose, confidence: unverified,
+     event: "Fire burns the Gion shrine",
+     place: "Gion shrine",
+     scene: "A GOOSE runs out of the burning Gion shrine with its tail feathers alight."}
+  - {year: 1080, peg: vase, confidence: high, source: "ja WP: Kaya-in (Joryaku 4)",
+     event: "The Kaya-in burns a third time",
+     place: "Kaya-in",
+     scene: "A flower VASE of lamp oil tips over, and the Kaya-in burns for the third time."}
+  - {year: 1082, peg: oven, confidence: high, source: "ja WP: Heian-kyu (Eiho 2)",
+     event: "The Dairi burns; it stays unbuilt for nineteen years",
+     place: "Dairi, Heian Palace",
+     scene: "A kitchen OVEN in the Dairi bursts into flame, and the palace burns down."}
+  - {year: 1093, peg: palm, confidence: medium, source: "Kyoto pref. guide; Dobashi paper (tradition)",
+     event: "Kamo kurabeuma: the horse race at Kamigamo shrine starts (traditional date)",
+     place: "Kamigamo shrine",
+     scene: "Two horses race under a PALM-leaf banner on the Kamigamo track, the first Kamo kurabeuma."}
+  - {year: 1097, peg: pig, confidence: high, source: "en WP: List of typhoons in Japan (pre-1600)",
+     event: "A typhoon destroys many houses and kills many people",
+     place: "Heian-kyo",
+     scene: "The typhoon blows a PIG through the city walls, and houses fall on the people inside."}
+  - {year: 1112, peg: tongue, confidence: high, source: "ja WP: Kaya-in; Heian-kyu (Ten'ei 3)",
+     event: "Toba's town palace, the Kaya-in, burns",
+     place: "Kaya-in",
+     scene: "A lamp burns a courtier's TONGUE, he drops it, and Toba's town palace at the Kaya-in burns."}
+  - {year: 1119, peg: tuba, confidence: high, source: "ja WP: Ninna-ji (Gen'ei 2/4)",
+     event: "Fire destroys Ninna-ji's Kondo, corridors and bell tower",
+     place: "Ninna-ji",
+     scene: "A monk's TUBA blows embers through the Ninna-ji corridors, and the Kondo and bell tower burn."}
+  - {year: 1126, peg: nacho, confidence: high, source: "ja WP: Kurama-dera (Daiji 1)",
+     event: "Fire damages Kurama-dera",
+     place: "Kurama-dera",
+     scene: "A burning NACHO falls from a pilgrim's lunch, and fire spreads through Kurama-dera."}
+  - {year: 1140, peg: horse, confidence: high, source: "ja WP: Gyogan-ji (Hoen 6)",
+     event: "Lightning destroys the Taho pagoda of Gyogan-ji",
+     place: "Gyogan-ji",
+     scene: "Lightning strikes a bronze HORSE on the Gyogan-ji pagoda, and the pagoda burns."}
+  - {year: 1147, peg: rock, confidence: high, source: "ja WP: Gakkan-in (Kyuan 3)",
+     event: "The Gakkan-in lies in ruin; its walls are down and its ground is rice fields",
+     place: "Gakkan-in site",
+     scene: "Farmers pile the fallen Gakkan-in wall into a ROCK heap and plant rice where the school stood."}
+  - {year: 1149, peg: rope, confidence: high, source: "ja WP: Jingo-ji (Kyuan 5)",
+     event: "Fire destroys Jingo-ji again",
+     place: "Jingo-ji, Takao",
+     scene: "A burning ROPE bridge falls on Jingo-ji, and the temple burns again."}
+  - {year: 1150, peg: lasso, confidence: high, source: "ja WP: Koryu-ji (Kyuan 6)",
+     event: "Koryu-ji burns down again",
+     place: "Koryu-ji, Uzumasa",
+     scene: "A burning LASSO whips across the Koryu-ji roofs, and the temple burns down again."}
+  - {year: 1151, peg: wallet, confidence: high, source: "ja WP: Gyogan-ji (Ninpei 1)",
+     event: "Fire destroys Gyogan-ji's pagoda and many halls",
+     place: "Gyogan-ji",
+     scene: "A monk drops a burning WALLET of coins, and Gyogan-ji's pagoda and halls burn."}
+  - {year: 1166, peg: judge, confidence: high, source: "ja WP: Higashi-sanjo-dono (Nin'an 1/12)",
+     event: "Higashi-sanjo-dono burns two days after a ceremony and is never rebuilt",
+     place: "Higashi-sanjo-dono",
+     scene: "A JUDGE declares Higashi-sanjo-dono finished as it burns, and no one rebuilds it."}
+  - {year: 1178, peg: cave, confidence: high, source: "ja WP: Angen no taika (Jisho 2)",
+     event: "Jiro-yakubo: a second great fire burns the capital",
+     place: "Heian-kyo",
+     scene: "A second great fire runs out of a CAVE of embers and burns another part of the capital."}
+  - {year: 1179, peg: cowboy, confidence: medium, source: "Hakodate Univ. paper (Hyakurensho, Jisho 3/6)",
+     event: "An epidemic spreads that people call the coin sickness, as Song coins flood the city",
+     place: "Heian-kyo",
+     scene: "A COWBOY tosses Song coins into the crowd, and people fall sick with the 'coin sickness'."}
+  - {year: 1183, peg: foam, confidence: high, source: "ja WP: Rokuharamitsu-ji (Juei 2)",
+     event: "The fire of the Taira flight burns Rokuharamitsu-ji; only the main hall survives",
+     place: "Rokuharamitsu-ji",
+     scene: "Burning FOAM from the Taira mansions flows into Rokuharamitsu-ji, and only the main hall stays standing."}
+world_refs:
+  - {year: 794, event: "Heian-kyo becomes the capital", cell: east_asia_politics_500_1500}
+  - {year: 796, event: "Ryuhei Eiho coin for the new capital", cell: east_asia_economy_500_1500}
+  - {year: 810, event: "Kusuko incident", cell: east_asia_politics_500_1500}
+  - {year: 821, event: "Kangaku-in school", cell: east_asia_society_500_1500}
+  - {year: 822, event: "Mahayana ordination platform approved for Mount Hiei", cell: east_asia_religion_500_1500}
+  - {year: 823, event: "Saga gives To-ji to Kukai", cell: east_asia_religion_500_1500}
+  - {year: 828, event: "Kukai's Shugei Shuchiin school", cell: east_asia_religion_500_1500}
+  - {year: 839, event: "To-ji lecture hall mandala statues", cell: east_asia_arts_500_1500}
+  - {year: 866, event: "Otenmon incident (the gate fire)", cell: east_asia_politics_500_1500}
+  - {year: 869, event: "Goryoe with sixty-six halberds starts the Gion festival", cell: east_asia_religion_500_1500}
+  - {year: 874, event: "Shobo founds Daigo-ji", cell: east_asia_religion_500_1500}
+  - {year: 881, event: "Shogaku-in academy", cell: east_asia_society_500_1500}
+  - {year: 887, event: "Ninna earthquake shakes Kyoto", cell: east_asia_society_500_1500}
+  - {year: 938, event: "Kuya chants the nembutsu in the Kyoto streets", cell: east_asia_religion_500_1500}
+  - {year: 947, event: "Kitano Tenmangu founded", cell: east_asia_religion_500_1500}
+  - {year: 951, event: "Daigo-ji five-storey pagoda completed", cell: east_asia_religion_500_1500}
+  - {year: 995, event: "Epidemic in Heian-kyo", cell: east_asia_society_500_1500}
+  - {year: 1052, event: "Yorimichi turns his Uji villa into Byodo-in", cell: east_asia_religion_500_1500}
+  - {year: 1053, event: "Byodo-in Phoenix Hall completed", cell: east_asia_arts_500_1500}
+  - {year: 1053, event: "Jocho's Amida for the Phoenix Hall", cell: east_asia_arts_500_1500}
+  - {year: 1156, event: "Hogen Rebellion (Shirakawa-kita-dono attack)", cell: east_asia_politics_500_1500}
+  - {year: 1159, event: "Heiji Rebellion (Sanjo-dono attack, Rokuhara battle)", cell: east_asia_politics_500_1500}
+  - {year: 1175, event: "Honen leaves Mount Hiei for the exclusive nembutsu", cell: east_asia_religion_500_1500}
+  - {year: 1177, event: "Great Angen fire", cell: east_asia_society_500_1500}
+  - {year: 1177, event: "Shishigatani plot", cell: east_asia_politics_500_1500}
+  - {year: 1179, event: "Kiyomori's coup confines Go-Shirakawa at Toba", cell: east_asia_politics_500_1500}
+  - {year: 1180, event: "Prince Mochihito's call to arms", cell: east_asia_politics_500_1500}
+  - {year: 1180, event: "Whirlwind tears through Kyoto", cell: east_asia_society_500_1500}
+  - {year: 1181, event: "Yowa famine", cell: east_asia_society_500_1500}
+out_refs:
+  - {year: 800, event: "Kanmu's first recorded visit to Shinsen-en", reason: "imperial visit"}
+  - {year: 812, event: "Saga's flower banquet at Shinsen-en", reason: "court ritual"}
+  - {year: 827, event: "Inari god receives a court rank; first record of the Inari name", reason: "court rank"}
+  - {year: 866, event: "Seiwa gives Saicho and Ennin the titles Dengyo and Jikaku Daishi", reason: "court honour"}
+  - {year: 899, event: "Retired Uda becomes a monk at Ninna-ji", reason: "imperial tonsure"}
+  - {year: 942, event: "Inari god receives the highest court rank", reason: "court rank"}
+  - {year: 985, event: "First special festival at Hirano shrine", reason: "court ritual"}
+  - {year: 987, event: "First imperial-envoy festival at Kitano", reason: "court ritual"}
+  - {year: 993, event: "Enchin's faction leaves Mount Hiei for Onjo-ji", reason: "sect dispute; Onjo-ji outside area"}
+  - {year: 993, event: "Michizane made chancellor after death", reason: "court rank"}
+  - {year: 1024, event: "Go-Ichijo watches the horse race at the Kaya-in", reason: "imperial visit"}
+  - {year: 1072, event: "Go-Sanjo's first imperial visits to Gion and Inari", reason: "imperial visit"}
+  - {year: 1081, event: "Enryaku-ji monks burn Onjo-ji", reason: "outside area (Otsu)"}
+  - {year: 1086, event: "Horikawa accedes at the Horikawa-in town palace", reason: "accession"}
+  - {year: 1142, event: "Toba takes the tonsure", reason: "imperial tonsure"}
+  - {year: 1156, event: "Toba is buried at Anrakuju-in", reason: "imperial funeral"}
+  - {year: 1158, event: "Nijo's accession in the rebuilt Chodoin", reason: "court ritual"}
+  - {year: 1163, event: "Konoe's remains move to Anrakuju-in", reason: "imperial funeral"}
+  - {year: 1167, event: "Kiyomori becomes daijo-daijin", reason: "court appointment"}
+  - {year: 1173, event: "Go-Shirakawa exiles Mongaku to Izu", reason: "court sentence"}
+  - {year: 1180, event: "Kiyomori moves the capital to Fukuhara; the court comes back within the year", reason: "national government"}
+  - {year: 1184, event: "Yoshinaka dies at Awazu", reason: "outside area (Otsu)"}

@@ -1,0 +1,861 @@
+# City: Kyoto x 1868 to 1945 (Toba-Fushimi, the capital leaves, the Lake Biwa Canal, the trams, Okazaki, the
+# universities, the 1935 flood, the war and the bomb target list). DRAFT 2026-12-02.
+# Area: Kyoto city as decided (all 11 wards, Fushimi, Yamashina, Nishikyo) plus Uji, Nagaokakyo, Muko and
+# Mount Hiei with Enryaku-ji. The rest of Otsu, Lake Biwa, Nara and Osaka are OUT. Region: east_asia.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"). National and imperial
+# events -> out_refs. World-grid events -> world_refs (world cell year). Dates: memory pass + web check
+# (searches within the budget of 45; no unauthorised book copies). Main sources: Japanese and English
+# Wikipedia (wikipedia.org) per-site, per-line and per-school articles; Kyoto University, Kyoto City pages.
+# Lunisolar dates before 1873 are converted to the Gregorian year of the day. A work or building -> first
+# public appearance or opening. A phase -> its start.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1868, peg: chef, confidence: medium, source: "ja WP: Kyoto Prefecture (history)",
+     event: "The Kyoto Court becomes Kyoto Prefecture (Kyoto-fu), the new government of the city",
+     scene: "A CHEF scrubs the shogun's crest off the magistrate's gate and paints 'Kyoto-fu' in its place."}
+  - {year: 1868, peg: chef, confidence: high, source: "ja WP: Nijo Castle (Keio 4/1/5)",
+     event: "The shogunate's garrison hands Nijo Castle to the new government",
+     place: "Nijo Castle",
+     scene: "A CHEF carries the keys of Nijo Castle out on a serving tray and hands them to the imperial officers."}
+  - {year: 1868, peg: chef, confidence: high, source: "ja WP: Fushimi-ku (history)",
+     event: "Battle of Toba-Fushimi: the Fushimi magistrate's office burns and fire spreads through Fushimi town",
+     place: "Fushimi magistrate's office",
+     scene: "A CHEF's stove explodes under shellfire in the Fushimi magistrate's office, and flames run down the sake-brewery streets."}
+  - {year: 1868, peg: chef, confidence: medium, source: "en WP: Harry Parkes (caption, 23 Mar 1868)",
+     event: "Two swordsmen attack the British minister Parkes on Nawate street on his way to the imperial audience",
+     place: "Nawate-dori",
+     scene: "A CHEF blocks two swordsmen with his cleaver on Nawate street, and Minister Parkes rides on to the palace alive."}
+  - {year: 1868, peg: chef, confidence: high, source: "ja WP: Sanjo Ohashi",
+     event: "Kondo Isami's head is put on show at the Sanjo riverbed after his execution in Itabashi",
+     place: "Sanjo riverbed",
+     scene: "A CHEF sets the salted head of Shinsengumi leader Kondo on a board at the Sanjo riverbed for the crowd to see."}
+  - {year: 1868, peg: chef, confidence: high, source: "ja WP: Tenmanya jiken (Keio 3/12/7 = 1 Jan 1868)",
+     event: "Tenmanya incident: Kaientai men attack Miura Kyutaro and Shinsengumi guards at an inn",
+     place: "Tenmanya inn, Aburanokoji",
+     scene: "Kaientai swordsmen burst into the Tenmanya inn, and a CHEF's lamp goes out as they cut at Miura and his Shinsengumi guards in the dark."}
+  - {year: 1868, peg: chef, confidence: high, source: "ja WP: Kondo Isami (Keio 3/12/18 = 12 Jan 1868)",
+     event: "Former Goryo-eji men shoot Kondo Isami from ambush at Sumizome on the Fushimi road",
+     place: "Sumizome, Fushimi",
+     scene: "At Sumizome a CHEF's rifle fires from behind a fence, and the ball hits Kondo Isami in the shoulder as he rides past."}
+  - {year: 1869, peg: ship, confidence: medium, source: "en WP: Yokoi Shonan (15 Feb 1869)",
+     event: "Assassins kill the reformer Yokoi Shonan in Teramachi on his way home from the palace",
+     place: "Teramachi Marutamachi",
+     scene: "A toy SHIP rolls off Yokoi Shonan's palanquin as six assassins cut him down in snowy Teramachi."}
+  - {year: 1869, peg: ship, confidence: high, source: "en WP: Omura Masujiro (9 Oct 1869)",
+     event: "Ex-samurai attack army reformer Omura Masujiro at his inn in Kiyamachi; he dies of the wounds",
+     place: "Kiyamachi",
+     scene: "A model SHIP on Omura's dinner table splits under a sword as attackers burst into his Kiyamachi inn."}
+  - {year: 1871, peg: cat, confidence: high, source: "ja WP: Nijo Castle",
+     event: "Kyoto Prefecture moves its office into the Ninomaru Palace of Nijo Castle",
+     place: "Nijo Castle Ninomaru",
+     scene: "A CAT stamps prefectural papers on the painted floors of the Ninomaru Palace, the new Kyoto office."}
+  - {year: 1879, peg: cowboy, confidence: high, source: "ja WP: Bangumi schools; en WP: Timeline of Kyoto",
+     event: "The city is divided into two wards, Kamigyo and Shimogyo",
+     scene: "A COWBOY ropes the city along Sanjo street and drives the north into Kamigyo pen and the south into Shimogyo."}
+  - {year: 1884, peg: fairy, confidence: high, source: "ja WP: Nijo Castle (28 Jul 1884)",
+     event: "Nijo Castle becomes the Nijo Detached Palace of the Imperial Household",
+     place: "Nijo Castle",
+     scene: "A FAIRY waves her wand over Nijo Castle and turns the shogun's fort into an imperial detached palace."}
+  - {year: 1885, peg: waffle, confidence: high, source: "ja WP: Nijo Castle",
+     event: "The prefectural office moves out of Nijo Castle",
+     place: "Nijo Castle",
+     scene: "Clerks stack the prefecture's ledgers on a giant WAFFLE and slide it out through Nijo Castle's East Gate."}
+  - {year: 1889, peg: fob, confidence: high, source: "ja WP: Kyoto Prefecture; Kyoto City Hall",
+     event: "Kyoto City is founded under the special city system; the governor is also mayor",
+     scene: "The governor hangs a second FOB, the mayor's key, on his watch chain as Kyoto City is founded."}
+  - {year: 1898, peg: beehive, confidence: high, source: "ja WP: Kyoto Prefecture (history); Kyoto City Hall",
+     event: "The special city system ends; Kyoto elects its own mayor and opens a city hall",
+     scene: "Councillors carry a BEEHIVE out of the prefectural office into Kyoto's own new city hall, with its own queen, the mayor."}
+  - {year: 1904, peg: sewer, confidence: high, source: "ja WP: Old Main Building of Kyoto Pref. (20 Dec)",
+     event: "The Kyoto Prefectural Office main building (Matsumuro Shigemitsu) is completed",
+     place: "Kamanza-dori",
+     scene: "A SEWER lid lifts on Kamanza street and the brick Renaissance prefectural office rises out of it."}
+  - {year: 1904, peg: sewer, confidence: high, source: "ja WP: Kyoto City (history)",
+     event: "Saigo Kikujiro becomes mayor and starts the Three Great Projects: second canal, water supply, trams",
+     scene: "Mayor Saigo climbs out of a SEWER with three plans: a second canal, clean water and city trams."}
+  - {year: 1908, peg: sofa, confidence: high, source: "ja WP: 16th Division (IJA) (30 Oct 1908)",
+     event: "The army's 16th Division moves its headquarters to Fukakusa village",
+     place: "Fukakusa",
+     scene: "Soldiers carry the 16th Division's headquarters SOFA into the new Fukakusa barracks, and the army settles south of the city."}
+  - {year: 1915, peg: doll, confidence: high, source: "ja WP: Sokui no rei (10 Nov 1915)",
+     event: "Taisho enthronement ceremony in the Shishinden of the Kyoto Imperial Palace",
+     place: "Shishinden, Kyoto Imperial Palace",
+     scene: "Court officials carry a DOLL of the new Taisho emperor up to the Shishinden throne, and the Kyoto enthronement begins."}
+  - {year: 1918, peg: dove, confidence: high, source: "ja WP: 1918 rice riots (10 Aug)",
+     event: "Rice riots reach Kyoto: crowds from Yanagihara force rice dealers to sell at 30 sen",
+     place: "Yanagihara (Sujin)",
+     scene: "A DOVE pecks open a rice dealer's sacks in Yanagihara as the crowd forces the price down to thirty sen."}
+  - {year: 1918, peg: dove, confidence: high, source: "ja WP: Kyoto City Tram (11 Aug 1918)",
+     event: "Rioters stop trams on the Higashiyama line, and a power cut halts the city trams",
+     place: "Higashiyama-dori",
+     scene: "A DOVE settles on the trolley wire of the Higashiyama line, and every tram in the city stops."}
+  - {year: 1927, peg: ink, confidence: high, source: "ja WP: Kyoto City Hall (Apr 1927)",
+     event: "The east wing of the new Kyoto City Hall main building is completed",
+     place: "Teramachi Oike",
+     scene: "INK flows from the architect's pen and hardens into the domed east wing of Kyoto City Hall at Oike."}
+  - {year: 1928, peg: knife, confidence: high, source: "ja WP: Sokui no rei (Nov 1928)",
+     event: "Showa enthronement ceremony in the Shishinden of the Kyoto Imperial Palace",
+     place: "Shishinden, Kyoto Imperial Palace",
+     scene: "A ceremonial KNIFE cuts the silk cord of the Shishinden curtains, and Hirohito appears on the throne for the Showa enthronement."}
+  - {year: 1929, peg: knob, confidence: high, source: "ja WP: Fushimi-ku (history)",
+     event: "Fushimi town becomes Fushimi City, the second city of Kyoto Prefecture",
+     place: "Fushimi",
+     scene: "The Fushimi mayor turns a brass KNOB and the town's door opens with a new sign: Fushimi City."}
+  - {year: 1929, peg: knob, confidence: high, source: "ja WP: Kyoto City (wards)",
+     event: "Sakyo, Nakagyo and Higashiyama wards split off from Kamigyo and Shimogyo",
+     scene: "A KNOB on the city map clicks three times, and Sakyo, Nakagyo and Higashiyama pop out as new wards."}
+  - {year: 1931, peg: moth, confidence: high, source: "ja WP: Kyoto City (history)",
+     event: "Kyoto absorbs Fushimi City and 26 towns and villages, grows four times, and makes Ukyo and Fushimi wards",
+     scene: "A giant MOTH spreads its wings over Fushimi, Uzumasa and Saga, and the city map grows four times wider."}
+  - {year: 1939, peg: map, confidence: high, source: "ja WP: Nijo Castle (25 Oct 1939)",
+     event: "The Imperial Household gives Nijo Castle to Kyoto City",
+     place: "Nijo Castle",
+     scene: "A palace official hands the mayor a rolled MAP of Nijo Castle, and the city owns the fort."}
+  - {year: 1940, peg: horse, confidence: high, source: "ja WP: Nijo Castle (11 Feb 1940)",
+     event: "Nijo Castle opens to the public as the Former Imperial Villa",
+     place: "Nijo Castle",
+     scene: "A HORSE trots first through the Karamon gate as Nijo Castle opens to the paying public."}
+  - {year: 1944, peg: warrior, confidence: medium, source: "Kyoto Univ. repository: Kawaguchi (from Jul 1944)",
+     event: "Building clearance for firebreaks starts; more than ten thousand houses are pulled down by the war's end",
+     place: "Oike-dori, Gojo-dori, Horikawa-dori",
+     scene: "A WARRIOR hooks a rope to the eaves and pulls down a whole row of townhouses to make the Oike firebreak."}
+  - {year: 1945, peg: railway, confidence: high, source: "ja WP: Kyoto air raids (16 Jan)",
+     event: "Mamachi raid: one B-29 bombs Mamachi in Higashiyama by night and kills about forty",
+     place: "Mamachi, Higashiyama",
+     scene: "Bombs blow a RAILWAY sleeper through the roofs of Mamachi at night, and about forty sleepers never wake."}
+  - {year: 1945, peg: railway, confidence: high, source: "ja WP: Kyoto air raids (19 Mar)",
+     event: "Kasuga-cho raid: bombs hit houses in Ukyo",
+     place: "Kasuga-cho, Ukyo",
+     scene: "A stray bomb bends a RAILWAY rail like a hairpin beside three wrecked houses in Kasuga-cho."}
+  - {year: 1945, peg: railway, confidence: high, source: "ja WP: Kyoto air raids (16 Apr)",
+     event: "Uzumasa raid: bombs kill two near the film studios",
+     place: "Uzumasa",
+     scene: "A bomb throws a studio camera RAILWAY dolly across Uzumasa, and two people die."}
+  - {year: 1945, peg: railway, confidence: high, source: "ja WP: Kyoto air raids (11 May)",
+     event: "US fighters strafe the street by the Imperial Palace grounds at Kawaramachi and wound eleven",
+     place: "Kawaramachi Kyoguchi",
+     scene: "Fighter bullets spark along the tram RAILWAY at Kawaramachi, and eleven people fall wounded by the palace wall."}
+  - {year: 1945, peg: railway, confidence: high, source: "ja WP: Kyoto air raids (26 Jun)",
+     event: "Nishijin raid: bombs fall on the weaving district and kill more than forty",
+     place: "Nishijin",
+     scene: "Bombs tear up a RAILWAY of looms in Nishijin, and more than forty weavers and neighbours die."}
+  - {year: 1945, peg: railway, confidence: high, source: "ja WP: Kyoto air raids (target committee 10-11 May)",
+     event: "The US Target Committee names Kyoto the first target for the atomic bomb",
+     scene: "A RAILWAY points switch flips on the target map, and the bomb's track now ends in Kyoto."}
+  - {year: 1945, peg: railway, confidence: high, source: "ja WP: Kyoto air raids (30 Jun, 21 Jul)",
+     event: "Stimson strikes Kyoto off the atomic target list, and Nagasaki replaces it",
+     scene: "Stimson pulls a RAILWAY lever and the bomb's train swings away from Kyoto toward Nagasaki."}
+  - {year: 1945, peg: railway, confidence: medium, source: "Ritsumeikan Hogaku: Akazawa; JACAR B18090046500",
+     event: "US occupation troops enter Kyoto, and the Sixth Army sets its headquarters in the city",
+     scene: "A RAILWAY train of US Sixth Army trucks rolls into Kyoto Station, and the generals take an office downtown."}
+  # science
+  - {year: 1871, peg: cat, confidence: medium, source: "ja WP: Seimikyoku (Meiji 3/12/22)",
+     event: "The Kyoto Seimikyoku chemistry institute opens at Kawaramachi Nijo",
+     place: "Kawaramachi Nijo",
+     scene: "A CAT knocks a flask off Wagener's bench, and the first chemistry class in Kyoto starts at Kawaramachi Nijo."}
+  - {year: 1872, peg: coin, confidence: high, source: "ja WP: Kyoto Prefectural Univ. of Medicine",
+     event: "The Ryobyoin, Kyoto's first Western hospital, opens in Aoren-in at Awata",
+     place: "Aoren-in, Awata",
+     scene: "Patients pay a COIN at the temple gate of Aoren-in and see a Western doctor at the new Ryobyoin."}
+  - {year: 1874, peg: car, confidence: high, source: "ja WP: Shijo Ohashi",
+     event: "A wrought-iron lattice bridge with a toll replaces the flood-wrecked Shijo bridge",
+     place: "Shijo Ohashi",
+     scene: "A toll man stops each CAR of the parade on the new iron Shijo bridge and takes the fee."}
+  - {year: 1876, peg: cage, confidence: high, source: "ja WP: Kyoto Station (5 Sep 1876)",
+     event: "The railway from Osaka reaches a temporary station at Omiya-dori",
+     place: "Omiya-dori",
+     scene: "A steam engine pulls a CAGE of passengers into the wooden shed at Omiya street, Kyoto's first station."}
+  - {year: 1877, peg: cake, confidence: high, source: "ja WP: Kyoto Station (5 Feb 1877)",
+     event: "Kyoto Station opens with the emperor at the ceremony",
+     place: "Shichijo",
+     scene: "The emperor cuts a CAKE shaped like a locomotive to open the new Kyoto Station at Shichijo."}
+  - {year: 1877, peg: cake, confidence: high, source: "ja WP: Shimadzu Genzo I (6 Dec 1877)",
+     event: "Shimadzu Genzo flies the first manned hydrogen balloon in Japan at the Sento Palace",
+     place: "Sento Gosho",
+     scene: "A giant CAKE-shaped hydrogen balloon lifts a man 36 metres over the Sento Palace before fifty thousand people."}
+  - {year: 1879, peg: cowboy, confidence: high, source: "ja WP: Kyoto Station; Fushimi-ku",
+     event: "The railway goes east from Kyoto to Otani, with Inari Station on the way",
+     place: "Inari Station",
+     scene: "A COWBOY rides the first train east past Fushimi Inari's red gates to the new Inari Station."}
+  - {year: 1880, peg: vase, confidence: high, source: "ja WP: Kyoto Prefectural Univ. of Medicine",
+     event: "The Ryobyoin hospital moves to Kawaramachi Hirokoji",
+     place: "Kawaramachi Hirokoji",
+     scene: "Nurses carry the hospital's medicine VASE from Awata to the new wards at Kawaramachi Hirokoji."}
+  - {year: 1885, peg: waffle, confidence: high, source: "ja WP: Lake Biwa Canal (2 Jun 1885)",
+     event: "Ground is broken for the Lake Biwa Canal",
+     place: "Keage",
+     scene: "Tanabe Sakuro drives a spade into a WAFFLE of earth at Keage, and work on the Lake Biwa Canal begins."}
+  - {year: 1888, peg: fife, confidence: high, source: "Search: Kyoto Pref. cultural property list",
+     event: "The brick Suirokaku aqueduct carries the canal through the grounds of Nanzen-ji",
+     place: "Nanzen-ji",
+     scene: "A FIFE plays through fourteen brick arches as canal water flows over Nanzen-ji's grounds on the Suirokaku."}
+  - {year: 1889, peg: fob, confidence: high, source: "ja WP: Lake Biwa Canal (27 Feb 1889)",
+     event: "Diggers break through the first (Nagara) tunnel of the canal",
+     place: "Canal tunnel 1",
+     scene: "Two digging teams meet in the dark, and a watch FOB on the rope shows the tunnel lines up to the centimetre."}
+  - {year: 1891, peg: boot, confidence: high, source: "ja WP: Lake Biwa Canal (Nov 1891)",
+     event: "The Keage incline starts to carry canal boats on rail cars down the slope",
+     place: "Keage incline",
+     scene: "A canal boat sits in a giant BOOT on rails and rolls down the Keage incline to Nanzen-ji."}
+  - {year: 1894, peg: bear, confidence: high, source: "ja WP: Lake Biwa Canal (25 Sep 1894)",
+     event: "The Kamogawa canal opens from the Lake Biwa Canal south to Fushimi",
+     place: "Kamogawa canal",
+     scene: "A BEAR tows the first boat down the new Kamogawa canal beside the river to Fushimi."}
+  - {year: 1895, peg: bell, confidence: high, source: "ja WP: Lake Biwa Canal (10 Mar 1895)",
+     event: "The Fushimi incline is completed, linking the canal to the Fushimi port",
+     place: "Fushimi incline",
+     scene: "A BELL rings at the top of the Fushimi incline, and the boat cart rolls down to the Fushimi port."}
+  - {year: 1895, peg: bell, confidence: high, source: "ja WP: Kyoto City Tram (1 Apr 1895)",
+     event: "The Kyoto Electric Railway opens its line to the Okazaki exhibition grounds",
+     place: "Okazaki",
+     scene: "The tram BELL clangs from Kiyamachi Nijo to the Okazaki gates as the exhibition crowds ride the new line."}
+  - {year: 1895, peg: bell, confidence: high, source: "ja WP: Kyoto Station (5 Sep 1895)",
+     event: "The Nara Railway opens from Kyoto to Fushimi",
+     place: "Fushimi",
+     scene: "A temple BELL from Nara rides the first Nara Railway train into Kyoto Station from Fushimi."}
+  - {year: 1895, peg: bell, confidence: high, source: "ja WP: Shimadzu Corporation",
+     event: "Shimadzu starts to make storage batteries in Kyoto",
+     place: "Kiyamachi",
+     scene: "A BELL rings on power from the first lead storage battery made in the Shimadzu workshop on Kiyamachi."}
+  - {year: 1897, peg: pig, confidence: high, source: "Search: japanese-wiki-corpus Kyoto Railway",
+     event: "The Kyoto Railway opens from Nijo to Saga",
+     place: "Nijo Station",
+     scene: "A PIG rides the first Kyoto Railway train out of Nijo across the fields to Saga."}
+  - {year: 1897, peg: pig, confidence: high, source: "ja WP: Kyoto Station (16 Nov 1897)",
+     event: "The Kyoto Railway extends from Omiya into Kyoto Station",
+     place: "Kyoto Station",
+     scene: "A PIG pushes the Kyoto Railway's last rail from Omiya into Kyoto Station, and the Saga trains arrive."}
+  - {year: 1897, peg: pig, confidence: high, source: "ja WP: Higashi Hongan-ji",
+     event: "The Honganji waterworks bring canal water to fight fires at Higashi Hongan-ji",
+     place: "Higashi Hongan-ji",
+     scene: "A PIG-shaped bronze nozzle sprays canal water over Higashi Hongan-ji's new roofs in the first fire test."}
+  - {year: 1900, peg: sauce, confidence: high, source: "ja WP: Kyoto City Tram (7 May 1900)",
+     event: "The Kitano tram line opens from Horikawa Nakadachiuri to Shimonomori",
+     place: "Kitano",
+     scene: "A tram slides on spilled SAUCE down the new Kitano line to Shimonomori near the shrine."}
+  - {year: 1904, peg: sewer, confidence: high, source: "ja WP: Kyoto City Tram (28 Dec 1904)",
+     event: "The Nishinotoin line closes the loop of the Kyoto Electric Railway",
+     place: "Nishinotoin",
+     scene: "A tram drives over the last SEWER lid on Nishinotoin street, and the loop round the city is closed."}
+  - {year: 1908, peg: sofa, confidence: high, source: "ja WP: Kyoto City Tram (13 Feb 1908)",
+     event: "Kyoto City gets the permit to build its own tramways",
+     scene: "Mayor Saigo signs the tramway permit on a SOFA in the city office and jumps up to start the work."}
+  - {year: 1909, peg: soap, confidence: high, source: "ja WP: Shimadzu Corporation",
+     event: "Shimadzu completes Japan's first medical X-ray machine",
+     scene: "A bar of SOAP shows its bones on the screen of Shimadzu's first medical X-ray machine in Kyoto."}
+  - {year: 1910, peg: dice, confidence: high, source: "ja WP: Keihan Main Line (15 Apr 1910)",
+     event: "The Keihan line opens from Osaka Tenmabashi to Gojo in Kyoto",
+     place: "Gojo",
+     scene: "A pair of DICE rolls off the first Keihan train at Gojo, the end of the new line from Osaka."}
+  - {year: 1910, peg: dice, confidence: high, source: "ja WP: Keifuku Arashiyama Main Line (25 Mar)",
+     event: "The Arashiyama Electric Railway opens from Shijo Omiya to Arashiyama",
+     place: "Arashiyama",
+     scene: "Tourists throw DICE on the floor of the first tram from Shijo Omiya and win the first view of Arashiyama."}
+  - {year: 1912, peg: tongue, confidence: high, source: "ja WP: Lake Biwa Canal (1 Apr 1912)",
+     event: "The Keage water purification plant starts the city's piped water supply",
+     place: "Keage",
+     scene: "A thirsty TONGUE licks the first tap of clean canal water from the new Keage purification plant."}
+  - {year: 1912, peg: tongue, confidence: high, source: "ja WP: Lake Biwa Canal",
+     event: "The second Lake Biwa Canal is completed in a tunnel beside the first",
+     place: "Keage",
+     scene: "A long stone TONGUE of tunnel licks Lake Biwa water through the hills beside the old canal into Keage."}
+  - {year: 1912, peg: tongue, confidence: high, source: "ja WP: Kyoto City Tram (11 Jun 1912)",
+     event: "The city trams start: Karasuma, Marutamachi, Senbon-Omiya and Shijo lines",
+     place: "Karasuma-dori",
+     scene: "A TONGUE-red city tram rolls down the new wide Karasuma street on the first day of municipal service."}
+  - {year: 1913, peg: tomb, confidence: high, source: "ja WP: Shijo Ohashi (20 Mar 1913)",
+     event: "A wide concrete arch Shijo bridge opens for the trams",
+     place: "Shijo Ohashi",
+     scene: "Builders slide the old iron Shijo bridge into a TOMB in the riverbed and open the wide concrete arch above it."}
+  - {year: 1913, peg: tomb, confidence: high, source: "ja WP: Kamo River (Kyoto)",
+     event: "The Shichijo bridge is completed, the oldest bridge now on the Kamo",
+     place: "Shichijo Ohashi",
+     scene: "A stone TOMB lid becomes the deck of the Shichijo bridge, still the oldest bridge over the Kamo."}
+  - {year: 1913, peg: tomb, confidence: high, source: "Search: en WP Keihan Uji Line (1 Jun 1913)",
+     event: "The Keihan Uji line opens from Chushojima to Uji",
+     place: "Uji",
+     scene: "Crowds ride the new Uji line to the Meiji emperor's TOMB at Momoyama and on to Uji."}
+  - {year: 1914, peg: tower, confidence: high, source: "ja WP: Kyoto Station (15 Aug 1914)",
+     event: "The second Kyoto Station building, in Renaissance style, opens",
+     place: "Kyoto Station",
+     scene: "A clock TOWER rises over the new Renaissance-style Kyoto Station, built for the Taisho enthronement crowds."}
+  - {year: 1914, peg: tower, confidence: high, source: "ja WP: Lake Biwa Canal (Apr, May 1914)",
+     event: "The canal's Ebisugawa and Fushimi power stations start work",
+     place: "Ebisugawa, Fushimi",
+     scene: "Canal water drops down a TOWER of pipes at Ebisugawa and Fushimi and lights the trams of Kyoto."}
+  - {year: 1915, peg: doll, confidence: high, source: "ja WP: Keihan Main Line (27 Oct 1915)",
+     event: "The Keihan line extends north to Sanjo",
+     place: "Sanjo",
+     scene: "A DOLL in a Keihan uniform waves the first train past Gojo and Shijo up to the new Sanjo terminal."}
+  - {year: 1921, peg: ant, confidence: high, source: "ja WP: Kyoto Station (1 Aug 1921)",
+     event: "The new Higashiyama tunnel opens, and the Tokaido line takes a straight route into Kyoto",
+     place: "Higashiyama tunnel",
+     scene: "An ANT colony digs straight through the Higashiyama hills, and Tokaido trains stop going round by Inari."}
+  - {year: 1925, peg: nail, confidence: high, source: "ja WP: Eizan Main Line (27 Sep 1925)",
+     event: "The Eizan electric railway opens from Demachiyanagi to Yase",
+     place: "Demachiyanagi",
+     scene: "A NAIL holds the last rail at Demachiyanagi as the first Eizan train leaves for Yase."}
+  - {year: 1925, peg: nail, confidence: high, source: "ja WP: Eizan Cable (20 Dec 1925)",
+     event: "The Eizan cable car opens from Yase up Mount Hiei",
+     place: "Mount Hiei",
+     scene: "A steel cable wound round a giant NAIL hauls the first car up the steep west face of Mount Hiei."}
+  - {year: 1926, peg: nacho, confidence: high, source: "ja WP: Kyoto University (Oct 1926)",
+     event: "Kyoto Imperial University sets up its first research institute, the Institute for Chemical Research",
+     scene: "A chemist heats a NACHO in a test tube at the new Institute for Chemical Research."}
+  - {year: 1928, peg: knife, confidence: high, source: "ja WP: Hankyu Kyoto Main Line (1 Nov 1928)",
+     event: "The Shin-Keihan railway reaches Kyoto Saiin from Osaka",
+     place: "Saiin",
+     scene: "A KNIFE cuts the tape at Saiin as the fast Shin-Keihan trains from Osaka reach west Kyoto."}
+  - {year: 1928, peg: knife, confidence: high, source: "ja WP: Kyoto Station (15 Nov 1928)",
+     event: "The Nara Electric Railway opens from Kyoto to Momoyama-goryomae",
+     place: "Kyoto Station",
+     scene: "A KNIFE slices a path south from Kyoto Station, and the Nara Electric Railway runs to Momoyama."}
+  - {year: 1928, peg: knife, confidence: high, source: "ja WP: Kyoto City Bus (10 May 1928)",
+     event: "Kyoto City buses start between Demachiyanagi and the Botanical Garden",
+     place: "Demachiyanagi",
+     scene: "A KNIFE-thin city bus squeezes through Demachiyanagi on Kyoto's first municipal bus route."}
+  - {year: 1929, peg: knob, confidence: high, source: "ja WP: Eizan Main Line (20 Dec 1929)",
+     event: "The Kurama electric railway is completed to Kurama",
+     place: "Kurama",
+     scene: "A tengu turns a door KNOB at Kurama Station and lets the first through train in from Demachiyanagi."}
+  - {year: 1929, peg: knob, confidence: high, source: "ja WP: Kwasan Observatory (Oct 1929)",
+     event: "Kyoto Imperial University opens the Kwasan Observatory in Yamashina",
+     place: "Kwasan, Yamashina",
+     scene: "Yamamoto Issei turns the KNOB of the new dome on Kwasan hill, and the telescope swings to the stars."}
+  - {year: 1931, peg: moth, confidence: high, source: "ja WP: Hankyu Kyoto Main Line (31 Mar 1931)",
+     event: "The Shin-Keihan line runs underground from Saiin to Omiya, the first subway in Kansai",
+     place: "Omiya",
+     scene: "A MOTH follows the train's lamp into the tunnel under Shijo street, Kansai's first underground railway."}
+  - {year: 1931, peg: moth, confidence: high, source: "ja WP: Lake Biwa Canal (28 Mar 1931)",
+     event: "The Fushimi lock and new drainage channel are completed",
+     place: "Fushimi",
+     scene: "A MOTH rides a canal boat down as the new Fushimi lock gates fill and lower it to the river."}
+  - {year: 1932, peg: moon, confidence: high, source: "ja WP: Kyoto City Tram (1 Apr 1932)",
+     event: "Kyoto opens a trolleybus line from Shijo Omiya to Nishioji Shijo",
+     place: "Shijo Omiya",
+     scene: "A trolleybus hangs its poles on the wires like a crescent MOON and glides from Shijo Omiya without rails."}
+  - {year: 1934, peg: hammer, confidence: high, source: "ja WP: Shimadzu Corporation",
+     event: "Shimadzu completes Japan's first spectrograph",
+     scene: "A HAMMER strikes the spark gap, and Shimadzu's first Japanese spectrograph splits its light into lines."}
+  - {year: 1936, peg: match, confidence: medium, source: "ja WP: Lake Biwa Canal (Aug 1936)",
+     event: "The Yamashina water purification plant starts part supply",
+     place: "Yamashina",
+     scene: "A MATCH flame shows clear water at the first Yamashina filter bed as the east of the city gets new supply."}
+  - {year: 1942, peg: rhino, confidence: high, source: "ja WP: Lake Biwa Canal (1 Apr 1942)",
+     event: "The city's canal power stations pass to the state-run Kansai Haiden",
+     place: "Keage",
+     scene: "A RHINO in a state uniform shoulders the city out of the Keage power station and takes the turbines."}
+  - {year: 1943, peg: ram, confidence: high, source: "ja WP: Lake Biwa Canal (13 Aug 1943)",
+     event: "The Fushimi incline stops working",
+     place: "Fushimi incline",
+     scene: "A RAM butts the last boat cart to a stop at the top of the Fushimi incline, and it never runs again."}
+  - {year: 1945, peg: railway, confidence: high, source: "ja WP: Lake Biwa Canal (23 Oct 1945)",
+     event: "The Fushimi water purification plant starts to supply water",
+     place: "Fushimi",
+     scene: "A RAILWAY of pipes from the new Fushimi purification plant brings tap water to southern Kyoto."}
+  # religion
+  - {year: 1868, peg: chef, confidence: high, source: "ja WP: Yasaka Shrine",
+     event: "Separation of Buddhism: Gion-sha loses its temple and becomes Yasaka Shrine",
+     place: "Yasaka Shrine",
+     scene: "A CHEF chops the Buddhist Yakushi hall out of Gion-sha, and the shrine gets its new name, Yasaka."}
+  - {year: 1868, peg: chef, confidence: high, source: "ja WP: Shiramine Jingu (6 Sep 1868)",
+     event: "Shiramine Shrine is founded for the spirit of Emperor Sutoku, brought from Sakaide",
+     place: "Shiramine Jingu",
+     scene: "A CHEF carries Emperor Sutoku's angry spirit from Sakaide in a covered pot and sets it down at Shiramine."}
+  - {year: 1868, peg: chef, confidence: high, source: "ja WP: Kyoto Ryozen Gokoku (Keio 4/5/10)",
+     event: "A decree founds the Ryozen shrine on the Higashiyama hill for those who died for the Restoration",
+     place: "Ryozen",
+     scene: "A CHEF lays out offerings for Sakamoto Ryoma and the Restoration dead at the new Ryozen shrine."}
+  - {year: 1873, peg: comb, confidence: high, source: "ja WP: Shiramine Jingu (24 Dec 1873)",
+     event: "The spirit of Emperor Junnin is brought from Awaji to Shiramine Shrine",
+     place: "Shiramine Jingu",
+     scene: "A priest combs the hair of Emperor Junnin's image with a golden COMB as his spirit arrives from Awaji."}
+  - {year: 1880, peg: vase, confidence: high, source: "ja WP: Toyokuni Shrine (Kyoto)",
+     event: "Toyokuni Shrine to Hideyoshi is rebuilt on the old Great Buddha Hall site",
+     place: "Hokoji",
+     scene: "Hideyoshi's gourd VASE crowns the new main hall of Toyokuni Shrine on the old Great Buddha site."}
+  - {year: 1880, peg: vase, confidence: high, source: "ja WP: Takeisao Shrine (Sep 1880)",
+     event: "Kenkun Shrine to Oda Nobunaga moves to Funaokayama",
+     place: "Funaokayama",
+     scene: "Priests carry Nobunaga's spirit up Funaokayama in a VASE to the new Kenkun Shrine."}
+  - {year: 1880, peg: vase, confidence: high, source: "ja WP: Higashi Hongan-ji (1-2 Oct 1880)",
+     event: "Higashi Hongan-ji starts to rebuild its Founder's and Amida halls, burnt in the Kinmon fire",
+     place: "Higashi Hongan-ji",
+     scene: "A carpenter breaks a sake VASE on the first beam, and Higashi Hongan-ji starts to rebuild its giant halls."}
+  - {year: 1886, peg: fish, confidence: high, source: "ja WP: Doshisha University (Jun 1886)",
+     event: "Doshisha Chapel, the oldest Protestant brick chapel in Japan, is dedicated",
+     place: "Doshisha Imadegawa",
+     scene: "A Christian FISH sign shines in the rose window of the new brick Doshisha Chapel on Imadegawa."}
+  - {year: 1890, peg: bees, confidence: medium, source: "Search: gcatholic; WP St Francis Xavier Cathedral",
+     event: "Father Villion builds the wooden St Francis Xavier church at Kawaramachi",
+     place: "Kawaramachi Sanjo",
+     scene: "BEES build a comb in the Baroque towers of Father Villion's new wooden church at Kawaramachi."}
+  - {year: 1894, peg: bear, confidence: high, source: "ja WP: Rokuon-ji",
+     event: "Kinkaku-ji opens its garden and golden pavilion to paying visitors",
+     place: "Kinkaku-ji",
+     scene: "A BEAR sells tickets at the gate of Kinkaku-ji, now open to the paying public."}
+  - {year: 1895, peg: bell, confidence: high, source: "ja WP: Higashi Hongan-ji",
+     event: "Higashi Hongan-ji finishes its new Founder's Hall and Amida Hall",
+     place: "Higashi Hongan-ji",
+     scene: "A great BELL rings over the finished Founder's Hall, one of the biggest wooden buildings in the world."}
+  - {year: 1895, peg: bell, confidence: high, source: "ja WP: Jidai Matsuri (25 Oct 1895)",
+     event: "The first Jidai Matsuri procession of costumes from each age marches to Heian Shrine",
+     place: "Heian Shrine",
+     scene: "A BELL leads the first Jidai Matsuri, six columns in the dress of each age, from the palace to Heian Shrine."}
+  - {year: 1898, peg: beehive, confidence: high, source: "ja WP: St Agnes' Church (Kyoto)",
+     event: "St Agnes' Church (Gardiner) is completed for the Episcopal church and Heian Jogakuin",
+     place: "Karasuma Shimodachiuri",
+     scene: "Gardiner sets a BEEHIVE in the Gothic brick bell tower of the new St Agnes' Church on Karasuma."}
+  - {year: 1898, peg: beehive, confidence: high, source: "ja WP: Toyokuni Shrine (Kyoto)",
+     event: "Hideyoshi's 300th memorial: a great stone stupa crowns his tomb on Amidagamine",
+     place: "Amidagamine",
+     scene: "Pilgrims carry a BEEHIVE up 500 steps of Amidagamine to the new stone stupa on Hideyoshi's grave."}
+  - {year: 1903, peg: sumo, confidence: high, source: "ja WP: Kyoto Orthodox Church (10 May 1903)",
+     event: "The Kyoto Orthodox Annunciation church is consecrated",
+     place: "Yanaginobanba",
+     scene: "A SUMO wrestler hoists the bells into the wooden Orthodox church at Yanaginobanba for its consecration."}
+  - {year: 1904, peg: sewer, confidence: high, source: "ja WP: Rokuon-ji (1904-1906)",
+     event: "Kinkaku is taken apart for its first great repair",
+     place: "Kinkaku-ji",
+     scene: "Carpenters lower the golden phoenix of Kinkaku into a SEWER pipe crate as they take the pavilion apart for repair."}
+  - {year: 1913, peg: tomb, confidence: high, source: "ja WP: Yasaka Shrine",
+     event: "Yasaka Shrine's West Gate is moved back for the widening of Shijo street",
+     place: "Yasaka Shrine",
+     scene: "Workers slide the red West Gate of Yasaka off its TOMB-stone base and set it six metres back."}
+  - {year: 1922, peg: nun, confidence: high, source: "ja WP: Koryu-ji",
+     event: "Koryu-ji builds a treasure hall for Prince Shotoku's 1300th memorial",
+     place: "Koryu-ji",
+     scene: "A NUN unlocks the new treasure hall of Koryu-ji and shows the thinking Miroku to the crowd."}
+  - {year: 1928, peg: knife, confidence: high, source: "ja WP: Okazaki Park (12 Oct 1928)",
+     event: "The giant concrete torii of Heian Shrine is put up over the Okazaki avenue",
+     place: "Okazaki",
+     scene: "A KNIFE cuts the ropes, and the giant concrete torii stands over the Okazaki avenue to Heian Shrine."}
+  - {year: 1939, peg: map, confidence: high, source: "ja WP: Kyoto Ryozen Gokoku (1 Apr 1939)",
+     event: "The Ryozen shrine is renamed Kyoto Ryozen Gokoku Shrine",
+     place: "Ryozen",
+     scene: "A priest pastes the new name 'Gokoku' over the old one on the shrine MAP at Ryozen."}
+  - {year: 1944, peg: warrior, confidence: high, source: "ja WP: Jidai Matsuri",
+     event: "The Jidai Matsuri stops for the war and does not march again until after the war",
+     place: "Heian Shrine",
+     scene: "A WARRIOR of the procession hangs up his costume armour at Heian Shrine and leaves for the real war."}
+  # arts
+  - {year: 1872, peg: coin, confidence: high, source: "ja WP: Miyako Odori (20 Apr 1872)",
+     event: "The first Miyako Odori, the Gion geiko's spring dance for the Kyoto Exposition",
+     place: "Gion Shinbashi",
+     scene: "Gion geiko dance in a ring and toss a COIN to the exposition visitors at the first Miyako Odori."}
+  - {year: 1872, peg: coin, confidence: high, source: "ja WP: Kamogawa Odori",
+     event: "The first Kamogawa Odori, the Pontocho geiko's dance for the Kyoto Exposition",
+     place: "Pontocho",
+     scene: "Pontocho geiko spin a COIN-shaped fan by the Kamo River at the first Kamogawa Odori."}
+  - {year: 1873, peg: comb, confidence: high, source: "ja WP: Miyako Odori",
+     event: "The Miyako Odori moves into a dance hall built in Kennin-ji's Seijin-in",
+     place: "Kennin-ji",
+     scene: "Geiko fix their hair with a COMB in the new dance hall made from Kennin-ji's Seijin-in subtemple."}
+  - {year: 1877, peg: cake, confidence: high, source: "ja WP: Kyoto Gyoen",
+     event: "Kyoto Prefecture starts to clear the empty court nobles' mansions round the Imperial Palace into a park",
+     place: "Kyoto Gyoen",
+     scene: "Workers slice the empty noble mansions off the palace like a CAKE and lay out the gravel Gyoen park."}
+  - {year: 1890, peg: bees, confidence: high, source: "ja WP: Doshisha University (Jul 1890)",
+     event: "Harris Science Hall is completed at Doshisha",
+     place: "Doshisha Imadegawa",
+     scene: "BEES buzz round the chemistry glass in the new brick Harris Science Hall at Doshisha."}
+  - {year: 1892, peg: piano, confidence: high, source: "ja WP: Minamiza",
+     event: "The Kitagawa theatre closes for the widening of Shijo; Minamiza stays the last Shijo theatre",
+     place: "Shijo",
+     scene: "Movers roll the Kitagawa theatre's PIANO into Shijo street, and only Minamiza still plays on the corner."}
+  - {year: 1893, peg: palm, confidence: high, source: "ja WP: Doshisha University (Nov 1893)",
+     event: "Clark Memorial Hall, the Doshisha theology building, is completed",
+     place: "Doshisha Imadegawa",
+     scene: "A PALM tree grows up the German-style spire of the new Clark Memorial Hall at Doshisha."}
+  - {year: 1896, peg: peach, confidence: high, source: "ja WP: Murin-an",
+     event: "Yamagata Aritomo's villa Murin-an and its canal-fed garden by Ogawa Jihei are completed",
+     place: "Murin-an, Nanzen-ji",
+     scene: "Ogawa Jihei lets canal water run past a PEACH tree in Yamagata's new Murin-an garden."}
+  - {year: 1897, peg: pig, confidence: high, source: "ja WP: Kyoto National Museum (May 1897)",
+     event: "The Imperial Kyoto Museum opens in Katayama Tokuma's brick hall",
+     place: "Shichijo, Higashiyama",
+     scene: "A PIG in a top hat cuts the ribbon of Katayama's brick Imperial Kyoto Museum at Shichijo."}
+  - {year: 1902, peg: sun, confidence: high, source: "ja WP: Pontocho Kaburenjo (Jun 1902)",
+     event: "The first wooden Pontocho Kaburenjo dance hall is completed",
+     place: "Pontocho",
+     scene: "The SUN sets over the Kamo as geiko open the first wooden Pontocho Kaburenjo."}
+  - {year: 1906, peg: sushi, confidence: high, source: "ja WP: Minamiza",
+     event: "Shochiku buys the Minamiza theatre and runs it from then on",
+     place: "Minamiza",
+     scene: "The Shochiku brothers pay for the Minamiza theatre with a tray of SUSHI and take over the stage."}
+  - {year: 1909, peg: soap, confidence: high, source: "ja WP: Chorakukan",
+     event: "Tobacco king Murai Kichibei's villa Chorakukan (Gardiner) is completed by Maruyama Park",
+     place: "Maruyama Park",
+     scene: "Murai Kichibei washes his tobacco hands with perfumed SOAP in the marble bathroom of his new Chorakukan."}
+  - {year: 1909, peg: soap, confidence: high, source: "ja WP: Kyoto Prefectural Library",
+     event: "The Kyoto Prefectural Library moves into Takeda Goichi's brick building at Okazaki",
+     place: "Okazaki",
+     scene: "Takeda Goichi carves the reading room of the new Okazaki library out of a giant bar of SOAP."}
+  - {year: 1913, peg: tomb, confidence: high, source: "ja WP: Minamiza",
+     event: "Minamiza is rebuilt as a large wooden theatre of over a thousand seats",
+     place: "Minamiza",
+     scene: "Actors carry the old Minamiza to a TOMB and open the big new wooden theatre on the same corner."}
+  - {year: 1913, peg: tomb, confidence: high, source: "ja WP: Miyako Odori; Gion Kobu Kaburenjo",
+     event: "The Gion Kobu Kaburenjo is built, the home of the Miyako Odori from then on",
+     place: "Gion Kobu Kaburenjo",
+     scene: "Geiko dance out of an old TOMB of a hall into the new Gion Kobu Kaburenjo for the Miyako Odori."}
+  - {year: 1918, peg: dove, confidence: medium, source: "Search: Nikkatsu Daishogun studio (1918)",
+     event: "Nikkatsu opens its Daishogun film studio in Kyoto",
+     place: "Daishogun",
+     scene: "A DOVE flies out of the camera at the new Nikkatsu Daishogun studio, where Kyoto's period films start."}
+  - {year: 1921, peg: ant, confidence: medium, source: "Search: Makino Educational Films (Jun 1921)",
+     event: "Makino Shozo opens his film studio in the grounds of Toji-in",
+     place: "Toji-in",
+     scene: "Makino Shozo films an ANT army of samurai extras in the garden of Toji-in temple."}
+  - {year: 1923, peg: gnome, confidence: medium, source: "Search: Shochiku Kyoto Studio (Shimogamo 1923)",
+     event: "Shochiku opens its Shimogamo film studio after the earthquake wrecks Kamata",
+     place: "Shimogamo",
+     scene: "A GNOME carries Shochiku's cameras from shaken Kamata to the new Shimogamo studio by the Tadasu forest."}
+  - {year: 1924, peg: hanger, confidence: high, source: "ja WP: Kyoto National Museum",
+     event: "The imperial museum is given to Kyoto City and becomes the Onshi Kyoto Museum",
+     place: "Shichijo, Higashiyama",
+     scene: "A palace official hangs the museum's key on a city HANGER, and the Onshi Kyoto Museum belongs to Kyoto."}
+  - {year: 1925, peg: nail, confidence: high, source: "Kyoto Univ.: Clock Tower (Takeda Goichi)",
+     event: "Kyoto Imperial University's clock tower main building (Takeda Goichi) is completed",
+     place: "Yoshida",
+     scene: "Takeda Goichi drives the last NAIL into the 31-metre clock tower, and the Yoshida clock starts to tick."}
+  - {year: 1926, peg: nacho, confidence: medium, source: "Search: Kyoto city media centre (Banzuma 1926)",
+     event: "Bando Tsumasaburo builds his own film studio at Uzumasa",
+     place: "Uzumasa",
+     scene: "Star swordsman Bando Tsumasaburo slices a NACHO in one stroke on the set of his new Uzumasa studio."}
+  - {year: 1927, peg: ink, confidence: high, source: "ja WP: Tohkasaikan (Vories; opens 1927)",
+     event: "Vories's Spanish-style Yanoya restaurant building opens at the Shijo bridge",
+     place: "Shijo Ohashi west end",
+     scene: "Vories draws the Spanish facade in INK, and the Yanoya restaurant opens with its new Otis lift by the Shijo bridge."}
+  - {year: 1927, peg: ink, confidence: high, source: "ja WP: Pontocho Kaburenjo (Mar 1927)",
+     event: "The concrete Pontocho Kaburenjo is completed",
+     place: "Pontocho",
+     scene: "Geiko write the program in INK on the opening day of the new concrete Pontocho Kaburenjo."}
+  - {year: 1928, peg: knife, confidence: medium, source: "Search: Nikkatsu history (Apr 1928)",
+     event: "Nikkatsu opens its Uzumasa studio",
+     place: "Uzumasa",
+     scene: "A stage KNIFE flashes on the first set of the Nikkatsu Uzumasa studio, the start of Kyoto's film town."}
+  - {year: 1929, peg: knob, confidence: high, source: "ja WP: Minamiza (25 Nov 1929)",
+     event: "The new concrete Minamiza in Momoyama style opens",
+     place: "Minamiza",
+     scene: "A kabuki actor turns the KNOB of the new Minamiza's stage door on opening night."}
+  - {year: 1932, peg: moon, confidence: high, source: "Search: Kyoto city heritage report (Vories, 1932)",
+     event: "Vories's Tudor-style Daimaru Villa is completed for Shimomura Shotaro",
+     place: "Karasuma Marutamachi",
+     scene: "A full MOON shines on the Tudor gables of Shimomura's new Daimaru Villa across from the palace."}
+  - {year: 1933, peg: mummy, confidence: high, source: "ja WP: Kyoto City KYOCERA Museum of Art",
+     event: "The Kyoto City Museum of Art opens at Okazaki for the Showa enthronement",
+     place: "Okazaki",
+     scene: "A MUMMY in a crown roof unwraps itself at Okazaki as the new municipal art museum opens."}
+  - {year: 1937, peg: mug, confidence: high, source: "Search: Kyoto City heritage list (Kawai house)",
+     event: "Potter Kawai Kanjiro builds his house and workshop at Gojozaka",
+     place: "Gojozaka",
+     scene: "Kawai Kanjiro fires a MUG in his climbing kiln at Gojozaka beside the house he designed himself."}
+  # economy
+  - {year: 1871, peg: cat, confidence: high, source: "ja WP: Kyoto Exhibition (10 Oct 1871)",
+     event: "The first exhibition in Japan opens at Nishi Hongan-ji",
+     place: "Nishi Hongan-ji",
+     scene: "A CAT walks among the Chinese bowls and Western clocks at Japan's first exhibition in Nishi Hongan-ji."}
+  - {year: 1872, peg: coin, confidence: high, source: "ja WP: Kyoto Exhibition",
+     event: "The Kyoto Exposition Company holds the first numbered Kyoto Exposition and invites foreigners",
+     place: "Nishi Hongan-ji, Kennin-ji, Chion-in",
+     scene: "A foreign visitor drops a silver COIN at the gate of the first Kyoto Exposition in Kennin-ji."}
+  - {year: 1872, peg: coin, confidence: high, source: "Search: Embassy of Japan in France; NDL",
+     event: "Kyoto Prefecture sends three Nishijin weavers to Lyon to learn the Jacquard loom",
+     place: "Nishijin",
+     scene: "Three Nishijin weavers pay their fare in COIN and sail to Lyon to bring home the Jacquard loom."}
+  - {year: 1875, peg: eagle, confidence: high, source: "ja WP: Shimadzu Genzo I (31 Mar 1875)",
+     event: "Shimadzu Genzo founds Shimadzu, a maker of science teaching apparatus, on Kiyamachi",
+     place: "Kiyamachi Nijo",
+     scene: "An EAGLE perches on Shimadzu Genzo's first workshop on Kiyamachi and watches him build physics apparatus."}
+  - {year: 1879, peg: cowboy, confidence: high, source: "ja WP: Kyoto Shimbun (9 Jun 1879)",
+     event: "Kyoto Shoji Jinpo, the first paper of the later Kyoto Shimbun, is founded",
+     scene: "A COWBOY throws the first copy of Kyoto Shoji Jinpo onto a merchant's porch."}
+  - {year: 1887, peg: fox, confidence: high, source: "ja WP: Kyoto Electric Light (Nov 1887)",
+     event: "Kyoto Electric Light Company is founded",
+     place: "Takase River",
+     scene: "A FOX signs the papers of the new Kyoto Electric Light Company by the Takase River."}
+  - {year: 1888, peg: fife, confidence: high, source: "ja WP: Kyoto Hotel Okura",
+     event: "Maeda Matakichi opens the inn Tokiwa, the start of the Kyoto Hotel",
+     place: "Nijo bridge",
+     scene: "Maeda Matakichi plays a FIFE at the door of his new inn Tokiwa by the Nijo bridge."}
+  - {year: 1889, peg: fob, confidence: high, source: "ja WP: Kyoto Electric Light (21 Jul 1889)",
+     event: "Kyoto Electric Light starts to supply power, the fourth power company in Japan",
+     place: "Takase River",
+     scene: "A watch FOB glows as Kyoto Electric Light switches on the first city lamps by the Takase River."}
+  - {year: 1890, peg: bees, confidence: high, source: "ja WP: Kyoto Hotel Okura",
+     event: "The Western-style Tokiwa Hotel opens at Kawaramachi Oike",
+     place: "Kawaramachi Oike",
+     scene: "BEES make honey for the foreign guests' breakfast at the new Western Tokiwa Hotel at Kawaramachi Oike."}
+  - {year: 1895, peg: bell, confidence: high, source: "ja WP: National Industrial Exhibitions",
+     event: "The Fourth National Industrial Exhibition runs at Okazaki and draws over a million visitors",
+     place: "Okazaki",
+     scene: "A BELL counts each visitor through the Okazaki gates of the Fourth Industrial Exhibition: over a million rings."}
+  - {year: 1895, peg: bell, confidence: high, source: "ja WP: Kyoto Hotel Okura",
+     event: "The Tokiwa Hotel reopens as the Kyoto Hotel",
+     place: "Kawaramachi Oike",
+     scene: "A desk BELL rings under the new sign: the Tokiwa is now the Kyoto Hotel."}
+  - {year: 1897, peg: pig, confidence: high, source: "ja WP: Kyoto Exhibition",
+     event: "The exhibition's industry hall is moved to become the Kyoto Exhibition Hall",
+     place: "Okazaki",
+     scene: "A PIG pulls the industry hall of the old exhibition on rollers to its new place as the Exhibition Hall."}
+  - {year: 1900, peg: sauce, confidence: medium, source: "en WP: Timeline of Kyoto",
+     event: "The Miyako Hotel opens at Keage",
+     place: "Keage",
+     scene: "A chef pours SAUCE for the first guests of the Miyako Hotel on the hill at Keage."}
+  - {year: 1906, peg: sushi, confidence: high, source: "ja WP: Museum of Kyoto (annex)",
+     event: "The Bank of Japan Kyoto Branch (Tatsuno Kingo) is completed on Sanjo",
+     place: "Sanjo Takakura",
+     scene: "Tatsuno Kingo stacks red and white bricks like SUSHI into the new Bank of Japan Kyoto branch on Sanjo."}
+  - {year: 1909, peg: soap, confidence: medium, source: "en WP: Timeline of Kyoto",
+     event: "The Kyoto Commercial Museum opens",
+     scene: "Kyoto merchants line up SOAP-smooth lacquer and silk samples in the new Commercial Museum."}
+  - {year: 1912, peg: tongue, confidence: medium, source: "Search: Walkerplus (Daimaru Kyoto)",
+     event: "Daimaru opens its Kyoto department store at Shijo Takakura",
+     place: "Shijo Takakura",
+     scene: "A shop girl licks her TONGUE and counts the first sale at the new Daimaru store on Shijo."}
+  - {year: 1915, peg: doll, confidence: medium, source: "Search: Kyoto Pref. guide; NDL report",
+     event: "The Taisho Enthronement Kyoto Exposition is held for the enthronement",
+     scene: "A DOLL in court robes greets visitors at the Kyoto exposition for the Taisho enthronement."}
+  - {year: 1917, peg: dog, confidence: high, source: "ja WP: Shimadzu Corporation",
+     event: "Shimadzu becomes a joint-stock company and spins off its battery works as Nippon Denchi (GS)",
+     scene: "A DOG carries the battery division out of Shimadzu in its mouth, and Nippon Denchi starts on its own."}
+  - {year: 1918, peg: dove, confidence: high, source: "ja WP: Kyoto City Tram (1 Jul 1918)",
+     event: "Kyoto City buys the Kyoto Electric Railway and joins its lines to the city trams",
+     scene: "A DOVE carries the deed of the old Kyoto Electric Railway into the city office."}
+  - {year: 1918, peg: dove, confidence: high, source: "ja WP: Kyoto Exhibition (1 Apr-31 May 1918)",
+     event: "The last Kyoto Exposition runs at the Okazaki industry hall",
+     place: "Okazaki",
+     scene: "A DOVE flies out of the Okazaki hall as the Kyoto Exposition closes for the last time."}
+  - {year: 1927, peg: ink, confidence: high, source: "ja WP: Kyoto Central Wholesale Market (11 Dec 1927)",
+     event: "The Kyoto Central Wholesale Market opens at Shichijo, the first in Japan",
+     place: "Shichijo Senbon",
+     scene: "Auctioneers mark INK prices on fish boxes on the first day of Japan's first central wholesale market."}
+  - {year: 1928, peg: knife, confidence: high, source: "ja WP: Kyoto Hotel Okura (Feb, Nov 1928)",
+     event: "The Kyoto Hotel opens a seven-storey concrete annex and the Kyoto Station Hotel",
+     place: "Kawaramachi Oike",
+     scene: "A chef's KNIFE slices the ribbon of the Kyoto Hotel's seven-storey annex for the enthronement guests."}
+  - {year: 1929, peg: knob, confidence: high, source: "ja WP: NISSHA",
+     event: "Suzuki Naoki starts the printing works that becomes Nissha",
+     scene: "Suzuki Naoki turns the KNOB of his first printing press in Kyoto, and Nissha begins."}
+  - {year: 1934, peg: hammer, confidence: medium, source: "en WP: Timeline of Kyoto",
+     event: "The Salon de the Francois cafe opens by the Takase River",
+     place: "Shijo Kiyamachi",
+     scene: "A HAMMER hangs the Italian Baroque sign on Francois, the new cafe for students and artists by the Takase."}
+  - {year: 1942, peg: rhino, confidence: high, source: "ja WP: Kyoto Shimbun (1 Apr 1942)",
+     event: "Two papers merge into the Kyoto Shimbun under wartime press control",
+     scene: "A censor RHINO sits on the Hinode and Nichinichi papers until they merge into one Kyoto Shimbun."}
+  - {year: 1942, peg: rhino, confidence: high, source: "ja WP: Keifuku Arashiyama Main Line (2 Mar 1942)",
+     event: "Keifuku Electric Railroad takes over the Arashiyama and Eizan lines from Kyoto Electric Light",
+     place: "Arashiyama",
+     scene: "A RHINO in Keifuku colours pulls the Arashiyama and Eizan trams away from the power company."}
+  - {year: 1944, peg: warrior, confidence: high, source: "en WP: Murata Manufacturing (Oct 1944)",
+     event: "Murata Akira founds Murata Manufacturing in Kyoto",
+     scene: "A WARRIOR's radio works on the ceramic capacitors that Murata Akira starts to make in his Kyoto workshop."}
+  - {year: 1945, peg: railway, confidence: high, source: "ja WP: Horiba (Oct 1945)",
+     event: "Horiba Masao founds the Horiba Radio Laboratory in Shimogyo",
+     place: "Shimogyo",
+     scene: "Student Horiba Masao builds a pH meter from RAILWAY scrap in his new Shimogyo radio laboratory."}
+  # society
+  - {year: 1869, peg: ship, confidence: high, source: "ja WP: Bangumi schools",
+     event: "Kyoto's town wards open 64 bangumi elementary schools, the first in Japan",
+     scene: "Each town ward launches a SHIP of children into one of the 64 new bangumi schools."}
+  - {year: 1869, peg: ship, confidence: high, source: "ja WP: Ritsumeikan University",
+     event: "Saionji Kinmochi opens the private school Ritsumeikan; the prefecture closes it the next year",
+     scene: "Saionji launches a paper SHIP called Ritsumeikan from his Kyoto house, and officials sink it a year later."}
+  - {year: 1870, peg: goose, confidence: medium, source: "ja WP: Rakuhoku High School (7 Dec, Meiji 3)",
+     event: "The Kyoto Prefectural Middle School opens north of Nijo Castle",
+     place: "North of Nijo Castle",
+     scene: "A GOOSE leads the first pupils into the old governor's mansion north of Nijo, the new middle school."}
+  - {year: 1872, peg: coin, confidence: high, source: "ja WP: Shinkyogoku",
+     event: "Makimura Masanao lays out Shinkyogoku, a street of shops and shows on temple land",
+     place: "Shinkyogoku",
+     scene: "Makimura drops a COIN into each new stall as he lays out Shinkyogoku on old temple ground."}
+  - {year: 1872, peg: coin, confidence: high, source: "ja WP: Nyokoba",
+     event: "The Shin'ei school and Nyokoba for girls opens at the Marutamachi bridge",
+     place: "Marutamachi bridge",
+     scene: "Girls earn a COIN for each stitch learned at the new Nyokoba school by the Marutamachi bridge."}
+  - {year: 1873, peg: comb, confidence: high, source: "ja WP: Kyoto Prefectural Library",
+     event: "The Shushokan, a public library, opens at Sanjo Takakura",
+     place: "Sanjo Takakura",
+     scene: "A reader runs a COMB through the pages of the first public library of Kyoto at Sanjo Takakura."}
+  - {year: 1876, peg: cage, confidence: high, source: "ja WP: Doshisha University (Sep 1876)",
+     event: "Doshisha moves to the old Satsuma mansion site at Imadegawa",
+     place: "Imadegawa",
+     scene: "Niijima opens the CAGE, and his students fly from Teramachi to new buildings on the Satsuma site at Imadegawa."}
+  - {year: 1876, peg: cage, confidence: high, source: "ja WP: Kyoto Univ. of Education",
+     event: "The Kyoto Prefectural Normal School for teachers is founded",
+     scene: "Trainee teachers practise on a CAGE of noisy parrots at the new Kyoto Normal School."}
+  - {year: 1877, peg: cake, confidence: high, source: "ja WP: Doshisha University (Apr 1877)",
+     event: "Doshisha opens a girls' school",
+     place: "Imadegawa",
+     scene: "Girls share a CAKE on the first day of the Doshisha Girls' School at Imadegawa."}
+  - {year: 1879, peg: cowboy, confidence: high, source: "ja WP: Ryukoku University",
+     event: "Nishi Hongan-ji's Daikyoko school buildings are completed at Shichijo Omiya",
+     place: "Shichijo Omiya",
+     scene: "A COWBOY ropes the white stone columns of the new Daikyoko school at Shichijo Omiya."}
+  - {year: 1880, peg: vase, confidence: high, source: "ja WP: Kyoto City Univ. of Arts (Jul 1880)",
+     event: "The Kyoto Prefectural Painting School, the first public art school in Japan, opens in the palace grounds",
+     place: "Kyoto Gyoen",
+     scene: "Students paint their first VASE in a palace pavilion at the new Kyoto Painting School."}
+  - {year: 1886, peg: fish, confidence: medium, source: "en WP: Timeline of Kyoto",
+     event: "Maruyama Park opens on old temple land below Higashiyama",
+     place: "Maruyama Park",
+     scene: "A carp FISH jumps in the pond of the new Maruyama Park under the weeping cherry."}
+  - {year: 1889, peg: fob, confidence: high, source: "ja WP: Third Higher School (Sep 1889)",
+     event: "The Third Higher Middle School moves from Osaka to Yoshida",
+     place: "Yoshida",
+     scene: "A student swings his watch FOB as the school marches from Osaka into the new Third Higher School at Yoshida."}
+  - {year: 1895, peg: bell, confidence: high, source: "ja WP: St Agnes' Church (Kyoto)",
+     event: "St Agnes' School moves from Osaka to Kyoto and becomes Heian Jogakuin",
+     place: "Karasuma Shimodachiuri",
+     scene: "A school BELL rings as St Agnes' girls arrive from Osaka and the school becomes Heian Jogakuin."}
+  - {year: 1899, peg: pipe, confidence: medium, source: "ja WP: Kyoto Institute of Technology",
+     event: "The Kyoto Sericulture Training School is founded",
+     scene: "A silkworm crawls out of a PIPE onto the mulberry trays of the new Kyoto Sericulture School."}
+  - {year: 1900, peg: sauce, confidence: high, source: "ja WP: Ritsumeikan University",
+     event: "Nakagawa Kojuro opens the Kyoto Hosei night school, the start of Ritsumeikan University",
+     scene: "Night students eat noodles in SAUCE between law classes at the Kyoto Hosei School in a rented restaurant."}
+  - {year: 1902, peg: sun, confidence: high, source: "ja WP: Kyoto Institute of Technology",
+     event: "The Kyoto Higher School of Arts and Crafts is founded",
+     scene: "Students print a red SUN on silk in the first design class of the Kyoto Higher School of Arts and Crafts."}
+  - {year: 1903, peg: sumo, confidence: high, source: "ja WP: Kyoto City Zoo (1 Apr 1903)",
+     event: "The Kyoto City Zoo, the second zoo in Japan, opens at Okazaki",
+     place: "Okazaki",
+     scene: "A SUMO wrestler pushes open the gate of the new Okazaki zoo, and the first visitors meet the animals."}
+  - {year: 1904, peg: sewer, confidence: high, source: "ja WP: Okazaki Park (8 Jul 1904)",
+     event: "Okazaki Park opens on the old exhibition grounds",
+     place: "Okazaki",
+     scene: "Gardeners cover the last SEWER drain of the old exhibition site with grass, and Okazaki Park opens."}
+  - {year: 1907, peg: ski, confidence: high, source: "ja WP: Kyoto Racecourse",
+     event: "The Shimabara racecourse opens in Shimogyo",
+     place: "Shimabara",
+     scene: "A jockey on SKI runners slides past the old pleasure quarter at the new Shimabara racecourse."}
+  - {year: 1909, peg: soap, confidence: high, source: "ja WP: Kyoto City Univ. of Arts",
+     event: "The Kyoto Municipal College of Painting is founded",
+     scene: "Nihonga students wash their brushes with SOAP in the new Kyoto Municipal College of Painting."}
+  - {year: 1912, peg: tongue, confidence: high, source: "Kyoto Univ.: Clock Tower history",
+     event: "Fire destroys the old main building of Kyoto Imperial University",
+     place: "Yoshida",
+     scene: "A TONGUE of fire licks through the old main hall at Yoshida and leaves only ash."}
+  - {year: 1912, peg: tongue, confidence: high, source: "ja WP: Fushimi-ku (history)",
+     event: "The Fushimi Momoyama tomb for the Meiji emperor is built on the old Fushimi Castle hill",
+     place: "Fushimi Momoyama",
+     scene: "Stonemasons lay a great TONGUE of granite steps up the Fushimi Castle hill to the Meiji emperor's tomb."}
+  - {year: 1913, peg: tomb, confidence: high, source: "ja WP: Kyoto University (Aug 1913)",
+     event: "Sawayanagi incident: the president dismisses seven professors, and the faculty wins the right to choose staff",
+     place: "Yoshida",
+     scene: "Seven professors climb out of the TOMB that President Sawayanagi dug for them and win back their chairs."}
+  - {year: 1913, peg: tomb, confidence: high, source: "ja WP: Otani University",
+     event: "Otani University moves to its Koyama campus in Kamigamo",
+     place: "Koyama",
+     scene: "Monks carry the school from Tokyo out of a TOMB and set it up on the new Koyama campus."}
+  - {year: 1913, peg: tomb, confidence: high, source: "ja WP: Kyoto Racecourse",
+     event: "Fire destroys the Shimabara racecourse",
+     place: "Shimabara",
+     scene: "Horses flee as fire turns the Shimabara grandstand into a smoking TOMB."}
+  - {year: 1917, peg: dog, confidence: high, source: "ja WP: Sanjo Ohashi (27 Apr 1917)",
+     event: "The first ekiden relay race starts at the Sanjo bridge and runs three days to Tokyo",
+     place: "Sanjo Ohashi",
+     scene: "A DOG takes the sash at Sanjo bridge and runs the first leg of the first ekiden toward Tokyo."}
+  - {year: 1920, peg: nose, confidence: high, source: "ja WP: Doshisha University (15 Apr 1920)",
+     event: "Doshisha becomes a university, the first Christian school to do so",
+     place: "Imadegawa",
+     scene: "Niijima's statue lifts its NOSE high as Doshisha becomes Japan's first Christian university."}
+  - {year: 1920, peg: nose, confidence: high, source: "ja WP: Kyoto Women's University",
+     event: "The Kyoto Women's Higher Specialized School opens",
+     place: "Higashiyama",
+     scene: "Students powder their NOSE before the first lecture of the Kyoto Women's Higher Specialized School."}
+  - {year: 1921, peg: ant, confidence: high, source: "ja WP: Kyoto Prefectural Univ. of Medicine",
+     event: "The prefectural medical college becomes Kyoto Prefectural Medical University",
+     place: "Kawaramachi Hirokoji",
+     scene: "An ANT in a white coat climbs from college to university at the Hirokoji medical school."}
+  - {year: 1922, peg: nun, confidence: high, source: "ja WP: Ritsumeikan University",
+     event: "Ritsumeikan becomes a university under the University Ordinance",
+     place: "Hirokoji",
+     scene: "A NUN hands Ritsumeikan its university charter at the Hirokoji campus."}
+  - {year: 1922, peg: nun, confidence: high, source: "ja WP: Ryukoku University",
+     event: "Nishi Hongan-ji's college becomes Ryukoku University",
+     place: "Shichijo Omiya",
+     scene: "A NUN of Nishi Hongan-ji paints 'Ryukoku University' over the old school gate at Omiya."}
+  - {year: 1922, peg: nun, confidence: medium, source: "en WP: Timeline of Kyoto",
+     event: "The Kyoto Shiko football club, later Kyoto Sanga, is formed",
+     scene: "A NUN kicks the first ball for the new Kyoto Shiko football club."}
+  - {year: 1924, peg: hanger, confidence: high, source: "ja WP: Kyoto Botanical Garden (1 Jan 1924)",
+     event: "The Kyoto Botanical Garden opens to the public at Shimogamo",
+     place: "Shimogamo",
+     scene: "A gardener hangs orchids on a HANGER in the glasshouse as the Kyoto Botanical Garden opens to the public."}
+  - {year: 1925, peg: nail, confidence: high, source: "ja WP: Kyoto Gakuren incident (1 Dec 1925)",
+     event: "Kyoto Gakuren incident: police raid student study groups at Kyoto Imperial and Doshisha",
+     place: "Yoshida, Imadegawa",
+     scene: "Police pull every NAIL out of the student dormitory doors and take away 33 socialist students."}
+  - {year: 1925, peg: nail, confidence: high, source: "ja WP: Kyoto Racecourse (1 Dec 1925)",
+     event: "Kyoto Racecourse opens at Yodo",
+     place: "Yodo",
+     scene: "A farrier taps the last NAIL into a horseshoe for the first race at the new Yodo racecourse."}
+  - {year: 1929, peg: knob, confidence: medium, source: "en WP: Timeline of Kyoto",
+     event: "Kyoto hosts the conference of the Institute of Pacific Relations",
+     scene: "Delegates from round the Pacific turn the door KNOB of the conference hall in Kyoto and sit down to talk."}
+  - {year: 1933, peg: mummy, confidence: high, source: "ja WP: Takigawa incident (26 May 1933)",
+     event: "Takigawa incident: the state suspends law professor Takigawa, and the Kyoto law faculty resigns",
+     place: "Yoshida",
+     scene: "The ministry wraps Professor Takigawa like a MUMMY, and the whole Kyoto law faculty walks out in protest."}
+  - {year: 1934, peg: hammer, confidence: high, source: "ja WP: Kyoto Station (8 Jan 1934)",
+     event: "A crowd crush on the Kyoto Station footbridge at a send-off for navy recruits kills many",
+     place: "Kyoto Station",
+     scene: "A HAMMER-blow surge of the crowd crushes people on the Kyoto Station footbridge at the navy send-off."}
+  - {year: 1934, peg: hammer, confidence: high, source: "ja WP: Muroto typhoon",
+     event: "Muroto typhoon: school buildings collapse in Kyoto and kill pupils and teachers",
+     place: "Nishijin, Saiin",
+     scene: "The typhoon swings like a HAMMER into the Nishijin and Saiin schools, and the roofs fall on the children."}
+  - {year: 1934, peg: hammer, confidence: high, source: "ja WP: Muroto typhoon",
+     event: "Muroto typhoon knocks down Nishi Hongan-ji halls, Kamo shrine buildings and Fushimi Inari's great torii",
+     place: "Fushimi Inari",
+     scene: "The wind drops a HAMMER on Fushimi Inari's great torii and on the halls of Nishi Hongan-ji."}
+  - {year: 1935, peg: mill, confidence: high, source: "ja WP: Kamo River (Kyoto) (29 Jun 1935)",
+     event: "Kamo River flood: 12 die, and 15 of 26 bridges wash away, Gojo bridge among them",
+     place: "Gojo Ohashi",
+     scene: "A water MILL wheel breaks loose upstream and rams the Gojo bridge down the flooded Kamo."}
+  - {year: 1935, peg: mill, confidence: high, source: "ja WP: Kamo River (Kyoto)",
+     event: "A second flood breaks the bank at the Sanjo bridge",
+     place: "Sanjo Ohashi",
+     scene: "The Kamo turns like a MILL race again in August and tears through the bank by the Sanjo bridge."}
+  - {year: 1942, peg: rhino, confidence: high, source: "Search: Kyoto City facility list (May 1942)",
+     event: "The Nishikyogoku athletic stadium opens",
+     place: "Nishikyogoku",
+     scene: "A RHINO runs the first lap of the new Nishikyogoku stadium track."}
+  - {year: 1944, peg: warrior, confidence: high, source: "ja WP: Kyoto City Zoo (Mar 1944)",
+     event: "The army orders the zoo's big carnivores killed; about fourteen animals die",
+     place: "Okazaki",
+     scene: "A WARRIOR's order reaches the Okazaki zoo, and the lions and bears are killed in their cages."}
+world_refs:
+  - {year: 1868, event: "Battle of Toba-Fushimi opens the Boshin War", cell: east_asia_politics_1800_1945}
+  - {year: 1868, event: "Decree restoring imperial rule at the Kogosho", cell: east_asia_politics_1800_1945}
+  - {year: 1869, event: "Emperor moves to Tokyo; Kyoto stops being the capital", cell: east_asia_politics_1800_1945}
+  - {year: 1875, event: "Niijima Jo founds the Doshisha English School", cell: east_asia_society_1800_1945}
+  - {year: 1878, event: "First school for the blind and deaf opens in Kyoto", cell: east_asia_society_1800_1945}
+  - {year: 1889, event: "Yamauchi Fusajiro opens the card shop that becomes Nintendo", cell: east_asia_economy_1800_1945}
+  - {year: 1890, event: "Lake Biwa Canal is completed", cell: east_asia_science_1800_1945}
+  - {year: 1891, event: "Keage hydroelectric plant starts work", cell: east_asia_science_1800_1945}
+  - {year: 1895, event: "Kyoto Electric Railway runs the first electric tram in Japan", cell: east_asia_economy_1800_1945}
+  - {year: 1895, event: "Heian Shrine is built for the 1100th anniversary", cell: east_asia_religion_1800_1945}
+  - {year: 1895, event: "Kuroda Seiki's nude causes a scandal at the Kyoto exposition", cell: east_asia_arts_1800_1945}
+  - {year: 1897, event: "Kyoto Imperial University is founded", cell: east_asia_society_1800_1945}
+  - {year: 1897, event: "Inabata's Cinematographe gives the first projected films (Kyoto test)", cell: east_asia_arts_1800_1945}
+  - {year: 1908, event: "Makino Shozo films Honnoji Gassen", cell: east_asia_arts_1800_1945}
+  - {year: 1911, event: "Nishida Kitaro publishes An Inquiry into the Good", cell: east_asia_religion_1800_1945}
+  - {year: 1922, event: "Suiheisha is founded in Kyoto", cell: east_asia_society_1800_1945}
+  - {year: 1933, event: "Bruno Taut praises Katsura Villa", cell: east_asia_arts_1800_1945}
+  - {year: 1936, event: "Mizoguchi's Sisters of the Gion", cell: east_asia_arts_1800_1945}
+  - {year: 1939, event: "Sakurada Ichiro develops vinylon at Kyoto", cell: east_asia_science_1800_1945}
+out_refs:
+  - {year: 1868, event: "The Dajokan council of state sits in Nijo Castle", reason: "national government"}
+  - {year: 1868, event: "Charter Oath sworn at the Imperial Palace", reason: "national government"}
+  - {year: 1871, event: "Kyoto Prefecture takes in Yamashiro and Tamba districts", reason: "provincial government"}
+  - {year: 1876, event: "Toyooka Prefecture is merged into Kyoto Prefecture", reason: "provincial government"}
+  - {year: 1881, event: "Kitagaki Kunimichi becomes governor of Kyoto", reason: "provincial appointment"}
+  - {year: 1903, event: "Murin-an conference on Russia policy", reason: "national government"}
+  - {year: 1912, event: "Meiji emperor is buried at Fushimi Momoyama", reason: "imperial funeral"}
+  - {year: 1935, event: "Puyi of Manchukuo visits Kinkaku-ji", reason: "state visit"}

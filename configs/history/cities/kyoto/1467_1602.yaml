@@ -1,0 +1,686 @@
+# City: Kyoto x 1467 to 1602 (the Onin War, Yoshimasa's Higashiyama villa, Yamashina Hongan-ji, the Yamashiro
+# uprising, the Hosokawa and Miyoshi wars in the streets, the Hokke years, the Jesuits, Nobunaga's Nijo castle and
+# the burning of Kamigyo, Honno-ji and Nijo Shin-gosho, Hideyoshi's Jurakudai, Odoi, Teramachi, bridges and Fushimi
+# Castle, the Keicho Fushimi earthquake, Ieyasu's first Kyoto works). DRAFT 2026-12-02.
+# Area: Kyoto city (11 wards) + Uji + Nagaokakyo and Muko + Mount Hiei with Enryaku-ji. The rest of Otsu, Lake Biwa,
+# Osaka, Nara, Azuchi, Yamazaki (Oyamazaki) and Sekigahara are OUT.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"). Shogunal, imperial and national acts,
+# sect successions and court ceremonies -> out_refs; castles, palaces, temples, streets, bridges, battles, fires,
+# riots and public executions in the city -> cards (main-stage rule). World-grid events -> world_refs.
+# Dates: memory pass + web check (19 of 45 searches; no unauthorised book copies).
+# Main sources: ja.wikipedia.org (Onin War, Jurakudai, Fushimi Castle, Odoi, Yamashina Hongan-ji, Nijo Shin-gosho,
+# Kyu-Nijo Castle, Kitashirakawa, Nakao and Reizan castles, the battles of Funaokayama, Katsuragawara, Kitashirakawa,
+# Honkoku-ji, Tenbun Hokke riot, about forty temple and shrine articles); Kyoto City (Sanjo Ohashi, Jurakudai and
+# Odoi); Agency for Cultural Affairs (Enko-ji); en.wikipedia.org; samurai-archives; U-Tokyo Historiographical Institute.
+# Lunisolar dates -> the Julian (before 1582) or Gregorian year of the day. Bunsho 2/1/18 (Kamigoryo) falls in
+# February 1467; Eiroku 12/1/5 (Honkoku-ji) = 31 January 1569; Tenbun 19/11/21 (Nakao) = 28 December 1550.
+# A building -> its completion unless the text says "work starts".
+# Peg: last two digits of the year. Approximate year ending 00 -> first two digits.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1467, peg: jockey, confidence: high, source: "ja WP Onin War (Bunsho 2/1/18)",
+     event: "Battle of Kamigoryo: Hatakeyama Yoshinari defeats Masanaga at the Kamigoryo shrine",
+     place: "Kamigoryo shrine",
+     scene: "A JOCKEY rides Yoshinari's charge into the Kamigoryo shrine grove and routs Masanaga's camp in the first clash of the war."}
+  - {year: 1467, peg: jockey, confidence: high, source: "ja WP Onin War (Onin 1/10/3)",
+     event: "Battle of Shokoku-ji: the armies fight in the temple and it burns",
+     place: "Shokoku-ji",
+     scene: "A JOCKEY leads the Western army through the Shokoku-ji gate, and the great Zen halls burn behind his horse."}
+  - {year: 1468, peg: chef, confidence: high, source: "ja WP Onin War; Fushimi Inari (Onin 2/3/21)",
+     event: "Ashigaru leader Honekawa Doken is killed on Inari hill; the Inari shrine burns",
+     place: "Inariyama",
+     scene: "Yoshinari's men stab a raider captain in a CHEF's hat, Honekawa Doken, on Inari hill, then fire the shrine halls around him."}
+  - {year: 1474, peg: car, confidence: high, source: "ja WP Onin War (Bunmei 6/4/3)",
+     event: "Yamana Masatoyo and Hosokawa Masamoto make peace in the city",
+     scene: "Yamana Masatoyo and Hosokawa Masamoto park one CAR between their Kyoto camps and sign their peace on its bonnet."}
+  - {year: 1480, peg: vase, confidence: high, source: "ja WP Hino Tomiko (Bunmei 12)",
+     event: "Debt-relief uprising smashes Hino Tomiko's toll barriers at the seven entrances of Kyoto",
+     place: "the seven entrances (nanakuchi)",
+     scene: "Debt rioters hurl a huge VASE through Hino Tomiko's toll gate at a Kyoto entrance and smash the barrier to splinters."}
+  - {year: 1486, peg: fish, confidence: high, source: "ja WP To-ji; Fushimi Inari (Bunmei 18)",
+     event: "Debt-relief uprising burns To-ji: the Golden Hall, lecture hall and south gate are lost",
+     place: "To-ji",
+     scene: "Rioters fling a burning FISH onto To-ji's Golden Hall roof, and the hall, lecture hall and south gate go up in flames."}
+  - {year: 1499, peg: pipe, confidence: high, source: "ja WP Enryaku-ji (Meio 8)",
+     event: "Hosokawa Masamoto's general Akazawa Tomotsune burns the Konpon Chudo and other halls of Enryaku-ji",
+     place: "Mount Hiei",
+     scene: "Akazawa Tomotsune lights a long PIPE at the Konpon Chudo lamp and blows fire through Enryaku-ji's halls on Mount Hiei."}
+  - {year: 1511, peg: tattoo, confidence: high, source: "ja WP Battle of Funaokayama (Eisho 8)",
+     event: "Battle of Funaokayama: Hosokawa Takakuni and Ouchi Yoshioki defeat Hosokawa Sumimoto's army",
+     place: "Funaokayama",
+     scene: "On Funaokayama hill, Takakuni and Yoshioki stamp a victory TATTOO on each soldier after Sumimoto's army breaks and flees."}
+  - {year: 1520, peg: nose, confidence: high, source: "ja WP Kitashirakawa Castle (Eisho 17)",
+     event: "Hosokawa Takakuni sets up Kitashirakawa castle on Uryuyama",
+     place: "Uryuyama",
+     scene: "Hosokawa Takakuni carves Kitashirakawa castle into Uryuyama's peak like a giant NOSE that sniffs for enemies above Kyoto."}
+  - {year: 1527, peg: ink, confidence: high, source: "ja WP Battle of Katsuragawara (Daiei 7/2/13)",
+     event: "Battle of Katsuragawara: Harumoto's allies defeat Takakuni; the shogun and his officials leave Kyoto",
+     place: "Katsura River",
+     scene: "Harumoto's army pours black INK into the Katsura River, and Takakuni's beaten troops flee the city with the shogun."}
+  - {year: 1547, peg: rock, confidence: high, source: "ja WP Kitashirakawa Castle (Tenbun 16/7)",
+     event: "Ashikaga troops burn their own Kitashirakawa castle; Yoshiharu and Yoshiteru flee to Sakamoto",
+     place: "Uryuyama",
+     scene: "Shogun Yoshiharu rolls a burning ROCK down Uryuyama into his own Kitashirakawa castle, then flees with Yoshiteru to Sakamoto."}
+  - {year: 1549, peg: rope, confidence: high, source: "ja WP Nakao Castle (Tenbun 18/10)",
+     event: "Ashikaga Yoshiharu starts Nakao castle on the hill behind Jisho-ji",
+     place: "behind Ginkaku-ji",
+     scene: "Yoshiharu's workmen haul timber up the hill behind Ginkaku-ji on a long ROPE to build Nakao castle."}
+  - {year: 1550, peg: lasso, confidence: high, source: "ja WP Nakao Castle (Tenbun 19/11/21)",
+     event: "Ashikaga Yoshiteru burns Nakao castle and retreats; the Miyoshi pull it down",
+     place: "Higashiyama",
+     scene: "Miyoshi riders throw a LASSO round each burning Nakao tower and drag it down after Yoshiteru abandons the hill."}
+  - {year: 1550, peg: lasso, confidence: medium, source: "ja WP Nakao Castle (diary, by tradition first)",
+     event: "Higashiyama skirmish: a diary records a gun fired in battle, by tradition the first in Japan",
+     place: "Higashiyama",
+     scene: "A matchlock shot snaps a Miyoshi rider's LASSO in the Higashiyama skirmish, the first gun use in battle a diary records."}
+  - {year: 1551, peg: wallet, confidence: high, source: "ja WP Shokoku-ji (Tenbun 20)",
+     event: "Fighting between Hosokawa Harumoto and Miyoshi Nagayoshi burns Shokoku-ji again",
+     place: "Shokoku-ji",
+     scene: "A soldier throws a burning WALLET full of gunpowder into Shokoku-ji, and the rebuilt temple burns a second time."}
+  - {year: 1552, peg: lion, confidence: high, source: "ja WP Reizan Castle (Yamashiro) (Tenbun 21/10)",
+     event: "Ashikaga Yoshiteru starts Reizan castle in Higashiyama",
+     place: "Ryozen, Higashiyama",
+     scene: "A LION digs the moat of Yoshiteru's new Reizan castle on the Higashiyama ridge above Kiyomizu."}
+  - {year: 1553, peg: llama, confidence: high, source: "ja WP Reizan Castle (Yamashiro) (Tenbun 22/8/1)",
+     event: "Miyoshi forces take and burn Reizan castle; it is abandoned",
+     place: "Ryozen, Higashiyama",
+     scene: "Miyoshi troops drive a burning LLAMA through Reizan castle's gate, and the fort falls in flames."}
+  - {year: 1558, peg: wolf, confidence: high, source: "ja WP Battle of Kitashirakawa (Eiroku 1/6/9)",
+     event: "Battle of Kitashirakawa: Miyoshi Chokei's army defeats the shogun's forces",
+     place: "Kitashirakawa",
+     scene: "A Miyoshi WOLF pack bites through the shogun's lines at Kitashirakawa and chases Yoshiteru's men up Shogun-yama."}
+  - {year: 1561, peg: jet, confidence: high, source: "ja WP Kitashirakawa Castle (Eiroku 4/11/24)",
+     event: "Battle of Shogunjizoyama: the Rokkaku and Hatakeyama allies defeat the Miyoshi and Matsunaga",
+     place: "Shogunjizoyama",
+     scene: "A Rokkaku JET dives on Shogunjizoyama and scatters the Miyoshi and Matsunaga troops from its slopes."}
+  - {year: 1568, peg: chef, confidence: high, source: "ja WP Kyoto Shoshidai (Eiroku 11)",
+     event: "Nobunaga names Murai Sadakatsu governor of Kyoto (shoshidai)",
+     scene: "Nobunaga crowns Murai Sadakatsu with a CHEF's hat and hands him the keys of Kyoto as the city's first governor."}
+  - {year: 1569, peg: ship, confidence: high, source: "ja WP Honkoku-ji incident (Eiroku 12/1/5)",
+     event: "Honkoku-ji incident: the Miyoshi Three attack shogun Yoshiaki at Honkoku-ji and are driven off",
+     place: "Honkoku-ji, Rokujo",
+     scene: "The Miyoshi Three ram a SHIP into Honkoku-ji's walls at Rokujo, but Yoshiaki's guards sink it and drive them back."}
+  - {year: 1569, peg: ship, confidence: high, source: "ja WP Kyu-Nijo Castle (Eiroku 12/2/2)",
+     event: "Nobunaga starts a walled and moated Nijo castle for shogun Yoshiaki",
+     place: "Nijo",
+     scene: "Nobunaga's workers build a castle like a stone SHIP at Nijo, with walls and moats round shogun Yoshiaki's hall."}
+  - {year: 1573, peg: comb, confidence: high, source: "ja WP Burning of Kamigyo (Genki 4/4)",
+     event: "Nobunaga burns Kamigyo to force shogun Yoshiaki to yield",
+     place: "Kamigyo",
+     scene: "Nobunaga drags a burning COMB through Kamigyo's streets until the upper city is ash, to frighten shogun Yoshiaki."}
+  - {year: 1576, peg: cage, confidence: high, source: "ja WP Kyu-Nijo Castle (Tensho 4/9)",
+     event: "Nobunaga dismantles Yoshiaki's Nijo castle and moves its gates to Azuchi",
+     place: "Nijo",
+     scene: "Nobunaga's men load the Nijo castle gates into a CAGE cart, haul them off to Azuchi, then fill the moats."}
+  - {year: 1582, peg: oven, confidence: high, source: "ja WP Nijo Shin-gosho (Tensho 10/6/2)",
+     event: "Oda Nobutada and Murai Sadakatsu die defending the Nijo Shin-gosho; the palace burns",
+     place: "Nijo Shin-gosho",
+     scene: "Akechi's men turn the Nijo Shin-gosho into an OVEN, and Nobutada and Murai Sadakatsu die inside its flames."}
+  - {year: 1582, peg: oven, confidence: high, source: "ja WP Akechi Mitsuhide (Tensho 10/6/13)",
+     event: "Akechi Mitsuhide is killed at Ogurusu in Fushimi; his head is shown at Honno-ji and Awataguchi",
+     place: "Ogurusu, Fushimi",
+     scene: "A charcoal OVEN door bursts open in the Ogurusu bamboo, and the farmer inside spears the fleeing Akechi Mitsuhide."}
+  - {year: 1583, peg: foam, confidence: unverified,
+     event: "Hideyoshi makes Myoken-ji temple into his first Kyoto castle",
+     place: "Myoken-ji",
+     scene: "Hideyoshi's builders whip FOAM mortar into walls and turn Myoken-ji temple's grounds into his first Kyoto castle."}
+  - {year: 1588, peg: fife, confidence: high, source: "ja WP: Jurakudai (Tensho 16/4/14)",
+     event: "Emperor Go-Yozei goes in procession from his palace to Hideyoshi's Jurakudai and is his guest there",
+     place: "Jurakudai",
+     scene: "A FIFE plays at the head of Emperor Go-Yozei's long procession as it leaves the palace and enters Hideyoshi's Jurakudai."}
+  - {year: 1591, peg: boot, confidence: high, source: "ja WP Odoi; Kyoto City (Tensho 19)",
+     event: "Hideyoshi builds the Odoi, an earth rampart and moat round Kyoto",
+     place: "Odoi",
+     scene: "A giant BOOT stamps a ring of earth round Kyoto, and Hideyoshi's Odoi rampart rises from the footprints."}
+  - {year: 1592, peg: piano, confidence: high, source: "ja WP Fushimi Castle (Bunroku 1/8-9)",
+     event: "Work starts on Hideyoshi's Fushimi residence at Shigetsu",
+     place: "Shigetsu, Fushimi",
+     scene: "Hideyoshi bangs a PIANO key on Shigetsu hill, and his surveyors start to lay out the Fushimi castle there."}
+  - {year: 1594, peg: bear, confidence: high, source: "ja WP Fushimi Castle (Bunroku 3)",
+     event: "The Shigetsu Fushimi palace is completed and Hideyoshi moves in",
+     place: "Shigetsu, Fushimi",
+     scene: "A BEAR carries Hideyoshi into the finished Shigetsu palace at Fushimi, under a keep moved there from Yodo."}
+  - {year: 1595, peg: bell, confidence: high, source: "ja WP Fushimi Castle (Bunroku 4/7)",
+     event: "Hideyoshi builds the Mukaijima branch castle across the Uji River from Fushimi",
+     place: "Mukaijima",
+     scene: "Hideyoshi hangs a BELL on the new Mukaijima branch castle, across the Uji River from Fushimi."}
+  - {year: 1596, peg: peach, confidence: high, source: "ja WP Fushimi Castle (Bunroku 5/int.7/15)",
+     event: "Work starts on a new Fushimi castle on Kohata-yama after the earthquake",
+     place: "Kohata-yama",
+     scene: "Two days after the quake, Hideyoshi throws a PEACH stone onto Kohata hill, and workers start the new Fushimi castle there."}
+  - {year: 1597, peg: pig, confidence: high, source: "ja WP Fushimi Castle (Keicho 2/5)",
+     event: "The keep and palace of Kohata-yama Fushimi Castle are finished; Hideyoshi moves in",
+     place: "Kohata-yama",
+     scene: "A PIG hauls the last roof tile up the new Fushimi keep on Kohata hill, and Hideyoshi moves into the palace."}
+  - {year: 1600, peg: sauce, confidence: high, source: "ja WP Ishida Mitsunari (Keicho 5/10/1)",
+     event: "Ishida Mitsunari, Konishi Yukinaga and Ankokuji Ekei are beheaded at Rokujo-gawara",
+     place: "Rokujo riverbed",
+     scene: "A SAUCE-stained cart carries Mitsunari, Konishi and Ekei to the Rokujo riverbed, where Ieyasu's men behead them."}
+  - {year: 1600, peg: sauce, confidence: medium, source: "ja WP Kyoto Shoshidai",
+     event: "Okudaira Nobumasa becomes Ieyasu's first Kyoto governor (shoshidai)",
+     scene: "Ieyasu stamps Okudaira Nobumasa's order as Kyoto governor with a seal dipped in SAUCE."}
+  - {year: 1601, peg: soda, confidence: medium, source: "ja WP Kyoto Shoshidai",
+     event: "Itakura Katsushige becomes Kyoto governor (shoshidai)",
+     scene: "Itakura Katsushige shakes a SODA bottle and sprays it over the Kyoto governor's desk he takes from Okudaira."}
+  - {year: 1601, peg: soda, confidence: high, source: "ja WP Nijo Castle (Keicho 6/5)",
+     event: "Ieyasu chooses the Nijo castle site at Omiya-Oshikoji and clears the townhouses",
+     place: "Omiya-Oshikoji",
+     scene: "A flood of SODA washes the townhouses off the Omiya-Oshikoji blocks and clears Ieyasu's Nijo castle site."}
+  - {year: 1601, peg: soda, confidence: high, source: "ja WP Fushimi Castle (Keicho 6/3)",
+     event: "Ieyasu enters Fushimi and starts to rebuild the burned castle",
+     place: "Fushimi",
+     scene: "Ieyasu's carpenters stir SODA into the plaster as they rebuild the burned Fushimi castle walls."}
+  - {year: 1602, peg: sun, confidence: high, source: "ja WP Nijo Castle (Keicho 7)",
+     event: "Work starts on the palace and keep of Nijo Castle",
+     place: "Nijo Castle",
+     scene: "The SUN bakes the first stone course of Ieyasu's Nijo castle keep as the western lords' workmen start to build."}
+  - {year: 1602, peg: sun, confidence: medium, source: "ja WP Fushimi Castle (Keicho 7)",
+     event: "Rebuilding of Fushimi Castle is almost complete; Ieyasu returns",
+     place: "Fushimi",
+     scene: "The SUN rises behind the rebuilt Fushimi keep as Ieyasu rides back into his castle at year's end."}
+  # science
+  - {year: 1546, peg: roach, confidence: medium, source: "ja WP Manase Dosan (Tenbun 15)",
+     event: "Manase Dosan returns to Kyoto and starts the medical practice behind his Keiteki-in school",
+     scene: "Manase Dosan returns to Kyoto, grinds a ROACH into his first remedy, and starts the practice behind the Keiteki-in school."}
+  - {year: 1590, peg: bees, confidence: high, source: "Kyoto City: Sanjo Ohashi (Tensho 18 giboshi)",
+     event: "Masuda Nagamori builds Hideyoshi's Sanjo bridge on stone pillars",
+     place: "Sanjo Ohashi",
+     scene: "BEES carry stone pillars across the Kamo River as Masuda Nagamori builds Hideyoshi's new Sanjo bridge."}
+  - {year: 1590, peg: bees, confidence: high, source: "ja WP Gojo Ohashi (Tensho 18)",
+     event: "Hideyoshi moves the Gojo bridge south to Rokujo-bomon street",
+     place: "Rokujo-bomon (now Gojo-dori)",
+     scene: "BEES lift the Gojo bridge and set it down at Rokujo-bomon, the street that then takes the name Gojo."}
+  - {year: 1594, peg: bear, confidence: high, source: "ja WP Taiko-zutsumi (Bunroku 3)",
+     event: "Hideyoshi turns the Uji River away from Ogura pond along the Makishima embankment to Fushimi",
+     place: "Makishima embankment, Uji",
+     scene: "A BEAR shoves the Uji River out of Ogura pond along the new Makishima embankment toward Fushimi Castle."}
+  - {year: 1601, peg: soda, confidence: high, source: "ja WP Odoi (Keicho 6)",
+     event: "The Odoi is cut open so Shijo street runs through to the Gion shrine",
+     place: "Shijo",
+     scene: "A burst of SODA blasts a gap in the Odoi rampart, and Shijo street runs straight to the Gion shrine again."}
+  # religion
+  - {year: 1467, peg: jockey, confidence: high, source: "ja WP Nanzen-ji (Onin 1)",
+     event: "Onin street fighting burns Nanzen-ji's lecture hall and most main halls",
+     place: "Nanzen-ji",
+     scene: "A runaway JOCKEY's torch sets Nanzen-ji's lecture hall alight, and the fire takes most of the main halls."}
+  - {year: 1467, peg: jockey, confidence: high, source: "ja WP Ninna-ji",
+     event: "Eastern army troops burn Ninna-ji; the Amida image is saved",
+     place: "Ninna-ji",
+     scene: "An Eastern army JOCKEY rides into Ninna-ji with a torch, and monks carry the Amida statue out before the halls burn."}
+  - {year: 1467, peg: jockey, confidence: high, source: "ja WP Myoshin-ji (Onin 1)",
+     event: "Myoshin-ji's halls burn in the Onin War",
+     place: "Myoshin-ji",
+     scene: "A JOCKEY's burning saddle cloth falls in Myoshin-ji's cloister and sets the whole temple ablaze."}
+  - {year: 1468, peg: chef, confidence: high, source: "ja WP Tenryu-ji (Onin 2/9)",
+     event: "Tenryu-ji burns in the Onin War, its sixth great fire",
+     place: "Tenryu-ji, Saga",
+     scene: "A soldier CHEF's cooking fire spreads through Tenryu-ji at Saga, and the main compound burns for the sixth time."}
+  - {year: 1468, peg: chef, confidence: high, source: "ja WP Ryoan-ji (Onin 2)",
+     event: "The Western army burns Ryoan-ji, the temple of the Eastern leader Hosokawa Katsumoto",
+     place: "Ryoan-ji",
+     scene: "Western army men feed Ryoan-ji's scrolls into a CHEF's stove and burn Katsumoto's family temple to the ground."}
+  - {year: 1469, peg: ship, confidence: high, source: "ja WP Kiyomizu-dera (Bunmei 1)",
+     event: "Kiyomizu-dera burns in the Onin War; the monk Gan'ami leads the rebuilding",
+     place: "Kiyomizu-dera",
+     scene: "Fire turns Kiyomizu's wooden stage into a burning SHIP, and the monk Gan'ami starts to collect funds to rebuild it."}
+  - {year: 1470, peg: goose, confidence: high, source: "ja WP Tofuku-ji (Bunmei 2)",
+     event: "Onin War fires destroy several subtemples of Tofuku-ji",
+     place: "Tofuku-ji",
+     scene: "A GOOSE flaps burning straw onto Tofuku-ji's subtemples, and several burn to the ground."}
+  - {year: 1477, peg: cake, confidence: high, source: "ja WP Myoshin-ji (Bunmei 9)",
+     event: "Sekko Soshin restores Myoshin-ji under an imperial order",
+     place: "Myoshin-ji",
+     scene: "Sekko Soshin carries an imperial order baked inside a CAKE to Myoshin-ji's ruins and starts the restoration."}
+  - {year: 1478, peg: cave, confidence: high, source: "ja WP Yamashina Hongan-ji (Bunmei 10/1)",
+     event: "Rennyo starts to build Yamashina Hongan-ji",
+     place: "Yamashina",
+     scene: "Rennyo digs a CAVE into the Yamashina hillside and starts the moated Hongan-ji temple-town above it."}
+  - {year: 1478, peg: cave, confidence: high, source: "ja WP Chion-in (Bunmei 10)",
+     event: "Chion-in is rebuilt after the Onin War",
+     place: "Chion-in",
+     scene: "Chion-in's monks pull stored timber out of a CAVE and raise the rebuilt temple at Higashiyama."}
+  - {year: 1479, peg: cowboy, confidence: high, source: "ja WP Daitoku-ji (Bunmei 11)",
+     event: "Sakai merchant Owa Sorin pays to rebuild Daitoku-ji's Buddha hall",
+     place: "Daitoku-ji",
+     scene: "A Sakai COWBOY, the merchant Owa Sorin, ropes in his money and rebuilds Daitoku-ji's Buddha hall."}
+  - {year: 1479, peg: cowboy, confidence: high, source: "ja WP Nanzen-ji (Bunmei 11)",
+     event: "Nanzen-ji's lecture hall is rebuilt",
+     place: "Nanzen-ji",
+     scene: "A COWBOY drives oxen with beams up to Nanzen-ji, and the burned lecture hall rises again."}
+  - {year: 1480, peg: vase, confidence: high, source: "ja WP Yamashina Hongan-ji (Bunmei 12/3)",
+     event: "Yamashina Hongan-ji's founder's hall is completed",
+     place: "Yamashina",
+     scene: "Rennyo sets a VASE of lotus on the altar of Yamashina Hongan-ji's newly finished founder's hall."}
+  - {year: 1481, peg: foot, confidence: high, source: "ja WP Kennin-ji (Bunmei 13)",
+     event: "Kennin-ji burns",
+     place: "Kennin-ji",
+     scene: "A burning giant FOOT stamps through Kennin-ji's halls, and the old Zen temple goes up in flames."}
+  - {year: 1483, peg: foam, confidence: high, source: "ja WP Yamashina Hongan-ji (Bunmei 15/8/22)",
+     event: "Yamashina Hongan-ji and its two temple-towns are completed",
+     place: "Yamashina",
+     scene: "FOAM from the new moats laps the earth walls as Rennyo completes Yamashina Hongan-ji and its two temple-towns."}
+  - {year: 1484, peg: fairy, confidence: high, source: "ja WP Myoshin-ji (Bunmei 16)",
+     event: "Gokei Soton founds the Tokai-an subtemple of Myoshin-ji",
+     place: "Myoshin-ji",
+     scene: "A FAIRY lands in Myoshin-ji and helps Gokei Soton lay out the new Tokai-an subtemple."}
+  - {year: 1490, peg: bees, confidence: high, source: "ja WP Jisho-ji (Entoku 2)",
+     event: "Yoshimasa's Higashiyama villa becomes the Zen temple Jisho-ji after his death",
+     place: "Ginkaku-ji",
+     scene: "BEES swarm out of the Silver Pavilion as Yoshimasa's villa becomes the Zen temple Jisho-ji after his death."}
+  - {year: 1491, peg: boot, confidence: high, source: "ja WP To-ji (Entoku 3)",
+     event: "To-ji's lecture hall is rebuilt after the uprising fire",
+     place: "To-ji",
+     scene: "A workman's BOOT tramps the ash away, and To-ji's lecture hall rises again on its old stones."}
+  - {year: 1497, peg: pig, confidence: high, source: "ja WP To-ji (Meio 6)",
+     event: "Sculptor Kochin finishes the Dainichi Buddha of To-ji's lecture hall",
+     place: "To-ji",
+     scene: "A PIG carries the sculptor Kochin's finished Dainichi Buddha into To-ji's rebuilt lecture hall."}
+  - {year: 1499, peg: pipe, confidence: high, source: "ja WP Fushimi Inari (Meio 8)",
+     event: "Fushimi Inari's main hall is rebuilt and the god moves back in",
+     place: "Fushimi Inari",
+     scene: "Shrine carpenters light a PIPE of victory as Fushimi Inari's main hall stands again and the god moves in."}
+  - {year: 1500, peg: sauce, confidence: high, source: "ja WP Gion Matsuri (Meio 9)",
+     event: "The Gion festival is held again after a gap of thirty-three years",
+     place: "Gion",
+     scene: "Matsuda Yorisuke pours SAUCE over the first float lots drawn at his house, and the Gion parade rolls again after decades."}
+  - {year: 1500, peg: doll, confidence: medium, source: "ja WP Kiyomizu-dera (Meio 9, about)",
+     event: "Kiyomizu-dera's Nio gate and Koyasu pagoda are rebuilt (approximate)",
+     place: "Kiyomizu-dera",
+     scene: "Two DOLL-sized guardians grow into the giant Nio kings as Kiyomizu's red gate rises again."}
+  - {year: 1502, peg: sun, confidence: medium, source: "ja WP Ryogen-in (Bunki 2; or Eisho 1)",
+     event: "Tokei Soboku founds the Ryogen-in subtemple of Daitoku-ji",
+     place: "Daitoku-ji",
+     scene: "Tokei Soboku catches the morning SUN in a bowl and founds the Ryogen-in subtemple of Daitoku-ji under it."}
+  - {year: 1509, peg: soap, confidence: high, source: "ja WP Daisen-in (Eisho 6)",
+     event: "Kogaku Soko founds the Daisen-in subtemple of Daitoku-ji",
+     place: "Daitoku-ji",
+     scene: "Kogaku Soko scrubs a Daitoku-ji plot clean with SOAP and founds the Daisen-in subtemple on it."}
+  - {year: 1509, peg: soap, confidence: high, source: "ja WP Myoshin-ji (Eisho 6/12)",
+     event: "The nun Rijoni buys Ninna-ji land and gives it to Myoshin-ji, which grows larger",
+     place: "Myoshin-ji",
+     scene: "The nun Rijoni pays for a field of Ninna-ji land with bars of SOAP and gives the plot to Myoshin-ji."}
+  - {year: 1510, peg: dice, confidence: high, source: "ja WP Kiyomizu-dera (Eisho 7)",
+     event: "Asakura Sadakage gives Kiyomizu-dera the hall later called the Asakura-do",
+     place: "Kiyomizu-dera",
+     scene: "Asakura Sadakage rolls a giant DICE of timber up to Kiyomizu and builds the hall later called the Asakura-do."}
+  - {year: 1513, peg: tomb, confidence: high, source: "ja WP Daisen-in (Eisho 10)",
+     event: "Kogaku Soko builds the Daisen-in abbot's hall as his retirement home",
+     place: "Daisen-in",
+     scene: "A stone TOMB lid becomes the roof of Daisen-in's new abbot's hall, where Kogaku Soko retires."}
+  - {year: 1517, peg: dog, confidence: high, source: "ja WP Chion-in (Eisho 14/8)",
+     event: "Fire destroys Chion-in",
+     place: "Chion-in",
+     scene: "A burning DOG runs through Chion-in one August night, and the whole temple burns down behind it."}
+  - {year: 1517, peg: dog, confidence: high, source: "ja WP Daigo-ji (Eisho 14)",
+     event: "Daigo-ji rebuilds its Kiyotaki shrine after the Bunmei fire",
+     place: "Daigo-ji",
+     scene: "A DOG digs the footings as Daigo-ji rebuilds its Kiyotaki guardian shrine after the Bunmei fire."}
+  - {year: 1529, peg: knob, confidence: high, source: "ja WP Daitoku-ji (Kyoroku 2)",
+     event: "The renga poet Socho pays for the lower storey of Daitoku-ji's main gate",
+     place: "Daitoku-ji Sanmon",
+     scene: "The renga poet Socho turns a brass KNOB and opens the newly built lower gate of Daitoku-ji's Sanmon."}
+  - {year: 1530, peg: mouse, confidence: high, source: "ja WP Chion-in (Kyoroku 3)",
+     event: "Chion-in's Seishi hall is rebuilt and receives an imperial plaque",
+     place: "Chion-in",
+     scene: "A MOUSE drags the emperor's name plaque up to Chion-in's rebuilt Seishi hall and hangs it over the door."}
+  - {year: 1533, peg: mummy, confidence: medium, source: "ja WP Gion Matsuri (Tenbun 2)",
+     event: "The Gion rites are stopped, but the townsmen insist on the float parade",
+     place: "Gion",
+     scene: "Kyoto townsmen wrap a MUMMY in festival cloth and parade the Gion floats even though the shrine rites are stopped."}
+  - {year: 1535, peg: mill, confidence: medium, source: "ja WP Zuiho-in (Tenbun 4; other years cited)",
+     event: "Otomo Yoshishige founds the Zuiho-in subtemple of Daitoku-ji",
+     place: "Daitoku-ji",
+     scene: "Otomo Yoshishige's Kyushu MILL grinds out the silver to found Zuiho-in at Daitoku-ji."}
+  - {year: 1542, peg: rhino, confidence: high, source: "ja WP Tenbun Hokke riot (Tenbun 11/11/14)",
+     event: "An imperial permit lets the banished Nichiren temples return to Kyoto",
+     scene: "A RHINO charges open Kyoto's gate, and the banished Nichiren temples march back in under an imperial permit."}
+  - {year: 1542, peg: rhino, confidence: high, source: "ja WP Honpo-ji (Tenbun 11)",
+     event: "Honpo-ji is rebuilt at Ichijo Horikawa after its exile in Sakai",
+     place: "Ichijo Horikawa",
+     scene: "A RHINO hauls Honpo-ji's beams back from Sakai to Ichijo Horikawa, and the temple rises again."}
+  - {year: 1545, peg: railway, confidence: high, source: "ja WP Honno-ji (Tenbun 14)",
+     event: "Nichijo rebuilds Honno-ji on a one-block site",
+     place: "Honno-ji",
+     scene: "A RAILWAY of handcarts rolls timber to Nichijo, who rebuilds the burned Honno-ji on a one-block site."}
+  - {year: 1547, peg: rock, confidence: high, source: "ja WP Tenbun Hokke riot (Tenbun 16/8/10)",
+     event: "Honkoku-ji rebuilds its main hall",
+     place: "Honkoku-ji",
+     scene: "Honkoku-ji's monks roll a great ROCK into place as the base of their rebuilt main hall."}
+  - {year: 1551, peg: wallet, confidence: medium, source: "nippon.com; web summaries (January, Tenbun 20)",
+     event: "Francis Xavier comes to Kyoto, gets no audience with the emperor and leaves",
+     scene: "Francis Xavier opens his empty WALLET at the ruined palace gate in Kyoto; with no gifts, he gets no audience and leaves."}
+  - {year: 1561, peg: jet, confidence: medium, source: "samurai-archives: Nanban-ji (built 1561)",
+     event: "The Jesuits open their first chapel in Kyoto at Shijo-bomon",
+     place: "Shijo-bomon, Ubayanagi-cho",
+     scene: "A JET lands at Shijo-bomon and unloads the timber of the Jesuits' first Kyoto chapel."}
+  - {year: 1562, peg: chain, confidence: high, source: "ja WP Obai-in (Eiroku 5)",
+     event: "Nobunaga founds Obai-an at Daitoku-ji for his father",
+     place: "Daitoku-ji",
+     scene: "Nobunaga pulls a CHAIN and lifts the first beam of Obai-an, the Daitoku-ji hall for his father Nobuhide."}
+  - {year: 1566, peg: judge, confidence: high, source: "ja WP Juko-in (Eiroku 9)",
+     event: "Miyoshi Yoshitsugu founds the Juko-in subtemple of Daitoku-ji",
+     place: "Daitoku-ji",
+     scene: "A JUDGE in robes, Miyoshi Yoshitsugu, bangs his gavel and orders Juko-in founded at Daitoku-ji for his adoptive father."}
+  - {year: 1576, peg: cage, confidence: high, source: "ja WP Nanbanji (Tensho 4, Assumption day)",
+     event: "The Jesuits' Nanbanji church holds its first Mass",
+     place: "Nanbanji, Shijo-bomon",
+     scene: "Jesuits open a CAGE of songbirds at the first Mass in Kyoto's new three-storey Nanbanji church."}
+  - {year: 1583, peg: foam, confidence: high, source: "ja WP Daitoku-ji (Tensho 11)",
+     event: "Hideyoshi founds Soken-in at Daitoku-ji as Nobunaga's memorial temple",
+     place: "Daitoku-ji",
+     scene: "Hideyoshi washes away the FOAM of Nobunaga's funeral pyre and founds Soken-in at Daitoku-ji on the spot."}
+  - {year: 1584, peg: fairy, confidence: high, source: "ja WP Enryaku-ji (Tensho 12/5/1)",
+     event: "Hideyoshi lets Enryaku-ji rebuild after Nobunaga's fire",
+     place: "Mount Hiei",
+     scene: "A FAIRY flies Hideyoshi's permit up Mount Hiei, and Enryaku-ji may rebuild after Nobunaga's fire."}
+  - {year: 1584, peg: fairy, confidence: high, source: "ja WP Shokoku-ji (Tensho 12)",
+     event: "Saisho Shotai becomes abbot of Shokoku-ji and leads its rebuilding",
+     place: "Shokoku-ji",
+     scene: "Saisho Shotai waves a FAIRY wand over Shokoku-ji's burned halls and starts the rebuilding as abbot."}
+  - {year: 1586, peg: fish, confidence: high, source: "ja WP Bukko-ji (Tensho 14)",
+     event: "Hideyoshi moves Bukko-ji to Gojo-bomon to free land for the Great Buddha",
+     place: "Gojo-bomon",
+     scene: "Hideyoshi trades Bukko-ji's land like a FISH at market and moves the temple to Gojo-bomon for his Great Buddha."}
+  - {year: 1587, peg: fox, confidence: high, source: "ja WP Honpo-ji (Tensho 15)",
+     event: "Honpo-ji moves to its present site on Hideyoshi's order; Hon'ami Koetsu helps build it",
+     place: "Honpo-ji",
+     scene: "A FOX leads Honpo-ji's monks to their new site on Hideyoshi's order, and Hon'ami Koetsu helps raise the halls."}
+  - {year: 1587, peg: fox, confidence: high, source: "ja WP Nanbanji",
+     event: "Kyoto's Nanbanji church is pulled down after Hideyoshi's expulsion edict",
+     place: "Shijo-bomon",
+     scene: "A FOX gnaws through the Nanbanji church's beams after Hideyoshi's edict, and the Kyoto church comes down."}
+  - {year: 1588, peg: fife, confidence: high, source: "ja WP Obai-in (Tensho 16)",
+     event: "Kobayakawa Takakage builds the main hall of Obai-in",
+     place: "Daitoku-ji",
+     scene: "Kobayakawa Takakage plays a FIFE to signal the carpenters as Obai-in's main hall is raised."}
+  - {year: 1589, peg: fob, confidence: high, source: "ja WP Daitoku-ji (Tensho 17)",
+     event: "Sen no Rikyu completes the upper storey of Daitoku-ji's main gate",
+     place: "Daitoku-ji Sanmon (Kinmokaku)",
+     scene: "Sen no Rikyu hangs his watch FOB on the new upper storey of Daitoku-ji's gate, the Kinmokaku."}
+  - {year: 1589, peg: fob, confidence: high, source: "ja WP Enryaku-ji (Tensho 17/10)",
+     event: "Enryaku-ji's Konpon Chudo is rebuilt as a temporary main hall",
+     place: "Mount Hiei",
+     scene: "Monks lock Enryaku-ji's rebuilt Konpon Chudo with a key on a FOB, its first main hall since Nobunaga's fire."}
+  - {year: 1589, peg: fob, confidence: medium, source: "ja WP Fushimi Inari (Tensho 17; also 16)",
+     event: "Hideyoshi builds Fushimi Inari's tower gate for his mother's recovery",
+     place: "Fushimi Inari",
+     scene: "Hideyoshi hangs a golden FOB of thanks on Fushimi Inari's new tower gate for his mother's recovery."}
+  - {year: 1590, peg: bees, confidence: high, source: "ja WP Teramachi-dori (Tensho 18)",
+     event: "Hideyoshi gathers Kyoto's temples along Teramachi street",
+     place: "Teramachi",
+     scene: "BEES herd Kyoto's temples into one long row on Teramachi street, at the city's east edge, on Hideyoshi's order."}
+  - {year: 1591, peg: boot, confidence: high, source: "ja WP Chishaku-in (Tensho 19)",
+     event: "Hideyoshi builds Shoun-ji to mourn his son Tsurumatsu",
+     place: "Higashiyama",
+     scene: "Hideyoshi buries a tiny BOOT of his dead son Tsurumatsu under the new Shoun-ji temple in Higashiyama."}
+  - {year: 1592, peg: piano, confidence: high, source: "ja WP Honno-ji (Tensho 20)",
+     event: "Honno-ji's new complex at Teramachi Oike is completed",
+     place: "Teramachi Oike",
+     scene: "A PIANO plays in the courtyard as Honno-ji opens its rebuilt halls on the Teramachi site Hideyoshi chose."}
+  - {year: 1592, peg: piano, confidence: high, source: "ja WP Nishi Hongan-ji (Tensho 20/7)",
+     event: "Nishi Hongan-ji's Amida hall is built at Horikawa Rokujo",
+     place: "Horikawa Rokujo",
+     scene: "Carpenters roll a grand PIANO aside to raise the last pillar of Nishi Hongan-ji's Amida hall at Horikawa Rokujo."}
+  - {year: 1594, peg: bear, confidence: high, source: "ja WP Yogen-in (Bunroku 3)",
+     event: "Yodo-dono founds Yogen-in for her father Asai Nagamasa",
+     place: "Higashiyama",
+     scene: "Yodo-dono rides a BEAR to Higashiyama and founds Yogen-in for her father Asai Nagamasa."}
+  - {year: 1594, peg: bear, confidence: high, source: "ja WP Gokonomiya shrine (Bunroku 3)",
+     event: "Hideyoshi moves the Gokonomiya shrine into Fushimi Castle's grounds",
+     place: "Okametani, Fushimi",
+     scene: "A BEAR carries the Gokonomiya shrine on its back up to Okametani inside Fushimi Castle's grounds."}
+  - {year: 1594, peg: bear, confidence: medium, source: "core.ac.uk; Inquirer (built 1593, dedicated 1594)",
+     event: "Spanish Franciscans dedicate their Kyoto church, convent and leper hospital",
+     place: "Shijo Horikawa",
+     scene: "A BEAR carries the Franciscans' first bell to their new Kyoto church and leper hospital."}
+  - {year: 1595, peg: bell, confidence: high, source: "ja WP Enryaku-ji (Bunroku 4/11)",
+     event: "Hideyoshi moves Onjo-ji's Miroku hall to Mount Hiei as Enryaku-ji's Shakado",
+     place: "Saito, Mount Hiei",
+     scene: "Hideyoshi's men roll Miidera's Miroku hall up Mount Hiei on a BELL-shaped wagon to become the Saito Shakado."}
+  - {year: 1595, peg: bell, confidence: high, source: "ja WP Sanjusangen-do (Bunroku 4)",
+     event: "The earthen Taiko wall is built round Sanjusangen-do as part of Hoko-ji",
+     place: "Sanjusangen-do",
+     scene: "Hideyoshi rings a BELL as the earthen Taiko wall rises round Sanjusangen-do for his Great Buddha temple."}
+  - {year: 1596, peg: peach, confidence: high, source: "ja WP Nishi Hongan-ji (Bunroku 5/int.7/13)",
+     event: "The Keicho Fushimi earthquake throws down Nishi Hongan-ji's founder's hall",
+     place: "Nishi Hongan-ji",
+     scene: "A giant PEACH rolls through Nishi Hongan-ji in the quake and flattens the founder's hall, but the Amida hall stands."}
+  - {year: 1597, peg: pig, confidence: high, source: "ja WP Nishi Hongan-ji (Keicho 2)",
+     event: "Nishi Hongan-ji's founder's hall is rebuilt",
+     place: "Nishi Hongan-ji",
+     scene: "A PIG drags the last beam into the rebuilt founder's hall of Nishi Hongan-ji after the quake."}
+  - {year: 1597, peg: pig, confidence: high, source: "ja WP Tofuku-ji (Keicho 2)",
+     event: "Tofuku-ji's Nio gate is built",
+     place: "Tofuku-ji",
+     scene: "A PIG pushes up the great Nio gate of Tofuku-ji, first built for its Sansho-ji subtemple."}
+  - {year: 1597, peg: pig, confidence: medium, source: "ja WP 26 Martyrs (place); MLIT (January)",
+     event: "The arrested Christians lose part of an ear at Ichijo Modoribashi and are paraded through Kyoto",
+     place: "Ichijo Modoribashi",
+     scene: "At Ichijo Modoribashi guards cut the captive Christians' ears and parade them through Kyoto on a PIG cart."}
+  - {year: 1598, peg: beehive, confidence: high, source: "ja WP Myoshin-ji (Keicho 3)",
+     event: "Keishun-in is founded as a subtemple of Myoshin-ji",
+     place: "Myoshin-ji",
+     scene: "A BEEHIVE swarm builds the cells of Keishun-in, a new subtemple inside Myoshin-ji's walls."}
+  - {year: 1598, peg: beehive, confidence: high, source: "ja WP Daigo-ji (Keicho 3/3)",
+     event: "Repairs to Daigo-ji's five-storey pagoda are completed with Hideyoshi's help",
+     place: "Daigo-ji",
+     scene: "Workers pull a BEEHIVE out of the eaves as Hideyoshi's repair of Daigo-ji's five-storey pagoda ends."}
+  - {year: 1599, peg: pipe, confidence: high, source: "ja WP Kennin-ji (Keicho 4)",
+     event: "Ankokuji Ekei moves an abbot's hall from Aki to Kennin-ji and starts its restoration",
+     place: "Kennin-ji",
+     scene: "Ankokuji Ekei smokes a PIPE on the riverbank as boats bring his Aki abbot's hall to Kennin-ji."}
+  - {year: 1599, peg: pipe, confidence: high, source: "ja WP Myoshin-ji (Keicho 4)",
+     event: "Myoshin-ji's main gate is rebuilt",
+     place: "Myoshin-ji",
+     scene: "Pillars rise like a giant organ PIPE as Myoshin-ji's two-storey main gate is rebuilt."}
+  - {year: 1599, peg: pipe, confidence: high, source: "ja WP Toyokuni Shrine (Keicho 4/4/18)",
+     event: "Hideyoshi's Toyokuni shrine is dedicated below Amidagamine",
+     place: "Amidagamine",
+     scene: "Priests blow incense through a PIPE across Amidagamine as Hideyoshi's new Toyokuni shrine is dedicated."}
+  - {year: 1600, peg: sauce, confidence: high, source: "ja WP Daigo-ji (Keicho 5)",
+     event: "Daigo-ji's Golden Hall, moved from Kii, is completed",
+     place: "Daigo-ji",
+     scene: "Workers grease the rollers with SAUCE and slide the old Golden Hall from Kii onto its new Daigo-ji site."}
+  - {year: 1600, peg: sauce, confidence: high, source: "ja WP Sanjusangen-do (Keicho 5)",
+     event: "Toyotomi Hideyori builds the south gate of Sanjusangen-do",
+     place: "Sanjusangen-do",
+     scene: "Hideyori pours SAUCE over the ridge beam of the new south gate of Sanjusangen-do to bless it."}
+  - {year: 1601, peg: soda, confidence: high, source: "ja WP Sanjusangen-do; To-ji (Keicho 6)",
+     event: "Hideyori builds the west gate of Sanjusangen-do, now To-ji's south gate",
+     place: "Sanjusangen-do",
+     scene: "Hideyori pops a SODA at the raising of Sanjusangen-do's west gate, which later becomes To-ji's south gate."}
+  - {year: 1601, peg: soda, confidence: high, source: "ja WP Chishaku-in (Keicho 6)",
+     event: "Ieyasu gives Gen'yu land and buildings, and Chishaku-in is revived in Kyoto",
+     place: "Higashiyama Shichijo",
+     scene: "Gen'yu fizzes like a SODA when Ieyasu hands him the Shoun-ji land to revive Chishaku-in in Kyoto."}
+  - {year: 1602, peg: sun, confidence: high, source: "ja WP Koto-in (Keicho 7)",
+     event: "Hosokawa Tadaoki founds Koto-in at Daitoku-ji for his father",
+     place: "Daitoku-ji",
+     scene: "Hosokawa Tadaoki raises a SUN banner over Daitoku-ji and founds Koto-in for his father Yusai."}
+  - {year: 1602, peg: sun, confidence: high, source: "ja WP Nanzen-ji (Keicho 7)",
+     event: "Hosokawa Yusai revives the Tenju-an subtemple of Nanzen-ji",
+     place: "Nanzen-ji",
+     scene: "Hosokawa Yusai lets the SUN back into the ruined Tenju-an at Nanzen-ji and revives it."}
+  # arts
+  - {year: 1483, peg: foam, confidence: high, source: "ja WP Jisho-ji (Bunmei 15)",
+     event: "Yoshimasa's living quarters at the Higashiyama villa are completed and he moves in",
+     place: "Higashiyama-dono",
+     scene: "Yoshimasa steps out of a bath of whisked tea FOAM into his finished Higashiyama villa and moves in."}
+  - {year: 1487, peg: fox, confidence: high, source: "ja WP Jisho-ji (Chokyo 1)",
+     event: "The reception hall and Izumi-dono of the Higashiyama villa are completed",
+     place: "Higashiyama-dono",
+     scene: "A FOX in court robes opens the new reception hall and the Izumi-dono pavilion of Yoshimasa's villa."}
+  - {year: 1489, peg: fob, confidence: high, source: "ja WP Jisho-ji (Chokyo 3/3)",
+     event: "The ridge beam of the Kannon-den, the Silver Pavilion, is raised",
+     place: "Ginkaku-ji",
+     scene: "Yoshimasa ties a silver FOB to the ridge beam of the Kannon-den, the future Silver Pavilion, as it is raised."}
+  - {year: 1499, peg: pipe, confidence: low, source: "ja WP Ryoan-ji (Meio 8, by tradition)",
+     event: "Ryoan-ji's abbot's hall is raised; its rock garden is traditionally dated to this time",
+     place: "Ryoan-ji",
+     scene: "A Zen gardener rakes white gravel round fifteen rocks at Ryoan-ji with the stem of his PIPE."}
+  - {year: 1506, peg: sushi, confidence: medium, source: "U-Tokyo HI Fujiwara (Sanetaka koki, Eisho 3)",
+     event: "Tosa Mitsunobu paints a pair of screens of the city, the first record of a Kyoto panorama",
+     scene: "Tosa Mitsunobu paints all of Kyoto's streets on a SUSHI mat folded into a pair of screens."}
+  - {year: 1559, peg: elbow, confidence: high, source: "ja WP Kyu-Nijo Castle (Eiroku 2/7/8)",
+     event: "Shogun Ashikaga Yoshiteru starts his moated Nijo palace (Bukei gosho)",
+     place: "Nijo",
+     scene: "Shogun Yoshiteru presses his ELBOW into the wet clay of the first wall of his moated Nijo palace."}
+  - {year: 1565, peg: jelly, confidence: medium, source: "artscape; Agency for Cultural Affairs (c.)",
+     event: "Kano Eitoku paints the Uesugi screens of Kyoto in and out of the city",
+     scene: "Kano Eitoku paints Kyoto's streets in gold JELLY on the screens later given to Uesugi Kenshin."}
+  - {year: 1566, peg: judge, confidence: high, source: "ja WP Juko-in (Eiroku 9)",
+     event: "Kano Eitoku and his father paint the sliding doors of Juko-in",
+     place: "Juko-in, Daitoku-ji",
+     scene: "A JUDGE hands young Kano Eitoku the brush, and he paints Juko-in's sliding doors beside his father."}
+  - {year: 1574, peg: car, confidence: high, source: "ja WP Chojiro (Tensho 2 inscription)",
+     event: "Chojiro signs a two-colour lion tile, the oldest dated work of the Raku potters",
+     scene: "Chojiro drives a CAR loaded with clay to his kiln and fires the two-colour lion he signs that spring."}
+  - {year: 1576, peg: cage, confidence: high, source: "ja WP Nijo Shin-gosho (Tensho 4)",
+     event: "Nobunaga builds his Nijo residence on the Nijo family's site, with a hall from Tamonyama",
+     place: "Nijo Shin-gosho",
+     scene: "Nobunaga sets a hall from Tamonyama inside a gilded CAGE frame and builds his Nijo residence round it."}
+  - {year: 1586, peg: fish, confidence: high, source: "ja WP Jurakudai; Kyoto City (Tensho 14/2)",
+     event: "Work starts on Hideyoshi's Jurakudai palace on the old imperial palace ground",
+     place: "Uchino (old Heian palace)",
+     scene: "Hideyoshi's diggers pull a golden FISH roof ornament from the old Heian palace ground and start Jurakudai there."}
+  - {year: 1587, peg: fox, confidence: high, source: "ja WP Jurakudai (Tensho 15/9)",
+     event: "Jurakudai is completed and Hideyoshi moves in from Myoken-ji",
+     place: "Jurakudai",
+     scene: "A golden FOX leads Hideyoshi's procession from Myoken-ji into the finished Jurakudai palace."}
+  - {year: 1587, peg: fox, confidence: high, source: "ja WP Kitano Grand Tea Ceremony (Tensho 15/10/1)",
+     event: "Kitano Grand Tea Ceremony: planned for ten days, it lasts one day",
+     place: "Kitano Tenmangu",
+     scene: "A FOX pours tea for commoners in the Kitano pine grove at Hideyoshi's grand tea party, which ends after one day."}
+  - {year: 1590, peg: bees, confidence: high, source: "ja WP Kyoto Imperial Palace (Tensho 18)",
+     event: "The Otsune Goten is built as the emperor's living hall in Hideyoshi's palace rebuilding",
+     place: "Imperial Palace",
+     scene: "BEES build the new Otsune Goten, the emperor's living hall, for Hideyoshi's palace rebuilding."}
+  - {year: 1595, peg: bell, confidence: high, source: "ja WP Jurakudai; Kyoto City (Bunroku 4/8)",
+     event: "Jurakudai is torn down after Hidetsugu's fall; parts go to Fushimi",
+     place: "Jurakudai",
+     scene: "Hideyoshi rings a BELL, and his men tear Jurakudai down to its stones and fill its moat."}
+  - {year: 1597, peg: pig, confidence: high, source: "ja WP Mimizuka (Keicho 2)",
+     event: "The Mimizuka mound is built for noses and ears taken in Korea",
+     place: "Mimizuka, near Hoko-ji",
+     scene: "A PIG heaps earth over the salted noses and ears from Korea, making the Mimizuka mound near the Great Buddha."}
+  - {year: 1598, peg: beehive, confidence: medium, source: "ja WP Daigo-ji (Keicho 3)",
+     event: "Hideyoshi himself designs the Sanbo-in garden at Daigo-ji",
+     place: "Sanbo-in, Daigo",
+     scene: "Hideyoshi sets stones round a BEEHIVE-shaped island as he designs the Sanbo-in garden at Daigo."}
+  - {year: 1599, peg: pipe, confidence: high, source: "ja WP Fushimi-ban (Keicho 4)",
+     event: "Fushimi edition: Ieyasu's wooden type prints the Kongzi Jiayu",
+     place: "Enko-ji, Fushimi",
+     scene: "Ieyasu's monk printer inks the wooden type with a PIPE-stem roller and prints the Kongzi Jiayu at Fushimi."}
+  # economy
+  - {year: 1513, peg: tomb, confidence: high, source: "ja WP Nishijin-ori (Eisho 10)",
+     event: "A ruling gives the Otoneri-za weavers the sole right to weave twill in Kyoto",
+     place: "Nishijin",
+     scene: "A ruling seals twill weaving inside a TOMB for the Otoneri-za weavers alone and shuts out the Hakuun rivals."}
+  - {year: 1548, peg: reef, confidence: high, source: "ja WP Nishijin-ori (Tenbun 17)",
+     event: "Thirty-one Otoneri-za weavers become Ashikaga retainers; the Nishijin brand is fixed",
+     place: "Nishijin",
+     scene: "Thirty-one Otoneri-za weavers sail over a REEF into the Ashikaga household, and the Nishijin name becomes a brand."}
+  - {year: 1585, peg: waffle, confidence: high, source: "ja WP Odoi (Tensho 13)",
+     event: "Kyo-mawari land survey of Kyoto and its outskirts",
+     scene: "Hideyoshi's surveyors lay a WAFFLE grid over Kyoto and its outskirts in the Kyo-mawari land survey."}
+  - {year: 1589, peg: fob, confidence: medium, source: "ja WP Shimabara (Kyoto)",
+     event: "Hideyoshi licenses the Nijo Yanagimachi pleasure quarter",
+     place: "Nijo Yanagimachi",
+     scene: "Hideyoshi hands a gold FOB licence to the brothel keepers of the new Nijo Yanagimachi quarter."}
+  - {year: 1591, peg: boot, confidence: high, source: "ja WP Odoi (Tensho 19/9)",
+     event: "Hideyoshi frees the land inside Kyoto from ground rent",
+     scene: "Hideyoshi kicks the ground-rent collectors out of Kyoto with his BOOT and frees the town lots from land rent."}
+  # society
+  - {year: 1476, peg: cage, confidence: high, source: "ja WP Onin War (Bunmei 8/11/13)",
+     event: "Fire from a sake shop burns the Muromachi palace; shogun and emperor move out",
+     place: "Muromachi palace (Hana no Gosho)",
+     scene: "Fire from a sake shop turns the Muromachi palace into a burning CAGE, and Yoshimasa and the emperor flee."}
+  - {year: 1500, peg: sauce, confidence: unverified,
+     event: "Great Meio fire burns a large part of Kyoto",
+     scene: "The great Meio fire boils Kyoto's streets like a pan of SAUCE and burns a large part of the city."}
+  - {year: 1581, peg: foot, confidence: high, source: "ja WP Kyoto Horse Parade (Tensho 9/2/28)",
+     event: "Kyoto Horse Parade: Nobunaga parades his commanders east of the imperial palace",
+     place: "east of the Imperial Palace",
+     scene: "Nobunaga's horsemen parade east of the palace, every FOOT in a gilded stirrup, before the emperor and huge crowds."}
+  - {year: 1582, peg: oven, confidence: high, source: "ja WP: Daitoku-ji (Tensho 10/10/15)",
+     event: "Hideyoshi holds a great funeral for Nobunaga at Daitoku-ji",
+     place: "Daitoku-ji",
+     scene: "Hideyoshi lights a giant funeral OVEN at Daitoku-ji and leads the great rites for the dead Nobunaga himself."}
+  - {year: 1589, peg: fob, confidence: high, source: "ja WP Jurakudai (Tensho 17/2)",
+     event: "After graffiti on Jurakudai's white walls, Hideyoshi has the guards and suspects cruelly punished",
+     place: "Jurakudai",
+     scene: "Someone scrawls insults on Jurakudai's wall beside a FOB-locked gate, and Hideyoshi has guards and suspects cruelly punished."}
+  - {year: 1590, peg: bees, confidence: high, source: "ja WP Tensho street division (Tensho 18)",
+     event: "Tensho street division: new streets cut midway between Kyoto's north-south streets",
+     scene: "BEES lay new streets like honeycomb midway between Kyoto's old north-south streets, turning empty lots into new wards."}
+  - {year: 1594, peg: bear, confidence: high, source: "ja WP Ishikawa Goemon (Bunroku 3/8/24)",
+     event: "The thief Ishikawa Goemon is boiled alive at Sanjo riverbed",
+     place: "Sanjo riverbed",
+     scene: "At the Sanjo riverbed the thief Ishikawa Goemon is boiled alive in an iron pot shaped like a BEAR."}
+  - {year: 1595, peg: bell, confidence: high, source: "ja WP Toyotomi Hidetsugu (Bunroku 4/8/2)",
+     event: "Thirty-nine of Hidetsugu's wives, children and servants are beheaded at Sanjo riverbed",
+     place: "Sanjo riverbed",
+     scene: "A BELL tolls at the Sanjo riverbed as thirty-nine of Hidetsugu's wives, children and servants are beheaded."}
+  - {year: 1596, peg: peach, confidence: high, source: "ja WP Keicho Fushimi earthquake",
+     event: "Keicho Fushimi earthquake: Fushimi Castle's keep collapses; over a thousand die in Kyoto",
+     place: "Fushimi Castle",
+     scene: "The quake shakes the Shigetsu keep like a PEACH tree, and its top floors crash down while Hideyoshi escapes."}
+  - {year: 1598, peg: beehive, confidence: high, source: "ja WP Daigo Flower Viewing (Keicho 3/3/15)",
+     event: "Daigo flower viewing: Hideyoshi's great cherry blossom party at Daigo-ji",
+     place: "Daigo-ji",
+     scene: "Hideyoshi's guests swarm like a BEEHIVE under seven hundred new cherry trees at Daigo-ji's great flower viewing."}
+  - {year: 1601, peg: soda, confidence: high, source: "Agency for Cultural Affairs: Fushimi type",
+     event: "Kanshitsu Genkitsu opens Enko-ji at Fushimi as a school on Ieyasu's order",
+     place: "Enko-ji, Fushimi",
+     scene: "Ieyasu pours SODA on the foundation stone as Kanshitsu Genkitsu opens Enko-ji, a school at Fushimi."}
+world_refs:
+  - {year: 1467, event: "Onin War starts in Kyoto", cell: east_asia_politics_500_1500}
+  - {year: 1474, event: "Ikkyu rebuilds Daitoku-ji", cell: east_asia_religion_500_1500}
+  - {year: 1477, event: "Onin War ends with Kyoto in ruins", cell: east_asia_politics_500_1500}
+  - {year: 1482, event: "Yoshimasa starts building the Silver Pavilion", cell: east_asia_arts_500_1500}
+  - {year: 1484, event: "Yoshida Kanetomo builds the Daigengu", cell: east_asia_religion_500_1500}
+  - {year: 1485, event: "Yamashiro uprising drives out the Hatakeyama", cell: east_asia_politics_500_1500}
+  - {year: 1486, event: "Togudo hall: the Dojinsai", cell: east_asia_arts_500_1500}
+  - {year: 1488, event: "Hosokawa Masamoto rebuilds Ryoan-ji", cell: east_asia_religion_500_1500}
+  - {year: 1493, event: "Meio Coup: Hosokawa Masamoto replaces the shogun", cell: east_asia_politics_500_1500}
+  - {year: 1507, event: "Hosokawa Masamoto is murdered", cell: east_asia_politics_1500_1800}
+  - {year: 1508, event: "Ouchi Yoshioki brings Yoshitane back to Kyoto", cell: east_asia_politics_1500_1800}
+  - {year: 1520, event: "Hosokawa Takakuni defeats Hosokawa Sumimoto", cell: east_asia_politics_1500_1800}
+  - {year: 1532, event: "Yamashina Hongan-ji is burned", cell: east_asia_politics_1500_1800}
+  - {year: 1536, event: "Tenbun Hokke disturbance", cell: east_asia_religion_1500_1800}
+  - {year: 1540, event: "Tenbun famine", cell: east_asia_society_1500_1800}
+  - {year: 1549, event: "Miyoshi Nagayoshi takes Kyoto", cell: east_asia_politics_1500_1800}
+  - {year: 1559, event: "Gaspar Vilela gets the permit to preach in Kyoto", cell: east_asia_religion_1500_1800}
+  - {year: 1565, event: "Eiroku incident: shogun Yoshiteru is killed", cell: east_asia_politics_1500_1800}
+  - {year: 1565, event: "Emperor Ogimachi's edict against Christianity", cell: east_asia_religion_1500_1800}
+  - {year: 1568, event: "Nobunaga marches into Kyoto", cell: east_asia_politics_1500_1800}
+  - {year: 1569, event: "Nobunaga's coin law for Kyoto", cell: east_asia_economy_1500_1800}
+  - {year: 1571, event: "Nobunaga burns Enryaku-ji", cell: east_asia_politics_1500_1800}
+  - {year: 1573, event: "Nobunaga expels shogun Yoshiaki", cell: east_asia_politics_1500_1800}
+  - {year: 1582, event: "Honno-ji incident", cell: east_asia_politics_1500_1800}
+  - {year: 1582, event: "Battle of Yamazaki", cell: east_asia_politics_1500_1800}
+  - {year: 1586, event: "Hideyoshi orders the Great Buddha temple, Hoko-ji", cell: east_asia_religion_1500_1800}
+  - {year: 1588, event: "Tensho oban gold coin", cell: east_asia_economy_1500_1800}
+  - {year: 1589, event: "Hoko-ji is dedicated", cell: east_asia_religion_1500_1800}
+  - {year: 1591, event: "Hongan-ji moves to its present site in Kyoto", cell: east_asia_religion_1500_1800}
+  - {year: 1591, event: "Sen no Rikyu is ordered to die", cell: east_asia_arts_1500_1800}
+  - {year: 1595, event: "Fujufuse priests refuse the Hoko-ji service", cell: east_asia_religion_1500_1800}
+  - {year: 1596, event: "Earthquake destroys the Hoko-ji Great Buddha", cell: east_asia_religion_1500_1800}
+  - {year: 1600, event: "Siege of Fushimi", cell: east_asia_politics_1500_1800}
+  - {year: 1601, event: "Ginza silver mint at Fushimi", cell: east_asia_economy_1500_1800}
+  - {year: 1602, event: "Fire destroys the rebuilt Hoko-ji Great Buddha", cell: east_asia_religion_1500_1800}
+  - {year: 1602, event: "Ieyasu founds Higashi Hongan-ji", cell: east_asia_religion_1500_1800}
+out_refs:
+  - {year: 1473, event: "Yamana Sozen and Hosokawa Katsumoto die", reason: "commanders' deaths"}
+  - {year: 1490, event: "Ashikaga Yoshimasa dies", reason: "shogunal court"}
+  - {year: 1547, event: "Enryaku-ji and the Nichiren sect make peace", reason: "sect affairs"}
+  - {year: 1558, event: "Shogun Yoshiteru returns to Kyoto after five years", reason: "shogunal court"}
+  - {year: 1575, event: "Chion-in is recognised as the Jodo head temple", reason: "sect affairs"}
+  - {year: 1578, event: "Myoshin-ji adopts its house rules (kabegaki)", reason: "sect affairs"}
+  - {year: 1579, event: "Nobunaga gives his Nijo residence to Prince Sanehito", reason: "court event"}
+  - {year: 1585, event: "Hideyoshi becomes kampaku", reason: "national office"}
+  - {year: 1591, event: "Hideyoshi hands the kampaku post and Jurakudai to Hidetsugu", reason: "national office"}
+  - {year: 1592, event: "Kennyo dies; Kyonyo heads the Hongan-ji", reason: "sect succession"}
+  - {year: 1598, event: "Hideyoshi dies at Fushimi Castle", reason: "national ruler's death"}
+  - {year: 1599, event: "Hideyoshi is buried on Amidagamine and named Toyokuni Daimyojin", reason: "court rank and burial"}
