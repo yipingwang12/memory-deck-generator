@@ -284,6 +284,47 @@ Group B, then Group C. Historic cities give many world_refs and fewer cards (Rom
   Düsseldorf, Stockholm, Munich, Dublin, Houston; plus Dhaka (UN #2 by population), Kaifeng, Córdoba,
   Patna (Pataliputra). Several Alpha business hubs have thin city history: expect few eras.
 
+### Group A areas (decided 2026-11-26)
+
+Kano and Marrakech were drafted de novo (user choice): the user's own city-history volumes are not a source
+for their areas, eras or cards.
+
+| City | Area | Region |
+|---|---|---|
+| Kano (`kano`) | the eight metropolitan LGAs (Kano Municipal with the walled city, Gidan Rumfa and Kurmi market; Dala with Dala Hill; Gwale; Fagge with Sabon Gari; Nassarawa; Tarauni; Ungogo; Kumbotso) and the airport; the rest of Kano State OUT | subsaharan_africa |
+| Marrakech (`marrakech`) | Marrakech prefecture (medina, Kasbah, Agdal, Menara, Guéliz, Hivernage, Palmeraie) + Aghmat; Tinmel and the Ourika valley OUT | north_africa |
+| Jerusalem (`jerusalem`) | the municipality on both sides of the 1949 line (Old City, Mount Zion, Mount of Olives, Kidron, Ein Karem, Ramat Rachel) + Bethany + Bethlehem; Qumran and Jericho OUT | west_asia |
+| Athens (`athens`) | Attica (Athens, Piraeus, Eleusis, Marathon, Laurion, Sounion, Salamis, Phyle); Aegina and Megara OUT | eastern_europe |
+| Kyoto (`kyoto`) | Kyoto city (11 wards) + Uji + Nagaokakyō and Mukō + Mount Hiei with Enryaku-ji; the rest of Ōtsu and Lake Biwa OUT | east_asia |
+| Xi'an (`xian`) | Xi'an prefecture-level city (incl. Lintong, Banpo, Hu county) + Xianyang prefecture-level city (Qin Xianyang, Han tombs, Qianling); Baoji and Famen Temple OUT | east_asia |
+| Venice (`venice`) | the comune of Venice (historic city, Mestre, Marghera, Murano, Burano, Torcello, Lido) + the whole lagoon with Chioggia and Malamocco; Padua and Treviso OUT | western_europe |
+| Vienna (`vienna`) | the city of Vienna + Klosterneuburg + Carnuntum + Deutsch-Wagram; Mayerling and Laxenburg OUT | western_europe |
+| St Petersburg (`st_petersburg`) | the federal city (incl. Peterhof, Kronstadt, Pushkin, Pavlovsk, Lomonosov) + Gatchina + Shlisselburg (Oreshek); the rest of Leningrad Oblast OUT | eastern_europe |
+| Isfahan (`isfahan`) | Isfahan county + Khomeyni Shahr, Najafabad, Shahin Shahr, Falavarjan (incl. Jay, the Atashgah, the bridges); Kashan and Natanz OUT | west_asia |
+| Samarkand (`samarkand`) | Samarkand city with Afrasiyab + Samarkand, Tayloq and Urgut districts + the Imam al-Bukhari complex; Shahrisabz and Panjakent OUT | central_asia |
+| Damascus (`damascus`) | Damascus governorate + Eastern and Western Ghouta (Douma, Darayya, Jobar, Sayyidah Zaynab, Mount Qasioun) + Saydnaya; Maaloula and Zabadani OUT | west_asia |
+
+### Group A eras (approved 2026-11-26)
+
+Budgets as for the 30: first era 25–35 searches, later eras 45. Expected cards per era: about 55 for the
+first era, 90–140 before 1800 (lower where the world grid holds much of the city), 150–225 for modern eras.
+
+- **Kano (`kano`)**: `pre1463`, `1463_1806`, `1807_1902`, `1903_1959`, `1960_present`
+- **Marrakech (`marrakech`)**: `pre1070`, `1070_1268`, `1269_1523`, `1524_1912`, `1913_1955`, `1956_present`
+- **Jerusalem (`jerusalem`)**: `pre1000bce`, `1000bce_587bce`, `586bce_64bce`, `63bce_324`, `325_637`, `638_1098`, `1099_1516`, `1517_1916`, `1917_1966`, `1967_present`
+- **Athens (`athens`)**: `pre508bce`, `508bce_404bce`, `403bce_322bce`, `321bce_529`, `530_1455`, `1456_1832`, `1833_1944`, `1945_present`
+- **Kyoto (`kyoto`)**: `pre794`, `794_1184`, `1185_1466`, `1467_1602`, `1603_1867`, `1868_1945`, `1946_present`
+- **Xi'an (`xian`)**: `pre1046bce`, `1046bce_207bce`, `206bce_220`, `221_617`, `618_907`, `908_1911`, `1912_1948`, `1949_present`
+- **Venice (`venice`)**: `pre810`, `810_1203`, `1204_1453`, `1454_1796`, `1797_1918`, `1919_present`
+- **Vienna (`vienna`)**: `pre1155`, `1155_1528`, `1529_1683`, `1684_1814`, `1815_1918`, `1919_1945`, `1946_present`
+- **St Petersburg (`st_petersburg`)**: `pre1703`, `1703_1761`, `1762_1855`, `1856_1916`, `1917_1940`, `1941_1991`, `1992_present`
+- **Isfahan (`isfahan`)**: `pre1051`, `1051_1597`, `1598_1721`, `1722_1925`, `1926_1978`, `1979_present`
+- **Samarkand (`samarkand`)**: `pre329bce`, `329bce_711`, `712_1219`, `1220_1369`, `1370_1499`, `1500_1867`, `1868_1924`, `1925_present`
+- **Damascus (`damascus`)**: `pre333bce`, `333bce_633`, `634_1075`, `1076_1515`, `1516_1917`, `1918_1970`, `1971_present`
+
+Venice to 1797 is a city-state (the doges' acts IN; wars and treaties abroad OUT). The court OUT rule applies
+to the other seats of government.
+
 ## Cities and eras
 
 ### London (2026-11-12)
@@ -1450,3 +1491,608 @@ Karbala, Fallujah and Baqubah are OUT. Region: west_asia.
 | `1979_present` | Saddam's Baghdad, the Iran–Iraq war missiles, Osirak, the 1991 bombing and Amiriyah, sanctions, the 2003 invasion, the Green Zone, Abu Ghraib, the 2006–2007 civil war, the 2016 Karrada bombing, the 2019 protests, the 2020 airport strike, the 2025 Arab League summit | 45 | ~200 |
 
 Expected cards are a guide, not a target.
+
+### Kano (2026-12-01)
+
+Area: the eight metropolitan LGAs as decided (Kano Municipal with the walled city (birni), the city walls (Ganuwa)
+and gates, Gidan Rumfa (the emir's palace), Kurmi market, the Central Mosque; Dala with Dala Hill and the dye pits
+(Kofar Mata); Gwale; Fagge with Sabon Gari and the Fagge quarter; Nassarawa with the Government Residential Area
+and Bompai; Tarauni; Ungogo; Kumbotso) and Mallam Aminu Kano International Airport. The rest of Kano State
+(Rano, Karaye, Gaya, Bichi), Katsina, Zaria and Sokoto are OUT. Region: subsaharan_africa.
+
+- Dates: the Kano Chronicle's reign years are late and schematic; give a chronicle-only date confidence `low`
+  and say "by the Kano Chronicle" in the event. Convert Hijri dates per policy.md; check edge events at 1463 and
+  1807.
+- The Hausa kingdom of Kano (the Sarkin Kano, the Kano court, the city and its walls) is a city government: its
+  rulers' accessions, depositions, walls, palace, markets, mosques and laws are IN; its wars abroad (against
+  Katsina, Zazzau, Kwararafa, Bornu) are OUT unless fought at Kano (sieges and sacks of Kano are IN).
+- The Kano Emirate under the Sokoto Caliphate (1807–1903) and after: the emirs of Kano are the city's rulers and
+  their accessions, depositions, palace and city works are IN. Acts of the Sokoto caliphs for the whole caliphate
+  are OUT unless Kano is the subject (the appointment of an emir of Kano is IN). The Kano civil war (1893–1895) is
+  IN where it is fought at the city (the capture of Kano by Yusuf's faction).
+- Colonial and national governments: the Northern Nigeria Protectorate (seat Zungeru, then Kaduna), the Northern
+  Region and the Federation are not seated in the area; their acts are OUT unless Kano is the subject (the 1903
+  capture, the railway reaching Kano (1911), the Kano Native Authority, the emirate reforms). Kano State (from
+  1967, seat in the city) covers much more than the area: the OUT rule covers its governors, state elections and
+  state laws, except acts about the city (the 2019 split of the emirate, the 2020 deposition and the 2024
+  reinstatement of Sanusi as emir, the city's markets, roads, light rail).
+- Main stage (IN as cards): the Fulani taking of Kano (about 1807), Barth's visit (1851), the British capture (3
+  February 1903), the 1953 Kano riot, the Maitatsine uprising (December 1980) and the 1982 and 1984 aftershocks in
+  the city, the 1991 Bonnke riots, the 2000 and 2001 riots, the 20 January 2012 Boko Haram bombings, the 2014
+  Central Mosque bombing, the 2014 Federal College of Education attacks, the 2020 and 2024 emirship crises at the
+  palace, the 2024 #EndBadGovernance protests in the city.
+- The Durbar, Kurmi market, the dye pits and the groundnut pyramids are dated where a source gives a year.
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1463` | Dala Hill, Bagauda (by the Chronicle, about 999), the first walls, the Kano Chronicle's sarakuna, Islam with the Wangarawa under Yaji (about 1380), Kurmi market's start, Kanajeji | 30 | ~50 |
+| `1463_1806` | Muhammad Rumfa (Gidan Rumfa, the Kurmi market, the walls extended, al-Maghili's visit and *The Obligations of Princes*), Kisoki, the Katsina and Kwararafa sieges of Kano, Bornu tribute, Leo Africanus on Kano, the 1671 Kwararafa sack, the 18th-century merchants | 45 | ~80 |
+| `1807_1902` | the jihad takes Kano, Sulaimanu and Ibrahim Dabo, the new palace works, Clapperton (1824, 1826) and Barth (1851), the cloth and leather trade, the Kano civil war (1893–1895), Aliyu Babba | 45 | ~90 |
+| `1903_1959` | the British capture (1903), Abbas as emir, the railway (1911), the groundnut pyramids, Sabon Gari, the Kano airport (1936, wartime), Abdullahi Bayero, the School for Arabic Studies, the 1953 riot, Ado Bayero's predecessor Sanusi I (1953) | 45 | ~130 |
+| `1960_present` | Ado Bayero (1963–2014), Kano State (1967), Abdullahi Bayero College and Bayero University (1975/1977), the 1980 Maitatsine uprising, the 1991 and 2000s riots, Sharia (2000), the 2012 and 2014 bombings, Sanusi II (2014, deposed 2020, back 2024), the emirate split (2019), the light rail, Dangote's Kano links | 45 | ~150 |
+
+Expected cards are a guide, not a target.
+
+### Marrakech (2026-12-01)
+
+Area: Marrakech prefecture as decided (the medina with the Koutoubia, Jemaa el-Fnaa, the souks, the Ben Youssef
+mosque and madrasa, the mellah, the Kasbah with the Saadian tombs, El Badi and the royal palace, Bahia Palace; the
+Agdal and Menara gardens; Guéliz and Hivernage; the Palmeraie; the Tensift by the city; Marrakech-Menara airport)
+plus Aghmat (Aghmat-Ourika ruins, the tomb of al-Mu'tamid). Tinmel, the Ourika valley, Essaouira and Fez are OUT.
+Region: north_africa.
+
+- Dates: convert Hijri dates per policy.md; check edge events at 1070, 1269, 1524, 1913 and 1956. The founding is
+  given as 1062 by some sources and 1070 by others: use the year the source names, and write the other as
+  disputed.
+- Aghmat before 1070 (the Maghrawa and Banu Ifran lords, the Almoravid capture (about 1058), Zaynab al-Nafzawiyya)
+  is IN.
+- The OUT rule covers each court while Marrakech is its seat: the Almoravids (about 1070–1147), the Almohads
+  (1147–1269), the Saadians (1524/25–1659) and the Alaouite sultans when the court resides in the city (it moved
+  between Fez, Meknes, Rabat and Marrakech): accessions, empire-wide laws and acts, campaigns abroad (al-Andalus,
+  Ifriqiya, Songhay), treaties. A ruler's palace, mosque, minaret, madrasa, wall, gate, garden, khettara, hospital,
+  mellah, city law or plague and famine relief is IN; so are battles and sieges at the city (the Almohad siege of
+  1147, the Merinid capture of 1269, the Saadian capture, the 1912 al-Hiba occupation and the French entry).
+- Between 1269 and 1524 the capital is Fez: Marrakech is a provincial city and its governors, revolts and
+  buildings are IN; Merinid acts for the whole realm are OUT.
+- The pasha of Marrakech (Thami El Glaoui, 1912–1956) is a city ruler: his acts in the city are IN. The French
+  Protectorate's acts (seat Rabat) and Moroccan national acts (Rabat) are OUT unless Marrakech is the subject
+  (the Prost plan for Guéliz, the 1953 Glaoui petition and the proclamation of Ben Arafa in Marrakech are unsure:
+  list them in the report).
+- Main stage (IN as cards): the Almohad capture and massacre (1147), the Merinid capture (1269), the Saadian entry,
+  the 1912 al-Hiba occupation and the Battle of Sidi Bou Othman, the French entry (September 1912), the 1984
+  bread riots in the city, the 2011 Argana café bombing, the 2018 Imlil murders are OUT (outside the area), the
+  2023 Al Haouz earthquake damage in the medina.
+- International congresses held in the area are IN as city events (the 1994 Marrakesh Agreement and the WTO
+  founding meeting, COP7 (2001), COP22 (2016), the 2018 Global Compact for Migration, the 2023 IMF and World Bank
+  meetings, Africa Cup of Nations matches in the city).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1070` | prehistoric finds in the Haouz, Aghmat and the Masmuda, the Maghrawa and Banu Ifran lords, the Barghawata wars near Aghmat, the Almoravid capture of Aghmat (about 1058), Abu Bakr ibn Umar, Zaynab, the founding debate (1062/1070) | 30 | ~35 |
+| `1070_1268` | Yusuf ibn Tashfin's city, the Almoravid wall (1126), the Qubba Ba'adiyn, al-Mu'tamid at Aghmat (died 1095), the khettara, the Almohad siege (1147), the Koutoubia (both mosques), the Kasbah (1185), the Mansouria, the Agdal and Menara, the Almohad hospital, Ibn Rushd and Ibn Tufayl at the court in the city | 45 | ~110 |
+| `1269_1523` | the Merinid capture (1269), the Ben Youssef mosque rebuildings, Merinid governors, the Hintata emirs of Marrakech, the Portuguese raids near the city (1515), the Saadian approach | 35 | ~45 |
+| `1524_1912` | the Saadian capital, the mellah (about 1557), the Ben Youssef madrasa (1564–65), the Saadian tombs, El Badi (1578), Ahmad al-Mansur's city, the 1603–1627 civil wars in the city, the Alaouite capture, Moulay Ismail strips El Badi, Mohammed ben Abdallah's works, Dar el-Bacha, Bahia Palace, the 1912 al-Hiba occupation | 45 | ~130 |
+| `1913_1955` | Thami El Glaoui as pasha, Guéliz and the Prost plan, La Mamounia (1923), the Majorelle garden (1923/1931), the railway (1928), the airfield, Churchill's visits (1936, 1943 with Roosevelt), the 1953 Ben Arafa events in the city | 45 | ~110 |
+| `1956_present` | independence in the city and the fall of El Glaoui, the 1960s tourism, the 1984 riots, the 1985 UNESCO listing of the medina, the Marrakesh Agreement (1994), the Marrakech International Film Festival (2001), COP7 and COP22, the Argana bombing (2011), the 2023 earthquake, the 2023 IMF and World Bank meetings | 45 | ~160 |
+
+Expected cards are a guide, not a target.
+
+### Jerusalem (2026-12-01)
+
+Area: the municipality on both sides of the 1949 line as decided (the Old City with its four quarters, the Temple
+Mount / Haram al-Sharif, the Western Wall, the Church of the Holy Sepulchre, the Citadel and the walls and gates;
+the City of David and the Gihon spring; Mount Zion; the Mount of Olives; the Kidron valley and Silwan; Sheikh
+Jarrah, the American Colony; West Jerusalem with Mea Shearim, Rehavia, Givat Ram (the Knesset, the Israel Museum),
+Mount Scopus, Mount Herzl and Yad Vashem, Ein Karem, Ramat Rachel, Deir Yassin / Givat Shaul) plus Bethany
+(al-Eizariya) and Bethlehem (the Church of the Nativity, Rachel's Tomb, Beit Sahour). Qumran, Jericho, Hebron,
+Ramallah, Emmaus and Herodium are OUT. Region: west_asia.
+
+- Dates: convert Hebrew, Seleucid-era, Hijri and Ottoman Rumi dates per policy.md. Before about 850 BCE the
+  dates of the biblical kings are modern reconstructions: David's capture of the city (about 1000 BCE) and
+  Solomon's Temple (about 960 BCE) are `disputed` with "(conventional biblical date)" in the event. From the
+  9th century BCE a king's date that Assyrian or Babylonian records anchor is normal (Sennacherib's siege 701,
+  the 597 capture by the Babylonian Chronicle). A date known only from the Bible or Josephus is `medium` and
+  cites the passage, as the Livy rule for Rome.
+- Legendary dates are OUT (Melchizedek, the binding of Isaac on Moriah).
+- Edge events: the Babylonian destruction (587 or 586 BCE) is the last card of `1000bce_587bce`, dated as the
+  source gives it; the `586bce_64bce` agent does not card it. Pompey's capture (63 BCE) opens `63bce_324`. The
+  surrender to Umar (637 or 638) opens `638_1098`. The Fatimid recapture (1098) closes `638_1098`. The
+  Ottoman takeover (December 1516 or 1517) opens `1517_1916`. Allenby's entry (December 1917) opens
+  `1917_1966`.
+- The OUT rule covers each court and government while the area is its seat: the kings of Judah (about
+  930–587 BCE: accessions, wars abroad, treaties and tribute), the Hasmonean court (about 140–37 BCE), Herod and
+  his heirs (37 BCE – 6 CE, Agrippa I 41–44), the Latin kings of Jerusalem (1099–1187, 1229–1244), the British
+  Mandate government (1920–1948), the State of Israel (seat in West Jerusalem from 1949; the whole city claimed
+  from 1980): Knesset laws for the country, cabinets, national elections, state ceremonies, treaties.
+  A king's wall, tunnel, pool, palace, temple works, city law or relief is IN (Hezekiah's tunnel, the Broad
+  Wall, Herod's Temple Mount, the Antonia, the Citadel, the Templars on the Temple Mount). Acts about the city
+  are IN: the 1967 municipal unification, the 1980 Jerusalem Law, the Mandate town plans, the Jordanian acts for
+  East Jerusalem (Amman is the seat, so they are city acts). The 2018 US embassy move is unsure: list it.
+- Religious authorities are treated like the Holy See: the high priests, the Sanhedrin, the Greek Orthodox,
+  Latin and Armenian Patriarchates, the Custody of the Holy Land, the Chief Rabbinate, the Grand Mufti and the
+  Waqf: councils, elections and rulings OUT unless the city is the subject (the Status Quo firman of 1852 on the
+  holy places is IN). Building a temple, church, mosque, synagogue, monastery or madrasa is IN.
+- Main stage (IN as cards): Sennacherib's siege (701 BCE), the Babylonian sieges (597, 587/586 BCE), Antiochus
+  IV's sack and the desecration of the Temple (168/167 BCE) and its rededication (164 BCE), Pompey's capture
+  (63 BCE), Herod's capture (37 BCE), the crucifixion of Jesus (about 30/33 CE, disputed), the stoning of
+  Stephen, the revolt and the siege by Titus (66–70), the founding of Aelia Capitolina and the Bar Kokhba years
+  (about 130–135), the Persian sack (614), Heraclius' return of the True Cross (630), the Arab surrender, al-Hakim's
+  destruction of the Holy Sepulchre (1009), the Seljuk capture (1073), the Crusader massacre (1099), Saladin's
+  capture (1187), the Khwarazmian sack (1244), the peasants' revolt (1834), the Nebi Musa riots (1920), the 1929
+  riots, the King David Hotel bombing (1946), the 1947–1948 fighting and the siege, Deir Yassin (1948), the 1967
+  capture, the al-Aqsa fire (1969), the Temple Mount killings (1990), the 2000 Sharon visit and the intifada
+  bombings in the city, the 2014 and 2015 attacks, the 2021 Sheikh Jarrah and al-Aqsa clashes.
+- World grid: the Temple, the crucifixion, the Dome of the Rock, the Crusades and 1948/1967 are likely held by
+  west_asia cells: grep first, and world_ref them.
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1000bce` | Chalcolithic and Early Bronze finds, the Gihon spring works and the Middle Bronze towers, the Execration texts (Rushalimum), the Amarna letters of Abdi-Heba, the Jebusite city, the Stepped Stone Structure | 30 | ~35 |
+| `1000bce_587bce` | David's capture and Solomon's Temple (conventional dates), the Ophel, Shishak's raid, Hezekiah's tunnel and the Broad Wall, Sennacherib's siege, Josiah's reform in the Temple, the Ketef Hinnom amulets, the 597 capture, the destruction | 35 | ~55 |
+| `586bce_64bce` | the return and Second Temple (515), Nehemiah's wall, the Ptolemies and Seleucids, Antiochus IV, the Akra, the Maccabean rededication, the Hasmonean city, the Siloam and the First Wall, Pompey's approach | 35 | ~60 |
+| `63bce_324` | Pompey, Herod's Temple Mount, palace and Antonia, the crucifixion, Agrippa's Third Wall, the revolt and Titus' siege (70), Aelia Capitolina, Hadrian's temples, the Legio X camp | 45 | ~80 |
+| `325_637` | Constantine's Holy Sepulchre and the Nativity at Bethlehem, Egeria and the pilgrims, Julian's Temple attempt (363), Eudocia's walls, the Nea Church (543), the Madaba map city, the Persian sack (614), Heraclius (630) | 45 | ~70 |
+| `638_1098` | the surrender to Umar, the Dome of the Rock (691/692) and al-Aqsa, the earthquakes (749, 1033), the Abbasid and Tulunid and Fatimid governors, Charlemagne's hostel, al-Hakim's destruction (1009), the Holy Sepulchre rebuilt (1048), the Seljuks (1073), the Fatimid recapture (1098) | 45 | ~70 |
+| `1099_1516` | the Crusader capture and massacre, the Templars and Hospitallers, St Anne's, the Holy Sepulchre rebuilt (1149), Saladin (1187), the walls razed (1219), Frederick II (1229), the Khwarazmian sack (1244), Nahmanides' synagogue (1267), the Mamluk madrasas and Tankiziyya, the Franciscans on Mount Zion | 45 | ~110 |
+| `1517_1916` | the Ottoman takeover, Suleiman's walls (1537–1541) and fountains, the 1834 revolt and earthquake, Ibrahim Pasha, the consulates, the Hurva, Mishkenot Sha'ananim (1860), the Russian Compound, the Status Quo, the railway (1892), Kaiser Wilhelm's visit (1898), the American Colony, the Bezalel school (1906) | 45 | ~140 |
+| `1917_1966` | Allenby's entry, the Mandate city, the Nebi Musa riots, the 1927 earthquake, the Hebrew University (1925), the 1929 riots, the King David Hotel, the 1948 siege and division, Jordanian East Jerusalem, the Knesset at Givat Ram, Yad Vashem (1953), the Israel Museum (1965) | 45 | ~180 |
+| `1967_present` | the 1967 capture and unification, the Mughrabi quarter, the al-Aqsa fire (1969), the new neighbourhoods, the 1980 Jerusalem Law, the intifadas in the city, the bus bombings, the light rail (2011), the separation barrier, the 2017–2018 embassy moves, the 2021 clashes, the Blue Line | 45 | ~200 |
+
+Expected cards are a guide, not a target.
+
+### Athens (2026-12-01)
+
+Area: Attica as decided (Athens with the Acropolis, the Agora, the Kerameikos, the Pnyx, the Areopagus, the
+Olympieion, the Academy and the Lyceum, Plaka, Monastiraki; Piraeus with Munichia and Zea and the Long Walls;
+Eleusis; Marathon; Laurion with the silver mines; Sounion; Salamis island; Phyle; Brauron; Rhamnous; Thorikos;
+Dekeleia; Mount Pentelikon and Hymettus; Kifissia, Glyfada, Mati). Aegina, Megara, Corinth, Thebes and Oropos are
+OUT. Region: eastern_europe.
+
+- Dates: an Athenian archon year runs from about July to June (480/79 BCE): use the year of the event when a
+  source names it, else the first year and `medium`. Convert Byzantine (anno mundi), Hijri and Julian dates
+  per policy.md; Greece used the Julian calendar to February 1923.
+- Edge events: the Thirty take power in 404 BCE (last card of `508bce_404bce`); their fall in 403 opens
+  `403bce_322bce`. The Ottoman capture of the town (1456) and of the Acropolis (1458) are both in `1456_1832`.
+  The Ottoman garrison leaves the Acropolis in 1833 (`1833_1944`).
+- Legendary dates are OUT (Cecrops, Theseus, Codrus, the Ionian migration). Bronze Age cards come from
+  archaeology (the Mycenaean Acropolis, the Fountain, Thorikos).
+- Ancient Athens is a city-state (polis): its Assembly and Council decrees, laws (Draco, Solon, Cleisthenes),
+  archons, ostracisms, trials, buildings, festivals and coinage are IN. Wars and treaties abroad are OUT
+  (the Sicilian expedition, the Delian League's campaigns, Chaeronea), except battles and sieges in Attica
+  (Marathon, Salamis, the Persian sack, the Spartan invasions, the Long Walls siege, Phyle) and acts whose
+  subject is the city (the League treasury moved to Athens 454, the Long Walls). The Delian League's tribute
+  lists are IN only where the city spends it on itself.
+- The world grid holds much classical Athens (Cleisthenes, Marathon, Salamis, the Parthenon, the plague,
+  Socrates' trial): grep eastern_europe cells first, and world_ref them. A thin card count is correct.
+- From 322 BCE Athens is under Macedon and then Rome: the kings' and emperors' acts are OUT unless the city
+  is the subject (Demetrius of Phalerum's laws, Sulla's sack (86 BCE), Hadrian's library and arch, Herodes
+  Atticus' odeon, the Herulian sack (267), Alaric (396), Justinian closing the schools (529)).
+- The Byzantine, Frankish and Ottoman governments are not seated in the area; the Dukes of Athens are seated
+  in Thebes to 1311 and in Athens under the Acciaioli (1388–1456): ducal acts about the city are IN, acts for
+  the whole duchy OUT.
+- The OUT rule covers the Kingdom and Republic of Greece while Athens is the capital (from December 1834):
+  the king's accession and court, national laws, constitutions, elections, cabinets, treaties, national
+  coups with no street fighting. Acts about the city are IN (the city plans, the Royal Palace building,
+  the 1896 and 2004 Olympics, the metro, the 1922 refugee settlements). The Church of Greece and the
+  Archbishop of Athens are treated like the Holy See.
+- Main stage (IN as cards): the Persian sack (480/479 BCE), the Spartan invasions and the plague (430), the
+  Thirty and the battle at Munichia (403), Sulla's sack (86 BCE), the Herulian sack (267), Leo Sgouros' siege
+  (1204), the Catalan Company's seizure (1311), the Ottoman capture (1456–1458), Morosini's siege and the
+  Parthenon explosion (1687), the Acropolis sieges (1821–1822, 1826–1827), the 3 September 1843 revolution in
+  Syntagma, the Pacifico riots (1847), the Noemvriana (1916), the German entry (27 April 1941), the 1942
+  famine, the Dekemvriana (December 1944), the Polytechnic uprising (1973), the 1999 earthquake, the 2008
+  riots, the 2010–2012 austerity protests and the Marfin bank deaths, the Mati fire (2018).
+- International congresses and games held in the area are IN as city events (the 1896 and 2004 Olympics, the
+  1906 Intercalated Games, the 1933 CIAM congress and the Athens Charter, the 1931 Athens Charter conference).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre508bce` | Neolithic Acropolis and Kitsos cave, the Mycenaean citadel and fountain, the Geometric Kerameikos and Dipylon vases, Thorikos, Draco (621), Solon (594), Peisistratos' tyranny and the Panathenaia, the Olympieion begun, the Hekatompedon, the Peisistratid fall (510) | 30 | ~55 |
+| `508bce_404bce` | Cleisthenes, the Council house, Marathon, Laurion's silver strike (483), Salamis and the Persian sack, the Themistoclean wall, Piraeus, the Long Walls, the Periclean building (Parthenon, Propylaia, Erechtheion), the dramatists' premieres, the plague, the Spartan siege and surrender | 45 | ~100 |
+| `403bce_322bce` | the fall of the Thirty, the trial of Socrates, Plato's Academy (about 387), Isocrates, the Second League, Lycurgus' theatre and stadium, Aristotle's Lyceum (335), the Lamian War's end in the city | 45 | ~80 |
+| `321bce_529` | Demetrius of Phalerum, Epicurus' Garden (306), Zeno's Stoa, the Stoa of Attalos, Sulla's sack, the Tower of the Winds, the Roman Agora, Hadrian's works, Herodes Atticus, the Herulian sack, the post-Herulian wall, Alaric, the schools closed (529) | 45 | ~100 |
+| `530_1455` | the Parthenon as a church, the Byzantine churches (Kapnikarea, Daphni), Basil II's visit (1018), Michael Choniates, Sgouros' siege, the de la Roche dukes, the Catalan seizure (1311), the Navarrese (1379), the Acciaioli palace on the Acropolis | 35 | ~55 |
+| `1456_1832` | the Ottoman capture, the Parthenon mosque, the Fethiye mosque, Morosini (1687), the 1688 evacuation, Haseki's wall (1778), Elgin's removals (1801–1812), the Philomuse society, the Acropolis sieges, the Ottoman garrison's departure (1833 is next era) | 45 | ~90 |
+| `1833_1944` | the Ottoman garrison leaves, the capital move, the Kleanthis–Schaubert plan, the Royal Palace, the University (1837), the 1843 revolution, the railway to Piraeus (1869), the 1896 Olympics, the Noemvriana, the 1922 refugees, the Marathon dam (1929), the occupation, the famine, the Dekemvriana | 45 | ~200 |
+| `1945_present` | the post-war antiparochi building boom, the 1967 coup tanks (unsure: list), the Polytechnic uprising (1973), the 1981 earthquake, the 1999 earthquake, the 2004 Olympics, the metro and the airport (2001), the Acropolis Museum (2009), the 2008 riots, the austerity protests, Mati (2018) | 45 | ~200 |
+
+Expected cards are a guide, not a target.
+
+### Kyoto (2026-12-01)
+
+Area: Kyoto city as decided (all 11 wards: the Heian-kyō grid with Suzaku-ōji and Rashōmon, the Imperial Palace
+and the Sentō palace, Nijō Castle, the Jurakudai site, Kamigyō and Nishijin, Shimogyō and Kyoto Station, Gion,
+Higashiyama with Kiyomizu-dera and Yasaka, Sakyō with Ginkaku-ji, Heian Shrine and Okazaki, Kita with Kinkaku-ji
+and Daitoku-ji, Ukyō with Arashiyama, Sagano, Ryōan-ji and Kōryū-ji, Fushimi with Fushimi Inari, Fushimi Castle
+and Daigo-ji, Yamashina, Nishikyō with Katsura Villa) plus Uji (Byōdō-in, Ujigami, the Uji bridge), Nagaokakyō
+and Mukō (the Nagaoka-kyō palace site) and Mount Hiei with Enryaku-ji. The rest of Ōtsu, Lake Biwa, Nara, Osaka,
+Sekigahara and Azuchi are OUT. Region: east_asia.
+
+- Dates: before 1873 Japan used the lunisolar calendar; convert era-name (nengō) dates per policy.md. An event in
+  the 11th or 12th lunar month can fall in the next CE year: check it, above all at the era edges (794, 1185,
+  1467, 1603, 1868, 1946). The Ōnin War starts in 1467 (first card of `1467_1602`).
+- The OUT rule covers the imperial court while Kyoto is its seat (794 to the move to Tokyo, 1869; Nagaoka-kyō
+  784–794 in the first era): accessions, enthronements, abdications, court rituals, imperial births, marriages
+  and funerals, edicts and law codes for the country, court ranks and appointments. Building or burning a
+  palace, a city gate, a temple or a shrine is IN; so are city laws, the Kebiishi police, markets and relief.
+- The OUT rule covers the Ashikaga shogunate while it sits in Kyoto (1336–1573): appointments as shōgun,
+  shogunal laws for the country, campaigns abroad. Building the Hana no Gosho, Kinkaku-ji, Ginkaku-ji is IN. The
+  Kamakura (Rokuhara) and Tokugawa (Kyoto shoshidai, Kyoto machi-bugyō) offices are city or regional offices:
+  their city acts are IN, their acts for western Japan OUT. Nobunaga's and Hideyoshi's acts for the country are
+  OUT; their works in the city are IN (Nijō, the Jurakudai, the Odoi earthworks (1591), the Great Buddha of
+  Hōkō-ji, Fushimi Castle, the land re-division of the streets).
+- Temple and shrine authorities (Enryaku-ji, Hongan-ji, Nanzen-ji and the Five Mountains) are treated like the
+  Holy See: abbots' successions, doctrine and sect councils OUT; buildings IN; armed descents of the warrior
+  monks into the city IN (main stage).
+- Main stage (IN as cards): the Kusuko incident in the city (810, unsure: list), the Ōtenmon fire (866), the Hōgen
+  (1156) and Heiji (1159) rebellions fought in the streets, the Taira's flight and the Minamoto entry (1183–1184),
+  the battles at Uji (1180, 1184), the Jōkyū war's capture of the city (1221), the Kemmu fighting (1336), the
+  Kakitsu assassination of Ashikaga Yoshinori (1441), the Ōnin War (1467–1477), the Tenmon Hokke riots (1536),
+  Nobunaga's entry (1568), the burning of Enryaku-ji (1571), the Honnō-ji incident (1582), the Ikedaya incident
+  (1864), the Kinmon incident and the Dondon-yaki fire (1864), the Battle of Toba–Fushimi (1868), the 1918 rice
+  riots in the city, the 2019 Kyoto Animation arson.
+- Disasters: the great fires (1788 Tenmei fire, 1708 Hōei fire), the Kamo floods, the 1596 Fushimi earthquake,
+  epidemics, the 1662 Kanbun earthquake.
+- International congresses held in the area are IN as city events (the 1997 Kyoto Protocol at COP3, the
+  International Kyoto Conference Center (1966)).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre794` | Jōmon and Yayoi sites, the Kofun (Ebisuyama), the Hata clan and Kōryū-ji (603), the Kamo shrines, Fushimi Inari (711), Yasaka, Uji bridge (646), Saichō's hut on Mount Hiei (788, Enryaku-ji), Nagaoka-kyō (784–794) and the Fujiwara no Tanetsugu murder | 30 | ~55 |
+| `794_1184` | Heian-kyō laid out, Tō-ji and Sai-ji, Enryaku-ji's ordination platform (827), Shingon at Tō-ji (823), Kiyomizu-dera, the Kebiishi, the Ōtenmon fire, the Gion festival (869), the Byōdō-in (1052–1053), the Hōjō-ji, the Rokuhara, the Hōgen and Heiji, the 1177 fire, the Genpei fighting | 45 | ~140 |
+| `1185_1466` | the Rokuhara tandai, Sanjūsangen-dō rebuilt (1266), the Zen temples (Kennin-ji 1202, Tōfuku-ji, Nanzen-ji, Tenryū-ji 1339), the Kemmu fighting, the Muromachi palace (1378), Kinkaku-ji (1397), the Nō at Kitano, the Kakitsu incident, the 1460–1461 Kanshō famine | 45 | ~130 |
+| `1467_1602` | the Ōnin War, Ginkaku-ji (1482–1490), Ryōan-ji, the machishū and the Gion revival (1500), the Hokke riots, the Jesuits in the city, Nobunaga's Nijō, Enryaku-ji burned, Honnō-ji, Hideyoshi's Jurakudai, the Odoi, the Great Buddha, Fushimi Castle, the 1596 earthquake, Nishi Hongan-ji (1591), Higashi Hongan-ji (1602) | 45 | ~130 |
+| `1603_1867` | Nijō Castle (1603), Okuni's kabuki on the Kamo bank (1603), Katsura Villa, the Takase canal (1611), the Shimabara pleasure quarter, Mimizuka, the 1708 and 1788 fires, the Shinsengumi, Ikedaya and Kinmon (1864) | 45 | ~150 |
+| `1868_1945` | Toba–Fushimi (1868), the capital moves (1869), the first schools (1869), the Lake Biwa canal (1890), the first electric tram (1895), the Heian Shrine and the 1895 exhibition, Kyoto Imperial University (1897), the Kyoto station, the 1918 rice riots, the Kyoto school, the city spared from the bomb (target list, 1945) | 45 | ~200 |
+| `1946_present` | the Kinkaku-ji arson (1950), the Kyoto Tower (1964), the subway (1981), the 1994 UNESCO listing, the new Kyoto Station (1997), COP3 (1997), the landscape ordinance (2007), the Kyoto Animation arson (2019), overtourism measures, the 2023 Agency for Cultural Affairs move | 45 | ~200 |
+
+Expected cards are a guide, not a target.
+
+### Xi'an (2026-12-01)
+
+Area: Xi'an prefecture-level city as decided (the Ming city wall, the Bell and Drum Towers, the Muslim quarter and
+the Great Mosque, the Forest of Steles, the Big and Small Wild Goose Pagodas, Daming Palace, Xingqing Palace, the
+Tang Chang'an grid, the Han Chang'an city site and Weiyang Palace, Fenghao (Feng and Hao on the Feng river),
+Banpo, Lintong with the Mausoleum of the First Emperor, the Terracotta Army and Huaqing Pool, Lantian with
+Gongwangling, Hu county with Caotang temple, Chang'an district with Xingjiao and Xiangji temples, Gaoling, Yanliang
+with the aircraft works) plus Xianyang prefecture-level city (the Qin capital Xianyang and the Xianyang palaces,
+the Western Han imperial tombs on the Xianyang plateau with Maoling and Yangling, Qianling and the Zhaoling of
+Liquan, Xingping with Mawei, Binzhou's Great Buddha temple). Baoji, the Famen Temple (Fufeng), Huashan and Yan'an
+are OUT. Region: east_asia.
+
+- Dates: Chinese lunisolar and reign-era dates per policy.md; check 11th/12th-month events at era edges. Dates
+  before 841 BCE are reconstructions: the Zhou conquest (1046 BCE) follows the Xia–Shang–Zhou Chronology
+  Project and is `disputed`; a Western Zhou event dated only by a bronze inscription and a reconstruction is
+  `low`. Lantian Man (Gongwangling) and other Palaeolithic finds use `years_ago`.
+- Legendary dates are OUT (the Yellow Emperor, Fu Xi).
+- Edge events: the Qin surrender to Liu Bang (207 BCE, by the Qin calendar's 10th month) closes
+  `1046bce_207bce`; Xiang Yu's burning of Xianyang (206 BCE) opens `206bce_220`. The Tang end (Zhu Wen
+  dismantles Chang'an 904, the dynasty ends 907) is in `618_907`.
+- The OUT rule covers each court while the area is its seat: the Western Zhou kings at Fenghao (about
+  1046–771 BCE); the Qin court at Xianyang (350–207 BCE); the Western Han and Xin courts at Chang'an (202 BCE –
+  23 CE), Han Xiandi's court in Chang'an (190–195); the Former Zhao, Former Qin and Later Qin courts (4th–5th
+  centuries); the Western Wei and Northern Zhou (535–581); the Sui (581–605 at Daxing) and the Tang (618–904,
+  except the Luoyang years under Wu Zetian): accessions, court rituals, imperial funerals, laws for the empire,
+  campaigns abroad, embassies received. An emperor's palace, wall, market, canal, temple, pagoda or tomb
+  building is IN (the Terracotta Army, the Epang Palace, Weiyang, Daming, Qianling); the funeral in it is OUT.
+  Riots, coups fought in the palace streets, sieges and sacks are IN (the Xuanwu Gate incident 626 is unsure:
+  list it).
+- After 907 Xi'an is the seat of Shaanxi province (Jingzhao, Fengyuan, Xi'an fu): provincial acts are OUT
+  unless the city is the subject. The PRC Northwest Bureau (1949–1954) is OUT likewise.
+- Buddhist and Daoist authorities are treated like the Holy See: doctrine and lineage OUT; temples, pagodas,
+  translation halls and stele carving IN (Xuanzang's translation work at Hongfu and Ci'en, the Nestorian
+  Stele (781) at Chang'an).
+- Main stage (IN as cards): Xiang Yu's burning of Xianyang (206 BCE), Wang Mang's fall and the sack of Chang'an
+  (23), the Red Eyebrows' sack (25–26), Dong Zhuo's capital and Li Jue's fighting (190–195), the sack by the
+  Xiongnu (311, 316), the An Lushan capture (756), the Tibetan occupation (763), the Jingyuan mutiny (783), the
+  Sweet Dew incident (835), Huang Chao (880–883), Zhu Wen's dismantling (904), the 1556 Jiajing earthquake's
+  damage in the city, Li Zicheng's capital (1643–1644), the 1911 revolution and the massacre of the Manchu
+  quarter, the 1926 siege of Xi'an, the Xi'an Incident (1936), the Japanese bombing raids (1938–1944), the
+  1949 entry of the PLA, the 1989 protests in the city, the 2021–2022 lockdown.
+- International congresses and expos held in the area are IN as city events (the 2011 Xi'an International
+  Horticultural Expo, the 2023 China–Central Asia summit, the 2021 National Games).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1046bce` | Lantian Man (Gongwangling, Chenjiawo), Banpo and Jiangzhai, Yangshao villages, Longshan sites, Laoniupo Shang site, the Zhou rise near Feng | 30 | ~40 |
+| `1046bce_207bce` | Fenghao and the Western Zhou bronzes, the Quanrong sack (771), Qin's move to Xianyang (350), Shang Yang's city works, the Xianyang palaces, the First Emperor's mausoleum and the Terracotta Army, the Epang Palace, the 207 surrender | 35 | ~60 |
+| `206bce_220` | Xiang Yu's burning, Changle and Weiyang palaces, the Chang'an walls (194–190), the markets, Maoling, the Kunming Pool, Wang Mang's Mingtang, the 23 sack, the Red Eyebrows, the Eastern Han city, Dong Zhuo (190) | 45 | ~90 |
+| `221_617` | the Western Jin fall, the Former Qin capital, Kumarajiva's translation hall (401), the Later Qin, Western Wei and Northern Zhou, Sui Daxing (582), the Grand Xingshan temple, the Guangtong canal (584) | 45 | ~80 |
+| `618_907` | the Tang capital, Daming Palace (634/662), Xuanzang's return (645), the Big Wild Goose Pagoda (652), the Small Wild Goose Pagoda (707), Qianling, the Great Mosque, the Nestorian Stele (781), the markets and the Xingqing Palace, An Lushan, the Tibetans, Huang Chao, Zhu Wen, Han Jian's reduced city (904) | 45 | ~140 |
+| `908_1911` | the city inside Han Jian's reduced wall (built 904, previous era), the Forest of Steles (1087), the Ming wall (1370–1378), the Bell Tower (1384) and Drum Tower (1380), the Great Mosque rebuilt, the 1556 earthquake, Li Zicheng, the Manchu quarter, the Qing governors, the 1900 court refuge (unsure: list), the 1911 revolution | 45 | ~110 |
+| `1912_1948` | the 1926 siege, the Longhai railway reaches Xi'an (1934), the Xijing (western capital) plans, the Xi'an Incident (1936), the Eighth Route Army office, the Japanese air raids, the universities' wartime moves (Northwest Associated University) | 45 | ~110 |
+| `1949_present` | the PLA entry, the Soviet-planned industry, Xi'an Jiaotong University (1956), the aircraft works at Yanliang, the Terracotta Army found (1974) and the museum (1979), the city wall restoration, the 1989 protests, the metro (2011), the 2011 Expo, the Xi'an Xianyang airport, the 2021–2022 lockdown, the 2023 summit | 45 | ~180 |
+
+Expected cards are a guide, not a target.
+
+### Venice (2026-12-01)
+
+Area: the comune of Venice as decided (the historic city with its six sestieri, San Marco with the Basilica, the
+Doge's Palace, the Campanile and the Procuratie, the Rialto with the bridge and markets, the Grand Canal, the
+Arsenale, the Ghetto in Cannaregio, the Giudecca, San Giorgio Maggiore, the Zattere, the Lido, Murano, Burano,
+Torcello, Mazzorbo, San Michele, San Lazzaro degli Armeni, the Lazzaretti, Sant'Erasmo, Mestre, Marghera and
+Porto Marghera, Tessera with the Marco Polo airport, the Ponte della Libertà) plus the whole lagoon with Chioggia,
+Sottomarina, Pellestrina and Malamocco, and the lagoon mouths (Lido, Malamocco, Chioggia). Padua, Treviso,
+Altino (Altinum), Aquileia, Grado, Heraclea (Cittanova) and Jesolo are OUT. Region: western_europe.
+
+- Dates: the Venetian year began on 1 March (more veneto) to 1797: a January or February date in m.v. is the
+  next CE year. Convert per policy.md and say so in the source.
+- Legendary dates are OUT (the founding on 25 March 421, the first doge Paoluccio Anafesto in 697 is
+  traditional: `low` with "(traditional date)" if carded at all). Early cards come from archaeology (Torcello,
+  San Lorenzo in Castello, the Roman finds in the lagoon) and from the Torcello inscription (639).
+- Venice to 1797 is a city-state: the doges' elections, the Great Council's laws, the Serrata (1297),
+  the Council of Ten, conspiracies and executions, the city's guilds, the Arsenale, the Mint and the fleets
+  built are IN. Wars and treaties abroad are OUT (the Fourth Crusade's capture of Zara and Constantinople,
+  Lepanto, the Cretan war, the Peace of Passarowitz), except battles and sieges in the lagoon and acts whose
+  subject is the city (the departure of the Fourth Crusade from the Lido (1202) is IN; the 1177 Peace of
+  Venice between Pope and Emperor is IN as a congress held in the city).
+- The Patriarch of Grado and then of Venice (from 1451) and the Holy See are treated like the Holy See:
+  synods and elections OUT; churches, scuole and convents IN.
+- 1797–1866: the French and Austrian governments are seated outside the area, except the Kingdom of
+  Lombardy–Venetia (1815–1866, with Milan): kingdom-wide acts OUT, acts about the city IN (the railway bridge
+  (1846), the free port, the Austrian demolitions). The Republic of San Marco (1848–1849) is a city government:
+  its acts are IN. From 1866 Venice is in Italy: national acts OUT unless the city is the subject (the special
+  laws for Venice (1973, 1984), the MOSE). The Veneto region (seat in Venice from 1970) is OUT likewise.
+- Main stage (IN as cards): Pepin's siege (810) and the move to the Rialto, the 976 rising and fire, the
+  Tiepolo–Querini conspiracy (1310), Marino Faliero's execution (1355), the War of Chioggia in the lagoon
+  (1378–1381), the 1348 and 1575–1577 and 1630–1631 plagues, the fall of the Republic (12 May 1797), the
+  1848–1849 siege and the cholera, the Austrian bombardment by balloon (1849), the 1902 campanile collapse,
+  the First World War air raids, the 1966 flood, the 1997 campanile occupation (unsure: list), the 2019
+  acqua granda, the 2020 lockdown, the first MOSE closure (2020), the 2023 Mestre bus crash.
+- International congresses, exhibitions and summits held in the area are IN as city events (the 1177 Peace of
+  Venice, the Biennale (1895), the Venice Film Festival (1932), the 1934 Hitler–Mussolini meeting (unsure:
+  list), the Venice Charter (1964), the G7 summits of 1980 and 1987).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre810` | Roman finds in the lagoon, Torcello's cathedral (639 inscription), the bishopric of Olivolo, Heraclea's doges (OUT place) and the move to Malamocco (742), San Pietro di Castello, the Frankish threat | 30 | ~40 |
+| `810_1203` | Pepin's siege, the Rialto seat, St Mark's relics (828), the first San Marco, the Doge's Palace, Orseolo, the 976 fire, the Arsenale (1104), the Rialto market, the first Rialto bridge, the 1171 sestieri and the Byzantine arrests, the Peace of Venice (1177), the 1105 and 1106 fires, the Crusade's departure (1202) | 45 | ~110 |
+| `1204_1453` | the loot from Constantinople set up in the city (the horses of San Marco), the Frari and Zanipolo, the Serrata (1297), the Tiepolo conspiracy, the Council of Ten (1310), the 1348 plague, Faliero, the War of Chioggia, the Ca' d'Oro, the Doge's Palace façade, the Patriarchate (1451), the printing of the 1450s | 45 | ~140 |
+| `1454_1796` | Aldus Manutius, the Ghetto (1516), Sansovino's Library and Zecca, the 1574 and 1577 palace fires, the Redentore (1577), the Rialto bridge (1591), the Bridge of Sighs, the Salute (1631–1687), San Cassiano opera (1637), the Murazzi, La Fenice (1792), Ludovico Manin elected (1789) | 45 | ~160 |
+| `1797_1918` | the fall (1797), Napoleon's demolitions and the Giardini, the railway bridge (1846), 1848–1849, the 1866 vote, the Lido bathing resort, the Biennale (1895), the campanile collapse (1902) and rebuilding (1912), Porto Marghera founded (1917), the air raids | 45 | ~200 |
+| `1919_present` | Marghera's industry and Mestre's growth, the 1926 Greater Venice merger, the Ponte della Libertà (1933), the Film Festival (1932), the 1945 liberation, the 1966 flood, the special laws, the Fenice fire (1996) and reopening (2003), the MOSE (2003–2020), the 2019 acqua granda, the cruise-ship ban (2021), the 2023 bus crash, the 2024 entry fee | 45 | ~200 |
+
+Expected cards are a guide, not a target.
+
+### Vienna (2026-12-01)
+
+Area: the city of Vienna as decided (all 23 districts: the Innere Stadt with St Stephen's, the Hofburg and the
+Ringstrasse; Leopoldstadt with the Prater; Landstrasse with the Belvedere; Wieden, Josefstadt, Alsergrund;
+Hietzing with Schönbrunn; Ottakring, Döbling with the Kahlenberg and Leopoldsberg; Floridsdorf; Donaustadt with
+Aspern and the Lobau; Simmering with Kaiserebersdorf; the Danube channel and the Danube Island; the Wienerwald
+within the city) plus Klosterneuburg (the abbey), Carnuntum (Petronell and Bad Deutsch-Altenburg) and
+Deutsch-Wagram (the Wagram battlefield). Mayerling, Laxenburg, Wiener Neustadt, Baden and Bratislava are OUT.
+Region: western_europe (Step 0 also greps the eastern_europe cells).
+
+- Dates: Austria moved from the Julian to the Gregorian calendar in October 1583; convert earlier dates per
+  policy.md. Check edge events at 1155, 1529, 1684, 1815, 1919 and 1946.
+- The OUT rule covers each government while the area is its seat:
+  - the Babenberg dukes from 1155 (Henry II Jasomirgott moves the residence to Vienna) to 1246, Ottokar II of
+    Bohemia (1251–1276) and the Habsburg dukes and archdukes of Austria: accessions, births, marriages and
+    funerals of the house, acts for the whole duchy or the Habsburg lands, campaigns abroad, treaties. A ruler's
+    palace, church, wall, university, city charter (1221, 1237, 1296) or fire relief is IN.
+  - the Holy Roman Emperors with their court at Vienna (from Ferdinand I in the 16th century, steady from 1612
+    to 1806), the Austrian Empire (1804–1867), Austria-Hungary (1867–1918, the Austrian half's Reichsrat and
+    the common ministries): imperial acts, accessions, coronations, court weddings and funerals in the Imperial
+    Crypt, diets for the whole realm, laws for the whole monarchy, treaties signed in the city.
+  - the Republic of Austria (from 1918), the First Republic and the Austrofascist state (1934–1938), the
+    Nazi Reich (Vienna as a Reichsgau, 1938–1945: Reich acts OUT, Gau acts about the city IN), the Allied
+    Commission (1945–1955, acts for all Austria OUT; the Kommandatura and the four-power sectors IN) and the
+    Second Republic: national laws, elections, cabinets, presidents and chancellors, the State Treaty's terms
+    for all Austria (its signing at the Belvedere, 15 May 1955, is unsure: list it in the report).
+- Vienna as a Land (from 1922, city-state rule): its mayors, city council and Land laws are IN (Red Vienna, the
+  Gemeindebauten, the Karl-Marx-Hof).
+- The bishops (from 1469) and archbishops (from 1722) of Vienna are a city church: their sees and cathedral
+  works are IN. Papal acts are OUT; Pius VI's visit (1782) is IN.
+- Acts about the city are IN even when a higher government makes them: the 1857 decree to demolish the walls
+  and build the Ringstrasse, the 1850 and 1892 incorporations of the suburbs, the 1904 incorporation of
+  Floridsdorf, the 1938 Greater Vienna, the 1954 return of the districts.
+- Main stage (IN as cards): the Hungarian siege and occupation under Matthias Corvinus (1485–1490), the first
+  Turkish siege (1529), the second siege and the Battle of Kahlenberg (1683), the plagues (1679, 1713), the
+  French occupations (1805, 1809), Aspern-Essling and Wagram (1809, inside the area), the Congress of Vienna
+  (1814–1815), the March and October revolutions of 1848, the 1873 crash and the World's Fair, the 1918
+  proclamation of the Republic in front of Parliament, the July Revolt and the Palace of Justice fire (1927),
+  the February 1934 civil war at the Karl-Marx-Hof, the July Putsch and Dollfuss's murder (1934), the Anschluss
+  and Hitler on the Heldenplatz (1938), the November pogrom (1938), the deportations, the air raids, the Vienna
+  Offensive (April 1945), the 1950 strikes, the 1975 OPEC siege, the 1981 synagogue attack, the 1985 airport
+  attack, the 2020 terror attack.
+- International congresses, summits and games held in the area are IN as city events (the Congress of Vienna,
+  the 1873 World's Fair, the 1961 Kennedy–Khrushchev summit, the 1979 SALT II signing, the UN City and IAEA
+  (1979), the 1993 World Conference on Human Rights, the 2015 Iran nuclear deal, Euro 2008 final).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1155` | prehistoric finds (Willendorf is OUT), the Celtic oppidum on the Leopoldsberg, Vindobona and Carnuntum (Marcus Aurelius, the 308 imperial conference), the Marcomannic wars, the late Roman city, the Avars, the Babenberg march, the first mention as Wenia (881), Leopold III and Klosterneuburg (1114), Ruprechtskirche, the Schottenstift founding (1155, edge) | 35 | ~55 |
+| `1155_1528` | the ducal residence, St Stephen's (1137 consecration, 1147, Gothic rebuilding), the Richard the Lionheart ransom walls (1194), the 1221 city rights, the Hofburg, Ottokar, Rudolf IV and the University (1365), the Vienna Gesera (1420–1421), the bishopric (1469), Matthias Corvinus (1485–1490), the Vienna Double Wedding (1515, unsure: list) | 45 | ~140 |
+| `1529_1683` | the first siege, the new bastions, the Reformation and Counter-Reformation in the city, the Jesuits, the Spanish Riding School, the Kärntnertor theatre, the Leopoldstadt ghetto and the 1670 expulsion, the 1679 plague and the Plague Column, the second siege and the Kahlenberg | 45 | ~120 |
+| `1684_1814` | baroque Vienna: Schönbrunn, the Belvedere, the Karlskirche, the 1713 plague, the Linienwall (1704), the Burgtheater (1741), Maria Theresa's and Joseph II's city (the Allgemeines Krankenhaus 1784, the Narrenturm, the Prater opened 1766), Mozart, Haydn and Beethoven premieres, the 1805 and 1809 occupations, Aspern-Essling and Wagram, the Congress opens | 45 | ~200 |
+| `1815_1918` | the Congress Final Act, Biedermeier Vienna, the first railway (1837), 1848, the Ringstrasse (1857), the Opera (1869), the 1873 World's Fair and crash, Danube regulation, the Riesenrad (1897), the Secession, Lueger, the Stadtbahn, Freud, the 1910s, the 1918 hunger and the Republic | 45 | ~225 |
+| `1919_1945` | Red Vienna and the Gemeindebauten, the 1927 July Revolt, the 1934 civil war and July Putsch, the Anschluss, the pogrom and deportations, the Mauthausen transports, the air raids, the Vienna Offensive | 45 | ~180 |
+| `1946_present` | the four-power city, The Third Man, the 1955 State Treaty and withdrawal, the UN City, the OPEC siege, the U-Bahn (1978), the Danube Island, the 1981 and 1985 attacks, the Hundertwasserhaus, the 2008 Euro final, the 2015 refugee arrivals, the 2020 attack, the 2015 Eurovision | 45 | ~200 |
+
+Expected cards are a guide, not a target. The world grid holds many Habsburg and music events in the
+western_europe cells, so yields may be lower than the expected counts.
+
+### St Petersburg (2026-12-01)
+
+Area: the federal city of St Petersburg as decided (the Peter and Paul Fortress, Vasilievsky Island with the
+Kunstkamera and the Twelve Collegia, the Admiralty, Nevsky Prospect, the Winter Palace and the Hermitage, St
+Isaac's, the Smolny Institute, the Alexander Nevsky Lavra, Petrogradskaya, the Vyborg Side, the Narva Gate and
+the Putilov (Kirov) works, the Neva and its canals) with Peterhof, Kronstadt, Pushkin (Tsarskoye Selo),
+Pavlovsk, Lomonosov (Oranienbaum), Sestroretsk, Zelenogorsk and Kolpino, plus Gatchina and Shlisselburg (the
+Oreshek fortress). The rest of Leningrad Oblast (Novgorod, Vyborg, Staraya Ladoga, Tikhvin, the Road of Life
+across Lake Ladoga outside Shlisselburg) is OUT. Region: eastern_europe.
+
+- Dates: Russia used the Julian calendar (Old Style) until 1 February 1918 (became 14 February); convert per
+  policy.md (Julian + 11 days in the 18th century, + 12 in the 19th, + 13 from 1900). The October Revolution is
+  7 November 1917 (New Style); the year is what matters. Check edge events at 1703, 1762, 1856, 1917, 1941
+  and 1992.
+- The OUT rule covers the Russian imperial court and government while the city is the capital (1712–1728 and
+  1730–March 1918): accessions, coronations (held in Moscow anyway), imperial births, weddings and funerals,
+  palace coups with no fighting in the streets (1741, 1762 are unsure: list them), ukases and laws for the whole
+  empire, the Senate and Holy Synod's acts, the State Duma (1906–1917), treaties signed in the city, wars
+  abroad. A ruler's palace, fortress, cathedral, canal, bridge, academy, city law or flood relief is IN (the
+  Academy of Sciences 1724, the Smolny Institute 1764, the Bronze Horseman 1782, the Alexander Column 1834).
+- The Provisional Government and the Petrograd Soviet (March–November 1917) and the Soviet government (to
+  March 1918) are seated in the city: their acts for all Russia are OUT, but the street events of 1917 are IN
+  (main stage). After March 1918 Moscow is the capital, so national events that take place in the city are IN
+  except Soviet decrees made in Moscow.
+- The Leningrad city and Party authorities (the Leningrad Soviet, the Leningrad Party organisation, Kirov,
+  Zhdanov) are a city government: their acts are IN. The Leningrad Affair (1949–1950) is IN.
+- The federal city (from 1991; city-state rule): its governors, Legislative Assembly and laws are IN. Federal
+  events held in the city (the St Petersburg International Economic Forum, the Constitutional Court seated
+  there from 2008: its rulings OUT) follow the congress rule.
+- The Holy Synod (1721–1917) is treated like the Holy See: synodal acts OUT; building a church or cathedral IN.
+- Main stage (IN as cards): the Swedish capture of Nyenschantz (1703), the great floods (1777, 1824, 1924), the
+  Decembrist revolt on Senate Square (1825), Bloody Sunday (1905) and the 1905 Petersburg Soviet, the
+  assassination of Alexander II (1881), Rasputin's murder (1916), the February Revolution, the July Days, the
+  storming of the Winter Palace (1917), the Kronstadt rebellion (1921), Kirov's assassination (1934) and the
+  purges in the city, the siege of Leningrad (1941–1944), the 1991 renaming referendum, the 2017 metro bombing.
+- International congresses, summits and games held in the area are IN as city events (the 2006 G8 summit at
+  Strelna, the 2013 G20 summit, the 2018 World Cup and Euro 2020 matches, the 1994 Goodwill Games, SPIEF).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1703` | prehistoric finds on the Neva and the Karelian isthmus, the Izhorians and Votes, the Battle of the Neva (1240), Oreshek founded by Novgorod (1323) and the Treaty of Oreshek (1323), the Swedish Landskrona (1300), Nöteborg (1612), Nyen and Nyenschantz (1611), Ingria under Sweden, the capture of Nöteborg (1702) | 30 | ~45 |
+| `1703_1761` | the founding (16/27 May 1703), the fortress, Kronstadt (1704), the Admiralty, Peterhof, the capital move (1712), the Kunstkamera, the Twelve Collegia, the Academy (1724), Peter's death in the city, the court to Moscow and back (1728, 1730), Anna's Ice Palace (1740), Elizabeth's palaces, Rastrelli's Winter Palace (1754–1762) and Smolny | 45 | ~140 |
+| `1762_1855` | Catherine II's city, the Hermitage (1764), the Bronze Horseman (1782), the 1777 flood, Paul's murder in the Mikhailovsky Castle (1801), the Kazan Cathedral, the Stock Exchange, the 1824 flood, the Decembrists (1825), the Alexander Column, Pushkin's duel (1837), the Tsarskoye Selo railway (1837), St Isaac's, the 1848 cholera | 45 | ~200 |
+| `1856_1916` | the emancipation's effects in the city, the Neva bridges, the first horse tram, Alexander II's assassination (1881), the Church on the Spilled Blood, the 1896 strikes, Bloody Sunday (1905), the 1905 Soviet, the Duma's Tauride Palace, the Ballets Russes years, the renaming to Petrograd (1914), Rasputin's murder (1916) | 45 | ~225 |
+| `1917_1940` | the February Revolution, the July Days, October, the capital move to Moscow (1918), the Red Terror in the city, Kronstadt (1921), the renaming to Leningrad (1924), the 1924 flood, Kirov's murder (1934), the purges, the first metro plans | 45 | ~180 |
+| `1941_1991` | the siege (8 September 1941 – 27 January 1944), the Road of Life's city end, the Leningrad Affair, the metro (1955), the Piskaryovskoye cemetery, Brodsky's trial (1964), the Hijacking affair (1970), the rock club, the dam (1979), 1991 and the renaming referendum | 45 | ~200 |
+| `1992_present` | the federal city, Sobchak and Yakovlev, the 300th anniversary (2003), the G8 at Strelna, Gazprom's Lakhta Center (2019), the 2013 G20, the 2017 metro bombing, the 2018 World Cup, SPIEF, the 2022 protests in the city | 45 | ~180 |
+
+Expected cards are a guide, not a target.
+
+### Isfahan (2026-12-01)
+
+Area: Isfahan county as decided (the old city with the Jameh Mosque and the Atiq square, Naqsh-e Jahan square
+with the Shah (Imam) Mosque, the Sheikh Lotfollah Mosque, Ali Qapu and the Qaysariyya bazaar, Chehel Sotoun,
+Hasht Behesht, the Chaharbagh, the Zayandeh Rud and its bridges (Si-o-se-pol, Khaju, Shahrestan, Marnan,
+Joui), New Julfa with Vank Cathedral, Jay (Shahrestan), the Atashgah fire temple, Takht-e Foulad cemetery,
+the Monar Jonban, the Jewish quarter Yahudiyya, Isfahan airport and the steel and nuclear sites inside the
+county) plus Khomeyni Shahr, Najafabad, Shahin Shahr and Falavarjan. Kashan, Natanz, Ardestan and Nain are OUT.
+Region: west_asia.
+
+- Dates: convert Hijri (lunar) dates per policy.md, and Solar Hijri dates from 1925 (Solar Hijri year + 621,
+  + 622 from 21 March to 31 December). Check edge events at 1051, 1598, 1722, 1926 and 1979.
+- The OUT rule covers each court while Isfahan is its seat: the Buyid amirs of Isfahan (about 935–1050, a
+  branch court), the Kakuyids (about 1008–1051), the Great Seljuk sultans (1051 to about 1118, intermittently
+  after), the Safavid court (1598–1722) and the Afsharid and Zand rulers when resident: accessions, court
+  events, acts for the whole realm, campaigns abroad, treaties. A ruler's mosque, madrasa, palace, square,
+  garden, bridge, bazaar, observatory, city law or famine relief is IN; so are the Armenian deportation to New
+  Julfa (1604–1606) and the founding of New Julfa.
+- From 1722 the city is a provincial capital: its governors (the Zill al-Sultan, 1874–1907) and local acts are
+  IN; Qajar and Pahlavi acts (Tehran) and acts of the Islamic Republic are OUT unless Isfahan is the subject.
+- The Shia ulama of Isfahan (Majlisi, the Friday imams) are a city clergy: their mosques, madrasas and city
+  fatwas are IN; empire-wide religious decrees are OUT.
+- Main stage (IN as cards): Mahmud of Ghazni's sack (1030, edge of the Kakuyid years), Tughril's siege (1050–
+  1051), Timur's massacre (1387), the Afghan siege (1722) and the fall to Mahmud Hotak, the Afghan massacres of
+  1723–1726, Nader's capture (1729), the 1906–1909 constitutional fights in the city, the 1978 martial law and
+  the revolution's days in the city, the Iran–Iraq war bombings of the city, the 2007–2024 Zayandeh Rud drying
+  protests, the 2014 acid attacks on women, the 2022 protests in the city, the 2025 strikes on the Isfahan
+  nuclear site.
+- International congresses and games held in the area are IN as city events (Isfahan as Islamic Culture
+  Capital 2006).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1051` | prehistoric Tal-e Sialk is OUT (Kashan); Gabae and Aspadana, Achaemenid and Sasanian Jay, the Atashgah, the Jewish Yahudiyya, the Arab conquest (about 642), the Abbasid Jameh Mosque (771, 841), the Buyid Jorjir mosque, Ibn Sina in Isfahan (1024–1037), Mahmud of Ghazni (1030), the Kakuyid walls (1037), Tughril's siege | 35 | ~55 |
+| `1051_1597` | the Seljuk capital, Nizam al-Mulk's dome (1086) and Taj al-Mulk's dome (1088) at the Jameh Mosque, the Malikshah observatory and Omar Khayyam's calendar (1079), the Ismaili troubles, the Ilkhanid mihrab of Oljeitu (1310), the Muzaffarids, Timur's massacre (1387), the Qara Qoyunlu and Aq Qoyunlu, Harun-e Vilayat (1513) | 45 | ~110 |
+| `1598_1721` | Abbas I moves the capital (1598), Naqsh-e Jahan, the Chaharbagh, Allahverdi Khan bridge, the Sheikh Lotfollah (1603–1619) and Shah mosques (1611–1629), Ali Qapu, New Julfa and Vank (1655–1664), Khaju bridge (1650), Chehel Sotoun (1647), Hasht Behesht (1669), Chardin and Tavernier in the city, the Madrasa Chaharbagh (1704–1714), the 1721 Afghan approach | 45 | ~140 |
+| `1722_1925` | the Afghan siege and fall (1722), the Afghan years, Nader's recapture (1729), the Zand and Qajar city, the Zill al-Sultan's demolitions, the Constitutional Revolution in Isfahan, the 1909 Bakhtiari capture, the American and British missions, the first textile mills | 45 | ~120 |
+| `1926_1978` | the Pahlavi avenues, the Isfahan textile boom (Vatan, Risbaf), Isfahan University (1946), the Zayandeh Rud dam (1970), the Isfahan steel mill (1971), the Fine Arts Festival performances, the 1978 riots and martial law | 45 | ~150 |
+| `1979_present` | the revolution in the city, the war years and the bombing of the city, the Isfahan nuclear technology centre and UCF (2004), the metro (2015), Islamic Culture Capital (2006), the Zayandeh Rud protests, the 2014 acid attacks, the 2022 protests, the 2025 strikes | 45 | ~150 |
+
+Expected cards are a guide, not a target.
+
+### Samarkand (2026-12-01)
+
+Area: Samarkand city with Afrasiyab (the old citadel, the Ambassadors' Painting, the Afrasiyab museum), the
+Registan (Ulugh Beg, Sher-Dor and Tilya-Kori madrasas), the Bibi-Khanym mosque, the Gur-e-Amir, the Shah-i-
+Zinda, Ulugh Beg's observatory, the Siab bazaar, the Russian new town, the Zarafshan by the city, plus
+Samarkand, Tayloq and Urgut districts (Urgut bazaar, the Chor-Chinor plane trees, the Ishratkhona and Aksaray
+mausoleums in the city, the Khoja Abdu Darun and Abdu Berun, the Chupan-Ata hill, Kafir-Kala) and the Imam
+al-Bukhari complex at Khartang. Shahrisabz (Kesh), Panjakent, Bukhara and Jizzakh are OUT. Region: central_asia.
+
+- Dates: convert Hijri dates per policy.md; Russian dates before 1918 are Julian. Check edge events at 329 BCE,
+  712, 1220, 1370, 1500, 1868 and 1925.
+- The OUT rule covers each court while Samarkand is its seat: the Samanid court before the move to Bukhara
+  (819–892), the Qarakhanid khans of the west (about 1040–1212), Timur and the Timurids (1370 to about 1500,
+  Ulugh Beg as governor 1409–1449 included), the Shaybanid khans when resident (1500 to about 1560): accessions,
+  court events, campaigns abroad, treaties, acts for the whole realm. A ruler's mosque, madrasa, mausoleum,
+  observatory, palace, garden, bazaar, wall, city law or famine relief is IN; so are the craftsmen Timur
+  brought to the city.
+- The Uzbek Soviet Socialist Republic had its capital in Samarkand 1925–1930: the republic's acts are OUT
+  unless the city is the subject; the capital move to Tashkent (1930) is IN. Russian, Soviet and Uzbek
+  national acts (Tashkent, Moscow) are OUT unless Samarkand is the subject. The Samarkand Oblast government is
+  a city government for this area.
+- Main stage (IN as cards): Alexander's capture of Marakanda (329 BCE) and Spitamenes' siege, the Arab capture
+  by Qutayba (712), the 776 al-Muqanna revolt in the city (unsure: list), the Mongol sack (1220), the Sarbadar
+  rising (1365), the Uzbek capture (1500) and Babur's captures (1497, 1500, 1511), the Russian capture (1868)
+  and the siege of the citadel (1868), the 1917–1918 fighting, the 1937 purges in the city, the 1941 opening of
+  Timur's tomb.
+- International congresses, festivals and summits held in the area are IN as city events (the Sharq
+  Taronalari festival from 1997, the 2022 SCO summit, the 2023 UNESCO and UNWTO meetings, the 2025 UNESCO
+  General Conference).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre329bce` | Palaeolithic sites (Samarkand stand, Zirabulak), the Neolithic, Afrasiyab's founding (8th–7th c. BCE), Sogdiana under the Achaemenids, Marakanda's walls | 25 | ~30 |
+| `329bce_711` | Alexander and Spitamenes, the Seleucids, Greco-Bactrian Sogdiana, the Kangju, the Sogdian merchants and the Ancient Letters, the Hephthalites, the Turk khaganate, the Ambassadors' Painting (about 660), Tang protectorate titles, the Arab raids before 712 | 35 | ~45 |
+| `712_1219` | Qutayba's capture, the first mosque, al-Muqanna, the paper mills (after 751), the Samanids, the Qarakhanids, Shams al-Mulk, the Qarakhanid palace paintings, the Shah-i-Zinda's first buildings, the Khwarazmshah's capture (1212) | 45 | ~80 |
+| `1220_1369` | the Mongol sack (1220), Chinggis's ruined city, the Chagatai years, Ibn Battuta's visit (1333), the Shah-i-Zinda mausoleums of the 14th century, the Sarbadars (1365), Timur's rise | 35 | ~45 |
+| `1370_1499` | Timur's capital, the Bibi-Khanym mosque (1399–1404), the Gur-e-Amir (1403), Clavijo's embassy (1404), the Shah-i-Zinda, Ulugh Beg's madrasa (1417–1420), the observatory (1424–1429) and the Zij, Ulugh Beg's murder (1449), Khoja Ahrar, Babur's first capture (1497) | 45 | ~110 |
+| `1500_1867` | the Shaybanid capture, Babur's last capture (1511), the Sher-Dor (1619–1636) and Tilya-Kori (1646–1660) madrasas, the Bukhara emirate's provincial city, the 18th-century desertion and the 1770s resettlement, the Manghit governors | 45 | ~80 |
+| `1868_1924` | the Russian capture (1868), the citadel siege, the new town, the railway (1888), the 1917–1918 revolution in the city, the Samarkand Oblast, Bolshevik rule, the basmachi raids near the city | 45 | ~120 |
+| `1925_present` | the Uzbek SSR capital (1925–1930), the university (1927/1933), Timur's tomb opened (1941), Soviet restorations, the 1966 and 1970s works, independence, the 2001 UNESCO listing, Sharq Taronalari, the 2016 Karimov funeral in the city, the 2022 SCO summit, the 2025 UNESCO General Conference | 45 | ~150 |
+
+Expected cards are a guide, not a target. The world grid holds much of Timurid Samarkand in the central_asia
+cells, so yields may be lower than the expected counts.
+
+### Damascus (2026-12-01)
+
+Area: Damascus governorate as decided (the old city inside the walls with the Umayyad Mosque, the Citadel, the
+Street Called Straight, Bab Sharqi and the other gates, Bab Touma, the Azm Palace, Khan As'ad Pasha, the Souq
+al-Hamidiyya and Midhat Pasha souq, the Jewish quarter; Salihiyya and Mount Qasioun; Midan; Muhajirin; Mezzeh;
+the Hejaz station; the Barada and its seven canals) plus Eastern and Western Ghouta (Douma, Harasta, Jobar,
+Zamalka, Ain Tarma, Darayya, Moadamiyeh, Sayyidah Zaynab) and Saydnaya (the convent and the prison). Maaloula,
+Zabadani, Bludan, Quneitra and Homs are OUT. Region: west_asia.
+
+- Dates: convert Hijri dates per policy.md; Ottoman Rumi dates likewise. Check edge events at 333 BCE, 634,
+  1076, 1516, 1918 and 1971.
+- The OUT rule covers each court and government while the area is its seat: Aram-Damascus (about 1000–732
+  BCE), the Umayyad caliphs (661–750, with residences elsewhere too), the Burid atabegs (1104–1154), Nur
+  al-Din's and Saladin's courts (1154–1193), the Ayyubid sultans of Damascus, the Mamluk viceroys of Syria
+  (Damascus as provincial seat), the Ottoman governors of the eyalet and vilayet of Syria (1516–1918), the Arab
+  Kingdom of Syria (1918–1920), the French Mandate's State of Syria and the Republic (from 1924/1946):
+  accessions, court events, acts for the whole caliphate, empire, province or country, campaigns abroad,
+  treaties, national elections, cabinets, coups that are not fought in the city. A ruler's mosque, madrasa,
+  hospital, citadel, wall, gate, bath, khan, souq, canal, city law or plague and famine relief is IN.
+- The Patriarchs of Antioch seated in Damascus (Greek Orthodox and Melkite from 1342/1724; Syriac Orthodox from
+  1959) are treated like the Holy See: synods and elections OUT unless the city is the subject; building a
+  church or convent IN.
+- Main stage (IN as cards): Paul's conversion and escape (by tradition, dated per source), the Arab capture
+  (634/635), the Abbasid takeover (750) and the desecration of the Umayyad tombs, the Second Crusade's siege
+  (1148), Nur al-Din's takeover (1154), the Mongol occupation (1260), Ghazan's occupation (1300), Timur's sack
+  (1400–1401), the Ottoman entry (1516), the 1860 massacre of Christians, the Damascus affair (1840), the
+  British-Arab entry (1918), Faisal's coronation (1920, unsure: list), the Battle of Maysalun (1920, OUT: outside
+  the area) and the French entry, the 1925 bombardment of the city in the Great Revolt, the 1945 French
+  shelling of the parliament, the 1949 Za'im coup fighting, the 1963 and 1966 coups in the city, the 1973 air
+  raids, the 2011 protests in Damascus and the Ghouta, the 2012 Damascus battle, the 2013 Ghouta chemical
+  attack, the Siege of Eastern Ghouta (2013–2018), Darayya (2012–2016), the fall of Damascus (8 December 2024).
+- International congresses, summits and games held in the area are IN as city events (the Damascus
+  International Fair from 1954, the 2008 Arab League summit, the 1976 Pan Arab Games, Damascus Arab Capital of
+  Culture 2008).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre333bce` | Tell Ramad and Tell Aswad in the Ghouta (Neolithic), the Amarna letters' Dimashqa, Aram-Damascus and Hazael, the Assyrian conquest (732 BCE), the Neo-Babylonian and Persian city | 30 | ~45 |
+| `333bce_633` | Parmenion takes Damascus (333/332 BCE), the Seleucid and Nabataean city, Pompey (64 BCE), the Roman temple of Jupiter, Paul, Apollodorus of Damascus, the Byzantine church of John the Baptist, the Persian occupation (613–628), the Arab approach | 35 | ~55 |
+| `634_1075` | the Arab capture (634/635), the Umayyad capital, the Umayyad Mosque (705–715), the Abbasid fall (750), the 869 earthquakes, the Tulunids, Ikhshidids and Fatimids, the Qarmatian attacks, the 1069 fire in the Umayyad Mosque, the Seljuk Atsiz (1076, edge) | 45 | ~90 |
+| `1076_1515` | the Seljuks and Burids, the 1148 siege, Nur al-Din's hospital (1154) and madrasas, Saladin's tomb (1193), the Ayyubid citadel (1203–1216), the Salihiyya madrasas, the Mongol occupation (1260), the Mamluk city, Ibn Taymiyya's imprisonment in the Citadel, the 1348 plague, Timur's sack (1400–1401) | 45 | ~140 |
+| `1516_1917` | the Ottoman entry, the Tekkiye (1554–1559), the Hajj caravan, the Azm Palace (1749), the 1759 earthquake, Ibrahim Pasha (1832–1840), the Damascus affair (1840), the 1860 massacre, Midhat Pasha's souq, the Hamidiyya souq, the Hejaz railway (1908), the telegraph and trams (1907) | 45 | ~140 |
+| `1918_1970` | the 1918 entry, the Arab Kingdom, the French entry (1920), the 1925 bombardment, the National Bloc's city, the 1945 shelling, independence day (1946), the 1949 coups, the Damascus University (1923), the Damascus International Fair (1954), the 1958 union celebrations, the 1963 and 1966 coups | 45 | ~150 |
+| `1971_present` | Hafez al-Assad's city, the 1973 air raids, the 1980s attacks in the city, the Damascus Spring (2000–2001), the 2008 summit, the 2011 uprising, the 2012 battle and bombings, the 2013 chemical attack, the Ghouta siege, the 2018 recapture, the fall of Damascus (2024), the 2025 church bombing (Mar Elias, Dweila) | 45 | ~180 |
+
+Expected cards are a guide, not a target. The world grid holds much of Umayyad and Ayyubid Damascus in the
+west_asia cells, so yields may be lower than the expected counts.
