@@ -360,6 +360,104 @@ Budgets as before: first era 25–35 searches, later eras 45.
 - **Boston (`boston`)**: `pre1630`, `1630_1774`, `1775_1865`, `1866_1945`, `1946_present`
 - **Quebec City (`quebec_city`)**: `pre1608`, `1608_1759`, `1760_1866`, `1867_present`
 
+### Group C areas (decided 2026-12-03)
+
+User choices 2026-12-03: both Zanzibar and Mombasa; Kyiv with Bucha, Irpin and Hostomel; Cusco with the Sacred
+Valley and Machu Picchu; Washington with Arlington and Alexandria; Lisbon with Sintra; Kathmandu as the whole valley.
+
+| City | Area | Region |
+|---|---|---|
+| Florence (`florence`) | the comune of Florence + Fiesole + the Medici villas at Careggi, Castello, La Petraia and Poggio a Caiano; Prato and Pisa OUT | western_europe |
+| Amsterdam (`amsterdam`) | the municipality (incl. Noord, Zuidoost, IJburg, the Westpoort harbour) + Zaanstad (Zaanse Schans, Peter the Great's house) + Schiphol; Haarlem OUT | western_europe |
+| Prague (`prague`) | the capital city (Hradčany, Malá Strana, Old and New Town, Josefov, Vyšehrad, Žižkov, Bílá Hora, Zbraslav); Karlštejn and Kutná Hora OUT | eastern_europe |
+| Lisbon (`lisbon`) | Lisbon municipality (incl. Belém, Alfama, Ajuda) + Almada (Cristo Rei) + Sintra (Pena, the National Palace, the Moorish castle); Cascais and Setúbal OUT | western_europe |
+| Kyiv (`kyiv`) | the city of Kyiv (incl. the Lavra, Babyn Yar, Podil) + Vyshhorod + Bucha, Irpin and Hostomel (the 2022 battle of Kyiv); Chernihiv OUT | eastern_europe |
+| Edinburgh (`edinburgh`) | the City of Edinburgh council area (Old and New Town, Leith, Holyrood, Cramond, Portobello, Queensferry) + Rosslyn Chapel + Musselburgh (Pinkie, 1547); Linlithgow OUT | western_europe |
+| Kraków (`krakow`) | the city (Wawel, Kazimierz, Podgórze, Płaszów, Nowa Huta, Tyniec) + Wieliczka salt mine; Auschwitz (Oświęcim) OUT | eastern_europe |
+| Budapest (`budapest`) | the capital (Buda, Pest, Óbuda with Aquincum, Csepel, Margaret Island) + Gödöllő palace; Szentendre and Visegrád OUT | eastern_europe |
+| Barcelona (`barcelona`) | the municipality (incl. Montjuïc, Sarrià, Gràcia, Sant Andreu) + L'Hospitalet + Badalona (Baetulo) + the Colònia Güell; Montserrat OUT | western_europe |
+| Alexandria (`alexandria`) | Alexandria governorate (Pharos and Qaitbay, Kom el-Dikka, Montaza, Abu Qir/Canopus, Borg El Arab with Abu Mena); El Alamein OUT | north_africa |
+| Carthage–Tunis (`tunis`) | Greater Tunis: Tunis, Ariana, Ben Arous and Manouba governorates (Carthage, La Goulette, Sidi Bou Said, La Marsa, Le Bardo); Utica and Kairouan OUT | north_africa |
+| Cape Town (`cape_town`) | the City of Cape Town metro (Table Mountain, the Castle, Bo-Kaap, District Six, Robben Island, Simon's Town, Khayelitsha, Cape Point); Stellenbosch and Paarl OUT | subsaharan_africa |
+| Zanzibar (`zanzibar`) | Unguja island (Stone Town, Ng'ambo, Mtoni and Maruhubi palaces, Kizimkazi); Pemba OUT | subsaharan_africa |
+| Mombasa (`mombasa`) | Mombasa county (the island with Old Town and Fort Jesus, Kilindini, Kisauni, Likoni, Changamwe); Malindi and Gedi OUT | subsaharan_africa |
+| Rio de Janeiro (`rio_de_janeiro`) | the municipality + Niterói; Petrópolis OUT | latin_america |
+| Philadelphia (`philadelphia`) | Philadelphia city-county (incl. Germantown, the Navy Yard, Fairmount Park); Camden, Valley Forge and Brandywine OUT | north_america |
+| Cusco (`cusco`) | Cusco province (city, Sacsayhuamán, Qenqo, Tambomachay) + the Sacred Valley (Pisac, Ollantaytambo, Chinchero, Moray) and Machu Picchu | latin_america |
+| Montreal (`montreal`) | the Island of Montreal (all its municipalities) + Laval + Longueuil + Kahnawake (Mercier bridge, 1990); Oka OUT | north_america |
+| Washington (`washington`) | the District of Columbia + Arlington County (Pentagon, the National Cemetery) and Alexandria, Virginia; Mount Vernon and Annapolis OUT | north_america |
+| Nanjing (`nanjing`) | Nanjing prefecture-level city (Purple Mountain, the Ming tomb, Sun Yat-sen Mausoleum, Qixia, Jiangning) | east_asia |
+| Hangzhou (`hangzhou`) | Hangzhou prefecture-level city (West Lake, Lingyin, the Liangzhu site in Yuhang, Xiaoshan, the Grand Canal terminus) | east_asia |
+| Hong Kong (`hong_kong`) | the SAR (Hong Kong Island, Kowloon, the New Territories, Lantau); Macau and Shenzhen OUT | east_asia |
+| Kathmandu (`kathmandu`) | the whole Kathmandu Valley: Kathmandu, Patan, Bhaktapur, Kirtipur, Swayambhu, Boudhanath, Pashupatinath, Changu Narayan | south_asia |
+| Yangon (`yangon`) | Yangon city (Shwedagon, Sule, Botataung, Insein) + Thanlyin (Syriam) + Dala; Bago OUT | southeast_asia |
+| Melbourne (`melbourne`) | Greater Melbourne (31 LGAs, Port Phillip shore, Williamstown, the Dandenongs); Geelong and Ballarat OUT | oceania |
+
+Court OUT rule: Washington is the US federal seat (acts for the nation OUT, the city IN); likewise the seats of
+Prague, Lisbon, Kyiv, Edinburgh (to 1707), Kraków (to 1596), Budapest, Nanjing, Hangzhou (1127–1276), Rio
+(1763–1960), Philadelphia (1790–1800), Kathmandu, Yangon (to 2005) and Melbourne (1901–1927).
+
+### Group C eras (approved 2026-12-03)
+
+Budgets as before: first era 25–35 searches, later eras 45. 25 cities, 158 eras.
+
+- **Florence (`florence`)**: `pre1115`, `1115_1433`, `1434_1569`, `1570_1864`, `1865_1944`, `1945_present`
+- **Amsterdam (`amsterdam`)**: `pre1275`, `1275_1577`, `1578_1794`, `1795_1944`, `1945_present`
+- **Prague (`prague`)**: `pre1306`, `1306_1436`, `1437_1619`, `1620_1847`, `1848_1938`, `1939_1989`, `1990_present`
+- **Lisbon (`lisbon`)**: `pre1147`, `1147_1414`, `1415_1579`, `1580_1754`, `1755_1909`, `1910_1973`, `1974_present`
+- **Kyiv (`kyiv`)**: `pre882`, `882_1239`, `1240_1666`, `1667_1916`, `1917_1940`, `1941_1990`, `1991_present`
+- **Edinburgh (`edinburgh`)**: `pre1124`, `1124_1436`, `1437_1602`, `1603_1706`, `1707_1832`, `1833_1945`, `1946_present`
+- **Kraków (`krakow`)**: `pre1038`, `1038_1385`, `1386_1595`, `1596_1845`, `1846_1938`, `1939_1989`, `1990_present`
+- **Budapest (`budapest`)**: `pre896`, `896_1540`, `1541_1685`, `1686_1872`, `1873_1944`, `1945_1989`, `1990_present`
+- **Barcelona (`barcelona`)**: `pre801`, `801_1136`, `1137_1713`, `1714_1887`, `1888_1939`, `1940_1975`, `1976_present`
+- **Alexandria (`alexandria`)**: `pre331bce`, `331bce_31bce`, `30bce_640`, `641_1797`, `1798_1881`, `1882_1951`, `1952_present`
+- **Carthage–Tunis (`tunis`)**: `pre146bce`, `146bce_697`, `698_1573`, `1574_1880`, `1881_1955`, `1956_present`
+- **Cape Town (`cape_town`)**: `pre1652`, `1652_1805`, `1806_1909`, `1910_1947`, `1948_1993`, `1994_present`
+- **Zanzibar (`zanzibar`)**: `pre1503`, `1503_1831`, `1832_1889`, `1890_1963`, `1964_present`
+- **Mombasa (`mombasa`)**: `pre1498`, `1498_1698`, `1699_1836`, `1837_1894`, `1895_1962`, `1963_present`
+- **Rio de Janeiro (`rio_de_janeiro`)**: `pre1565`, `1565_1762`, `1763_1807`, `1808_1888`, `1889_1959`, `1960_present`
+- **Philadelphia (`philadelphia`)**: `pre1682`, `1682_1773`, `1774_1800`, `1801_1875`, `1876_1945`, `1946_present`
+- **Cusco (`cusco`)**: `pre1438`, `1438_1532`, `1533_1780`, `1781_1949`, `1950_present`
+- **Montreal (`montreal`)**: `pre1642`, `1642_1759`, `1760_1849`, `1850_1913`, `1914_1966`, `1967_present`
+- **Washington (`washington`)**: `pre1790`, `1790_1860`, `1861_1900`, `1901_1945`, `1946_1999`, `2000_present`
+- **Nanjing (`nanjing`)**: `pre229`, `229_588`, `589_1355`, `1356_1420`, `1421_1852`, `1853_1926`, `1927_1948`, `1949_present`
+- **Hangzhou (`hangzhou`)**: `pre589`, `589_906`, `907_1126`, `1127_1275`, `1276_1860`, `1861_1948`, `1949_present`
+- **Hong Kong (`hong_kong`)**: `pre1841`, `1841_1940`, `1941_1966`, `1967_1996`, `1997_present`
+- **Kathmandu (`kathmandu`)**: `pre879`, `879_1481`, `1482_1767`, `1768_1845`, `1846_1950`, `1951_2007`, `2008_present`
+- **Yangon (`yangon`)**: `pre1755`, `1755_1851`, `1852_1941`, `1942_1961`, `1962_2005`, `2006_present`
+- **Melbourne (`melbourne`)**: `pre1835`, `1835_1850`, `1851_1900`, `1901_1927`, `1928_1955`, `1956_present`
+
+Era breaks, one line each: Florence — the commune (1115), Cosimo's return (1434), the grand duchy (1569),
+capital of Italy (1865), liberation (1944). Amsterdam — the toll privilege (1275), the Alteration (1578), the
+Batavian Republic (1795), liberation (1945). Prague — the Přemyslids end (1306), Sigismund and the end of the
+Hussite wars (1436), White Mountain (1620), 1848, Munich and occupation (1939), the Velvet Revolution (1989).
+Lisbon — the reconquest (1147), Ceuta (1415), the Iberian Union (1580), the earthquake (1755), the republic
+(1910), the Carnation Revolution (1974). Kyiv — Oleg (882), the Mongol sack (1240), Andrusovo (1667), the
+revolution (1917), the German occupation (1941), independence (1991). Edinburgh — David I's burgh (c. 1124),
+the capital (1437), the Union of the Crowns (1603), the Union (1707), Reform (1832/33), the Festival (1947).
+Kraków — the capital (c. 1038), the Jagiellonian union (1386), the court to Warsaw (1596), the 1846 uprising,
+the German occupation (1939), 1989/90. Budapest — the Magyar arrival (896), Ottoman Buda (1541), recapture
+(1686), unification (1873), the siege (1944–45, edge), 1989/90. Barcelona — the Frankish conquest (801), the
+union with Aragon (1137), the 1714 siege, the 1888 Exposition, Franco (1939/40), the transition (1976).
+Alexandria — the founding (331 BCE), Roman Egypt (30 BCE), the Arab conquest (641), Napoleon (1798), the
+bombardment (1882), the revolution (1952). Tunis — Carthage destroyed (146 BCE), the Arab destruction (698),
+the Ottoman conquest (1574), the protectorate (1881), independence (1956). Cape Town — the VOC fort (1652),
+the British (1806), the Union (1910), apartheid (1948), democracy (1994). Zanzibar — the Portuguese (1503),
+Said's capital (1832), the British protectorate (1890), the revolution (1964). Mombasa — da Gama (1498), the fall of Fort Jesus to Oman
+(1698), the Busaidi take it from the Mazrui (1837), the British protectorate (1895), independence (1963). Rio — the founding (1565), the
+viceregal capital (1763), the court arrives (1808), the republic (1889), Brasília (1960). Philadelphia — Penn
+(1682), the First Congress (1774), the capital leaves (1800), the Centennial (1876), post-war. Cusco —
+Pachacuti (1438), the Spanish (1533), Túpac Amaru II executed in the plaza (1781), the earthquake (1950).
+Montreal — Ville-Marie (1642), the capitulation (1760), the parliament burned (1849), the war (1914), Expo 67.
+Washington — the Residence Act (1790), the Civil War (1861), the McMillan Plan (1901), post-war, 2000.
+Nanjing — the Wu capital (229), the Sui sack (589), Zhu Yuanzhang (1356), the court to Beijing (1421), the
+Taiping capital (1853), the Nationalist capital (1927), 1949. Hangzhou — the Sui (589), Wuyue (907), Lin'an
+(1127), the Yuan (1276), the Taiping sack (1861), 1949. Hong Kong — the British (1841), the Japanese (1941),
+the 1967 riots, the handover (1997). Kathmandu — Nepal Sambat (879), the three kingdoms (1482), the Gorkha
+conquest (1768), the Kot massacre (1846), 1951, the republic (2008). Yangon — Alaungpaya (1755), the second
+war (1852), the Japanese (1942), the coup (1962), the capital moves (2005/06). Melbourne — Batman's treaty
+(1835), the gold rush and separation (1851), the federal capital (1901), Canberra (1927), the Olympics (1956).
+
 ## Cities and eras
 
 ### London (2026-11-12)
