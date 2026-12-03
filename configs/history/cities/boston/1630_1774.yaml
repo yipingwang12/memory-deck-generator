@@ -1,0 +1,746 @@
+# City: Boston x 1630 to 1774 (the Puritan town, Harvard and Cambridge, the fires, the province port, the road to revolution). DRAFT 2026-12-03.
+# Area: Boston with its annexed towns (Charlestown, East Boston, South Boston, Roxbury, Dorchester, Jamaica Plain,
+# West Roxbury, Brighton, Hyde Park), Cambridge, Brookline, the Boston Harbor Islands, Lexington, Concord and the
+# Battle Road in Lincoln. Somerville, Quincy, Salem, Medford, Dedham and Plymouth are OUT.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"). Colony, province and crown acts -> out_refs.
+# Main stage (cities.md Boston section): riots, executions, the occupation and the tea protests in the town -> cards.
+# World-grid events -> world_refs. Dates: memory pass + web check (12 searches of a budget of 45; no unauthorised book copies).
+# Main sources: When and Where in Boston (WWB, whenandwhereinboston.org year pages), wikipedia.org (Timeline of Boston,
+# Timeline of Cambridge, building articles), Boston Public Library fires guide, Cambridge Historical Commission,
+# Lexington Historical Society, Tour Lexington, Concord Free Public Library markers, Boston Discovery Guide (BDG), NPS.
+# Calendar: Old Style dates before 1752 use the year that starts on 1 January (Lexington, 20 March 1712/13 -> 1713).
+# A building -> its opening or completion; a work -> its first public appearance; a phase -> its start.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1631, peg: moth, confidence: high, source: "WP: Timeline of Boston; WWB (12 April)",
+     event: "Boston sets up its first night watch",
+     scene: "A MOTH flies to the lantern of Boston's first night watchman as he starts his round of the dark streets."}
+  - {year: 1632, peg: moon, confidence: medium, source: "WWB: Boston Neck first fortified",
+     event: "Boston Neck is fortified for the first time",
+     place: "Boston Neck",
+     scene: "A crescent MOON of earth and logs rises across Boston Neck and closes the only road into town."}
+  - {year: 1633, peg: mummy, confidence: high, source: "WWB: Town Meeting first held in Dorchester (October)",
+     event: "Dorchester holds the first town meeting in the colony",
+     scene: "A MUMMY bangs the gavel on Meeting House Hill and opens the first town meeting in Dorchester."}
+  - {year: 1634, peg: hammer, confidence: high, source: "WWB: Boston Selectmen first elected (September)",
+     event: "Boston chooses its first selectmen and starts its town records",
+     scene: "A HAMMER carves the names of Boston's first selectmen into the first page of the town record book."}
+  - {year: 1634, peg: hammer, confidence: high, source: "WWB: Fort (first) is built on Castle Island",
+     event: "The first fort is built on Castle Island to guard the harbour",
+     scene: "A giant HAMMER drives log walls into Castle Island and makes the first fort at the harbour mouth."}
+  - {year: 1635, peg: mill, confidence: medium, source: "WWB: Town Jail (then Gaol) (first) is built",
+     event: "Boston builds its first town gaol",
+     place: "Prison Lane",
+     scene: "A MILL wheel turns the heavy key of Boston's first gaol and locks in its first prisoners."}
+  - {year: 1637, peg: mug, confidence: high, source: "WWB: East Boston is annexed by Boston",
+     event: "Noddle's Island (East Boston) becomes part of Boston",
+     scene: "Boston tips Noddle's Island into its MUG and swallows East Boston into the town."}
+  - {year: 1638, peg: movie, confidence: medium, source: "WWB (March 1637/38); WP timeline gives 1637",
+     event: "The Ancient and Honorable Artillery Company is founded",
+     scene: "A MOVIE camera rolls as the new Ancient and Honorable Artillery Company marches in its first parade on the Common."}
+  - {year: 1650, peg: lasso, confidence: medium, source: "WWB: General Court refuses to allow Boston a corporation",
+     event: "The General Court refuses to make Boston a corporation with its own charter",
+     scene: "A LASSO from the General Court pulls the city charter out of Boston's hands."}
+  - {year: 1658, peg: wolf, confidence: medium, source: "WWB 1657; WP Timeline of Boston (search) 1658",
+     event: "Boston's first Town House is completed with Robert Keayne's bequest",
+     place: "Market Place, today's State Street",
+     scene: "A WOLF lifts the timber Town House onto pillars above the market place, paid by Robert Keayne's will."}
+  - {year: 1681, peg: foot, confidence: medium, source: "WWB: Barricado is completed",
+     event: "The Barricado, a harbour wall of timber and stone, is completed off the town",
+     place: "Town Cove",
+     scene: "A giant FOOT stamps a line of timber piles across the Town Cove and finishes the Barricado."}
+  - {year: 1692, peg: piano, confidence: high, source: "WP: Timeline of Boston",
+     event: "Boston sets up its Overseers of the Poor",
+     scene: "The town's new Overseers of the Poor play a PIANO in the street to raise alms for the poor."}
+  - {year: 1703, peg: sumo, confidence: medium, source: "WWB 1703; WP Timeline of Boston 1701",
+     event: "Castle William is rebuilt on Castle Island",
+     scene: "A SUMO wrestler stacks new stone walls on Castle Island and renames the fort Castle William."}
+  - {year: 1706, peg: sushi, confidence: medium, source: "WWB: Powder House (first) is built",
+     event: "Boston builds its first powder house on the Common",
+     scene: "A SUSHI chef rolls black gunpowder kegs into Boston's first powder house on the Common."}
+  - {year: 1710, peg: dice, confidence: high, source: "WWB: Mob attacks a grain ship (April)",
+     event: "A hungry crowd cuts the rudder of Andrew Belcher's grain ship to stop the export of grain",
+     place: "Town Dock",
+     scene: "Hungry Bostonians throw DICE for the axe, then cut the rudder of Belcher's grain ship."}
+  - {year: 1713, peg: tomb, confidence: high, source: "WWB: Bread Riot occurs (May)",
+     event: "Bread riot: about two hundred people break into Andrew Belcher's grain stores",
+     scene: "Two hundred hungry people crack open Belcher's granary like a TOMB and carry out his grain."}
+  - {year: 1724, peg: hanger, confidence: medium, source: "WWB: Caucus Club is established",
+     event: "The Caucus Club starts to choose candidates for the town elections",
+     scene: "Members hang their hats on one HANGER in a garret, and the Caucus Club picks Boston's candidates."}
+  - {year: 1737, peg: mug, confidence: high, source: "WWB: Mob destroys the market in Dock Square (March)",
+     event: "Market riot: men dressed as clergymen pull down the market house in Dock Square",
+     scene: "Rioters in clergy gowns smash the Dock Square market house and toast the ruins with a MUG."}
+  - {year: 1741, peg: radio, confidence: medium, source: "WWB: Mob loots the Town Granary",
+     event: "A crowd breaks into the Town Granary in a bread shortage",
+     scene: "A RADIO shouts 'no bread' and the crowd breaks the doors of the Town Granary on the Common."}
+  - {year: 1747, peg: rock, confidence: high, source: "BPL fires guide; WWB (General Court moves, 10 December)",
+     event: "Fire guts the Town House, the later Old State House",
+     scene: "A burning ROCK falls through the Town House roof and leaves only its brick walls standing on King Street."}
+  - {year: 1762, peg: chain, confidence: medium, source: "WWB: Town meeting votes against a corporation (March)",
+     event: "Town meeting votes against a plan to make Boston a city corporation",
+     place: "Faneuil Hall",
+     scene: "Town meeting wraps a CHAIN round the plan for a city charter and votes it down."}
+  - {year: 1764, peg: cherry, confidence: medium, source: "WWB: Loyal Nine is formed",
+     event: "The Loyal Nine, a club of artisans and merchants, forms against the new taxes",
+     place: "Hanover Square",
+     scene: "Nine men split one CHERRY at Chase and Speakman's distillery and swear to act as the Loyal Nine."}
+  - {year: 1765, peg: jelly, confidence: high, source: "WWB: Liberty Tree christened; Stamp Act Riot (first)",
+     event: "Stamp Act riot: a crowd hangs Andrew Oliver in effigy on the Liberty Tree and wrecks his office",
+     place: "Liberty Tree, Essex Street",
+     scene: "An effigy of Andrew Oliver smeared with JELLY swings from the Liberty Tree, and the crowd smashes his Kilby Street office."}
+  - {year: 1765, peg: jelly, confidence: high, source: "WWB: Stamp Act Riot (second) (26 August)",
+     event: "Stamp Act riot: a crowd sacks Thomas Hutchinson's North End mansion",
+     place: "Garden Court Street",
+     scene: "The crowd pours through Hutchinson's North End mansion like JELLY through a sieve and strips it to the walls."}
+  - {year: 1768, peg: chef, confidence: high, source: "WP: Massachusetts Convention of Towns (22-29 Sept)",
+     event: "Delegates of ninety-six towns meet in Faneuil Hall as a Convention of Towns, without the governor's leave",
+     place: "Faneuil Hall",
+     scene: "A CHEF seats delegates of ninety-six towns at his table in Faneuil Hall and cooks up a protest that the governor never allowed."}
+  - {year: 1768, peg: chef, confidence: high, source: "WWB: Elisha Brown denies use of the Manufactory House",
+     event: "Tenants of the Manufactory House keep the British troops out",
+     place: "Manufactory House, Long Acre",
+     scene: "Elisha Brown stands like a CHEF with a cleaver at the Manufactory House door and keeps the redcoats out."}
+  - {year: 1769, peg: ship, confidence: high, source: "WWB: James Otis injured in fight (5 September)",
+     event: "Customs commissioner John Robinson beats James Otis in the British Coffee House",
+     scene: "John Robinson swings a SHIP's oar and cracks James Otis's head in the British Coffee House on King Street."}
+  - {year: 1769, peg: ship, confidence: high, source: "WWB: Suffolk County Court House (first) opens (April)",
+     event: "The first Suffolk County Court House opens",
+     scene: "A SHIP's carved figure of Justice is nailed over the door as the new courthouse opens on Queen Street."}
+  - {year: 1770, peg: goose, confidence: high, source: "WWB: Christopher Seider is shot (22 February)",
+     event: "Customs informer Ebenezer Richardson shoots the boy Christopher Seider",
+     place: "North End",
+     scene: "Ebenezer Richardson fires GOOSE shot from his window into the crowd and kills the boy Christopher Seider."}
+  - {year: 1770, peg: goose, confidence: high, source: "WWB: Fight in Dock Square / ropewalk (2 March)",
+     event: "Ropewalk workers and soldiers fight at John Gray's ropewalk",
+     place: "Gray's ropewalk, Fort Hill",
+     scene: "Ropemakers swing a GOOSE by the neck at the soldiers, and the fight spreads along John Gray's ropewalk."}
+  - {year: 1770, peg: goose, confidence: high, source: "WWB: Boston Massacre Trials (October, November)",
+     event: "Massacre trials: John Adams defends; Preston and six soldiers go free, two are branded",
+     place: "Queen Street courthouse",
+     scene: "John Adams pulls a GOOSE out of the jury box: Preston and six soldiers walk free, two are branded on the thumb."}
+  - {year: 1771, peg: cat, confidence: medium, source: "WWB: Paul Revere celebrates first anniversary",
+     event: "First Massacre anniversary: Paul Revere shows lit pictures of the victims in his window",
+     scene: "A CAT sits in Paul Revere's North Square window and holds a lamp to the painted massacre victims."}
+  - {year: 1772, peg: coin, confidence: high, source: "WP: Timeline of Boston (Boston Pamphlet)",
+     event: "Boston town meeting publishes the Boston Pamphlet, a statement of the colonists' rights",
+     place: "Faneuil Hall",
+     scene: "Town meeting stamps the rights of the colonists on a COIN and prints them as the Boston Pamphlet."}
+  - {year: 1773, peg: comb, confidence: high, source: "WWB: Tea Act Riot (first) (3 November)",
+     event: "A crowd attacks Richard Clarke's warehouse and tells the tea agents to resign",
+     place: "Clarke's warehouse, King Street",
+     scene: "The crowd rakes a giant COMB across Richard Clarke's warehouse door and orders the tea agents to resign."}
+  - {year: 1774, peg: car, confidence: high, source: "WWB: John Malcom is tarred and feathered (25 January)",
+     event: "Customs officer John Malcolm is tarred and feathered",
+     scene: "A cart like a CAR drags tarred and feathered John Malcolm through the snow to the Liberty Tree."}
+  - {year: 1774, peg: car, confidence: high, source: "WWB: Second Boston Tea Party (7 March)",
+     event: "Second Tea Party: tea from the brig Fortune goes into the harbour",
+     scene: "A second CAR load of tea from the brig Fortune tips off the wharf into the harbour."}
+  - {year: 1774, peg: car, confidence: high, source: "WWB: Regiment disembarks at Long Wharf (14 June)",
+     event: "British regiments land at Long Wharf as the port closes",
+     scene: "A CAR ferry rolls a fresh regiment of redcoats onto Long Wharf to hold the closed port."}
+  - {year: 1774, peg: car, confidence: high, source: "WP Boston Neck (search); Frothingham, Siege of Boston",
+     event: "General Gage strengthens the fortifications on Boston Neck",
+     place: "Boston Neck",
+     scene: "Gage's men drive a CAR full of timber and earth onto Boston Neck and thicken the old town gate walls."}
+  - {year: 1774, peg: car, confidence: high, source: "WWB: Two brass cannons stolen (16 September)",
+     event: "Patriots take two brass cannons out of the British gun house",
+     place: "Gun house, West Street",
+     scene: "Two brass cannons roll away in a toy CAR from the gun house on the Common under the redcoats' noses."}
+  - {year: 1774, peg: car, confidence: high, source: "WP: Massachusetts Provincial Congress (7 Oct)",
+     event: "The dissolved assembly meets at Concord and forms the Massachusetts Provincial Congress",
+     place: "Concord meeting house",
+     scene: "Gage locks the assembly out of Salem, so its members drive a CAR to Concord and sit down in the meeting house as the Provincial Congress."}
+  - {year: 1774, peg: car, confidence: medium, source: "WWB: Secret committee to watch troops (31 October)",
+     event: "North End mechanics form a secret committee to watch the British troops",
+     scene: "Revere's mechanics ride a silent CAR through the night and spy on redcoat moves from the Green Dragon Tavern."}
+  # science
+  - {year: 1631, peg: moth, confidence: high, source: "WWB: Charlestown Ferry begins (14 June); BDG",
+     event: "The Charlestown ferry, the first public ferry, starts across the Charles",
+     scene: "A giant MOTH rows the first public ferry across the Charles between Boston and Charlestown."}
+  - {year: 1639, peg: map, confidence: high, source: "WP: Mother Brook; WWB",
+     event: "Mother Brook canal joins the Charles to the Neponset through today's Hyde Park",
+     scene: "A MAP shows a new ditch, Mother Brook, which carries Charles water to the Neponset through Hyde Park."}
+  - {year: 1643, peg: ram, confidence: high, source: "WWB: Mill Pond is created (July)",
+     event: "A causeway dams the North Cove and makes the Mill Pond for tide mills",
+     place: "North Cove",
+     scene: "A RAM butts the causeway shut across the North Cove and makes the Mill Pond for the tide mills."}
+  - {year: 1644, peg: warrior, confidence: high, source: "WWB: Mill Creek is created",
+     event: "Mill Creek is dug and cuts the North End off as an island",
+     scene: "A WARRIOR digs Mill Creek with his sword and cuts the North End off as an island."}
+  - {year: 1652, peg: lion, confidence: medium, source: "WWB: Flat Conduit is built",
+     event: "The Conduit, a public water reservoir, is built near Dock Square",
+     scene: "A LION drinks from the new Conduit near Dock Square, Boston's first public water tank."}
+  - {year: 1662, peg: chain, confidence: high, source: "WWB: Great Bridge (first) opens (March); Cambridge HC 1660-62",
+     event: "The Great Bridge, the first bridge over the Charles, opens at Cambridge",
+     scene: "A CHAIN of timber piers becomes the Great Bridge, the first bridge over the Charles at Cambridge."}
+  - {year: 1673, peg: comb, confidence: high, source: "WWB: Postal service Boston to New York; Post Road laid out",
+     event: "The first post rider leaves Boston for New York on the Post Road",
+     scene: "A post rider combs his horse's mane with a COMB and rides the first mail from Boston to New York."}
+  - {year: 1689, peg: fob, confidence: medium, source: "WWB: Gunpowder mill is built at Lower Mills",
+     event: "A gunpowder mill is built at Dorchester Lower Mills",
+     scene: "A FOB watch times the first grinding of gunpowder at the new mill on the Neponset at Lower Mills."}
+  - {year: 1707, peg: ski, confidence: medium, source: "WWB: Milestones (first) are installed",
+     event: "The first milestones go up on the two main roads into Boston",
+     scene: "A SKI pole is driven in at each mile: the first milestones line the two roads into Boston."}
+  - {year: 1710, peg: dice, confidence: medium, source: "WWB: Andrew Faneuil builds the first greenhouse",
+     event: "Andrew Faneuil builds the first greenhouse in the British colonies",
+     scene: "Andrew Faneuil throws DICE made of glass and builds them into the first greenhouse in the colonies."}
+  - {year: 1717, peg: dog, confidence: medium, source: "WWB: Spectacle Island quarantine hospital",
+     event: "A smallpox quarantine hospital is built on Spectacle Island",
+     scene: "A DOG guards the new smallpox quarantine hospital on Spectacle Island and keeps the sick ships away."}
+  - {year: 1722, peg: nun, confidence: high, source: "WP: Timeline of Boston (Whitehill)",
+     event: "John Bonner publishes his engraved map of Boston",
+     scene: "Captain John Bonner nails his new engraved map of Boston to the town pump like a NUN's notice."}
+  - {year: 1737, peg: mug, confidence: medium, source: "WWB: Province Quarantine Hospital, Rainsford Island",
+     event: "The province quarantine hospital is built on Rainsford Island",
+     scene: "A nurse hands a MUG of medicine to the first patient in the quarantine hospital on Rainsford Island."}
+  - {year: 1774, peg: car, confidence: medium, source: "WWB: Streetlights first regularly used (3 March)",
+     event: "Street lamps light Boston's streets every night for the first time",
+     place: "Cornhill",
+     scene: "Oil lamps glow on posts like CAR headlights and light Boston's streets every night."}
+  # religion
+  - {year: 1630, peg: mouse, confidence: high, source: "WWB: First Church in Boston established (30 July)",
+     event: "The First Church is gathered at Charlestown under John Wilson",
+     scene: "A MOUSE signs the covenant first as Winthrop's settlers gather the First Church at Charlestown."}
+  - {year: 1632, peg: moon, confidence: high, source: "WWB: First Church in Roxbury first service (31 July)",
+     event: "The First Church in Roxbury holds its first service",
+     scene: "A full MOON lights the bare Roxbury hill as its First Church holds its first service."}
+  - {year: 1632, peg: moon, confidence: high, source: "WWB: First Church in Boston (first) is built; BDG",
+     event: "The First Church builds Boston's first meeting house",
+     scene: "A MOON-shaped thatch roof covers Boston's first meeting house on today's State Street."}
+  - {year: 1632, peg: moon, confidence: medium, source: "WWB: First Church in Charlestown (first) is built",
+     event: "Charlestown gathers its own church and builds a meeting house",
+     scene: "Charlestown's settlers hang a MOON lantern in their own new meeting house when Boston's church leaves."}
+  - {year: 1632, peg: moon, confidence: high, source: "WP: Timeline of Cambridge",
+     event: "The first meeting house is built at Newtowne (Cambridge)",
+     scene: "Newtowne settlers hang a MOON-white bell in the frame of their first meeting house."}
+  - {year: 1633, peg: mummy, confidence: high, source: "WWB: Thursday Lectures are established (March)",
+     event: "The Thursday Lecture, a weekly public sermon, starts in Boston",
+     scene: "A MUMMY sits in the front pew of the First Church at the first weekly Thursday Lecture."}
+  - {year: 1633, peg: mummy, confidence: high, source: "First Church Cambridge timeline; First Parish Cambridge",
+     event: "Thomas Hooker's congregation gathers the first church at Newtowne",
+     scene: "Thomas Hooker wraps his Newtowne flock in MUMMY bandages and binds them into one church."}
+  - {year: 1636, peg: match, confidence: high, source: "First Church Cambridge timeline (1 February)",
+     event: "Thomas Shepard gathers the First Church in Cambridge",
+     scene: "Thomas Shepard strikes a MATCH and lights the pulpit of a new church at Newtowne after Hooker leaves."}
+  - {year: 1636, peg: match, confidence: medium, source: "First Parish Concord history; Patch (July)",
+     event: "Concord's church is gathered with John Jones and Peter Bulkeley",
+     scene: "A MATCH lights the first candle of Concord's church, with John Jones and Peter Bulkeley in the pulpit."}
+  - {year: 1650, peg: lasso, confidence: medium, source: "WWB (5 June 1650); WP timeline 1649",
+     event: "The Second Church holds its first service in the North End",
+     place: "North Square",
+     scene: "A LASSO ropes North End families into the first service of the Second Church."}
+  - {year: 1669, peg: ship, confidence: high, source: "WWB: Old South Church (first) first service (12 May)",
+     event: "The Third Church, later Old South, holds its first service",
+     scene: "A SHIP of dissenters sails out of the First Church and anchors as the new Third Church, later Old South."}
+  - {year: 1677, peg: cake, confidence: medium, source: "WWB: Quaker Meeting House (first) is built",
+     event: "Boston's first Quaker meeting house is built",
+     scene: "Quakers cut a plain CAKE on the bench of their first meeting house, built after the years of hangings."}
+  - {year: 1679, peg: cowboy, confidence: high, source: "WWB: First Baptist Church (first) dedicated (15 February)",
+     event: "The First Baptist Church dedicates its first meeting house",
+     scene: "A COWBOY guards the door of Boston's first Baptist meeting house on its opening day."}
+  - {year: 1712, peg: tongue, confidence: medium, source: "WWB: First Church in West Roxbury first service (2 November)",
+     event: "The First Church in West Roxbury holds its first service",
+     scene: "A bell TONGUE swings and calls West Roxbury to the first service of its new church."}
+  - {year: 1713, peg: tomb, confidence: high, source: "WWB: First Church in Boston (third) first service (13 May)",
+     event: "The First Church opens its brick meeting house, the Old Brick, after the fire",
+     scene: "A TOMB-grey brick church, the Old Brick, rises from the ashes on Cornhill for the First Church."}
+  - {year: 1714, peg: tower, confidence: high, source: "WWB: New North Church (first) is dedicated (5 May)",
+     event: "The New North Church is dedicated in the North End",
+     place: "Hanover Street",
+     scene: "North End craftsmen stack timbers into a TOWER and dedicate their own New North Church."}
+  - {year: 1716, peg: dish, confidence: medium, source: "WWB: French Huguenot Chapel is built",
+     event: "The French Huguenots build their church on School Street",
+     scene: "Huguenot refugees set a DISH of French bread on the altar of their new chapel on School Street."}
+  - {year: 1717, peg: dog, confidence: high, source: "WWB: New South Church (first) first service (8 January)",
+     event: "The New South Church holds its first service",
+     place: "Summer Street",
+     scene: "A DOG leads the South End families into the first service of the New South Church."}
+  - {year: 1721, peg: ant, confidence: high, source: "WWB: New Brick Church is dedicated (19 May)",
+     event: "The New Brick Church, the 'Cockerel Church', is dedicated",
+     scene: "An ANT colony builds the New Brick Church in the North End and crowns it with a cockerel vane."}
+  - {year: 1729, peg: knob, confidence: medium, source: "WWB: Federal Street Church (first) first service (15 November)",
+     event: "Ulster Scots Presbyterians open their church in a barn on Long Lane",
+     scene: "A barn door KNOB turns, and Ulster Presbyterians start worship in a barn on Long Lane, later Federal Street."}
+  - {year: 1730, peg: mouse, confidence: high, source: "WWB: Old South Meeting House dedicated (26 April)",
+     event: "The brick Old South Meeting House is dedicated",
+     scene: "A MOUSE races up the tall new spire of the brick Old South Meeting House on Marlborough Street."}
+  - {year: 1732, peg: moon, confidence: high, source: "WWB: Hollis Street Church (first) dedicated (18 June)",
+     event: "The Hollis Street Church is dedicated",
+     scene: "A MOON-faced clock shines from the tower of the new Hollis Street Church in the South End."}
+  - {year: 1735, peg: mill, confidence: high, source: "WWB: Trinity Church (first) first service (15 August)",
+     event: "Trinity Church, Boston's second Anglican church, holds its first service",
+     scene: "A MILL saws the planks for the plain wooden Trinity Church, Boston's second Anglican church, on Summer Street."}
+  - {year: 1737, peg: mug, confidence: high, source: "WWB: Old West Church (first) first service (30 April)",
+     event: "The Old West Church holds its first service",
+     scene: "The minister of the new Old West Church lifts a MUG of communion wine at its first service on Lynde Street."}
+  - {year: 1744, peg: warrior, confidence: medium, source: "WWB: First Church in Brighton (first) is built",
+     event: "Little Cambridge (Brighton) builds its first meeting house",
+     scene: "A WARRIOR guards the new meeting house of Little Cambridge, today's Brighton."}
+  - {year: 1745, peg: railway, confidence: high, source: "WP: Timeline of Boston (Urdang)",
+     event: "Christ Church (Old North) receives its ring of eight bells",
+     scene: "A RAILWAY wagon hauls eight new bells from England up the tower of Christ Church in the North End."}
+  - {year: 1754, peg: lawyer, confidence: high, source: "WWB: King's Chapel (second) first service (11 August)",
+     event: "King's Chapel opens its granite church, built around the old wooden one",
+     place: "Tremont Street",
+     scene: "A LAWYER argues that the new granite King's Chapel may rise around the old wooden one, and it opens."}
+  - {year: 1761, peg: jet, confidence: high, source: "WP: Christ Church Cambridge (built 1760-61); NPS",
+     event: "Christ Church, Cambridge, by Peter Harrison, opens",
+     scene: "Peter Harrison flies a JET over Cambridge Common and sets the new Anglican Christ Church beside it."}
+  - {year: 1770, peg: goose, confidence: high, source: "WWB: First Church in Jamaica Plain dedicated (11 December)",
+     event: "The First Church in Jamaica Plain is dedicated",
+     scene: "A GOOSE waddles from Jamaica Pond into the first service of Jamaica Plain's own church."}
+  - {year: 1773, peg: comb, confidence: high, source: "WWB: Brattle Square Church (third) first service (25 July)",
+     event: "The new brick Brattle Square Church opens",
+     scene: "A giant COMB of brick pilasters fronts the new Brattle Square Church on its opening day."}
+  # arts
+  - {year: 1661, peg: jet, confidence: high, source: "WP: James Blake House (dendro 2007); WWB",
+     event: "James Blake builds his house in Dorchester, now Boston's oldest house",
+     scene: "A JET of smoke rises from James Blake's new chimney in Dorchester, now Boston's oldest house."}
+  - {year: 1679, peg: cowboy, confidence: high, source: "WWB: Province House is built",
+     event: "Peter Sergeant builds his brick mansion, later the Province House",
+     place: "Marlborough Street",
+     scene: "A COWBOY rides up to Peter Sergeant's brick mansion, later the Province House of the royal governors."}
+  - {year: 1680, peg: vase, confidence: high, source: "WP: Old Feather Store (date on gable); WWB",
+     event: "The Old Feather Store, a timber house with plaster ornament, is built in Dock Square",
+     scene: "A VASE of feathers stands in the window of the new Old Feather Store in Dock Square."}
+  - {year: 1682, peg: oven, confidence: medium, source: "WP: Timeline of Cambridge (approximate)",
+     event: "The Cooper-Frost-Austin House is built in Cambridge (approximate)",
+     scene: "A Cambridge farmer bakes bread in the OVEN of his new house, now the Cooper-Frost-Austin House."}
+  - {year: 1685, peg: waffle, confidence: high, source: "WP: Timeline of Cambridge",
+     event: "The Hooper-Lee-Nichols House is built in Cambridge",
+     scene: "Dr Richard Hooper mixes medicine in a WAFFLE iron in his new Brattle Street house."}
+  - {year: 1704, peg: sewer, confidence: medium, source: "WP: Timeline of Boston (approximate)",
+     event: "The Capen House, later the Union Oyster House, is built (approximate)",
+     scene: "Oysters slide out of a SEWER grate beside the new Capen House, later the Union Oyster House."}
+  - {year: 1711, peg: tattoo, confidence: high, source: "WP: Timeline of Boston (approximate); WWB",
+     event: "The Pierce-Hichborn House, a brick house in North Square, is built",
+     scene: "A brick mason with a TATTOO lays the walls of the Pierce-Hichborn House in North Square."}
+  - {year: 1712, peg: tongue, confidence: high, source: "WP: Timeline of Boston",
+     event: "Crease's apothecary, later the Old Corner Bookstore, is rebuilt in brick",
+     scene: "Thomas Crease grinds medicine with his TONGUE in his new brick shop, later the Old Corner Bookstore."}
+  - {year: 1713, peg: tomb, confidence: medium, source: "WWB: Lion and Unicorn are installed",
+     event: "The lion and the unicorn are put on the gables of the new Town House",
+     place: "King Street",
+     scene: "Carvers lift the lion and the unicorn onto the TOMB-grey gables of the new brick Town House."}
+  - {year: 1719, peg: tuba, confidence: high, source: "WP: Timeline of Boston (21 December)",
+     event: "The Boston Gazette starts publication",
+     scene: "A TUBA blasts as the first Boston Gazette comes off the press."}
+  - {year: 1727, peg: ink, confidence: high, source: "WP: Timeline of Cambridge",
+     event: "The William Brattle House is built in Cambridge",
+     scene: "William Brattle signs the plans for his new house on Brattle Street with INK."}
+  - {year: 1737, peg: mug, confidence: high, source: "WP: Hancock Manor (1734-37); WWB",
+     event: "Thomas Hancock builds his stone mansion on Beacon Hill",
+     scene: "Thomas Hancock lifts a MUG of Madeira in his new granite mansion on Beacon Street."}
+  - {year: 1737, peg: mug, confidence: medium, source: "Lexington Historical Society 1737; Tour Lexington 1738",
+     event: "The Rev. John Hancock builds his parsonage, later the Hancock-Clarke House",
+     scene: "The Rev. John Hancock sets a MUG on the hearth of his new Lexington parsonage, later the Hancock-Clarke House."}
+  - {year: 1744, peg: warrior, confidence: high, source: "Harvard Crimson; Harvard Yard (search)",
+     event: "Holden Chapel is completed at Harvard",
+     scene: "A WARRIOR's shield with the Holden arms is fixed over the door of the new Holden Chapel in Harvard Yard."}
+  - {year: 1747, peg: rock, confidence: high, source: "Shirley-Eustis House museum",
+     event: "Governor William Shirley builds his country house in Roxbury, the Shirley-Eustis House",
+     scene: "A ROCK foundation carries Governor Shirley's grand country house on the Roxbury hill."}
+  - {year: 1759, peg: elbow, confidence: high, source: "WP: Timeline of Cambridge; UCL LBS c. 1759",
+     event: "John Vassall builds his Brattle Street mansion, later the Longfellow House",
+     scene: "John Vassall rests his ELBOW on the rail of his new Brattle Street mansion, later Longfellow's house."}
+  - {year: 1760, peg: cheese, confidence: high, source: "WP: Timeline of Cambridge; Harvard (search)",
+     event: "East Apthorp builds his mansion near Harvard, mocked as the 'Bishop's Palace'",
+     scene: "East Apthorp builds a CHEESE-yellow mansion near Harvard, and the town calls it the Bishop's Palace."}
+  - {year: 1760, peg: cheese, confidence: high, source: "Boston Landmarks report; SAH Archipedia",
+     event: "Commodore Joshua Loring builds his mansion in Jamaica Plain, the Loring-Greenough House",
+     scene: "Commodore Joshua Loring rolls a wheel of CHEESE into his new mansion in Jamaica Plain."}
+  - {year: 1761, peg: jet, confidence: medium, source: "Tour Lexington: belfry on Belfry Hill",
+     event: "Lexington builds its belfry on Belfry Hill",
+     scene: "A JET-black bell is hung in the new belfry on Belfry Hill above Lexington Green."}
+  - {year: 1763, peg: gem, confidence: medium, source: "Harvard student life 1763; SAH Archipedia 1762",
+     event: "Hollis Hall, a brick dormitory, opens at Harvard",
+     scene: "A GEM-red brick block, Hollis Hall, opens in Harvard Yard for sixty students."}
+  - {year: 1763, peg: gem, confidence: high, source: "WWB: Faneuil Hall reopens (14 March)",
+     event: "Faneuil Hall reopens, rebuilt after the fire",
+     scene: "Town meeting lifts a GEM out of the ashes: rebuilt Faneuil Hall opens its doors again."}
+  - {year: 1766, peg: judge, confidence: high, source: "Harvard Yard sources (search): Harvard Hall 1766",
+     event: "The new Harvard Hall opens after the fire",
+     scene: "A JUDGE cuts the ribbon of the new Harvard Hall, with a new library in place of the burnt one."}
+  - {year: 1767, peg: jockey, confidence: high, source: "WP: Timeline of Cambridge",
+     event: "Elmwood, Thomas Oliver's house, is built in Cambridge",
+     scene: "A JOCKEY rides up the elm-lined drive to Thomas Oliver's new house, Elmwood."}
+  - {year: 1770, peg: goose, confidence: medium, source: "Trustees 1770; NPS c. 1769",
+     event: "The Rev. William Emerson builds the Old Manse beside the North Bridge",
+     scene: "A GOOSE nests on the roof of William Emerson's new parsonage, the Old Manse, by Concord's North Bridge."}
+  # economy
+  - {year: 1634, peg: hammer, confidence: high, source: "WWB: Market Day is established (March)",
+     event: "Boston sets up its first weekly market day",
+     scene: "A HAMMER bangs the bell for Boston's first weekly market day in the market place."}
+  - {year: 1634, peg: hammer, confidence: high, source: "WP: Timeline of Boston (4 March); BDG",
+     event: "Samuel Cole receives Boston's first tavern licence",
+     scene: "Samuel Cole hammers his sign with a HAMMER over Boston's first licensed tavern."}
+  - {year: 1639, peg: map, confidence: high, source: "WWB: Boston post office established (5 November); BDG",
+     event: "Richard Fairbanks's tavern becomes the first post office in the colonies",
+     scene: "Richard Fairbanks pins letters to a MAP on his tavern wall: the first post office in the colonies."}
+  - {year: 1641, peg: radio, confidence: medium, source: "WWB: Town Dock begins to be created",
+     event: "Work starts on the Town Dock at the head of the Town Cove",
+     scene: "A RADIO plays as workmen start to dig the Town Dock at the head of the Town Cove."}
+  - {year: 1648, peg: reef, confidence: high, source: "WWB: Boston shoemakers trade association (18 October)",
+     event: "The shoemakers of Boston receive a charter for their company",
+     scene: "Boston shoemakers tie their charter with a REEF knot and form the first craft company in the colony."}
+  - {year: 1652, peg: lion, confidence: medium, source: "WWB: Hezekiah Usher opens a bookstore",
+     event: "Hezekiah Usher opens Boston's first bookshop",
+     scene: "A LION sits reading in Hezekiah Usher's new shop, the first bookshop in Boston."}
+  - {year: 1657, peg: log, confidence: low, source: "WWB only; WP Green Dragon gives no opening year",
+     event: "The Green Dragon Tavern opens",
+     place: "Union Street",
+     scene: "A LOG fire roars under the copper dragon sign of the new Green Dragon Tavern."}
+  - {year: 1663, peg: gem, confidence: medium, source: "WWB: Custom House (first) is built",
+     event: "Boston's first Custom House is built",
+     scene: "A merchant pays duty with a GEM at Boston's first Custom House."}
+  - {year: 1676, peg: cage, confidence: high, source: "WWB: John Sparry opens a coffee house (31 October)",
+     event: "John Sparry opens the first coffee house in Boston",
+     scene: "John Sparry hangs a CAGE of roasted beans over the door of Boston's first coffee house."}
+  - {year: 1710, peg: dice, confidence: high, source: "Lexington Historical Society: built in 1710",
+     event: "John Muzzey's tavern, later Buckman Tavern, is built by Lexington Green",
+     scene: "Farmers roll DICE on the tables of John Muzzey's new tavern by Lexington Green, later Buckman Tavern."}
+  - {year: 1710, peg: dice, confidence: high, source: "WP: Long Wharf (begun about 1710); NPS",
+     event: "Work starts on Long Wharf, which will run half a mile into the harbour",
+     scene: "Merchants roll DICE for shares, and Long Wharf starts to push half a mile out into the harbour from King Street."}
+  - {year: 1718, peg: dove, confidence: medium, source: "WWB: T Wharf is built",
+     event: "T Wharf is built off Long Wharf",
+     scene: "A DOVE lands on the cross-bar of the new T Wharf beside Long Wharf."}
+  - {year: 1734, peg: hammer, confidence: medium, source: "WWB: Public Markets are built",
+     event: "The town builds three public market houses",
+     scene: "Carpenters HAMMER together three new market houses, one in Dock Square."}
+  - {year: 1735, peg: mill, confidence: high, source: "Lexington Historical Society; Tour Lexington",
+     event: "William Munroe's tavern, Munroe Tavern, is built in Lexington",
+     scene: "A MILL wheel grinds the malt for the ale at William Munroe's new tavern in Lexington."}
+  - {year: 1742, peg: rhino, confidence: high, source: "WP: Boston Marine Society (1742; chartered 1754)",
+     event: "The Boston Marine Society, a club of sea captains, is founded",
+     scene: "A RHINO in a captain's hat founds the Boston Marine Society to help sea captains and their widows."}
+  - {year: 1747, peg: rock, confidence: high, source: "Concord library markers; Clio",
+     event: "Ephraim Jones builds his tavern in Concord, later Wright Tavern",
+     scene: "Ephraim Jones sets a ROCK hearth in his new tavern on Concord's square, later Wright Tavern."}
+  - {year: 1748, peg: reef, confidence: high, source: "WP: Timeline of Boston (Bridenbaugh)",
+     event: "The Manufactory House, a linen workshop, is set up",
+     scene: "Spinners stretch linen over a coral REEF of looms in the new Manufactory House on Long Acre."}
+  - {year: 1750, peg: lasso, confidence: medium, source: "WWB: Lewis Wharf is built",
+     event: "Lewis Wharf is built in the North End",
+     scene: "A LASSO ties the first ship to the new Lewis Wharf in the North End."}
+  - {year: 1753, peg: llama, confidence: medium, source: "WWB: Spinning competition on Boston Common",
+     event: "Hundreds of spinners compete on the Common to promote the linen industry",
+     scene: "A LLAMA's wool turns on hundreds of spinning wheels in a great spinning match on the Common."}
+  - {year: 1763, peg: gem, confidence: medium, source: "WWB: Stagecoach Charlestown to New Hampshire",
+     event: "Stagecoach service starts from Charlestown to Portsmouth, New Hampshire",
+     scene: "A stagecoach with a GEM lamp leaves Charlestown Square on the first run to Portsmouth."}
+  - {year: 1765, peg: jelly, confidence: medium, source: "WWB: Hannon (John) Mill begins operation",
+     event: "John Hannon and Dr James Baker start making chocolate at Lower Mills, the start of Baker's Chocolate",
+     scene: "John Hannon pours JELLY-soft chocolate at the Lower Mills on the Neponset, the start of Baker's Chocolate."}
+  - {year: 1767, peg: jockey, confidence: medium, source: "WWB: Stagecoach service Boston to Providence",
+     event: "Stagecoach service starts between Boston and Providence",
+     scene: "A JOCKEY drives the first stagecoach out of Boston on the road to Providence."}
+  # society
+  - {year: 1630, peg: mouse, confidence: high, source: "WWB: Dorchester settled (June)",
+     event: "Settlers from the Mary and John found Dorchester",
+     scene: "A MOUSE scurries off the Mary and John at Columbia Point as Dorchester's first settlers land."}
+  - {year: 1630, peg: mouse, confidence: high, source: "WWB: Roxbury first settled (July)",
+     event: "William Pynchon's party founds Roxbury",
+     scene: "William Pynchon drives a MOUSE-sized stake on the Roxbury hill and founds the town."}
+  - {year: 1630, peg: mouse, confidence: high, source: "Mass Moments (28 December); WWB",
+     event: "The Court of Assistants chooses Newtowne (Cambridge) as the site of a fortified town",
+     scene: "A MOUSE runs along the Charles and stops at the spot the leaders choose for Newtowne, today's Cambridge."}
+  - {year: 1631, peg: moth, confidence: disputed, source: "WWB 1631 (28 February); usual date 1630",
+     event: "King's Chapel Burying Ground, Boston's first burial ground, opens",
+     scene: "A MOTH settles on the first grave in Boston's first burial ground, later King's Chapel Burying Ground."}
+  - {year: 1633, peg: mummy, confidence: high, source: "WWB: Samuel Maverick settles on Noddles Island",
+     event: "Samuel Maverick builds a fortified house on Noddle's Island, today's East Boston",
+     scene: "Samuel Maverick wraps his Noddle's Island fort in MUMMY cloth and holds East Boston alone."}
+  - {year: 1634, peg: hammer, confidence: high, source: "WWB: Boston Common established; HMdb marker",
+     event: "Boston buys William Blaxton's land and sets up the Common",
+     scene: "Blaxton's land is sold with a HAMMER blow at auction and becomes Boston Common for every townsman's cows."}
+  - {year: 1634, peg: hammer, confidence: high, source: "WWB: Dorchester North Burying Ground (November)",
+     event: "Dorchester North Burying Ground is laid out",
+     scene: "A HAMMER knocks in the first gravestone of Dorchester North Burying Ground."}
+  - {year: 1635, peg: mill, confidence: high, source: "Concord library markers; concordma.gov (12 September)",
+     event: "Concord is founded as the first inland town of the colony",
+     scene: "A MILL wheel starts to turn at Musketaquid as Concord becomes the first inland town."}
+  - {year: 1636, peg: match, confidence: medium, source: "WWB: School opens in Charlestown (June)",
+     event: "Charlestown opens its first school",
+     scene: "Charlestown children light a MATCH and read by its flame in their first schoolroom."}
+  - {year: 1636, peg: match, confidence: high, source: "WP: Timeline of Cambridge (8 September)",
+     event: "Newtowne becomes a town",
+     scene: "Newtowne's people strike a MATCH and light the first fire of their new town."}
+  - {year: 1638, peg: movie, confidence: high, source: "WWB; BDG: John Harvard dies",
+     event: "John Harvard dies in Charlestown and leaves his library and half his estate to the college",
+     scene: "Dying John Harvard hands a MOVIE reel of his books and half his money to the new college."}
+  - {year: 1638, peg: movie, confidence: high, source: "Cambridge Historical Commission: Newtowne until 1638",
+     event: "Newtowne is renamed Cambridge",
+     scene: "A MOVIE title card changes Newtowne to Cambridge in honour of the English university."}
+  - {year: 1639, peg: map, confidence: high, source: "WWB: Harvard College is named (13 March)",
+     event: "The college at Cambridge is named Harvard College",
+     scene: "The court pins John Harvard's name on a MAP of Cambridge: the college is now Harvard College."}
+  - {year: 1639, peg: map, confidence: high, source: "WWB: Mather School (first); BDG",
+     event: "Dorchester sets up the Mather School, the first public school paid for by a town tax",
+     scene: "Dorchester pays its teacher from a town tax, and the Mather School children study a MAP."}
+  - {year: 1640, peg: horse, confidence: high, source: "WWB; BDG: Henry Dunster first president",
+     event: "Henry Dunster becomes the first president of Harvard",
+     scene: "Henry Dunster rides a HORSE into Harvard Yard as its first president."}
+  - {year: 1642, peg: rhino, confidence: high, source: "WWB: Harvard College commencement (September)",
+     event: "Harvard holds its first commencement",
+     scene: "A RHINO hands out the first Harvard degrees to nine graduates at the first commencement."}
+  - {year: 1645, peg: railway, confidence: high, source: "WWB: Roxbury Latin School established",
+     event: "John Eliot founds Roxbury Latin School",
+     scene: "John Eliot rides a RAILWAY carriage of pupils into his new Roxbury Latin School."}
+  - {year: 1648, peg: reef, confidence: high, source: "WWB: Margaret Jones hanged for witchcraft (June)",
+     event: "Margaret Jones of Charlestown is hanged in Boston, the first execution for witchcraft in the colony",
+     scene: "A REEF of rope hangs Margaret Jones, the colony's first person put to death as a witch."}
+  - {year: 1650, peg: lasso, confidence: high, source: "WWB: Harvard College Charter is approved",
+     event: "Harvard receives its charter and its corporation",
+     scene: "A LASSO ties Harvard's president and fellows into one corporation with the new charter."}
+  - {year: 1653, peg: llama, confidence: high, source: "BPL fires guide (14 January); WWB",
+     event: "First great fire of Boston: many houses burn and three children die",
+     scene: "A LLAMA spits at the flames of Boston's first great fire, which kills three children."}
+  - {year: 1654, peg: lawyer, confidence: medium, source: "WWB: Boston obtains a fire engine (March)",
+     event: "Boston orders its first fire engine from Joseph Jenks",
+     scene: "Joseph Jenks builds a water engine shaped like a LAWYER's quill pen to fight Boston's fires."}
+  - {year: 1656, peg: leech, confidence: high, source: "WWB: Anne Hibbens executed (19 June)",
+     event: "Ann Hibbins is hanged on the Common as a witch",
+     scene: "A LEECH clings to Ann Hibbins as the court hangs her as a witch on Boston Common."}
+  - {year: 1657, peg: log, confidence: high, source: "WP: Timeline of Boston; WWB",
+     event: "The Scots Charitable Society, the oldest charitable society in the colonies, is founded",
+     scene: "Scots merchants stack a LOG pile for poor Scots exiles and found the Scots Charitable Society."}
+  - {year: 1660, peg: cheese, confidence: high, source: "WWB: Copp's Hill Burying Ground (20 February 1659/60)",
+     event: "Copp's Hill Burying Ground opens in the North End",
+     scene: "A wheel of CHEESE rolls down Copp's Hill past the first graves of the new North End burial ground."}
+  - {year: 1660, peg: cheese, confidence: high, source: "WWB; BDG: Granary Burying Ground is established",
+     event: "The Granary Burying Ground opens beside the Common",
+     scene: "Mourners bury a CHEESE wheel in the first grave of the new Granary Burying Ground."}
+  - {year: 1670, peg: goose, confidence: high, source: "WP: Zipporah Potter Atkins (deed 1670); WWB",
+     event: "Zipporah Potter Atkins, a free Black woman, buys a house in the North End",
+     scene: "Zipporah Potter Atkins pays with a GOOSE egg of silver and owns her own North End house."}
+  - {year: 1675, peg: eagle, confidence: high, source: "WWB: Praying Indians interned on Deer Island (November)",
+     event: "Christian Native people are held on Deer Island during King Philip's War",
+     scene: "An EAGLE circles over the cold Deer Island camp where hundreds of Praying Indians are held."}
+  - {year: 1676, peg: cage, confidence: medium, source: "WWB: Eliot (John) School (first) is established",
+     event: "John Eliot's school opens in Jamaica Plain",
+     scene: "A bird CAGE hangs in the first classroom of the Eliot School in Jamaica Plain."}
+  - {year: 1676, peg: cage, confidence: high, source: "BPL fires guide (27 November); WWB",
+     event: "North End great fire burns the North Meeting House and Increase Mather's house",
+     scene: "Flames break the CAGE of the North End and burn the North Meeting House and Increase Mather's home."}
+  - {year: 1677, peg: cake, confidence: high, source: "WWB: Smallpox epidemic breaks out (February)",
+     event: "Smallpox epidemic in Boston",
+     scene: "A CAKE covered in red spots sits on every table in Boston in the smallpox epidemic."}
+  - {year: 1678, peg: cave, confidence: high, source: "WWB: Boston Fire Department is established (January)",
+     event: "Boston buys a fire engine from England and forms its first fire company",
+     scene: "A fireman cools the CAVE of a burning house with Boston's new English fire engine."}
+  - {year: 1679, peg: cowboy, confidence: high, source: "WWB: Great Fire of 1679 (8 August)",
+     event: "Great fire burns about a hundred and fifty buildings near the Town Dock",
+     scene: "A COWBOY rides through the flames of the Great Fire as about a hundred and fifty houses and stores burn by the Town Dock."}
+  - {year: 1679, peg: cowboy, confidence: high, source: "WWB: Fire wards are established (29 August)",
+     event: "Boston appoints its first fire wards",
+     scene: "A COWBOY in a fire-ward badge ropes the townsmen into bucket lines after the great fire."}
+  - {year: 1681, peg: foot, confidence: high, source: "WWB: Black Maria burned to death on the Common",
+     event: "Maria, an enslaved woman, is burned to death on the Common for arson",
+     scene: "Maria's FOOT is chained to the stake, and she is burned on the Common for setting fire to a house."}
+  - {year: 1685, peg: waffle, confidence: medium, source: "WWB: Pope's Night first celebrated (5 November)",
+     event: "Pope's Night, with its bonfires and effigies, is first celebrated in Boston",
+     scene: "A burning effigy of the Pope sits in a WAFFLE iron as Boston keeps its first Pope's Night."}
+  - {year: 1688, peg: fife, confidence: high, source: "WWB: Goody Glover hanged (16 November)",
+     event: "Ann Glover is hanged as a witch, the last witch hanging in Boston",
+     scene: "A FIFE plays the last tune as Goody Glover is hanged for witchcraft in Boston."}
+  - {year: 1690, peg: bees, confidence: medium, source: "WWB: Smallpox epidemic; General Court moves to Charlestown",
+     event: "Smallpox epidemic in Boston",
+     scene: "Red BEES sting every house in Boston, and the smallpox epidemic drives the Court to Charlestown."}
+  - {year: 1691, peg: boot, confidence: high, source: "Tour Lexington (15 December)",
+     event: "Cambridge Farms, later Lexington, becomes its own parish",
+     scene: "A BOOT steps across the Cambridge line, and Cambridge Farms becomes a parish of its own."}
+  - {year: 1699, peg: pipe, confidence: high, source: "WWB: Capt. William Kidd arrested (6 July)",
+     event: "Captain William Kidd is arrested in Boston for piracy",
+     scene: "The governor knocks the PIPE from Captain Kidd's mouth and arrests him for piracy in Boston."}
+  - {year: 1700, peg: sauce, confidence: high, source: "WP: Timeline of Boston (Harvard Houghton)",
+     event: "The North Writing School opens",
+     scene: "Children dip quills in SAUCE and learn to write at the new North Writing School."}
+  - {year: 1704, peg: sewer, confidence: high, source: "WWB: John Quelch hanged (30 June)",
+     event: "Pirate John Quelch and five men are hanged on the Charles River flats",
+     scene: "Pirate John Quelch is hanged above a SEWER outfall on the Charles River flats with five of his crew."}
+  - {year: 1705, peg: seal, confidence: high, source: "WWB: Brookline is set off from Boston (November)",
+     event: "Muddy River becomes the town of Brookline",
+     scene: "A SEAL slides up Muddy River and claps as Brookline becomes its own town."}
+  - {year: 1711, peg: tattoo, confidence: high, source: "BPL fires guide (2 October); WWB",
+     event: "Great fire burns the Town House and the First Meeting House",
+     scene: "A TATTOO of flames covers the town centre and burns the Town House and the First Meeting House."}
+  - {year: 1711, peg: tattoo, confidence: high, source: "Tour Lexington: Lexington Common",
+     event: "Lexington buys the land for its Common, a training field",
+     scene: "A militiaman with a TATTOO pays for the plot that becomes Lexington Common."}
+  - {year: 1713, peg: tomb, confidence: high, source: "Tour Lexington; Lexington incorporated (20 March 1712/13)",
+     event: "Lexington is incorporated as a town",
+     scene: "A TOMB-stone plaque carved 'Lexington' marks the farm parish becoming a town."}
+  - {year: 1715, peg: doll, confidence: medium, source: "Tour Lexington: first public schoolhouse",
+     event: "Lexington builds its first schoolhouse on the Common",
+     scene: "A DOLL sits on the bench of Lexington's first schoolhouse on the Common."}
+  - {year: 1717, peg: dog, confidence: high, source: "WWB: Great Snow begins (February)",
+     event: "The Great Snow buries Boston",
+     scene: "A DOG digs a tunnel through the Great Snow, which buries Boston's houses to the roofs."}
+  - {year: 1718, peg: dove, confidence: high, source: "WWB: Ulster Irish Presbyterians arrive (4 August)",
+     event: "Hundreds of Ulster Scots Presbyterians land at Boston",
+     scene: "A DOVE leads five ships of Ulster Scots families into Boston Harbor."}
+  - {year: 1718, peg: dove, confidence: high, source: "WWB: Boston Mutual Fire Society (11 October)",
+     event: "The Boston Mutual Fire Society, the first fire society, is founded",
+     scene: "Members swear on a DOVE-white bucket to run to each other's houses when fire breaks out."}
+  - {year: 1721, peg: ant, confidence: high, source: "WWB: Mob protests against inoculations (14 November)",
+     event: "An opponent of inoculation throws a lit bomb into Cotton Mather's house",
+     scene: "An ANT carries the lit grenade through Cotton Mather's window, but the fuse falls off."}
+  - {year: 1726, peg: nacho, confidence: high, source: "WWB: Pirates hanged, bodies moved to Nix's Mate",
+     event: "Pirate William Fly is hanged, and his body hangs in chains on Nix's Mate",
+     scene: "A NACHO-crisp corpse, pirate William Fly, hangs in chains on Nix's Mate island."}
+  - {year: 1727, peg: ink, confidence: high, source: "WWB: Earthquake is felt in Boston (29 October)",
+     event: "A strong earthquake shakes Boston",
+     scene: "The earthquake splashes INK across every desk in Boston and cracks the chimneys."}
+  - {year: 1730, peg: mouse, confidence: high, source: "WWB: Boston Centennial is celebrated (17 September)",
+     event: "Boston celebrates its hundredth anniversary",
+     scene: "A MOUSE in a party hat cuts the cake at Boston's hundredth birthday."}
+  - {year: 1733, peg: mummy, confidence: high, source: "WP: Timeline of Boston (27 September)",
+     event: "Rebekah Chamblit is hanged for the death of her newborn child",
+     scene: "A MUMMY-pale Rebekah Chamblit goes to the gallows in Boston for the death of her newborn baby."}
+  - {year: 1737, peg: mug, confidence: high, source: "WWB: Charitable Irish Society established (17 March)",
+     event: "The Charitable Irish Society is founded",
+     scene: "Irish merchants fill a MUG with coins for poor Irish newcomers and found the Charitable Irish Society."}
+  - {year: 1738, peg: movie, confidence: high, source: "WP: Timeline of Boston; WWB",
+     event: "Boston builds its first town workhouse",
+     scene: "A MOVIE projector shows the poor at work in the new town workhouse beside the Common."}
+  - {year: 1752, peg: lion, confidence: high, source: "WWB: Smallpox epidemic strikes Boston (January)",
+     event: "Smallpox epidemic in Boston",
+     scene: "A LION with smallpox scars roars through Boston as thousands catch the disease."}
+  - {year: 1754, peg: lawyer, confidence: medium, source: "WWB: Girls first admitted to the public schools",
+     event: "Girls are first admitted to Boston's public schools",
+     scene: "A LAWYER pleads, and the town schools open their doors to girls."}
+  - {year: 1756, peg: leech, confidence: high, source: "WWB: Central Burying Ground established (1 September)",
+     event: "The Central Burying Ground opens on the Common",
+     scene: "A LEECH clings to the first stone in the new Central Burying Ground on the Common."}
+  - {year: 1760, peg: cheese, confidence: high, source: "BPL fires guide (20 March); WWB",
+     event: "Great fire destroys about three hundred and fifty buildings but kills no one",
+     scene: "A wheel of CHEESE melts in the Great Fire as about three hundred and fifty buildings burn down to Fort Hill."}
+  - {year: 1761, peg: jet, confidence: high, source: "WWB: Great Fire of 1761 (Faneuil Hall burns)",
+     event: "Fire guts Faneuil Hall",
+     scene: "A JET of flame bursts out of Faneuil Hall and leaves only its brick walls."}
+  - {year: 1764, peg: cherry, confidence: high, source: "WWB: Smallpox epidemic breaks out (January)",
+     event: "Smallpox epidemic: thousands take inoculation",
+     scene: "A CHERRY-red smallpox rash spreads, and thousands line up for inoculation at the town's hospitals."}
+  - {year: 1764, peg: cherry, confidence: high, source: "WWB: Pope's Night death of a five-year-old (5 November)",
+     event: "Pope's Night: a cart runs over and kills a small boy, and the gangs still fight",
+     scene: "A Pope cart rolls over a boy like a CHERRY under a wheel, and the North and South End gangs fight on."}
+  - {year: 1773, peg: comb, confidence: medium, source: "WWB: Harvard ends ranking students",
+     event: "Harvard stops ranking students by family status",
+     scene: "Harvard combs out its student list with a COMB and drops the order by family rank."}
+world_refs:
+  - {year: 1630, event: "Boston named (7 September) and made the colony capital", cell: north_america_politics_1500_1800}
+  - {year: 1630, event: "Winthrop fleet lands at Charlestown: Great Migration", cell: north_america_society_1500_1800}
+  - {year: 1635, event: "Boston Latin School founded", cell: north_america_society_1500_1800}
+  - {year: 1636, event: "Harvard College founded", cell: north_america_society_1500_1800}
+  - {year: 1637, event: "Anne Hutchinson tried at Newtowne and banished", cell: north_america_religion_1500_1800}
+  - {year: 1638, event: "Boston church excommunicates Anne Hutchinson", cell: north_america_religion_1500_1800}
+  - {year: 1639, event: "Cambridge press prints the Freeman's Oath", cell: north_america_arts_1500_1800}
+  - {year: 1639, event: "Cambridge press prints Pierce's almanac", cell: north_america_science_1500_1800}
+  - {year: 1640, event: "Bay Psalm Book printed at Cambridge", cell: north_america_arts_1500_1800}
+  - {year: 1643, event: "New England Confederation formed at Boston", cell: north_america_politics_1500_1800}
+  - {year: 1648, event: "Cambridge Synod adopts the Cambridge Platform", cell: north_america_religion_1500_1800}
+  - {year: 1651, event: "Obadiah Holmes whipped in Boston", cell: north_america_religion_1500_1800}
+  - {year: 1652, event: "John Hull's mint coins the first silver shillings", cell: north_america_economy_1500_1800}
+  - {year: 1655, event: "Harvard Indian College built", cell: north_america_society_1500_1800}
+  - {year: 1656, event: "First Quaker missionaries jailed in Boston", cell: north_america_religion_1500_1800}
+  - {year: 1659, event: "Quakers Robinson and Stephenson hanged on the Common", cell: north_america_religion_1500_1800}
+  - {year: 1660, event: "Mary Dyer hanged on Boston Common", cell: north_america_religion_1500_1800}
+  - {year: 1661, event: "William Leddra hanged in Boston", cell: north_america_religion_1500_1800}
+  - {year: 1661, event: "Eliot's Massachusett New Testament printed at Cambridge", cell: north_america_religion_1500_1800}
+  - {year: 1662, event: "Wigglesworth's The Day of Doom", cell: north_america_arts_1500_1800}
+  - {year: 1663, event: "Eliot's Massachusett Bible", cell: north_america_religion_1500_1800}
+  - {year: 1665, event: "First Baptist Church of Boston formed", cell: north_america_religion_1500_1800}
+  - {year: 1665, event: "Cheeshahteaumuck, first Native Harvard graduate", cell: north_america_society_1500_1800}
+  - {year: 1665, event: "Danforth's comet description printed at Cambridge", cell: north_america_science_1500_1800}
+  - {year: 1670, event: "Foster's woodcut of Richard Mather", cell: north_america_arts_1500_1800}
+  - {year: 1671, event: "Freake portrait of Elizabeth Freake of Boston", cell: north_america_arts_1500_1800}
+  - {year: 1672, event: "Winthrop the Younger gives Harvard a telescope", cell: north_america_science_1500_1800}
+  - {year: 1676, event: "Tompson's New England's Crisis", cell: north_america_arts_1500_1800}
+  - {year: 1677, event: "Foster's woodcut map of New England", cell: north_america_science_1500_1800}
+  - {year: 1678, event: "Bradstreet's Several Poems printed in Boston", cell: north_america_arts_1500_1800}
+  - {year: 1678, event: "Thacher's broadside on smallpox and measles", cell: north_america_science_1500_1800}
+  - {year: 1679, event: "Reforming Synod in Boston", cell: north_america_religion_1500_1800}
+  - {year: 1680, event: "North End timber house, later Paul Revere's", cell: north_america_arts_1500_1800}
+  - {year: 1680, event: "Thomas Brattle observes the Great Comet", cell: north_america_science_1500_1800}
+  - {year: 1682, event: "Rowlandson's captivity narrative printed at Cambridge", cell: north_america_arts_1500_1800}
+  - {year: 1682, event: "Increase Mather studies Halley's Comet", cell: north_america_science_1500_1800}
+  - {year: 1683, event: "Boston Philosophical Society founded", cell: north_america_science_1500_1800}
+  - {year: 1683, event: "Increase Mather's Kometographia", cell: north_america_science_1500_1800}
+  - {year: 1686, event: "King's Chapel organised", cell: north_america_religion_1500_1800}
+  - {year: 1687, event: "Morton's Compendium Physicae at Harvard", cell: north_america_science_1500_1800}
+  - {year: 1689, event: "Boston revolt ends the Dominion of New England", cell: north_america_politics_1500_1800}
+  - {year: 1689, event: "King's Chapel opens its first wooden church", cell: north_america_religion_1500_1800}
+  - {year: 1690, event: "Publick Occurrences printed in Boston", cell: north_america_arts_1500_1800}
+  - {year: 1693, event: "Cotton Mather's The Wonders of the Invisible World", cell: north_america_religion_1500_1800}
+  - {year: 1694, event: "Brattle's eclipse observation at Boston", cell: north_america_science_1500_1800}
+  - {year: 1698, event: "Bay Psalm Book ninth edition adds tunes", cell: north_america_arts_1500_1800}
+  - {year: 1699, event: "Brattle Street Church forms", cell: north_america_religion_1500_1800}
+  - {year: 1700, event: "Sewall's The Selling of Joseph", cell: north_america_society_1500_1800}
+  - {year: 1704, event: "Boston News-Letter", cell: north_america_arts_1500_1800}
+  - {year: 1712, event: "Tufts's singing-instruction book", cell: north_america_arts_1500_1800}
+  - {year: 1713, event: "Brick Town House, later the Old State House", cell: north_america_arts_1500_1800}
+  - {year: 1713, event: "Brattle organ goes to King's Chapel", cell: north_america_arts_1500_1800}
+  - {year: 1716, event: "Boston Light first lit", cell: north_america_science_1500_1800}
+  - {year: 1716, event: "Onesimus tells Cotton Mather about inoculation", cell: north_america_science_1500_1800}
+  - {year: 1720, event: "Massachusetts Hall built at Harvard", cell: north_america_arts_1500_1800}
+  - {year: 1721, event: "New-England Courant", cell: north_america_arts_1500_1800}
+  - {year: 1721, event: "Boston smallpox epidemic and inoculation", cell: north_america_society_1500_1800}
+  - {year: 1722, event: "Franklin's Silence Dogood letters", cell: north_america_arts_1500_1800}
+  - {year: 1723, event: "Christ Church (Old North) built", cell: north_america_religion_1500_1800}
+  - {year: 1726, event: "Greenwood's Experimental Course published in Boston", cell: north_america_science_1500_1800}
+  - {year: 1727, event: "Greenwood first Hollis Professor at Harvard", cell: north_america_science_1500_1800}
+  - {year: 1728, event: "Pelham's mezzotint of Cotton Mather", cell: north_america_arts_1500_1800}
+  - {year: 1729, event: "Smibert settles in Boston", cell: north_america_arts_1500_1800}
+  - {year: 1730, event: "Smibert's exhibition in Boston", cell: north_america_arts_1500_1800}
+  - {year: 1731, event: "First recorded concert in Boston", cell: north_america_arts_1500_1800}
+  - {year: 1735, event: "Boston medical society", cell: north_america_science_1500_1800}
+  - {year: 1736, event: "Douglass's history of the throat distemper", cell: north_america_science_1500_1800}
+  - {year: 1739, event: "Winthrop records sunspots at Harvard", cell: north_america_science_1500_1800}
+  - {year: 1740, event: "Whitefield preaches to vast crowds in New England", cell: north_america_religion_1500_1800}
+  - {year: 1740, event: "Winthrop observes a transit of Mercury at Harvard", cell: north_america_science_1500_1800}
+  - {year: 1742, event: "Faneuil Hall opens", cell: north_america_arts_1500_1800}
+  - {year: 1742, event: "Grasshopper weathervane on Faneuil Hall", cell: north_america_arts_1500_1800}
+  - {year: 1742, event: "Chauncy's Enthusiasm Described and Caution'd Against", cell: north_america_religion_1500_1800}
+  - {year: 1743, event: "Prince's The Christian History", cell: north_america_religion_1500_1800}
+  - {year: 1747, event: "Knowles riot", cell: north_america_politics_1500_1800}
+  - {year: 1750, event: "Mayhew's Discourse Concerning Unlimited Submission", cell: north_america_religion_1500_1800}
+  - {year: 1754, event: "Deblois's concert hall", cell: north_america_arts_1500_1800}
+  - {year: 1755, event: "Cape Ann earthquake shakes Boston", cell: north_america_society_1500_1800}
+  - {year: 1755, event: "Winthrop's Lecture on Earthquakes", cell: north_america_science_1500_1800}
+  - {year: 1759, event: "Winthrop's Two Lectures on Comets", cell: north_america_science_1500_1800}
+  - {year: 1760, event: "Briton Hammon's narrative printed in Boston", cell: north_america_arts_1500_1800}
+  - {year: 1761, event: "Otis argues against the writs of assistance", cell: north_america_politics_1500_1800}
+  - {year: 1764, event: "Fire destroys Harvard Hall", cell: north_america_science_1500_1800}
+  - {year: 1768, event: "Copley's portrait of Paul Revere", cell: north_america_arts_1500_1800}
+  - {year: 1768, event: "Revere's Sons of Liberty Bowl", cell: north_america_arts_1500_1800}
+  - {year: 1768, event: "Boston nonimportation agreement", cell: north_america_economy_1500_1800}
+  - {year: 1768, event: "Liberty seized; British troops land", cell: north_america_politics_1500_1800}
+  - {year: 1769, event: "Harris's spinet made in Boston", cell: north_america_arts_1500_1800}
+  - {year: 1770, event: "Massachusetts Spy", cell: north_america_arts_1500_1800}
+  - {year: 1770, event: "Revere's engraving The Bloody Massacre", cell: north_america_arts_1500_1800}
+  - {year: 1770, event: "Wheatley's elegy on Whitefield", cell: north_america_arts_1500_1800}
+  - {year: 1770, event: "Boston Massacre", cell: north_america_politics_1500_1800}
+  - {year: 1772, event: "Mercy Otis Warren's The Adulateur", cell: north_america_arts_1500_1800}
+  - {year: 1772, event: "Committees of Correspondence", cell: north_america_politics_1500_1800}
+  - {year: 1773, event: "Boston Tea Party", cell: north_america_politics_1500_1800}
+  - {year: 1774, event: "Coercive Acts close the port of Boston", cell: north_america_politics_1500_1800}
+  - {year: 1774, event: "Powder Alarm", cell: north_america_politics_1500_1800}
+out_refs:
+  - {year: 1630, event: "General Court of the colony first meets", reason: "colony government"}
+  - {year: 1659, event: "General Court bans Christmas", reason: "colony law"}
+  - {year: 1686, event: "Andros sworn in as governor of the Dominion", reason: "royal governor"}
+  - {year: 1690, event: "Phips sails from Boston against Quebec", reason: "colonial war"}
+  - {year: 1745, event: "Louisbourg expedition sails from Boston", reason: "colonial war"}
+  - {year: 1752, event: "General Court moves to Concord to escape smallpox", reason: "province government"}
+  - {year: 1758, event: "Amherst's troops camp on Boston Common", reason: "national army"}
+  - {year: 1765, event: "Massachusetts Resolves against the Stamp Act", reason: "province government"}
+  - {year: 1767, event: "Customs commissioners arrive to collect the Townshend duties", reason: "crown officials"}
+  - {year: 1771, event: "Thomas Hutchinson sworn in as governor", reason: "royal governor"}
+  - {year: 1773, event: "Hutchinson letters affair", reason: "province government"}
+  - {year: 1774, event: "General Gage becomes governor", reason: "royal governor"}
+  - {year: 1774, event: "Revere rides to Portsmouth (Portsmouth Alarm)", reason: "event in New Hampshire"}
