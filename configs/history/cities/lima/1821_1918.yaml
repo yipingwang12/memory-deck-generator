@@ -1,0 +1,736 @@
+# City: Lima x 1821 to 1918 (independence, the Rodil siege, the guano boom, the railways, the Chilean occupation,
+# the Aristocratic Republic and the first electric trams).
+# DRAFT 2026-12-03.
+# Area: Lima Metropolitan (historic centre, Rimac, Barranco, Miraflores, Chorrillos, Pueblo Libre, Magdalena, La Victoria,
+# Ate/Vitarte, Lurin and the other districts) plus Callao (the port, the Real Felipe, La Punta, Bellavista, San Lorenzo
+# Island), Ancon and Pachacamac. Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject").
+# National governments seated in the city -> out_refs. World-grid events -> world_refs (world cell year).
+# Dates: memory pass + web check (38 of 45 searches; no unauthorised book copies). Main sources: wikipedia.org (en:
+# Timeline and History of Lima, Occupation of Lima, Theatre of Peru; es: Historia de la ciudad de Lima, Tranvia de Lima,
+# Callao, Fortaleza del Real Felipe, district, theatre, museum, hospital and club articles); El Comercio archive series;
+# El Peruano; Congreso del Peru; PUCP, Historica and The Americas studies found by search.
+# A work -> first public appearance (opening, premiere, first issue). A phase -> its start.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1821, peg: ant, confidence: high, source: "WP: History of Lima (en, es)",
+     event: "Lima cabildo signs the act of independence in an open town meeting",
+     place: "Cabildo, Plaza Mayor",
+     scene: "A giant ANT dips its leg in ink and signs the cabildo's act of independence first, before every Lima councillor."}
+  - {year: 1821, peg: ant, confidence: high, source: "WP es: Fortaleza del Real Felipe",
+     event: "La Mar's hungry royalist garrison surrenders the Real Felipe fortress to the patriots",
+     place: "Real Felipe, Callao",
+     scene: "A giant ANT carries off the last bread crumb of the Real Felipe, and La Mar's starving garrison opens the gate to the patriots."}
+  - {year: 1821, peg: ant, confidence: high, source: "WP es: Distrito de Ate",
+     event: "San Martin's law creates the province of Lima and its first districts",
+     place: "Lima",
+     scene: "An ANT walks round the Lima valley and draws the lines of the new province and its districts with its trail."}
+  - {year: 1821, peg: ant, confidence: high, source: "en.WP: San Martín; La República (12 Jul; Argentina.gob: 10 Jul)",
+     event: "San Martín enters Lima at night after the viceroy and his army leave the city",
+     place: "Lima city gate",
+     scene: "A giant ANT carries San Martín through the dark, empty streets into Lima after the viceroy's army marches away."}
+  - {year: 1823, peg: gnome, confidence: medium, source: "WP es: Biblioteca Nacional; Callao",
+     event: "Royalist troops retake Lima, and Congress flees to the Real Felipe in Callao",
+     place: "Real Felipe, Callao",
+     scene: "A garden GNOME in a royalist helmet marches into Lima, and the frightened congressmen run to hide in the Real Felipe."}
+  - {year: 1824, peg: hanger, confidence: high, source: "WP es: Fortaleza del Real Felipe",
+     event: "Sergeant Moyano's mutiny hands the Real Felipe fortress back to the royalists",
+     place: "Real Felipe, Callao",
+     scene: "Sergeant Moyano hooks a coat HANGER over the Real Felipe flagpole and hoists the Spanish flag back up."}
+  - {year: 1824, peg: hanger, confidence: medium, source: "WP es: Fortaleza del Real Felipe",
+     event: "Rodil refuses the Ayacucho surrender and holds the Callao forts: the siege begins",
+     place: "Real Felipe, Callao",
+     scene: "Brigadier Rodil jams a HANGER through the Real Felipe gate handles, and the patriot siege army camps outside."}
+  - {year: 1825, peg: nail, confidence: high, source: "WP es: Bernardo de Monteagudo",
+     event: "Monteagudo is stabbed to death at night in the Plazuela de la Micheo",
+     place: "Plazuela de la Micheo, calle Belen",
+     scene: "A long NAIL serves as the assassin's dagger and pierces Monteagudo in the dark little Plazuela de la Micheo."}
+  - {year: 1834, peg: hammer, confidence: high, source: "WP es: Callao",
+     event: "Callao shelters President Orbegoso, and the convention names it the Faithful and Generous City",
+     place: "Callao",
+     scene: "The convention bangs a HAMMER and nails the title 'Faithful and Generous City' over the Callao gate that sheltered Orbegoso."}
+  - {year: 1835, peg: mill, confidence: high, source: "WP es: Fortaleza del Real Felipe",
+     event: "Sergeant Becerra's night mutiny seizes the Real Felipe; Salaverry crushes it",
+     place: "Real Felipe, Callao",
+     scene: "Sergeant Becerra climbs the Real Felipe water MILL at midnight and turns its cannon on the government, until Salaverry stops the wheel."}
+  - {year: 1836, peg: match, confidence: high, source: "WP es: Callao",
+     event: "Callao becomes a coastal province, free from Lima in its own affairs",
+     place: "Callao",
+     scene: "Callao strikes a MATCH and burns the paper that tied it to Lima; it now runs its own coastal province."}
+  - {year: 1838, peg: movie, confidence: high, source: "WP es: Batalla de Portada de Guias",
+     event: "Battle of Portada de Guias: Bulnes's restoration army takes Lima",
+     place: "Portada de Guias, Rimac",
+     scene: "A MOVIE projector at the Portada de Guias gate shows Bulnes's Chilean-Peruvian army storming through into Lima."}
+  - {year: 1839, peg: map, confidence: medium, source: "WP: Occupation of Lima",
+     event: "Chilean restoration army occupies Lima from January to October",
+     place: "Lima",
+     scene: "Chilean officers spread a MAP of Lima on the Plaza Mayor and mark the city as theirs from January to October."}
+  - {year: 1839, peg: map, confidence: high, source: "WP es: Fortaleza del Real Felipe",
+     event: "Gamarra's decree turns the Real Felipe fortress into a customs house",
+     place: "Real Felipe, Callao",
+     scene: "A customs officer unrolls a MAP over the Real Felipe cannons and marks each bastion as a warehouse for taxed cargo."}
+  - {year: 1840, peg: horse, confidence: high, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "Lima's municipal council stops: the conservative constitution gives it no place",
+     place: "Cabildo, Plaza Mayor",
+     scene: "A police HORSE trots into the empty cabildo hall and eats the papers of Lima's dissolved town council."}
+  - {year: 1844, peg: warrior, confidence: high, source: "WP es: Semana Magna",
+     event: "Semana Magna: Lima's citizens arm under Domingo Elias to defend the city",
+     place: "Lima",
+     scene: "Every Lima shopkeeper becomes a WARRIOR for a week and guards the city gates beside Domingo Elias."}
+  - {year: 1856, peg: leech, confidence: high, source: "WP es: Callao (Basadre)",
+     event: "Callao's defenders beat back Vivanco's landing against Castilla",
+     place: "Callao",
+     scene: "A giant LEECH clings to the Callao pier and sucks the strength out of Vivanco's landing boats until they retreat."}
+  - {year: 1857, peg: log, confidence: high, source: "WP es: Callao; La Punta",
+     event: "Castilla makes Callao a Constitutional Province with the rank of a department",
+     place: "Callao",
+     scene: "A floating LOG carved 'Provincia Constitucional' washes up on the Callao beach, and Castilla crowns the port with it."}
+  - {year: 1857, peg: log, confidence: high, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "Municipality of Lima is reborn with one mayor, Francisco Gonzalez de Prada",
+     place: "Cabildo, Plaza Mayor",
+     scene: "Francisco Gonzalez de Prada sits on a LOG as Lima's first single mayor and rings the bell of the reborn council."}
+  - {year: 1858, peg: wolf, confidence: high, source: "Garcia-Bryce, The Americas; Historica PUCP",
+     event: "Artisans' riot in Lima and Callao: carpenters throw imported doors and windows into the sea",
+     place: "Callao pier",
+     scene: "A WOLF pack of Lima carpenters drags imported door frames down the Callao pier and throws them into the Pacific."}
+  - {year: 1861, peg: jet, confidence: high, source: "WP es: Historia de la ciudad de Lima; Jiron de la Union",
+     event: "Municipality renames the streets: each whole street now takes a Peruvian place name",
+     place: "Jiron de la Union",
+     scene: "A JET flies low over Lima and paints one long Peruvian place name on each street, wiping out the old block names."}
+  - {year: 1862, peg: chain, confidence: high, source: "WP es: Penitenciaria de Lima",
+     event: "Penitentiary of Lima, a panopticon prison, opens near the Guadalupe gate",
+     place: "Puerta de Guadalupe",
+     scene: "A heavy CHAIN snakes round the new star-shaped Penitentiary near the Guadalupe gate and locks the first prisoners inside."}
+  - {year: 1870, peg: goose, confidence: medium, source: "WP: Timeline of Lima (1870); es: Muralla de Lima (1871)",
+     event: "Meiggs's crews pull down the old city walls",
+     place: "Lima city walls",
+     scene: "A huge GOOSE pecks the old Lima walls apart brick by brick, and Meiggs's carts take away the rubble."}
+  - {year: 1874, peg: car, confidence: high, source: "Congreso del Peru: Manuel Pardo",
+     event: "Captain Juan Boza fires five shots at President Pardo outside the palace and misses",
+     place: "Palacio de Gobierno",
+     scene: "Captain Boza fires five shots from a racing CAR outside the palace, and every bullet misses President Pardo."}
+  - {year: 1878, peg: cave, confidence: high, source: "PUCP; Acta Herediana: Manuel Pardo",
+     event: "Sergeant Melchor Montoya shoots Manuel Pardo dead at the door of the Senate",
+     place: "Senate, Plaza Bolivar",
+     scene: "Sergeant Montoya steps out of the dark CAVE of the Senate doorway and shoots Manuel Pardo as he enters."}
+  - {year: 1880, peg: vase, confidence: high, source: "WP es: Callao",
+     event: "Chilean fleet starts the blockade of Callao",
+     place: "Callao bay",
+     scene: "A Chilean ironclad parks in Callao bay like a giant VASE that blocks the harbour mouth, and no ship comes in or out."}
+  - {year: 1880, peg: vase, confidence: medium, source: "Thames Star (NZ press); IEHMP index",
+     event: "Peruvian boat bomb hidden under fruit sinks the Chilean transport Loa off Callao",
+     place: "Callao bay",
+     scene: "A fruit VASE on a Peruvian boat hides dynamite, and the Chilean Loa sinks off Callao when its crew lifts it."}
+  - {year: 1881, peg: foot, confidence: high, source: "WP es: Distrito de Chorrillos",
+     event: "Chilean troops sack and burn the resort town of Chorrillos",
+     place: "Chorrillos",
+     scene: "A burning FOOT stamps through the ranchos of Chorrillos, and the whole seaside resort goes up in flames."}
+  - {year: 1881, peg: foot, confidence: high, source: "WP es: Distrito de Barranco",
+     event: "Chilean troops burn Barranco and its Ermita church",
+     place: "La Ermita, Barranco",
+     scene: "A soldier's FOOT kicks a torch into the Ermita church of Barranco, and the chapel and the bridge catch fire."}
+  - {year: 1881, peg: foot, confidence: high, source: "WP: Blockade of Callao; exitosa: Marina hundio buques",
+     event: "Peruvian sailors scuttle their own fleet in Callao so that Chile cannot take it",
+     place: "Callao bay",
+     scene: "A Peruvian sailor's FOOT kicks open the sea valves, and the Atahualpa and the Union sink in Callao harbour."}
+  - {year: 1881, peg: foot, confidence: high, source: "La Tercera; Guzman Palomino: Lima, enero de",
+     event: "Lima riot: fleeing soldiers and mobs loot shops and kill Chinese residents",
+     place: "Calle Capon",
+     scene: "A mob's FOOT kicks down the shop doors on Calle Capon, and looters drag out the goods of the Chinese grocers."}
+  - {year: 1881, peg: foot, confidence: high, source: "WP es: Puente Balta",
+     event: "Chilean troops shoot two Peruvian soldiers, Roldan and Guerra, on the Balta bridge",
+     place: "Puente Balta",
+     scene: "Two Peruvian soldiers plant their FOOT firmly on the Balta bridge and refuse to yield until a Chilean firing squad kills them."}
+  - {year: 1882, peg: oven, confidence: high, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "Lima's municipal council goes into recess under the Chilean occupation",
+     place: "Palacio Municipal",
+     scene: "A cold OVEN sits in the council hall all year, and no Lima councillor meets under the Chilean occupation."}
+  - {year: 1883, peg: foam, confidence: high, source: "WP: Occupation of Lima",
+     event: "Chilean army leaves Lima after almost three years of occupation",
+     place: "Lima",
+     scene: "The last Chilean battalion marches out of Lima, and sea FOAM washes their boot prints off the Callao road."}
+  - {year: 1884, peg: fairy, confidence: medium, source: "WP: Peruvian Civil War of the eighties; FRUS",
+     event: "Caceres's guerrillas attack Lima and nearly reach the palace before Iglesias drives them back",
+     place: "Palacio de Gobierno",
+     scene: "A FAIRY lights the way for Caceres's highland guerrillas through Lima at dawn, but Iglesias's guards stop them short of the palace."}
+  - {year: 1889, peg: fob, confidence: disputed, source: "WP es: La Punta (one nine years earlier) vs Callao (later)",
+     event: "Law fixes the limits of Callao province and adds San Lorenzo Island",
+     place: "San Lorenzo Island",
+     scene: "A pocket watch FOB swings on its chain from Callao out to San Lorenzo Island and draws the new province line."}
+  - {year: 1901, peg: soda, confidence: high, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "Federico Elguera becomes mayor and starts to modernise Lima",
+     place: "Palacio Municipal",
+     scene: "Mayor Federico Elguera opens a bottle of SODA, and its bubbles carry new paving and lamps along every Lima street."}
+  - {year: 1906, peg: sushi, confidence: high, source: "WP es: Distrito de La Victoria",
+     event: "Lima district annexes Balconcillo, Santa Catalina and La Victoria from Miraflores",
+     place: "La Victoria",
+     scene: "A SUSHI roll unrolls south from Lima and wraps Balconcillo, Santa Catalina and La Victoria inside the city district."}
+  - {year: 1912, peg: tongue, confidence: high, source: "es.WP: Guillermo Billinghurst (Basadre; 19, 25 May)",
+     event: "Billinghurst's supporters march from the Alameda de los Descalzos with a 'big bread' banner; a general strike breaks the polling tables",
+     place: "Alameda de los Descalzos",
+     scene: "A giant TONGUE licks the 'Big Bread' loaf on the banner, and the crowd from the Alameda de los Descalzos smashes the polling tables."}
+  - {year: 1915, peg: doll, confidence: high, source: "WP es: Distrito de La Punta; Bellavista",
+     event: "One law creates the districts of La Punta and Bellavista in Callao",
+     place: "La Punta",
+     scene: "A china DOLL splits in two at the Callao peninsula, and each half becomes a district: La Punta and Bellavista."}
+  # science
+  - {year: 1854, peg: lawyer, confidence: medium, source: "WP: Timeline of Lima (Garcia-Bryce)",
+     event: "Medical Society of Lima is founded",
+     place: "Lima",
+     scene: "A LAWYER signs the founding papers of the Medical Society of Lima for its first doctors."}
+  - {year: 1855, peg: lily, confidence: high, source: "WP: Plaza Mayor, Lima; Infobae",
+     event: "First public gas street lamps light the Plaza de Armas",
+     place: "Plaza de Armas",
+     scene: "A white LILY opens on top of each Plaza de Armas lamp post and glows with Lima's first gas flame."}
+  - {year: 1858, peg: wolf, confidence: high, source: "WP es: Distrito de Chorrillos",
+     event: "Railway from Lima to the seaside resort of Chorrillos opens",
+     place: "Chorrillos",
+     scene: "A WOLF in a stoker's cap drives the first train from Lima down to the Chorrillos beach and howls at the sea."}
+  - {year: 1859, peg: elbow, confidence: medium, source: "WP: Hospital Civil de la Misericordia",
+     event: "Manicomio del Cercado, Lima's first public asylum for the insane, opens",
+     place: "Cercado",
+     scene: "A doctor's ELBOW pushes open the heavy door of the new Manicomio del Cercado and guides the first patients inside."}
+  - {year: 1869, peg: ship, confidence: high, source: "WP es: Puente Balta",
+     event: "President Balta lays the first stone of the iron Balta bridge over the Rimac",
+     place: "Puente Balta, Rimac river",
+     scene: "A SHIP lowers the first stone of the iron Balta bridge into the Rimac bank while Balta and crowds cheer."}
+  - {year: 1870, peg: goose, confidence: high, source: "WP es: Ferrocarril Central; Distrito de Ancon",
+     event: "Railway from Lima to Ancon and Chancay opens",
+     place: "Ancon",
+     scene: "A GOOSE flies ahead of the first train from Lima, lands on the Ancon beach and leads it on to Chancay."}
+  - {year: 1870, peg: goose, confidence: high, source: "WP es: Distrito de Ancon",
+     event: "Railway diggers find the first tombs of the great Ancon necropolis",
+     place: "Ancon",
+     scene: "A GOOSE digging for worms beside the new Ancon railway pulls up a mummy bundle from the great necropolis."}
+  - {year: 1875, peg: eagle, confidence: high, source: "WP es: Hospital Nacional Dos de Mayo",
+     event: "Dos de Mayo Hospital opens with twelve wards round a garden court",
+     place: "Hospital Dos de Mayo",
+     scene: "An EAGLE spreads its wings over the twelve wards of the new Dos de Mayo Hospital, and patients move in from San Andres."}
+  - {year: 1878, peg: cave, confidence: high, source: "WP es: Tranvia de Lima",
+     event: "Lima's horse-drawn tramway opens its first line",
+     place: "Paseo de Aguas, Rimac",
+     scene: "A mule tram rolls out of a CAVE at the Paseo de Aguas, and President Prado rides Lima's first tramline."}
+  - {year: 1886, peg: fish, confidence: high, source: "WP: Plaza Mayor, Lima; El Comercio",
+     event: "First electric street light shines in the Plaza de Armas",
+     place: "Plaza de Armas",
+     scene: "A glowing FISH swims up a lamp post in the Plaza de Armas and lights Lima's first electric bulb."}
+  - {year: 1888, peg: fife, confidence: high, source: "El Comercio: instalacion de lineas telefonicas",
+     event: "Peruvian Telephone Company opens the telephone line between Lima and Callao",
+     place: "Lima to Callao",
+     scene: "A FIFE player in Lima whistles into a wire, and his tune comes out of a telephone in Callao."}
+  - {year: 1888, peg: fife, confidence: high, source: "WP es: Sociedad Geografica de Lima",
+     event: "Decree founds the Geographical Society of Lima",
+     place: "Lima",
+     scene: "A FIFE rolls across a map of Peru and draws the borders as the Geographical Society of Lima holds its first meeting."}
+  - {year: 1898, peg: beehive, confidence: high, source: "WP: Paseo Colon",
+     event: "Pierola lays out the Avenida Nueve de Diciembre, later the Paseo Colon",
+     place: "Paseo Colon",
+     scene: "A BEEHIVE splits open and its bees fly in a straight double row of trees, marking out Lima's new Paseo Colon."}
+  - {year: 1902, peg: sun, confidence: high, source: "WP es: Puente de Piedra (Lima)",
+     event: "Puente de Piedra over the Rimac is widened to its present form",
+     place: "Puente de Piedra",
+     scene: "The SUN heats the old Puente de Piedra until it stretches wider over the Rimac, to the width it has today."}
+  - {year: 1904, peg: sewer, confidence: high, source: "WP es: Tranvia de Lima",
+     event: "First electric tramway in Peru opens from Lima to Barranco and Chorrillos",
+     place: "Lima to Chorrillos",
+     scene: "An electric tram races out of a SEWER pipe in Lima and sparks all the way to Barranco and Chorrillos."}
+  - {year: 1904, peg: sewer, confidence: high, source: "WP es: Tranvia de Lima",
+     event: "Electric tramway from Lima to Callao opens",
+     place: "Lima to Callao",
+     scene: "A tram slides down a long SEWER channel from Lima and pops out at the Callao docks, five months after the Chorrillos line."}
+  - {year: 1906, peg: sushi, confidence: high, source: "WP es: Tranvia de Lima",
+     event: "First electric line of the city tramway opens, Alameda de los Descalzos to Exposition Park",
+     place: "Alameda de los Descalzos",
+     scene: "A SUSHI chef rides the first electric city tram from the Descalzos to the Exposition Park and throws rolls to the crowd."}
+  - {year: 1906, peg: sushi, confidence: medium, source: "WP es: Callao (Max Uhle)",
+     event: "Max Uhle starts the first excavations on San Lorenzo Island",
+     place: "San Lorenzo Island",
+     scene: "Max Uhle digs into San Lorenzo Island with chopsticks for SUSHI and pulls out metal objects and mummy bundles."}
+  - {year: 1909, peg: soap, confidence: medium, source: "WP es: Tranvia de Lima",
+     event: "Electric tramway to Magdalena del Mar starts to run",
+     place: "Magdalena del Mar",
+     scene: "A bar of SOAP greases the new rails, and the first electric tram glides from Lima to Magdalena del Mar."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "Congreso del Peru; El Comercio; Expreso",
+     event: "Juan Bielovucic makes the first aeroplane flight in Peru over the Santa Beatriz racecourse",
+     place: "Hipodromo de Santa Beatriz",
+     scene: "Juan Bielovucic's biplane takes off from Santa Beatriz with a fresh TATTOO of wings on its canvas and circles over Lima."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "Congreso del Peru; WP: Juan Bielovucic",
+     event: "Bielovucic flies from Lima to Ancon in twenty minutes",
+     place: "Ancon",
+     scene: "A giant TATTOO of a compass on Bielovucic's arm points north, and he flies from Lima to Ancon in twenty minutes."}
+  - {year: 1912, peg: tongue, confidence: high, source: "WP es: Estacion de Desamparados",
+     event: "Desamparados station, Marquina's terminal of the Central Railway, is completed",
+     place: "Estacion de Desamparados",
+     scene: "A long TONGUE of steel rail licks the new Desamparados station into shape behind the Government Palace."}
+  - {year: 1915, peg: doll, confidence: high, source: "WP es: Hospital Arzobispo Loayza",
+     event: "Benavides lays the first stone of the new Loayza women's hospital",
+     place: "Avenida Alfonso Ugarte",
+     scene: "A nurse DOLL places the first stone of the Loayza women's hospital on Avenida Alfonso Ugarte."}
+  - {year: 1917, peg: dog, confidence: medium, source: "WP es: Distrito del Rimac",
+     event: "Via de Evitamiento along the Rimac removes the alamedas of Tajamar and Acho",
+     place: "Alameda de Acho",
+     scene: "A DOG digs a long road along the Rimac bank and buries the trees of the Tajamar and Acho promenades."}
+  - {year: 1918, peg: dove, confidence: high, source: "WP es: Distrito de Magdalena del Mar",
+     event: "Asilo Colonia de la Magdalena, the new mental hospital, replaces the Manicomio del Cercado",
+     place: "Magdalena del Mar",
+     scene: "A white DOVE leads the patients of the old Manicomio out of the Cercado to the new asylum farm at Magdalena."}
+  # religion
+  - {year: 1833, peg: mummy, confidence: medium, source: "WP es: Callao",
+     event: "Iglesia Matriz of Callao, San Simon y San Judas, is built",
+     place: "Iglesia Matriz, Callao",
+     scene: "A MUMMY wrapped in sails stands on the Callao plaza and blesses the new church of San Simon y San Judas."}
+  - {year: 1849, peg: rope, confidence: medium, source: "Prolades Peru chronology; Armas Asin",
+     event: "Anglican chaplains start services for foreign residents in Lima and Callao",
+     place: "Lima and Callao",
+     scene: "A ROPE of ship's bells calls the British sailors of Callao and Lima to the first Anglican chapel service."}
+  - {year: 1870, peg: goose, confidence: disputed, source: "JewishGen; JVL (also one year less, three more)",
+     event: "German Jews found a Jewish benevolent society in Lima",
+     place: "Lima",
+     scene: "A GOOSE spreads its wings over the German-Jewish families of Lima, who found their benevolent society."}
+  - {year: 1875, peg: eagle, confidence: medium, source: "Jewish Virtual Library; JewishGen",
+     event: "Cornerstone of the Jewish cemetery is laid at Baquijano, Bellavista",
+     place: "Bellavista, Callao",
+     scene: "An EAGLE drops the cornerstone of the first Jewish cemetery at Baquijano in Bellavista."}
+  - {year: 1889, peg: fob, confidence: medium, source: "PUCP studies: Penzotti (one year earlier also given)",
+     event: "Methodist Episcopal Church of Callao, the first evangelical church in Peru, is founded",
+     place: "Callao",
+     scene: "A key FOB opens the door of a Callao hall, and Penzotti's congregation becomes Peru's first evangelical church."}
+  - {year: 1891, peg: boot, confidence: high, source: "WP es: Catedral de Lima; WP: Lima Cathedral",
+     event: "Mummy said to be Pizarro's goes on show in a glass coffin in the cathedral",
+     place: "Catedral de Lima",
+     scene: "A cowboy BOOT sticks out of the glass coffin where the cathedral shows the dry mummy said to be Pizarro."}
+  - {year: 1893, peg: palm, confidence: high, source: "WP es: Catedral de Lima",
+     event: "Lima Cathedral closes because it is in ruins",
+     place: "Catedral de Lima",
+     scene: "A tall PALM tree grows through the cracked vault of Lima Cathedral, and the priests lock the doors."}
+  - {year: 1896, peg: peach, confidence: medium, source: "PUCP: Iglesia Evangelica Peruana origins",
+     event: "Bright's congregation in Calle Negreiros starts the Iglesia Evangelica Peruana",
+     place: "Calle Negreiros",
+     scene: "A PEACH stone planted in Calle Negreiros grows into the Iglesia Evangelica Peruana."}
+  - {year: 1898, peg: beehive, confidence: high, source: "WP es: Catedral de Lima",
+     event: "Lima Cathedral reopens after the restoration that changes its interior",
+     place: "Catedral de Lima",
+     scene: "Bees from a BEEHIVE rebuild the inside of Lima Cathedral with new wax, and the doors open again."}
+  - {year: 1903, peg: sumo, confidence: high, source: "WP es: Distrito de Barranco",
+     event: "Santisima Cruz of Barranco becomes its own parish",
+     place: "Santisima Cruz, Barranco",
+     scene: "A SUMO wrestler pushes Barranco's church away from the Surco parish, and it becomes the parish of Santisima Cruz."}
+  - {year: 1905, peg: seal, confidence: high, source: "WP es: Distrito de Chorrillos",
+     event: "Statue of Our Lady of the Morro Solar is unveiled over Chorrillos",
+     place: "Morro Solar, Chorrillos",
+     scene: "A SEAL carries the statue of Our Lady up the Morro Solar and sets her above the Chorrillos fishermen."}
+  # arts
+  - {year: 1821, peg: ant, confidence: high, source: "WP es: Biblioteca Nacional del Peru",
+     event: "San Martin's decree founds the National Library of Peru",
+     place: "Biblioteca Nacional",
+     scene: "An ANT carries San Martin's donated books one by one into the new National Library."}
+  - {year: 1822, peg: nun, confidence: high, source: "WP es: Biblioteca Nacional del Peru",
+     event: "National Library opens with over eleven thousand volumes",
+     place: "Biblioteca Nacional",
+     scene: "A NUN opens the doors of the National Library and hands the first reader a Jesuit book."}
+  - {year: 1822, peg: nun, confidence: high, source: "WP es: MNAAHP (Museo Nacional)",
+     event: "National Museum of Peru is founded",
+     place: "Lima",
+     scene: "A NUN dusts the first Inca pots on the shelf of the new National Museum of Peru."}
+  - {year: 1825, peg: nail, confidence: high, source: "WP es: Plaza Bolivar (Lima)",
+     event: "First stone of the Bolivar monument is laid in the Plaza de la Constitucion",
+     place: "Plaza Bolivar",
+     scene: "A NAIL fixes the first stone of the Bolivar monument into the Plaza de la Constitucion."}
+  - {year: 1849, peg: rope, confidence: medium, source: "WP es: Distrito del Rimac",
+     event: "Alameda de Acho promenade is rebuilt",
+     place: "Alameda de Acho",
+     scene: "A gardener's ROPE pulls the old Alameda de Acho straight, and new trees line the promenade."}
+  - {year: 1850, peg: lasso, confidence: medium, source: "WP: Theatre of Peru (Moncloa)",
+     event: "Teatro Variedades opens in Lima",
+     place: "Lima",
+     scene: "A cowboy throws a LASSO round the stage and pulls the curtain up at the new Teatro Variedades."}
+  - {year: 1856, peg: leech, confidence: medium, source: "WP: Timeline of Lima (Garcia-Bryce)",
+     event: "Saint Cecilia Philharmonic Society is formed in Lima",
+     place: "Lima",
+     scene: "A LEECH clings to a violin bow and plays at the first concert of the Saint Cecilia Philharmonic Society."}
+  - {year: 1859, peg: elbow, confidence: high, source: "El Peruano; Congreso del Peru",
+     event: "Castilla unveils Tadolini's bronze equestrian statue of Bolivar",
+     place: "Plaza Bolivar",
+     scene: "Bolivar's bronze horse rears, and its rider raises an ELBOW in salute over the plaza of Congress."}
+  - {year: 1860, peg: cheese, confidence: high, source: "El Comercio; WP: Statue of Christopher Columbus (Lima)",
+     event: "Revelli's marble statue of Columbus is unveiled on the Alameda de Acho",
+     place: "Alameda de Acho",
+     scene: "Columbus offers a wheel of CHEESE to the marble Indian maiden on the new Alameda de Acho statue."}
+  - {year: 1861, peg: jet, confidence: medium, source: "WP: Timeline of Lima",
+     event: "National Archive is set up in Lima",
+     place: "Lima",
+     scene: "A JET drops boxes of old papers into Lima, where clerks file them in the new National Archive."}
+  - {year: 1872, peg: coin, confidence: high, source: "WP es: Palacio de la Exposicion",
+     event: "Exposition Palace and Park open with the Lima International Exhibition",
+     place: "Parque de la Exposicion",
+     scene: "A giant gold COIN rolls through the iron doors of the Exposition Palace and opens the Lima exhibition."}
+  - {year: 1874, peg: car, confidence: high, source: "WP es: Plaza Dos de Mayo",
+     event: "Victory monument of the Dos de Mayo is unveiled in its new plaza",
+     place: "Plaza Dos de Mayo",
+     scene: "A CAR drives round the new Dos de Mayo plaza and stops below the bronze Victory on its column."}
+  - {year: 1874, peg: car, confidence: medium, source: "WP es: Teatro Segura",
+     event: "Teatro Principal reopens with Verdi's Il Trovatore",
+     place: "Teatro Principal",
+     scene: "A CAR full of opera singers backs into the stage of the Teatro Principal, and Il Trovatore begins."}
+  - {year: 1878, peg: cave, confidence: medium, source: "WP: Theatre of Peru",
+     event: "Teatro Politeama opens",
+     place: "Teatro Politeama",
+     scene: "Builders hollow a CAVE out of a Lima block and open it as the Teatro Politeama for more than a thousand people."}
+  - {year: 1881, peg: foot, confidence: high, source: "WP es: Biblioteca Nacional; WP: Occupation of Lima",
+     event: "Chilean troops take San Marcos and the National Library and ship the books to Santiago",
+     place: "Biblioteca Nacional",
+     scene: "A Chilean soldier's FOOT kicks crates of National Library books down to the Callao ships."}
+  - {year: 1884, peg: fairy, confidence: high, source: "WP es: Biblioteca Nacional del Peru",
+     event: "Ricardo Palma, the beggar librarian, reopens the National Library",
+     place: "Biblioteca Nacional",
+     scene: "A FAIRY helps Ricardo Palma beg books from house to house, and the empty National Library opens again."}
+  - {year: 1886, peg: fish, confidence: medium, source: "WP: Theatre of Peru; Peruvian listing",
+     event: "Teatro Olimpo opens with Rossini's Barber of Seville",
+     place: "Teatro Olimpo",
+     scene: "A FISH sings the Barber of Seville as the Teatro Olimpo opens its doors."}
+  - {year: 1886, peg: fish, confidence: medium, source: "WP: Timeline of Lima (Carnegie)",
+     event: "Ateneo de Lima, a society of writers and scholars, is set up",
+     place: "Lima",
+     scene: "A FISH reads a poem aloud at the first meeting of the Ateneo de Lima."}
+  - {year: 1889, peg: fob, confidence: high, source: "WP es: Palacio de la Exposicion",
+     event: "State gives the looted Exposition Palace to the Lima council",
+     place: "Palacio de la Exposicion",
+     scene: "A key FOB passes from the state to the Lima mayor, who opens the empty, looted Exposition Palace."}
+  - {year: 1897, peg: pig, confidence: high, source: "El Comercio; Javeriana study",
+     event: "First public film show in Lima at the Jardin Estrasburgo",
+     place: "Jardin Estrasburgo, Plaza de Armas",
+     scene: "A PIG runs across the screen at the Jardin Estrasburgo, and Lima's first cinema audience screams."}
+  - {year: 1905, peg: seal, confidence: high, source: "WP es: Plaza Bolognesi",
+     event: "Querol's monument to Bolognesi is unveiled in the new Plaza Bolognesi",
+     place: "Plaza Bolognesi",
+     scene: "A SEAL balances the bronze Bolognesi on its nose in the middle of the new plaza."}
+  - {year: 1905, peg: seal, confidence: medium, source: "WP es: MNAAHP; Britannica (Timeline of Lima: next year)",
+     event: "Decree re-creates the national museum as the Museum of National History in the Exposition Palace",
+     place: "Palacio de la Exposicion",
+     scene: "A SEAL carries Inca pots on its nose into the Exposition Palace, which becomes the Museum of National History."}
+  - {year: 1907, peg: ski, confidence: medium, source: "WP: Timeline of Lima",
+     event: "Lima Philharmonic Society is founded",
+     place: "Lima",
+     scene: "A conductor waves a SKI pole as a baton at the first concert of the Lima Philharmonic Society."}
+  - {year: 1909, peg: soap, confidence: high, source: "WP es: Teatro Segura",
+     event: "Rebuilt Teatro Municipal, later the Teatro Segura, reopens",
+     place: "Teatro Segura",
+     scene: "Mayor Elguera cuts a bar of SOAP instead of a ribbon to reopen the rebuilt Teatro Municipal."}
+  - {year: 1913, peg: tomb, confidence: high, source: "WP es: Parque de la Exposicion",
+     event: "Dynamite attack damages the Candamo monument in the Exposition Park",
+     place: "Parque de la Exposicion",
+     scene: "A stone TOMB opens beside the Candamo statue, and dynamite blows the president's chair off the monument."}
+  - {year: 1914, peg: tower, confidence: medium, source: "WP: Teatro Colon, Lima; El Comercio",
+     event: "Teatro Colon opens late, with power cuts",
+     place: "Teatro Colon",
+     scene: "A TOWER of lamps flickers and fails on the opening night of the Teatro Colon."}
+  - {year: 1918, peg: dove, confidence: high, source: "WP: Palacio de Torre Tagle; gob.pe",
+     event: "State buys the Torre Tagle palace",
+     place: "Palacio de Torre Tagle",
+     scene: "A DOVE carries the deed of the Torre Tagle palace to the state, which pays its owners."}
+  - {year: 1918, peg: dove, confidence: high, source: "WP es: Museo de Historia Natural (UNMSM)",
+     event: "San Marcos founds the Museum of Natural History",
+     place: "Casona de San Marcos",
+     scene: "A DOVE flies into the Casona of San Marcos and perches on the first shelf of the Museum of Natural History."}
+  # economy
+  - {year: 1835, peg: mill, confidence: high, source: "WP es: Hotel Maury",
+     event: "French merchant Pedro Maury opens the Hotel Maury near the Plaza de Armas",
+     place: "Jiron Carabaya",
+     scene: "A water MILL turns in the Hotel Maury yard as Pedro Maury opens his inn for travellers near the Plaza de Armas."}
+  - {year: 1839, peg: map, confidence: high, source: "WP es: El Comercio (Peru)",
+     event: "El Comercio prints its first issue",
+     place: "Lima",
+     scene: "A MAP of Lima's shops fills the first page of El Comercio, and newsboys sell it in the street."}
+  - {year: 1845, peg: railway, confidence: medium, source: "EcuRed: Servicios Industriales de la Marina",
+     event: "State factory at Bellavista, later the naval shipyard, is founded",
+     place: "Bellavista, Callao",
+     scene: "A toy RAILWAY carries iron plates into the new state factory at Bellavista, the future naval shipyard."}
+  - {year: 1852, peg: lion, confidence: high, source: "WP es: Mercado Central de Lima",
+     event: "Work starts on the Mercado de la Concepcion, later the Central Market",
+     place: "Mercado Central",
+     scene: "A LION paces over the old convent garden as builders start the Mercado de la Concepcion."}
+  - {year: 1860, peg: cheese, confidence: high, source: "WP es: Bolsa de Valores de Lima; Timeline of Lima",
+     event: "Lima Stock Exchange is founded",
+     place: "Lima",
+     scene: "Merchants trade shares of CHEESE on the floor of the new Lima Stock Exchange."}
+  - {year: 1862, peg: chain, confidence: high, source: "BCRP: Banco de la Providencia",
+     event: "Banco de la Providencia, Peru's first private bank of issue, opens in Lima",
+     place: "Lima",
+     scene: "A CHAIN of gold links the vault of the Banco de la Providencia, Peru's first private bank to print notes."}
+  - {year: 1867, peg: jockey, confidence: medium, source: "WP: Timeline of Lima",
+     event: "Cavenago y Cortazar chocolate factory opens",
+     place: "Lima",
+     scene: "A JOCKEY rides the first chocolate bar out of the new Cavenago y Cortazar factory gate in Lima."}
+  - {year: 1872, peg: coin, confidence: high, source: "WP es: Distrito de Ate",
+     event: "Carlos Lopez Aldana founds the Vitarte textile mill",
+     place: "Vitarte, Ate",
+     scene: "Carlos Lopez Aldana drops a COIN into a loom, and the Vitarte cotton mill starts to weave."}
+  - {year: 1877, peg: cake, confidence: medium, source: "PUCP: Muelle y Darsena del Callao",
+     event: "Callao's Muelle Darsena, the new dock and basin, enters service",
+     place: "Muelle Darsena, Callao",
+     scene: "A giant CAKE of stone blocks slides into Callao bay and becomes the new dock and basin."}
+  - {year: 1889, peg: fob, confidence: high, source: "WP es: Banco de Credito del Peru",
+     event: "Italian merchants open the Banco Italiano, later the Banco de Credito",
+     place: "Lima",
+     scene: "An Italian merchant hangs a gold FOB on the door of the new Banco Italiano in Lima."}
+  - {year: 1898, peg: beehive, confidence: high, source: "WP es: Tranvia de Lima",
+     event: "Borda sells the tramway company to the new Ferrocarril Urbano de Lima",
+     place: "Lima",
+     scene: "Borda hands a BEEHIVE full of tired tram mules to the buyers of the new Ferrocarril Urbano de Lima."}
+  - {year: 1905, peg: seal, confidence: high, source: "WP es: Mercado Central de Lima",
+     event: "Mayor Elguera rebuilds the Mercado de la Concepcion",
+     place: "Mercado Central",
+     scene: "A SEAL juggles fruit in the rebuilt Mercado de la Concepcion while Mayor Elguera cuts the ribbon."}
+  - {year: 1906, peg: sushi, confidence: high, source: "WP es: Tranvia de Lima",
+     event: "Empresas Electricas Asociadas merges Lima's power and tram companies",
+     place: "Lima",
+     scene: "A SUSHI roll wraps the Santa Rosa power company and the three tram companies into the Empresas Electricas Asociadas."}
+  - {year: 1910, peg: dice, confidence: high, source: "WP es: Distrito del Rimac",
+     event: "Lindley family starts its soft drink company in a house in Rimac",
+     place: "Rimac",
+     scene: "A pair of DICE rolls into a Rimac kitchen, and the Lindley family starts to bottle soft drinks."}
+  # society
+  - {year: 1821, peg: ant, confidence: high, source: "WP es: Distrito de Pueblo Libre",
+     event: "San Martin renames the town of La Magdalena Pueblo Libre",
+     place: "Pueblo Libre",
+     scene: "An ANT colony carries a new sign 'Pueblo Libre' to the Magdalena town square at San Martin's order."}
+  - {year: 1828, peg: knife, confidence: high, source: "WP es: Terremoto de Lima de",
+     event: "Earthquake damages Lima, Callao and Chorrillos at dawn",
+     place: "Lima",
+     scene: "A giant KNIFE cuts through Lima's walls at dawn, and roofs fall in Lima, Callao and Chorrillos."}
+  - {year: 1834, peg: hammer, confidence: high, source: "WP es: Callao",
+     event: "British consul opens the British cemetery in Callao",
+     place: "Bellavista, Callao",
+     scene: "A HAMMER fixes the gate of the new British cemetery in Callao, where Protestant sailors can now lie."}
+  - {year: 1840, peg: horse, confidence: high, source: "WP es: Colegio Nacional Nuestra Senora de Guadalupe",
+     event: "Domingo Elias and Nicolas Rodrigo found the Colegio de Guadalupe",
+     place: "Calle Chacarilla",
+     scene: "A HORSE pulls a cart of school desks into the old tobacco store on calle Chacarilla, the new Colegio de Guadalupe."}
+  - {year: 1849, peg: rope, confidence: high, source: "WP es: Plaza de toros de Acho",
+     event: "First Spanish matadors in suits of lights fight at Acho",
+     place: "Plaza de Acho",
+     scene: "A matador throws a ROPE of gold braid round his shoulders, and the first Spanish suit of lights enters Acho."}
+  - {year: 1852, peg: lion, confidence: disputed, source: "Lima Medical Faculty report; Timeline: two years on",
+     event: "Yellow fever arrives by sea and starts the first epidemic period in Lima",
+     place: "Callao",
+     scene: "A yellow LION leaps off a ship at Callao and carries the first yellow fever into Lima."}
+  - {year: 1855, peg: lily, confidence: high, source: "WP es: Club Nacional (Peru)",
+     event: "Young men of Lima's elite found the Club Nacional",
+     place: "Lima",
+     scene: "Eighty-one young gentlemen pin a LILY on their lapels and found the Club Nacional."}
+  - {year: 1857, peg: log, confidence: high, source: "WP es: Distrito de Miraflores; Chorrillos",
+     event: "Law creates the districts of Miraflores, Chorrillos, Lurin and Ate round Lima",
+     place: "Miraflores",
+     scene: "A LOG falls across the roads round Lima and splits the land into the new districts of Miraflores, Chorrillos, Lurin and Ate."}
+  - {year: 1859, peg: elbow, confidence: high, source: "WP es: Lima Cricket and Football Club",
+     event: "British residents found the Lima Cricket Club",
+     place: "Lima",
+     scene: "A British bowler's ELBOW swings, and the first cricket ball of the Lima Cricket Club flies."}
+  - {year: 1859, peg: elbow, confidence: high, source: "WP es: Distrito de Pueblo Libre",
+     event: "Law makes Pueblo Libre the district of Magdalena Vieja",
+     place: "Pueblo Libre",
+     scene: "An ELBOW nudges Pueblo Libre's sign aside and a new board reads 'Magdalena Vieja'."}
+  - {year: 1860, peg: cheese, confidence: medium, source: "WP es: Distrito de Barranco",
+     event: "Barranco is recognised as a village with its own governor",
+     place: "Barranco",
+     scene: "Fishermen give a wheel of CHEESE to Barranco's first governor-mayor."}
+  - {year: 1860, peg: cheese, confidence: medium, source: "WP: Timeline of Lima (Townsend)",
+     event: "April earthquake shakes Lima",
+     place: "Lima",
+     scene: "A tower of CHEESE wheels topples in a Lima market as the April earthquake strikes."}
+  - {year: 1860, peg: cheese, confidence: high, source: "WP es: Callao; Cuerpo General de Bomberos",
+     event: "Union Chalaca No. 1, the first fire company of Peru, is founded in Callao",
+     place: "Callao",
+     scene: "A fireman sprays water on a burning wheel of CHEESE and Callao's Union Chalaca puts out its first fire."}
+  - {year: 1862, peg: chain, confidence: high, source: "WP es: Callao",
+     event: "Castilla opens the Baquijano cemetery in Callao; yellow fever fills it in its first year",
+     place: "Callao",
+     scene: "A long CHAIN of coffins enters the new Callao cemetery in its first year, fever victims one after another."}
+  - {year: 1864, peg: cherry, confidence: disputed, source: "PUCP study (this year) vs Disena UC study (one year later)",
+     event: "School of Arts and Trades opens in Lima",
+     place: "Lima",
+     scene: "A carpenter carves a wooden CHERRY at his bench on the first day of Lima's School of Arts and Trades."}
+  - {year: 1868, peg: chef, confidence: high, source: "WP es: Hospital Dos de Mayo; PUCP thesis",
+     event: "Yellow fever epidemic kills thousands in Lima",
+     place: "Lima",
+     scene: "A CHEF stirs a yellow soup in a huge pot, and thousands of Lima people fall sick from it."}
+  - {year: 1868, peg: chef, confidence: high, source: "WP es: Club de la Union (Peru)",
+     event: "Sixty men found the Club de la Union in a bar of the Plaza de Armas",
+     place: "Plaza de Armas",
+     scene: "A CHEF serves sixty gentlemen in a Plaza de Armas bar, and they found the Club de la Union."}
+  - {year: 1869, peg: ship, confidence: high, source: "WP es: Distrito de Ancon",
+     event: "Ancon is created as a town",
+     place: "Ancon",
+     scene: "A SHIP anchors in Ancon bay and plants a flag that makes the fishing village a town."}
+  - {year: 1872, peg: coin, confidence: high, source: "WP es: Distrito de Magdalena del Mar",
+     event: "Rey, de Rutte and Dibos found the seaside town of Marbella, later Magdalena del Mar",
+     place: "Magdalena del Mar",
+     scene: "Three founders drop a gold COIN on the cliff and buy the land for the new town of Marbella."}
+  - {year: 1872, peg: coin, confidence: high, source: "WP es: Distrito de Chorrillos",
+     event: "Italian residents found the Garibaldi fire company in Chorrillos",
+     place: "Chorrillos",
+     scene: "An Italian fireman flips a COIN into the fire bucket and founds the Garibaldi company."}
+  - {year: 1874, peg: car, confidence: high, source: "WP es: Distrito de Barranco",
+     event: "Law creates the district of Barranco",
+     place: "Barranco",
+     scene: "A CAR drives over the Barranco ravine bridge, and the village becomes a district."}
+  - {year: 1874, peg: car, confidence: high, source: "WP es: Distrito de Ancon",
+     event: "Law makes Ancon a district apart from Carabayllo",
+     place: "Ancon",
+     scene: "A CAR pulls the Ancon sign away from Carabayllo, and Ancon becomes its own district."}
+  - {year: 1875, peg: eagle, confidence: high, source: "WP es: Club de Regatas Lima",
+     event: "Club de Regatas Lima is founded at Chorrillos",
+     place: "Chorrillos",
+     scene: "An EAGLE flies over the Chorrillos bay, and the first oarsmen of the Club de Regatas race below it."}
+  - {year: 1876, peg: cage, confidence: high, source: "WP: National University of Engineering; UNI history",
+     event: "School of Civil Construction and Mines, later the National University of Engineering, is founded",
+     place: "Lima",
+     scene: "A canary CAGE swings from a crane at the new School of Civil Construction and Mines."}
+  - {year: 1883, peg: foam, confidence: high, source: "WP es: Teatro Segura",
+     event: "Fire destroys the Teatro Principal during the Chilean occupation",
+     place: "Teatro Principal",
+     scene: "Fire FOAM sprays too late on the Teatro Principal, and the theatre burns to the ground."}
+  - {year: 1886, peg: fish, confidence: disputed, source: "RTHK (this year) vs WP: Barrio Chino (four years earlier)",
+     event: "Chinese Benevolent Society, Tong Huy Chong Koc, is founded in Lima",
+     place: "Barrio Chino, Calle Capon",
+     scene: "A FISH lantern hangs over Calle Capon as Chinese merchants found the Tong Huy Chong Koc benevolent society."}
+  - {year: 1890, peg: bees, confidence: high, source: "WP es: Distrito de Chorrillos",
+     event: "Olaya fire company is founded in Chorrillos",
+     place: "Chorrillos",
+     scene: "BEES swarm out of a fire bucket in Chorrillos, and the Olaya fire company is born."}
+  - {year: 1891, peg: boot, confidence: medium, source: "WP es: Distrito de Barranco",
+     event: "James Mathison gives land for the Malecon de los Ingleses in Barranco",
+     place: "Malecon de los Ingleses, Barranco",
+     scene: "James Mathison steps on the Barranco cliff in a big BOOT and gives the land for the Malecon de los Ingleses."}
+  - {year: 1896, peg: peach, confidence: high, source: "WP: History of Lima (en, es)",
+     event: "La Victoria workers' quarter is laid out south of the old centre",
+     place: "La Victoria",
+     scene: "A PEACH tree grows in the first garden of La Victoria, the new workers' quarter south of Lima."}
+  - {year: 1896, peg: peach, confidence: medium, source: "WP es: Distrito de Ate",
+     event: "Vitarte textile workers start the first workers' strike in Peru",
+     place: "Vitarte, Ate",
+     scene: "Vitarte weavers throw a rotten PEACH at the mill office and walk out in Peru's first workers' strike."}
+  - {year: 1897, peg: pig, confidence: high, source: "WP es: Estadio Guadalupe",
+     event: "Estadio Guadalupe, Peru's first football ground, opens",
+     place: "Estadio Guadalupe",
+     scene: "A PIG kicks the first football through the goal at the new Estadio Guadalupe."}
+  - {year: 1898, peg: beehive, confidence: medium, source: "WP es: Escuela Militar; Chorrillos page: two years less",
+     event: "French officer Clement founds the military school at Chorrillos",
+     place: "Chorrillos",
+     scene: "A BEEHIVE of cadets swarms round Colonel Clement at Chorrillos, and the new military school opens."}
+  - {year: 1901, peg: soda, confidence: high, source: "WP es: Club Alianza Lima",
+     event: "Working-class boys of Las Chacaritas found Alianza Lima",
+     place: "La Victoria",
+     scene: "Boys of Las Chacaritas kick an empty SODA can and found the football club Alianza Lima."}
+  - {year: 1901, peg: soda, confidence: high, source: "WP es: Distrito de Chorrillos",
+     event: "Chorrillos is raised from town to city",
+     place: "Chorrillos",
+     scene: "A SODA fountain bursts up in the Chorrillos plaza as the town becomes a city."}
+  - {year: 1902, peg: sun, confidence: high, source: "WP es: Universidad Nacional Agraria La Molina",
+     event: "National School of Agriculture and Veterinary Science opens",
+     place: "Santa Beatriz",
+     scene: "The SUN shines on the first student crops of the new National School of Agriculture at Santa Beatriz."}
+  - {year: 1902, peg: sun, confidence: high, source: "WP es: Callao",
+     event: "Students found the Club Atletico Chalaco in Callao",
+     place: "Callao",
+     scene: "Students of the Instituto Chalaco kick a ball into the SUN and found the Club Atletico Chalaco."}
+  - {year: 1903, peg: sumo, confidence: high, source: "El Comercio; Cueto, Historica",
+     event: "Bubonic plague reaches Callao by ship and spreads to Lima",
+     place: "Callao",
+     scene: "A plague-carrying SUMO wrestler steps off a ship at Callao and stomps his way to Lima."}
+  - {year: 1903, peg: sumo, confidence: high, source: "WP es: Hipodromo de Santa Beatriz",
+     event: "Jockey Club opens the Santa Beatriz racecourse",
+     place: "Hipodromo de Santa Beatriz",
+     scene: "A SUMO wrestler sits on the Moorish grandstand of the new Santa Beatriz racecourse as the Jockey Club opens it."}
+  - {year: 1904, peg: sewer, confidence: high, source: "INS; USIL study; El Comercio",
+     event: "Earthquake damages Lima, Callao and Chorrillos at dawn",
+     place: "Lima",
+     scene: "A SEWER under Lima shakes loose at dawn, and the earthquake cracks the cathedral and houses from Callao to Chorrillos."}
+  - {year: 1904, peg: sewer, confidence: medium, source: "Instituto Mariategui bulletin; acuedi",
+     event: "Callao dock strike: police kill stevedore Florencio Aliaga, the first martyr of Peruvian labour",
+     place: "Muelle Darsena, Callao",
+     scene: "Florencio Aliaga falls dead beside a SEWER drain on the Callao dock, and his fellow stevedores carry his body."}
+  - {year: 1909, peg: soap, confidence: high, source: "WP es: Colegio Nacional Nuestra Senora de Guadalupe",
+     event: "Colegio de Guadalupe moves to its new building on Avenida Alfonso Ugarte",
+     place: "Avenida Alfonso Ugarte",
+     scene: "Students slide on a trail of SOAP from the old school to the new Guadalupe building on Alfonso Ugarte."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "Hirsch: Anarcho-syndicalism in Peru",
+     event: "Vitarte textile strike becomes Lima's first general strike",
+     place: "Vitarte, Ate",
+     scene: "Vitarte weavers TATTOO 'ten hours' on their arms, and all Lima stops work."}
+  - {year: 1911, peg: tattoo, confidence: medium, source: "WP: Theatre of Peru",
+     event: "Fire puts the Teatro Politeama out of use",
+     place: "Teatro Politeama",
+     scene: "Flames draw a TATTOO of black smoke on the Politeama walls, and the theatre closes for good."}
+  - {year: 1912, peg: tongue, confidence: high, source: "WP es: Lima Cricket; Liga Peruana de Futbol",
+     event: "First Peruvian football league; Lima Cricket wins",
+     place: "Lima",
+     scene: "Lima Cricket's captain sticks out his TONGUE at Sport Vitarte, wins the first league match and then the first Peruvian title."}
+  - {year: 1913, peg: tomb, confidence: high, source: "Billinghurst biography; JLAS",
+     event: "Callao dock workers strike and win the eight-hour day",
+     place: "Muelle Darsena, Callao",
+     scene: "Callao dockers carry a TOMB stone marked 'twelve hours' off the pier and win the eight-hour day."}
+  - {year: 1916, peg: dish, confidence: high, source: "WP es: Plaza de toros de Acho",
+     event: "Rodolfo Gaona, the first famous matador at Acho, fights there",
+     place: "Plaza de Acho",
+     scene: "Rodolfo Gaona brings Mexican fame to Acho, and the crowd throws every DISH of roses in Lima into the ring."}
+  - {year: 1917, peg: dog, confidence: high, source: "WP es: Universidad Catolica del Peru",
+     event: "Father Dintilhac founds the Catholic University of Peru",
+     place: "Lima",
+     scene: "A DOG pulls Father Dintilhac's cart of books to a Lima house, where he opens the Catholic University."}
+  - {year: 1917, peg: dog, confidence: high, source: "WP es: Cementerio Presbitero Maestro",
+     event: "Dancer Norka Rouskaya dances Chopin's funeral march at night in the Presbitero Maestro cemetery",
+     place: "Cementerio Presbitero Maestro",
+     scene: "Norka Rouskaya dances Chopin's funeral march at night among the graves, and the guard DOG barks the scandal awake."}
+  - {year: 1918, peg: dove, confidence: high, source: "WP es: Escuela Nacional de Bellas Artes",
+     event: "Decree founds the National School of Fine Arts",
+     place: "Lima",
+     scene: "A DOVE carries the decree into the old San Pedro college, and it becomes the National School of Fine Arts."}
+world_refs:
+  - {year: 1821, event: "San Martin declares Peru's independence in Lima", cell: latin_america_politics_1800_1945}
+  - {year: 1821, event: "Viceroy La Serna leaves Lima and moves the capital to Cuzco", cell: latin_america_politics_1800_1945}
+  - {year: 1821, event: "Peruvian national anthem is first sung in Lima", cell: latin_america_arts_1800_1945}
+  - {year: 1822, event: "Diego Thomson opens Lancasterian schools in Lima", cell: latin_america_religion_1800_1945}
+  - {year: 1826, event: "Royalists surrender the Callao fortress", cell: latin_america_politics_1800_1945}
+  - {year: 1829, event: "Pardo y Aliaga's Frutos de la educacion premieres in Lima", cell: latin_america_arts_1800_1945}
+  - {year: 1849, event: "Chinese contract workers begin to arrive at Callao", cell: latin_america_society_1800_1945}
+  - {year: 1850, event: "Raimondi arrives at Callao", cell: latin_america_science_1800_1945}
+  - {year: 1851, event: "Lima to Callao railway opens", cell: latin_america_economy_1800_1945}
+  - {year: 1855, event: "Battle of La Palma: Castilla returns to power", cell: latin_america_politics_1800_1945}
+  - {year: 1856, event: "Segura's Na Catita premieres in Lima", cell: latin_america_arts_1800_1945}
+  - {year: 1856, event: "Raimondi helps found the San Marcos medical faculty", cell: latin_america_science_1800_1945}
+  - {year: 1865, event: "Prado's revolt against Pezet takes Lima", cell: latin_america_politics_1800_1945}
+  - {year: 1866, event: "Battle of Callao: Peru drives off the Spanish fleet", cell: latin_america_politics_1800_1945}
+  - {year: 1870, event: "Meiggs starts the Central Railway at Monserrate, Lima", cell: latin_america_economy_1800_1945}
+  - {year: 1872, event: "Gutierrez brothers' coup in Lima fails after they kill Balta", cell: latin_america_politics_1800_1945}
+  - {year: 1881, event: "Battles of San Juan, Chorrillos and Miraflores open Lima to Chile", cell: latin_america_politics_1800_1945}
+  - {year: 1881, event: "Chilean troops occupy Lima", cell: latin_america_politics_1800_1945}
+  - {year: 1883, event: "Treaty of Ancon ends the War of the Pacific", cell: latin_america_politics_1800_1945}
+  - {year: 1885, event: "Daniel Carrion infects himself in Lima", cell: latin_america_science_1800_1945}
+  - {year: 1888, event: "Gonzalez Prada's Politeama speech", cell: latin_america_arts_1800_1945}
+  - {year: 1890, event: "Bible seller Penzotti is jailed in Callao", cell: latin_america_religion_1800_1945}
+  - {year: 1895, event: "Pierola's horsemen take Lima; Caceres resigns", cell: latin_america_politics_1800_1945}
+  - {year: 1899, event: "Sakura Maru brings the first Japanese immigrants to Callao", cell: latin_america_society_1800_1945}
+  - {year: 1905, event: "Alberto Barton finds the bacillus of Carrion's disease in Lima", cell: latin_america_science_1800_1945}
+  - {year: 1909, event: "Lima: Dora Mayer and Pedro Zulen found the Pro-Indian Association", cell: latin_america_society_1800_1945}
+  - {year: 1909, event: "Carlos de Pierola's coup attempt against Leguia in Lima", cell: latin_america_politics_1800_1945}
+  - {year: 1914, event: "Benavides overthrows Billinghurst in the Government Palace", cell: latin_america_politics_1800_1945}
+  - {year: 1916, event: "Valdelomar founds the magazine Colonida", cell: latin_america_arts_1800_1945}
+out_refs:
+  - {year: 1821, event: "San Martin takes the title Protector of Peru", reason: "national government"}
+  - {year: 1822, event: "First Constituent Congress of Peru meets in Lima", reason: "national congress"}
+  - {year: 1823, event: "Bolivar arrives at Callao", reason: "national army"}
+  - {year: 1838, event: "Open town meeting in Lima names Gamarra provisional president", reason: "national government"}
+  - {year: 1856, event: "Liberal constitution of Peru", reason: "national law"}
+  - {year: 1857, event: "Colonel Arguedas dissolves the national convention in Lima", reason: "national congress"}
+  - {year: 1860, event: "Constitution of Peru", reason: "national law"}
+  - {year: 1871, event: "Partido Civil is founded in Lima", reason: "national party"}
+  - {year: 1872, event: "Manuel Pardo becomes president", reason: "national government"}
+  - {year: 1879, event: "Chile declares war on Peru and Bolivia", reason: "war fought elsewhere"}
+  - {year: 1881, event: "Garcia Calderon's provisional government sits at La Magdalena", reason: "national government"}
+  - {year: 1882, event: "Provisional government moves the capital to Arequipa", reason: "national government"}
+  - {year: 1886, event: "Caceres becomes president", reason: "national government"}
+  - {year: 1895, event: "Pierola becomes president", reason: "national government"}
+  - {year: 1908, event: "Leguia becomes president", reason: "national government"}
+  - {year: 1915, event: "Constitution now allows the public worship of other faiths", reason: "national law"}

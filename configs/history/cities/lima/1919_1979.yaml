@@ -1,0 +1,818 @@
+# City: Lima x 1919 to 1979 (Leguía's Oncenio works: Plaza San Martín, Avenida Leguía, the centenary gifts; the 1919 strikes and riots;
+# the 1932 and 1939 attacks and revolts; the new palaces of the 1930s; the barriadas, Ciudad de Dios and the 1971 Villa El Salvador invasion;
+# Odría's and Belaúnde's works; the airports, the Vía Expresa and the end of the trams; the 1966 earthquake; the Limazo of 1975). DRAFT 2026-12-03.
+# Area: Lima Metropolitan (the historic centre, Rímac, Barranco, Miraflores, San Isidro, Pueblo Libre, Chorrillos, the cones and the other
+# districts, the Rímac river) plus Callao (the port, La Punta, San Lorenzo Island) and Pachacamac. Ancón IN; Cusco, Paracas, Huacho OUT.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"). National government acts -> out_refs.
+# World-grid events -> world_refs (latin_america cells). Dates: memory pass + web check (searches within the 45 budget; no unauthorised book copies).
+# Main sources: wikipedia.org (es/en: Anexo:Alcaldes de Lima, district pages, palaces, hospitals, universities, stadiums, TV and radio
+# stations, Tranvía de Lima, Limazo, earthquakes, South American championships), El Comercio, Andina, El Peruano, FRUS, PUCP and UP papers.
+# A work -> its first public appearance (opening, premiere, publication). A district -> the date of its creation law.
+# Peg: last two digits of the year. All dates Gregorian.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1919, peg: tuba, confidence: high, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "Manuel Yrigoyen Díez-Canseco becomes mayor of Lima for one year",
+     place: "Municipalidad de Lima",
+     scene: "Manuel Yrigoyen marches into the old town hall on the Plaza de Armas playing a TUBA and takes the mayor's chair."}
+  - {year: 1919, peg: tuba, confidence: medium, source: "Martínez de la Torre (archive.org): paro de mayo",
+     event: "Unions of Lima and Callao start a general strike against the high cost of food",
+     place: "Plaza de Armas",
+     scene: "A striker blows a TUBA from the Plaza de Armas fountain, and the workers of Lima and Callao stop work over bread prices."}
+  - {year: 1919, peg: tuba, confidence: high, source: "El Comercio archive: ataque del 10 set.",
+     event: "A crowd of Leguía's supporters sacks and burns the offices of El Comercio and the house of its director",
+     place: "Jirón Lampa, El Comercio office",
+     scene: "A burning TUBA rolls through the El Comercio press room on Jirón Lampa as Leguía's mob sets the paper alight."}
+  - {year: 1920, peg: nose, confidence: high, source: "WP es: Distrito de La Victoria; Distrito del Rímac",
+     event: "The districts of La Victoria and Rímac are created",
+     place: "La Victoria and Rímac",
+     scene: "A huge NOSE sniffs a line across the city map, and La Victoria and Rímac split off as new districts."}
+  - {year: 1920, peg: nose, confidence: high, source: "WP es: Distrito de San Miguel; Magdalena del Mar",
+     event: "One law creates the seaside districts of Magdalena del Mar and San Miguel",
+     place: "Magdalena del Mar",
+     scene: "A giant NOSE pokes out of the sea cliff and blows apart Magdalena del Mar and San Miguel into two districts."}
+  - {year: 1920, peg: nose, confidence: medium, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "Ricardo Espinoza and then Pedro Pablo Mujica serve as mayors of Lima in the same year",
+     place: "Municipalidad de Lima",
+     scene: "Espinoza hands the mayor's chain to Pedro Pablo Mujica, and it snags on Mujica's NOSE in the town hall."}
+  - {year: 1922, peg: nun, confidence: high, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "Pedro José Rada y Gamio becomes mayor of Lima for the centenary years",
+     place: "Municipalidad de Lima",
+     scene: "A NUN pins the mayor's medal on Pedro José Rada y Gamio in the town hall."}
+  - {year: 1923, peg: gnome, confidence: high, source: "WP es: Palacio Municipal de Lima (3 Nov)",
+     event: "Fire destroys the town hall of Lima on the Plaza de Armas; the council moves to the Palacio de la Exposición",
+     place: "Plaza de Armas",
+     scene: "A GNOME with a torch sets the Plaza de Armas town hall alight, and the council flees to the Palacio de la Exposición."}
+  - {year: 1926, peg: nacho, confidence: high, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "Andrés Dasso becomes mayor of Lima",
+     place: "Palacio de la Exposición",
+     scene: "Andrés Dasso eats a NACHO at the mayor's desk in the Palacio de la Exposición on his first day in office."}
+  - {year: 1927, peg: ink, confidence: high, source: "WP es: Distrito de Puente Piedra",
+     event: "The district of Puente Piedra is created on the northern edge of Lima",
+     place: "Puente Piedra",
+     scene: "A bottle of INK spills on the map north of the Chillón and draws the new district of Puente Piedra."}
+  - {year: 1929, peg: knob, confidence: high, source: "WP es: Distrito de Santiago de Surco",
+     event: "The district of Santiago de Surco is created",
+     place: "Santiago de Surco",
+     scene: "A brass door KNOB turns in an old Surco gate, and the district of Santiago de Surco opens."}
+  - {year: 1930, peg: mouse, confidence: high, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "Luis Albizuri becomes mayor of Lima; after Leguía falls, Luis Antonio Eguiguren replaces him",
+     place: "Palacio de la Exposición",
+     scene: "A MOUSE chews through Albizuri's chair at the town hall, and Eguiguren sits down in his place after Leguía's fall."}
+  - {year: 1931, peg: moth, confidence: high, source: "WP es: Distrito de San Isidro",
+     event: "The district of San Isidro is created out of Miraflores",
+     place: "San Isidro",
+     scene: "A MOTH flies out of the San Isidro olive grove and cuts the new district off from Miraflores."}
+  - {year: 1931, peg: moth, confidence: high, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "The historian José de la Riva-Agüero becomes mayor of Lima",
+     place: "Palacio de la Exposición",
+     scene: "A MOTH lands on José de la Riva-Agüero's history book as he takes the mayor's oath."}
+  - {year: 1932, peg: moon, confidence: high, source: "Congreso PDF; Perú21 (6 Mar)",
+     event: "An APRA member shoots and wounds President Sánchez Cerro at mass in the Miraflores church",
+     place: "Iglesia Matriz de Miraflores",
+     scene: "A MOON-faced APRA gunman shoots Sánchez Cerro in the chest during mass in the Miraflores church."}
+  - {year: 1932, peg: moon, confidence: medium, source: "Ortiz Sotelo, Apuntes; PUCP (11 May executions)",
+     event: "Sailors seize the cruisers Grau and Bolognesi at Callao; after the revolt fails, eight sailors are shot on San Lorenzo Island",
+     place: "Callao and San Lorenzo Island",
+     scene: "Mutinous sailors raise a red MOON flag on the cruiser Grau at Callao, and eight die before a firing squad on San Lorenzo."}
+  - {year: 1932, peg: moon, confidence: high, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "José Manuel García Bedoya becomes mayor of Lima",
+     place: "Palacio de la Exposición",
+     scene: "José Manuel García Bedoya climbs a ladder to the MOON painted on the town hall ceiling and hangs the mayor's chain there."}
+  - {year: 1934, peg: hammer, confidence: high, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "Luis Gallo Porras becomes mayor of Lima for the first time",
+     place: "Palacio de la Exposición",
+     scene: "Luis Gallo Porras bangs a HAMMER on the council table and opens his first term as mayor."}
+  - {year: 1936, peg: match, confidence: high, source: "WP es: Distrito de Lince",
+     event: "The district of Lince is created out of San Isidro and Miraflores",
+     place: "Lince",
+     scene: "A lit MATCH burns a line across the map, and Lince falls away from San Isidro and Miraflores as a district."}
+  - {year: 1938, peg: movie, confidence: high, source: "WP es: Palacio de Gobierno del Perú",
+     event: "The rebuilt Government Palace by Malachowski is finished on the Plaza de Armas",
+     place: "Plaza de Armas",
+     scene: "A MOVIE camera films the last stone set on Malachowski's new Government Palace on the Plaza de Armas."}
+  - {year: 1938, peg: movie, confidence: high, source: "FRUS: Lima conference, 9-27 Dec",
+     event: "The Eighth International Conference of American States meets in Lima and issues the Declaration of Lima",
+     place: "Lima",
+     scene: "Delegates from the American republics watch a MOVIE of their own vote and sign the Declaration of Lima."}
+  - {year: 1938, peg: movie, confidence: high, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "Eduardo Dibós Dammert becomes mayor of Lima",
+     place: "Palacio de la Exposición",
+     scene: "Eduardo Dibós Dammert walks out of a MOVIE poster at the Palacio de la Exposición and takes the mayor's seat."}
+  - {year: 1939, peg: map, confidence: high, source: "Time; WP en: Antonio Rodríguez Ramírez (19 Feb)",
+     event: "General Antonio Rodríguez seizes the Government Palace for a few hours and dies when loyal troops retake it",
+     place: "Palacio de Gobierno",
+     scene: "General Rodríguez spreads a coup MAP on the palace desk, and a guard's shot ends his six-hour revolt."}
+  - {year: 1939, peg: map, confidence: high, source: "WP es: Palacio de Justicia de Lima (5 Dec)",
+     event: "The Palace of Justice by Bruno Paprocki opens on the Paseo de los Héroes Navales",
+     place: "Paseo de los Héroes Navales",
+     scene: "A judge unrolls a MAP of the new Palace of Justice and cuts the ribbon on the Paseo de los Héroes Navales."}
+  - {year: 1939, peg: map, confidence: high, source: "WP es: Palacio Legislativo (30 Nov)",
+     event: "The Senate holds its first sitting in the finished Legislative Palace",
+     place: "Plaza Bolívar",
+     scene: "Senators pin a seating MAP on the door of the new Legislative Palace and sit for the first time."}
+  - {year: 1940, peg: horse, confidence: high, source: "WP es: Distrito de Chaclacayo",
+     event: "The district of Chaclacayo is created in the upper Rímac valley",
+     place: "Chaclacayo",
+     scene: "A HORSE trots up the Rímac valley and kicks a boundary stone, and Chaclacayo becomes a district."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "Luis Gallo Porras becomes mayor of Lima again",
+     place: "Palacio de la Exposición",
+     scene: "A RADIO announces Luis Gallo Porras as mayor again, and he walks back into his old office."}
+  - {year: 1943, peg: ram, confidence: high, source: "WP es: Distrito de Pucusana",
+     event: "The fishing cove of Pucusana becomes a district",
+     place: "Pucusana",
+     scene: "A RAM swims into Pucusana bay and butts a boundary post into the sand, and the fishing cove becomes a district."}
+  - {year: 1944, peg: warrior, confidence: high, source: "WP es: Palacio Municipal de Lima (2 Jul)",
+     event: "The new Municipal Palace opens on the Plaza de Armas",
+     place: "Plaza de Armas",
+     scene: "A WARRIOR in armour carries the city keys up the marble stairs of the new Municipal Palace on the Plaza de Armas."}
+  - {year: 1946, peg: roach, confidence: high, source: "WP es: Distrito de San Bartolo",
+     event: "The beach town of San Bartolo becomes a district",
+     place: "San Bartolo",
+     scene: "A ROACH surfs onto San Bartolo beach and plants a district flag in the sand."}
+  - {year: 1946, peg: roach, confidence: high, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "Augusto Benavides Diez-Canseco becomes mayor of Lima",
+     place: "Municipal Palace",
+     scene: "A ROACH carries the mayor's chain across the Municipal Palace floor to Augusto Benavides."}
+  - {year: 1948, peg: reef, confidence: high, source: "Apuntes (Ortiz Sotelo); Time; paperspast (3 Oct)",
+     event: "APRA sailors and civilians revolt at Callao; troops crush the revolt and the government bans APRA",
+     place: "Callao naval base",
+     scene: "Rebel sailors run a navy cruiser onto a REEF of gunfire at Callao, and the government bans APRA the next day."}
+  - {year: 1948, peg: reef, confidence: high, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "Luis Gallo Porras becomes mayor of Lima for a third term",
+     place: "Municipal Palace",
+     scene: "Luis Gallo Porras paddles a canoe over a REEF into the Municipal Palace for his third term as mayor."}
+  - {year: 1949, peg: rope, confidence: high, source: "WP es: Distrito de Breña; Distrito de Surquillo",
+     event: "Odría's government creates the districts of Breña and Surquillo on the same day",
+     place: "Breña and Surquillo",
+     scene: "A ROPE pulled tight across the city map cuts Breña off from Lima and Surquillo off from Miraflores."}
+  - {year: 1949, peg: rope, confidence: medium, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "Pedro Pablo Martínez becomes mayor of Lima",
+     place: "Municipal Palace",
+     scene: "Pedro Pablo Martínez climbs a ROPE up the Municipal Palace balcony and takes the mayor's office."}
+  - {year: 1949, peg: rope, confidence: high, source: "es.WP: Caso Haya de la Torre (3 Jan); Haya (63 months)",
+     event: "Haya de la Torre takes asylum in the Colombian embassy, and Odría's troops surround it for five years",
+     place: "Colombian embassy",
+     scene: "Odría's soldiers wrap a ROPE around the Colombian embassy, and Haya de la Torre stays trapped inside for five years."}
+  - {year: 1950, peg: lasso, confidence: high, source: "WP es: Distrito de San Martín de Porres (22 May)",
+     event: "The workers' district of San Martín de Porres is created across the Rímac, first named Twenty-Seventh of October",
+     place: "Barrio Obrero del Puente del Ejército",
+     scene: "A cowboy's LASSO loops round the workers' huts across the Rímac and ties them into the new district of San Martín de Porres."}
+  - {year: 1950, peg: lasso, confidence: medium, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "Eduardo Dibós Dammert becomes mayor of Lima again",
+     place: "Municipal Palace",
+     scene: "Eduardo Dibós Dammert catches the mayor's chain with a LASSO from the Municipal Palace balcony."}
+  - {year: 1953, peg: llama, confidence: high, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "Luis Tomás Larco becomes mayor of Lima",
+     place: "Municipal Palace",
+     scene: "A LLAMA carries Luis Tomás Larco up the Municipal Palace stairs to the mayor's chair."}
+  - {year: 1954, peg: lawyer, confidence: high, source: "WP es: Distrito de Punta Hermosa; Punta Negra",
+     event: "The southern beaches of Punta Hermosa and Punta Negra become districts",
+     place: "Punta Hermosa",
+     scene: "A LAWYER in swimming trunks reads out the law on Punta Hermosa beach, and Punta Negra splits off beside it."}
+  - {year: 1956, peg: leech, confidence: high, source: "El Comercio: vieja sede del Minedu (Jul)",
+     event: "The Ministry of Education tower by Enrique Seoane opens on Avenida Abancay, the tallest building in Peru until the Centro Cívico",
+     place: "Avenida Abancay",
+     scene: "A LEECH climbs the twenty-two floors of the new Ministry of Education tower on Avenida Abancay and sticks to the roof."}
+  - {year: 1956, peg: leech, confidence: high, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "Héctor García Ribeyro becomes mayor of Lima for seven years",
+     place: "Municipal Palace",
+     scene: "A LEECH holds on to Héctor García Ribeyro's chair in the Municipal Palace for seven years."}
+  - {year: 1958, peg: wolf, confidence: high, source: "FRUS; AP and UP reports (8 May)",
+     event: "Students at San Marcos stone US Vice-President Nixon, and he cancels his talk",
+     place: "Universidad de San Marcos, Parque Universitario",
+     scene: "A WOLF pack of San Marcos students throws stones at Nixon, and he backs away from the university gate."}
+  - {year: 1961, peg: jet, confidence: high, source: "WP es: Distrito de Comas (12 Dec)",
+     event: "The district of Comas is created in the northern cone",
+     place: "Comas",
+     scene: "A JET drops a district flag on the dusty Comas hills, and the northern barriadas become a district."}
+  - {year: 1961, peg: jet, confidence: high, source: "WP es: Distrito de Villa María del Triunfo",
+     event: "The district of Villa María del Triunfo is created in the southern cone",
+     place: "Villa María del Triunfo",
+     scene: "A JET roars over the sand hills south of Lima and draws the new Villa María del Triunfo district in its trail."}
+  - {year: 1961, peg: jet, confidence: medium, source: "WP es: Penitenciaría de Lima; Centro Cívico",
+     event: "The old Penitentiary of Lima closes and its demolition begins to clear the site for the Centro Cívico",
+     place: "Paseo de los Héroes Navales",
+     scene: "A JET engine blows down the walls of the old Lima Penitentiary to make room for the Centro Cívico."}
+  - {year: 1962, peg: chain, confidence: high, source: "WP es: Distrito de La Molina; Santa Rosa",
+     event: "The districts of La Molina and Santa Rosa are created",
+     place: "La Molina",
+     scene: "A CHAIN is cut on the La Molina valley gate, and La Molina and Santa Rosa become districts."}
+  - {year: 1962, peg: chain, confidence: high, source: "es.WP + en.WP: 1962 coup (18 Jul, 3.20 a.m.)",
+     event: "Military coup: an armoured column storms the Government Palace and arrests President Prado",
+     place: "Government Palace",
+     scene: "A tank snaps the CHAIN on the Government Palace gate before dawn, and the officers carry President Prado out."}
+  - {year: 1963, peg: gem, confidence: high, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "Anita Fernandini de Naranjo becomes the first woman mayor of Lima",
+     place: "Municipal Palace",
+     scene: "Anita Fernandini wears the mayor's GEM in the Municipal Palace, the first woman to hold the office."}
+  - {year: 1963, peg: gem, confidence: high, source: "WP es: Elecciones municipales de Lima de 1963",
+     event: "Lima holds its first elected municipal vote in decades; Luis Bedoya Reyes wins",
+     place: "Lima",
+     scene: "Voters drop a shining GEM into the ballot box, and Luis Bedoya Reyes wins the first city election."}
+  - {year: 1963, peg: gem, confidence: high, source: "WP es: Distrito de Jesús María (17 Dec)",
+     event: "The district of Jesús María is created",
+     place: "Jesús María",
+     scene: "A GEM rolls off the Campo de Marte path and marks the corner stone of the new Jesús María district."}
+  - {year: 1964, peg: cherry, confidence: high, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "Luis Bedoya Reyes takes office as the first metropolitan mayor of Lima",
+     place: "Municipal Palace",
+     scene: "Luis Bedoya Reyes cuts a CHERRY pie for the council on his first day as metropolitan mayor."}
+  - {year: 1964, peg: cherry, confidence: high, source: "WP es: Distrito de Independencia (16 Mar)",
+     event: "The district of Independencia is created in the northern cone",
+     place: "Independencia",
+     scene: "A CHERRY tree grows out of the Pampa de Cueva rock, and Independencia becomes a district."}
+  - {year: 1964, peg: cherry, confidence: high, source: "WP es: Distrito de La Perla (22 Oct)",
+     event: "The district of La Perla is created in Callao",
+     place: "La Perla",
+     scene: "A diver finds a CHERRY in a pearl shell off La Perla, and the shore of Callao gets a new district."}
+  - {year: 1964, peg: cherry, confidence: high, source: "WP es: Distrito de Carmen de La Legua-Reynoso",
+     event: "The district of Carmen de La Legua-Reynoso is created in Callao",
+     place: "Carmen de La Legua",
+     scene: "A CHERRY falls on the Carmen de La Legua chapel roof and marks the new Callao district."}
+  - {year: 1964, peg: cherry, confidence: medium, source: "WP es: Penitenciaría de Lima",
+     event: "The new prison of San Pedro de Lurigancho is built in the east of the city",
+     place: "Lurigancho",
+     scene: "Guards lock a giant CHERRY stone in the first cell of the new Lurigancho prison."}
+  - {year: 1965, peg: jelly, confidence: high, source: "WP es: Distrito de San Juan de Miraflores (12 Jan)",
+     event: "The district of San Juan de Miraflores is created round Ciudad de Dios",
+     place: "Ciudad de Dios",
+     scene: "A wave of JELLY rolls over the sand of Ciudad de Dios and sets into the new San Juan de Miraflores district."}
+  - {year: 1965, peg: jelly, confidence: high, source: "WP es: Distrito de El Agustino (6 Jan)",
+     event: "The district of El Agustino is created out of La Victoria",
+     place: "El Agustino",
+     scene: "JELLY slides down El Agustino hill and cuts the barriadas off from La Victoria as a new district."}
+  - {year: 1966, peg: judge, confidence: high, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "Luis Bedoya Reyes wins a second term as mayor of Lima",
+     place: "Municipal Palace",
+     scene: "A JUDGE counts the votes and hands Luis Bedoya Reyes a second term as mayor."}
+  - {year: 1967, peg: jockey, confidence: high, source: "WP es: Distrito de San Juan de Lurigancho",
+     event: "The district of San Juan de Lurigancho is created",
+     place: "San Juan de Lurigancho",
+     scene: "A JOCKEY gallops up the Canto Grande valley and stakes out the new district of San Juan de Lurigancho."}
+  - {year: 1968, peg: chef, confidence: high, source: "WP es: Distrito de San Luis",
+     event: "The district of San Luis is created",
+     place: "San Luis",
+     scene: "A CHEF stirs a pot on the San Luis border, and the steam draws the new district line."}
+  - {year: 1969, peg: ship, confidence: high, source: "WP es: Distrito de Ventanilla",
+     event: "The district of Ventanilla is created in Callao round the new satellite town",
+     place: "Ventanilla",
+     scene: "A SHIP runs aground on Ventanilla dunes, and its crew founds the new Callao district."}
+  - {year: 1970, peg: goose, confidence: high, source: "WP es: Distrito de Cieneguilla",
+     event: "The district of Cieneguilla is created on the Lurín river",
+     place: "Cieneguilla",
+     scene: "A GOOSE waddles along the Lurín river and lays the egg of the new Cieneguilla district."}
+  - {year: 1970, peg: goose, confidence: high, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "The military government names Eduardo Dibós Chappuis mayor of Lima",
+     place: "Municipal Palace",
+     scene: "A general hands Eduardo Dibós Chappuis a GOOSE with the city keys tied to its neck."}
+  - {year: 1973, peg: comb, confidence: high, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "Lizardo Alzamora becomes mayor of Lima by government appointment",
+     place: "Municipal Palace",
+     scene: "Lizardo Alzamora combs his hair with a giant COMB and takes the appointed mayor's seat."}
+  - {year: 1975, peg: eagle, confidence: high, source: "WP es: Limazo (3-5 Feb)",
+     event: "Limazo: a police strike leaves Lima without order; looters burn buildings, and the army kills dozens in the streets",
+     place: "Plaza San Martín and Centro Cívico",
+     scene: "An EAGLE of army tanks swoops on the Plaza San Martín as looters burn the Centro Cívico during the police strike."}
+  - {year: 1975, peg: eagle, confidence: medium, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "Arturo Cavero Calisto becomes mayor of Lima by government appointment",
+     place: "Municipal Palace",
+     scene: "An EAGLE drops Arturo Cavero Calisto onto the Municipal Palace balcony as the new mayor."}
+  - {year: 1977, peg: cake, confidence: high, source: "WP es: Centro Cívico de Lima",
+     event: "The main tower of the Centro Cívico opens, the tallest building in Peru",
+     place: "Paseo de la República",
+     scene: "A giant CAKE in the shape of a tower is set on the Paseo de la República: the Centro Cívico tower opens."}
+  - {year: 1977, peg: cake, confidence: medium, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "Enrique Falconí Mejía becomes mayor of Lima by government appointment",
+     place: "Municipal Palace",
+     scene: "Enrique Falconí Mejía cuts a CAKE in the Municipal Palace on his first day as mayor."}
+  - {year: 1977, peg: cake, confidence: high, source: "es.WP: Paro Nacional de Perú de 1977 (19 Jul)",
+     event: "General strike: workers stop Lima and Callao and block the roads; army tanks guard the centre",
+     place: "Plaza Dos de Mayo",
+     scene: "Strikers roll a giant CAKE across every avenue to Plaza Dos de Mayo, and the whole city stops for the general strike."}
+  - {year: 1978, peg: cave, confidence: high, source: "WP es: Anexo:Alcaldes de Lima",
+     event: "Roberto Carrión Pollit becomes the last appointed mayor of Lima",
+     place: "Municipal Palace",
+     scene: "Roberto Carrión Pollit walks out of a CAVE behind the Municipal Palace and takes the last appointed term."}
+  # science
+  - {year: 1921, peg: ant, confidence: high, source: "WP es: Avenida Arequipa (28 Jul)",
+     event: "Avenida Leguía (now Avenida Arequipa) opens from central Lima toward Miraflores",
+     place: "Avenida Arequipa",
+     scene: "A giant ANT lays the last paving stone of Avenida Leguía on the road to Miraflores for the centenary."}
+  - {year: 1924, peg: hanger, confidence: high, source: "WP es: Hospital Arzobispo Loayza (11 Dec)",
+     event: "The Arzobispo Loayza hospital opens on Avenida Alfonso Ugarte and replaces the old Santa Ana hospital",
+     place: "Avenida Alfonso Ugarte",
+     scene: "Nurses hang their coats on a HANGER at the door of the new Loayza hospital on Alfonso Ugarte."}
+  - {year: 1928, peg: knife, confidence: high, source: "WP es: Circuito de playas de la Costa Verde",
+     event: "The first section of the coast road (Avenida Costanera) opens between Bellavista and San Miguel",
+     place: "Avenida Costanera",
+     scene: "A KNIFE cuts a road along the sea cliff, and the first Costanera section opens from Bellavista to San Miguel."}
+  - {year: 1929, peg: knob, confidence: high, source: "WP es: Instituto Nacional de Salud del Niño (1 Nov)",
+     event: "The children's hospital (Julia Swayne de Leguía) opens on Avenida Brasil",
+     place: "Avenida Brasil",
+     scene: "A child turns the door KNOB of the new children's hospital on Avenida Brasil and walks in."}
+  - {year: 1939, peg: map, confidence: high, source: "WP es: TV Perú (21 Sep)",
+     event: "The first experimental television broadcast in Peru goes out from the Colegio Guadalupe",
+     place: "Colegio Nuestra Señora de Guadalupe",
+     scene: "A MAP of Peru is the first picture on a test screen sent from the Colegio Guadalupe."}
+  - {year: 1939, peg: map, confidence: high, source: "WP es: INEN (4 Dec)",
+     event: "The national cancer institute (INEN) is founded in Lima",
+     place: "Avenida Angamos",
+     scene: "Doctors pin a MAP of cancer cases on the wall of the new national cancer institute."}
+  - {year: 1940, peg: horse, confidence: medium, source: "WP en: Timeline of Lima (UNESCO)",
+     event: "Avenida Abancay is cut through the old centre",
+     place: "Avenida Abancay",
+     scene: "A HORSE pulls a plough through the old centre houses and cuts the wide Avenida Abancay."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP es: Hospital Guillermo Almenara (10 Feb)",
+     event: "The Hospital Obrero for insured workers opens in La Victoria",
+     place: "Avenida Grau, La Victoria",
+     scene: "A RADIO calls the first insured workers into the new Hospital Obrero in La Victoria."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP es: Hospital Daniel Alcides Carrión",
+     event: "The Daniel Alcides Carrión hospital is founded in Callao",
+     place: "Bellavista, Callao",
+     scene: "A RADIO operator in Bellavista sends the first patients to the new Carrión hospital of Callao."}
+  - {year: 1948, peg: reef, confidence: high, source: "WP es: Aeropuerto de Limatambo (23 Sep)",
+     event: "Limatambo airport in San Isidro is inaugurated",
+     place: "Limatambo, San Isidro",
+     scene: "A plane lands on a REEF of white concrete at Limatambo, and San Isidro's airport opens."}
+  - {year: 1949, peg: rope, confidence: high, source: "WP es: Hospital Hipólito Unanue (24 Feb)",
+     event: "The Bravo Chico tuberculosis sanatorium, now the Hipólito Unanue hospital, opens in El Agustino",
+     place: "Bravo Chico, El Agustino",
+     scene: "Nurses tie a ROPE round the beds of the new Bravo Chico sanatorium for tuberculosis patients."}
+  - {year: 1955, peg: lily, confidence: high, source: "WP es: Avenida Arequipa",
+     event: "Peru's first urban overpass opens where Avenida Arequipa crosses Javier Prado",
+     place: "Avenida Arequipa and Javier Prado",
+     scene: "A LILY vine climbs the new overpass where Arequipa crosses Javier Prado, the first one in Peru."}
+  - {year: 1956, peg: leech, confidence: medium, source: "WP es: Hospital Rebagliati (24 Jul)",
+     event: "Odría inaugurates the employees' hospital (now Rebagliati) in Jesús María",
+     place: "Jesús María",
+     scene: "A LEECH falls off a patient's arm as Odría cuts the ribbon of the employees' hospital in Jesús María."}
+  - {year: 1958, peg: wolf, confidence: high, source: "WP es: Hospital Militar Central (1 Dec)",
+     event: "The Central Military Hospital opens in Jesús María",
+     place: "Jesús María",
+     scene: "A WOLF in an army uniform carries the first stretcher into the Central Military Hospital."}
+  - {year: 1960, peg: cheese, confidence: high, source: "WP es: Aeropuerto Jorge Chávez (29 Oct)",
+     event: "Prado opens the Lima-Callao international airport, later Jorge Chávez",
+     place: "Callao",
+     scene: "A wheel of CHEESE rolls down the new Callao runway, and Prado opens the international airport."}
+  - {year: 1963, peg: gem, confidence: high, source: "WP es: IMARPE (6 Sep)",
+     event: "The Peruvian Sea Institute (IMARPE) is founded at Callao",
+     place: "Callao",
+     scene: "A GEM-bright anchovy jumps into the lab tank of the new sea institute at Callao."}
+  - {year: 1964, peg: cherry, confidence: high, source: "WP es: Aeropuerto de Limatambo (31 Jan)",
+     event: "Limatambo airport closes; all flights move to Callao",
+     place: "Limatambo, San Isidro",
+     scene: "The last plane takes off from Limatambo with a CHERRY on its tail, and the airport shuts."}
+  - {year: 1965, peg: jelly, confidence: high, source: "WP es: Aeropuerto Jorge Chávez (30 Dec)",
+     event: "Belaúnde inaugurates the new terminal of Jorge Chávez airport",
+     place: "Callao",
+     scene: "Belaúnde cuts a JELLY ribbon at the new Jorge Chávez terminal in Callao."}
+  - {year: 1965, peg: jelly, confidence: high, source: "WP es: Tranvía de Lima (10 Dec law)",
+     event: "A law winds up the national tram company, and the Lima tram network ends",
+     place: "Lima to Chorrillos line",
+     scene: "The last Lima tram sinks into a pool of JELLY on the Chorrillos line, and the network ends."}
+  - {year: 1967, peg: jockey, confidence: high, source: "Andina: 50 años del zanjón; WP es (1 Jul)",
+     event: "The first stage of the Vía Expresa (the Zanjón) opens on the Paseo de la República",
+     place: "Paseo de la República",
+     scene: "A JOCKEY races the first car down the sunken Vía Expresa on the Paseo de la República."}
+  - {year: 1970, peg: goose, confidence: high, source: "WP es: Circuito de playas de la Costa Verde",
+     event: "The Costa Verde beach road opens below the Miraflores cliffs",
+     place: "Costa Verde",
+     scene: "A GOOSE flies along the foot of the Miraflores cliffs and opens the new Costa Verde road."}
+  # religion
+  - {year: 1921, peg: ant, confidence: high, source: "WP es: Basílica de María Auxiliadora",
+     event: "The Salesian church of María Auxiliadora opens in Breña for the centenary",
+     place: "Avenida Brasil, Breña",
+     scene: "An ANT colony carries the bricks of the Salesian church of María Auxiliadora in Breña."}
+  - {year: 1924, peg: hanger, confidence: high, source: "WP es: Palacio Arzobispal de Lima (8 Dec)",
+     event: "The new Archbishop's Palace opens on the Plaza de Armas",
+     place: "Plaza de Armas",
+     scene: "Archbishop Lissón hangs his mitre on a HANGER in the new Archbishop's Palace on the Plaza de Armas."}
+  - {year: 1935, peg: mill, confidence: medium, source: "PUCP repository: Congreso Eucarístico Nacional",
+     event: "Lima holds Peru's first National Eucharistic Congress",
+     place: "Lima",
+     scene: "A MILL grinds the bread for the Host as crowds march to the first Eucharistic Congress in Lima."}
+  - {year: 1939, peg: map, confidence: medium, source: "WP es: Parque Central de Miraflores",
+     event: "The church of the Virgen Milagrosa is built in the central park of Miraflores",
+     place: "Parque Central de Miraflores",
+     scene: "A MAP of Miraflores shows a new church: the Virgen Milagrosa rises in the central park."}
+  - {year: 1948, peg: reef, confidence: high, source: "WP es: Distrito de Barranco",
+     event: "The brotherhood of the Señor de los Milagros of Barranco is founded",
+     place: "Barranco",
+     scene: "A REEF of purple-robed men carries the Señor de los Milagros through Barranco for the first time."}
+  - {year: 1952, peg: lion, confidence: high, source: "WP es: Distrito de Jesús María",
+     event: "The parish of San Antonio de Padua is created in Jesús María",
+     place: "Jesús María",
+     scene: "A LION guards the font of the new parish of San Antonio de Padua in Jesús María."}
+  - {year: 1955, peg: lily, confidence: high, source: "WP es: Distrito de La Victoria",
+     event: "The brotherhood of the Señor de los Milagros of La Victoria is founded",
+     place: "La Victoria",
+     scene: "A purple LILY is tied to the first litter of the La Victoria Señor de los Milagros brotherhood."}
+  - {year: 1962, peg: chain, confidence: high, source: "WP es: Basílica de María Auxiliadora",
+     event: "Pope John the Twenty-Third makes María Auxiliadora in Breña a minor basilica",
+     place: "Breña",
+     scene: "A golden CHAIN is hung on the doors of María Auxiliadora in Breña: it is now a basilica."}
+  # arts
+  - {year: 1919, peg: tuba, confidence: high, source: "WP es: ENSABAP (15 Apr)",
+     event: "The National School of Fine Arts starts classes under Daniel Hernández",
+     place: "Jirón Áncash",
+     scene: "Daniel Hernández taps a TUBA with his brush and starts the first class of the Fine Arts School on Jirón Áncash."}
+  - {year: 1920, peg: nose, confidence: high, source: "WP es: Teatro Municipal de Lima (28 Jul)",
+     event: "The Teatro Forero opens with Aida by an Italian opera company",
+     place: "Jirón Ica",
+     scene: "A soprano sings Aida through her NOSE on the opening night of the Teatro Forero."}
+  - {year: 1921, peg: ant, confidence: high, source: "WP es: Plaza San Martín (27 Jul)",
+     event: "Leguía opens the Plaza San Martín for the centenary of independence",
+     place: "Plaza San Martín",
+     scene: "An ANT army hauls paving stones into the new Plaza San Martín for the centenary."}
+  - {year: 1923, peg: gnome, confidence: high, source: "WP es: Museo de Arte Italiano (11 Nov)",
+     event: "The Museum of Italian Art, a gift of the Italian colony, opens in the Paseo de la República park",
+     place: "Paseo de la República",
+     scene: "A GNOME carries a marble statue into the new Museum of Italian Art, a gift of the Italian colony."}
+  - {year: 1924, peg: hanger, confidence: high, source: "WP es: Arco Morisco (17 Jul)",
+     event: "The Spanish colony gives Lima the Moorish Arch at the start of Avenida Leguía",
+     place: "Avenida Leguía",
+     scene: "A coat HANGER bends into the shape of the Moorish Arch at the head of Avenida Leguía."}
+  - {year: 1924, peg: hanger, confidence: high, source: "WP es: Panteón de los Próceres",
+     event: "The remains of independence heroes are moved to the new Panteón de los Próceres in the San Carlos chapel",
+     place: "Parque Universitario",
+     scene: "Soldiers lay the heroes' sabres on a HANGER inside the new Panteón de los Próceres."}
+  - {year: 1924, peg: hanger, confidence: medium, source: "WP es: Edificio Rímac",
+     event: "Malachowski's Edificio Rímac (Casa Roosevelt), the first apartment block in Lima, is finished",
+     place: "Jirón Junín",
+     scene: "A crane lowers a giant HANGER onto the roof of the finished Edificio Rímac."}
+  - {year: 1926, peg: nacho, confidence: high, source: "WP es: Monumento a Manco Cápac (5 Apr)",
+     event: "The Japanese colony's statue of Manco Cápac is unveiled in La Victoria",
+     place: "Plaza Manco Cápac, La Victoria",
+     scene: "Manco Cápac holds out a NACHO from the top of his new statue in La Victoria."}
+  - {year: 1929, peg: knob, confidence: high, source: "WP es: Teatro Municipal de Lima (15 Jun)",
+     event: "The city buys the Teatro Forero and renames it the Teatro Municipal",
+     place: "Jirón Ica",
+     scene: "The mayor turns the door KNOB of the Teatro Forero, and it is now the Teatro Municipal."}
+  - {year: 1929, peg: knob, confidence: high, source: "WP es: Parque de la Reserva",
+     event: "The Parque de la Reserva is finished",
+     place: "Parque de la Reserva",
+     scene: "A gardener turns the KNOB of the fountain tap, and the new Parque de la Reserva is finished."}
+  - {year: 1929, peg: knob, confidence: high, source: "WP es: Club Nacional",
+     event: "The Club Nacional moves into its own building on the Plaza San Martín",
+     place: "Plaza San Martín",
+     scene: "A butler polishes the brass door KNOB of the new Club Nacional on the Plaza San Martín."}
+  - {year: 1935, peg: mill, confidence: high, source: "WP en: Equestrian statue of Pizarro; URP Illapa (18 Jan)",
+     event: "For the fourth centenary of Lima, a statue of Pizarro on horseback is unveiled at the cathedral",
+     place: "Atrium of Lima Cathedral",
+     scene: "A MILL wheel lifts bronze Pizarro on horseback onto his plinth at the cathedral for the city's fourth centenary."}
+  - {year: 1936, peg: match, confidence: medium, source: "Cinema Treasures; El Peruano (May)",
+     event: "The MGM cinema Cine Metro opens on Plaza San Martín",
+     place: "Plaza San Martín",
+     scene: "A MATCH lights the screen of the new Cine Metro on Plaza San Martín."}
+  - {year: 1938, peg: movie, confidence: high, source: "WP es: Orquesta Sinfónica Nacional (11 Aug)",
+     event: "The National Symphony Orchestra is founded in Lima",
+     place: "Lima",
+     scene: "Theo Buchwald conducts the first National Symphony Orchestra concert for a MOVIE camera."}
+  - {year: 1939, peg: map, confidence: high, source: "WP es: Arco Morisco",
+     event: "The Moorish Arch on Avenida Arequipa is pulled down",
+     place: "Avenida Arequipa",
+     scene: "Workers fold the Moorish Arch like a paper MAP and carry it off Avenida Arequipa."}
+  - {year: 1945, peg: railway, confidence: high, source: "WP es: Museo Nacional de la Cultura Peruana",
+     event: "The National Museum of Anthropology and Archaeology is founded in Pueblo Libre",
+     place: "Plaza Bolívar, Pueblo Libre",
+     scene: "A RAILWAY wagon brings the archaeology collections into the new national museum in Pueblo Libre."}
+  - {year: 1946, peg: roach, confidence: high, source: "WP es: Museo Nacional de la Cultura Peruana (30 Mar)",
+     event: "The National Museum of Peruvian Culture is created on Avenida Alfonso Ugarte",
+     place: "Avenida Alfonso Ugarte",
+     scene: "A ROACH crawls over a Cusco carving in the new Museum of Peruvian Culture on Alfonso Ugarte."}
+  - {year: 1946, peg: roach, confidence: high, source: "WP es: Universidad Nacional de Música (30 Mar)",
+     event: "The music academy becomes the National Conservatory of Music",
+     place: "Lima",
+     scene: "A ROACH plays scales on a piano at the new National Conservatory of Music."}
+  - {year: 1952, peg: lion, confidence: medium, source: "URP Illapa; WP en: statue of Pizarro",
+     event: "The Pizarro statue moves from the cathedral atrium to a corner of the Plaza de Armas",
+     place: "Plaza de Armas",
+     scene: "A LION drags Pizarro's horse from the cathedral steps to a corner of the Plaza de Armas."}
+  - {year: 1960, peg: cheese, confidence: high, source: "WP es: Huaca Huallamarca (8 Aug)",
+     event: "The Huaca Huallamarca site museum opens in San Isidro, the first site museum in Peru",
+     place: "Huaca Huallamarca, San Isidro",
+     scene: "A slice of CHEESE melts on the adobe ramp of Huallamarca as Peru's first site museum opens."}
+  - {year: 1960, peg: cheese, confidence: high, source: "WP es: Orquesta Sinfónica Nacional (15 Aug)",
+     event: "Igor Stravinsky visits Lima and conducts his music",
+     place: "Lima",
+     scene: "Stravinsky conducts with a stick of CHEESE as his music fills a Lima concert hall."}
+  - {year: 1961, peg: jet, confidence: high, source: "WP es: Museo de Arte de Lima (10 Mar)",
+     event: "The Museo de Arte de Lima opens to the public in the Palacio de la Exposición",
+     place: "Palacio de la Exposición",
+     scene: "A JET flies through the Palacio de la Exposición and the new Lima art museum opens its doors."}
+  - {year: 1964, peg: cherry, confidence: high, source: "WP es: Museo Amano (22 Aug)",
+     event: "The Amano Museum of Chancay textiles opens in Miraflores",
+     place: "Miraflores",
+     scene: "A CHERRY stains a Chancay textile on the opening day of the Amano Museum in Miraflores."}
+  - {year: 1968, peg: chef, confidence: medium, source: "WP es: Museo Oro del Perú (category)",
+     event: "Miguel Mujica Gallo opens the Gold Museum of Peru in Surco",
+     place: "Monterrico, Surco",
+     scene: "A CHEF serves gold plates in the new Gold Museum of Miguel Mujica Gallo in Surco."}
+  - {year: 1969, peg: ship, confidence: medium, source: "WP en: Timeline of Lima (NYT)",
+     event: "The Afro-Peruvian music and dance company Perú Negro is formed in Lima",
+     place: "Lima",
+     scene: "Dancers of Perú Negro drum on the deck of a SHIP and start Lima's Afro-Peruvian company."}
+  # economy
+  - {year: 1920, peg: nose, confidence: high, source: "WP es: Compañía Peruana de Teléfonos (25 Jun)",
+     event: "The Compañía Peruana de Teléfonos is founded to run the telephones of Lima and Callao",
+     place: "Lima",
+     scene: "An operator speaks into a telephone with her NOSE pressed to the mouthpiece in the new Lima phone company."}
+  - {year: 1924, peg: hanger, confidence: high, source: "WP es: Gran Hotel Bolívar (6 Dec)",
+     event: "The Gran Hotel Bolívar opens on the Plaza San Martín for the Ayacucho centenary",
+     place: "Plaza San Martín",
+     scene: "A bellboy hangs the first coat on a HANGER in the lobby of the Gran Hotel Bolívar."}
+  - {year: 1925, peg: nail, confidence: high, source: "WP es: Radio Nacional del Perú (20 Jun)",
+     event: "Leguía opens OAX, the first radio station in Peru",
+     place: "Lima",
+     scene: "Leguía hammers a NAIL into the OAX aerial mast, and the first Peruvian radio goes on air."}
+  - {year: 1927, peg: ink, confidence: high, source: "WP es: Hotel Country Club de Lima (8 Feb)",
+     event: "The Country Club hotel opens in San Isidro",
+     place: "San Isidro",
+     scene: "A golfer signs the Country Club hotel guest book in green INK on opening day in San Isidro."}
+  - {year: 1928, peg: knife, confidence: high, source: "WP es: Faucett Perú",
+     event: "Elmer Faucett and Peruvian partners found Faucett, the first commercial airline in Peru",
+     place: "Lima",
+     scene: "Elmer Faucett cuts the propeller ribbon with a KNIFE and starts Peru's first airline."}
+  - {year: 1930, peg: mouse, confidence: medium, source: "El Comercio: bicentenario (Jirón Washington)",
+     event: "The first automatic telephone exchange in Lima opens on Jirón Washington",
+     place: "Jirón Washington",
+     scene: "A MOUSE runs through the switches of the first automatic telephone exchange on Jirón Washington."}
+  - {year: 1934, peg: hammer, confidence: high, source: "WP es: Tranvía de Lima (28 Apr)",
+     event: "The Compañía Nacional de Tranvías takes over the Lima trams",
+     place: "Lima",
+     scene: "A HAMMER knocks a new company name on the side of every Lima tram."}
+  - {year: 1934, peg: hammer, confidence: medium, source: "UNMSM index; PUCP (Valencia)",
+     event: "The Callao maritime terminal by the Frederick Snare company goes into service",
+     place: "Port of Callao",
+     scene: "A HAMMER drives the last pile into the new Callao maritime terminal, and the first ship ties up."}
+  - {year: 1935, peg: mill, confidence: high, source: "WP es: Inca Kola (28 Jul)",
+     event: "Lindley sells the first Inca Kola, made in Rímac",
+     place: "Rímac",
+     scene: "A yellow bottle of Inca Kola turns a water MILL in Rímac on the drink's first day of sale."}
+  - {year: 1937, peg: mug, confidence: high, source: "WP es: Radio Nacional del Perú (30 Jan)",
+     event: "Benavides opens Radio Nacional del Perú at San Miguel",
+     place: "San Miguel",
+     scene: "Benavides speaks into a MUG used as a microphone, and Radio Nacional goes on air from San Miguel."}
+  - {year: 1942, peg: rhino, confidence: high, source: "WP es: Wong; El Comercio",
+     event: "Erasmo Wong opens a small grocery shop in San Isidro, the start of the Wong supermarkets",
+     place: "Avenida 2 de Mayo, San Isidro",
+     scene: "A RHINO pushes the first shopping cart into Erasmo Wong's small grocery in San Isidro."}
+  - {year: 1943, peg: ram, confidence: high, source: "WP es: Banco Wiese",
+     event: "Augusto Wiese founds the Banco Wiese in Lima",
+     place: "Lima",
+     scene: "A RAM butts open the vault door of Augusto Wiese's new bank in Lima."}
+  - {year: 1947, peg: rock, confidence: high, source: "WP es: Hotel Crillón",
+     event: "The Hotel Crillón opens on Avenida Nicolás de Piérola",
+     place: "Avenida Nicolás de Piérola",
+     scene: "A ROCK climber scales the new Hotel Crillón on Nicolás de Piérola on opening day."}
+  - {year: 1958, peg: wolf, confidence: high, source: "WP es: TV Perú (17 Jan)",
+     event: "Channel Seven, the first television station in Peru, starts broadcasting in Lima",
+     place: "Lima",
+     scene: "A WOLF howls on the first broadcast of Channel Seven, Peru's first television station."}
+  - {year: 1958, peg: wolf, confidence: high, source: "El Comercio; WP en: América Televisión (15 Dec)",
+     event: "Channel Four (América), the first private television station, starts regular broadcasts",
+     place: "Lima",
+     scene: "A WOLF reads the news on Channel Four, the first private television station in Lima."}
+  - {year: 1959, peg: elbow, confidence: high, source: "WP es: Panamericana Televisión (16 Oct)",
+     event: "Panamericana Televisión starts broadcasting on Channel Thirteen from Santa Beatriz",
+     place: "Avenida Arequipa, Santa Beatriz",
+     scene: "Carmen Sevilla sings with her ELBOW on the camera as Panamericana goes on air from Santa Beatriz."}
+  - {year: 1961, peg: jet, confidence: high, source: "WP es: Diario Expreso (24 Oct)",
+     event: "Manuel Mujica Gallo founds the newspaper Expreso",
+     place: "Lima",
+     scene: "A JET drops the first copies of Expreso over Lima."}
+  - {year: 1963, peg: gem, confidence: high, source: "WP es: Banco Wiese (6 Dec)",
+     event: "The Banco Wiese opens its head office on Jirón Cusco",
+     place: "Jirón Cusco",
+     scene: "A GEM is set above the door of the new Banco Wiese head office on Jirón Cusco."}
+  - {year: 1966, peg: judge, confidence: high, source: "WP es: Distrito de San Juan de Miraflores (14 Apr)",
+     event: "The cooperative market of Ciudad de Dios opens",
+     place: "Ciudad de Dios",
+     scene: "A JUDGE weighs the first sack of potatoes at the new cooperative market of Ciudad de Dios."}
+  - {year: 1967, peg: jockey, confidence: high, source: "WP es: Mercado Central de Lima (8 Jul)",
+     event: "The new Central Market opens in the old centre",
+     place: "Jirón Ayacucho",
+     scene: "A JOCKEY rides a cart of vegetables into the new Central Market of Lima."}
+  - {year: 1970, peg: goose, confidence: high, source: "WP es: Compañía Peruana de Teléfonos (25 Mar)",
+     event: "The military government nationalises the Lima telephone company",
+     place: "Lima",
+     scene: "A GOOSE in uniform cuts the telephone line and takes over the Lima phone company."}
+  - {year: 1973, peg: comb, confidence: high, source: "WP es: AeroPerú (22 May)",
+     event: "The state airline Aeroperú is founded in Lima",
+     place: "Lima",
+     scene: "A pilot combs his hair with a COMB in the cockpit of the first Aeroperú plane."}
+  - {year: 1973, peg: comb, confidence: high, source: "WP es: Centro Cívico de Lima",
+     event: "The Sheraton hotel of the Centro Cívico opens",
+     place: "Paseo de la República",
+     scene: "A giant COMB stands upright on the Paseo de la República: the Sheraton hotel opens."}
+  # society
+  - {year: 1922, peg: nun, confidence: high, source: "WP es: Terremoto de Lima y Callao de 1940",
+     event: "The Italian club's Estadio Víctor Manuel opens in Pueblo Libre",
+     place: "Pueblo Libre",
+     scene: "A NUN kicks off the first match at the Italian club's new stadium in Pueblo Libre."}
+  - {year: 1922, peg: nun, confidence: high, source: "WP es: Barrios Altos",
+     event: "The school of the Guardia Civil and Police is founded in Barrios Altos",
+     place: "Barrios Altos",
+     scene: "A NUN drills the first cadets of the Guardia Civil school in Barrios Altos."}
+  - {year: 1923, peg: gnome, confidence: high, source: "URP Arquitextos; El Comercio",
+     event: "The Estadio Nacional, a gift of the British colony, opens in Santa Beatriz",
+     place: "Santa Beatriz",
+     scene: "A GNOME in a British flag kicks the first ball in the new Estadio Nacional at Santa Beatriz."}
+  - {year: 1924, peg: hanger, confidence: high, source: "WP es: Club Universitario de Deportes (7 Aug)",
+     event: "San Marcos students found the football club Universitario",
+     place: "Universidad de San Marcos",
+     scene: "San Marcos students hang a cream shirt on a HANGER and found the club Universitario."}
+  - {year: 1927, peg: ink, confidence: high, source: "WP en: 1927 South American Championship",
+     event: "Lima hosts the South American football championship for the first time",
+     place: "Estadio Nacional",
+     scene: "A squid sprays INK on the Estadio Nacional scoreboard as Lima hosts its first South American football championship."}
+  - {year: 1928, peg: knife, confidence: high, source: "WP es: Oncenio de Leguía",
+     event: "The first national girls' secondary school, now Rosa de Santa María, opens in Lima",
+     place: "Lima",
+     scene: "A girl sharpens her pencil with a KNIFE in the first national girls' school in Lima."}
+  - {year: 1933, peg: mummy, confidence: high, source: "WP es: Universidad Nacional Agraria La Molina",
+     event: "The National School of Agriculture moves to the La Molina estate",
+     place: "La Molina",
+     scene: "A MUMMY of a farmer drives an ox cart carrying the agriculture school to La Molina."}
+  - {year: 1935, peg: mill, confidence: high, source: "WP en: 1935 South American Championship",
+     event: "Lima hosts the South American football championship again",
+     place: "Estadio Nacional",
+     scene: "A football knocks over a MILL of goal nets in the Estadio Nacional during the South American championship."}
+  - {year: 1939, peg: map, confidence: high, source: "WP en: 1939 South American Championship",
+     event: "Peru wins the South American football championship at home in Lima",
+     place: "Estadio Nacional",
+     scene: "Peru's captain holds a MAP of South America over his head in the Estadio Nacional as champion."}
+  - {year: 1943, peg: ram, confidence: high, source: "WP es: Biblioteca Nacional del Perú (10 May)",
+     event: "Fire destroys the National Library and most of its old collections",
+     place: "Avenida Abancay",
+     scene: "A RAM charges through the burning stacks of the National Library on Abancay, and the old books turn to ash."}
+  - {year: 1943, peg: ram, confidence: high, source: "WP es: Colegio Militar Leoncio Prado",
+     event: "The Leoncio Prado military school is founded in the old barracks at La Perla, Callao",
+     place: "La Perla, Callao",
+     scene: "A RAM in a cadet's cap marches through the gate of the new Leoncio Prado military school."}
+  - {year: 1945, peg: railway, confidence: high, source: "WP es: Palacio Municipal de Lima (29 Jun)",
+     event: "The Municipal Library opens on the second floor of the Municipal Palace",
+     place: "Plaza de Armas",
+     scene: "A RAILWAY of book trolleys rolls into the new Municipal Library above the Plaza de Armas."}
+  - {year: 1946, peg: roach, confidence: medium, source: "El Peruano: San Cosme cambia",
+     event: "Andean migrants found the barriada of San Cosme on a hill in La Victoria",
+     place: "Cerro San Cosme, La Victoria",
+     scene: "A ROACH climbs Cerro San Cosme and builds the first straw hut of Lima's oldest barriada."}
+  - {year: 1947, peg: rock, confidence: high, source: "WP en: Bolivarian Games (25 Dec)",
+     event: "Lima hosts the second Bolivarian Games at the Estadio Nacional",
+     place: "Estadio Nacional",
+     scene: "A ROCK is carried as the torch into the Estadio Nacional to open the Bolivarian Games."}
+  - {year: 1948, peg: reef, confidence: high, source: "WP es: Coliseo Amauta (14 Mar)",
+     event: "The Coliseo Amauta opens beside the Avenida Arica",
+     place: "Chacra Ríos",
+     scene: "A boxer is knocked onto a REEF of seats in the new Coliseo Amauta."}
+  - {year: 1949, peg: rope, confidence: medium, source: "La República; Infomercado; UNI Devenir",
+     event: "Unidad Vecinal Number Three, the first large public housing estate, opens on Avenida Colonial",
+     place: "Avenida Colonial",
+     scene: "Families climb a ROPE into the new flats of Unidad Vecinal Number Three on Avenida Colonial."}
+  - {year: 1952, peg: lion, confidence: high, source: "WP es: Estadio Nacional del Perú (27 Oct)",
+     event: "Odría opens the new concrete Estadio Nacional",
+     place: "Santa Beatriz",
+     scene: "A LION runs a lap of honour round the new Estadio Nacional on opening day."}
+  - {year: 1952, peg: lion, confidence: high, source: "WP es: Estadio Lolo Fernández (20 Jul)",
+     event: "Universitario opens its own stadium, later named after Lolo Fernández",
+     place: "Breña",
+     scene: "A LION in a cream shirt scores three goals at the opening of Universitario's stadium."}
+  - {year: 1953, peg: llama, confidence: high, source: "WP en: 1953 South American Championship",
+     event: "Lima hosts the South American football championship; Paraguay wins",
+     place: "Estadio Nacional",
+     scene: "A LLAMA heads the ball into the net, and Paraguay lifts the cup in the Estadio Nacional."}
+  - {year: 1954, peg: lawyer, confidence: high, source: "core.ac.uk study; WP es: San Juan de Miraflores",
+     event: "On Christmas Eve thousands of families invade the sands of Ciudad de Dios",
+     place: "Ciudad de Dios",
+     scene: "A LAWYER reads an eviction order on Christmas Eve, but thousands of families raise huts at Ciudad de Dios."}
+  - {year: 1955, peg: lily, confidence: high, source: "WP es: Club Sporting Cristal (13 Dec)",
+     event: "The Backus brewery owners found the football club Sporting Cristal in Rímac",
+     place: "Rímac",
+     scene: "A LILY grows out of a beer bottle in Rímac, and Sporting Cristal is founded."}
+  - {year: 1955, peg: lily, confidence: high, source: "WP es: Universidad Nacional de Ingeniería (19 Jul)",
+     event: "The School of Engineers becomes the National University of Engineering",
+     place: "Rímac",
+     scene: "Engineers lay a LILY on the old school gate, now the National University of Engineering."}
+  - {year: 1955, peg: lily, confidence: high, source: "WP es: Distrito de San Juan de Miraflores",
+     event: "Padre Iluminato founds the Ciudad de los Niños for street children",
+     place: "San Juan de Miraflores",
+     scene: "Padre Iluminato gives each street child a LILY at the new Ciudad de los Niños."}
+  - {year: 1957, peg: log, confidence: high, source: "WP en: 1957 South American Championship",
+     event: "Lima hosts the South American football championship; Argentina wins",
+     place: "Estadio Nacional",
+     scene: "Argentina's forwards jump over a LOG across the goal and win the championship in Lima."}
+  - {year: 1959, peg: elbow, confidence: high, source: "WP es: Cementerio El Ángel (27 Jun)",
+     event: "The El Ángel cemetery opens",
+     place: "El Agustino",
+     scene: "An angel with a broken ELBOW guards the gate of the new El Ángel cemetery."}
+  - {year: 1960, peg: cheese, confidence: high, source: "WP es: Hipódromo de Monterrico (18 Dec)",
+     event: "The Monterrico racecourse opens",
+     place: "Monterrico, Surco",
+     scene: "A horse made of CHEESE wins the first race at the new Monterrico racecourse."}
+  - {year: 1961, peg: jet, confidence: high, source: "WP es: Universidad Cayetano Heredia (22 Sep)",
+     event: "San Marcos medical teachers found the Cayetano Heredia University",
+     place: "Lima",
+     scene: "A JET carries the San Marcos medical teachers away to found the Cayetano Heredia University."}
+  - {year: 1961, peg: jet, confidence: high, source: "WP es: Club Sporting Cristal (9 Jun)",
+     event: "Sporting Cristal opens its stadium in Rímac",
+     place: "Rímac",
+     scene: "A JET of beer opens the new Sporting Cristal stadium in Rímac."}
+  - {year: 1962, peg: chain, confidence: high, source: "WP es: Universidad de Lima (25 Apr)",
+     event: "The University of Lima is founded",
+     place: "Lima",
+     scene: "Business leaders lock the gate of the new University of Lima with a CHAIN of keys."}
+  - {year: 1962, peg: chain, confidence: high, source: "WP es: Universidad del Pacífico (28 Feb)",
+     event: "Businessmen and Jesuits found the Universidad del Pacífico",
+     place: "Lima",
+     scene: "Jesuits pull a CHAIN to ring the bell of the new Universidad del Pacífico."}
+  - {year: 1962, peg: chain, confidence: high, source: "WP es: Universidad de San Martín de Porres (17 May)",
+     event: "Dominicans found the Universidad de San Martín de Porres",
+     place: "Lima",
+     scene: "Dominicans hang a CHAIN with the cross of Martín de Porres over the new university door."}
+  - {year: 1962, peg: chain, confidence: high, source: "WP es: UNIFE (24 Dec)",
+     event: "The women's university of the Sacred Heart (UNIFE) is founded",
+     place: "Lima",
+     scene: "Nuns lock the gates of the new women's university with a silver CHAIN."}
+  - {year: 1963, peg: gem, confidence: high, source: "WP es: Universidad Federico Villarreal (30 Oct)",
+     event: "The Federico Villarreal National University is founded",
+     place: "Lima",
+     scene: "Bank clerks set a GEM on the founding charter of the Federico Villarreal University."}
+  - {year: 1964, peg: cherry, confidence: high, source: "WP es: Parque de las Leyendas (20 Mar)",
+     event: "Felipe Benavides founds the Parque de las Leyendas zoo among the Maranga huacas",
+     place: "San Miguel",
+     scene: "A llama eats a CHERRY at the gate of the new Parque de las Leyendas among the Maranga huacas."}
+  - {year: 1964, peg: cherry, confidence: high, source: "WP es: Universidad Inca Garcilaso (21 Dec)",
+     event: "The Inca Garcilaso de la Vega University is founded",
+     place: "Lima",
+     scene: "A CHERRY is pressed into the wax seal of the Inca Garcilaso de la Vega University charter."}
+  - {year: 1966, peg: judge, confidence: high, source: "WP en: 1966 Peru earthquake (17 Oct)",
+     event: "An earthquake off the coast damages Lima and Callao and kills about a hundred people",
+     place: "Callao",
+     scene: "A JUDGE's gavel shakes off the bench as the earthquake cracks houses across Callao."}
+  - {year: 1966, peg: judge, confidence: high, source: "WP es: Residencial San Felipe (2 Jul)",
+     event: "Belaúnde opens the Residencial San Felipe housing estate on the old racecourse",
+     place: "Jesús María",
+     scene: "A JUDGE hands out flat keys at the Residencial San Felipe, built on the old racecourse."}
+  - {year: 1969, peg: ship, confidence: high, source: "WP es: Universidad Ricardo Palma (1 Jul)",
+     event: "The Ricardo Palma University is founded",
+     place: "Surco",
+     scene: "A SHIP sails up the Surco valley with the charter of the new Ricardo Palma University."}
+  - {year: 1971, peg: cat, confidence: medium, source: "El Peruano; MIT: Villa El Salvador (27-28 Apr)",
+     event: "Families invade the Pamplona hills; police try to evict them, and one man dies",
+     place: "Pamplona Alta",
+     scene: "A CAT leads hundreds of families onto the Pamplona hills before the police charge."}
+  - {year: 1971, peg: cat, confidence: high, source: "munives.gob.pe; El Peruano (11 May)",
+     event: "The Pamplona families move to the Tablada de Lurín sands, and Villa El Salvador is born",
+     place: "Villa El Salvador",
+     scene: "A CAT digs the first plot in the Tablada de Lurín sand, and Villa El Salvador is born."}
+  - {year: 1974, peg: car, confidence: high, source: "WP es: Estadio Alejandro Villanueva (27 Dec)",
+     event: "Alianza Lima opens its Alejandro Villanueva stadium at Matute",
+     place: "Matute, La Victoria",
+     scene: "A blue and white CAR drives round the track to open Alianza Lima's stadium at Matute."}
+  - {year: 1979, peg: cowboy, confidence: high, source: "WP es: Parque de las Leyendas",
+     event: "The old Barranco zoo closes and moves all its animals to the Parque de las Leyendas",
+     place: "Barranco",
+     scene: "A COWBOY herds the last animals of the Barranco zoo to the Parque de las Leyendas."}
+world_refs:
+  - {year: 1919, event: "General strike in Lima wins the eight-hour day", cell: latin_america_society_1800_1945}
+  - {year: 1919, event: "Tahuantinsuyo Committee for Indian Rights founded in Lima", cell: latin_america_society_1800_1945}
+  - {year: 1919, event: "Sabogal's Cusco paintings shown in Lima", cell: latin_america_arts_1800_1945}
+  - {year: 1919, event: "Leguía's coup: his men take the Government Palace", cell: latin_america_politics_1800_1945}
+  - {year: 1923, event: "Protests in Lima stop the Sacred Heart consecration", cell: latin_america_religion_1800_1945}
+  - {year: 1926, event: "Mariátegui founds the magazine Amauta in Lima", cell: latin_america_arts_1800_1945}
+  - {year: 1931, event: "Banco Central de Reserva del Perú founded", cell: latin_america_economy_1800_1945}
+  - {year: 1933, event: "Sánchez Cerro assassinated at the Santa Beatriz racetrack", cell: latin_america_politics_1800_1945}
+  - {year: 1940, event: "Lima earthquake", cell: latin_america_society_1800_1945}
+  - {year: 1947, event: "Kon-Tiki raft sails from Callao", cell: oceania_science_1945_present}
+  - {year: 1950, event: "Chabuca Granda's La flor de la canela first performed in Lima", cell: latin_america_arts_1945_present}
+  - {year: 1961, event: "Jicamarca radio observatory measurements", cell: latin_america_science_1945_present}
+  - {year: 1963, event: "Vargas Llosa's La ciudad y los perros, set in a Callao military school", cell: latin_america_arts_1945_present}
+  - {year: 1964, event: "Estadio Nacional disaster", cell: latin_america_society_1945_present}
+  - {year: 1968, event: "Velasco's coup takes the Government Palace", cell: latin_america_politics_1945_present}
+  - {year: 1969, event: "Simplemente María premieres in Lima", cell: latin_america_arts_1945_present}
+  - {year: 1969, event: "Vargas Llosa's Conversación en La Catedral, set in Lima", cell: latin_america_arts_1945_present}
+  - {year: 1971, event: "Gutiérrez publishes Teología de la liberación in Lima", cell: latin_america_religion_1945_present}
+  - {year: 1971, event: "Sodalitium Christianae Vitae founded in Lima", cell: latin_america_religion_1945_present}
+  - {year: 1971, event: "International Potato Center founded in Lima", cell: latin_america_science_1945_present}
+  - {year: 1974, event: "Bartolomé de las Casas Institute founded in Lima", cell: latin_america_religion_1945_present}
+  - {year: 1974, event: "Lima earthquake", cell: latin_america_society_1945_present}
+  - {year: 1977, event: "Vargas Llosa's La tía Julia y el escribidor, set in Lima", cell: latin_america_arts_1945_present}
+out_refs:
+  - {year: 1922, event: "Salomón-Lozano Treaty signed in Lima", reason: "treaty"}
+  - {year: 1929, event: "Treaty of Lima: Tacna returns to Peru", reason: "treaty"}
+  - {year: 1930, event: "Sánchez Cerro's revolt from Arequipa ends Leguía's rule", reason: "coup fought outside the area"}
+  - {year: 1931, event: "Sánchez Cerro elected president", reason: "national election"}
+  - {year: 1936, event: "Law creates the workers' social security fund", reason: "national law"}
+  - {year: 1945, event: "Bustamante y Rivero elected president", reason: "national election"}
+  - {year: 1948, event: "Odría's coup from Arequipa", reason: "coup fought outside the area"}
+  - {year: 1955, event: "Women get the vote", reason: "national law"}
+  - {year: 1963, event: "Belaúnde elected president", reason: "national election"}
+  - {year: 1969, event: "Agrarian reform law", reason: "national law"}
+  - {year: 1970, event: "Áncash earthquake shakes Lima", reason: "unsure: epicentre and deaths outside the area"}
+  - {year: 1975, event: "Tacnazo: Morales Bermúdez replaces Velasco", reason: "coup outside the area"}
+  - {year: 1978, event: "Constituent Assembly elected", reason: "national election"}
+  - {year: 1979, event: "New constitution signed", reason: "national law"}
