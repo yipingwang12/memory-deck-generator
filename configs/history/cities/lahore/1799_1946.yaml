@@ -1,0 +1,560 @@
+# City: Lahore x 1799 to 1946 (Ranjit Singh's city, the Lahore Darbar, the British entry and annexation, the Raj city of the Mall,
+# the colleges and newspapers, 1919, the revolutionaries, the Shahidganj riots, the radio and film studios). DRAFT 2026-12-03.
+# Area: Lahore district (walled city and gates, Lahore Fort, Badshahi Mosque, Hazuri Bagh, Anarkali, the Mall, Mian Mir / Cantonment,
+# Model Town, the Ravi by the city, Lahore canal) plus Shahdara and Wagah. Kasur, Sheikhupura, Amritsar are OUT.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"). The Sikh court (1799-1849) and the Punjab
+# provincial government (from 1849) are seated in the city: accessions, treaties, provincial laws and courts -> out_refs.
+# World-grid events -> world_refs. Dates: memory pass + web check (45 searches max; no unauthorised book copies).
+# Main sources: wikipedia.org (Timeline of Lahore, History of Lahore, Sikh period in Lahore, Lahore Fort, Badshahi Mosque, building and
+# institution articles), FIBIS, Hansard, Papers Past, Dawn, The News, Tribune, Daily Times, GIPE, Radio Pakistan.
+# A building -> its completion or opening; a work -> its first public appearance; a phase -> its start.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1812, peg: tongue, confidence: medium, source: "WP: Sikh period in Lahore (by 1812)",
+     event: "Ranjit Singh adds a second ring of outer walls and a moat around the walled city",
+     place: "walled city",
+     scene: "A giant TONGUE licks a deep moat around old Lahore, and a second ring of walls rises behind the water."}
+  - {year: 1841, peg: radio, confidence: high, source: "WP: Lahore Fort; Badshahi Mosque; Sher Singh (Jan)",
+     event: "Sher Singh besieges Chand Kaur in Lahore Fort; his guns on the Badshahi minarets wreck the Diwan-i-Aam",
+     place: "Lahore Fort",
+     scene: "A RADIO set on a Badshahi minaret fires like a cannon and smashes the Diwan-i-Aam of the besieged Lahore Fort."}
+  - {year: 1842, peg: rhino, confidence: high, source: "WP: Chand Kaur (11 June)",
+     event: "Maids beat the former regent Chand Kaur to death in her Lahore palace",
+     place: "Lahore Fort",
+     scene: "A RHINO in a maid's apron batters the queen Chand Kaur with a wooden pike inside her palace rooms."}
+  - {year: 1843, peg: ram, confidence: medium, source: "WP: Dhian Singh; Hira Singh Dogra (16 Sept)",
+     event: "Hira Singh's troops storm Lahore Fort and kill the Sandhawalia murderers of his father Dhian Singh",
+     place: "Lahore Fort",
+     scene: "A RAM butts the fort gate open, and Hira Singh's soldiers pour in to kill the Sandhawalia assassins."}
+  - {year: 1845, peg: railway, confidence: high, source: "WP: Jawahar Singh (wazir) (21 Sept)",
+     event: "Khalsa soldiers kill the wazir Jawahar Singh when he comes to their camp at Lahore",
+     scene: "A RAILWAY engine full of angry Khalsa soldiers runs down the wazir Jawahar Singh as his elephant reaches their camp."}
+  - {year: 1846, peg: roach, confidence: high, source: "NAM; WP: Sikh period in Lahore (20 Feb)",
+     event: "British troops march into Lahore unopposed and garrison the citadel",
+     place: "Lahore Fort",
+     scene: "A ROACH in a red coat leads the British column through the city gate and plants its flag on the citadel."}
+  - {year: 1857, peg: log, confidence: medium, source: "FIBIS: Mutiny at Meean Meer (13 May; one column 14 May)",
+     event: "British officers disarm the sepoy regiments at Mian Mir before they can rise",
+     place: "Mian Mir",
+     scene: "A rolling LOG sweeps across the Mian Mir parade ground and knocks the muskets out of the sepoys' hands."}
+  - {year: 1857, peg: log, confidence: medium, source: "FIBIS: Mutiny at Meean Meer (30 July)",
+     event: "The disarmed 26th Native Infantry kill Major Spencer at Mian Mir and flee toward the Ravi",
+     place: "Mian Mir",
+     scene: "The men of the 26th Native Infantry jump onto a floating LOG and paddle away down the Ravi after Major Spencer falls."}
+  - {year: 1862, peg: chain, confidence: low, source: "UCSB Punjab journal: Punjab municipal committees from 1862",
+     event: "Lahore gets its first municipal committee (approximate)",
+     scene: "A gold CHAIN of office drops around the neck of the first chairman of the Lahore municipal committee."}
+  - {year: 1866, peg: judge, confidence: high, source: "PU journal SASJ (3 March); Chief Court Act IV of 1866",
+     event: "The Chief Court of the Punjab opens in Lahore and hears its first cases",
+     scene: "A JUDGE bangs his gavel for the first time, and the new Chief Court of the Punjab opens in Lahore."}
+  - {year: 1889, peg: fob, confidence: low, source: "WP: Timeline of Lahore",
+     event: "The red-brick Chief Court building on the Mall is completed",
+     place: "the Mall",
+     scene: "A watch FOB swings open like a door, and the judges walk into the new red-brick Chief Court on the Mall."}
+  - {year: 1890, peg: bees, confidence: low, source: "WP: Timeline of Lahore",
+     event: "Lahore's new Town Hall is built",
+     place: "the Mall",
+     scene: "BEES build a honeycomb town hall, and the municipal committee buzzes into its new council room."}
+  - {year: 1893, peg: palm, confidence: high, source: "GIPE: Naoroji's address at Lahore, 27 Dec",
+     event: "Indian National Congress holds its session in Lahore under Dadabhai Naoroji",
+     scene: "Dadabhai Naoroji sails from London on a PALM-leaf raft to preside over the Congress session in Lahore."}
+  - {year: 1909, peg: soap, confidence: medium, source: "INC session lists (27-29 Dec)",
+     event: "Indian National Congress holds its session in Lahore under Madan Mohan Malaviya",
+     scene: "Madan Mohan Malaviya climbs onto a giant SOAP box and presides over the Congress session in Lahore."}
+  - {year: 1919, peg: tuba, confidence: high, source: "WP: Badshahi Mosque (April)",
+     event: "Thousands of Sikhs, Hindus and Muslims meet in the Badshahi Mosque courtyard to protest",
+     place: "Badshahi Mosque",
+     scene: "A TUBA booms in the Badshahi Mosque courtyard and calls thousands of Sikhs, Hindus and Muslims to one protest."}
+  - {year: 1919, peg: tuba, confidence: medium, source: "1914-1918 Online: Punjab disturbances; Dawn (10 April)",
+     event: "Police fire on a crowd that marches from the old city toward the Mall through Anarkali",
+     place: "Anarkali",
+     scene: "Police bullets ring off the brass TUBA that leads the crowd out of the old city toward the Mall."}
+  - {year: 1919, peg: tuba, confidence: medium, source: "1914-1918 Online: martial law proclaimed 15 April",
+     event: "Martial law is proclaimed in Lahore",
+     scene: "A soldier on the Mall blows the curfew call of martial law on a TUBA, and Lahore's streets empty."}
+  - {year: 1919, peg: tuba, confidence: high, source: "P&H HC Rules appendix (Letters Patent 21 March); ARY",
+     event: "Letters Patent raise the Chief Court to the High Court of Judicature at Lahore",
+     place: "the Mall",
+     scene: "A TUBA blast knocks the word 'Chief' off the court sign on the Mall, and the High Court of Lahore takes its place."}
+  - {year: 1926, peg: nacho, confidence: medium, source: "WP: Naujawan Bharat Sabha (March)",
+     event: "Bhagat Singh and friends found the Naujawan Bharat Sabha youth society in Lahore",
+     scene: "Bhagat Singh raises one NACHO like a flag, and his young Lahore friends found the Naujawan Bharat Sabha around it."}
+  - {year: 1927, peg: ink, confidence: high, source: "Hansard 9 and 17 May (3 May; 22 dead)",
+     event: "Sikh and Muslim mobs riot in Lahore for days",
+     scene: "INK spilled from a broken pot runs red through Lahore's lanes as Sikh and Muslim mobs fight."}
+  - {year: 1929, peg: knob, confidence: high, source: "WP: Bhagat Singh (10 July)",
+     event: "Lahore Conspiracy Case: Bhagat Singh's trial for the Saunders murder starts in Borstal Jail",
+     place: "Borstal Jail",
+     scene: "A KNOB turns on the Borstal Jail courtroom door, and Bhagat Singh walks in to face the Saunders trial."}
+  - {year: 1930, peg: mouse, confidence: high, source: "WP: Bhagat Singh (7 Oct)",
+     event: "Special tribunal sentences Bhagat Singh, Sukhdev and Rajguru to death",
+     place: "Poonch House",
+     scene: "A MOUSE in a judge's wig signs three death sentences on the tribunal's thick judgement."}
+  - {year: 1935, peg: mill, confidence: medium, source: "Papers Past; Hansard (July)",
+     event: "Troops fire on Muslim crowds in the Shahidganj riots, and a curfew is set on the city",
+     scene: "A MILL wheel of armoured cars turns through the city, and troops fire on the Shahidganj crowds."}
+  - {year: 1936, peg: match, confidence: medium, source: "MIT thesis on LIT; Punjab digital library report",
+     event: "Lahore Improvement Trust starts to plan the city's growth",
+     scene: "A MATCH lights the first plan of the Lahore Improvement Trust, and new streets flare across the map."}
+  - {year: 1938, peg: movie, confidence: medium, source: "Tribune (stone 1935); PAP (first sitting 10 Nov)",
+     event: "Punjab Assembly holds its first sitting in the new Assembly building on the Mall",
+     place: "the Mall",
+     scene: "A MOVIE camera films the members as they sit down for the first time in the new Assembly hall on the Mall."}
+  - {year: 1946, peg: roach, confidence: medium, source: "Dawn: From the past pages (6 March hartal)",
+     event: "Lahore's Muslims shut the city in a hartal, and students march against Khizr's new coalition ministry",
+     scene: "A ROACH army of students pours through the shuttered bazaars of Lahore and chants against Khizr's coalition."}
+  # science
+  - {year: 1851, peg: wallet, confidence: medium, source: "Friday Times: Napier lays out the Mall (1851)",
+     event: "Colonel Napier lays out the Mall from Anarkali to Mian Mir",
+     place: "the Mall",
+     scene: "Napier unrolls a long leather WALLET across the plain, and it hardens into the Mall from Anarkali to Mian Mir."}
+  - {year: 1860, peg: cheese, confidence: medium, source: "WP: Lahore Junction railway station (built 1859-60)",
+     event: "Lahore railway station opens, built like a fortress with walls, turrets and gun holes",
+     place: "Lahore Junction",
+     scene: "A huge wedge of CHEESE with turrets and gun holes becomes the fortress station of Lahore."}
+  - {year: 1861, peg: jet, confidence: medium, source: "WP: Lahore canal",
+     event: "The British rebuild the Lahore canal (Nahr) through the city",
+     place: "Lahore canal",
+     scene: "A JET of water bursts down the newly dug Lahore canal and floods it full from end to end."}
+  - {year: 1862, peg: chain, confidence: medium, source: "FIBIS: Punjab Railway (April; WP says 1861)",
+     event: "Lahore to Amritsar railway opens",
+     scene: "A CHAIN of carriages clanks out of Lahore station on the first train to Amritsar."}
+  - {year: 1865, peg: jelly, confidence: medium, source: "FIBIS: Khanewal to Lahore complete by April",
+     event: "Railway from Multan reaches Lahore",
+     scene: "JELLY rails wobble under the first through train from Multan as it pulls into Lahore."}
+  - {year: 1871, peg: cat, confidence: high, source: "WP: Mayo Hospital",
+     event: "Mayo Hospital opens and replaces the Anarkali Dispensary",
+     place: "Mayo Hospital",
+     scene: "A CAT in a nurse's cap carries the patients from the old Anarkali dispensary into the new Mayo Hospital."}
+  - {year: 1876, peg: cage, confidence: medium, source: "FIBIS: Ravi Bridge (built 1871-1876)",
+     event: "Railway bridge over the Ravi at Shahdara is completed",
+     place: "Shahdara",
+     scene: "Iron CAGE girders lock together across the Ravi at Shahdara, and the first train rolls toward Peshawar."}
+  - {year: 1881, peg: foot, confidence: medium, source: "Dawn; Daily Times (June)",
+     event: "Lahore waterworks opens and brings piped drinking water to the city",
+     scene: "A giant FOOT pumps a pedal at Badami Bagh, and clean piped water reaches the old city for the first time."}
+  - {year: 1883, peg: foam, confidence: medium, source: "Daily Times: Paniwala Talaab (1883-84)",
+     event: "Paniwala Talaab, the first water reservoir of the walled city, is built",
+     place: "walled city",
+     scene: "FOAM rises over the brick walls of the new walled-city reservoir as the pumped water pours in."}
+  - {year: 1887, peg: fox, confidence: high, source: "WP: Lady Aitchison Hospital (15 Feb)",
+     event: "Lady Aitchison Hospital for women is founded",
+     scene: "A FOX carries a sick mother through the door of the new Lady Aitchison Hospital for women."}
+  - {year: 1891, peg: boot, confidence: medium, source: "WP: Mayo Hospital (AVH block)",
+     event: "Albert Victor block of Mayo Hospital opens",
+     place: "Mayo Hospital",
+     scene: "Prince Albert Victor's BOOT kicks open the doors of the new private ward block at Mayo Hospital."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "WP: King Edward Medical University (21 Dec)",
+     event: "Lahore Medical College becomes King Edward Medical College",
+     scene: "A TATTOO artist inks King Edward's name onto the arm of the Lahore Medical College."}
+  - {year: 1918, peg: dove, confidence: medium, source: "WP: Walton Airport (1918; other sources 1920)",
+     event: "Walton airstrip opens east of the city",
+     place: "Walton",
+     scene: "A DOVE with propellers lands on the new Walton airstrip as its first aircraft."}
+  - {year: 1921, peg: ant, confidence: high, source: "WP: Sir Ganga Ram Hospital, Lahore",
+     event: "Ganga Ram founds a charity hospital in the walled city",
+     place: "walled city",
+     scene: "An ANT army carries beds into the walled city and builds Ganga Ram's charity hospital."}
+  - {year: 1930, peg: mouse, confidence: medium, source: "WP: Walton Airport; Dawn",
+     event: "Northern India Flying Club (Lahore Flying Club) starts at Walton",
+     place: "Walton",
+     scene: "A MOUSE in leather goggles takes the first flying lesson of the new club at Walton."}
+  - {year: 1934, peg: hammer, confidence: high, source: "WP: Gulab Devi Chest Hospital (17 July)",
+     event: "Gandhi opens the Gulab Devi tuberculosis hospital of Lala Lajpat Rai's trust",
+     scene: "Gandhi strikes a HAMMER on a gong and opens Lajpat Rai's tuberculosis hospital for his mother."}
+  - {year: 1943, peg: ram, confidence: medium, source: "WP: Sir Ganga Ram Hospital, Lahore",
+     event: "Ganga Ram Hospital moves to its larger present site",
+     scene: "A RAM pulls a cart of hospital beds out of the walled city to Ganga Ram Hospital's big new site."}
+  # religion
+  - {year: 1842, peg: rhino, confidence: medium, source: "WP: Badshahi Mosque",
+     event: "Sher Singh takes the relics of the Prophet into Lahore Fort",
+     place: "Lahore Fort",
+     scene: "A RHINO carries the Prophet's relics on its back out of the mosque and into Sher Singh's fort."}
+  - {year: 1850, peg: lasso, confidence: medium, source: "WP: Shaheed Ganj Mosque (17 April)",
+     event: "Nur Ahmed files the first court suit to recover the Shahidganj mosque from the Sikhs",
+     place: "Shahidganj",
+     scene: "Nur Ahmed throws a LASSO around the Shahidganj mosque and drags the case into court."}
+  - {year: 1851, peg: wallet, confidence: high, source: "WP: Tomb of Anarkali",
+     event: "Tomb of Anarkali becomes St James, the Anglican church of Lahore",
+     place: "Anarkali's tomb",
+     scene: "A collection WALLET passes along the pews inside Anarkali's tomb, now St James Church."}
+  - {year: 1852, peg: lion, confidence: medium, source: "WP: Badshahi Mosque",
+     event: "A Badshahi Mosque board is set up to repair the mosque after its use as a garrison",
+     place: "Badshahi Mosque",
+     scene: "A LION drags the army's cannons out of the Badshahi Mosque, and the new mosque board starts the repairs."}
+  - {year: 1856, peg: leech, confidence: high, source: "WP: Badshahi Mosque (Scriver and Prakash)",
+     event: "John Lawrence gives the Badshahi Mosque back to the Muslims for worship",
+     place: "Badshahi Mosque",
+     scene: "John Lawrence pulls a fat LEECH off the Badshahi Mosque gate and hands the key back to Lahore's Muslims."}
+  - {year: 1861, peg: jet, confidence: medium, source: "Brahmo Samaj histories (Nobin Chandra Roy)",
+     event: "Navin Chandra Rai founds the Brahmo Samaj in Lahore",
+     scene: "Navin Chandra Rai lands at Lahore by JET and opens the first Brahmo Samaj prayer hall of the Punjab."}
+  - {year: 1877, peg: cake, confidence: medium, source: "WP: Cathedral Church of the Resurrection",
+     event: "Anglican Diocese of Lahore is carved out of the Diocese of Calcutta",
+     scene: "The Bishop of Calcutta cuts his diocese like a CAKE and hands the Lahore slice to a new bishop."}
+  - {year: 1884, peg: fairy, confidence: medium, source: "WP: Anjuman-i-Himayat-i-Islam (22 or 24 Sept)",
+     event: "Anjuman-i-Himayat-i-Islam is founded at Masjid Bakan inside Mochi Gate",
+     place: "Mochi Gate",
+     scene: "A FAIRY flies out of Masjid Bakan at Mochi Gate and gathers Muslim orphans under the new Anjuman's wings."}
+  - {year: 1885, peg: waffle, confidence: medium, source: "WP: Badshahi Mosque",
+     event: "Relics of the Prophet go to a gallery in the Badshahi Mosque",
+     place: "Badshahi Mosque",
+     scene: "A WAFFLE-patterned glass case opens in the Badshahi Mosque gallery and receives the Prophet's relics."}
+  - {year: 1887, peg: fox, confidence: high, source: "WP: Cathedral Church of the Resurrection (25 Jan)",
+     event: "Anglican Cathedral Church of the Resurrection on the Mall is consecrated",
+     place: "the Mall",
+     scene: "A FOX in a bishop's robe knocks on the Gothic doors of the new cathedral on the Mall and blesses it."}
+  - {year: 1907, peg: ski, confidence: high, source: "WP: Sacred Heart Cathedral, Lahore (19 Nov)",
+     event: "Catholic Sacred Heart Cathedral is consecrated",
+     scene: "Bishop Eestermans glides on a SKI down the nave of the new Sacred Heart Cathedral and consecrates it."}
+  - {year: 1924, peg: hanger, confidence: medium, source: "ThePrint; WP: Rangila Rasul",
+     event: "Rajpal publishes the pamphlet Rangila Rasul in Lahore and angers Muslims",
+     scene: "Rajpal hangs copies of Rangila Rasul on a HANGER in his Lahore bookshop, and angry crowds gather outside."}
+  - {year: 1939, peg: map, confidence: high, source: "WP: Badshahi Mosque",
+     event: "Large repairs of the Badshahi Mosque start with funds raised by Sikandar Hayat Khan",
+     place: "Badshahi Mosque",
+     scene: "Sikandar Hayat Khan spreads a MAP of cracked domes on the Badshahi Mosque floor and starts the repairs."}
+  # arts
+  - {year: 1818, peg: dove, confidence: high, source: "WP: Hazuri Bagh Baradari",
+     event: "Ranjit Singh completes the marble Hazuri Bagh Baradari to celebrate the Koh-i-Noor",
+     place: "Hazuri Bagh",
+     scene: "A white DOVE carries marble slabs into the Hazuri Bagh, and Ranjit Singh's two-storey pavilion rises."}
+  - {year: 1836, peg: match, confidence: medium, source: "WP: Haveli of Nau Nihal Singh (late 1836-37)",
+     event: "Ranjit Singh starts the painted Haveli of Nau Nihal Singh in the walled city",
+     place: "near Mori Gate",
+     scene: "A giant MATCH used as a brush paints red flowers over the tall new haveli for Nau Nihal Singh."}
+  - {year: 1839, peg: map, confidence: high, source: "WP: Samadhi of Ranjit Singh",
+     event: "Kharak Singh starts the Samadhi of Ranjit Singh on the cremation site",
+     place: "beside the Badshahi Mosque",
+     scene: "Kharak Singh pins a MAP of a domed tomb on the ashes of his father's pyre beside the Badshahi Mosque."}
+  - {year: 1847, peg: rock, confidence: high, source: "WP: Tomb of Anarkali",
+     event: "The British turn the Tomb of Anarkali into clerical offices",
+     place: "Anarkali's tomb",
+     scene: "British clerks set a ROCK on Anarkali's grave as a desk and turn her tomb into an office."}
+  - {year: 1848, peg: reef, confidence: high, source: "WP: Samadhi of Ranjit Singh; Architecture of Lahore",
+     event: "Duleep Singh completes the Samadhi of Ranjit Singh",
+     place: "beside the Badshahi Mosque",
+     scene: "A white coral REEF of marble grows over Ranjit Singh's ashes and becomes his finished samadhi."}
+  - {year: 1849, peg: rope, confidence: medium, source: "WP: Timeline of Lahore",
+     event: "Lahore Chronicle, the city's first English newspaper, starts",
+     scene: "A ROPE of freshly printed paper unwinds from the first press of the Lahore Chronicle."}
+  - {year: 1859, peg: elbow, confidence: medium, source: "WP: Timeline of Lahore",
+     event: "Freemasons build their Masonic Temple in Anarkali",
+     place: "Anarkali",
+     scene: "A Freemason's ELBOW pushes the square cornerstone into place for the new Masonic Temple in Anarkali."}
+  - {year: 1861, peg: jet, confidence: medium, source: "WP: History of Lahore",
+     event: "Thornton publishes History and Antiquities of Lahore, the first British guide to the city",
+     scene: "Thornton's guidebook flies around Lahore on a JET and drops a page on every monument for British visitors."}
+  - {year: 1862, peg: chain, confidence: medium, source: "WP: Bagh-e-Jinnah, Lahore",
+     event: "Lawrence Hall is built, and the first tree goes into Lawrence Gardens",
+     place: "Lawrence Gardens",
+     scene: "A CHAIN of workers passes bricks to build Lawrence Hall and lowers the first tree into Lawrence Gardens."}
+  - {year: 1864, peg: cherry, confidence: high, source: "WP: Tollinton Market (20 Jan)",
+     event: "Great Punjab Exhibition opens in a new timber and brick hall",
+     place: "Tollinton Market",
+     scene: "A giant CHERRY sits on a velvet stand as the Great Punjab Exhibition opens in its new timber hall."}
+  - {year: 1865, peg: jelly, confidence: high, source: "WP: Lahore Museum",
+     event: "Lahore Museum is founded in the exhibition hall",
+     place: "Tollinton Market",
+     scene: "Curators pour the exhibition leftovers into JELLY moulds and set them as the first Lahore Museum."}
+  - {year: 1865, peg: jelly, confidence: medium, source: "SikhiWiki; Diamond (UCSB journal) (21 Jan)",
+     event: "Leitner founds the Anjuman-i-Punjab society for vernacular literature",
+     scene: "Leitner stirs a pot of JELLY into Urdu and Punjabi letters and founds the Anjuman-i-Punjab."}
+  - {year: 1866, peg: judge, confidence: high, source: "WP: Quaid-e-Azam Library; Bagh-e-Jinnah",
+     event: "Montgomery Hall is completed in Lawrence Gardens",
+     place: "Lawrence Gardens",
+     scene: "A JUDGE in a white wig waltzes alone across the floor of the new Montgomery Hall."}
+  - {year: 1867, peg: jockey, confidence: medium, source: "WP: Samadhi of Ranjit Singh; History of Lahore",
+     event: "Nur Ahmad Chishti publishes his Urdu survey of Lahore's monuments",
+     scene: "A JOCKEY gallops from tomb to shrine while Nur Ahmad Chishti writes each one into his Urdu book."}
+  - {year: 1870, peg: goose, confidence: high, source: "WP: Zamzama (Latif)",
+     event: "Zamzama gun is set at the Lahore Museum gate for the Duke of Edinburgh's visit",
+     place: "Lahore Museum",
+     scene: "A GOOSE hauls the huge Zamzama gun to the museum gate in time for the Duke of Edinburgh."}
+  - {year: 1872, peg: coin, confidence: high, source: "WP: The Civil and Military Gazette",
+     event: "Civil and Military Gazette newspaper is founded",
+     scene: "A COIN press stamps out the first pages of the Civil and Military Gazette in Lahore."}
+  - {year: 1874, peg: car, confidence: medium, source: "The News (Kamran); Rekhta catalogue",
+     event: "Anjuman-i-Punjab holds mushairas on set topics, the start of the new Urdu nature poem",
+     scene: "Poets arrive by CAR at the Anjuman hall and read nature poems on a set topic instead of old love lyrics."}
+  - {year: 1876, peg: cage, confidence: medium, source: "WP: Government College, Lahore (moved 1876; built 1877)",
+     event: "Government College moves into its Gothic building with a tall tower",
+     scene: "Government College students break out of a CAGE of rented houses into their new Gothic tower."}
+  - {year: 1881, peg: foot, confidence: high, source: "WP: The Tribune (India) (2 Feb)",
+     event: "Dyal Singh Majithia founds The Tribune newspaper in Lahore",
+     scene: "Dyal Singh kicks the first bundle of The Tribune off the press with his FOOT."}
+  - {year: 1882, peg: oven, confidence: high, source: "WP: The Civil and Military Gazette",
+     event: "Rudyard Kipling starts work at the Civil and Military Gazette",
+     scene: "Young Kipling bakes his first news stories in the OVEN-hot newsroom of the Civil and Military Gazette."}
+  - {year: 1886, peg: fish, confidence: medium, source: "WP: Timeline of Lahore",
+     event: "Khalsa Akhbar Lahore, a Punjabi newspaper, starts",
+     scene: "A FISH wraps itself in the first Gurmukhi pages of the Khalsa Akhbar Lahore."}
+  - {year: 1887, peg: fox, confidence: high, source: "WP: General Post Office, Lahore",
+     event: "General Post Office is built on the Mall for Queen Victoria's Golden Jubilee",
+     place: "the Mall",
+     scene: "A FOX carries a sack of letters into the new domed General Post Office built for the queen's jubilee."}
+  - {year: 1887, peg: fox, confidence: medium, source: "Exeter Cast in Stone database",
+     event: "Statue of John Lawrence with pen and sword asks Lahore which one it chooses",
+     place: "opposite the High Court",
+     scene: "A FOX tugs at the bronze sword of the new John Lawrence statue, but the pen stays in his other hand."}
+  - {year: 1890, peg: bees, confidence: high, source: "WP: Lahore Museum (3 Feb)",
+     event: "Prince Albert Victor lays the foundation stone of the Jubilee Museum",
+     place: "the Mall",
+     scene: "BEES swarm over the foundation stone that Prince Albert Victor lays for the new Jubilee Museum."}
+  - {year: 1890, peg: bees, confidence: high, source: "WP: Aitchison College",
+     event: "Aitchison College's main building is completed",
+     place: "Aitchison College",
+     scene: "BEES build domes of wax on Aitchison College's new main building until it stands complete."}
+  - {year: 1891, peg: boot, confidence: high, source: "WP: Tomb of Anarkali",
+     event: "St James church leaves Anarkali's tomb, which becomes the Punjab Record Office",
+     place: "Anarkali's tomb",
+     scene: "A BOOT kicks the congregation out of Anarkali's tomb, and clerks stack Punjab records on the altar."}
+  - {year: 1892, peg: piano, confidence: medium, source: "WP: History of Lahore",
+     event: "Syad Muhammad Latif publishes his history of Lahore",
+     scene: "Latif plays the history of Lahore on a PIANO, one key for each monument in his new book."}
+  - {year: 1898, peg: beehive, confidence: medium, source: "WP: Cathedral Church of the Resurrection",
+     event: "Two towers with tall spires are added to the Anglican cathedral",
+     place: "the Mall",
+     scene: "A tall BEEHIVE grows on each cathedral tower until two spires rise over the Mall."}
+  - {year: 1900, peg: sauce, confidence: high, source: "WP: Bradlaugh Hall (30 Oct)",
+     event: "Surendranath Banerjee dedicates Bradlaugh Hall",
+     place: "Bradlaugh Hall",
+     scene: "Surendranath Banerjee breaks a bottle of SAUCE on the plaque and dedicates Bradlaugh Hall."}
+  - {year: 1902, peg: sun, confidence: medium, source: "Daily Times; Dawn (statues of Lahore)",
+     event: "Marble statue of Queen Victoria is set under the Charing Cross pavilion",
+     place: "Charing Cross",
+     scene: "The SUN melts into marble and sets as a seated Queen Victoria under the Charing Cross pavilion."}
+  - {year: 1912, peg: tongue, confidence: high, source: "WP: Queen Mary College, Lahore",
+     event: "Queen Mary College moves to a campus designed by Bhai Ram Singh",
+     scene: "A TONGUE of red stone rolls out from Bhai Ram Singh's drawing board and becomes Queen Mary College."}
+  - {year: 1928, peg: knife, confidence: low, source: "WP: Timeline of Lahore",
+     event: "An armoury museum opens in Lahore Fort",
+     place: "Lahore Fort",
+     scene: "A KNIFE leads a row of Sikh swords and shields into the new armoury museum in the fort."}
+  - {year: 1929, peg: knob, confidence: medium, source: "WP: Husn Ka Daku; A. R. Kardar",
+     event: "Husn Ka Daku, the first film of the Ravi Road studios, is released",
+     place: "Ravi Road",
+     scene: "Kardar turns the KNOB of his camera on Ravi Road and shoots the first studio film of Lahore."}
+  - {year: 1932, peg: moon, confidence: high, source: "WP: Hazuri Bagh (19 July)",
+     event: "Lightning brings down the top storey of the Hazuri Bagh Baradari",
+     place: "Hazuri Bagh",
+     scene: "The MOON hurls a lightning bolt at the Hazuri Bagh Baradari, and its top storey falls."}
+  - {year: 1937, peg: mug, confidence: medium, source: "The News; Radio Pakistan chronology (16 Dec)",
+     event: "Lahore radio station goes on air from a room in the YMCA",
+     place: "YMCA, the Mall",
+     scene: "The governor speaks into a MUG-shaped microphone in the YMCA, and Lahore's radio station goes on air."}
+  - {year: 1940, peg: horse, confidence: medium, source: "WP: Timeline of Lahore",
+     event: "Nawa-i-Waqt Urdu newspaper starts",
+     scene: "A HORSE gallops the first copies of Nawa-i-Waqt through the city gates."}
+  - {year: 1942, peg: rhino, confidence: high, source: "WP: Khandaan (1942 film); Friday Times (Pancholi)",
+     event: "Pancholi's Lahore studio releases Khandaan, Noor Jehan's first hit as a leading lady",
+     place: "Pancholi Art Studio, Ferozepur Road",
+     scene: "A RHINO charges out of the Pancholi studio gate on Ferozepur Road with young Noor Jehan, the new star of Khandaan, on its back."}
+  - {year: 1943, peg: ram, confidence: medium, source: "Friday Times: Pancholi Art Studio",
+     event: "Pancholi's Lahore studio releases the film Poonji",
+     place: "Pancholi Art Studio, Ferozepur Road",
+     scene: "A RAM butts open the cash box of Pancholi's studio, and the film Poonji, 'capital', rolls out into Lahore's cinemas."}
+  - {year: 1944, peg: warrior, confidence: high, source: "WP: Hamid Nizami; Punjab digital library (July 1944)",
+     event: "Nawa-i-Waqt becomes a daily newspaper in Lahore",
+     scene: "A WARRIOR stamps 'DAILY' on the masthead of Nawa-i-Waqt, and Lahore gets the paper every morning."}
+  # economy
+  - {year: 1880, peg: vase, confidence: high, source: "WP: Faletti's Hotel",
+     event: "Giovanni Faletti opens Faletti's Hotel",
+     scene: "Giovanni Faletti places a VASE of roses on the desk and opens his hotel to the first guests."}
+  - {year: 1896, peg: peach, confidence: high, source: "WP: Lala Harkishen Lal; Dawn; LIC history",
+     event: "Bharat Insurance Company is founded in Lahore",
+     scene: "A PEACH signs the first insurance policy of the Bharat Insurance Company in Lahore."}
+  - {year: 1912, peg: tongue, confidence: high, source: "WP: Lahore Electric Supply Company (Feb)",
+     event: "Harkishen Lal founds the Lahore Electric Supply Company",
+     scene: "A TONGUE of electric spark leaps from Harkishen Lal's new company and lights the city lamps."}
+  - {year: 1920, peg: nose, confidence: high, source: "WP: Tollinton Market",
+     event: "Ganga Ram turns the old exhibition hall into Tollinton Market",
+     place: "Tollinton Market",
+     scene: "A giant NOSE sniffs fresh fruit as Ganga Ram turns the old exhibition hall into a covered market."}
+  - {year: 1923, peg: gnome, confidence: medium, source: "WP: Hailey College of Commerce",
+     event: "Northern India Chamber of Commerce is founded in Lahore",
+     scene: "A GNOME banker bangs his gavel and opens the first meeting of the Northern India Chamber of Commerce."}
+  - {year: 1928, peg: knife, confidence: medium, source: "WP: A. R. Kardar; Playart Phototone",
+     event: "Kardar and Ismail found the United Players Corporation film studio on Ravi Road",
+     place: "Ravi Road",
+     scene: "Kardar cuts his last savings with a KNIFE and builds a film studio on Ravi Road near Bhati Gate."}
+  # society
+  - {year: 1839, peg: map, confidence: medium, source: "Tribune India; Lamp magazine (28 June)",
+     event: "Four queens and seven slave girls burn on Ranjit Singh's pyre",
+     place: "beside the Badshahi Mosque",
+     scene: "A burning MAP of the Punjab becomes the pyre on which four queens and seven slave girls die with Ranjit Singh."}
+  - {year: 1849, peg: rope, confidence: medium, source: "WP: Forman Christian College",
+     event: "Missionary Charles Forman settles in Lahore and opens the Rang Mahal mission school",
+     place: "Rang Mahal",
+     scene: "Charles Forman climbs down a ROPE into the Rang Mahal courtyard and starts teaching boys there."}
+  - {year: 1851, peg: wallet, confidence: medium, source: "Dawn; Friday Times (1851-52)",
+     event: "British troops leave the unhealthy Anarkali cantonment for a new cantonment at Mian Mir",
+     place: "Mian Mir",
+     scene: "The army pays from a fat WALLET to march its troops out of Anarkali to the new Mian Mir cantonment."}
+  - {year: 1861, peg: jet, confidence: medium, source: "Friday Times: cantonment and disease",
+     event: "Cholera kills hundreds of Europeans at Mian Mir cantonment",
+     place: "Mian Mir",
+     scene: "A JET of foul water sprays through the Mian Mir barracks, and cholera kills hundreds of soldiers."}
+  - {year: 1864, peg: cherry, confidence: high, source: "WP: Forman Christian College",
+     event: "Charles Forman founds the Mission College, later Forman Christian College",
+     scene: "Charles Forman plants a CHERRY tree, and its fruit grows into the Mission College."}
+  - {year: 1869, peg: ship, confidence: medium, source: "WP: University of the Punjab",
+     event: "Punjab University College is founded in Lahore",
+     scene: "A SHIP of scholars docks at Lahore and unloads the Punjab University College."}
+  - {year: 1870, peg: goose, confidence: disputed, source: "WP: Oriental College (infobox 1870; text 1876)",
+     event: "Oriental College is founded",
+     scene: "A GOOSE writes Sanskrit and Arabic letters with its quill at the first class of the Oriental College."}
+  - {year: 1872, peg: coin, confidence: high, source: "WP: Lahore Zoo",
+     event: "Lahore Zoo starts with an aviary that Lala Mela Ram gives to the city",
+     place: "Lawrence Gardens",
+     scene: "Lala Mela Ram drops a COIN into each birdcage of the aviary he gives to the city, and the zoo begins."}
+  - {year: 1878, peg: cave, confidence: high, source: "WP: Lahore Gymkhana Club; Quaid-e-Azam Library (1 May)",
+     event: "Lahore and Mian Mir Institute club (later the Lahore Gymkhana) is founded",
+     place: "Lawrence Gardens",
+     scene: "British officers turn a CAVE under Montgomery Hall into their new club room and cricket pavilion."}
+  - {year: 1882, peg: oven, confidence: medium, source: "UVAS history",
+     event: "Veterinary school opens in Lahore, later the Punjab Veterinary College",
+     scene: "A vet warms a sick calf by an OVEN in the first classroom of the Lahore veterinary school."}
+  - {year: 1883, peg: foam, confidence: medium, source: "WP: Timeline of Lahore",
+     event: "Central Model School is founded",
+     scene: "Pupils wash a giant slate with FOAM on the first day of the Central Model School."}
+  - {year: 1884, peg: fairy, confidence: high, source: "WP: Punjab Public Library (8 Nov)",
+     event: "Punjab Public Library opens",
+     scene: "A FAIRY taps each shelf with her wand and fills the new Punjab Public Library with books."}
+  - {year: 1885, peg: waffle, confidence: low, source: "WP: Bagh-e-Jinnah, Lahore",
+     event: "Cricket ground in Lawrence Gardens starts",
+     place: "Lawrence Gardens",
+     scene: "A batsman hits a WAFFLE for six on the first cricket ground in Lawrence Gardens."}
+  - {year: 1886, peg: fish, confidence: high, source: "WP: Aitchison College (2 Jan)",
+     event: "Punjab Chiefs' College, soon Aitchison College, opens for the sons of chiefs",
+     place: "Aitchison College",
+     scene: "Young princes in turbans ride a giant FISH through the gate of the new Chiefs' College."}
+  - {year: 1886, peg: fish, confidence: high, source: "WP: Islamia College Lahore (1 June)",
+     event: "Arya Samaj opens the Dayanand Anglo-Vedic (DAV) school",
+     scene: "Arya Samaj teachers pull a FISH of Vedic verses from the well and start the first DAV school class."}
+  - {year: 1892, peg: piano, confidence: medium, source: "WP: Islamia College Lahore (category); AHI",
+     event: "Anjuman-i-Himayat-i-Islam opens Islamia College",
+     scene: "A PIANO plays the first bell of Islamia College, the Anjuman's new college for Muslim students."}
+  - {year: 1906, peg: sushi, confidence: disputed, source: "Friday Times 1906; Dawn 1905",
+     event: "Mian Mir cantonment takes the name Lahore Cantonment",
+     place: "Mian Mir",
+     scene: "A chef writes 'Lahore Cantonment' in SUSHI rice over the old Mian Mir signboard."}
+  - {year: 1908, peg: sofa, confidence: high, source: "WP: Queen Mary College, Lahore (10 Dec)",
+     event: "Victoria May Girls High School (later Queen Mary College) opens for the daughters of chiefs",
+     scene: "Chiefs' daughters sit on a velvet SOFA in a rented house on Hall Road for the first class of their school."}
+  - {year: 1908, peg: sofa, confidence: medium, source: "WP: Timeline of Lahore",
+     event: "Dyal Singh Trust Library opens",
+     scene: "Readers sink into a SOFA among the books of the new Dyal Singh Trust Library."}
+  - {year: 1910, peg: dice, confidence: medium, source: "WP: Dayal Singh College, Lahore",
+     event: "Dyal Singh College opens with money from Dyal Singh Majithia's trust",
+     scene: "Trustees roll DICE made of Dyal Singh's gold and open a college with his fortune."}
+  - {year: 1913, peg: tomb, confidence: high, source: "WP: Kinnaird College for Women",
+     event: "Zenana Bible and Medical Mission starts Kinnaird College for women",
+     scene: "Young women climb out of a TOMB of seclusion into the first classroom of Kinnaird College."}
+  - {year: 1921, peg: ant, confidence: medium, source: "WP: Bhagat Singh (National College)",
+     event: "Lala Lajpat Rai founds the National College for non-cooperating students",
+     scene: "An ANT colony of students leaves the government colleges and marches into Lajpat Rai's National College."}
+  - {year: 1921, peg: ant, confidence: low, source: "WP: Timeline of Lahore",
+     event: "Mughalpura Technical College (later the engineering university) is founded",
+     place: "Mughalpura",
+     scene: "An engineer ANT builds a tiny steam engine in the first workshop of the Mughalpura Technical College."}
+  - {year: 1922, peg: nun, confidence: medium, source: "WP: Model Town, Lahore (plans shown Dec)",
+     event: "Dewan Khem Chand's cooperative society starts Model Town as a garden suburb",
+     place: "Model Town",
+     scene: "A NUN plants a ring of gardens and a round road, and the cooperative suburb of Model Town begins."}
+  - {year: 1922, peg: nun, confidence: high, source: "WP: Lahore College for Women University",
+     event: "Sir Ganga Ram High School, later Lahore College for Women, opens with sixty students",
+     scene: "A NUN rings the bell on Hall Road for the first sixty girls of Ganga Ram's new school."}
+  - {year: 1924, peg: hanger, confidence: high, source: "WP: Lahore Race Club (18 Jan)",
+     event: "Lahore Race Club is incorporated",
+     scene: "A jockey's silks hang on a HANGER at the new Lahore Race Club as the first race starts."}
+  - {year: 1926, peg: nacho, confidence: medium, source: "WP: Bhagat Singh; People's Democracy (Oct)",
+     event: "A bomb explodes in the Dussehra crowd in Lahore",
+     scene: "A NACHO cart explodes in the Dussehra crowd, and the police later arrest Bhagat Singh for the bomb."}
+  - {year: 1927, peg: ink, confidence: high, source: "WP: Hailey College of Commerce (4 March)",
+     event: "Hailey College of Commerce opens in Nabha House",
+     scene: "Clerks dip pens in INK for the first bookkeeping lesson of the Hailey College of Commerce."}
+  - {year: 1927, peg: ink, confidence: medium, source: "Dawn (15 Aug); Daily Times",
+     event: "Ganga Ram's ashes are buried in his samadhi on Ravi Road",
+     place: "Ravi Road",
+     scene: "Thousands watch as Ganga Ram's ashes go into a marble urn sealed with black INK on Ravi Road."}
+  - {year: 1929, peg: knob, confidence: high, source: "WP: Ilm-ud-Din; ThePrint (6 April)",
+     event: "Ilm-ud-Din stabs the publisher Rajpal to death in his Lahore shop",
+     scene: "Ilm-ud-Din pushes open the shop door by its KNOB and stabs the publisher Rajpal."}
+  - {year: 1929, peg: knob, confidence: high, source: "WP: Bhagat Singh (15 April)",
+     event: "Police find the HSRA bomb factory in Lahore and arrest Sukhdev",
+     scene: "A police officer turns a KNOB, and the door opens on the secret bomb workshop of the revolutionaries."}
+  - {year: 1929, peg: knob, confidence: medium, source: "WP: Ilm-ud-Din; ThePrint (Nov)",
+     event: "Huge crowds bury the hanged Ilm-ud-Din in Miani Sahib graveyard",
+     place: "Miani Sahib",
+     scene: "A huge crowd passes Ilm-ud-Din's coffin hand to hand, its brass KNOB shining, into Miani Sahib graveyard."}
+  - {year: 1938, peg: movie, confidence: high, source: "WP: Javed Manzil; Tomb of Allama Iqbal (21 April)",
+     event: "Iqbal dies at Javed Manzil and is buried beside the Badshahi Mosque",
+     place: "Hazuri Bagh",
+     scene: "A MOVIE projector shows Iqbal's verses on the Badshahi Mosque wall as he is buried at its foot."}
+  - {year: 1940, peg: horse, confidence: high, source: "WP: Forman Christian College",
+     event: "Forman Christian College moves to its campus on the Lahore canal",
+     place: "Lahore canal",
+     scene: "A HORSE pulls the college bell along the canal bank to Forman Christian College's new campus."}
+  - {year: 1944, peg: warrior, confidence: medium, source: "WP: Sir Ganga Ram Hospital, Lahore",
+     event: "Ganga Ram's family opens the Balak Ram Medical College",
+     scene: "A WARRIOR hangs up his shield and takes a stethoscope at the new Balak Ram Medical College."}
+world_refs:
+  - {year: 1799, event: "Ranjit Singh takes Lahore from the Bhangi chiefs", cell: south_asia_politics_1500_1800}
+  - {year: 1801, event: "Ranjit Singh is proclaimed Maharaja of Punjab at Lahore", cell: south_asia_politics_1800_1945}
+  - {year: 1813, event: "Shah Shuja gives Ranjit Singh the Koh-i-Noor diamond", cell: south_asia_politics_1800_1945}
+  - {year: 1839, event: "Maharaja Ranjit Singh dies at Lahore", cell: south_asia_politics_1800_1945}
+  - {year: 1840, event: "Kharak Singh dies; Nau Nihal Singh is killed by a falling archway", cell: south_asia_politics_1800_1945}
+  - {year: 1843, event: "Sher Singh is shot; the child Duleep Singh becomes Maharaja", cell: south_asia_politics_1800_1945}
+  - {year: 1846, event: "Treaty of Lahore", cell: south_asia_politics_1800_1945}
+  - {year: 1846, event: "Treaty of Bhyroval puts a British Resident in charge at Lahore", cell: south_asia_politics_1800_1945}
+  - {year: 1849, event: "Dalhousie annexes the Punjab", cell: south_asia_politics_1800_1945}
+  - {year: 1859, event: "Upper Bari Doab Canal opens", cell: south_asia_science_1800_1945}
+  - {year: 1860, event: "Lahore Medical School opens", cell: south_asia_science_1800_1945}
+  - {year: 1864, event: "Government College opens in Lahore", cell: south_asia_society_1800_1945}
+  - {year: 1875, event: "Mayo School of Art opens under Lockwood Kipling", cell: south_asia_arts_1800_1945}
+  - {year: 1877, event: "Arya Samaj is founded in Lahore", cell: south_asia_religion_1800_1945}
+  - {year: 1879, event: "Lahore Singh Sabha", cell: south_asia_religion_1800_1945}
+  - {year: 1882, event: "University of the Punjab is founded", cell: south_asia_society_1800_1945}
+  - {year: 1887, event: "Dev Samaj founded in Lahore", cell: south_asia_religion_1800_1945}
+  - {year: 1894, event: "Lahore Museum's present building opens", cell: south_asia_arts_1800_1945}
+  - {year: 1894, event: "Punjab National Bank is registered in Lahore", cell: south_asia_economy_1800_1945}
+  - {year: 1895, event: "Punjab National Bank opens for business", cell: south_asia_economy_1800_1945}
+  - {year: 1901, event: "Paluskar's Gandharva Mahavidyalaya opens in Lahore", cell: south_asia_arts_1800_1945}
+  - {year: 1901, event: "People's Bank of India founded in Lahore", cell: south_asia_economy_1800_1945}
+  - {year: 1905, event: "Kangra earthquake (about 25 dead in Lahore)", cell: south_asia_society_1800_1945}
+  - {year: 1907, event: "Lala Lajpat Rai and Ajit Singh are deported", cell: south_asia_politics_1800_1945}
+  - {year: 1908, event: "Mirza Ghulam Ahmad dies in Lahore", cell: south_asia_religion_1800_1945}
+  - {year: 1909, event: "Iqbal recites Shikwa in Lahore", cell: south_asia_arts_1800_1945}
+  - {year: 1913, event: "Iqbal recites Jawab-e-Shikwa at Mochi Gate", cell: south_asia_arts_1800_1945}
+  - {year: 1914, event: "Lahore Ahmadiyya splits from the Qadian group", cell: south_asia_religion_1800_1945}
+  - {year: 1915, event: "Lahore Conspiracy Case: Kartar Singh Sarabha is hanged", cell: south_asia_politics_1800_1945}
+  - {year: 1920, event: "Chughtai shows at the Punjab Fine Art Society", cell: south_asia_arts_1800_1945}
+  - {year: 1924, event: "Daughters of Today, first silent film from Lahore", cell: south_asia_arts_1800_1945}
+  - {year: 1928, event: "Lala Lajpat Rai dies after a lathi charge in Lahore", cell: south_asia_politics_1800_1945}
+  - {year: 1928, event: "Bhagat Singh and Rajguru shoot Saunders in Lahore", cell: south_asia_politics_1800_1945}
+  - {year: 1929, event: "Jatin Das dies on hunger strike in Lahore jail", cell: south_asia_politics_1800_1945}
+  - {year: 1929, event: "Lahore Congress adopts complete independence", cell: south_asia_politics_1800_1945}
+  - {year: 1929, event: "Majlis-e-Ahrar-e-Islam is founded at Lahore", cell: south_asia_religion_1800_1945}
+  - {year: 1931, event: "Bhagat Singh, Sukhdev and Rajguru are hanged in Lahore", cell: south_asia_politics_1800_1945}
+  - {year: 1932, event: "Heer Ranjha, first Punjabi talkie, made in Lahore", cell: south_asia_arts_1800_1945}
+  - {year: 1935, event: "Sikhs demolish the Shahidganj mosque", cell: south_asia_religion_1800_1945}
+  - {year: 1939, event: "Halqa-e-Arbab-e-Zauq is founded in Lahore", cell: south_asia_arts_1800_1945}
+  - {year: 1940, event: "Lahore Resolution", cell: south_asia_politics_1800_1945}
+  - {year: 1940, event: "Police fire on Khaksar marchers in Lahore", cell: south_asia_politics_1800_1945}
+  - {year: 1941, event: "Amrita Sher-Gil dies in Lahore", cell: south_asia_arts_1800_1945}
+  - {year: 1941, event: "Pancholi's Lahore film Khazanchi", cell: south_asia_arts_1800_1945}
+  - {year: 1941, event: "Maududi founds Jamaat-e-Islami at Lahore", cell: south_asia_religion_1800_1945}
+out_refs:
+  - {year: 1838, event: "Duleep Singh is born in Lahore Fort", reason: "royal birth"}
+  - {year: 1841, event: "Sher Singh is crowned in Lahore Fort", reason: "accession"}
+  - {year: 1844, event: "Hira Singh is killed as he flees Lahore with the treasury", reason: "killed near Nekowal, about 20 km away; area unsure"}
+  - {year: 1847, event: "The British remove Rani Jindan from Lahore", reason: "court politics"}
+  - {year: 1898, event: "Punjab Legislative Council passes its first law", reason: "provincial government"}
+  - {year: 1923, event: "Unionist Party of Punjab is founded", reason: "provincial politics"}
+  - {year: 1926, event: "Punjab council grants women the vote", reason: "provincial law"}
+  - {year: 1937, event: "First Punjab Legislative Assembly sits at Council Hall", reason: "provincial government"}
+  - {year: 1942, event: "Punjab premier Sikandar Hayat Khan dies in Lahore", reason: "provincial government"}
+  - {year: 1946, event: "RAF airmen at Lahore join the strikes of the RAF in India", reason: "one station of an India-wide strike"}
