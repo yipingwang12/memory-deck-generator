@@ -1,0 +1,958 @@
+# City: Manila x 1946 to the present (Quezon City as capital, Metro Manila and its cities, the CCP and PICC,
+# Diliman and the funeral march, the LRT and MRT, Makati, Ortigas and Bonifacio Global City, the bombings and
+# fires, the casinos of Entertainment City, the 2023 Post Office fire, the floods). DRAFT 2026-12-03.
+# Area: Metro Manila (17 local government units) and Manila Bay by the city. Cavite, Corregidor, Bataan, Bulacan
+# (Philippine Arena), Rizal (Antipolo) and Subic are OUT. Rules: cities.md, then policy.md. Grouped by theme.
+# The Republic is seated in the city: national laws, cabinets, elections, inaugurations -> out_refs. City
+# government, cityhood laws, buildings, transit and main-stage events (riots, bombs, mass marches) are IN.
+# World-grid events (independence at Luneta, EDSA, LRT Line 1, Ondoy, papal Masses) -> world_refs.
+# Dates: memory pass + web check (Wikipedia at wikipedia.org; 16 searches; news outlets for 2023-2025 events).
+# A building or line -> its opening to the public; a phase -> its start. Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1946, peg: roach, confidence: high, source: "WP: Mayor of Manila (list)",
+     event: "Valeriano Fugoso becomes appointed mayor of Manila",
+     place: "Manila City Hall",
+     scene: "Valeriano Fugoso rides a giant ROACH up the steps of the bombed Manila City Hall and takes the mayor's chair."}
+  - {year: 1947, peg: rock, confidence: high, source: "WP: Pasay (Republic Act signed June 1947)",
+     event: "Pasay becomes a chartered city with the name Rizal City",
+     place: "Pasay town hall",
+     scene: "Workers carve 'Rizal City' into a huge ROCK at the Pasay town hall, and the town becomes a chartered city."}
+  - {year: 1948, peg: reef, confidence: high, source: "WP: Quezon City (capital 1948-1976)",
+     event: "A national law makes Quezon City the capital of the Philippines in place of Manila",
+     place: "Diliman, Quezon City",
+     scene: "A coral REEF of government desks rises out of the Diliman fields and drags the capital title away from Manila."}
+  - {year: 1948, peg: reef, confidence: high, source: "WP: Mayor of Manila (list)",
+     event: "Manuel de la Fuente becomes appointed mayor of Manila",
+     place: "Manila City Hall",
+     scene: "Manuel de la Fuente snorkels over a REEF that grows on the City Hall clock tower and claims the mayor's sash."}
+  - {year: 1949, peg: rope, confidence: high, source: "WP: Fort Bonifacio (May 1949)",
+     event: "The United States hands Fort William McKinley over to the Philippine government",
+     place: "Fort McKinley, Taguig",
+     scene: "An American officer passes a ROPE tied to the Fort McKinley gate to a Filipino general, who pulls the whole fort into Philippine hands."}
+  - {year: 1950, peg: lasso, confidence: high, source: "WP: Pasay (renamed June 1950)",
+     event: "Rizal City takes back its old name and becomes Pasay City",
+     place: "Pasay City Hall",
+     scene: "A cowboy LASSO pulls the 'Rizal City' sign off the Pasay city hall and drops the old name Pasay back in place."}
+  - {year: 1952, peg: lion, confidence: high, source: "WP: Mayor of Manila (elective from 1952)",
+     event: "Arsenio Lacson becomes the first elected mayor of Manila",
+     place: "Manila City Hall",
+     scene: "A roaring LION carries Arsenio Lacson on its back into Manila City Hall as the first mayor the voters choose."}
+  - {year: 1954, peg: lawyer, confidence: high, source: "WP: List of mayors of Quezon City",
+     event: "Norberto Amoranto becomes mayor of Quezon City; he stays in office until the capital moves back",
+     place: "Quezon City Hall",
+     scene: "A LAWYER in a black robe swears in Norberto Amoranto as Quezon City mayor and stamps 'twenty-two years' on his file."}
+  - {year: 1957, peg: log, confidence: medium, source: "Inquirer, WP: Fort McKinley renamed 1957",
+     event: "Fort McKinley becomes Fort Bonifacio, the Philippine Army headquarters",
+     place: "Fort Bonifacio, Taguig",
+     scene: "Soldiers saw a giant LOG into a new gate sign that reads Fort Bonifacio and nail it over McKinley's old name."}
+  - {year: 1962, peg: chain, confidence: high, source: "WP: Mayor of Manila; Arsenio Lacson",
+     event: "Mayor Lacson dies in office, and vice mayor Antonio Villegas becomes mayor of Manila",
+     place: "Manila Hotel",
+     scene: "A heavy CHAIN of office slips from Lacson's neck at the Manila Hotel and wraps itself around Antonio Villegas."}
+  - {year: 1962, peg: chain, confidence: high, source: "WP: Caloocan (cityhood February 1962)",
+     event: "Caloocan becomes a city after a plebiscite",
+     place: "Caloocan Monumento",
+     scene: "Caloocan voters link a long CHAIN of ballots around the Monumento circle until it locks into a city charter."}
+  - {year: 1971, peg: cat, confidence: high, source: "WP: Diliman Commune",
+     event: "Diliman Commune: students and faculty barricade the UP Diliman campus for nine days against police",
+     place: "UP Diliman",
+     scene: "Students drag a giant CAT across University Avenue in Diliman as a barricade, and police cannot enter the campus for nine days."}
+  - {year: 1972, peg: coin, confidence: high, source: "WP: Mayor of Manila (list)",
+     event: "Ramon Bagatsing becomes mayor of Manila; he survived the Plaza Miranda bomb",
+     place: "Manila City Hall",
+     scene: "Ramon Bagatsing walks on his artificial leg into City Hall and flips a gold COIN that lands on 'mayor'."}
+  - {year: 1972, peg: coin, confidence: high, source: "WP: Quezon City Hall (inaugurated January 1972)",
+     event: "The new Quezon City Hall opens on Elliptical Road",
+     place: "Elliptical Road, Quezon City",
+     scene: "A giant COIN rolls around Elliptical Road and stops upright to become the round seal of the new Quezon City Hall."}
+  - {year: 1975, peg: eagle, confidence: high, source: "WP: MMDA (referendum February 1975)",
+     event: "A referendum in the Manila towns approves the creation of Metro Manila",
+     place: "Manila and Rizal towns",
+     scene: "Voters in seventeen Manila towns drop their ballots into the beak of an EAGLE, and it says yes to Metro Manila."}
+  - {year: 1975, peg: eagle, confidence: high, source: "WP: MMDA (decree November 1975)",
+     event: "A presidential decree creates Metro Manila and the Metropolitan Manila Commission; Imelda Marcos is its governor",
+     place: "Metro Manila",
+     scene: "An EAGLE spreads its wings over seventeen towns and joins them into Metro Manila, with Imelda Marcos as governor on its back."}
+  - {year: 1976, peg: cage, confidence: high, source: "WP: Quezon City (decree June 1976)",
+     event: "A presidential decree makes Manila the capital again; Metro Manila is the seat of government",
+     place: "Manila",
+     scene: "A government CAGE full of ministries rolls out of Quezon City and back onto Manila, which is the capital again."}
+  - {year: 1976, peg: cage, confidence: high, source: "WP: PICC (opened for the IMF-World Bank meeting)",
+     event: "The IMF and World Bank hold their annual meetings at the new PICC",
+     place: "PICC, Pasay",
+     scene: "World bankers lock their money in an iron CAGE at the PICC during the IMF and World Bank meetings."}
+  - {year: 1978, peg: cave, confidence: high, source: "WP: Batasang Pambansa Complex (completed)",
+     event: "The Batasang Pambansa Complex for the national assembly is completed",
+     place: "Batasan Hills, Quezon City",
+     scene: "Builders carve the Batasang Pambansa assembly hall into the side of a hillside CAVE at Batasan Hills."}
+  - {year: 1980, peg: vase, confidence: high, source: "Time, CSM: ASTA bomb, PICC",
+     event: "A bomb explodes at the PICC as Marcos opens a travel agents' convention; eighteen people are hurt",
+     place: "PICC, Pasay",
+     scene: "A flower VASE on the PICC stage explodes near Marcos during the travel agents' convention and hurts eighteen delegates."}
+  - {year: 1983, peg: foam, confidence: high, source: "Inquirer, Rappler: funeral of Ninoy Aquino",
+     event: "About two million people follow Ninoy Aquino's coffin from Santo Domingo Church to Parañaque",
+     place: "Quezon Avenue to Roxas Boulevard",
+     scene: "A river of FOAM fills Quezon Avenue as two million mourners walk Ninoy Aquino's truck south to Parañaque."}
+  - {year: 1986, peg: fish, confidence: high, source: "WP: Mayor of Manila (OIC March 1986)",
+     event: "After EDSA, Mel Lopez becomes officer-in-charge mayor of Manila",
+     place: "Manila City Hall",
+     scene: "A FISH flops out of Bagatsing's chair at Manila City Hall, and Mel Lopez catches it as the new officer-in-charge."}
+  - {year: 1987, peg: fox, confidence: high, source: "enWP: ASEAN Summit (3rd summit, 14-15 Dec, Manila)",
+     event: "ASEAN leaders hold their summit in Manila under heavy guard",
+     place: "Manila",
+     scene: "A FOX guards the ASEAN leaders' summit hall in Manila, with warships watching from the bay."}
+  - {year: 1988, peg: fife, confidence: high, source: "WP: Mayor of Manila (elected 1988)",
+     event: "Mel Lopez wins the first local election after martial law and returns as mayor of Manila",
+     place: "Manila City Hall",
+     scene: "Mel Lopez plays a victory tune on a FIFE on the City Hall balcony after the first free local vote since martial law."}
+  - {year: 1990, peg: bees, confidence: high, source: "WP: MMDA (executive order January 1990)",
+     event: "An executive order replaces the Metropolitan Manila Commission with the Metro Manila Authority",
+     place: "Metro Manila",
+     scene: "A swarm of BEES chases the old Metro Manila Commission out of its office and builds the Metro Manila Authority in its place."}
+  - {year: 1992, peg: piano, confidence: high, source: "WP: Mayor of Manila (list)",
+     event: "Alfredo Lim, a former police general, becomes mayor of Manila",
+     place: "Manila City Hall",
+     scene: "Alfredo Lim slams his police badge on a PIANO at City Hall, and the keys play the mayor's oath."}
+  - {year: 1993, peg: palm, confidence: high, source: "WP: Makati-Taguig boundary dispute (filed November 1993)",
+     event: "Taguig files a case against Makati over Fort Bonifacio, and a thirty-year boundary dispute starts",
+     place: "Fort Bonifacio",
+     scene: "Taguig plants a PALM tree on the Fort Bonifacio fields and sues Makati for the shade, which starts a thirty-year land case."}
+  - {year: 1994, peg: bear, confidence: high, source: "WP: Mandaluyong (cityhood February 1994)",
+     event: "Mandaluyong becomes the first Metro Manila town to change into a city",
+     place: "Mandaluyong",
+     scene: "A BEAR climbs the Mandaluyong town hall and roars, and the town becomes Metro Manila's first new city."}
+  - {year: 1995, peg: bell, confidence: high, source: "WP: Makati (Republic Act January, plebiscite February 1995)",
+     event: "Makati becomes a city after a plebiscite",
+     place: "Makati City Hall",
+     scene: "Makati voters ring a huge BELL on Ayala Avenue, and the town becomes a city."}
+  - {year: 1995, peg: bell, confidence: high, source: "WP: Pasig (cityhood January 1995)",
+     event: "Pasig becomes a highly urbanized city",
+     place: "Pasig",
+     scene: "A church BELL floats down the Pasig River and rings until the old Rizal capital town becomes a city."}
+  - {year: 1995, peg: bell, confidence: high, source: "WP: Muntinlupa (cityhood March 1995)",
+     event: "Muntinlupa becomes a highly urbanized city",
+     place: "Muntinlupa",
+     scene: "A BELL in the Bilibid prison tower rings for the town outside, and Muntinlupa becomes a city."}
+  - {year: 1995, peg: bell, confidence: high, source: "WP: MMDA (Republic Act March 1995)",
+     event: "A law creates the Metropolitan Manila Development Authority (MMDA)",
+     place: "Metro Manila",
+     scene: "A traffic BELL on EDSA rings the start of the new MMDA, which takes over Metro Manila roads and garbage."}
+  - {year: 1996, peg: peach, confidence: high, source: "WP: Marikina (cityhood December 1996)",
+     event: "Marikina, the shoe town, becomes a city",
+     place: "Marikina",
+     scene: "A giant shoe stuffed with a PEACH kicks the Marikina town hall sign, and the town becomes a city."}
+  - {year: 1996, peg: peach, confidence: high, source: "enWP: APEC Philippines 1996 (ministers at PICC)",
+     event: "APEC ministers meet in Manila before the Subic leaders' meeting",
+     place: "PICC, Pasay",
+     scene: "APEC ministers share a PEACH at their Manila meeting before the leaders fly to Subic."}
+  - {year: 1997, peg: pig, confidence: high, source: "WP: Las Piñas (cityhood March 1997)",
+     event: "Las Piñas becomes a city",
+     place: "Las Piñas",
+     scene: "A PIG trots past the Bamboo Organ church and carries the city charter into the Las Piñas town hall."}
+  - {year: 1997, peg: pig, confidence: high, source: "WP: GSIS Building (completed May 1997)",
+     event: "The GSIS Building on reclaimed land in Pasay is completed; the Senate later moves in",
+     place: "GSIS Building, Pasay",
+     scene: "A PIG digs the foundations of the GSIS Building on reclaimed Pasay land, and senators follow it inside."}
+  - {year: 1998, peg: beehive, confidence: high, source: "WP: Parañaque (cityhood February 1998)",
+     event: "Parañaque becomes a city",
+     place: "Parañaque",
+     scene: "A BEEHIVE hangs over the Parañaque town hall, and its bees build a city charter out of wax."}
+  - {year: 1998, peg: beehive, confidence: high, source: "WP: Valenzuela (cityhood December 1998)",
+     event: "Valenzuela becomes a city",
+     place: "Valenzuela",
+     scene: "Factory workers in Valenzuela carry a giant BEEHIVE to the town hall, and the town becomes a city."}
+  - {year: 1998, peg: beehive, confidence: high, source: "WP: Mayor of Manila (March 1998)",
+     event: "Lito Atienza becomes mayor of Manila when Alfredo Lim resigns to run for president",
+     place: "Manila City Hall",
+     scene: "Alfredo Lim leaves a BEEHIVE on the mayor's desk, and Lito Atienza takes the desk and the honey."}
+  - {year: 2000, peg: sauce, confidence: high, source: "WP: Makati (Glorietta bomb May 2000)",
+     event: "A bomb explodes in Glorietta mall at Ayala Center",
+     place: "Glorietta, Makati",
+     scene: "A bottle of hot SAUCE explodes in the Glorietta food hall and blows out the mall windows."}
+  - {year: 2000, peg: sauce, confidence: high, source: "WP: Rizal Day bombings",
+     event: "Rizal Day bombings: five bombs in Metro Manila, one on an LRT train, kill twenty-two people",
+     place: "Blumentritt LRT station",
+     scene: "A bomb hidden in a SAUCE pot explodes inside an LRT car at Blumentritt on Rizal Day."}
+  - {year: 2001, peg: soda, confidence: high, source: "WP: Malabon (cityhood April 2001)",
+     event: "Malabon becomes a highly urbanized city",
+     place: "Malabon",
+     scene: "A fizzing SODA bottle floats down the Malabon fish canals and pops open a new city charter."}
+  - {year: 2004, peg: sewer, confidence: medium, source: "WP: Taguig (Republic Act, recount 2004); Philstar",
+     event: "A recount of the old plebiscite makes Taguig a city",
+     place: "Taguig",
+     scene: "Clerks pull old ballots out of a SEWER in Taguig, count them again, and find a yes for cityhood."}
+  - {year: 2005, peg: seal, confidence: high, source: "WP: Valentine's Day bombings",
+     event: "Valentine's Day bombing: a bomb on a bus on EDSA in Makati kills commuters",
+     place: "EDSA, Ayala Avenue",
+     scene: "A trained SEAL tosses a red ball into a bus on EDSA at Ayala, and the bus explodes on Valentine's Day."}
+  - {year: 2006, peg: sushi, confidence: high, source: "Philstar, Al Jazeera: Marine standoff",
+     event: "Marines under Colonel Querubin hold a standoff at their Fort Bonifacio headquarters",
+     place: "Marine headquarters, Fort Bonifacio",
+     scene: "Colonel Querubin barricades the Marine headquarters gate with a giant SUSHI roll and holds it against the army for hours."}
+  - {year: 2007, peg: ski, confidence: high, source: "WP: Navotas (cityhood June 2007)",
+     event: "Navotas becomes a highly urbanized city",
+     place: "Navotas",
+     scene: "A fisherman rides a SKI across the Navotas fish port and plants the new city flag on the pier."}
+  - {year: 2007, peg: ski, confidence: high, source: "WP: San Juan (plebiscite June 2007)",
+     event: "San Juan becomes a highly urbanized city",
+     place: "San Juan",
+     scene: "A SKI jumper launches off the Pinaglabanan shrine and lands San Juan in the list of cities."}
+  - {year: 2007, peg: ski, confidence: high, source: "WP: 2007 Batasang Pambansa bombing",
+     event: "A motorcycle bomb at the Batasang Pambansa kills Representative Wahab Akbar",
+     place: "Batasang Pambansa, Quezon City",
+     scene: "A motorcycle packed with explosives shoots off a SKI ramp at the Batasan south wing and kills Wahab Akbar."}
+  - {year: 2007, peg: ski, confidence: high, source: "WP: Mayor of Manila (list)",
+     event: "Alfredo Lim returns as mayor of Manila",
+     place: "Manila City Hall",
+     scene: "Alfredo Lim slides back into Manila City Hall on a SKI and takes the mayor's chair from Atienza."}
+  - {year: 2010, peg: dice, confidence: high, source: "WP: Manila hostage crisis",
+     event: "Rizal Park hostage crisis: a dismissed police officer seizes a Hong Kong tour bus; eight hostages die",
+     place: "Quirino Grandstand",
+     scene: "A dismissed policeman rolls a giant DICE on the bus floor at Quirino Grandstand, and eight Hong Kong hostages die."}
+  - {year: 2010, peg: dice, confidence: high, source: "WP: 2010 Bar exam bombing",
+     event: "A grenade explodes on Taft Avenue near De La Salle during the bar exams",
+     place: "Taft Avenue, Malate",
+     scene: "A grenade rolls like a DICE across Taft Avenue among bar examinees near De La Salle and explodes."}
+  - {year: 2013, peg: tomb, confidence: high, source: "WP: Million People March",
+     event: "Million People March: a crowd at Luneta protests the pork barrel scam",
+     place: "Rizal Park",
+     scene: "Protesters at Luneta bury a pig's pork barrel in a TOMB and call for the end of the pork barrel fund."}
+  - {year: 2013, peg: tomb, confidence: high, source: "WP: Timeline of Manila; Mayor of Manila",
+     event: "Former president Joseph Estrada becomes mayor of Manila",
+     place: "Manila City Hall",
+     scene: "Joseph Estrada climbs out of a TOMB of political defeat and sits down as the mayor of Manila."}
+  - {year: 2014, peg: tower, confidence: high, source: "WP: 2014 New Bilibid Prison raids",
+     event: "Raids on New Bilibid Prison find luxury cells of drug lords",
+     place: "New Bilibid Prison, Muntinlupa",
+     scene: "Raiders climb a watch TOWER at Bilibid and find drug lords in cells with jacuzzis and sound studios."}
+  - {year: 2015, peg: doll, confidence: high, source: "WP: APEC Philippines 2015 (November 2015)",
+     event: "APEC leaders meet in Pasay; Metro Manila closes roads for the summit",
+     place: "PICC, Pasay",
+     scene: "A giant DOLL of each APEC leader sits around the PICC table, and Roxas Boulevard closes for the summit."}
+  - {year: 2017, peg: dog, confidence: high, source: "WP: 2017 Resorts World Manila attack",
+     event: "A gunman sets the Resorts World casino on fire; thirty-seven people die of smoke",
+     place: "Resorts World, Pasay",
+     scene: "A gunman's DOG knocks over gasoline at the Resorts World casino tables, and the smoke kills thirty-seven people."}
+  - {year: 2017, peg: dog, confidence: high, source: "WP: 2017 ASEAN Summits (April and November)",
+     event: "ASEAN holds two summits in Metro Manila, at its fiftieth anniversary",
+     place: "PICC, Pasay",
+     scene: "A DOG carries the ASEAN golden anniversary banner into the PICC twice in one year."}
+  - {year: 2019, peg: tuba, confidence: high, source: "WP: Isko Moreno; Mayor of Manila",
+     event: "Isko Moreno defeats Estrada and becomes mayor of Manila",
+     place: "Manila City Hall",
+     scene: "Isko Moreno blows a TUBA on the City Hall steps and the sound pushes Estrada out of the mayor's office."}
+  - {year: 2022, peg: nun, confidence: high, source: "WP: Timeline of Manila (Honey Lacuna)",
+     event: "Honey Lacuna becomes the first woman mayor of Manila",
+     place: "Manila City Hall",
+     scene: "A NUN pins the mayor's badge on Honey Lacuna, the first woman to lead Manila."}
+  - {year: 2023, peg: gnome, confidence: high, source: "WP: Makati-Taguig boundary dispute",
+     event: "The Supreme Court gives Fort Bonifacio and the EMBO barangays to Taguig; Makati loses them",
+     place: "EMBO barangays",
+     scene: "A garden GNOME moves the boundary stones of the EMBO barangays from Makati to Taguig after the Supreme Court ruling."}
+  - {year: 2025, peg: nail, confidence: high, source: "Manila Bulletin, Philstar: Isko reclaims Manila",
+     event: "Isko Moreno wins again and returns as mayor of Manila",
+     place: "Manila City Hall",
+     scene: "Isko Moreno hammers his name plate back on the mayor's door with one NAIL and signs twenty orders on day one."}
+  - {year: 2025, peg: nail, confidence: high, source: "ABS-CBN, Philstar: Trillion Peso March",
+     event: "Trillion Peso March: crowds at the EDSA monument and Luneta protest flood-control corruption",
+     place: "People Power Monument, EDSA",
+     scene: "Protesters at the EDSA monument nail stolen flood-control money to a giant NAIL board and shout against corruption."}
+  - {year: 2025, peg: nail, confidence: medium, source: "Philstar Life, Inquirer: Mendiola clash",
+     event: "Rioters fight police near Mendiola after the anti-corruption rallies",
+     place: "Mendiola and Ayala Bridge",
+     scene: "Rioters pull a NAIL-studded barricade across Mendiola Street and throw stones at the police line."}
+  # science
+  - {year: 1946, peg: roach, confidence: high, source: "WP: Jones Bridge (rebuilt)",
+     event: "Jones Bridge over the Pasig is rebuilt after its destruction in the war",
+     place: "Jones Bridge, Pasig River",
+     scene: "A giant ROACH crawls across the broken Pasig piers and lays steel girders behind it to rebuild Jones Bridge."}
+  - {year: 1948, peg: reef, confidence: high, source: "WP: Ninoy Aquino International Airport (opened)",
+     event: "Manila International Airport opens on the old Nichols Field site",
+     place: "Pasay and Parañaque",
+     scene: "A plane lands on a flat coral REEF at old Nichols Field, and Manila International Airport opens for business."}
+  - {year: 1955, peg: lily, confidence: high, source: "WP: Veterans Memorial Medical Center",
+     event: "Veterans Memorial Medical Center opens in Quezon City",
+     place: "North Avenue, Quezon City",
+     scene: "A white LILY grows from each bed at the new Veterans Memorial Medical Center for wounded soldiers."}
+  - {year: 1958, peg: wolf, confidence: high, source: "WP: Makati CBD (Ayala Avenue completed)",
+     event: "Ayala Avenue, built on an old airport runway, is completed in Makati",
+     place: "Ayala Avenue, Makati",
+     scene: "A WOLF runs down the old Nielson airfield runway and paves Ayala Avenue with its claws."}
+  - {year: 1959, peg: elbow, confidence: high, source: "WP: EDSA (Republic Act April 1959)",
+     event: "Highway Fifty-Four gets the name Epifanio de los Santos Avenue (EDSA)",
+     place: "EDSA",
+     scene: "A huge ELBOW wipes the old number off the highway sign and paints 'Epifanio de los Santos Avenue' in its place."}
+  - {year: 1961, peg: jet, confidence: high, source: "WP: NAIA (terminal inaugurated September 1961)",
+     event: "The new international terminal of Manila International Airport opens",
+     place: "Manila airport",
+     scene: "A JET taxis up to the new glass terminal at Manila airport and cuts the opening ribbon with its wing."}
+  - {year: 1963, peg: gem, confidence: high, source: "WebSearch: Republic Act June 1963",
+     event: "Dewey Boulevard becomes Roxas Boulevard",
+     place: "Roxas Boulevard",
+     scene: "A GEM falls from Admiral Dewey's sign and rolls along the bayside until the road becomes Roxas Boulevard."}
+  - {year: 1964, peg: cherry, confidence: high, source: "WP: Lacson Underpass",
+     event: "The Lacson underpass in Quiapo opens, the first pedestrian underpass in the country",
+     place: "Quezon Boulevard, Quiapo",
+     scene: "A CHERRY rolls down the new steps under Quezon Boulevard in Quiapo, the first pedestrian underpass in the country."}
+  - {year: 1968, peg: chef, confidence: high, source: "WP: North Luzon Expressway",
+     event: "The North Luzon Expressway opens from Balintawak",
+     place: "Balintawak, Quezon City",
+     scene: "A CHEF drives his food cart out of Balintawak onto the new North Luzon Expressway at full speed."}
+  - {year: 1969, peg: ship, confidence: high, source: "WP: South Luzon Expressway",
+     event: "The South Luzon Expressway opens south from Manila",
+     place: "Magallanes, Makati",
+     scene: "A SHIP on wheels sails south from Magallanes down the new South Luzon Expressway."}
+  - {year: 1969, peg: ship, confidence: high, source: "WP: Makati Medical Center (May 1969)",
+     event: "Makati Medical Center opens",
+     place: "Amorsolo Street, Makati",
+     scene: "Doctors carry patients up the gangway of a hospital SHIP that docks in Makati as Makati Medical Center."}
+  - {year: 1971, peg: cat, confidence: high, source: "WP: MWSS (formed June 1971)",
+     event: "A law creates the Metropolitan Waterworks and Sewerage System (MWSS)",
+     place: "Balara, Quezon City",
+     scene: "A CAT turns on the main valve at Balara, and the new MWSS sends water to every Metro Manila tap."}
+  - {year: 1975, peg: eagle, confidence: high, source: "WP: Philippine Heart Center (February 1975)",
+     event: "The Philippine Heart Center opens on Valentine's Day",
+     place: "East Avenue, Quezon City",
+     scene: "An EAGLE carries a red heart in its claws and drops it on East Avenue, where the Philippine Heart Center opens."}
+  - {year: 1980, peg: vase, confidence: high, source: "WP: Philippine Children's Medical Center",
+     event: "The Philippine Children's Medical Center opens in Quezon City",
+     place: "Quezon Avenue, Quezon City",
+     scene: "Children paint a giant VASE at the Lungsod ng Kabataan, and doctors open the Children's Medical Center inside it."}
+  - {year: 1981, peg: foot, confidence: high, source: "WP: Lung Center of the Philippines (January 1981)",
+     event: "The Lung Center of the Philippines opens",
+     place: "Quezon Avenue, Quezon City",
+     scene: "A giant FOOT pumps a bellows at the new Lung Center and fills a patient's lungs with air."}
+  - {year: 1981, peg: foot, confidence: high, source: "WP: NAIA (Terminal 1 opens 1981)",
+     event: "The new international terminal, now Terminal 1, opens at Manila airport",
+     place: "NAIA Terminal 1",
+     scene: "A FOOT kicks open the doors of Locsin's new airport terminal, and international flights move in."}
+  - {year: 1981, peg: foot, confidence: high, source: "WP: Research Institute for Tropical Medicine",
+     event: "The Research Institute for Tropical Medicine is set up with Japanese aid",
+     place: "Alabang, Muntinlupa",
+     scene: "A mosquito bites a giant FOOT in the Alabang laboratory, and scientists at the new tropical medicine institute study it."}
+  - {year: 1983, peg: foam, confidence: medium, source: "WP: National Kidney and Transplant Institute",
+     event: "The National Kidney Foundation hospital opens in Quezon City",
+     place: "East Avenue, Quezon City",
+     scene: "A surgeon carries a kidney through a cloud of FOAM into the new kidney hospital on East Avenue."}
+  - {year: 1985, peg: waffle, confidence: high, source: "WP: LRT Line 1 (full operation May 1985)",
+     event: "LRT Line 1 reaches Monumento in Caloocan and runs at full length",
+     place: "Monumento, Caloocan",
+     scene: "An LRT train with a WAFFLE for a front reaches Monumento, and the whole line opens."}
+  - {year: 1986, peg: fish, confidence: disputed, source: "WP: Manggahan Floodway (built 1986; JICA says 1988)",
+     event: "The Manggahan Floodway is built to send Marikina River floods to Laguna de Bay",
+     place: "Manggahan, Pasig",
+     scene: "A giant FISH digs a channel from the Marikina River to Laguna de Bay and carries the flood water away from Manila."}
+  - {year: 1987, peg: fox, confidence: high, source: "WP: NAIA (Republic Act 1987)",
+     event: "Manila International Airport becomes Ninoy Aquino International Airport",
+     place: "NAIA",
+     scene: "A FOX steals the old airport sign and brings back one that reads Ninoy Aquino International Airport."}
+  - {year: 1998, peg: beehive, confidence: high, source: "WP: Metro Manila Skyway (established 1998)",
+     event: "The first section of the elevated Metro Manila Skyway opens",
+     place: "Skyway, Makati to Bicutan",
+     scene: "A BEEHIVE on stilts rises over the South Superhighway, and cars drive on its top as the first Skyway."}
+  - {year: 1999, peg: pipe, confidence: high, source: "WP: MRT Line 3 (December 1999)",
+     event: "MRT Line 3 on EDSA opens from North Avenue to Buendia",
+     place: "EDSA",
+     scene: "A blue train with a smoking PIPE for a chimney runs along EDSA from North Avenue to Buendia."}
+  - {year: 1999, peg: pipe, confidence: high, source: "WP: NAIA (Terminal 2 operational August 1999)",
+     event: "NAIA Terminal 2 opens",
+     place: "NAIA Terminal 2",
+     scene: "Philippine Airlines planes taxi through a giant PIPE into the new Terminal 2 at NAIA."}
+  - {year: 1999, peg: pipe, confidence: high, source: "WP: Pasig River Rehabilitation Commission",
+     event: "The Pasig River Rehabilitation Commission is set up to clean the river",
+     place: "Pasig River",
+     scene: "A plumber pushes a long PIPE down the Pasig River and pumps out the black water for the new river commission."}
+  - {year: 2003, peg: sumo, confidence: high, source: "WP: LRT Line 2 (April 2003)",
+     event: "LRT Line 2 opens from Santolan to Araneta Center-Cubao",
+     place: "Santolan, Pasig",
+     scene: "A SUMO wrestler pushes the first LRT Line 2 train from Santolan to Cubao."}
+  - {year: 2004, peg: sewer, confidence: high, source: "WP: LRT Line 2 (Recto October 2004)",
+     event: "LRT Line 2 reaches Recto in Manila",
+     place: "Recto, Manila",
+     scene: "LRT Line 2 trains rise out of a SEWER near Recto and finish the line into Manila."}
+  - {year: 2007, peg: ski, confidence: high, source: "WP: Pasig River Ferry Service (February 2007)",
+     event: "The Pasig River Ferry water bus service starts",
+     place: "Pasig River",
+     scene: "A ferry on a water SKI speeds up the Pasig River from Escolta to Pasig as the new water bus."}
+  - {year: 2008, peg: sofa, confidence: high, source: "WP: NAIA (Terminal 3 partly opens 2008)",
+     event: "NAIA Terminal 3 partly opens after years of legal fights",
+     place: "NAIA Terminal 3",
+     scene: "Passengers sink into a giant SOFA in the empty hall of NAIA Terminal 3 on its first day."}
+  - {year: 2010, peg: dice, confidence: high, source: "WP: LRT Line 1 (north extension 2010)",
+     event: "LRT Line 1 extends north to Balintawak and Roosevelt in Quezon City",
+     place: "Balintawak, Quezon City",
+     scene: "A pair of DICE roll off the end of the track at Monumento, and LRT Line 1 follows them to Balintawak."}
+  - {year: 2010, peg: dice, confidence: high, source: "WP: St. Luke's Medical Center Global City (January 2010)",
+     event: "St. Luke's Medical Center opens its hospital in Bonifacio Global City",
+     place: "Bonifacio Global City",
+     scene: "A surgeon rolls DICE made of glass, and the new St. Luke's hospital rises in Bonifacio Global City."}
+  - {year: 2011, peg: tattoo, confidence: high, source: "WP: Estrella-Pantaleon Bridge",
+     event: "The Estrella-Pantaleon Bridge opens between Makati and Mandaluyong",
+     place: "Rockwell, Makati",
+     scene: "A TATTOO of a bridge on a giant arm stretches across the Pasig and joins Makati to Mandaluyong."}
+  - {year: 2016, peg: dish, confidence: high, source: "WP: NAIA Expressway (September 2016)",
+     event: "The NAIA Expressway opens, the first airport expressway in the country",
+     place: "Pasay and Parañaque",
+     scene: "A DISH on wheels carries airport travellers along the new elevated NAIA Expressway above Pasay."}
+  - {year: 2019, peg: tuba, confidence: high, source: "WP: Metro Manila Subway (ground broken February 2019)",
+     event: "Work starts on the Metro Manila Subway in Valenzuela",
+     place: "Valenzuela",
+     scene: "A TUBA digs into the Valenzuela soil like a drill and starts the tunnel of the Metro Manila Subway."}
+  - {year: 2019, peg: tuba, confidence: medium, source: "WP: Metro Manila water crisis",
+     event: "Water crisis: Manila Water taps run dry in eastern Metro Manila",
+     place: "Mandaluyong and Pasig",
+     scene: "People in Mandaluyong queue with buckets, but the TUBA on the water truck only blows air."}
+  - {year: 2020, peg: nose, confidence: high, source: "WP: EDSA (Carousel, June 2020)",
+     event: "The EDSA Busway opens in the middle lanes of EDSA",
+     place: "EDSA",
+     scene: "A NOSE-shaped bus sniffs its way down the new middle lanes of EDSA as the first EDSA Carousel bus."}
+  - {year: 2020, peg: nose, confidence: high, source: "WP: Manila Baywalk Dolomite Beach",
+     event: "Crushed dolomite makes an artificial white beach on Manila Bay",
+     place: "Manila Baywalk",
+     scene: "A giant NOSE sneezes white dolomite dust onto the Manila Baywalk and makes a new beach."}
+  - {year: 2021, peg: ant, confidence: high, source: "WP: LRT Line 2 (east extension July 2021)",
+     event: "LRT Line 2 extends east through Marikina to Antipolo",
+     place: "Marikina",
+     scene: "An ANT colony carries LRT Line 2 rails over Marikina and up the hill to Antipolo."}
+  - {year: 2022, peg: nun, confidence: high, source: "WP: Binondo-Intramuros Bridge (April 2022)",
+     event: "The Binondo-Intramuros Bridge opens over the Pasig River",
+     place: "Binondo and Intramuros",
+     scene: "A NUN walks across the new steel arch from Intramuros to Binondo on its first day."}
+  - {year: 2023, peg: gnome, confidence: high, source: "WP: 2023 Philippine airspace closure",
+     event: "A power fault at the NAIA air traffic center closes Philippine airspace on New Year's Day",
+     place: "NAIA, Pasay",
+     scene: "A GNOME trips on a cable at the NAIA air traffic center, and every flight in the country stops on New Year's Day."}
+  - {year: 2024, peg: hanger, confidence: high, source: "WP: LRT Line 1 (extension November 2024)",
+     event: "LRT Line 1 opens its Cavite extension as far as Dr. Santos in Parañaque",
+     place: "Dr. Santos station, Parañaque",
+     scene: "LRT Line 1 trains hang from a giant coat HANGER and slide south from Baclaran to Dr. Santos in Parañaque."}
+  # religion
+  - {year: 1954, peg: lawyer, confidence: high, source: "WP: Santo Domingo Church (consecrated October 1954)",
+     event: "The new Santo Domingo Church in Quezon City is consecrated",
+     place: "Quezon Avenue, Quezon City",
+     scene: "A LAWYER in a Dominican habit signs the deed and consecrates the new Santo Domingo Church on Quezon Avenue."}
+  - {year: 1958, peg: wolf, confidence: high, source: "WP: Manila Cathedral (consecrated December 1958)",
+     event: "The rebuilt Manila Cathedral in Intramuros is consecrated",
+     place: "Manila Cathedral, Intramuros",
+     scene: "A WOLF carries the last stone up to the dome of the rebuilt Manila Cathedral, and the bishops consecrate it."}
+  - {year: 1958, peg: wolf, confidence: high, source: "WP: Baclaran Church (consecrated 1958)",
+     event: "Baclaran Church, the shrine of Our Mother of Perpetual Help, is consecrated",
+     place: "Baclaran, Parañaque",
+     scene: "A WOLF kneels in the Wednesday crowd at the new Baclaran Church on the day of its consecration."}
+  - {year: 1970, peg: goose, confidence: high, source: "WP: Manila Cathedral (papal visits)",
+     event: "Pope Paul VI celebrates Mass at Manila Cathedral",
+     place: "Manila Cathedral",
+     scene: "Pope Paul VI lifts the chalice in Manila Cathedral, and a GOOSE carries his white cape down the aisle."}
+  - {year: 1975, peg: eagle, confidence: high, source: "WP: Las Piñas Bamboo Organ (returned March 1975)",
+     event: "The restored Bamboo Organ returns from Bonn to Las Piñas Church",
+     place: "Las Piñas Church",
+     scene: "An EAGLE flies the restored Bamboo Organ home from Bonn and sets it back in Las Piñas Church."}
+  - {year: 1976, peg: cage, confidence: medium, source: "Inquirer, BusinessMirror: first festival 1976",
+     event: "The first International Bamboo Organ Festival is held in Las Piñas",
+     place: "Las Piñas Church",
+     scene: "Organists climb into a bamboo CAGE of pipes in Las Piñas Church and play the first Bamboo Organ Festival."}
+  - {year: 1976, peg: cage, confidence: high, source: "WP: Manila Golden Mosque (begun August 1976)",
+     event: "Work starts on the Golden Mosque in Quiapo for a planned Gaddafi visit",
+     place: "Quiapo",
+     scene: "Workers lift a golden CAGE onto the roof in Quiapo as the dome of the new Golden Mosque."}
+  - {year: 1981, peg: foot, confidence: high, source: "WP: Manila Cathedral (motu proprio April 1981)",
+     event: "John Paul II raises Manila Cathedral to a minor basilica",
+     place: "Manila Cathedral",
+     scene: "John Paul II sets his FOOT on the step of Manila Cathedral and raises it to a minor basilica."}
+  - {year: 1984, peg: fairy, confidence: high, source: "WP: Quiapo Church (expansion begun 1984)",
+     event: "Work starts to enlarge Quiapo Church for the Black Nazarene crowds",
+     place: "Quiapo Church",
+     scene: "A FAIRY waves her wand, and the walls of Quiapo Church push outward to hold the Nazarene crowds."}
+  - {year: 1987, peg: fox, confidence: high, source: "WP: Quiapo Church (consecrated September 1987)",
+     event: "The enlarged Quiapo Church is consecrated",
+     place: "Quiapo Church",
+     scene: "A FOX carries holy water through the new Quiapo nave, and the bishop consecrates the enlarged church."}
+  - {year: 1988, peg: fife, confidence: high, source: "WP: Quiapo Church (declared February 1988)",
+     event: "Quiapo Church is declared a minor basilica",
+     place: "Quiapo Church",
+     scene: "The papal nuncio plays a FIFE in Quiapo Plaza and declares the church a minor basilica."}
+  - {year: 1989, peg: fob, confidence: high, source: "WP: EDSA Shrine (dedicated December 1989)",
+     event: "The EDSA Shrine of Mary, Queen of Peace is dedicated at Ortigas and EDSA",
+     place: "EDSA and Ortigas Avenue",
+     scene: "A watch FOB hangs from the bronze Mary at Ortigas and EDSA, and the bishop dedicates the EDSA Shrine."}
+  - {year: 1993, peg: palm, confidence: high, source: "WP: San Agustin Church (designated 1993)",
+     event: "San Agustin Church in Intramuros becomes a UNESCO World Heritage Site",
+     place: "San Agustin Church, Intramuros",
+     scene: "A UNESCO PALM leaf crowns the old stone door of San Agustin Church in Intramuros."}
+  - {year: 2002, peg: sun, confidence: high, source: "WP: Diocese of Novaliches (December 2002)",
+     event: "The Pope splits the Archdiocese of Manila: the Diocese of Novaliches is set up",
+     place: "Novaliches, Quezon City",
+     scene: "A bishop cuts the Manila archdiocese map with a SUN beam and gives the north part to Novaliches."}
+  - {year: 2003, peg: sumo, confidence: high, source: "WP: Dioceses of Cubao, Kalookan, Pasig (June 2003)",
+     event: "The new dioceses of Cubao, Kalookan and Pasig start",
+     place: "Cubao, Caloocan, Pasig",
+     scene: "A SUMO wrestler pushes three new bishops onto their thrones in Cubao, Caloocan and Pasig."}
+  - {year: 2006, peg: sushi, confidence: medium, source: "WP: Feast of the Black Nazarene",
+     event: "The Black Nazarene Traslación starts from the Quirino Grandstand for the first time",
+     place: "Quirino Grandstand to Quiapo",
+     scene: "Devotees pull the Black Nazarene on a SUSHI boat from the Quirino Grandstand to Quiapo in the first Traslación."}
+  - {year: 2015, peg: doll, confidence: high, source: "WP: Manila Cathedral (Francis, January 2015)",
+     event: "Pope Francis says Mass for clergy at Manila Cathedral",
+     place: "Manila Cathedral",
+     scene: "Pope Francis lifts a DOLL of the Santo Niño at the altar of Manila Cathedral during his Mass with priests."}
+  - {year: 2024, peg: hanger, confidence: high, source: "WP: Feast of the Black Nazarene (October 2024)",
+     event: "Quiapo Church drops the word Black from the Nazarene's name",
+     place: "Quiapo Church",
+     scene: "A priest pins the name 'Jesús Nazareno' on a coat HANGER over the Quiapo altar and takes 'Black' off."}
+  # arts
+  - {year: 1949, peg: rope, confidence: high, source: "WP: Quirino Grandstand (completed 1949)",
+     event: "The Independence Grandstand, now Quirino Grandstand, is completed at Luneta",
+     place: "Rizal Park",
+     scene: "A giant ROPE pulls up the curved roof of the Luneta grandstand in time for Quirino's inauguration."}
+  - {year: 1955, peg: lily, confidence: high, source: "WP: Rizal Park (national park December 1955)",
+     event: "Luneta becomes a national park, later Rizal Park",
+     place: "Luneta",
+     scene: "A white LILY grows over the whole Luneta lawn, and Magsaysay declares it a national park."}
+  - {year: 1963, peg: gem, confidence: high, source: "WP: Liwasang Bonifacio (renamed 1963)",
+     event: "Plaza Lawton becomes Liwasang Bonifacio, and Tolentino's Bonifacio statue goes up",
+     place: "Liwasang Bonifacio",
+     scene: "A GEM in Bonifacio's bolo shines as Tolentino's statue goes up on old Plaza Lawton."}
+  - {year: 1966, peg: judge, confidence: high, source: "Philstar, Beatles Bible: Rizal Memorial concerts",
+     event: "The Beatles play two concerts at Rizal Memorial Stadium and miss Imelda Marcos's palace party",
+     place: "Rizal Memorial Stadium",
+     scene: "The Beatles strum guitars to a JUDGE in a wig at Rizal Memorial Stadium, who fines them for missing Imelda's party."}
+  - {year: 1967, peg: jockey, confidence: high, source: "WP: Ayala Museum (April 1967)",
+     event: "The Ayala Museum opens in Makati",
+     place: "Makati",
+     scene: "A JOCKEY rides a horse of carved dioramas into Makati and opens the Ayala Museum."}
+  - {year: 1970, peg: goose, confidence: high, source: "WebSearch: Old Nayong Pilipino (opened 1970)",
+     event: "Nayong Pilipino, a park of model villages, opens near the Manila airport",
+     place: "Pasay",
+     scene: "A GOOSE waddles through tiny model houses from every province in the new Nayong Pilipino park near the airport."}
+  - {year: 1974, peg: car, confidence: high, source: "WP: Folk Arts Theater (July 1974)",
+     event: "The Folk Arts Theater opens at the CCP complex",
+     place: "CCP complex, Pasay",
+     scene: "A CAR made of seats drives into the CCP complex and parks as the open Folk Arts Theater."}
+  - {year: 1976, peg: cage, confidence: high, source: "WP: PICC (opened September 1976)",
+     event: "The Philippine International Convention Center opens for the IMF-World Bank meeting",
+     place: "CCP complex, Pasay",
+     scene: "World bankers walk out of a concrete CAGE by the bay, Locsin's new PICC, for the IMF meeting."}
+  - {year: 1976, peg: cage, confidence: high, source: "WP: Metropolitan Museum of Manila (October 1976)",
+     event: "The Metropolitan Museum of Manila opens",
+     place: "Roxas Boulevard",
+     scene: "A gilded CAGE in the Central Bank grounds opens its door and shows paintings as the Metropolitan Museum."}
+  - {year: 1978, peg: cave, confidence: high, source: "WP: Coconut Palace (completed 1978)",
+     event: "The Coconut Palace, a guest house of coconut wood, is completed at the CCP",
+     place: "CCP complex, Pasay",
+     scene: "Imelda Marcos carves a palace out of a giant coconut inside a CAVE by Manila Bay."}
+  - {year: 1978, peg: cave, confidence: high, source: "WP: Manila Metropolitan Theater (renovated 1978)",
+     event: "The Metropolitan Theater is restored and opens again",
+     place: "Metropolitan Theater",
+     scene: "Painters climb out of a CAVE of dust in the Art Deco Metropolitan Theater and light the stage again."}
+  - {year: 1978, peg: cave, confidence: high, source: "WP: Quezon Memorial Circle (created 1978)",
+     event: "The Quezon Memorial Shrine and park are completed in Quezon City",
+     place: "Quezon Memorial Circle",
+     scene: "Three angels on the Quezon Memorial tower guard a CAVE at its base that waits for Quezon's remains."}
+  - {year: 1979, peg: cowboy, confidence: high, source: "WP: Intramuros Administration (April 1979)",
+     event: "The Intramuros Administration is set up to restore the walled city",
+     place: "Intramuros",
+     scene: "A COWBOY rides along the walls of Intramuros and ropes every fallen stone back into place."}
+  - {year: 1981, peg: foot, confidence: medium, source: "WebSearch: Casa Manila (built about 1981)",
+     event: "Casa Manila, a replica of a Spanish-era house, is built in Intramuros",
+     place: "Intramuros",
+     scene: "A giant FOOT steps over Intramuros and leaves behind Casa Manila, a copy of an old Binondo house."}
+  - {year: 1992, peg: piano, confidence: high, source: "WP: Bantayog ng mga Bayani",
+     event: "The Wall of Remembrance of the Bantayog ng mga Bayani lists its first martyrs of martial law",
+     place: "Quezon Avenue, Quezon City",
+     scene: "A PIANO plays as workers carve sixty-five names of martial law martyrs into the Bantayog wall."}
+  - {year: 1993, peg: palm, confidence: high, source: "WP: People Power Monument",
+     event: "The People Power Monument is unveiled on EDSA",
+     place: "EDSA and White Plains",
+     scene: "Bronze people climb a PALM tree on EDSA and lift a woman to the top of the People Power Monument."}
+  - {year: 1994, peg: bear, confidence: high, source: "WP: Museo Pambata",
+     event: "Museo Pambata, a children's museum, opens in Ermita",
+     place: "Roxas Boulevard, Ermita",
+     scene: "Children ride a BEAR through the old Elks Club in Ermita, now the Museo Pambata."}
+  - {year: 1998, peg: beehive, confidence: high, source: "WP: National Museum of Fine Arts (opened 1998)",
+     event: "The Old Legislative Building opens as the National Art Gallery",
+     place: "Rizal Park",
+     scene: "A BEEHIVE in the old Senate hall drips honey on Luna's Spoliarium as the National Art Gallery opens."}
+  - {year: 1998, peg: beehive, confidence: high, source: "WP: National Museum of Natural History (Anthropology 1998)",
+     event: "The Finance Building becomes the Museum of the Filipino People",
+     place: "Agrifina Circle",
+     scene: "A BEEHIVE of shelves fills the old Finance Building with jars and boats as the Museum of the Filipino People."}
+  - {year: 1999, peg: pipe, confidence: high, source: "WP: Bahay Tsinoy (completed 1999)",
+     event: "Bahay Tsinoy, a museum of the Chinese in the Philippines, opens in Intramuros",
+     place: "Intramuros",
+     scene: "A Chinese PIPE smoker opens the doors of Bahay Tsinoy and tells the story of Binondo's traders."}
+  - {year: 2012, peg: tongue, confidence: high, source: "WP: The Mind Museum (March 2012)",
+     event: "The Mind Museum of science opens in Bonifacio Global City",
+     place: "Bonifacio Global City",
+     scene: "A dinosaur skeleton sticks out its TONGUE at children in the new Mind Museum in Bonifacio Global City."}
+  - {year: 2017, peg: dog, confidence: high, source: "WP: Torre de Manila (court ruling 2017)",
+     event: "The Supreme Court lets Torre de Manila stand behind the Rizal Monument",
+     place: "Rizal Park",
+     scene: "The Supreme Court judges walk a DOG past the Rizal Monument and let the 'photobomber' tower stay."}
+  - {year: 2018, peg: dove, confidence: high, source: "WP: National Museum of Natural History (opened May 2018)",
+     event: "The National Museum of Natural History opens with its Tree of Life",
+     place: "Agrifina Circle",
+     scene: "A white DOVE perches on the steel Tree of Life in the new National Museum of Natural History."}
+  - {year: 2021, peg: ant, confidence: high, source: "WP: Manila Metropolitan Theater (reopened December 2021)",
+     event: "The restored Metropolitan Theater opens again on its ninetieth anniversary",
+     place: "Metropolitan Theater",
+     scene: "An ANT colony polishes every Art Deco tile, and the Metropolitan Theater opens again."}
+  # economy
+  - {year: 1958, peg: wolf, confidence: high, source: "WP: SM Supermalls (Carriedo 1958)",
+     event: "Henry Sy opens the first Shoemart shoe store on Carriedo Street",
+     place: "Carriedo, Quiapo",
+     scene: "A WOLF tries on shoes in Henry Sy's first Shoemart store on Carriedo Street."}
+  - {year: 1962, peg: chain, confidence: high, source: "WP: Metrobank (September 1962)",
+     event: "Metrobank is founded in Binondo",
+     place: "Binondo",
+     scene: "A CHAIN of gold coins runs out of a Binondo shophouse and becomes the vault of the new Metrobank."}
+  - {year: 1963, peg: gem, confidence: high, source: "WP: Makati Stock Exchange (1963)",
+     event: "The Makati Stock Exchange opens",
+     place: "Ayala Avenue, Makati",
+     scene: "A traders' GEM sparkles on the board of the new Makati Stock Exchange on Ayala Avenue."}
+  - {year: 1969, peg: ship, confidence: high, source: "WP: InterContinental Manila (April 1969)",
+     event: "The Hotel InterContinental Manila opens in Makati",
+     place: "Ayala Avenue, Makati",
+     scene: "A cruise SHIP docks on Ayala Avenue and opens as the Hotel InterContinental."}
+  - {year: 1973, peg: comb, confidence: high, source: "WP: Meralco (Lopez shares sold 1973)",
+     event: "Under martial law the Lopez family loses Meralco to Marcos associates",
+     place: "Meralco, Ortigas Avenue",
+     scene: "A COMB with Marcos initials rakes Meralco shares out of the Lopez family's hands."}
+  - {year: 1976, peg: cage, confidence: high, source: "WP: The Peninsula Manila (September 1976)",
+     event: "The Peninsula Manila hotel opens in Makati",
+     place: "Ayala and Makati avenues",
+     scene: "A golden CAGE elevator in the Peninsula lobby opens, and the first guests of the Makati hotel walk out."}
+  - {year: 1976, peg: cage, confidence: high, source: "WP: Ali Mall (June 1976)",
+     event: "Ali Mall, the first mall in the country, opens in Cubao",
+     place: "Cubao, Quezon City",
+     scene: "Muhammad Ali punches open a CAGE in Cubao, and shoppers rush into the first mall in the country."}
+  - {year: 1976, peg: cage, confidence: high, source: "WP: Harrison Plaza (opened 1976)",
+     event: "Harrison Plaza mall opens in Malate",
+     place: "Malate, Manila",
+     scene: "A bird CAGE hangs over the entrance of the new Harrison Plaza mall in Malate."}
+  - {year: 1978, peg: cave, confidence: high, source: "WP: Jollibee (1978)",
+     event: "Jollibee becomes a fast-food company in Cubao",
+     place: "Cubao, Quezon City",
+     scene: "A red bee flies out of a Cubao ice cream CAVE and starts selling hamburgers as Jollibee."}
+  - {year: 1985, peg: waffle, confidence: high, source: "WP: SM City North EDSA (November 1985)",
+     event: "SM City North EDSA, the first SM supermall, opens",
+     place: "North EDSA, Quezon City",
+     scene: "A WAFFLE the size of a mall lands on North EDSA and opens as the first SM supermall."}
+  - {year: 1987, peg: fox, confidence: high, source: "WP: ICTSI (founded December 1987)",
+     event: "ICTSI is founded and soon runs the Manila International Container Terminal",
+     place: "Manila North Harbor",
+     scene: "A FOX stacks containers with its tail at the Manila container port for the new company ICTSI."}
+  - {year: 1990, peg: bees, confidence: high, source: "WP: Robinsons Galleria (January 1990)",
+     event: "Robinsons Galleria opens in Ortigas",
+     place: "Ortigas Center",
+     scene: "A swarm of BEES builds a glass mall over EDSA and Ortigas, the new Robinsons Galleria."}
+  - {year: 1991, peg: boot, confidence: high, source: "WP: SM Megamall (June 1991)",
+     event: "SM Megamall opens in Ortigas",
+     place: "Ortigas Center",
+     scene: "A giant BOOT steps on Ortigas and leaves a huge print that becomes SM Megamall."}
+  - {year: 1991, peg: boot, confidence: high, source: "WP: Glorietta (opened 1991)",
+     event: "Glorietta mall opens in place of the old Makati Commercial Center",
+     place: "Ayala Center, Makati",
+     scene: "A BOOT kicks down the old Makati Commercial Center, and Glorietta opens in its place."}
+  - {year: 1991, peg: boot, confidence: high, source: "WP: Shangri-La Plaza (November 1991)",
+     event: "Shangri-La Plaza mall opens in Ortigas",
+     place: "Ortigas Center",
+     scene: "A hiking BOOT climbs the escalators of the new Shangri-La Plaza in Ortigas."}
+  - {year: 1992, peg: piano, confidence: medium, source: "WP: Philippine Stock Exchange (1992; one line says 1995)",
+     event: "The Manila and Makati stock exchanges merge into the Philippine Stock Exchange",
+     place: "Makati and Binondo",
+     scene: "A PIANO plays two tunes from Binondo and Makati together as the single Philippine Stock Exchange."}
+  - {year: 1992, peg: piano, confidence: high, source: "WP: Fort Bonifacio (BCDA, March 1992)",
+     event: "A law creates the Bases Conversion and Development Authority to sell Fort Bonifacio land",
+     place: "Fort Bonifacio",
+     scene: "Generals load the Fort Bonifacio fields into a PIANO and sell them to the new conversion authority."}
+  - {year: 1993, peg: palm, confidence: high, source: "WP: Tutuban Center (opened 1993)",
+     event: "The old Tutuban railway station opens as Tutuban Center mall",
+     place: "Tondo",
+     scene: "A PALM grows through the roof of old Tutuban station, and shoppers fill the new Tutuban Center."}
+  - {year: 1995, peg: bell, confidence: high, source: "WP: Bonifacio Global City (February 1995)",
+     event: "The BCDA sells Fort Bonifacio land to a Metro Pacific group, and Bonifacio Global City starts",
+     place: "Bonifacio Global City",
+     scene: "A BELL rings at the Fort Bonifacio auction, and Metro Pacific buys the land for a new city."}
+  - {year: 1997, peg: pig, confidence: high, source: "WP: Eastwood City (launched 1997)",
+     event: "Megaworld launches Eastwood City, an IT park in Quezon City",
+     place: "Libis, Quezon City",
+     scene: "A PIG in a headset answers call-centre phones in the new Eastwood City IT park in Libis."}
+  - {year: 1998, peg: beehive, confidence: high, source: "WP: Rockwell Center (opened 1998)",
+     event: "Rockwell Center opens on the old Meralco power plant site in Makati",
+     place: "Rockwell, Makati",
+     scene: "A BEEHIVE grows on the old Meralco power plant chimney and becomes Rockwell Center."}
+  - {year: 2006, peg: sushi, confidence: high, source: "WP: SM Mall of Asia (May 2006)",
+     event: "SM Mall of Asia opens on reclaimed land in Pasay",
+     place: "Pasay Bay City",
+     scene: "A giant SUSHI roll floats on Manila Bay and opens as SM Mall of Asia."}
+  - {year: 2009, peg: soap, confidence: high, source: "WP: Resorts World Manila (August 2009)",
+     event: "Resorts World Manila casino opens in Pasay",
+     place: "Newport City, Pasay",
+     scene: "A bar of SOAP slides across the roulette table at the new Resorts World Manila."}
+  - {year: 2013, peg: tomb, confidence: high, source: "WP: Solaire (March 2013)",
+     event: "Solaire opens, the first casino of Entertainment City",
+     place: "Entertainment City, Parañaque",
+     scene: "A golden TOMB of chips opens its doors as Solaire, the first casino of Entertainment City."}
+  - {year: 2014, peg: tower, confidence: high, source: "WP: City of Dreams Manila (soft opening December 2014)",
+     event: "City of Dreams Manila casino opens in Entertainment City",
+     place: "Entertainment City, Parañaque",
+     scene: "A dragon climbs a TOWER of chips at the soft opening of City of Dreams Manila."}
+  - {year: 2015, peg: doll, confidence: high, source: "WP: InterContinental Manila (closed December 2015)",
+     event: "The Hotel InterContinental Manila closes after forty-six years",
+     place: "Ayala Avenue, Makati",
+     scene: "A china DOLL in the InterContinental lobby turns off the last light, and the old hotel closes."}
+  - {year: 2016, peg: dish, confidence: high, source: "WP: Okada Manila (December 2016)",
+     event: "Okada Manila casino resort opens in Entertainment City",
+     place: "Entertainment City, Parañaque",
+     scene: "Okada guests eat from a DISH that spins in the dancing fountain of the new casino resort."}
+  - {year: 2019, peg: tuba, confidence: high, source: "WP: Harrison Plaza (closed December 2019)",
+     event: "Harrison Plaza mall closes for good",
+     place: "Malate, Manila",
+     scene: "A TUBA plays a sad tune as the last shop of Harrison Plaza closes its shutters."}
+  - {year: 2024, peg: hanger, confidence: high, source: "WP: NAIA (privatized September 2024)",
+     event: "A San Miguel-led company takes over the running of NAIA",
+     place: "NAIA, Pasay",
+     scene: "A beer HANGER from San Miguel hooks the NAIA control tower and takes over the airport."}
+  # society
+  - {year: 1947, peg: rock, confidence: high, source: "WP: Libingan ng mga Bayani (May 1947)",
+     event: "The Republic Memorial Cemetery, later Libingan ng mga Bayani, opens at Fort McKinley",
+     place: "Fort Bonifacio, Taguig",
+     scene: "Soldiers carve a white ROCK into the first headstone of the new heroes' cemetery at Fort McKinley."}
+  - {year: 1948, peg: reef, confidence: high, source: "WP: Manila American Cemetery (established 1948)",
+     event: "The Manila American Cemetery and Memorial is set up at Fort McKinley",
+     place: "Fort Bonifacio, Taguig",
+     scene: "Rows of white crosses grow like a coral REEF over the Manila American Cemetery."}
+  - {year: 1949, peg: rope, confidence: high, source: "WP: UP Diliman (February 1949)",
+     event: "The University of the Philippines moves its main campus to Diliman",
+     place: "Diliman, Quezon City",
+     scene: "Professors pull the Oblation statue on a ROPE from Padre Faura to the new Diliman campus."}
+  - {year: 1952, peg: lion, confidence: high, source: "WP: Ateneo de Manila University (1952)",
+     event: "Ateneo de Manila moves to Loyola Heights in Quezon City",
+     place: "Loyola Heights, Quezon City",
+     scene: "A blue LION leads the Ateneo students up Katipunan to their new Loyola Heights campus."}
+  - {year: 1959, peg: elbow, confidence: high, source: "WP: Manila Zoo (July 1959)",
+     event: "The Manila Zoo opens in Malate",
+     place: "Malate, Manila",
+     scene: "An ELBOW pushes open the gate of the new Manila Zoo, and an elephant walks into Malate."}
+  - {year: 1960, peg: cheese, confidence: high, source: "WP: Smart Araneta Coliseum (March 1960)",
+     event: "The Araneta Coliseum opens in Cubao",
+     place: "Cubao, Quezon City",
+     scene: "A huge wheel of CHEESE becomes the dome of the new Araneta Coliseum in Cubao."}
+  - {year: 1960, peg: cheese, confidence: high, source: "WP: 1960 ABC Championship",
+     event: "Manila holds the first Asian Basketball Championship, and the Philippines wins",
+     place: "Manila",
+     scene: "A Filipino player dunks a ball of CHEESE and wins the first Asian basketball title in Manila."}
+  - {year: 1964, peg: cherry, confidence: high, source: "WP: Philippine Science High School (classes 1964)",
+     event: "Philippine Science High School starts classes in Diliman",
+     place: "Diliman, Quezon City",
+     scene: "A CHERRY bursts in a test tube in the first chemistry class of the Philippine Science High School."}
+  - {year: 1965, peg: jelly, confidence: high, source: "WP: Pamantasan ng Lungsod ng Maynila (June 1965)",
+     event: "The University of the City of Manila (PLM) is founded in Intramuros",
+     place: "Intramuros",
+     scene: "A bowl of JELLY sits on the first desk of the city's own university in Intramuros."}
+  - {year: 1968, peg: chef, confidence: high, source: "WP: Asian Institute of Management (1968)",
+     event: "The Asian Institute of Management opens in Makati with Harvard help",
+     place: "Makati",
+     scene: "A CHEF teaches business cases from a Harvard cookbook at the new Asian Institute of Management."}
+  - {year: 1970, peg: goose, confidence: high, source: "WP: Typhoon Patsy; Paperspast (November 1970)",
+     event: "Typhoon Patsy (Yoling) hits Manila directly; many die",
+     place: "Greater Manila",
+     scene: "A GOOSE spins in the eye of Typhoon Yoling and rips roofs off all over Manila."}
+  - {year: 1972, peg: coin, confidence: high, source: "Manila Bulletin, PNA: great flood of 1972",
+     event: "Weeks of monsoon rain put most of Manila under water",
+     place: "Manila",
+     scene: "Manila families row a giant COIN like a boat through the flooded streets for weeks."}
+  - {year: 1973, peg: comb, confidence: high, source: "WP: 1973 ABC Championship",
+     event: "Manila holds the Asian Basketball Championship, and the Philippines wins",
+     place: "Manila",
+     scene: "A COMB sweeps the Asian teams off the Manila court, and the Philippines wins the title."}
+  - {year: 1974, peg: car, confidence: high, source: "WP: Miss Universe 1974",
+     event: "Miss Universe is held at the Folk Arts Theater, the first in Asia",
+     place: "Folk Arts Theater, Pasay",
+     scene: "A sash-wearing CAR drives onto the Folk Arts Theater stage at the first Miss Universe in Asia."}
+  - {year: 1975, peg: eagle, confidence: high, source: "WP: Philippine Basketball Association (April 1975)",
+     event: "The PBA, the first pro basketball league in Asia, plays its first game at Araneta",
+     place: "Araneta Coliseum",
+     scene: "An EAGLE tosses the first ball of the PBA at the Araneta Coliseum."}
+  - {year: 1978, peg: cave, confidence: high, source: "WP: 1978 FIBA World Championship",
+     event: "Manila holds the FIBA World Championship; Yugoslavia wins",
+     place: "Araneta Coliseum and Rizal Coliseum",
+     scene: "Yugoslav players carry the world cup out of a CAVE under the Araneta Coliseum."}
+  - {year: 1981, peg: foot, confidence: high, source: "WP: Manila Film Center (accident November 1981)",
+     event: "Scaffolding collapses at the Manila Film Center, and workers fall into wet cement",
+     place: "Manila Film Center, CCP",
+     scene: "A giant FOOT steps on the Manila Film Center scaffold, and workers fall into wet cement."}
+  - {year: 1991, peg: boot, confidence: high, source: "WP: Vizconde massacre",
+     event: "Vizconde massacre: a mother and two daughters are killed in BF Homes",
+     place: "BF Homes, Parañaque",
+     scene: "A muddy BOOT print on Vinzons Street, BF Homes, marks the house of the Vizconde killings."}
+  - {year: 1994, peg: bear, confidence: high, source: "WP: Miss Universe 1994",
+     event: "Miss Universe is held at the PICC; Sushmita Sen wins",
+     place: "PICC, Pasay",
+     scene: "A BEAR crowns Sushmita Sen with the Miss Universe crown at the PICC."}
+  - {year: 1995, peg: bell, confidence: high, source: "WP: Bojinka plot (January 1995)",
+     event: "A fire in a Malate flat exposes the Bojinka plot to bomb airliners and kill the Pope",
+     place: "Doña Josefa building, Malate",
+     scene: "A chemical BELL jar catches fire in a Malate flat and shows police the Bojinka bomb plot."}
+  - {year: 1995, peg: bell, confidence: high, source: "WP: Smokey Mountain (closed 1995)",
+     event: "The Smokey Mountain garbage dump in Tondo closes",
+     place: "Smokey Mountain, Tondo",
+     scene: "A BELL rings over the burning Smokey Mountain dump in Tondo, and the trucks stop coming."}
+  - {year: 1996, peg: peach, confidence: high, source: "WP: Ozone Disco fire",
+     event: "Ozone Disco fire in Quezon City kills one hundred sixty-two people",
+     place: "Timog Avenue, Quezon City",
+     scene: "A burning PEACH rolls under the Ozone Disco door on Timog Avenue and traps the dancers."}
+  - {year: 1998, peg: beehive, confidence: high, source: "WP: Lung Center of the Philippines (fire May 1998)",
+     event: "A fire guts the Lung Center of the Philippines",
+     place: "Quezon Avenue, Quezon City",
+     scene: "A BEEHIVE catches fire on the roof of the Lung Center and burns the hospital down."}
+  - {year: 2000, peg: sauce, confidence: high, source: "WP: Payatas landslide",
+     event: "Payatas landslide: a garbage mountain collapses on homes in Quezon City",
+     place: "Payatas, Quezon City",
+     scene: "A mountain of SAUCE-stained garbage slides down onto the Payatas shacks after days of rain."}
+  - {year: 2000, peg: sauce, confidence: high, source: "WP: Dacer-Corbito double murder case",
+     event: "Publicist Bubby Dacer and his driver are abducted in Manila and killed",
+     place: "Osmeña Highway, Manila",
+     scene: "Kidnappers stuff Bubby Dacer's car into a SAUCE barrel on a Manila street."}
+  - {year: 2001, peg: soda, confidence: medium, source: "WP: Manor Hotel fire; Valenzuela factory fire",
+     event: "Manor Hotel fire in Quezon City kills more than seventy people",
+     place: "Kamuning, Quezon City",
+     scene: "A SODA machine sparks in the Manor Hotel lobby, and the fire traps the guests upstairs."}
+  - {year: 2006, peg: sushi, confidence: high, source: "WP: PhilSports Arena stampede",
+     event: "Wowowee stampede: seventy-three people die in a crowd crush at the PhilSports Arena",
+     place: "PhilSports Arena, Pasig",
+     scene: "A crowd rushes at a SUSHI tray of prizes at the PhilSports gate, and seventy-three people die."}
+  - {year: 2006, peg: sushi, confidence: high, source: "WP: Typhoon Xangsane (Milenyo)",
+     event: "Typhoon Milenyo (Xangsane) blacks out Metro Manila",
+     place: "Metro Manila",
+     scene: "Typhoon Milenyo throws a SUSHI roll of billboards across EDSA and blacks out the city."}
+  - {year: 2007, peg: ski, confidence: high, source: "WP: 2007 Glorietta explosion",
+     event: "An explosion at Glorietta 2 in Makati kills eleven people",
+     place: "Glorietta 2, Makati",
+     scene: "A gas tank under a SKI shop at Glorietta 2 explodes and kills eleven shoppers."}
+  - {year: 2012, peg: tongue, confidence: high, source: "WP: 2012 Philippine floods (August 2012)",
+     event: "Monsoon floods put much of Metro Manila under water",
+     place: "Marikina River",
+     scene: "The Marikina River sticks out its TONGUE and licks over Metro Manila streets in the monsoon floods."}
+  - {year: 2012, peg: tongue, confidence: high, source: "WP: Mall of Asia Arena (May 2012)",
+     event: "The Mall of Asia Arena opens in Pasay",
+     place: "Pasay Bay City",
+     scene: "A giant TONGUE rolls out a red carpet into the new Mall of Asia Arena."}
+  - {year: 2013, peg: tomb, confidence: high, source: "WP: 2013 FIBA Asia Championship",
+     event: "Manila holds the FIBA Asia Championship",
+     place: "Mall of Asia Arena",
+     scene: "Asian teams carry the FIBA Asia cup out of a TOMB under the Mall of Asia Arena."}
+  - {year: 2014, peg: tower, confidence: high, source: "WP: Typhoon Rammasun (Glenda)",
+     event: "Typhoon Glenda (Rammasun) hits Metro Manila",
+     place: "Metro Manila",
+     scene: "Typhoon Glenda knocks a water TOWER onto a Metro Manila street and cuts the power."}
+  - {year: 2015, peg: doll, confidence: high, source: "WP: 2015 Valenzuela factory fire",
+     event: "Kentex slipper factory fire in Valenzuela kills seventy-two workers",
+     place: "Ugong, Valenzuela",
+     scene: "A rubber DOLL catches fire in the Kentex slipper factory, and the barred windows trap seventy-two workers."}
+  - {year: 2016, peg: dish, confidence: high, source: "WP: Close-Up Forever Summer concert tragedy",
+     event: "Five people die after taking drugs at a concert at the Mall of Asia grounds",
+     place: "SM Mall of Asia grounds",
+     scene: "A DISH of pills passes through the dancing crowd at the Mall of Asia concert, and five people die."}
+  - {year: 2016, peg: dish, confidence: medium, source: "WP: Timeline of Manila (tornado August 2016)",
+     event: "A tornado hits Manila",
+     place: "Manila",
+     scene: "A spinning DISH of wind tears roofs off Manila houses in a rare tornado."}
+  - {year: 2017, peg: dog, confidence: high, source: "WP: Miss Universe 2016 (held January 2017)",
+     event: "The Miss Universe pageant of the year before is held late at the Mall of Asia Arena",
+     place: "Mall of Asia Arena",
+     scene: "A DOG in a gown walks the Miss Universe stage at the Mall of Asia Arena."}
+  - {year: 2020, peg: nose, confidence: high, source: "WP: COVID-19 community quarantines (March 2020)",
+     event: "COVID-19: a community quarantine closes Metro Manila",
+     place: "Metro Manila",
+     scene: "A giant masked NOSE blocks every road into Metro Manila for the COVID-19 quarantine."}
+  - {year: 2020, peg: nose, confidence: high, source: "WP: Typhoon Vamco (Ulysses, November 2020)",
+     event: "Typhoon Ulysses (Vamco) floods Marikina to the rooftops",
+     place: "Marikina",
+     scene: "Families in Marikina stand on their roofs as the flood reaches the NOSE of the river statue."}
+  - {year: 2022, peg: nun, confidence: high, source: "WP: Manila Zoo (reopened November 2022)",
+     event: "The renovated Manila Zoo opens again",
+     place: "Malate, Manila",
+     scene: "A NUN leads the first children back through the gates of the rebuilt Manila Zoo."}
+  - {year: 2023, peg: gnome, confidence: high, source: "Inquirer, Philstar: Post Office fire (May 2023)",
+     event: "A fire guts the Manila Central Post Office",
+     place: "Liwasang Bonifacio",
+     scene: "A GNOME drops a car battery in the basement of the Manila Central Post Office, and the fire burns all night."}
+  - {year: 2023, peg: gnome, confidence: high, source: "WP: 2023 FIBA Basketball World Cup",
+     event: "Manila holds the final rounds of the FIBA Basketball World Cup",
+     place: "Mall of Asia Arena",
+     scene: "A GNOME bounces the World Cup ball at the Mall of Asia Arena final."}
+  - {year: 2024, peg: hanger, confidence: high, source: "WP: Typhoon Gaemi (Carina, July 2024)",
+     event: "Typhoon Carina (Gaemi) monsoon rain floods Metro Manila",
+     place: "Metro Manila",
+     scene: "Monsoon water lifts a coat HANGER rack out of a Marikina shop during Typhoon Carina."}
+  - {year: 2025, peg: nail, confidence: high, source: "Manila Bulletin, Philstar: July 2025 floods",
+     event: "Monsoon rains and Storm Crising flood Metro Manila and stop classes for a week",
+     place: "Malabon and Quezon City",
+     scene: "A rusty NAIL plugs a Malabon drain, and monsoon water floods Metro Manila for a week."}
+world_refs:
+  - {year: 1946, event: "Philippine independence proclaimed at Luneta", cell: southeast_asia_politics_1945_present}
+  - {year: 1949, event: "Central Bank of the Philippines opens", cell: southeast_asia_economy_1945_present}
+  - {year: 1954, event: "Manila holds the Asian Games", cell: southeast_asia_society_1945_present}
+  - {year: 1954, event: "Manila Pact creates SEATO", cell: southeast_asia_politics_1945_present}
+  - {year: 1954, event: "Dengue haemorrhagic fever first recognized in Manila", cell: southeast_asia_science_1945_present}
+  - {year: 1956, event: "Manila dengue epidemic: new virus types three and four", cell: southeast_asia_science_1945_present}
+  - {year: 1957, event: "Bayanihan folk dance company founded", cell: southeast_asia_arts_1945_present}
+  - {year: 1963, event: "Research reactor PRR-1 goes critical in Diliman", cell: southeast_asia_science_1945_present}
+  - {year: 1966, event: "Manila Summit of Vietnam War allies", cell: southeast_asia_politics_1945_present}
+  - {year: 1966, event: "Executive order creates the Cultural Center of the Philippines", cell: southeast_asia_arts_1945_present}
+  - {year: 1966, event: "Asian Development Bank founded with Manila as its home", cell: southeast_asia_economy_1945_present}
+  - {year: 1967, event: "PETA theater association founded", cell: southeast_asia_arts_1945_present}
+  - {year: 1967, event: "Constabulary fires on the Lapiang Malaya march", cell: southeast_asia_politics_1945_present}
+  - {year: 1968, event: "Casiguran earthquake; Ruby Tower collapses", cell: southeast_asia_society_1945_present}
+  - {year: 1969, event: "Cultural Center of the Philippines inaugurated", cell: southeast_asia_arts_1945_present}
+  - {year: 1970, event: "First Quarter Storm and the Battle of Mendiola", cell: southeast_asia_politics_1945_present}
+  - {year: 1970, event: "Man with a kris attacks Paul VI at Manila airport", cell: southeast_asia_religion_1945_present}
+  - {year: 1970, event: "Asian bishops meet Paul VI in Manila and found the FABC", cell: southeast_asia_religion_1945_present}
+  - {year: 1971, event: "Plaza Miranda bombing", cell: southeast_asia_politics_1945_present}
+  - {year: 1972, event: "ADB headquarters opens on Roxas Boulevard", cell: southeast_asia_economy_1945_present}
+  - {year: 1975, event: "Thrilla in Manila", cell: southeast_asia_society_1945_present}
+  - {year: 1975, event: "First Metropolitan Film Festival", cell: southeast_asia_arts_1945_present}
+  - {year: 1975, event: "Brocka's Maynila sa mga Kuko ng Liwanag released", cell: southeast_asia_arts_1945_present}
+  - {year: 1978, event: "Manila noise barrage on election eve", cell: southeast_asia_politics_1945_present}
+  - {year: 1980, event: "Manila by Night released", cell: southeast_asia_arts_1945_present}
+  - {year: 1981, event: "John Paul II beatifies Lorenzo Ruiz in Manila", cell: southeast_asia_religion_1945_present}
+  - {year: 1981, event: "Manila holds the SEA Games", cell: southeast_asia_society_1945_present}
+  - {year: 1981, event: "El Shaddai prayer movement founded", cell: southeast_asia_religion_1945_present}
+  - {year: 1982, event: "First Manila International Film Festival", cell: southeast_asia_arts_1945_present}
+  - {year: 1983, event: "Ninoy Aquino assassinated at Manila airport", cell: southeast_asia_politics_1945_present}
+  - {year: 1984, event: "LRT Line 1 opens", cell: southeast_asia_science_1945_present}
+  - {year: 1984, event: "Iglesia ni Cristo Central Temple opens", cell: southeast_asia_religion_1945_present}
+  - {year: 1986, event: "People Power Revolution on EDSA", cell: southeast_asia_politics_1945_present}
+  - {year: 1986, event: "Marcos loyalists occupy the Manila Hotel", cell: southeast_asia_politics_1945_present}
+  - {year: 1987, event: "Mendiola massacre", cell: southeast_asia_politics_1945_present}
+  - {year: 1987, event: "Honasan's August coup attempt", cell: southeast_asia_politics_1945_present}
+  - {year: 1989, event: "December coup attempt and the siege of Makati", cell: southeast_asia_politics_1945_present}
+  - {year: 1991, event: "Manila holds the SEA Games", cell: southeast_asia_society_1945_present}
+  - {year: 1994, event: "First Internet connection, from Makati", cell: southeast_asia_science_1945_present}
+  - {year: 1995, event: "World Youth Day in Manila", cell: southeast_asia_religion_1945_present}
+  - {year: 1997, event: "Manila water service privatised in two concessions", cell: southeast_asia_economy_1945_present}
+  - {year: 2000, event: "ILOVEYOU worm spreads from Manila", cell: southeast_asia_science_1945_present}
+  - {year: 2001, event: "EDSA Two ousts Estrada", cell: southeast_asia_politics_1945_present}
+  - {year: 2001, event: "EDSA Three march on Malacanang", cell: southeast_asia_politics_1945_present}
+  - {year: 2003, event: "Oakwood mutiny in Makati", cell: southeast_asia_politics_1945_present}
+  - {year: 2005, event: "Philippines holds the SEA Games", cell: southeast_asia_society_1945_present}
+  - {year: 2006, event: "Arroyo declares a state of emergency", cell: southeast_asia_politics_1945_present}
+  - {year: 2007, event: "Manila Peninsula siege", cell: southeast_asia_politics_1945_present}
+  - {year: 2009, event: "Tropical Storm Ondoy floods Metro Manila", cell: southeast_asia_society_1945_present}
+  - {year: 2012, event: "Luis Antonio Tagle of Manila becomes a cardinal", cell: southeast_asia_religion_1945_present}
+  - {year: 2015, event: "Pope Francis's Mass at Quirino Grandstand", cell: southeast_asia_religion_1945_present}
+  - {year: 2016, event: "Marcos buried in the Heroes' Cemetery", cell: southeast_asia_politics_1945_present}
+  - {year: 2019, event: "Philippines holds the SEA Games", cell: southeast_asia_society_1945_present}
+  - {year: 2025, event: "Duterte arrested on an ICC warrant and flown out", cell: southeast_asia_politics_1945_present}
+out_refs:
+  - {year: 1946, event: "Manuel Roxas inaugurated president at Luneta", reason: "national inauguration"}
+  - {year: 1948, event: "Elpidio Quirino becomes president", reason: "national government"}
+  - {year: 1965, event: "Marcos inaugurated president at Luneta", reason: "national inauguration"}
+  - {year: 1972, event: "Martial law closes Congress and the Manila newspapers", reason: "national government"}
+  - {year: 1974, event: "Jaime Sin installed as Archbishop of Manila", reason: "church office"}
+  - {year: 1986, event: "Corazon Aquino sworn in at Club Filipino, San Juan", reason: "national inauguration"}
+  - {year: 2011, event: "Tagle installed as Archbishop of Manila", reason: "church office"}
+  - {year: 2022, event: "Marcos Jr. inaugurated at the National Museum", reason: "national inauguration"}
