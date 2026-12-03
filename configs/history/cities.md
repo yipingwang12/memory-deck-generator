@@ -393,6 +393,11 @@ Valley and Machu Picchu; Washington with Arlington and Alexandria; Lisbon with S
 | Yangon (`yangon`) | Yangon city (Shwedagon, Sule, Botataung, Insein) + Thanlyin (Syriam) + Dala; Bago OUT | southeast_asia |
 | Melbourne (`melbourne`) | Greater Melbourne (31 LGAs, Port Phillip shore, Williamstown, the Dandenongs); Geelong and Ballarat OUT | oceania |
 
+Group C rules added 2026-12-03 (Claude, from the Group B picks): treaty signings, summits and church councils
+held in the area are cards (what they decided is OUT); the arrival of a seat of government is a card (Kyiv
+1934); coups and uprisings fought in the city are cards (Lisbon 1974–75); proclamations and laws for the
+nation are OUT (Kyiv's Universals).
+
 Court OUT rule: Washington is the US federal seat (acts for the nation OUT, the city IN); likewise the seats of
 Prague, Lisbon, Kyiv, Edinburgh (to 1707), Kraków (to 1596), Budapest, Nanjing, Hangzhou (1127–1276), Rio
 (1763–1960), Philadelphia (1790–1800), Kathmandu, Yangon (to 2005) and Melbourne (1901–1927).
@@ -457,6 +462,97 @@ the 1967 riots, the handover (1997). Kathmandu — Nepal Sambat (879), the three
 conquest (1768), the Kot massacre (1846), 1951, the republic (2008). Yangon — Alaungpaya (1755), the second
 war (1852), the Japanese (1942), the coup (1962), the capital moves (2005/06). Melbourne — Batman's treaty
 (1835), the gold rush and separation (1851), the federal capital (1901), Canberra (1927), the Olympics (1956).
+
+### Group D areas (PROPOSED by Claude 2026-12-03, not approved)
+
+The GaWC Alpha tier and the former giants. Several business hubs have a thin city history: few eras.
+Possible changes for the user are marked **(choice)**.
+
+| City | Area | Region |
+|---|---|---|
+| Dubai (`dubai`) | Dubai emirate (Deira, Bur Dubai with Al Fahidi, the Creek, Jumeirah, Downtown, Jebel Ali); Hatta and Sharjah OUT | west_asia |
+| Milan (`milan`) | the Metropolitan City of Milan + Monza (the Iron Crown, the royal villa, Umberto I's assassination); Pavia and Como OUT | western_europe |
+| Toronto (`toronto`) | the City of Toronto (old Toronto, York, North York, Scarborough, Etobicoke, East York, the Islands) + Pearson airport; Mississauga OUT | north_america |
+| Frankfurt (`frankfurt`) | the city (Römer, the Paulskirche, Höchst, Sachsenhausen, the airport); Mainz, Wiesbaden and Offenbach OUT | western_europe |
+| Warsaw (`warsaw`) | the capital city (Old and New Town, the Royal Castle, Praga, Wilanów, Żoliborz, Wola, Muranów with the ghetto); Modlin OUT | eastern_europe |
+| Guangzhou (`guangzhou`) | the prefecture-level city (Huangpu/Whampoa, Shamian, Panyu, Baiyun, the Nanyue king's tomb); Foshan and Macau OUT | east_asia |
+| Kuala Lumpur (`kuala_lumpur`) | the Federal Territory + Putrajaya + Batu Caves; Klang and Petaling Jaya OUT | southeast_asia |
+| Luxembourg (`luxembourg`) | Luxembourg City (the fortress, the Bock casemates, Grund, Kirchberg with the EU institutions); the rest of the Grand Duchy OUT | western_europe |
+| Taipei (`taipei`) | Taipei City + Tamsui (Fort San Domingo) + Banqiao; Keelung OUT | east_asia |
+| Shenzhen (`shenzhen`) | the city (Nantou old town, Dapeng fortress, Shekou, Luohu, Futian, Bao'an); Hong Kong OUT | east_asia |
+| Brussels (`brussels`) | the Brussels-Capital Region (19 communes incl. Laeken) + Tervuren; **(choice)** Waterloo OUT (the world grid holds the battle) | western_europe |
+| Zurich (`zurich`) | the city (incl. Oerlikon, Altstetten) + Kloten airport; Winterthur OUT | western_europe |
+| San Francisco (`san_francisco`) | the city-county (incl. Alcatraz, the Presidio) + Oakland + Berkeley; Silicon Valley and Marin OUT | north_america |
+| Riyadh (`riyadh`) | Riyadh city + Diriyah (at-Turaif); Kharj OUT | west_asia |
+| Santiago (`santiago`) | Greater Santiago (the 32 communes of Santiago province + Puente Alto and San Bernardo); Valparaíso OUT | latin_america |
+| Düsseldorf (`dusseldorf`) | the city (Altstadt, Kaiserswerth, Benrath palace, the Medienhafen); Neuss and Duisburg OUT | western_europe |
+| Stockholm (`stockholm`) | Stockholm municipality + Solna + Ekerö with Drottningholm and **(choice)** Birka; Sigtuna and Uppsala OUT | western_europe |
+| Munich (`munich`) | the city (Nymphenburg, the Residenz, Schwabing, the Olympic Park) + Dachau (the camp memorial) + Oberschleissheim; Freising OUT | western_europe |
+| Dublin (`dublin`) | County Dublin (Dublin city, Dún Laoghaire–Rathdown, Fingal, South Dublin: Howth, Clontarf, Tallaght, Kilmainham); Bray OUT | western_europe |
+| Houston (`houston`) | the City of Houston + Harris County (Pasadena, Baytown, the San Jacinto battlefield, the Johnson Space Center at Clear Lake); Galveston OUT | north_america |
+| Dhaka (`dhaka`) | Dhaka district (Old Dhaka, Lalbagh fort, Ramna, Dhanmondi, Gulshan) + Savar (the national memorial, Rana Plaza) + Sonargaon; Narayanganj city OUT | south_asia |
+| Kaifeng (`kaifeng`) | the prefecture-level city (Song Bianjing, the Iron Pagoda, Daxiangguo Temple, the Dragon Pavilion, the Jewish community site); Zhengzhou OUT | east_asia |
+| Córdoba (`cordoba`) | the Spanish municipality (the Mezquita, the Alcázar, the Roman bridge, the Juderia, Medina Azahara); Seville and Córdoba, Argentina OUT | western_europe |
+| Patna (`patna`) | Patna district (Pataliputra at Kumhrar, Agam Kuan, Patna Sahib, Danapur, Golghar); Vaishali, Nalanda and Bodh Gaya OUT | south_asia |
+
+Court OUT rule applies to each seat of government: Warsaw (from 1596), Luxembourg, Taipei (from 1949), Brussels,
+Riyadh, Santiago, Stockholm, Munich (Bavaria), Dublin, Dhaka (from 1947/1971), Kaifeng (Northern Song),
+Córdoba (the Umayyads), Patna (the Mauryas and Guptas), Guangzhou (Nanyue, Southern Han), Kuala Lumpur, Milan
+(the Western Roman court 286–402, the Visconti and Sforza dukes). The EU institutions in Brussels and
+Luxembourg: acts for the Union OUT, their buildings and summits held in the city IN.
+
+### Group D eras (PROPOSED by Claude 2026-12-03, not approved)
+
+Budgets as before: first era 25–35 searches, later eras 45. 24 cities, 131 eras.
+
+- **Dubai (`dubai`)**: `pre1833`, `1833_1965`, `1966_1999`, `2000_present`
+- **Milan (`milan`)**: `pre1162`, `1162_1534`, `1535_1795`, `1796_1858`, `1859_1944`, `1945_present`
+- **Toronto (`toronto`)**: `pre1793`, `1793_1866`, `1867_1953`, `1954_1997`, `1998_present`
+- **Frankfurt (`frankfurt`)**: `pre1152`, `1152_1805`, `1806_1866`, `1867_1932`, `1933_1948`, `1949_present`
+- **Warsaw (`warsaw`)**: `pre1596`, `1596_1794`, `1795_1914`, `1915_1938`, `1939_1945`, `1946_1989`, `1990_present`
+- **Guangzhou (`guangzhou`)**: `pre214bce`, `214bce_970`, `971_1756`, `1757_1910`, `1911_1948`, `1949_present`
+- **Kuala Lumpur (`kuala_lumpur`)**: `pre1857`, `1857_1895`, `1896_1956`, `1957_1997`, `1998_present`
+- **Luxembourg (`luxembourg`)**: `pre963`, `963_1683`, `1684_1866`, `1867_1944`, `1945_present`
+- **Taipei (`taipei`)**: `pre1709`, `1709_1874`, `1875_1944`, `1945_1986`, `1987_present`
+- **Shenzhen (`shenzhen`)**: `pre1979`, `1979_1999`, `2000_present`
+- **Brussels (`brussels`)**: `pre1229`, `1229_1530`, `1531_1794`, `1795_1829`, `1830_1913`, `1914_1957`, `1958_present`
+- **Zurich (`zurich`)**: `pre1218`, `1218_1518`, `1519_1797`, `1798_1892`, `1893_1945`, `1946_present`
+- **San Francisco (`san_francisco`)**: `pre1776`, `1776_1847`, `1848_1905`, `1906_1945`, `1946_1979`, `1980_present`
+- **Riyadh (`riyadh`)**: `pre1744`, `1744_1901`, `1902_1952`, `1953_present`
+- **Santiago (`santiago`)**: `pre1541`, `1541_1809`, `1810_1890`, `1891_1972`, `1973_1989`, `1990_present`
+- **Düsseldorf (`dusseldorf`)**: `pre1288`, `1288_1805`, `1806_1918`, `1919_1945`, `1946_present`
+- **Stockholm (`stockholm`)**: `pre1252`, `1252_1520`, `1521_1717`, `1718_1849`, `1850_1945`, `1946_present`
+- **Munich (`munich`)**: `pre1158`, `1158_1505`, `1506_1805`, `1806_1918`, `1919_1945`, `1946_present`
+- **Dublin (`dublin`)**: `pre841`, `841_1169`, `1170_1648`, `1649_1800`, `1801_1912`, `1913_1922`, `1923_present`
+- **Houston (`houston`)**: `pre1836`, `1836_1900`, `1901_1945`, `1946_present`
+- **Dhaka (`dhaka`)**: `pre1608`, `1608_1764`, `1765_1904`, `1905_1946`, `1947_1970`, `1971_present`
+- **Kaifeng (`kaifeng`)**: `pre907`, `907_1126`, `1127_1641`, `1642_1948`, `1949_present`
+- **Córdoba (`cordoba`)**: `pre711`, `711_1030`, `1031_1235`, `1236_1807`, `1808_present`
+- **Patna (`patna`)**: `pre185bce`, `185bce_1540`, `1541_1764`, `1765_1911`, `1912_1946`, `1947_present`
+
+Era breaks: Dubai — the Maktoum settle (1833), oil (1966), 2000. Milan — Barbarossa's destruction (1162), Spain
+(1535), Napoleon (1796), Magenta and Italy (1859), Piazzale Loreto (1945). Toronto — York founded (1793),
+Confederation (1867), Metro (1954), amalgamation (1998). Frankfurt — the imperial elections (1152), the free
+city ends (1806), Prussia (1866/67), the Nazis (1933), the Bonn decision (1949). Warsaw — the court arrives
+(1596), the third partition (1795), the German occupation (1915), 1939, 1946, 1989/90. Guangzhou — the Qin
+conquest (214 BCE), the Song take the Southern Han (971), the Canton System (1757), Huanghuagang (1911), 1949.
+Kuala Lumpur — the tin miners (1857), the FMS capital (1896), Merdeka (1957), the Petronas towers (1998).
+Luxembourg — Siegfried's castle (963), the French siege (1684), the Treaty of London (1867), liberation (1944/45).
+Taipei — the Han settlement (1709), the prefecture (1875), the ROC (1945), the end of martial law (1987).
+Shenzhen — the SEZ (1979/80), 2000. Brussels — the charter (1229), Charles V's court (1531), the French (1795),
+the revolution (1830), the German occupation (1914), Expo 58. Zurich — imperial freedom (1218), Zwingli (1519),
+the Helvetic Republic (1798), Greater Zurich (1893), post-war. San Francisco — the mission and presidio
+(1776), the gold rush (1848), the earthquake (1906), post-war, 1980. Riyadh — the Diriyah pact (1744), Ibn
+Saud takes Riyadh (1902), the ministries move (1953). Santiago — Valdivia (1541), the junta (1810), the 1891
+civil war, the coup (1973), 1990. Düsseldorf — town rights (1288), the French and Prussians (1806), 1919,
+1946 (state capital). Stockholm — Birger Jarl (1252), the Bloodbath (1520), the Great Power era to 1718, 1850,
+post-war. Munich — Henry the Lion (1158), the capital (1506), the kingdom (1806), 1919, post-war. Dublin — the
+Viking longphort (841), the Normans (1170), Cromwell (1649), the Union (1801), the Lockout (1913), the Free
+State (1923). Houston — the founding (1836), Spindletop and the ship channel (1901), post-war. Dhaka — the
+Mughal capital (1608/10), the Company diwani (1765), the partition capital (1905), Pakistan (1947),
+Bangladesh (1971). Kaifeng — the Later Liang (907), the Jingkang sack (1127), the 1642 flood, 1949. Córdoba —
+the Umayyads (711), the caliphate ends (1031), Castile (1236), the French sack (1808). Patna — the Mauryas end
+(185 BCE), Sher Shah's refounding (1541), Buxar (1764), the Bihar capital (1912), 1947.
 
 ## Cities and eras
 
@@ -2656,3 +2752,1487 @@ north_america.
 | `1867_present` | the Parliament Building (1877–1886), Dufferin Terrace (1879), the Château Frontenac (1893), the 1889 rock slide, the Quebec Bridge, the 1908 tercentenary, the 1918 riots, the 1943 and 1944 conferences, the Winter Carnival, the 1985 UNESCO listing, the Nordiques (1972–1995), the 2001 summit, the 2008 400th, the Videotron Centre (2015), the 2017 shooting, the tramway project | 45 | ~210 |
 
 Expected cards are a guide, not a target.
+
+### Florence (2026-12-03)
+
+Area: the comune of Florence as decided (the old city inside the walls: the Duomo with Brunelleschi's dome,
+Giotto's campanile and the Baptistery, Piazza della Signoria with the Palazzo Vecchio and the Loggia dei Lanzi,
+the Uffizi and the Vasari Corridor, the Bargello, Orsanmichele, the Mercato Vecchio site (Piazza della
+Repubblica), Santa Croce, Santa Maria Novella, San Lorenzo with the Medici Chapels and the Laurentian Library,
+San Marco, Santissima Annunziata with the Ospedale degli Innocenti, the Palazzo Medici Riccardi, the Palazzo
+Strozzi, the Badia Fiorentina, the Ghetto site; the Oltrarno with the Palazzo Pitti, the Boboli Gardens, Santo
+Spirito and the Carmine with the Brancacci Chapel; the Ponte Vecchio, Ponte Santa Trinita and Ponte alle
+Grazie; San Miniato al Monte, the Piazzale Michelangelo, the Fortezza da Basso and the Forte di Belvedere;
+Arcetri with Galileo's villa and the observatory; the Cascine park; the viali on the line of the old walls;
+Rifredi, Novoli, Campo di Marte with the Stadio Franchi, Careggi with the hospital, Peretola with the airport;
+the Arno and the Mugnone) plus Fiesole (the Etruscan walls, the Roman theatre and baths, the cathedral, the
+Badia Fiesolana, San Domenico, the Villa Medici, the European University Institute) and the Medici villas at
+Careggi, Castello, La Petraia and Poggio a Caiano. Prato, Pisa, Sesto Fiorentino (the Doccia porcelain
+works), Pratolino, the Mugello villas (Cafaggiolo, Trebbio), Vinci, Empoli, Montaperti and Campaldino are
+OUT. Region: western_europe.
+
+- Dates: the Florentine year began on 25 March (stile fiorentino, ab incarnatione) to 1750: a date from
+  1 January to 24 March in Florentine style is the next CE year (Savonarola's and the Pazzi dates are safe;
+  check every January–March date). Tuscany moved from the Julian to the Gregorian calendar in October 1582.
+  The founding of Florentia is disputed (59 BCE under Caesar by tradition; about 30–15 BCE by archaeology):
+  write the source's year and mark it `disputed`. The Mars statue and the Fiesole founding by Atlas are
+  legendary: OUT. The Buondelmonte murder (1216) is the chronicle date: `disputed`. Check edge events at
+  1115 (Matilda dies 24 July 1115; the commune appears), 1433/1434 (Cosimo exiled September 1433, returns
+  October 1434), 1569 (Pius V's bull of 27 August 1569 makes Cosimo grand duke; the Rome coronation of 1570
+  is OUT), 1864/1865 (the September Convention of 1864, the capital moves in 1865) and 1944 (the bridges
+  blown 3–4 August, the city liberated 11 August–1 September 1944: both in `1865_1944`).
+- Florence to 1532 is a city-state: the commune's consuls, podestà and Capitano del Popolo, the Signoria and
+  the priors, the guilds (the Arti), the Ordinances of Justice (1293), the balìe, the Medici's informal rule,
+  Savonarola's Great Council and the city's own executions are IN. Wars and treaties abroad are OUT
+  (Montaperti, Campaldino, the conquest of Pisa (1406), the war with Milan, Anghiari), except sieges and
+  battles in the area and acts whose subject is the city.
+- The OUT rule covers each government seated in the city after that: the Medici dukes (from 1532) and grand
+  dukes of Tuscany (1569–1737), the Habsburg-Lorraine grand dukes (1737–1859, with the French Kingdom of
+  Etruria 1801–1807 and Elisa Baciocchi 1809–1814), the Tuscan provisional government (1859–1860), the
+  Kingdom of Italy while Florence is the capital (1865–1871) and the Tuscany region (from 1970): accessions,
+  births, marriages and funerals of the house (the 1600 Medici wedding is OUT, the Euridice premiere at its
+  feast is IN), acts for the whole state (Pietro Leopoldo's abolition of the death penalty (1786) is OUT),
+  wars, treaties, parliament and cabinets of Italy. A ruler's palace, villa, fort, church, gallery, academy,
+  hospital, city law or flood relief is IN (the Uffizi, the Forte di Belvedere, Anna Maria Luisa's Family
+  Pact (1737) keeping the collections in the city, the 1865 Poggi plan). The archbishops' (from 1419) acts for
+  the diocese are OUT, their works in the city IN. The Holy See's acts are OUT.
+- Main stage (IN as cards): Radagaisus defeated at Fiesole (406), the Gothic War sieges (541–552), the
+  destruction of Fiesole (1125), the Buondelmonte murder (1216, disputed), the Guelf and Ghibelline expulsions
+  (1248, 1260, 1267), the White and Black Guelf fighting and Charles of Valois's entry (1301), Dante's exile
+  (1302: unsure, list), the 1304 fire, the 1333 flood, the expulsion of the Duke of Athens (26 July 1343), the
+  Bardi and Peruzzi failures (1343–1346), the 1348 plague, the Ciompi revolt (1378), the Pazzi conspiracy in the
+  Duomo (26 April 1478), Charles VIII's entry and the Medici expulsion (1494), the bonfire of the vanities
+  (1497), Savonarola's execution (23 May 1498), the Medici returns (1512, 1530) and the 1527 rising, the siege
+  of Florence (1529–1530), Alessandro's murder (1537), the 1557 flood, the 1630–1633 plague, the French entry
+  (1799), the peaceful revolution of 27 April 1859, the 1921 fascist violence and Spartaco Lavagnini's murder,
+  Hitler's visit (9 May 1938: unsure, list), the deportations of the Jews (1943–1944), Giovanni Gentile's
+  killing (15 April 1944), the bridges blown (August 1944), the 1966 flood (4 November), the Monster of
+  Florence murders (1968–1985), the Via dei Georgofili bombing (27 May 1993).
+- International congresses and exhibitions held in the area are IN as city events (the 1055 synod of Victor
+  II, the Council of Florence (1439), the 1861 Italian Exhibition, La Pira's Mediterranean Colloquia (from
+  1958), the 1996 European Council, the 2002 European Social Forum; the Pitti fashion shows from 1951 and the
+  Maggio Musicale from 1933 are city events).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1115` | the Etruscan Faesulae and its walls, the Roman Fiesole theatre and baths, the founding of Florentia (disputed), the Roman grid, theatre, amphitheatre (Via Torta) and baths, St Minias (about 250), San Lorenzo consecrated by Ambrose (393), Radagaisus (406), the Gothic War, the Lombard and Carolingian city, the bishops, the Badia Fiorentina (978), San Miniato al Monte (1013/1018), the Baptistery consecrated (1059), the 1055 synod, Matilda and the 1078 walls | 30 | ~50 |
+| `1115_1433` | the commune and the consuls (1138), Fiesole destroyed (1125), the podestà, the guilds, the Primo Popolo (1250), the florin (1252), the Bargello (1255), the Ordinances of Justice, Santa Croce (1294), Santa Maria Novella, the Duomo begun (1296), the Palazzo Vecchio (1299), Arnolfo's walls (1284–1333), the 1333 flood and the new Ponte Vecchio (1345), Giotto's campanile (1334), the Studio Fiorentino (1321/1349), the Black Death and the Decameron, the Ciompi, Orsanmichele, the Baptistery doors competition (1401), the dome begun (1420), the Innocenti (1419) | 45 | ~130 |
+| `1434_1569` | Cosimo's return, the dome consecrated (25 March 1436), the Council of Florence (1439), the Palazzo Medici (1444), the San Marco library, the Platonic Academy at Careggi, the Pitti and Strozzi palaces, the Pazzi conspiracy, Lorenzo's city, Savonarola, Michelangelo's David (1504), the Laurentian Library and the New Sacristy, the siege (1529–1530), the Fortezza da Basso (1534), Alessandro's murder, Cosimo I, Cellini's Perseus (1554), the 1557 flood, the Uffizi (1560), the Vasari Corridor (1565), the Ponte Santa Trinita (1567–1571), the Accademia del Disegno (1563) | 45 | ~140 |
+| `1570_1864` | the Studiolo, the Accademia della Crusca (1582), the Forte di Belvedere (1590), the first operas (Dafne 1598, Euridice 1600), the Chapel of the Princes (1604), Galileo at Arcetri (1631–1642), the 1630–1633 plague, the Pergola theatre (1656), the Accademia del Cimento (1657), the Family Pact (1737), the Uffizi opened to the public (1769), La Specola (1775), the French in the city, the Gabinetto Vieusseux (1819), the English Cemetery (1827), the Leopolda railway (1848), 1848–1849, 27 April 1859 | 45 | ~120 |
+| `1865_1944` | the capital years, Poggi's viali and the Piazzale Michelangelo (1869–1875), the Mercato Centrale (1874), the David to the Accademia (1873), the Great Synagogue (1882), the Duomo façade (1887), the Risanamento and Piazza della Repubblica (1885–1895), the futurists and La Voce (1908), the University of Florence (1924), the 1921 violence, Fiorentina (1926), the Stadio Berta (1931), Santa Maria Novella station (1935), the Maggio Musicale (1933), the occupation, Villa Triste, the deportations, the bridges and the liberation | 45 | ~160 |
+| `1945_present` | the rebuilt Ponte Santa Trinita (1958), the Pitti fashion shows (1951), La Pira, the Autostrada del Sole at Florence (1960), the 1966 flood and the mud angels, the Monster of Florence, the European University Institute in Fiesole (1976), the 1982 UNESCO listing, the Georgofili bombing, the 2002 Forum, the tramway (2010), the Opera di Firenze (2011), the Uffizi enlargements, the new Franchi and Peretola projects | 45 | ~160 |
+
+Expected cards are a guide, not a target. The world grid holds many Renaissance arts, science and banking events
+in the western_europe cells (the dome, the David, the Medici bank, Galileo), so the `1115_1433` and
+`1434_1569` yields may be lower than the expected counts.
+
+### Amsterdam (2026-12-03)
+
+Area: the municipality of Amsterdam as decided (the medieval centre with the Dam, the Royal Palace (the 1665
+city hall), the Nieuwe Kerk, the Oude Kerk and the Wallen, the Nieuwmarkt with the Waag, the Schreierstoren,
+the Montelbaanstoren and the Munttoren; the canal ring (Singel, Herengracht, Keizersgracht, Prinsengracht)
+with the Westerkerk and the Anne Frank House; the Jordaan; the Jodenbuurt with the Portuguese Synagogue, the
+Rembrandt House and the Waterlooplein; the Plantage with Artis, the Hortus and the Hollandsche Schouwburg;
+the Eastern Islands with Oostenburg and the 's Lands Zeemagazijn; the Museumplein with the Rijksmuseum, the
+Van Gogh Museum, the Stedelijk and the Concertgebouw; the Vondelpark; Centraal Station, the Beurs van Berlage
+and the Scheepvaarthuis; the Amstel and the IJ; De Pijp, Oud-Zuid and Plan Zuid, Oost, Watergraafsmeer,
+Nieuw-West (Slotermeer, Osdorp, Slotervaart, Sloten), Noord with NDSM, Zuidoost with the Bijlmermeer and the
+Johan Cruijff ArenA, IJburg, the Zuidas, the Westpoort harbour, the Amsterdamse Bos, and Weesp (merged 2022))
+plus Zaanstad (Zaandam with the Czar Peter House, the Zaanse Schans windmills, Wormerveer, Krommenie) and
+Schiphol airport. Haarlem, IJmuiden and Velsen, Amstelveen, Diemen, Muiden, Naarden, Ouderkerk aan de Amstel,
+Edam and Marken are OUT. Region: western_europe.
+
+- Dates: Holland moved from the Julian to the Gregorian calendar in December 1582 (14 December followed by 25
+  December); English sources may give Old Style dates for 17th-century events: convert per policy.md. The dam
+  in the Amstel (about 1270) and the Miracle of Amsterdam (1345) are traditional dates: mark them `disputed`.
+  The first record of the city is the toll privilege of Floris V (27 October 1275). Check edge events at
+  1275, 1577/1578 (the Satisfactie of 8 February 1578; the Alteration of 26 May 1578), 1795 (the French and
+  the Patriots enter 18–19 January 1795) and 1944/1945 (the Hunger Winter; the liberation of 5–8 May 1945 and
+  the Dam shooting of 7 May 1945 are in `1945_present`).
+- Amsterdam's burgomasters, vroedschap and schepenen, and the city council and mayors from 1824/1851, are city
+  government: IN, also the city's acts in the States of Holland when the city is the subject. The government of
+  the Republic and of the Netherlands sits in The Hague: its acts are OUT unless Amsterdam is the subject.
+- The OUT rule covers each court seated in the area: Louis Napoleon's Kingdom of Holland while the court sits in
+  Amsterdam (1808–1810) and the French Empire's governor-general (1810–1813): acts for the whole kingdom OUT;
+  the city hall turned into a palace is IN. Amsterdam is the capital by the constitution (1814, 1983): the
+  royal inaugurations in the Nieuwe Kerk (1814 onward) and the royal weddings (1966, 2002) are OUT; the riots
+  at them are IN. The VOC (1602) and WIC (1621) chambers and the Admiralty of Amsterdam: their buildings,
+  yards, warehouses, ships built and the companies' founding and failure are IN; voyages, wars and colonies
+  abroad are OUT. The bishops of Utrecht and the Counts of Holland are not seated in the area: OUT unless
+  the city is the subject (the toll privilege, the city rights, Maximilian's crown (1489)).
+- Main stage (IN as cards): the 1421 and 1452 fires, the Anabaptist rising and the naked runners (1535), the
+  iconoclasm (1566), the Alteration (1578), the plagues (1617, 1624, 1636, 1655, 1664), William II's attack
+  on the city (1650), the 1672 disaster-year riots (unsure: list), the Undertakers' riot (1696), the
+  Pachtersoproer (1748), the Prussian siege and surrender (1787), the 1795 revolution in the city, the
+  November 1813 rising, the Eel riot (1886), the 1903 railway strike, the Potato riots (1917), the Jordaan
+  riot (1934), the February Strike (25 February 1941), the round-ups and deportations, Anne Frank's arrest
+  (4 August 1944), the Hunger Winter, the Dam shooting (7 May 1945), Provo (1965–1967), the 1966 wedding
+  riots, the Nieuwmarkt riots (1975), the 1980 coronation riots, the Bijlmer air crash (4 October 1992), Theo
+  van Gogh's murder (2 November 2004), the Maccabi riots (November 2024).
+- International congresses and games held in the area are IN as city events (the 1883 International Colonial
+  Exhibition, the 1904 Socialist International congress, the 1928 Summer Olympics, the 1932 World Congress
+  against War, the founding assembly of the World Council of Churches (1948), the 1997 European Council (the
+  Treaty of Amsterdam's terms are OUT; its signing in the city (2 October 1997) is unsure: list)).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1275` | the Neolithic and Bronze Age finds in the IJ and the North-South line digs, the Roman-age finds, the peat reclamation of the Amstelland, Sloten and the oldest dikes, the lords of Amstel, the Zuiderzee and IJ floods, the first houses on the Amstel dikes, the dam (about 1270), the Zaan villages | 25 | ~20 |
+| `1275_1577` | the toll privilege, the city rights (about 1300/1306), the Oude Kerk (1306), the Miracle and the Heilige Stede, the Nieuwe Kerk (1408), the 1421 and 1452 fires, the walls and towers (1480s), the Waag (Sint Antoniespoort, 1488), the Baltic grain trade, Maximilian's crown (1489), the Begijnhof, the 1535 rising, the 1566 iconoclasm, the city's loyalty to Spain | 35 | ~80 |
+| `1578_1794` | the Alteration, the Wisselbank (1609), Hendrick de Keyser's Exchange (1611), the Zuiderkerk (1611) and Westerkerk (1631), the VOC's East India House, the canal ring (1613, 1658), the Athenaeum Illustre (1632), the Hortus (1638), the Night Watch (1642), the city hall (1648–1665), the 's Lands Zeemagazijn (1656), Spinoza's ban (1656), the Portuguese Synagogue (1675), the plagues, the 1650 attack, Peter the Great at Zaandam and Oostenburg (1697), the 1696 and 1748 riots, the 1763 crash, the 1787 siege | 45 | ~140 |
+| `1795_1944` | the Batavian revolution, the city hall as palace (1808), the 1813 rising, the North Holland Canal (1824), Artis (1838), the first railway to Haarlem (1839), the Paleis voor Volksvlijt (1864), the North Sea Canal (1876), the University (1877) and the Vrije Universiteit (1880), the Rijksmuseum (1885), the Concertgebouw (1888), Centraal Station (1889), the Stedelijk (1895), the Beurs van Berlage (1903), the Amsterdam School and Plan Zuid, Schiphol (1916), the 1921 annexations, the 1928 Olympics, the Amsterdamse Bos, the occupation, the February Strike, the deportations, the Hunger Winter | 45 | ~210 |
+| `1945_present` | the liberation and the Dam shooting, the National Monument (1956), the Western Garden Cities, the IJ tunnel (1968), Provo, the Bijlmermeer, the metro and the Nieuwmarkt riots, the 1980 riots, the Stopera (1986), the Bijlmer crash, the ArenA (1996), the 1997 summit, IJburg, the Van Gogh murder, the Wallen plan, the North-South line (2018), the Weesp merger (2022), the 750th year (2025), the 2024 riots | 45 | ~200 |
+
+Expected cards are a guide, not a target. The world grid holds the VOC, the Wisselbank, the Exchange, Rembrandt,
+Spinoza and Anne Frank in the western_europe cells, so the `1578_1794` and `1795_1944` yields may be lower.
+
+### Prague (2026-12-03)
+
+Area: the capital city of Prague as decided (Hradčany with Prague Castle, St Vitus Cathedral, St George's
+Basilica, the Golden Lane, the Royal Garden and the Belvedere, Loreto and Strahov; Malá Strana with St Nicholas,
+the Wallenstein Palace and Kampa; Charles Bridge and the Vltava with its islands; the Old Town with the Old Town
+Square, the Old Town Hall and its astronomical clock, the Týn church, the Clementinum, the Carolinum, the
+Bethlehem Chapel, the Estates Theatre and the Powder Tower; Josefov with the Old-New Synagogue and the Old
+Jewish Cemetery; the New Town with Wenceslas Square, the National Museum, Charles Square, the New Town Hall,
+Emmaus, the National Theatre and the Dancing House; Vyšehrad with its cemetery; Žižkov with Vítkov hill and the
+TV tower; Vinohrady, Smíchov, Karlín, Holešovice with the Výstaviště grounds, Letná, Libeň, Nusle; Bílá Hora
+with the Star summer palace; Břevnov monastery; Troja palace; Petřín; Šárka; Zbraslav with the abbey;
+Ruzyně with the Václav Havel airport). Levý Hradec (Roztoky), Únětice, the Závist oppidum, Karlštejn,
+Konopiště, Kutná Hora, Lidice, Terezín and Mělník are OUT. Region: eastern_europe.
+
+- Dates: Bohemia moved from the Julian to the Gregorian calendar in January 1584 (6 January followed by 17
+  January). The Libuše prophecy and the Přemysl the Ploughman founding are legendary: OUT. Bořivoj's baptism
+  (about 883), the founding of the castle (about 880s), Wenceslas's murder (929 or 935, at Stará Boleslav: OUT
+  place) and the bishopric (973 or 976) are disputed: write the source's year and mark it `disputed`. Check
+  edge events at 1306 (Wenceslas III is murdered in Olomouc, 4 August 1306: OUT place), 1436 (Sigismund
+  enters Prague 23 August 1436, edge), 1619/1620 (Frederick's coronation, November 1619, is OUT; White
+  Mountain is 8 November 1620), 1847/1848 (the Slavic Congress and the Whitsun uprising, June 1848), 1938/1939
+  (Munich, September 1938; the occupation, 15 March 1939) and 1989 (17 November).
+- The OUT rule covers each government seated in the city: the Přemyslid dukes and kings, the Luxembourg kings
+  and emperors (Charles IV's imperial acts, the Golden Bull), the Jagiellonian and Habsburg kings of Bohemia,
+  Rudolf II's imperial court (1583–1612), the Bohemian estates and diet, the Czechoslovak state (1918–1992),
+  the Protectorate of Bohemia and Moravia (1939–1945: Reich and Protectorate acts OUT, acts about the city
+  IN), the Czechoslovak Communist state and the Czech Republic (from 1993): accessions, coronations, royal and
+  imperial births, marriages and funerals, acts for the realm or the country, national elections, cabinets,
+  treaties signed in the city, national court cases (the Slánský and Horáková trials are OUT). A ruler's
+  palace, wall, bridge, church, university, city charter or fire relief is IN (Charles IV's New Town (1348),
+  university (1348) and bridge (1357); Rudolf II's Kunstkammer and the astronomers at his court). The
+  archbishops (from 1344): acts for the diocese OUT, cathedral and city works IN.
+- The Old Town, Malá Strana, Hradčany and New Town councils, the 1784 union of the four towns, Greater Prague
+  (1922) and the city's mayors are city government: IN.
+- Main stage (IN as cards): the 1096 and 1389 pogroms, John of Nepomuk thrown from the bridge (1393), Hus's
+  preaching at the Bethlehem Chapel (1402–1412) and the 1412 indulgence riots, the first defenestration (30
+  July 1419), the battles of Vítkov (14 July 1420) and Vyšehrad (1 November 1420), Jan Želivský's execution
+  (1422), the 1483 rising, the 1541 castle and Malá Strana fire, the Passau invasion (1611), the second
+  defenestration (23 May 1618), the Old Town Square executions (21 June 1621), the Swedish attack (1648), the
+  1680 and 1713 plagues, the 1689 fire, the 1741 and 1744 occupations, the expulsion of the Jews (1745–1748),
+  the Battle of Prague (6 May 1757) and the siege, the Whitsun uprising (1848), the 1890 flood and the Charles
+  Bridge collapse, the December 1897 riots, the 28 October 1918 proclamation on Wenceslas Square (unsure:
+  list), 17 November 1939 and the students' arrest, Heydrich's assassination (27 May 1942) and the church siege
+  (18 June 1942), the air raid (14 February 1945), the Prague uprising (5–9 May 1945), the February 1948 rally
+  on the Old Town Square (unsure: list), the Soviet invasion in the streets (21 August 1968), Jan Palach (16
+  January 1969), the 1969 hockey riots, Palach Week (January 1989), the East German refugees at the West
+  German embassy (1989), 17 November 1989 and the Letná rally, the 2002 flood, the 2019 Letná rally, the
+  Charles University shooting (21 December 2023).
+- International congresses and games held in the area are IN as city events (the 1848 Slavic Congress, the
+  1891 Jubilee Exhibition, the 1908 Jubilee Exhibition, the 2000 IMF and World Bank meeting and its protests,
+  the 2002 NATO summit, the 2009 EU–US summit and Obama's speech (unsure: list), the 2010 New START signing
+  (treaty: unsure, list), the ice hockey world championships (1933, 1947, 1972, 1985, 2004, 2015, 2024)).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1306` | the Palaeolithic and Neolithic finds in Šárka and Bohnice, the Bronze Age and Celtic finds (Závist OUT), the Slavic settlement, the castle and Bořivoj's church of the Virgin (disputed), St George's (920), the St Vitus rotunda, Ibrahim ibn Yaqub's market (965), the bishopric, Břevnov (993), Vyšehrad under Vratislav II (1070s), Strahov (1140s), the Judith Bridge (about 1170s), the Old Town rights and walls (1230s), St Agnes's convent (1231), Malá Strana (1257), the Old-New Synagogue (about 1270), Zbraslav abbey (1292) | 30 | ~55 |
+| `1306_1436` | John of Luxembourg, the Old Town Hall (1338), the archbishopric (1344), the Gothic St Vitus (Matthias of Arras, Peter Parler), the university and the New Town (1348), Emmaus (1347), Charles Bridge (1357), the Hunger Wall (1360–1362), the 1389 pogrom, Nepomuk, the Bethlehem Chapel and Hus, the 1409 exodus of the German masters, the astronomical clock (1410), the 1419 defenestration, Vítkov and Vyšehrad, Želivský, the Hussite city, Sigismund's entry (1436) | 45 | ~120 |
+| `1437_1619` | George of Poděbrady's city works, the Týn gables, the Powder Tower (1475), the 1483 rising, the Vladislav Hall (1493–1502), the 1541 fire, the Belvedere (1538–1563), the Jesuits and the Clementinum (1556), Rudolf II's Prague, Tycho Brahe and Kepler (1599–1612), Rabbi Loew (died 1609) and Mordecai Maisel's town, the Passau invasion, the 1618 defenestration | 45 | ~110 |
+| `1620_1847` | White Mountain, the 1621 executions, the Wallenstein Palace (1623–1630), Loreto (1626), the Swedish attack, the baroque walls, St Nicholas in Malá Strana (1704–1755), the plagues and the 1689 fire, the 1741 and 1744 occupations, the 1745 expulsion, the Battle of Prague, the four towns united (1784), the Estates Theatre (1783) and Don Giovanni (29 October 1787), the Conservatory (1811), the National Museum (1818), the chain bridge (1841), the Vienna railway (1845) | 45 | ~150 |
+| `1848_1938` | 1848, the Smíchov and Karlín factories, the Sokol (1862), the Provisional Theatre (1862), the National Theatre (1868, 1881 fire, 1883), the Rudolfinum (1885), the National Museum building (1891), the 1891 exhibition and the Petřín tower, the electric tram (1891), the 1890 flood, the Josefov clearance (1893–1913), the 1897 riots, the Municipal House (1912), Kafka's Prague, 28 October 1918, Greater Prague (1922), Strahov stadium (1926), the Trade Fair Palace (1928), the Villa Müller (1930), the Barrandov studios (1931) | 45 | ~210 |
+| `1939_1989` | the occupation, 17 November 1939, Heydrich and the church siege, the transports to Terezín, the 1945 air raid and uprising, the Soviet entry, the Prague Spring festival (1946), February 1948, the Stalin monument (1955–1962), Laterna Magika (1958), the 1968 invasion, Palach, the 1969 riots, the Nusle bridge (1973), the metro (1974), the Žižkov tower (1985–1992), Palach Week, the embassy refugees, the Velvet Revolution | 45 | ~200 |
+| `1990_present` | the 1992 UNESCO listing, the Dancing House (1996), the 2000 IMF protests, the 2002 flood, the 2002 NATO summit, the O2 Arena (2004), the 2009 and 2010 summits (unsure), the Troja bridge (2014), the Blanka tunnel (2015), the 2015 and 2024 hockey championships, the 2019 Letná rally, the Libeň bridge, metro line D (from 2022), the 2023 shooting | 45 | ~170 |
+
+Expected cards are a guide, not a target. The world grid holds Hus, the two defenestrations, White Mountain, the
+Prague Spring and the Velvet Revolution in the eastern_europe cells (Step 0 also greps the western_europe cells
+for Charles IV and Rudolf II), so yields may be lower than the expected counts.
+
+### Lisbon (2026-12-03)
+
+Area: Lisbon municipality as decided (the Baixa Pombalina with the Praça do Comércio (Terreiro do Paço, the site
+of the Ribeira palace), the Rua Augusta arch, the Rossio and the Praça da Figueira; the Chiado and the Bairro
+Alto with the Carmo convent and São Roque; the Alfama and the Mouraria with São Jorge Castle, the Sé, São
+Vicente de Fora and the National Pantheon (Santa Engrácia); Graça; the Avenida da Liberdade, the Marquês de
+Pombal square and the Parque Eduardo VII; Estrela with the basilica and São Bento Palace; Lapa, Alcântara and
+the Necessidades palace; the Águas Livres aqueduct over the Alcântara valley; Belém with the Jerónimos
+Monastery, the Belém Tower, the Padrão dos Descobrimentos and the Belém palace; Ajuda with the palace and the
+botanical garden; Campo de Ourique, Campo Grande, Alvalade, Areeiro, Benfica with the Estádio da Luz, Lumiar
+with the Estádio José Alvalade, Monsanto park, Parque das Nações (the Expo 98 site), the Humberto Delgado
+airport (Portela); the Tagus estuary, the 25 de Abril bridge and the Vasco da Gama bridge) plus Almada
+(Cristo Rei, Cacilhas, the Lisnave yards) and Sintra municipality (the Sintra National Palace, the Pena Palace,
+the Moorish Castle, the Quinta da Regaleira, Monserrate, the Queluz palace, Cabo da Roca). Cascais and Estoril,
+Oeiras (the São Julião da Barra fort, Caxias prison), Amadora, Loures, Mafra, Seixal, Setúbal and Peniche are
+OUT. Region: western_europe.
+
+- Dates: Portuguese documents to 1422 use the Spanish Era (Era of Caesar): subtract 38 years. Portugal moved
+  from the Julian to the Gregorian calendar in October 1582. Convert Hijri dates of al-Ushbuna per policy.md.
+  The Ulysses founding is legendary: OUT. The Phoenician date (about 8th century BCE from the Sé and Rua dos
+  Correeiros finds; older claims are disputed), Decimus Junius Brutus's fortification (138 BCE), the arrival
+  of St Vincent's relics (1173) and the capital's move (1255/1256) are traditional or disputed: mark them
+  `disputed`. Check edge events at 1147 (the siege, 1 July–25 October 1147), 1414/1415 (the Ceuta fleet
+  leaves Lisbon in July 1415: card in `1415_1579`), 1579/1580 (the Battle of Alcântara, 25 August 1580),
+  1754/1755 (the Ópera do Tejo opens March 1755: `1580_1754` ends 1754), 1909/1910 (the regicide of 1
+  February 1908; the revolution of 3–5 October 1910) and 1973/1974 (25 April 1974).
+- The OUT rule covers each government seated in the area: the kings of Portugal (Lisbon the court's main seat
+  from the 13th century), Philip II's court in Lisbon (1581–1583) and the Habsburg viceroys and governors
+  (1580–1640), the Braganza kings, the regency while the court is in Rio (1808–1821), the Cortes, the
+  constitutional monarchy, the First Republic, the Estado Novo and the Third Republic: accessions,
+  acclamations, royal births, marriages and funerals, acts for the realm, Cortes and parliament, national
+  elections, treaties signed in the city, colonial voyages and wars abroad, national court cases. A ruler's
+  palace, fort, church, aqueduct, hospital, school, city law or earthquake rebuilding is IN (Pombal's Baixa,
+  the Pena Palace, the 1940 Exhibition). The patriarchs (from 1716): acts for the diocese OUT, works in the
+  city IN. The Inquisition's tribunal acts are OUT; its public autos-da-fé in the Rossio and the Terreiro do
+  Paço are IN (main stage). The Câmara Municipal and the city's mayors are city government: IN.
+- Main stage (IN as cards): the 1147 siege, the Castilian sack (1373), Count Andeiro's murder (6 December 1383)
+  and the Castilian siege (1384), the 1348 plague, the forced conversions at the Estaus (1497: unsure, list),
+  the Lisbon massacre (19–21 April 1506), the 1531 earthquake, the 1569 plague, the Battle of Alcântara (1580),
+  the Drake–Norris attack (1589), the 1 December 1640 coup at the Ribeira palace, the autos-da-fé, the 1755
+  earthquake, fire and tsunami, the Távora executions at Belém (13 January 1759), the court's departure and
+  Junot's entry (November 1807: unsure, list), the 1817 Campo de Santana hangings, the Abrilada (1824), the
+  liberal entry (24 July 1833) and the 1833 cholera, the Septembrist revolution (1836), the 1857 yellow fever,
+  the regicide (1 February 1908), the 1910 revolution, the 14 May 1915 revolt, Sidónio Pais's coup (December
+  1917) and his murder at Rossio station (14 December 1918), the Bloody Night (19 October 1921), the attempt
+  on Salazar (4 July 1937), the November 1967 floods, the Carnation Revolution at the Largo do Carmo (25 April
+  1974), the 28 September 1974, 11 March 1975 and 25 November 1975 events (unsure: list), the Turkish embassy
+  attack (1983), the Chiado fire (25 August 1988), the 12 March 2011 protest, the Glória funicular crash (3
+  September 2025).
+- International congresses, exhibitions and games held in the area are IN as city events (the 1940 Portuguese
+  World Exhibition, Lisbon '94 European Capital of Culture, Expo 98, the 2000 Lisbon European Council, Euro
+  2004 and its final, the 2007 Treaty of Lisbon signing at the Jerónimos (treaty: unsure, list), the 2010 NATO
+  summit, the 2014 Champions League final, the Web Summit (from 2016), the 2018 Eurovision, World Youth Day
+  2023).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1147` | the Neolithic and Chalcolithic finds (the Sintra hills, Olelas, the Tagus shell middens at Muge are OUT), the Phoenician trading post, Brutus's fortification (disputed), Felicitas Julia Olisipo, the Roman theatre (the 57 CE inscription), the Rua da Prata cryptoporticus, the garum works, the Suebi and Visigoths, the 714 conquest, the Asturian raid (798), the Viking raid (844), the Moorish Castle at Sintra, the 1093 capture by Alfonso VI and the 1111 Almoravid recapture | 30 | ~40 |
+| `1147_1414` | the siege and the crusaders, the Sé, São Vicente de Fora, St Vincent's relics, the capital, the Estudo Geral (1290, to Coimbra 1308), the Rua Nova dos Mercadores, the 1321, 1344 and 1356 earthquakes, the Black Death, the Fernandine walls (1373–1375) and the Castilian sack, the 1383–1385 crisis and siege, the Carmo convent (1389), the judiarias and the Mouraria, the Sintra palace works under John I | 35 | ~70 |
+| `1415_1579` | the Ceuta fleet, the Casa da Índia and the Ribeira palace, the Todos os Santos hospital (1492), the Misericórdia (1498), the Jerónimos (1501), the Belém Tower (1514–1519), the rhinoceros (1515), the 1497 conversions and the 1506 massacre, the 1531 earthquake, the Inquisition's first auto-da-fé (1540), the Pena monastery at Sintra (1511), the 1569 plague, Sebastian's fleet sails (1578) | 45 | ~110 |
+| `1580_1754` | Alcântara, the Spanish governors, the Armada sails (1588, world grid), the 1589 attack, the new São Vicente de Fora, the 1640 coup, Santa Engrácia begun (1682), the patriarchate (1716), the Águas Livres aqueduct (1731–1748), the Necessidades palace, the Queluz palace (1747), the Brazilian gold and the Ribeira palace's last works, the Ópera do Tejo, the autos-da-fé | 45 | ~110 |
+| `1755_1909` | the earthquake (world grid), Pombal's Baixa and the Praça do Comércio, the Távora executions, the Estrela basilica (1779–1790), the São Carlos theatre (1793), the Ajuda palace (1796), the French occupation, the 1833 entry and cholera, the Pena Palace (1838–1854), Monserrate (1858), the first railway (1856), the Rua Augusta arch (1873), the Avenida da Liberdade (1879–1886), the City Hall building (1880), the Glória funicular (1885), the Coliseu (1890), the electric trams (1901), the Santa Justa lift (1902), Benfica (1904) and Sporting (1906), the regicide | 45 | ~170 |
+| `1910_1973` | the revolution, the 1915–1921 coups and killings, the 1937 attempt, the 1940 Exhibition and the Praça do Império, the wartime refugees and the Pan Am clippers, the Portela airport (1942), the Alvalade plan, the metro (1959), Cristo Rei (1959), the 1966 Salazar bridge, the 1967 floods, the Gulbenkian (1969) | 45 | ~160 |
+| `1974_present` | the Carnation Revolution, the 1974–1975 events, the retornados, the 1983 attack, the Chiado fire and Siza's rebuilding, Lisbon '94, the Vasco da Gama bridge and Expo 98, the Euro 2004, the 2007 treaty (unsure), the 2010 summit, the 2011 protests, the MAAT (2016), the Web Summit, the tourism and housing boom, the 2023 World Youth Day, the Glória crash | 45 | ~180 |
+
+Expected cards are a guide, not a target. The world grid holds the 1755 earthquake, the voyages of discovery, the
+1640 restoration and the Carnation Revolution, so many famous events become world_refs; do not pad.
+
+### Kyiv (2026-12-03)
+
+Area: the city of Kyiv as decided (the Upper Town with St Sophia's Cathedral, the Golden Gate, St Michael's
+Golden-Domed Monastery, the Tithe Church site, Volodymyrska Hill, St Andrew's Church and the Andriivskyi
+Descent; Podil with Kontraktova Square, the Kyiv-Mohyla Academy and the Pyrohoshcha church; Pechersk with the
+Kyiv Pechersk Lavra, the Saviour at Berestove, the Kyiv Fortress and the Arsenal, the Mariinskyi Palace, the
+Motherland Monument and the war museum; Khreshchatyk and the Maidan Nezalezhnosti; Babyn Yar with Syrets;
+Bykivnia; the Vydubychi, Kyrylivska and Kytaiv monasteries; Lukianivka; Holosiiv and the Pyrohiv open-air
+museum; Obolon, Troieshchyna, Darnytsia and the left bank; the Dnipro with Trukhaniv island and Hydropark,
+the Paton and Podilskyi bridges; Zhuliany airport) plus Vyshhorod (the old princely fortress, the cult of
+Borys and Hlib, the Kyiv hydroelectric dam) and Bucha, Irpin and Hostomel (the Antonov airport; the 2022
+battle of Kyiv). Chernihiv, Pereiaslav, Bila Tserkva, Trypillia, Boryspil airport, Brovary and Chernobyl are
+OUT. Region: eastern_europe.
+
+- Dates: Kyiv used the Julian calendar to 1918 (the Ukrainian People's Republic moved on 16 February/1 March
+  1918): give New Style dates and convert per policy.md. The Primary Chronicle gives anno mundi years with a
+  March or September year start: convert per policy.md. The founding by Kyi, Shchek and Khoryv is legendary:
+  OUT; the 482 founding date (set in 1982 for the 1500th year) is `disputed`. Askold and Dir (860s), Oleg's
+  capture (882), Olga's baptism (955 or 957) and the founding of St Sophia (1011 or 1037) are chronicle or
+  disputed dates: mark them `disputed`. Check edge events at 882, 1239/1240 (the Mongol siege ends 6 December
+  1240 by tradition; some sources give 19 November), 1666/1667 (the Truce of Andrusovo, January 1667, is OUT;
+  Kyiv's cession by the Eternal Peace (1686) is OUT unless the city is the subject), 1916/1917 (the Central Rada,
+  March 1917), 1940/1941 (the German entry, 19 September 1941) and 1990/1991 (the Revolution on Granite,
+  October 1990, is in `1941_1990`; independence, 24 August 1991).
+- The OUT rule covers each government seated in the city: the grand princes of Kyiv (campaigns abroad, the Rus'
+  Justice, treaties, accessions and princely funerals), the metropolitans of Kyiv (church acts for Rus'), the
+  Lithuanian and Polish voivodes of Kyiv (acts for the voivodeship), the Russian governors and the Kyiv
+  governorate and general-governorate, the Central Rada, the Hetmanate and the Directorate (1917–1920), the
+  Ukrainian SSR while Kyiv is the capital (from 1934) and Ukraine from 1991 (the Verkhovna Rada, presidents,
+  cabinets, national elections and court cases). A ruler's church, palace, wall, gate, school or city law is IN
+  (Volodymyr's Tithe Church, Yaroslav's city and Golden Gate, Mohyla's college). The Magdeburg rights (1494/1499),
+  the voit and the magistrate, the city duma (from 1785/1870) and the city council and mayors are city
+  government: IN.
+- Main stage (IN as cards): the Pecheneg siege (968), the baptism in the Dnipro (988, world grid), the Polish
+  capture (1018), the Pecheneg defeat (1036), the 1068 and 1113 uprisings, the murder of Igor Olgovich (1147),
+  the sacks of 1169 and 1203, the Mongol sack (1240), the Tatar attacks of 1416 and 1482, Khmelnytsky's entry
+  (December 1648/January 1649), the Lithuanian capture (1651), the 1811 Podil fire, the 1881 and 1905 pogroms,
+  Stolypin's assassination at the opera (14 September 1911), the Beilis trial (1913), the Universals and the
+  Act of Unity on Sofia Square (1917–1919: unsure, list), the Arsenal uprising (January 1918) and Muravyov's
+  bombardment (February 1918), the changes of power (1918–1920), the Polish entry (May 1920), the demolition of
+  St Michael's (1937), the Khreshchatyk explosions (24 September 1941), Babyn Yar (29–30 September 1941), the
+  Lavra cathedral blown up (3 November 1941), the Death Match (9 August 1942), the liberation (6 November 1943),
+  the Kurenivka mudslide (13 March 1961), the 1966 Babyn Yar rally, the May Day parade after Chernobyl (1986:
+  unsure, list), the Revolution on Granite (1990), Ukraine without Kuchma (2001), the Orange Revolution
+  (2004), Euromaidan and the Heavenly Hundred (2013–2014), Pavel Sheremet's murder (2016), the 2022 battle of
+  Kyiv (Hostomel, Irpin, Bucha) and the Bucha massacre, the missile and drone strikes on the city (10 October
+  2022, the Okhmatdyt hospital 8 July 2024), the 2022–2023 blackouts.
+- International congresses and games held in the area are IN as city events (the Kontrakty fair (from 1797),
+  the 1913 All-Russian Exhibition, the Rukh founding congress (1989: unsure, list), the 2005 and 2017
+  Eurovision, the Euro 2012 final, the 2018 Champions League final, the Crimea Platform summits (from 2021)).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre882` | the Kyrylivska Upper Palaeolithic site, the Trypillia and Bronze Age finds inside the city, the Zarubyntsi and Cherniakhiv finds, the Roman coin hoards, the 6th–8th-century settlements on Starokyivska Hill, the Khazar tribute, Askold and Dir (disputed) | 25 | ~20 |
+| `882_1239` | Oleg's capture, the Kievan Letter (about 930), Olga's palace and baptism, the 968 siege, Volodymyr's idols (980), the baptism (988), the Tithe Church (989–996), the 1018 capture, Yaroslav's city, St Sophia and the Golden Gate (1037), Hilarion's Sermon, the Lavra (1051), Vydubychi (1070), the Vyshhorod relics (1072, 1115), St Michael's (1108), the Primary Chronicle (about 1113), the 1068 and 1113 uprisings, the 1124 fire, Kyrylivska church (1140s), the 1169 and 1203 sacks | 45 | ~110 |
+| `1240_1666` | the Mongol sack, Plano Carpini (1246), the metropolitan leaves (1299: unsure, list), Lithuanian rule, the 1416 and 1482 Tatar attacks, the Magdeburg rights, the Lavra printing house (1615), the Brotherhood school (1615) and Mohyla's college (1632), Mohyla's restorations, Khmelnytsky's entry, the 1651 capture, the Muscovite garrison (1654), Beauplan's and Paul of Aleppo's descriptions | 45 | ~80 |
+| `1667_1916` | Mazepa's churches and the Lavra walls, the Academy, the Arsenal (1764), St Andrew's (1747–1754), the Mariinskyi Palace (1752), the Pechersk fortress, the Kontrakty (1797), the 1811 fire, St Volodymyr University (1834), the Nicholas chain bridge (1853), the railway (1870), St Volodymyr's Cathedral (1862–1896), the electric tram (1892), the Polytechnic (1898), the opera house (1901), the funicular (1905), Sikorsky's flights (1910–1911), Stolypin's murder, the Beilis trial, the 1913 exhibition | 45 | ~150 |
+| `1917_1940` | the Central Rada at the Pedagogical Museum, the Arsenal uprising, the 1918 bombardment and changes of power, the Academy of Sciences (1918), the 1920 Polish entry, Kurbas's Berezil (1922), Dynamo Kyiv (1927), the Dovzhenko studio (1928), the famine in the city (unsure: list), the 1934 capital move (unsure: list), the 1930s demolitions, Bykivnia | 45 | ~110 |
+| `1941_1990` | the German entry, the Khreshchatyk blasts, Babyn Yar, Syrets, the Lavra cathedral, the Death Match, the liberation, the new Khreshchatyk, the Paton bridge (1953), the metro (1960), Kurenivka, the Kyiv dam at Vyshhorod (1964–1968), the 1966 rally and the 1976 monument, the Motherland Monument (1981), the 1500th year (1982), the Chernobyl parade, the Revolution on Granite | 45 | ~170 |
+| `1991_present` | independence on Khreshchatyk, St Michael's (1999) and the Lavra cathedral (2000) rebuilt, Ukraine without Kuchma, the Orange Revolution, the 2005 and 2017 Eurovision, the Euro 2012 final, Euromaidan, the Heavenly Hundred, the 2018 final, the Podilskyi bridge, the 2022 battle and Bucha, the strikes and blackouts, the Motherland shield's new trident (2023) | 45 | ~190 |
+
+Expected cards are a guide, not a target. The world grid holds the 988 baptism, the Mongol sack, Babyn Yar, the
+Orange Revolution, Euromaidan and the 2022 battle in the eastern_europe cells, so yields may be lower than the
+expected counts. Many early dates come only from the Primary Chronicle: mark them `disputed` and do not pad.
+
+### Edinburgh (2026-12-03)
+
+Area: the City of Edinburgh council area as decided (the Old Town with the Castle Rock and Edinburgh Castle,
+St Margaret's Chapel, the Royal Mile, St Giles', the Mercat Cross, Parliament House, the Tron, the Canongate
+and its Tolbooth, the Grassmarket, the Cowgate, Greyfriars and its kirkyard, the Flodden and Telfer walls, the
+University's Old College; Holyrood with the Abbey, the Palace of Holyroodhouse, the Scottish Parliament
+building, Arthur's Seat and Salisbury Crags; Calton Hill; the Nor' Loch and Princes Street Gardens; the New
+Town with Princes, George and Queen Streets, Charlotte and St Andrew Squares, the Scott Monument and Waverley
+station; Stockbridge, the Water of Leith and Dean Village; Leith with its docks and the Shore; Newhaven;
+Granton; Cramond with the Roman fort; Portobello; Morningside, Bruntsfield and the Meadows; Craigmillar
+Castle; Corstorphine; Dalkeith Road and Duddingston; the Pentland Hills' city part; South Queensferry with the
+Forth Bridge, Forth Road Bridge and Queensferry Crossing; Edinburgh Airport at Turnhouse) plus Rosslyn Chapel
+(Roslin) and Musselburgh (Inveresk Roman site, the Pinkie battlefield of 1547, the racecourse). Linlithgow,
+Dalkeith Palace, Prestonpans, Carberry Hill, Dunfermline, Gleneagles and Fife are OUT. Region: western_europe.
+
+- Dates: before 1600 the Scottish year starts on 25 March: convert to a 1 January year and note double years
+  (1599/1600 changes the rule in Scotland). Old Style to 1752. The Gododdin poem and the date of the
+  Catraeth expedition (about 600), the siege of "Etin" in 638 (Annals of Ulster) and Malcolm III's and
+  Margaret's works on the Castle Rock are disputed: write the source's year and mark the event `disputed`.
+  The burgh's founding charter is undated (about 1124–1127). Check edge events at 1124 (David I's accession and
+  the burgh), 1436/1437 (James I killed at Perth: OUT; James II crowned at Holyrood Abbey, 1437, OUT as a
+  coronation; the seat moves to Edinburgh by stages), 1602/1603 (James VI leaves for London, 5 April 1603),
+  1706/1707 (the Union riots in the city, autumn 1706; the Union takes effect 1 May 1707) and 1832/1833 (the
+  Scottish Reform Act 1832; the Burgh Reform Act 1833 elects the town council).
+- The OUT rule covers each government seated in the city: the kings and queens of Scots and their court, the
+  Parliament of Scotland and the Privy Council (to 1707), the Court of Session and the College of Justice
+  (1532), the General Assembly of the Church of Scotland (acts for the Church OUT, its buildings IN), the
+  Scottish Office after its move to St Andrew's House (1939), and the Scottish Parliament and Government
+  from 1999 (laws for Scotland OUT; the Holyrood building IN). Royal births, marriages, coronations and
+  funerals at Holyrood, St Giles' or the Castle are OUT; a king's or parliament's act for the city (the Flodden
+  Wall, the 1767 New Town extension act, the Improvement Acts) is IN. The town council, provosts and the
+  burgh of Leith (to 1920) are city government: IN. The University's acts are IN.
+- Main stage (IN as cards): the siege of 638, Edward I's siege of the Castle (1296), Randolph's capture of the
+  Castle (1314), Richard II's burning of the town (1385), the Black Dinner at the Castle (1440, unsure: list),
+  the Cleanse the Causeway fight (1520), Hertford's burning of Edinburgh and Leith (1544), the Battle of Pinkie
+  at Musselburgh (1547), the siege of Leith (1560), Rizzio's murder at Holyrood (1566), Darnley's murder at Kirk
+  o' Field (1567), the Lang Siege of the Castle (1571–1573), the Jenny Geddes riot in St Giles' (1637), the
+  National Covenant at Greyfriars (1638, unsure: list), Montrose's execution at the Mercat Cross (1650), the
+  Covenanters' prison at Greyfriars (1679), Argyll's execution (1685), the Porteous riots (1736), the Jacobite
+  occupation (1745), Deacon Brodie (1788), George IV's visit (1822, unsure: list), Burke and Hare (1828), the
+  Disruption at St Andrew's Church (1843, unsure: list), the Zeppelin raid (1916), the Make Poverty History
+  march (2005), the Queen's lying in rest at St Giles' (2022: OUT, royal funeral).
+- International congresses and games held in the area are IN as city events (the Edinburgh International
+  Festival and the Fringe from 1947, the Military Tattoo from 1950, the 1970 and 1986 Commonwealth Games, the
+  1992 European Council, the 1997 Commonwealth Heads of Government Meeting).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1124` | the Mesolithic camp at Cramond (about 8500 BCE), the Castle Rock and Arthur's Seat hill forts, the Votadini, the Roman forts at Cramond and Inveresk, the Cramond lioness, Din Eidyn and the Gododdin, the 638 siege, Northumbrian Edinburgh, Indulf's capture (about 960), Malcolm III and St Margaret, St Margaret's death at the Castle (1093) | 30 | ~30 |
+| `1124_1436` | David I's burgh, St Margaret's Chapel, Holyrood Abbey (1128), Leith as the port, the Canongate burgh, St Giles' first church, the 1296 siege, Randolph's capture (1314), Robert I's charter of Leith to the burgh (1329), David's Tower, the 1385 burning, St Giles' rebuilt, Craigmillar Castle, the Dominican and Franciscan friaries | 45 | ~90 |
+| `1437_1602` | Edinburgh as the seat, Trinity College Kirk (1460), the King's Wall (1450), Rosslyn Chapel (1446), the Netherbow Port, the Flodden Wall (from 1513), Holyroodhouse (1501), the printing press of Chepman and Myllar (1508), the Royal College of Surgeons (1505), the 1544 burning, Pinkie, the 1560 siege of Leith, John Knox at St Giles', the Rizzio and Darnley murders, the Lang Siege, the University (1582), the plagues (1568, 1585) | 45 | ~130 |
+| `1603_1706` | George Heriot's Hospital (1628), Parliament House (1639), the Telfer Wall (1620), the Tron Kirk (1637), the 1637 riot, the 1645 plague, Cromwell's occupation (1650), Montrose and Argyll, the Royal College of Physicians (1681), the Advocates Library (1689), the Bank of Scotland (1695), the Company of Scotland (1695), the 1700 Cowgate fire, the Union riots (1706) | 45 | ~130 |
+| `1707_1832` | the Royal Infirmary (1729), the Porteous riots, the 1745 occupation, the North Bridge (1763–1772), the Nor' Loch drained, Craig's New Town (1767), Register House, the Royal Society of Edinburgh (1783), Encyclopaedia Britannica (1768), the Edinburgh Review (1802), the Union Canal (1822), the National Monument on Calton Hill, Burke and Hare, the South Bridge (1788), Leith docks (1806), the 1824 Great Fire | 45 | ~200 |
+| `1833_1945` | the Edinburgh and Glasgow Railway (1842), Waverley station, the Scott Monument (1846), the Disruption, the Royal Scottish Academy and National Gallery, the Forth Bridge (1890), the cable trams, the North British Hotel (1902), the McEwan Hall (1897), the Usher Hall (1914), Leith merged (1920), Murrayfield (1925), the 1916 raid, St Andrew's House (1939) | 45 | ~210 |
+| `1946_present` | the Festival and Fringe (1947), the Tattoo, the trams' end (1956), the Forth Road Bridge (1964), the 1970 and 1986 Games, the St James Centre, the 1992 summit, the 1995 UNESCO listing, the Scottish Parliament building (2004), the 2005 march, the Edinburgh trams (2014, Newhaven 2023), the Queensferry Crossing (2017) | 45 | ~200 |
+
+Expected cards are a guide, not a target. Edinburgh is a capital to 1707 and again from 1999: many royal and
+parliamentary events go to `out_refs`, and the Enlightenment's people belong in the grid unless the event is a
+building or institution in the city.
+
+### Kraków (2026-12-03)
+
+Area: the city of Kraków as decided (Wawel Hill with the castle, the cathedral and the Dragon's Den; the Old
+Town with the Main Market Square, the Cloth Hall, St Mary's Basilica, the Town Hall Tower, St Adalbert's
+church, the Barbican, St Florian's Gate and the Planty on the line of the walls; the Collegium Maius; Okół and
+Stradom; Kazimierz with the Old Synagogue, the Remuh and Corpus Christi churches and Skałka; Kleparz;
+Podgórze with the ghetto and Schindler's factory; Płaszów; Zabłocie; Nowa Huta with the Central Square and the
+steelworks; Tyniec Abbey; the Bielany Camaldolese monastery; Zwierzyniec; the Krakus, Wanda, Kościuszko and
+Piłsudski mounds; the Błonia; the Vistula with the Rudawa, Prądnik and Wilga; Balice airport) plus the
+Wieliczka salt mine. Auschwitz (Oświęcim), Niepołomice, Bochnia, Ojców, Częstochowa and Zakopane are OUT.
+Region: eastern_europe.
+
+- Dates: the Krakus and Wanda stories and the Wawel dragon are legendary: leave them out (the mounds as
+  earthworks are IN, with archaeological dates). Ibrahim ibn Yaqub's report (965/966) and the Vistulan and
+  Great Moravian periods are approximate. Casimir the Restorer's move of the seat to Kraków (about 1038–1040)
+  and Sigismund III's move to Warsaw (1596–1611, after the 1595 Wawel fire) are disputed: write the source's
+  year and mark the event `disputed`. Gregorian calendar from 1582. Check edge events at 1038, 1385/1386 (the
+  Union of Krewo is 1385: OUT; Jogaila's baptism, marriage and coronation in Kraków in 1386: OUT), 1595/1596,
+  1845/1846 (the uprising begins 20–22 February 1846; Austria annexes the Free City 16 November 1846) and
+  1989/1990.
+- The OUT rule covers each government seated in the city: the dukes and kings of Poland and their court to
+  1596, the royal council and the Sejms held in Kraków, and the bishops of Kraków for their diocese. Coronations
+  and royal funerals at Wawel stay OUT after 1596 (to 1734 and the later royal and national burials:
+  Mickiewicz 1890, Piłsudski 1935, Lech Kaczyński 2010). The Free City of Kraków (1815–1846) is a city-state:
+  its acts are IN. The General Government (1939–1945) sat at Wawel: Frank's decrees for the occupied land are
+  OUT, his acts against the city IN. The town council (Magdeburg law, 1257), the Galician-era city government
+  and the Jagiellonian University's acts are IN.
+- Main stage (IN as cards): the Mongol sacks (1241, 1259, 1287), Wójt Albert's revolt (1311–1312), the 1407
+  pogrom, the Prussian Homage in the Main Square (1525, unsure: list), the Swedish siege and occupation
+  (1655–1657), the 1702 Swedish occupation, the Bar Confederates' Wawel fighting (1768–1772), Kościuszko's oath
+  in the Main Square (24 March 1794), the 1846 uprising and the 1848 bombardment, the 1923 riot (6 November), the
+  German entry (6 September 1939), Sonderaktion Krakau (6 November 1939), the ghetto (1941) and its liquidation
+  (1943), Płaszów, the liberation (18 January 1945), the Nowa Huta cross riots (1960), John Paul II's Błonia
+  masses (1979, unsure: list), the 1988 steelworks strikes, the 2010 Wawel burial (OUT: national funeral).
+- International congresses and games held in the area are IN as city events (the Congress of Kraków of 1364,
+  the 2000 European Capital of Culture, World Youth Day 2016, the 2023 European Games).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1038` | Palaeolithic finds on Zwierzyniec and Nowa Huta, Neolithic and Lusatian settlements, Celtic and Przeworsk finds, the Krakus and Wanda mounds as earthworks, the Vistulan gord on Wawel, Ibrahim ibn Yaqub (965/966), the bishopric (1000), the first Wawel rotundas and the pre-Romanesque cathedral, Wieliczka's early salt working | 30 | ~35 |
+| `1038_1385` | the seat at Wawel, Tyniec Abbey (about 1044), the Romanesque cathedral, St Andrew's church (fortified), St Stanislaus killed at Skałka (1079), the Mongol sacks, the 1257 location charter and the Main Square, the Cloth Hall's first form, Wójt Albert, the Gothic cathedral (1320–1364), Kazimierz founded (1335), the University (1364), the Wieliczka mine charter (1368), the city walls | 45 | ~110 |
+| `1386_1595` | the University refounded (1400), the Collegium Maius, the Jews moved to Kazimierz (1495), the Barbican (1498), Veit Stoss's altar (1477–1489), Renaissance Wawel, the Sigismund Chapel (1519–1533), the Sigismund bell (1520), the Cloth Hall rebuilt (1555), the Remuh synagogue (1553), the printing houses, Copernicus at the University (1491–1495), the 1595 Wawel fire | 45 | ~130 |
+| `1596_1845` | the court to Warsaw, St Peter and Paul's church (1597–1619), the Swedish deluge, the 1702 occupation, the plagues, the Kościuszko oath, Austrian (1796) and Duchy of Warsaw (1809) rule, the walls demolished and the Planty (1822–1830), the Free City (1815), the Kościuszko Mound (1820–1823), the Kraków–Upper Silesia railway (1844–1847) | 45 | ~140 |
+| `1846_1938` | the 1846 uprising and annexation, the 1848 bombardment, the 1850 Great Fire, Galician autonomy and the city council, the Academy of Learning (1872), the National Museum (1879), the Słowacki Theatre (1893), Young Poland and Jama Michalika, the Juliusz Słowacki and Grunwald monuments (1910), Greater Kraków (1910–1915), the Legions march out (1914), the 1923 riot, the Mining Academy (1919), Piłsudski's mound (1934–1937) | 45 | ~200 |
+| `1939_1989` | the occupation, Sonderaktion Krakau, the General Government at Wawel, the ghetto and Płaszów, Schindler, the liberation, the Kraków pogrom (11 August 1945), Nowa Huta (1949) and the Lenin Steelworks, the 1960 cross riots, Piwnica pod Baranami, the 1978 UNESCO listing (Old Town and Wieliczka), the 1979 visit, the 1988 strikes | 45 | ~180 |
+| `1990_present` | the first free council (1990), the Schindler's List filming (1993), the 1997 flood, the 2000 Capital of Culture, the 2010 burial (OUT), the tram and fast tram lines, the ICE Kraków congress centre (2014), the Tauron Arena (2014), Schindler's Factory museum (2010), World Youth Day 2016, the 2023 European Games, the smog ban (2019) | 45 | ~160 |
+
+Expected cards are a guide, not a target. Auschwitz is OUT: card only the deportations from the city and the
+ghetto events in Podgórze. The 1945 pogrom is August 1945 and goes in `1939_1989`.
+
+### Budapest (2026-12-03)
+
+Area: the capital as decided, all 23 districts (Buda with the Castle Hill, the Royal Palace, the Matthias
+Church, the Fishermen's Bastion and the Sándor Palace; the Víziváros and the Tabán; Gellért Hill with the
+Citadella and the Gellért and Rudas baths; Rózsadomb with Gül Baba's tomb; Óbuda with Aquincum, the two Roman
+amphitheatres and the Hercules villa; Pest's Inner City and Váci utca; Lipótváros with the Parliament, St
+Stephen's Basilica and the Academy; Terézváros with Andrássy út and the Opera; Erzsébetváros with the Dohány
+Street Synagogue and the ghetto; Józsefváros with the National Museum and the Corvin passage; Ferencváros;
+Heroes' Square, the City Park, Vajdahunyad Castle and the Széchenyi bath; Kőbánya; Újpest; Kispest; Csepel
+with its works; Rákospalota; the Danube with Margaret Island and Óbuda Island; the Chain, Margaret, Elisabeth,
+Liberty and other bridges; the Rákos field and stream; Ferihegy airport) plus the Gödöllő palace. Szentendre,
+Visegrád, Esztergom, Vác, Székesfehérvár, Mohács and the Hungaroring at Mogyoród are OUT. Region: eastern_europe.
+
+- Dates: the Magyar arrival is conventional (895/896; 896 set for the Millennium) and Árpád's burial in Óbuda
+  is a tradition: mark them `disputed`. Attila's city is legendary: leave it out. Convert Hijri dates of the
+  Ottoman period per policy.md; Gregorian calendar in Hungary from 1587. Check edge events at 896, 1540/1541
+  (Buda taken 29 August 1541), 1685/1686 (Buda retaken 2 September 1686), 1872/1873 (the unification law of
+  1872, Budapest formed 17 November 1873), 1944/1945 (the siege begins with the encirclement, 26 December
+  1944: card in `1873_1944`; Pest falls 18 January and Buda 13 February 1945: card in `1945_1989`) and
+  1989/1990.
+- The OUT rule covers each government seated in the area: the governors of Pannonia Inferior at Aquincum
+  (from 106), the Hungarian kings and royal court at Óbuda and Buda (from Béla IV's Buda, about 1247, to 1541,
+  with the diets on the Rákos field), the beylerbeyis and pashas of Ottoman Buda (1541–1686, province-wide acts
+  OUT), the Lieutenancy Council (in Buda from 1784), the 1848–1849 government, and the Hungarian government,
+  Parliament and courts from 1867. Coronations in the Matthias Church (1867, 1916) and royal life at Gödöllő
+  are OUT. The town councils of Buda, Pest and Óbuda, the Metropolitan Board of Public Works (1870) and the
+  Budapest assembly and mayors are city government: IN. A king's or government's work for the city (the
+  Chain Bridge law, the 1872 unification law, the Royal Palace) is IN.
+- Main stage (IN as cards): the Mongol sack of Pest (1241), the 1458 election of Matthias on the Danube ice
+  (unsure: list), the Ottoman sack of Buda (1526), the capture of Buda (1541), the sieges of Buda (1542, 1598,
+  1602–1604, 1684, 1686), the 1838 flood, the revolution of 15 March 1848 at the Pilvax and the National Museum,
+  Lamberg's lynching on the bridge (1848), the siege of Buda (May 1849), Batthyány's execution in Pest
+  (1849), the 1912 Bloody Thursday, Tisza's assassination and the Aster Revolution (1918), the Soviet Republic
+  and the Romanian occupation (1919), the German occupation (19 March 1944), the Arrow Cross coup and the
+  Danube shootings (1944), the ghetto, the siege, the 1956 revolution (23 October–10 November, the Stalin
+  statue, the Radio, Corvin passage), Imre Nagy's reburial in Heroes' Square (16 June 1989), the proclamation
+  of the republic from the Parliament (23 October 1989, unsure: list), the 2006 riots.
+- International congresses and games held in the area are IN as city events (the 1896 Millennium Exhibition,
+  the 1938 and 2021 International Eucharistic Congresses, the 1994 CSCE summit, the 2017 and 2022 FINA World
+  Championships, the 2023 World Athletics Championships, the 2024 Chess Olympiad).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre896` | the Palaeolithic and Neolithic finds, the Békásmegyer and Csepel finds, the Bell Beaker and Vatya cultures, the Celtic Eravisci oppidum on Gellért Hill, the Roman fort (about 89), Aquincum's civil town, Pannonia Inferior (106), Hadrian, the amphitheatres, the water organ (228), Contra-Aquincum, the Valentinian forts, the Huns and Avars, the Avar finds | 30 | ~50 |
+| `896_1540` | Árpád by tradition, Óbuda's provostry, the Pest ferry and the Muslim and German merchants, the Mongol sack, Béla IV's Buda castle and walls (1247–1265), the Church of Our Lady (Matthias Church), Margaret Island's Dominican convent and St Margaret, Sigismund's palace, Matthias's palace and the Corvina library, the Buda chronicle printed (1473), the Jewish community of Buda, the 1526 sack | 45 | ~120 |
+| `1541_1685` | the Ottoman capture, the pashas' Buda, the Rudas, Király and Rác baths, Gül Baba's tomb, the mosques, the 1598, 1602–1604 and 1684 sieges, Evliya Çelebi's account, the 1578 gunpowder explosion | 45 | ~80 |
+| `1686_1872` | the recapture, the free royal cities (1703), the University moves to Buda (1777) and Pest (1784), the Lieutenancy Council, the National Theatre (1837), the Pest flood (1838), the Chain Bridge (1849), the National Museum (1847), the Academy (1865), the 1848 revolution, the 1849 siege, Batthyány, the Pest–Vác railway (1846), the Dohány Street Synagogue (1859), Margaret Bridge (1872–1876) | 45 | ~170 |
+| `1873_1944` | unification, Andrássy út and the Opera (1884), the Great Boulevard, the first electric tram (1887), the 1896 Millennium, the M1 underground (1896), the Parliament (1904), St Stephen's Basilica (1905), the Fishermen's Bastion, Vajdahunyad, the Gellért bath (1918), Bloody Thursday, 1918–1919, Greater Budapest plans, the Eucharistic Congress (1938), the 1944 occupation, the ghetto and the siege's start | 45 | ~225 |
+| `1945_1989` | the fall of Pest and Buda, the bridges rebuilt, the Liberty Statue (1947), Greater Budapest (1950), the Stalin statue (1951), the 1956 revolution, the M2 metro (1970), the Elisabeth Bridge rebuilt (1964), the 1987 UNESCO listing, the reburial, the republic | 45 | ~190 |
+| `1990_present` | the first free assembly and Demszky (1990), the 1994 summit, the House of Terror (2002), the Memento Park (1993), the 2006 riots, the M4 metro (2014), the Shoes on the Danube Bank (2005), the Liget Budapest project and the House of Music (2022), the 2017 and 2023 championships, the 2019 Danube boat collision, the 2021 Eucharistic Congress | 45 | ~170 |
+
+Expected cards are a guide, not a target. The court OUT rule starts with Béla IV's Buda: before that Esztergom
+and Székesfehérvár were the seats, so the Árpád-era events in the area are IN unless the grid holds them.
+
+### Barcelona (2026-12-03)
+
+Area: the municipality as decided, all ten districts (Ciutat Vella with the Barri Gòtic, the Roman walls of
+Barcino and the Temple of Augustus, the Cathedral, the Plaça del Rei and the Palau Reial Major, the Plaça Sant
+Jaume with the city hall and the Palau de la Generalitat, the Call, Santa Maria del Mar, El Born, the Raval with
+the Hospital de la Santa Creu and the Liceu, La Rambla, the Drassanes, Barceloneta and the port; the Ciutadella
+park; the Eixample with the Sagrada Família, the Passeig de Gràcia, Casa Batlló and La Pedrera; Sants-Montjuïc
+with the castle, the 1929 Expo grounds, the Poble Espanyol and the Olympic Ring; Les Corts with the Camp Nou and
+Pedralbes; Sarrià-Sant Gervasi with Tibidabo; Gràcia with Park Güell; Horta-Guinardó with the Labyrinth; Nou
+Barris; Sant Andreu; Sant Martí with Poblenou, the Olympic Village and the Fòrum; the Llobregat and Besòs mouths)
+plus L'Hospitalet de Llobregat, Badalona (Roman Baetulo) and the Colònia Güell with Gaudí's crypt. Montserrat,
+Terrassa, Sabadell, Sitges, Tarragona and El Prat airport are OUT. Region: western_europe.
+
+- Dates: the Carthaginian founding by Hamilcar Barca is legendary: leave it out. The Roman colony's founding
+  (about 15–10 BCE), the Muslim capture (about 717–718) and the date of the Frankish capture (800–801, the city
+  falls in 801) are approximate or disputed: write the source's year and mark the event `disputed`. Convert
+  Hijri dates per policy.md; Catalan documents date by Frankish regnal years to 1180: convert. Gregorian
+  calendar from 1582. Check edge events at 801, 1136/1137 (the betrothal of Ramon Berenguer IV and Petronilla,
+  1137: OUT), 1713/1714 (the siege begins 25 July 1713: card in `1137_1713`; the city falls 11 September 1714:
+  card in `1714_1887`), 1887/1888 (the Exposition opens 8 April 1888), 1939/1940 (Franco's troops enter 26
+  January 1939: card in `1888_1939`; Companys shot at Montjuïc 15 October 1940: `1940_1975`) and 1975/1976.
+- The OUT rule covers each government seated in the city: the counts of Barcelona as rulers of Catalonia, the
+  kings of the Crown of Aragon and their court, the Corts Catalanes, the Generalitat (from 1359, abolished 1714,
+  restored 1931–1939 and from 1977) and the Parliament of Catalonia, the Captains General (1714–), the
+  Diputación, and the Spanish Republican government in Barcelona (October 1937–January 1939): laws, elections,
+  wars fought elsewhere and treaties OUT. Their works in the city (the Palau Reial Major, the Drassanes, the
+  Ciutadella, Montjuïc castle, a law for the city) are IN. The Consell de Cent (from 1249/1265), the Ajuntament
+  and the mayors are city government: IN. The bishops' acts for the diocese are OUT.
+- Main stage (IN as cards): Ataulf's murder (415), al-Mansur's sack (985), the 1391 pogrom in the Call, the
+  Corpus de Sang (7 June 1640), the sieges of 1651–1652, 1697, 1705 and 1706, the 1713–1714 siege and the fall,
+  the 1835 Bullangues (the convents and the Bonaplata factory burned), Espartero's bombardment from Montjuïc
+  (1842), the 1893 Liceu bombing, the 1896 Corpus Christi bombing and the Montjuïc trials, the Tragic Week
+  (1909), La Canadenca strike (1919), the pistolerisme years (1917–1923), Primo de Rivera's coup declared in the
+  city (1923, unsure: list), Macià's Catalan Republic (14 April 1931, unsure: list), Companys' 6 October 1934
+  (unsure: list), the July 1936 street fighting, the May Days (1937), the bombings of March 1938, Franco's entry
+  (1939), Companys' execution (1940), the 1951 tram strike, the 1987 Hipercor bombing, the 2017 La Rambla attack,
+  the 1 October 2017 polling-station charges and the 2019 protests (unsure: list).
+- International congresses and games held in the area are IN as city events (the 1888 and 1929 Expositions,
+  the 1952 Eucharistic Congress, the 1982 World Cup matches, the 1992 Olympics and Paralympics, the 1995
+  Euro-Mediterranean Conference, the 2004 Universal Forum of Cultures, the Mobile World Congress from 2006, the
+  2024 America's Cup).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre801` | the Neolithic Caserna de Sant Pau burials, the Iberian Laietani on Montjuïc and in Badalona, Baetulo (about 100 BCE), the Roman colony Barcino, the walls (late 3rd–4th century), the Temple of Augustus, the Roman villas and the Llobregat road, the early Christian basilica and baptistery, Ataulf (415), the Visigothic councils (540, 599), the Muslim capture, Louis the Pious's siege | 30 | ~45 |
+| `801_1136` | the Frankish county, the Hispanic March, Wilfred the Hairy (878–897), Sant Pau del Camp, al-Mansur's sack, the Romanesque cathedral (1058), the Usatges of Barcelona (OUT: law for the county, unsure: list), the early market and mint, the Jewish Call, Ramon Berenguer III and the Provence union (1112: OUT) | 45 | ~90 |
+| `1137_1713` | the Consell de Cent, the Llotja (1380s), the Drassanes, the Gothic cathedral (1298–1448), Santa Maria del Mar (1329–1383), the Palau Reial Major and the Tinell, the Hospital de la Santa Creu (1401), the Taula de Canvi (1401), the 1348 Black Death, the 1391 pogrom, the printing press (1473), Columbus received (1493, unsure: list), the Palau de la Generalitat, the 1640 Corpus de Sang, the 1651 plague, the sieges, the 1713 siege | 45 | ~140 |
+| `1714_1887` | the fall, the Ciutadella (1715–1718), Barceloneta (1753), La Rambla, the Liceu (1847), the Bonaplata factory (1832), the Bullangues, the 1842 bombardment, the Barcelona–Mataró railway (1848), the walls demolished (1854), Cerdà's Eixample (1859), the University building (1863–1893), the Ciutadella park, the Sagrada Família begun (1882), the gas lighting (1842) | 45 | ~180 |
+| `1888_1939` | the 1888 Exposition, the Arc de Triomf, the Columbus monument, the 1897 annexations, Modernisme (Palau de la Música 1908, Casa Batlló, La Pedrera, Park Güell, the Hospital de Sant Pau), FC Barcelona (1899), the Liceu and Corpus bombings, the Tragic Week, the metro (1924), the 1929 Exposition, the Barcelona Pavilion, the Republic and the war, the 1938 bombings, the entry of Franco's troops | 45 | ~225 |
+| `1940_1975` | the post-war executions at the Camp de la Bota, Companys, the 1951 tram strike, the 1952 Eucharistic Congress, the Camp Nou (1957), the Porciolisme mayoralty, the Caputxinada (1966), the Fundació Miró (1975), the Picasso Museum (1963), the 1970s barraques cleared | 45 | ~160 |
+| `1976_present` | the first democratic council (1979), Maragall and the Olympic bid, the Ronda roads, the 1987 Hipercor bombing, the 1992 Olympics, the Olympic port, the MACBA (1995), the Liceu fire (1994) and reopening (1999), the 2004 Forum, the superblocks (from 2016), the 2017 attack, the 2017 and 2019 events, tourism limits, the 2024 America's Cup | 45 | ~200 |
+
+Expected cards are a guide, not a target. Barcelona is a seat of government almost throughout: counts, kings,
+the Generalitat and the Parliament put many events into `out_refs`.
+
+### Alexandria (2026-12-03)
+
+Area: Alexandria governorate as decided (the ancient city: the Royal Quarter (Brucheion) with the Palaces, the
+Museum and the Library sites, the Caesareum and its obelisks (Cleopatra's Needles), the Soma, the Timonium;
+Pharos island, the lighthouse site and the Qaitbay citadel; the Heptastadion; the Eastern (Great) Harbour with
+Antirhodos and the submerged palace quarter, the Western Harbour (Eunostos); Rhakotis with the Serapeum and
+Pompey's Pillar; the Kom el-Shoqafa and Anfushi tombs; Kom el-Dikka with the theatre and baths; the Canopic
+Way (Horreya Avenue); the Gabbari and Shatby necropolises; Lake Mareotis's north shore; the Mahmoudiyah canal;
+Ras el-Tin palace, Mansheya Square, the Corniche, Ramleh and Raml Station, the Cecil Hotel, the Greek and
+Italian quarters, Moharram Bey, Montaza palace and gardens; Abu Qir with Canopus, Menouthis and the bay with
+sunken Thonis-Heracleion; Borg El Arab with Abu Mena and Taposiris Magna; the Bibliotheca Alexandrina).
+El Alamein, Rosetta (Rashid), Naukratis and Wadi Natrun are OUT. Region:
+north_africa.
+
+- Dates: the founding is traditionally 7 April 331 BCE (some sources 332): mark it `disputed`. St Mark's founding
+  of the church and the Septuagint story (Letter of Aristeas) are traditional: card them `disputed`. Convert
+  Egyptian civil, Macedonian, Coptic (Era of Martyrs from 284) and Hijri dates per policy.md. Check edge events
+  at 332/331 BCE, 31/30 BCE (Actium, 31 BCE: OUT, abroad; Octavian takes the city 1 August 30 BCE and
+  Cleopatra's death follow in `30bce_640`), 640/641 (Amr's siege, the surrender treaty of November 641; the
+  Byzantine return 645 and final fall 646), 1797/1798 (the French land 1–2 July 1798; the Battle of the Nile in
+  Abu Qir Bay, 1 August 1798), 1881/1882 (the riots of 11 June and the bombardment of 11 July 1882) and
+  1951/1952 (the revolution, 23 July 1952; Farouk sails from Ras el-Tin, 26 July 1952).
+- The OUT rule covers each government seated in the city: the Ptolemaic kings and court (331–30 BCE: dynastic
+  marriages, accessions, wars abroad and decrees for Egypt OUT; the Library, the Museum, the Pharos, the
+  palaces and the city's festivals IN); the Roman and Byzantine prefects and the Augustal prefect of Egypt
+  (province-wide acts OUT); the patriarchs of Alexandria (acts and councils for the church OUT, their churches
+  and the city's riots IN); the Egyptian court and government in their summer seat (Ras el-Tin and Montaza,
+  about 1870–1952: OUT); the Mixed Courts (1876–1949: national cases OUT). After 641 the capital is Fustat and
+  Cairo: the governors of Alexandria and the municipality (1890) are city government: IN.
+- Main stage (IN as cards): Caesar's Alexandrian War and the fire (48–47 BCE), Antony and Cleopatra's
+  Donations ceremony in the gymnasium (34 BCE, unsure: list), Octavian's entry (30 BCE), the Jewish riots (38
+  CE) and the 66 CE massacre, Caracalla's massacre (215), the Decian persecution in the city, Aurelian's
+  destruction of the Brucheion (272), Diocletian's siege (297–298), the Serapeum's destruction (391/392),
+  Hypatia's murder (415), the expulsion of the Jews (414/415), the 365 tsunami, the Persian capture (619), the
+  Arab conquest (641), the 645 Byzantine recapture, the Pisan and Crusader raids, the sack by Peter I of Cyprus
+  (1365), Napoleon's capture (1798), the Battle of Abu Qir (1799) and the Battle of Alexandria (1801), Fraser's
+  expedition (1807), the 1882 riots and bombardment, the Axis air raids (1940–1942), the Manshiya incident (26
+  October 1954), Nasser's Suez nationalisation speech in Mansheya (26 July 1956, unsure: list), the 1977 bread
+  riots, Khaled Said's death (2010), the Two Saints church bombing (1 January 2011), the 2011 protests, the St
+  Mark's Cathedral bombing (9 April 2017).
+- International congresses and games held in the area are IN as city events (the 1944 Alexandria conference
+  of the Arab states at the Antoniadis palace (the Protocol OUT as a treaty), the first Mediterranean Games
+  (1951), the 2002 Bibliotheca opening).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre331bce` | Pharos in the Odyssey (literary), the pre-Alexandrian harbour works at Pharos, Rhakotis (disputed), Thonis-Heracleion as Egypt's sea gate, the temple of Amun-Gereb, Canopus and its Serapis cult, Nectanebo I's decree stela (380 BCE), the Naukratis trade route, Persian control | 25 | ~20 |
+| `331bce_31bce` | the founding and Deinocrates' plan, Alexander's tomb (the Soma), the Museum and the Library (about 295–283), Demetrius of Phalerum, the Pharos (about 280), the Heptastadion, the Serapeum (Ptolemy III), the Septuagint, Euclid, Eratosthenes' measurement, Herophilus, Ctesibius, the Grand Procession of Ptolemy II, the city riots (203 BCE and later), the Jewish quarter, Caesar's war and the fire, Cleopatra's palace on Antirhodos | 45 | ~110 |
+| `30bce_640` | Octavian's entry, Nicopolis camp, the Caesareum and its obelisks, Philo and the 38 CE riots, St Mark by tradition, Heron, Ptolemy's Almagest, the Catechetical School (Pantaenus, Clement, Origen), Caracalla, Plotinus's teachers, Aurelian, Diocletian and Pompey's Pillar (297), Arius at Baucalis, Athanasius, the 365 tsunami, the Serapeum's fall, Hypatia, Kom el-Dikka's lecture halls, Abu Mena, the Persian capture | 45 | ~140 |
+| `641_1797` | the conquest and the treaty, the 645 recapture and walls, the Library story (legend: list), the Tulunid and Fatimid walls, the 1303 earthquake and the lighthouse's ruin, the Ayyubid fleet and the Crusader trade, the 1365 sack, Qaitbay's citadel (1477), the Ottoman port, the Abu al-Abbas al-Mursi mosque, the Terbana mosque (1685), the European consuls | 45 | ~90 |
+| `1798_1881` | Napoleon's landing, the Battle of the Nile, Abu Qir and the 1801 battle, Fraser's expedition, Muhammad Ali's Mahmoudiyah canal (1820), the arsenal (1829), Ras el-Tin palace (1834–1847), Mansheya (Place des Consuls), the cotton exchange, the Alexandria–Cairo railway (1856), the harbour breakwater (1870s), the Cleopatra's Needle removals (1877–1879) | 45 | ~120 |
+| `1882_1951` | the riots and bombardment, the rebuilding, the municipality (1890), the Graeco-Roman Museum (1892), the Corniche, the Ramleh tram, the Cecil Hotel (1929), Cavafy, Forster, the Victoria College (1902), Montaza palace (1932), the WWII raids, the 1944 conference, the 1951 Games | 45 | ~170 |
+| `1952_present` | Farouk's departure, the Manshiya incident, the Suez speech, the foreigners' exodus (1956–1962), Alexandria University renamed (1952), the 1977 riots, the Qaitbay underwater finds (from 1994), the Bibliotheca Alexandrina (2002), the 2010 death and 2011 protests, the 2011 and 2017 bombings, the Abu Qir and Mahmoudiyah axis roads, the Alexandria metro project | 45 | ~150 |
+
+Expected cards are a guide, not a target. The world grid holds much of Ptolemaic and Roman Alexandria (the
+Library, the scholars, Cleopatra, the Christian controversies): grep the north_africa cells first and expect
+thin ancient eras. The Library's destruction by Amr is a legend: card it only as a later story, if at all.
+
+### Carthage–Tunis (2026-12-03)
+
+Area: Greater Tunis as decided, the Tunis, Ariana, Ben Arous and Manouba governorates (Carthage with the Byrsa
+hill, the Punic ports, the tophet of Salammbô, the Antonine baths, the theatre, the amphitheatre, the circus,
+the cisterns of La Malga and Bordj Djedid, the Damous el-Karita basilica and the Saint-Louis cathedral; the
+Tunis medina with the Zaytuna mosque, the Kasbah and its mosque, the souks, Dar Hussein, the Tourbet el-Bey,
+the Bab Bhar and Bab Souika gates, the Hafsid madrasas; the Ville Nouvelle with the Avenue Habib Bourguiba,
+the Saint-Vincent-de-Paul cathedral and the Municipal Theatre; the Lake of Tunis and the Tunis–La Goulette
+canal; La Goulette with the Spanish fort (Karraka); Sidi Bou Said; La Marsa; Gammarth; Le Bardo with the palace
+and the Bardo Museum; Ksar Saïd in Manouba; Radès; Hammam-Lif; Hammam Chott; Oudhna (Uthina); the Jellaz
+cemetery; the Tunis–Carthage airport; the Miliane river and the lower Medjerda floodplain inside the four
+governorates). Utica, Kairouan, Bizerte, Zaghouan (the aqueduct source and the water temple) and Thuburbo Majus
+are OUT; the Zaghouan aqueduct's course inside the area and its arrival at Carthage are IN. Region: north_africa.
+
+- Dates: the traditional founding of Carthage (814/813 BCE, after Timaeus) and the Dido story are legendary:
+  card the Byrsa and tophet radiocarbon dates (about 760 BCE onward) and mark the founding tradition `disputed`
+  (or leave it out per "Legendary dates"). Roman dates by consular year → CE; the Vandal kings' regnal years and
+  the Byzantine indiction years → CE. Convert Hijri dates (Hafsid, Ottoman and beylical chronicles, Ibn Khaldun,
+  Ibn Abi Dinar) per policy.md; Ottoman fiscal (rumi) dates where a source uses them. Check edge events at 146
+  BCE (the destruction opens `146bce_697`), 695–698 (Hassan ibn al-Nu'man takes Carthage in 695, the Byzantine
+  recapture in 696, the final capture and destruction in 698 opens `698_1573`), 1573/1574 (Don John takes Tunis
+  in October 1573; Sinan Pasha takes La Goulette and Tunis in August–September 1574), 1881 (the Treaty of Bardo
+  at Ksar Saïd, 12 May 1881) and 1955/1956.
+- Punic Carthage is a city-state (like Venice): the suffetes', the Senate's and the Council of 104's acts for the
+  city are IN; its wars, colonies and treaties abroad are OUT (the Punic Wars fought in Sicily, Spain and Italy).
+  The OUT rule covers each government seated in the area: the Roman proconsuls of Africa (provincial acts OUT),
+  the bishops of Carthage and the African church councils (acts for the African church OUT, their churches and
+  martyrdoms in the city IN; the councils as congresses: unsure, list), the Vandal kings (439–533), the
+  Byzantine prefecture and exarchate of Africa, the Hafsid sultans (1229–1574), the Ottoman pashas, deys and the
+  Muradid and Husainid beys (palaces at the Bardo and La Marsa), the French resident-general (1881–1956), the
+  Republic of Tunisia (from 1956), and the Arab League (1979–1990) and the PLO (1982–1994) while seated in
+  Tunis: realm-wide laws, accessions, treaties, wars fought elsewhere. Their works in the city (the Kasbah, the
+  Zaytuna rebuilding, the Bardo palace, the municipality of 1858, the port canal) are IN.
+- Main stage (IN as cards): the Mercenary War siege of Carthage (240–238 BCE; unsure: list), Regulus at Tunis
+  (256–255 BCE; unsure: list), the siege and destruction of Carthage (149–146 BCE; probable world_ref), the
+  Gracchan colony Junonia (122 BCE), the martyrdom of Perpetua and Felicity (203) and of Cyprian (258), the
+  411 conference with the Donatists, the Vandal capture (19 October 439), Belisarius at Ad Decimum and his
+  entry into Carthage (533), the Arab destruction (698), Louis IX's siege and death at Carthage (1270;
+  probable world_ref), the Marinid occupation and the Black Death (1347–1348), Barbarossa's capture (1534),
+  Charles V's capture and sack (1535), the Ottoman conquests (1569, 1574), the Algerian sack (1756), the Venetian
+  bombardments of La Goulette (1784–1786), the Jellaz incident (1911), the tram boycott (1912), the 9 April 1938
+  riots, the Axis occupation and the Allied entry (1942–1943; probable world_ref), Farhat Hached's
+  assassination at Radès (1952), Bourguiba's return at La Goulette (1 June 1955), Black Thursday (26 January
+  1978), the bread riots (January 1984), the Israeli raid on Hammam Chott (1 October 1985), Abu Jihad's killing
+  at Sidi Bou Said (16 April 1988), the 14 January 2011 protest on the Avenue Bourguiba and the Kasbah sit-ins
+  (probable world_ref), the Belaïd and Brahmi assassinations (2013), the Bardo Museum attack (18 March 2015),
+  the presidential guard bus bombing (24 November 2015), the 25 July 2021 crowds and the parliament closure
+  (unsure: list).
+- International congresses and games held in the area are IN as city events (the 1930 Eucharistic Congress at
+  Carthage, the 1967 and 2001 Mediterranean Games, the 1994 Africa Cup of Nations final, the 2005 World Summit
+  on the Information Society, TICAD 8 in 2022, the Carthage Film Festival from 1966 and the Carthage
+  International Festival from 1964).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre146bce` | the earliest Byrsa levels and the radiocarbon founding, the tophet of Salammbô, the Punic necropoles, the Magonids, the circular military harbour and the rectangular port, the Byrsa "Hannibal quarter", the Kerkouane-style houses on the Byrsa, the Mercenary War siege, Hannibal's suffeteship reforms (196 BCE), the Third Punic War walls and siege, Punic Tunes and Regulus | 35 | ~55 |
+| `146bce_697` | the destruction, Junonia, the Caesarian and Augustan colony (44 and 29 BCE), the Byrsa forum, the Antonine baths, the Zaghouan aqueduct at Carthage, the circus, the amphitheatre and the theatre, Uthina, Tertullian, Perpetua and Cyprian, Augustine's student years, the councils and the 411 conference, the Vandal capture and Huneric's persecution, Belisarius and Justinian's walls and churches, the exarchate, Hassan's capture and the Byzantine recapture | 45 | ~110 |
+| `698_1573` | the destruction of Carthage, the founding of the Tunis arsenal and the Zaytuna mosque (rebuilt 864), Fatimid and Zirid Tunis, the Almohad conquest (1159), the Hafsid capital (1229), the Kasbah mosque (1235), the madrasas, the souks and the Christian fondouks, the 1270 crusade, Ibn Khaldun (born 1332), the Marinid occupation and the plague, Barbarossa and Charles V, La Goulette's Spanish fort, the 1569 and 1573 captures | 45 | ~120 |
+| `1574_1880` | Sinan Pasha's conquest, the deys (1591), the Andalusi refugees (1609–1610), the Youssef Dey mosque (1616), the Hammouda Pasha mosque (1655), the Husainid beys (1705), the Bardo palace, the Algerian sack (1756), the Venetian bombardments, the plagues of 1784–1785 and 1818–1820, the Sidi Mahrez mosque, the Tunis municipality (1858), the Tunis–La Goulette railway (1872), Sadiki College (1875), Khéreddine's works | 45 | ~140 |
+| `1881_1955` | the Bardo treaty and French troops, the Ville Nouvelle and the Avenue Jules Ferry, the Alaoui (Bardo) Museum (1888), the Saint-Louis cathedral at Carthage (1890), the port canal (1893), the Saint-Vincent-de-Paul cathedral (1897), the Municipal Theatre (1902), the Jellaz incident and the tram boycott, the Khaldounia, the 1930 congress, the 9 April 1938 riots, the Axis occupation, the Hached assassination, Bourguiba's return | 45 | ~190 |
+| `1956_present` | the University of Tunis (1960), the Carthage festivals, the 1967 Mediterranean Games, the Tunis–Carthage airport, the 1978 and 1984 riots, the Arab League and PLO years, the Hammam Chott raid, Abu Jihad, the light metro (1985), the Lake of Tunis development, the Radès stadium (2001), WSIS 2005, the 2011 revolution in the capital, the 2013 assassinations, the 2015 attacks, the Carthage site UNESCO listing (1979) and the medina listing (1979), TICAD 8 | 45 | ~200 |
+
+Expected cards are a guide, not a target. Many Punic War and Vandal events sit in the world grid: grep the
+north_africa and western_europe cells for Carthage, Byrsa, Tunis, La Goulette and the Bardo before the memory
+pass. Card Carthage and Tunis as one timeline: Carthage's sites stay IN after 698 (the 1270 crusade, the
+French excavations, the Saint-Louis cathedral).
+
+### Cape Town (2026-12-03)
+
+Area: the City of Cape Town metro as decided (the City Bowl with the Company's Garden, the Castle of Good Hope,
+the Grand Parade and the City Hall, the Groote Kerk, the Slave Lodge, Greenmarket Square, the Houses of
+Parliament and Tuynhuys; Table Mountain, Lion's Head, Signal Hill and Devil's Peak; Bo-Kaap with the Auwal
+mosque; District Six; the V&A Waterfront, the docks and the Duncan Dock; Woodstock, Observatory and the Groote
+Schuur hospital; Rondebosch with the University of Cape Town and Groote Schuur estate; Newlands, Wynberg,
+Constantia (Groot Constantia), Kirstenbosch; the southern suburbs and the False Bay coast with Muizenberg,
+Kalk Bay, Fish Hoek (Peers Cave), Simon's Town and the naval base; Cape Point and the Cape of Good Hope; Hout
+Bay; Robben Island; Bellville, Durbanville, Milnerton, Blouberg (Blaauwberg) and Atlantis; the Cape Flats with
+Langa, Gugulethu, Nyanga, Crossroads, Mitchells Plain, Athlone, Khayelitsha; Somerset West and the Helderberg;
+the Liesbeek, Salt and Eerste rivers; the Cape Town International airport). Stellenbosch, Paarl (Victor Verster
+prison), Franschhoek, Saldanha Bay and the Swartland are OUT. Region: subsaharan_africa.
+
+- Dates: Peers Cave and other Stone Age dates are radiocarbon or luminescence: calibrated date first, mark a
+  BP-only date `disputed` (policy.md). VOC records use the Gregorian calendar; Portuguese records before
+  October 1582 are Julian: convert per policy.md. Check edge events at 1652 (van Riebeeck lands 6 April 1652),
+  1795 and 1803 (the first British occupation and the Batavian return sit inside `1652_1805`), 1806 (the Battle
+  of Blaauwberg, 8 January 1806, and the capitulation at Papendorp, 10 January, open `1806_1909`), 1909/1910
+  (the Union, 31 May 1910), 1947/1948 and 1993/1994.
+- The OUT rule covers each government seated in the city: the VOC commanders and governors and the Council of
+  Policy, the Batavian commissioner-general, the British governors of the Cape Colony and the Cape Parliament
+  (from 1854), and the Union and Republic Parliament (the legislative capital from 1910): colony-wide or
+  national laws, elections, wars on the frontier, treaties. A government's castle, fort, lodge, garden,
+  harbour work, hospital, school, city law or removal of a Cape Town community is IN (the Group Areas
+  proclamation of District Six, 1966). The Burgher Senate, the Cape Town municipality (from 1840), the later
+  municipalities and the Unicity (2000) are city government: IN. The Cape Province and Western Cape governments
+  seated in the city: province-wide acts OUT.
+- Main stage (IN as cards): d'Almeida's death at the Salt River (1 March 1510), the Khoekhoe-Dutch war of
+  1659–1660 and van Riebeeck's almond hedge, the Battle of Muizenberg (1795), the Battle of Blaauwberg (1806),
+  the 1808 slave revolt march on Cape Town (unsure: list), the anti-convict agitation (the Neptune, 1849), the
+  1901 bubonic plague and the Ndabeni removal, the Langa shootings (21 March 1960) and Kgosana's march (30 March
+  1960), the 1976 uprisings on the Cape Flats, the Crossroads clashes (1986), the Trojan Horse killings
+  (Athlone, 1985), the Gugulethu Seven (1986), the Purple Rain protest (2 September 1989), the 13 September 1989
+  peace march, Mandela's speech from the City Hall (11 February 1990), the St James Church massacre (1993), the
+  Heidelberg Tavern attack (1993), Amy Biehl's killing (1993), the Planet Hollywood bombing (1998) and the PAGAD
+  attacks, the Rhodes statue removal at UCT (2015), Day Zero (2018), the Table Mountain fire and the Jagger
+  Library (2021), the Parliament fire (2 January 2022). The first heart transplant at Groote Schuur (3 December
+  1967) is IN if the world grid does not hold it.
+- International congresses and games held in the area are IN as city events (the 1995 Rugby World Cup opening
+  match at Newlands, the 2003 Cricket World Cup opening, the 2010 FIFA World Cup at Green Point, the Third
+  Lausanne Congress (2010), the Mining Indaba from 1994, the Cape Town Jazz Festival from 2000, the Cape Town
+  Cycle Tour from 1978, the Two Oceans Marathon from 1970).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1652` | the Earlier and Middle Stone Age sites, Peers Cave and Fish Hoek Man, the shell middens, the Khoekhoe herders (Goringhaiqua, Gorachouqua, Goringhaicona), Dias at the Cape of Good Hope (1488), da Gama (1497), Saldanha names Table Mountain (1503), d'Almeida (1510), the post-office stones, the 1620 English claim, Autshumao on Robben Island, the Haarlem wreck (1647) | 30 | ~30 |
+| `1652_1805` | the mud fort and the Company's Garden, the free burghers on the Liesbeek (1657), the 1659 war, the Castle (1666–1679), the Groote Kerk (1678–1704), the Slave Lodge, Constantia (1685), Simon's Town (1743), the Lutheran church (1780), the Auwal mosque (1794), Robben Island prison, the smallpox epidemics (1713, 1755), the Muizenberg battle and the British occupation, the Batavian years | 45 | ~130 |
+| `1806_1909` | Blaauwberg, the slave revolt, the South African Museum (1825) and the South African College (1829), emancipation day in the city (1838), the Cape Town municipality (1840), the convict crisis, the Breakwater and the Alfred Basin (1860–1870), the Cape Town–Wellington railway (1862), the diamond and gold port boom, the City Hall (1905), the Mount Nelson (1899), the 1901 plague and Ndabeni, the Anglo-Boer War camps | 45 | ~180 |
+| `1910_1947` | the Union Parliament's first session in the city (OUT: out_refs), the 1918 influenza, Langa township (1927), UCT at Groote Schuur (1928), the Duncan Dock and the foreshore reclamation (1935–1945), Kirstenbosch (1913), Cape Town International's first airport (Wingfield, Youngsfield), the District Six Coloured politics, the Second World War port, the Rhodes Memorial (1912) | 45 | ~150 |
+| `1948_1993` | the Group Areas removals (District Six from 1966, the Cape Flats townships), the 1960 Langa marches, Robben Island as political prison (1961–1991), Groote Schuur's heart transplant, Mitchells Plain (1974) and Khayelitsha (1983), Crossroads, the 1976 and 1985 uprisings, the Trojan Horse and Gugulethu killings, the 1989 protests, Mandela's 1990 speech, the Waterfront (1988–1990), the 1993 attacks | 45 | ~200 |
+| `1994_present` | Mandela's first speech as president from the City Hall (9 May 1994; unsure: list), Robben Island museum (1997) and UNESCO listing (1999), the 1995 Rugby World Cup, PAGAD and the urban terror (1996–2000), the Unicity (2000), the 2010 World Cup and the Cape Town Stadium, the MyCiTi buses (2010), the Zeitz MOCAA (2017), Rhodes Must Fall, Day Zero, the 2021 fire, the 2022 Parliament fire, the taxi strikes (2023) | 45 | ~200 |
+
+Expected cards are a guide, not a target. The Dias, da Gama and first-transplant dates may sit in the world
+grid: grep the subsaharan_africa cells for Cape Town, Table Bay, the Cape of Good Hope, Robben Island, District
+Six and Groote Schuur before the memory pass. Parliament's acts for the Union and the Republic (the apartheid
+laws) are OUT; their removals inside the city are IN.
+
+### Zanzibar (2026-12-03)
+
+Area: Unguja island as decided (Stone Town with the Old Fort (Ngome Kongwe), the Beit al-Ajaib (House of Wonders),
+the Palace Museum (Beit al-Sahel), the Old Dispensary, the Hamamni Persian baths, the Anglican Christ Church
+cathedral on the old slave market, St Joseph's cathedral, the Malindi and Ijumaa mosques, the Darajani market,
+the Forodhani gardens, the Peace Memorial Museum (Beit el-Amani), the Kiponda and Shangani quarters, the port;
+Ng'ambo across the Darajani creek with Michenzani and Mnazi Mmoja; the Mtoni, Maruhubi, Chukwani and
+Kibweni palaces; the Kidichi and Kizimbani baths and clove plantations; Mangapwani with the slave chamber;
+Dunga palace of the Mwinyi Mkuu; Unguja Ukuu; Kuumbi Cave; Kizimkazi with its mosque; Jozani forest;
+Nungwi, Mkokotoni and the east coast; Changu (Prison) Island, Chumbe and the other islets off Stone Town;
+the Abeid Amani Karume airport). Pemba is OUT; Tumbatu island (the medieval town, off the north-west coast)
+is IN only if the user agrees (unsure: list). The mainland coast held by the sultans (Bagamoyo, Dar es Salaam,
+Kilwa, Mombasa) is OUT. Region: subsaharan_africa.
+
+- Dates: convert Hijri dates (the Kizimkazi mosque's Kufic inscription of 500 AH = 1107 CE, the Omani and
+  Swahili chronicles, sultans' decrees) per policy.md; Portuguese dates before October 1582 are Julian. Kuumbi
+  Cave and Unguja Ukuu dates are radiocarbon: calibrated date first. Disputed dates: the year Said bin Sultan
+  makes Zanzibar his capital (1832 in the approved era break; 1840 in many sources), the building of the Old
+  Fort (1698–1701), the Shirazi origin traditions. Check edge events at 1503 (Ruy Lourenço Ravasco's raid),
+  1831/1832, 1889/1890 (the British protectorate, 4 November 1890; the Heligoland–Zanzibar treaty, 1 July 1890:
+  OUT) and 1963/1964 (independence 10 December 1963 OUT; the revolution 12 January 1964 opens `1964_present`).
+- The Mwinyi Mkuu of the Hadimu (Dunga) ruled Unguja: his acts on the island are IN. The OUT rule covers each
+  government seated in the area: Said bin Sultan's Omani court (1832–1856; acts for Oman and the coast OUT), the
+  Sultanate of Zanzibar (1856–1964; acts for Pemba and the mainland coast, treaties, mainland caravans OUT), the
+  British consul-general and the British resident (1890–1963; protectorate-wide acts OUT), the Revolutionary
+  Government and House of Representatives of Zanzibar (from 1964; acts for Unguja and Pemba together OUT unless
+  Unguja or Stone Town is the subject). A sultan's palace, fort, bath, aqueduct, cathedral site, slave-market
+  closure, town plan or epidemic relief in Unguja is IN. The Zanzibar Town municipality and the Zanzibar Urban
+  West region are city government: IN. Consulates opening in Stone Town (United States 1837, Britain 1841,
+  France 1844, the Hanseatic towns) are IN as city foundings (unsure: list).
+- Main stage (IN as cards): Ravasco's raid (1503), James Lancaster's ship at Zanzibar (1591–1592), the Omani
+  takeover of the island (about 1698), the Mazrui raid (1753; unsure: list), the clove plantations at Mtoni and
+  Kizimbani (from about 1810–1828), the 1858–1859 Barghash plot and siege of Marseilles plantation (unsure:
+  list), Livingstone's and Stanley's departures, Salme's flight with Ruete (1866), the 1872 hurricane (15 April),
+  the closing of the slave market (5 June 1873), the German squadron's ultimatum (August 1885), the
+  Anglo-Zanzibar War (27 August 1896; probable world_ref), the 1928 and 1936 copra riots (unsure: list), the 1951
+  Kiembe Samaki cattle riots, the June 1961 election riots, the revolution and the Ng'ambo and Stone Town
+  killings (January 1964), Karume's assassination at Kisiwandui (7 April 1972), the 2001 post-election killings
+  in Unguja (unsure: list), the MV Spice Islander sinking off Nungwi (10 September 2011), the MV Skagit sinking off
+  Chumbe (18 July 2012), the House of Wonders collapse (25 December 2020).
+- International congresses and festivals held in the area are IN as city events (the Zanzibar International
+  Film Festival from 1998, Sauti za Busara from 2004).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1503` | Kuumbi Cave (about 22,000 years ago), the Neolithic and Early Iron Age coast, Unguja Ukuu (about 500–1000) with its Sasanian, Islamic and Chinese wares, Menouthias in the Periplus (identification disputed), Tumbatu (12th–15th centuries; unsure), the Kizimkazi mosque (1107), Shirazi traditions, the Mwinyi Mkuu dynasty | 25 | ~20 |
+| `1503_1831` | Ravasco's raid and the tribute, the Portuguese chapel and trading post, Lancaster (1591–1592), the Omani capture after Fort Jesus and the Old Fort, the Mwinyi Mkuu at Dunga, the Mazrui raid, the slave trade and the French Mascarene demand (1770s), the first Busaidi governors, the clove plantations, Said bin Sultan's first visits (1828) and the Mtoni palace | 45 | ~45 |
+| `1832_1889` | Said's capital, the American, British and French consulates, the Customs farm and the Indian merchants, Said's death (1856), the 1859 cholera (unsure), Majid's reign in Stone Town, the Kidichi baths, Livingstone and Stanley, Salme, the 1869–1870 cholera, the 1872 hurricane, the slave market closure and Christ Church (1873–1879), the Beit al-Ajaib (1883), the Maruhubi palace (1882), the Hamamni baths, the 1885 German ultimatum | 45 | ~90 |
+| `1890_1963` | the protectorate, the 1896 war and the shelling of the palace, the 1897 abolition decree in Unguja (unsure: OUT), St Joseph's cathedral (1898), the Peace Memorial Museum (1925), the Old Dispensary (1894), the Bububu railway (1905–1928), the copra and cattle riots, the Afro-Shirazi and Zanzibar Nationalist parties' clashes in town, the 1961 riots, Mnazi Mmoja hospital, the Zanzibar Town planning schemes | 45 | ~100 |
+| `1964_present` | the revolution, the Ng'ambo Michenzani blocks (East German, from 1968), Karume's death, the Bwawani hotel, the Stone Town Conservation Authority (1985) and the UNESCO listing (2000), ZIFF and Sauti za Busara, the 2001 killings, the Spice Islander and Skagit, the House of Wonders collapse, the new airport terminal (2023), the Fumba and Nyamanzi new towns | 45 | ~100 |
+
+Expected cards are a guide, not a target. Zanzibar is thin before 1830 and many early dates are traditional or
+radiocarbon: do not pad. Grep the subsaharan_africa cells for Zanzibar, Unguja, Stone Town and the sultans'
+names before the memory pass; the 1896 war and the 1964 revolution may sit in the world grid.
+
+### Mombasa (2026-12-03)
+
+Area: Mombasa county as decided (Mombasa island with the Old Town, Fort Jesus, the Old Port and the Mandhry,
+Basheikh and other Old Town mosques, the Leven Steps, Mbaraki and the Mbaraki pillar tomb, Makadara, Ganjoni,
+Tudor, Tononoka, the Moi Avenue tusks, the Holy Ghost cathedral and the Anglican Memorial Cathedral, the Coast
+General Hospital, the Mombasa Club, the Makupa causeway and the railway station; Kilindini harbour with the
+Kipevu oil and container terminals; Kisauni with Freretown, Nyali, Bamburi, Shanzu and Mtwapa creek's south
+shore; Likoni and the Likoni ferry; Changamwe, Port Reitz, Miritini and the Moi International Airport; Jomvu;
+Tudor creek, Port Reitz creek and the Nyali and Makupa bridges; Mtongwe; Dongo Kundu). Malindi, Gedi, Kilifi,
+Takaungu, Rabai (Krapf's mission), Kikambala (the 2002 hotel bombing), Vanga and Gazi are OUT. Region:
+subsaharan_africa.
+
+- Dates: convert Hijri dates (the Pate and Mombasa chronicles, the Mazrui and Busaidi documents) per policy.md;
+  Portuguese dates before October 1582 are Julian. Founding traditions (Mwana Mkisi, Shehe Mvita, the Thenashara
+  Taifa) are legendary: leave them out or mark `disputed`. Check edge events at 1498 (da Gama off Mombasa, 7–13
+  April 1498, opens `1498_1698`), 1698 (Fort Jesus falls to Oman on 13 December 1698, after the 33-month siege:
+  the LAST event of `1498_1698`), 1836/1837 (the Busaidi take Mombasa from the Mazrui in 1837), 1894/1895 (the
+  East Africa Protectorate, 1 July 1895) and 1962/1963 (Kenyan internal self-government and independence on 12
+  December 1963 are OUT).
+- The early sultans of Mombasa (Mvita) and the Malindi sultans moved to Mombasa (from 1593) are city rulers:
+  their acts in the city are IN. The OUT rule covers each government seated in the city: the Portuguese
+  Captain of the Coast at Fort Jesus (1593–1698; acts for the whole coast OUT), the Mazrui liwalis (about
+  1735–1837; acts for Pemba and the coast south and north OUT, acts in Mombasa IN), the Imperial British East
+  Africa Company (1888–1895; acts for its inland territory OUT), the East Africa Protectorate government (seated
+  in Mombasa 1895–1905; protectorate-wide acts OUT), the Coast Province administration (provincial acts OUT).
+  The Zanzibar sultan's liwali, the Kenya colonial and national governments are not seated in the city: their
+  acts are OUT unless Mombasa is the subject (the Coastal Strip's 1963 transfer: unsure, list). The Mombasa
+  municipal board (1910), the municipal council (1928) and the county government (from 2013) are city
+  government: IN.
+- Main stage (IN as cards): da Gama's visit and the attempted attack (April 1498), Almeida's sack (August 1505),
+  Nuno da Cunha's sack (1528), Mir Ali Bey's Ottoman stay (1585 and 1588–1589) and the Zimba massacre (1589),
+  Fort Jesus (begun 1593), Yusuf bin Hasan's massacre of the Portuguese (15 August 1631) and the Portuguese
+  return (1632), the Omani siege (1696–1698), the Portuguese reoccupation (1728–1729), the Mazrui
+  independence (1741 or 1746: disputed), Owen's protectorate (1824–1826), Said bin Sultan's sieges (1828–1837),
+  the Busaidi capture (1837), Rosine Krapf's death and burial (1844), the Mazrui rebellion's Mombasa phase
+  (1895–1896; unsure: list), the Uganda Railway's start at Mombasa (1896), the 1934, 1939 and 1947 dock strikes,
+  the WWII Kilindini base and Japanese submarine scare (unsure: list), the MV Mtongwe ferry disaster (29 April
+  1994), the Likoni clashes (August 1997), the missile attack at the airport (28 November 2002), the 2012 and 2013
+  riots after the Rogo and Ibrahim Omar killings, the 2014 Makaburi killing and the Masjid Musa raid.
+- International congresses and festivals held in the area are IN as city events (the Mombasa Carnival from
+  1997, the Mombasa Cultural Festival; others: unsure, list).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1498` | al-Idrisi's Manfasa (1154), the Old Town's early stone mosques and the Mbaraki pillar (unsure date), Ibn Battuta's visit (1331), the Kilwa and Malindi rivalries, the Mombasa sultanate before the Portuguese | 25 | ~15 |
+| `1498_1698` | da Gama, Almeida's and da Cunha's sacks, Mir Ali Bey and the Zimba, Fort Jesus by Cairato (1593), the Malindi sultans at Mombasa, the Portuguese town and the Augustinian convent, Yusuf bin Hasan (1631), the 1632 return, the 1696–1698 siege and the plague in the fort, the fall of Fort Jesus | 45 | ~75 |
+| `1699_1836` | the Omani governors, the Portuguese reoccupation and loss (1728–1729), the Mazrui liwalis and their independence, the Mandhry mosque's rebuilding (unsure), the Mazrui seizure of Pemba (OUT), Owen and Reitz, Said's sieges, the 1830s Mazrui quarrels | 45 | ~45 |
+| `1837_1894` | the Busaidi capture and the Mazrui leaders' deportation, Krapf (1844), the Freretown freed-slave settlement (1875), the Church Missionary Society and the Holy Ghost Fathers, the IBEA Company's concession (1887–1888), the Old Town customs house, the Mackinnon and Kilindini survey | 45 | ~60 |
+| `1895_1962` | the protectorate capital, the Salisbury (Makupa) bridge (1896), the Uganda Railway, the capital moves to Nairobi (1905/1907: OUT), the municipal board, Kilindini deep-water berths (1926–1931), the Nyali bridge (1931), the Holy Ghost cathedral (1923), the dock strikes, the WWII base, the Mombasa Institute of Muslim Education (1951), the tusks (1952), Moi Avenue | 45 | ~120 |
+| `1963_present` | the Mombasa Polytechnic, the Moi International Airport (1979), the Likoni ferry, the Mtongwe disaster, the 1997 clashes, the 2002 attack, the Mombasa Republican Council (unsure), Fort Jesus UNESCO listing (2011), the 2013 county government, the Standard Gauge Railway (2017), the Kipevu oil terminal, the Dongo Kundu bypass and special economic zone, the Likoni floating bridge (2020) | 45 | ~120 |
+
+Expected cards are a guide, not a target. Mombasa is thin before 1500 and between 1700 and 1890: do not pad.
+Grep the subsaharan_africa cells for Mombasa, Mvita, Fort Jesus and Kilindini before the memory pass; the 1698
+fall of Fort Jesus and the Uganda Railway may sit in the world grid. Shared events with Zanzibar (the Omani
+conquest, the Busaidi–Mazrui wars): card each only in the city where it happens.
+
+### Rio de Janeiro (2026-12-03)
+
+Area: the municipality of Rio de Janeiro as decided (the Centro with the Praça XV, the Paço Imperial, the
+Candelária, São Bento, Santo Antônio and the Largo da Carioca, the Theatro Municipal, the National Library and
+the Cinelândia, the Morro do Castelo (razed 1922), the Valongo wharf and the Pequena África, the Porto
+Maravilha with the Museu do Amanhã; Lapa with the Carioca Aqueduct; Santa Teresa; Glória; Catete with the
+Catete Palace; Flamengo and the Aterro; Botafogo; Urca with Sugarloaf (Pão de Açúcar) and the Cara de Cão site
+of the 1565 founding; Copacabana with the fort; Ipanema, Leblon, the Lagoa Rodrigo de Freitas and the Jardim
+Botânico; Corcovado with Christ the Redeemer and the Tijuca forest; São Cristóvão with the Quinta da Boa Vista
+and the National Museum; Maracanã; the Zona Norte (Tijuca, Madureira, Penha, the Complexo do Alemão, Maré,
+Jacarezinho, Vigário Geral); Ilha do Governador with Galeão airport; Ilha Fiscal and Paquetá; the Zona Oeste
+(Jacarepaguá, Barra da Tijuca, Cidade de Deus, Realengo, Santa Cruz, Campo Grande); Rocinha; Guanabara Bay's
+western shore and its islands) plus Niterói (the São Lourenço dos Índios village, the Santa Cruz da Barra
+fortress, Icaraí, the Niterói Contemporary Art Museum, the Morro do Bumba, the Rio–Niterói bridge's Niterói
+end). Petrópolis, the Baixada Fluminense (Duque de Caxias, Nova Iguaçu, Magé with Mauá's railway), São Gonçalo,
+Angra dos Reis and Paraty are OUT. Region: latin_america.
+
+- Dates: Portuguese and French dates before October 1582 are Julian: convert per policy.md. The 1 January 1502
+  naming of the bay (Gaspar de Lemos or André Gonçalves) is traditional: mark it `disputed`. Sambaqui (shell
+  mound) dates are radiocarbon: calibrated date first. Check edge events at 1565 (Estácio de Sá's founding, 1
+  March 1565, opens `1565_1762`), 1762/1763 (the viceregal seat moves from Salvador in 1763), 1807/1808 (the
+  court lands on 7 March 1808; the January 1808 arrival is at Salvador: OUT), 1888/1889 (the Lei Áurea, 13 May
+  1888; the Ilha Fiscal ball, 9 November 1889, and the republic, 15 November 1889, open `1889_1959`) and
+  1959/1960 (Brasília inaugurated and the State of Guanabara created, 21 April 1960).
+- The OUT rule covers each government seated in the city, as decided for 1763–1960 and also before: the
+  governors of the captaincy of Rio de Janeiro and the short-lived southern governorate (captaincy-wide acts OUT),
+  the viceroys of Brazil (1763–1808), the Portuguese court and the United Kingdom of Portugal, Brazil and the
+  Algarves (1808–1821), the Empire of Brazil (1822–1889) and the Republic (1889–1960): national laws,
+  coronations, accessions, imperial births and funerals, elections, treaties, wars in the south (Cisplatina,
+  Paraguay). A government's palace, aqueduct, fort, garden, library, academy, harbour work, city plan or
+  epidemic campaign in the city is IN (Pereira Passos's reforms, Oswaldo Cruz's vaccination campaign). The
+  Senado da Câmara, the Município Neutro's council (1834–1889) and the Federal District's prefects (1892–1960)
+  are city government: IN. The State of Guanabara (1960–1975) is a city-state: its acts are IN (like Singapore).
+  The province and state of Rio de Janeiro, seated in Niterói (1834–1894, 1903–1975) and in Rio from 1975:
+  state-wide acts OUT; the 1975 fusion is IN (the city is the subject).
+- Main stage (IN as cards): Villegagnon's France Antarctique and Fort Coligny (1555), the Guanabara Confession
+  and the executed Calvinists (1558), Mem de Sá's capture of Fort Coligny (1560), the Battle of Uruçumirim and
+  Estácio de Sá's death (1567), Duclerc's attack (1710), Duguay-Trouin's capture and ransom (1711), the
+  Conjuração Carioca arrests (1794), Tiradentes's execution (21 April 1792), the Dia do Fico (9 January 1822;
+  unsure: list), the 7 April 1831 crowds at the Campo de Santana (unsure: list), the Vintém revolt (1880), the
+  proclamation of the republic at the Campo de Santana (probable world_ref), the Revolta da Armada (1893–1894),
+  the Vaccine Revolt (1904), the Revolt of the Lash (1910), the Copacabana Fort revolt (5 July 1922), the
+  Communist uprising at Praia Vermelha (1935), the Integralist putsch at the Guanabara Palace (1938), Vargas's
+  suicide at the Catete (1954; unsure: list), the March of the One Hundred Thousand (26 June 1968), the Elbrick
+  kidnapping (1969), the Riocentro bombing (1981), the Diretas Já rally at the Candelária (10 April 1984), the
+  Candelária and Vigário Geral massacres (1993), the Realengo school shooting (2011), the 2013 protests,
+  Marielle Franco's murder (14 March 2018), the National Museum fire (2 September 2018), the Jacarezinho raid
+  (2021), the October 2025 police operation in the Alemão and Penha complexes (unsure: check).
+- International congresses and games held in the area are IN as city events (the 1922 Independence Centenary
+  Exposition, the 1950 World Cup final (the Maracanaço; probable world_ref), the 1992 Earth Summit (probable
+  world_ref), Rock in Rio from 1985, the 2007 Pan American Games, World Youth Day 2013, the 2014 World Cup final,
+  the 2016 Olympics and Paralympics (probable world_ref), Rio+20 (2012), the 2024 G20 summit, the 2025 BRICS
+  summit; the samba school parades from 1932 and the Sambódromo from 1984).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1565` | the sambaquis of Guanabara Bay, the Tupinambá (Tamoio) and Temiminó villages, the 1502 naming, Magellan's stop (December 1519), Martim Afonso de Sousa (1531), the French brazilwood trade, Villegagnon and Fort Coligny, the Calvinists and Jean de Léry, Mem de Sá's attack, the Tamoio Confederation, the Jesuits Nóbrega and Anchieta at Iperoig (OUT), Estácio de Sá's arrival | 35 | ~40 |
+| `1565_1762` | the founding at Urca, Uruçumirim, the move to the Morro do Castelo, Niterói founded by Arariboia (1573), the Santa Casa, São Bento (1590), Santo Antônio (1608), the sugar mills and the slave port, the Santa Cruz fortress, the 1660 Cachaça revolt, the gold road and the port boom, the French attacks of 1710 and 1711, the Carioca Aqueduct (1723–1750), the governor's palace (1743), Gomes Freire | 45 | ~120 |
+| `1763_1807` | the viceroys' city, Lavradio moves the slave market to the Valongo (1774/1779), the Candelária begun (1775), the Passeio Público (1779–1783) and Mestre Valentim's fountains, the Sociedade Literária (1786) and its 1794 arrests, Tiradentes's execution, the Academia Científica (1772), the smallpox and yellow fever outbreaks | 45 | ~80 |
+| `1808_1888` | the court's arrival, the Imprensa Régia, the Botanical Garden and the Royal Library (1808–1810), the Banco do Brasil (1808), the French Artistic Mission (1816) and the Academy of Fine Arts, the Valongo wharf (1811), the Colégio Pedro II (1837), the 1850 yellow fever, gas lighting (1854), the Dom Pedro II railway (1858), the Tijuca reforestation (1861), the trams (1868), the Vintém revolt, the Ilha Fiscal, the abolition celebrations | 45 | ~200 |
+| `1889_1959` | the republic in the city, the Revolta da Armada, Pereira Passos and the Avenida Central (1904–1906), the Vaccine Revolt, the Theatro Municipal (1909), the Revolt of the Lash, Copacabana and the 1922 revolt, the Morro do Castelo razed, the Copacabana Palace (1923), Christ the Redeemer (1931), the samba schools, Santos Dumont airport (1936), the 1935 and 1938 risings, the Avenida Presidente Vargas (1944), the Maracanã (1950), Galeão (1952) | 45 | ~225 |
+| `1960_present` | the State of Guanabara, Lacerda's removals and the Aterro do Flamengo (1965), the 1966 and 1967 floods, the 1968 march, the Rio–Niterói bridge (1974), the 1975 fusion, the metro (1979), the Sambódromo (1984), Rock in Rio, the Earth Summit, the 1993 massacres, the Niterói museum (1996), the UPPs (2008), the Morro do Bumba (2010), the mega-events, the Porto Maravilha and the Perimetral demolition (2013–2014), the 2018 events, the G20 and BRICS summits | 45 | ~225 |
+
+Expected cards are a guide, not a target. The capital era (1763–1960) loses many events to the OUT rule: a thin
+national-politics layer is correct. Grep the latin_america cells for Rio de Janeiro, Guanabara, Niterói,
+Copacabana and Maracanã before the memory pass; the court's arrival, the republic and the mega-events may sit in
+the world grid.
+
+### Philadelphia (2026-12-03)
+
+Area: Philadelphia city-county as decided (Old City with Independence Hall, the Liberty Bell, Carpenters' Hall,
+Congress Hall, Christ Church, Elfreth's Alley and the Delaware waterfront at Penn's Landing; Society Hill and
+Mother Bethel; Center City with City Hall, Rittenhouse, Logan and Washington Squares and the Benjamin Franklin
+Parkway with the Museum of Art; the Fairmount Water Works and Eastern State Penitentiary; Fairmount Park with
+the Wissahickon and the Centennial grounds; Germantown with Cliveden and the Germantown battlefield; Kensington
+with Shackamaxon (Penn Treaty Park); South Philadelphia with Gloria Dei (Wicaco), the Navy Yard and League
+Island; Fort Mifflin; Bartram's Garden; University City with Penn and Drexel; North Philadelphia; Manayunk,
+Chestnut Hill and Frankford; the Delaware and Schuylkill rivers; Philadelphia International Airport). Camden,
+Valley Forge, Brandywine, Tinicum Island (Printz's New Gothenburg), Chester (Upland), Fort Nassau (Gloucester)
+and the Barnes Foundation's first site at Merion are OUT. Region: north_america.
+
+- Dates: dates before 1752 are Old Style: use the year the source gives with the year starting 1 January, and
+  note double years (1682/83). Penn's treaty with the Lenape at Shackamaxon (traditionally 1682 or 1683) has no
+  written record: mark it `disputed`. Check edge events at 1682 (Penn arrives late October 1682; Holme's plan
+  is 1682–1683), 1773/1774 (the tea ship Polly is turned back 27 December 1773; the First Continental Congress
+  meets 5 September 1774), 1800 (Congress last sits in Philadelphia 14 May 1800; the government leaves by
+  November), 1875/1876 (the Centennial opens 10 May 1876) and 1945/1946 (ENIAC is announced 14 February 1946).
+- The OUT rule covers each government seated in the city: the Penn proprietors, the provincial governor,
+  council and Assembly, and the Commonwealth of Pennsylvania until the capital moves to Lancaster (1799):
+  colony-wide or state-wide laws, elections, treaties, wars fought elsewhere. The Continental and Confederation
+  Congresses (1774–1777, 1778–1783), the Constitutional Convention (1787) and the federal government
+  (1790–1800): acts for the nation, the Declaration's adoption, treaties, presidential acts. A government's
+  State House, Congress Hall, President's House, bank, mint, prison, fort, wharf, city law or epidemic relief
+  is IN. The city corporation (charters of 1691 and 1701), the mayors, the 1854 consolidated city and
+  Penn's, the APS's and the Franklin Institute's acts are IN.
+- Main stage (IN as cards): the Paxton Boys' march on the city (1764), the Polly turned back (1773), the
+  first public reading of the Declaration in the State House Yard (8 July 1776), the British occupation
+  (26 September 1777 – 18 June 1778), the Battle of Germantown (4 October 1777), the siege of Fort Mifflin
+  (1777), the Mischianza (1778), the Fort Wilson riot (1779), the Pennsylvania Mutiny that drives Congress out
+  (June 1783), the 1793 yellow fever, the Flying Horse (1834), Pennsylvania Hall (1838), Lombard Street (1842)
+  and Nativist (1844) riots, Lincoln's flag raising at Independence Hall (1861) and his body at Independence
+  Hall (1865), the Great Central Fair (1864), the murder of Octavius Catto (1871), the 1918 Liberty Loan
+  parade and the influenza, the 1918 race riot, the 1944 transit strike, the Columbia Avenue riot (1964), the
+  MOVE standoff (1978) and bombing (1985), the Bicentennial and the Legionnaires' outbreak (1976), the Amtrak
+  188 derailment (2015), the 2020 protests. The First and Second Continental Congresses, the Declaration's
+  adoption and its 8 July reading, and the Constitutional Convention are IN as assemblies held in the city
+  (main-stage rule); the laws and resolutions they passed for the nation are OUT.
+- International congresses and games held in the area are IN as city events (the 1876 Centennial
+  Exhibition, the 1926 Sesqui-Centennial, the 1948 Republican, Democratic and Progressive conventions, the
+  1976 International Eucharistic Congress, the 2000 Republican and 2016 Democratic National Conventions,
+  the 2005 Live 8 concert, the 2015 World Meeting of Families and the papal visit, the 2026 World Cup matches
+  and the 2026 semiquincentennial events, the Penn Relays from 1895, the Mummers Parade from 1901).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1682` | the Lenape at Shackamaxon, Passyunk and Wicaco, the Dutch Fort Beversreede (1648), New Sweden's farms and Fort Nya Korsholm on the Schuylkill (1647), the Swedish settlers at Wicaco and Kingsessing, the Dutch conquest (1655), the English (1664), the Duke's Laws, Penn's charter (1681, OUT) and Markham's arrival (1681) | 30 | ~30 |
+| `1682_1773` | Penn's arrival and the treaty by tradition, Holme's grid, the 1691 and 1701 city charters, Germantown (1683) and its 1688 protest against slavery, the meeting houses, Christ Church (1695, rebuilt 1727–1744), Gloria Dei (1700), Franklin's arrival (1723), Bartram's Garden (1728), the Library Company (1731), the Union Fire Company (1736), the APS (1743), the Academy and College (1749–1755), the Pennsylvania Hospital (1751), the State House (1732–1753) and the bell (1752–1753), the Southwark Theatre (1766), Carpenters' Hall (1770–1774), the yellow fevers, the Paxton Boys, the Polly | 45 | ~130 |
+| `1774_1800` | Carpenters' Hall, the 8 July 1776 reading, the occupation and Germantown, Fort Mifflin, the Mischianza, Arnold's command, the Fort Wilson riot, the Bank of North America (1781), the 1783 mutiny, Peale's museum (1786), the Free African Society (1787) and Mother Bethel (1794), Fitch's steamboat on the Delaware (1787), the Walnut Street Jail penitentiary (1790), Congress Hall and the President's House, the Mint (1792, unsure: list), the First Bank building (1795–1797), Ricketts's circus (1793), the Chestnut Street Theatre (1794), the 1793 yellow fever, the Centre Square Water Works (1799–1801) | 45 | ~120 |
+| `1801_1875` | the Fairmount Water Works (1815–1822), the Academy of Fine Arts (1805), the Academy of Natural Sciences (1812), the Second Bank (1824), the Franklin Institute (1824), Eastern State Penitentiary (1829), Baldwin Locomotive (1831), Girard College, Laurel Hill (1836), the riots of 1834–1844, the Pennsylvania Railroad (1846), the 1854 consolidation, Fairmount Park, the Academy of Music (1857), the horsecars, the Union League (1862), the Great Central Fair, Lincoln in 1861 and 1865, Catto, City Hall begun (1871), the Zoo (1874) | 45 | ~200 |
+| `1876_1945` | the Centennial, Wanamaker's, Broad Street Station (1881), Reading Terminal (1893), City Hall and the Penn statue (completed 1901), the Phillies (1883) and Athletics (1901), the Philadelphia Orchestra (1900), the Market Street line (1907) and Broad Street subway (1928), Hog Island (1917–1921), the 1918 parade, influenza and race riot, the Parkway, the Delaware River (Ben Franklin) Bridge (1926), the Sesqui, the Museum of Art (1928), the Rodin Museum (1929), PSFS (1932), 30th Street Station (1933), the Curtis Institute (1924), the Eagles (1933), the 1944 strike | 45 | ~210 |
+| `1946_present` | ENIAC (1946), Independence National Historical Park (1948), the 1951 home-rule charter, Penn Center and Bacon's plan, Society Hill renewal, the 1964 riot, Rizzo, the 1976 Bicentennial and Legionnaires', the MOVE events, One Liberty Place (1987), the Convention Center (1993), the Kimmel Center (2001), the Liberty Bell Center and the Constitution Center (2003), the Comcast Center (2008), the Phillies (2008) and Eagles (2018, 2025) titles, the Barnes on the Parkway (2012), the papal visit and Amtrak 188 (2015), the 2016 convention, the PES refinery explosion (2019), the 2020 protests, the I-95 collapse (2023), Mayor Parker (2024), the 2026 semiquincentennial | 45 | ~225 |
+
+Expected cards are a guide, not a target. 1774–1800 loses much to the OUT rule and to world_refs (the
+Declaration, the Constitution): keep the city's own events and do not pad.
+
+### Cusco (2026-12-03)
+
+Area: Cusco province as decided (the historic centre with the Haukaypata (Plaza de Armas) and Kusipata
+(Plaza Regocijo), the Qorikancha and Santo Domingo, the cathedral with El Triunfo and the Sagrada Familia,
+La Compañía, La Merced, San Francisco, Santa Catalina and Santa Clara, San Blas, the Hatunrumiyoc wall with the
+twelve-angled stone, the Acllahuasi and Kusikancha, the Saphy, Tullumayo and Huatanay rivers; Sacsayhuamán,
+Qenqo, Puca Pucara and Tambomachay; the districts San Sebastián, San Jerónimo, Santiago, Wanchaq, Poroy and
+Saylla; the Velasco Astete airport) plus the Sacred Valley (Pisac, Calca, Yucay and Huayna Capac's
+Quispiguanca, Urubamba, Ollantaytambo, Chinchero, Moray and the Maras salt pans) and Machu Picchu with
+Huayna Picchu, the Inca Trail inside the sanctuary and Aguas Calientes (Machupicchu Pueblo). Tipón,
+Pikillacta, Andahuaylillas, Choquequirao, Vilcabamba and Espíritu Pampa, Jaquijahuana (Anta) and Tinta are
+OUT. Region: latin_america.
+
+- Dates: the Inca reign dates (Pachacuti 1438, Topa Inca 1471, Huayna Capac 1493) come from Cabello Valboa's
+  chronology; radiocarbon dates put Machu Picchu and other works earlier (from about 1420). Write the source's
+  year and mark these `disputed`; give the radiocarbon date as a calibrated date (policy.md). Manco Capac's
+  founding is legendary: leave it out. Spanish dates before the Gregorian change (October 1582) are Julian:
+  convert per policy.md. Check edge events at 1438 (the Chanka attack and Pachacuti's accession), 1532/1533
+  (Quizquiz takes the city in 1532; the Spanish enter 15 November 1533; Pizarro's founding is 23 March 1534),
+  1780/1781 (the rebellion starts at Tinta in November 1780; the siege of Cusco is January 1781; Túpac Amaru
+  II is executed in the plaza 18 May 1781) and 1949/1950 (the earthquake is 21 May 1950).
+- The OUT rule covers each court seated in the area: the Sapa Inca and the Inca state (to 1533): accessions,
+  conquests and wars outside the area, decrees for Tawantinsuyu, the roads beyond the province. The Incas'
+  works in the area (the rebuilt city, the Qorikancha, Sacsayhuamán, the royal estates at Pisac,
+  Ollantaytambo, Machu Picchu, Chinchero and Yucay) and the city's festivals are IN. Neo-Inca acts from
+  Vilcabamba are OUT. The bishops of Cusco (from 1537): works in the city IN, acts for the diocese OUT. The
+  Audiencia of Cusco (1787): its founding and buildings IN, its judgements for the district OUT. Viceroy La
+  Serna's royalist capital (1821–1824): acts for the viceroyalty OUT. The Viceroyalty in Lima, the Republic
+  and the Cusco department and region (prefects, regional governments) are OUT unless the city is the subject
+  (Toledo's reorganisation of Cusco, the 1993 constitution naming Cusco the historic capital: IN).
+- Main stage (IN as cards): the Chanka attack (1438, disputed), Quizquiz's capture and the killing of
+  Huáscar's kin (1532), the Spanish entry (1533) and Pizarro's founding (1534), the melting of the
+  Qorikancha gold, Manco Inca's siege of Cusco and the fight at Sacsayhuamán (1536–1537), the Battle of
+  Ollantaytambo (1537), Almagro's seizure of the city (1537), the Battle of Las Salinas and Almagro's
+  execution in the plaza (1538), Túpac Amaru I's execution in the plaza (1572), the 1650 earthquake and the
+  Señor de los Temblores, the siege by Túpac Amaru II and his execution with Micaela Bastidas (1781), the
+  1814 rebellion of the Angulo brothers and Pumacahua, Bolívar's entry (1825), Bingham at Machu Picchu
+  (1911), the 1950 earthquake, the 1986 earthquake, the 2010 floods that cut off Machu Picchu, the 2022–2023
+  protests and the 2023–2024 Machu Picchu ticket strikes (unsure: list).
+- International congresses held in the area are IN as city events (the 2004 South American summit and its
+  Cusco Declaration, the Inti Raymi as a public festival from 1944, the 1983 UNESCO listings, the 2007 New
+  Seven Wonders vote for Machu Picchu).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1438` | Marcavalle (about 1000 BCE) and Chanapata, the Wari presence in the valley (Pikillacta OUT), the Killke period (about 1000–1400) and the Killke walls at Sacsayhuamán, early Inca Cusco, the pre-Inca terraces of the Sacred Valley, Moray's origin | 30 | ~30 |
+| `1438_1532` | Pachacuti's rebuilt city and its puma plan (by tradition), the Qorikancha, the Haukaypata, Sacsayhuamán, Qenqo and Tambomachay, the royal estates at Pisac, Ollantaytambo, Machu Picchu (about 1450, radiocarbon about 1420), Topa Inca's Chinchero, Huayna Capac's Quispiguanca and Casana, Moray, the Acllahuasi, the Hatunrumiyoc palace, the Inti Raymi and Capac Raymi, Huáscar's Calispuquio, the 1532 capture | 45 | ~70 |
+| `1533_1780` | the entry and the founding, the gold melted, the siege, Almagro, Las Salinas, the first cabildo, Santo Domingo on the Qorikancha, the cathedral (1559–1654), El Triunfo (1536 by tradition), Garcilaso de la Vega (born 1539), the 1572 execution, Toledo's reforms in the city, the San Antonio Abad seminary (1598) and university (1692), the Colegio de San Borja for caciques, the 1650 earthquake, La Compañía (1651–1668), Bishop Mollinedo and the Cusco School of painting (Diego Quispe Tito, the Corpus Christi series), the San Blas pulpit, Santa Catalina, the Maras salt works | 45 | ~130 |
+| `1781_1949` | the siege and executions of 1781, the Audiencia (1787), the 1814 rebellion, La Serna's capital, Bolívar and the Colegio de Ciencias (1825), the Southern Railway reaching Cusco (1908), the 1909 university reform, Bingham and the Yale excavations (1911–1915), Chambi's studio (1920), Valcárcel and the indigenistas, the railway to Machu Picchu, the Inti Raymi revived (1944), the Hiram Bingham road (1948) | 45 | ~110 |
+| `1950_present` | the 1950 earthquake and the Inca walls it laid bare, the UNESCO (Kubler) mission (1951), the rebuilding, the airport, the 1983 UNESCO listings, the Inca Trail permits, the 1986 earthquake, the 1993 historic capital, the 2004 summit, the 2007 New Seven Wonders, the 2010 floods, the Chinchero airport works (from 2019), the visitor caps and ticket protests | 45 | ~160 |
+
+Expected cards are a guide, not a target. Most Inca dates are traditional or radiocarbon: mark them `disputed`
+and do not pad `pre1438` and `1438_1532`.
+
+### Montreal (2026-12-03)
+
+Area: the Island of Montreal as decided, with all its municipalities (Old Montreal with Place d'Armes, the
+Notre-Dame Basilica, the Old Seminary, the Château Ramezay, Pointe-à-Callière, Place Royale, Place
+Jacques-Cartier with Nelson's Column, City Hall, the Bonsecours Market and Notre-Dame-de-Bon-Secours chapel,
+the Old Port and the Lachine Canal; Mount Royal with the cross and the park; downtown with Place Ville Marie,
+Mary Queen of the World cathedral, Windsor Station, McGill and the Golden Square Mile; the Plateau, Mile End,
+the Village, Saint-Henri, Griffintown, Pointe-Saint-Charles, Hochelaga-Maisonneuve with the Olympic Park and
+the Botanical Garden, Rosemont, Sault-au-Récollet, Pointe-aux-Trembles, Lachine, Verdun, Westmount,
+Outremont, Saint-Laurent, the West Island; Saint Joseph's Oratory; Île Sainte-Hélène and Île Notre-Dame with
+the Expo 67 site and the Stewart Museum; the Trudeau (Dorval) airport; the Victoria, Jacques Cartier,
+Champlain and Mercier bridges) plus Laval (Île Jésus), Longueuil (Vieux-Longueuil, the Le Moyne fort,
+Saint-Hubert airport) and Kahnawake. Oka and Kanesatake, Mirabel, Brossard, Saint-Lambert (the Seaway lock),
+Boucherville, Chambly and La Prairie are OUT. Region: north_america.
+
+- Dates: the site of Hochelaga is disputed (the Dawson site, 1860, is one candidate): mark it `disputed`.
+  Check edge events at 1642 (Maisonneuve lands 17 May 1642), 1759/1760 (Quebec falls in 1759; Montreal
+  capitulates 8 September 1760), 1849 (the parliament burns 25 April 1849), 1913/1914 and 1966/1967 (the
+  Métro opens 14 October 1966; Expo 67 opens 27 April 1967).
+- The OUT rule covers each government seated in the city: the Province of Canada while its parliament sits
+  in Montreal (1844–1849): province-wide laws (the Rebellion Losses Bill), elections, governors' acts.
+  The Sulpician seigneurs of the island (1663–1840), the local governors of Montreal, the city council and
+  mayors (from 1833) and the Montreal Urban Community are city government: IN. The bishops of Montreal (from
+  1836): works in the city IN, acts for the diocese OUT. The governors-general at Quebec, the Quebec
+  government and National Assembly and the federal government are not seated in the city: their acts are OUT
+  unless Montreal is the subject (the 1918 and 1940 trusteeships, the 2002 mergers and the 2006 demergers:
+  IN). ICAO (from 1947) and other international bodies seated in the city: their founding and buildings IN,
+  their acts for their members OUT.
+- Main stage (IN as cards): Cartier at Hochelaga (2 October 1535), the founding of Ville-Marie (1642), the
+  fight at Place d'Armes (1644), the Lachine massacre (1689), the Great Peace (1701), the 1734 fire and the
+  trial and execution of Marie-Joseph Angélique, the capitulation (1760), the American occupation and the
+  Congress commissioners at the Château Ramezay (1775–1776), the West Ward election shooting (1832), the 1837
+  Doric Club and Fils de la Liberté riot, the Patriote hangings at the Pied-du-Courant prison (1838–1839),
+  the burning of the parliament (1849), the Gavazzi riot (1853), the Great Fire (1852), the smallpox riot
+  (1885), the anti-conscription riots (1917, 1942), Houde's arrest (1940), the Richard Riot (1955), the FLQ
+  bombs (from 1963), de Gaulle's speech at City Hall (1967), the Sir George Williams affair (1969), the police
+  strike and Murray-Hill riot (1969), the October Crisis kidnappings (1970), the Polytechnique massacre (1989),
+  the Mercier Bridge blockade at Kahnawake (1990), the 1998 ice storm, the 1993 Stanley Cup riot, the 2012
+  student strike protests. The 1995 unity rally at Place du Canada (unsure: list).
+- International congresses and games held in the area are IN as city events (the 1884 British Association
+  meeting, the 1910 Eucharistic Congress, Expo 67, the 1976 Olympics, the 1980 Floralies, the Montreal
+  Protocol signed at ICAO (1987, unsure: list), the 2005 and 2022 UN conferences (COP11, COP15), the Grand
+  Prix from 1978, the Jazz Festival from 1980, Just for Laughs from 1983).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1642` | the St Lawrence Iroquoians and Hochelaga, Cartier's visits (1535, 1541), the Iroquoians' disappearance, Champlain at the Lachine Rapids (1603) and Place Royale (1611), the island as a Mohawk and Algonquin crossing, the Société de Notre-Dame de Montréal (1640, Paris: unsure, list) | 25 | ~20 |
+| `1642_1759` | Ville-Marie, the Hôtel-Dieu and Jeanne Mance (1642–1645), the cross on Mount Royal (1643), the 1644 fight, Marguerite Bourgeoys and the Congrégation (1653–1658), the Sulpicians (1657, seigneurs 1663), Bon-Secours chapel (1657–1675), La Salle's Lachine (1667), the Old Seminary (1684–1687), the Lachine massacre, the fur fairs, the Great Peace, the Château Ramezay (1705), the Kahnawake mission's moves (to its site in 1716), the Longueuil fort (1690s), the stone walls (1717–1738), the 1721 and 1734 fires, the Grey Nuns (1737) | 45 | ~110 |
+| `1760_1849` | the capitulation, the American occupation, the North West Company (1779) and the Beaver Club (1785), Molson (1786), the walls pulled down (1804–1817), Nelson's Column (1809), the Accommodation (1809), the Bank of Montreal (1817), McGill (1821), the Lachine Canal (1821–1825), the Notre-Dame Basilica (1824–1829), the 1832 incorporation, cholera and shooting, the 1837 riot, the 1839 hangings, the Bonsecours Market (1847), the 1847 typhus sheds at Pointe-Saint-Charles, the parliament seat (1844) and its burning | 45 | ~130 |
+| `1850_1913` | the Great Fire (1852), the Gavazzi riot, Redpath sugar (1854), the Victoria Bridge (1859), the Grand Trunk shops, the first indoor hockey game (1875), Mount Royal Park (1876), Mary Queen of the World (1875–1894), the Université Laval à Montréal (1878), the smallpox riot, Windsor Station (1889), the electric trams (1892), the Stanley Cup to the Montreal AAA (1893), the Royal Victoria Hospital (1893), the Oratory chapel (1904), the annexations (from 1883), the Canadiens (1909), the Eucharistic Congress and Le Devoir (1910), the Museum of Fine Arts on Sherbrooke (1912) | 45 | ~170 |
+| `1914_1966` | the 1917 riots, the Mount Royal tunnel (1918), the Maisonneuve annexation and the 1918 trusteeship, the Forum (1924), the Jacques Cartier Bridge (1930), the Botanical Garden (1931), the Sun Life Building, Houde's internment and the 1940 trusteeship, the Dorval airport (1941), the Montreal Laboratory (1942), the Université de Montréal pavilion (1943), Jackie Robinson with the Royals (1946), ICAO (1947), the Refus global (1948), Drapeau, the Richard Riot, the Seaway (1959), Place Ville Marie and the Champlain Bridge (1962), Place des Arts (1963), the FLQ bombs, Laval (1965), the Métro (1966) | 45 | ~200 |
+| `1967_present` | Expo 67 and de Gaulle, the Lafontaine tunnel (1967), the Expos (1969–2004), the 1969 riots and police strike, the 1970 kidnappings (Laporte's body found at Saint-Hubert), the Montreal Urban Community (1970), the 1976 Olympics and the Stadium, the Polytechnique, the 1990 blockade, the 350th and the Biodôme (1992), the 1993 riot, the Bell Centre (1996), the 1998 ice storm, the 2002 mergers and 2006 demergers, the Quartier des spectacles, the 2012 strike, Plante (2017), the Samuel De Champlain Bridge (2019), COP15 (2022), the REM (2023) | 45 | ~225 |
+
+Expected cards are a guide, not a target. Use the Quebec City and Boston conventions: governments seated
+elsewhere are OUT unless Montreal is the subject, and the city's own government is IN.
+
+### Washington (2026-12-03)
+
+Area: the District of Columbia as decided (the National Mall with the Washington Monument, the Lincoln,
+Jefferson and war memorials and the Smithsonian museums; the Capitol, the White House with Lafayette Square,
+the Supreme Court building, the Library of Congress and the Federal Triangle; Capitol Hill, Georgetown with
+the C&O Canal, Foggy Bottom with the Watergate and the Kennedy Center, Dupont Circle, Shaw and U Street,
+Adams Morgan, Anacostia with Cedar Hill, the Navy Yard, Southwest and the Wharf, Fort McNair, Fort Stevens,
+Union Station, the National Cathedral, Howard, Georgetown and Gallaudet universities, Rock Creek Park and the
+National Zoo, the Potomac and Anacostia rivers) plus Arlington County (Arlington House and Arlington National
+Cemetery, the Pentagon, the Marine Corps (Iwo Jima) Memorial, Fort Myer, Rosslyn, Crystal City, Reagan
+National Airport) and the City of Alexandria (Old Town with Gadsby's Tavern, Carlyle House and Christ Church,
+Fort Ward, the Franklin and Armfield slave pen, Del Ray). Arlington and Alexandria were part of the District
+from 1801 to the retrocession of 1846. Mount Vernon, Annapolis, Bladensburg, Manassas, Fairfax and Prince
+George's counties, Langley (the CIA), Bethesda, Silver Spring, Dulles airport and Camp David are OUT.
+Region: north_america.
+
+- Dates: dates before 1752 are Old Style: use the year the source gives with the year starting 1 January, and
+  note double years. Check edge events at 1790 (the Residence Act, 16 July 1790; the site is chosen in
+  January 1791), 1800 (Congress first meets in the Capitol 17 November 1800), 1860/1861, 1900/1901 (the
+  McMillan Commission forms in 1901 and reports in 1902), 1945/1946 and 1999/2000.
+- The OUT rule — the federal seat. The federal government sits in the District from 1800. Events that happen
+  in the city only because that government sits there are OUT: acts of Congress, presidential acts and
+  executive orders, Supreme Court decisions for the nation, cabinet and agency decisions, elections,
+  treaties and international agreements signed in the city, summits and state visits, wars and national
+  policy. A federal act, order or court case is IN only when the District, Arlington or Alexandria is its
+  subject: the Residence Act, the 1801 and 1871 Organic Acts, the 1846 retrocession, the 1850 ban on the
+  slave trade in the District, the 1862 District emancipation, the 1874 and 1878 commission government, the
+  23rd Amendment (1961), the 1973 Home Rule Act, the 1995 Control Board, Bolling v. Sharpe (1954), District
+  statehood votes (unsure: list) and a federal takeover of the District's police or a troop deployment in
+  its streets (1968, 2020, 2025). The federal government's buildings, memorials, museums and works in the
+  area are IN: the Capitol, the White House, the Pentagon, the Library of Congress building, the Smithsonian
+  (founding and buildings), the National Gallery, the Navy Yard, the Washington Aqueduct, the Metro. What
+  happens inside them for the nation stays OUT. IN also: mass protests, marches, riots and attacks in the
+  city (also when their target is national), each inauguration held as a public event in the city (card only
+  when the crowd, the parade or an incident is the subject), state funerals and lying in state, and the
+  city's own government (the 1802 charter, the mayors, the council, Georgetown's and Alexandria's councils,
+  Arlington County) and buildings. The Virginia and Maryland governments are not seated in the area: their
+  acts are OUT unless the area is the subject.
+- Main stage (IN as cards): the burning of Washington (24 August 1814), the Snow riot (1835), the Pearl escape
+  (1848), the Civil War defences and the Battle of Fort Stevens (1864), Lincoln's inaugurations (1861, 1865),
+  his assassination at Ford's Theatre, the conspirators' trial and hanging at the Arsenal (1865), the Grand
+  Review (1865), Garfield shot at the Baltimore and Potomac station (1881), Coxey's Army (1894), the 1913
+  suffrage procession, the 1919 riot, the Unknown Soldier's burial (1921), the Knickerbocker collapse (1922),
+  the 1925 Klan march, the Bonus Army (1932), Marian Anderson at the Lincoln Memorial (1939), the Blair House
+  attack (1950), the 1954 Capitol shooting, the March on Washington (1963), Kennedy's funeral and burial
+  (1963), the 1968 riots and Resurrection City, the 1971 May Day protests, the Watergate break-in (1972; the
+  scandal OUT), the Hanafi siege (1977), Reagan shot at the Hilton (1981), the Air Florida crash (1982), the
+  Million Man March (1995), the 1998 Capitol shooting, the 9/11 attack on the Pentagon, the 2001 anthrax
+  letters (Hart building, Brentwood), the Holocaust Museum shooting (2009), the Navy Yard shooting (2013),
+  the Women's March (2017), the Alexandria baseball shooting (2017), the Lafayette Square clearing (2020),
+  the Capitol attack (6 January 2021), the Potomac midair collision (29 January 2025), the Capital Jewish
+  Museum shooting (2025), the June 2025 Army parade. The 2002 sniper attacks (spread over the region: unsure,
+  list).
+- International congresses and games held in the area are IN as city events only when they are not acts of
+  the federal government (the 2000 IMF and World Bank protests, the AIDS Memorial Quilt on the Mall (1987),
+  the Senators (1901–1971), the Nationals' and Capitals' titles). Talks and summits held in the area are IN
+  as cards (main-stage rule: the 1884 Meridian Conference, the 1921–1922 Naval Conference, Dumbarton Oaks
+  (1944), the North Atlantic Treaty signing (1949), the 1993 Oslo signing on the South Lawn); what they decided
+  for the nations is OUT.
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1790` | the Nacotchtank (Anacostans) and the Piscataway, John Smith on the Potomac (1608), Henry Fleet (1632), the first land patents (Rock of Dumbarton, 1703), Alexandria (1749) and Georgetown (1751) founded, Carlyle House (1753) and Braddock's council there (1755, unsure: list), the tobacco ports, Christ Church (1773), the Alexandria Academy (1785), Gadsby's Tavern, Georgetown University (1789) | 30 | ~40 |
+| `1790_1860` | the Residence Act, the boundary survey by Ellicott and Banneker (1791–1792), L'Enfant's plan, the Capitol (1793) and the White House (1792–1800), the Navy Yard (1799), the government's arrival, the 1801 Organic Act and the 1802 charter, Arlington House, the Long Bridge (1809), the burning and rebuilding, St John's Church (1816), the Washington Canal, Columbian College (1821), Franklin and Armfield (1828), the C&O Canal (1828), the B&O (1835), the Snow riot, the Treasury and Patent Office, the retrocession, the Smithsonian Castle (1847–1855), the Monument begun (1848), the Pearl, the 1850 ban, the Washington Aqueduct (from 1853), the Capitol extension and dome (from 1855), Gallaudet (1857) | 45 | ~160 |
+| `1861_1900` | the defences and forts, the Statue of Freedom (1863) and the dome, the 1862 emancipation, Freedman's Village (1863), Arlington National Cemetery (1864), Fort Stevens, the 1865 events, Howard (1867), the territorial government and Shepherd's works (1871–1874), the commissioners, the Washington Post (1877), Garfield, the Arts and Industries building (1881), the Monument completed (1884), the Pension Building (1887), Catholic University (1887), the electric streetcars (1888), the Zoo (1889) and Rock Creek Park (1890), Coxey's Army, the Library of Congress building (1897) | 45 | ~170 |
+| `1901_1945` | the McMillan Plan, Union Station (1907), the Cathedral begun (1907), the cherry trees (1912), the 1913 procession, the 1919 riot, the Phillips Collection (1921), the Unknown Soldier, the Lincoln Memorial (1922), the Knickerbocker, the Senators' 1924 title, the Klan march, the Federal Triangle, the Folger (1932), the Bonus Army, the Archives and the Supreme Court building (1935), Marian Anderson, National Airport and the National Gallery (1941), the Pentagon (1941–1943), the Jefferson Memorial (1943), U Street and Ellington, Roosevelt's funeral procession (1945) | 45 | ~190 |
+| `1946_1999` | the Blair House attack, the 1954 shooting, Bolling v. Sharpe and school desegregation, the Southwest renewal, the 23rd Amendment and the first vote (1964), the March on Washington, Kennedy's funeral, the 1968 riots, the Kennedy Center (1971), the May Day protests, Watergate, Home Rule and Walter Washington (1975), the Metro (1976), the Air and Space Museum (1976), the Hanafi siege, the East Building (1978), Barry (1979, 1990), the Vietnam Veterans Memorial (1982), Air Florida, the Quilt, the Holocaust Museum (1993), the Million Man March, the Control Board, the MCI Center (1997), the Rosslyn–Ballston corridor | 45 | ~220 |
+| `2000_present` | the 2000 protests, the Pentagon attack and the anthrax letters, the WWII Memorial (2004), the state funerals (Reagan 2004, Ford 2007, Bush 2018, Carter 2025), the Nationals (2005) and their park (2008), the 2009 inauguration crowd, the MLK Memorial (2011), the 2011 earthquake, the Navy Yard shooting, the African American museum (2016), the Wharf (2017), the 2017 marches and shooting, the Capitals (2018) and Nationals (2019) titles, Amazon HQ2 in Arlington, Black Lives Matter Plaza (2020–2025), the Capitol attack, the 2025 collision, shooting, takeover and parade, the 2026 semiquincentennial (unsure: list) | 45 | ~220 |
+
+Expected cards are a guide, not a target. Washington loses more events to the OUT rule than any other city:
+a thin era is correct. A national event that only happens in a federal building is OUT; the same building's
+construction, fire or attack is IN.
+
+### Nanjing (2026-12-03)
+
+Area: Nanjing prefecture-level city as decided, all eleven districts (Xuanwu, Qinhuai, Jianye, Gulou,
+Qixia, Yuhuatai, Jiangning, Pukou, Luhe, Lishui, Gaochun): the Ming city wall with the Zhonghua Gate, the Ming
+Palace ruins, the Drum and Bell Towers, Xuanwu Lake, Jiming Temple, the Qinhuai River with the Confucius
+Temple (Fuzimiao) and the Jiangnan examination hall, Wuyi Lane, the Presidential Palace (the Liangjiang
+viceroy's office and the Taiping Heavenly King's palace), the Zhan Garden, Shitoucheng (Stone City), Mochou
+Lake, the Bao'en Temple and Porcelain Tower site, Yuhuatai, Purple Mountain (Zhongshan) with the Ming Xiaoling,
+the Sun Yat-sen Mausoleum, Linggu Temple and the Purple Mountain Observatory, Qixia Temple, Niushou Mountain,
+the Yangshan quarry, the Six Dynasties tombs and stone beasts, the Southern Tang tombs, the Tangshan caves
+(Nanjing Man), Xiaguan and the Yangtze waterfront, the Yangtze River Bridge, Pukou station, the Nanjing
+Massacre Memorial at Jiangdongmen, Lukou airport, the Yangtze and Qinhuai rivers. Zhenjiang, Yangzhou,
+Jurong (Maoshan), Ma'anshan and Wuhu are OUT. Region: east_asia.
+
+- Dates: convert Chinese lunisolar and regnal dates per policy.md (an event in the last lunar months can fall
+  in the next Gregorian year). The founding of Yuecheng by Fan Li (472 BCE) and of the Chu fort Jinling
+  (333 BCE) are traditional: mark them `disputed`. The age of the Tangshan skulls is disputed (about
+  580,000–620,000 years). Check edge events at 229 (Sun Quan proclaims himself emperor at Wuchang and moves
+  to Jianye in autumn 229), 589 (the Sui take Jiankang early in 589 and raze it), 1356 (Zhu Yuanzhang takes
+  Jiqing and names it Yingtian), 1420/1421 (Beijing becomes the main capital at the 1421 New Year), 1853 (the
+  Taiping take the city 19 March 1853), 1926/1927 (the Nanjing Incident 24 March 1927; the Nationalist
+  government is set up 18 April 1927) and 1948/1949 (the PLA takes the city 23 April 1949).
+- The OUT rule covers each court seated in the city: Eastern Wu (229–280), Eastern Jin (317–420), the Song,
+  Qi, Liang and Chen (420–589), the Southern Tang (937–975), the Ming court (1368–1421), the Ming southern
+  capital's ministries (1421–1644), the Southern Ming Hongguang court (1644–1645), the Taiping Heavenly
+  Kingdom (1853–1864), the Republic's provisional government (1912), the Nationalist government (1927–1937,
+  1946–1949), the Wang Jingwei regime (1940–1945), the Qing Liangjiang viceroys and Jiangsu governments
+  seated in the city: accessions, laws and decrees for the realm or province, examinations as a state system,
+  court purges, compilations for the court (the Yongle Encyclopedia), wars fought elsewhere, treaties. The
+  courts' works in the city are IN: palaces, walls, temples, tombs, the Guozijian, the shipyards, the city's
+  own rebuilding. Zheng He's voyages are OUT (world_refs); the Longjiang shipyard and the Tianfei Palace are
+  IN. Sun Yat-sen's inauguration (1 January 1912: unsure, list).
+- Main stage (IN as cards): the Su Jun rebellion's sack (328), Hou Jing's siege of Taicheng (548–549), the
+  Sui conquest and razing (589), the Song siege of Jinling (975), the Yuan taking of Jiankang (1275), Zhu
+  Yuanzhang's capture (1356), the fall of the city to Zhu Di and the palace fire (1402) and the purge of Fang
+  Xiaoru and the Jianwen officials in the city, the 1616 persecution of the Nanjing Jesuits, the Qing entry
+  (1645), Koxinga's siege (1659), the Treaty of Nanking signed off the city (1842, unsure: list), the Taiping
+  capture (1853), the Tianjing Incident (1856), the Qing recapture and massacre (1864), the revolutionaries'
+  capture (December 1911), Zhang Xun's sack (1913), the Nanjing Incident (1927), Sun Yat-sen's state funeral
+  and burial at Purple Mountain (1 June 1929), the 1937 bombing, battle and massacre and the Safety Zone, the
+  1946–1947 war crimes trials for the massacre, the PLA capture (1949), the 1976 Nanjing Incident (mourning
+  for Zhou Enlai), the 1988–1989 Hohai University protests, the 1989 protests, the 2014 national memorial
+  ceremony at the Memorial Hall (unsure: list).
+- International congresses and games held in the area are IN as city events (the 1910 Nanyang Industrial
+  Exposition, the 2005 National Games, the 2013 Asian Youth Games, the 2014 Summer Youth Olympics, the 2018
+  BWF World Championships, the 2025 World Athletics Indoor Championships).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre229` | Nanjing Man at Tangshan, the Beiyinyangying neolithic site (about 4000 BCE), the Hushu culture, Yuecheng (472 BCE) and Jinling (333 BCE) by tradition, Qin's Moling (210 BCE), Han Moling, Sun Quan's move to Moling (211) and Jianye with Shitoucheng (212) | 30 | ~25 |
+| `229_588` | Jianye and Jiankang, Taicheng and the palaces, the Jianchu Temple (247/248, Kang Senghui), the Eastern Jin court arrives (317), the Su Jun sack, the Wang and Xie families at Wuyi Lane, Faxian and the translators at the Daochang Temple, Xuanwu Lake, Qixia Temple (489) and its caves, Liang Wudi's Tongtai Temple (527), Hou Jing's siege, the Six Dynasties tombs and stone beasts, the Chen palaces | 45 | ~90 |
+| `589_1355` | the Sui razing, Tang Shengzhou and Jiangning, Li Bai's and Liu Yuxi's Jinling poems, the Southern Tang city (937) and its tombs in Jiangning, the 975 siege, Song Jiangning and Jiankang, Wang Anshi's Banshan Garden, Yue Fei at Niushou Mountain (1130), Jiankang as auxiliary capital, the 1275 surrender, Yuan Jiqing | 45 | ~80 |
+| `1356_1420` | Yingtian, the Ming Palace (1366–1367), the city wall (1366–1386) and the outer wall, the Drum Tower (1382), the Guozijian (1381), the Yellow Register archive on Xuanwu Lake, the Ming Xiaoling (1381–1405), Linggu Temple moved (1381), Jiming Temple (1387), the Longjiang shipyard, the 1402 fall and purge, the Yangshan stele quarry (1405), the Tianfei Palace (1407), the Porcelain Tower begun (1412) | 45 | ~90 |
+| `1421_1852` | the southern capital, the Porcelain Tower completed (about 1431), the Jiangnan examination hall, the Zhan Garden, Matteo Ricci in Nanjing (1599–1600), the 1616 persecution, the Qinhuai pleasure quarter and Li Xiangjun, the Qing entry, Koxinga's siege, the Jiangning Imperial Silk Manufactory and the Cao family, Yuan Mei's Sui Garden, Wu Jingzi in the city, the silk and print trades, the 1842 treaty | 45 | ~110 |
+| `1853_1926` | the Taiping capture and Tianjing, the Heavenly King's palace, the Porcelain Tower destroyed (1856), the Tianjing Incident, the 1864 recapture, Zeng Guofan's rebuilding, the Jinling Arsenal (1865), the Jinling Scriptural Press (1866), the University of Nanking (1888), the treaty port at Xiaguan (1899), the Sanjiang Normal School (1902), the Shanghai–Nanjing railway (1908), the Nanyang Exposition (1910), the 1911 capture, Pukou station (1912–1914), Zhang Xun's sack, Ginling College (1915), Southeast University (1921) | 45 | ~150 |
+| `1927_1948` | the Nanjing Incident, the Capital Plan (1929) and Zhongshan Road, the Sun Yat-sen Mausoleum and the 1929 funeral, National Central University, the Central Museum (1933), the Purple Mountain Observatory (1934), the 1937 bombing, battle, massacre and Safety Zone (Rabe, Vautrin), the occupation, the 1946 return, the 1946–1947 trials | 45 | ~140 |
+| `1949_present` | the 1949 capture, the Yangtze River Bridge (1968), the 1976 Incident, the Memorial Hall (1985), the 1988–1989 protests, Lukou airport (1997), the Metro (2005), the Yangtze tunnels (2008–2010), the Zifeng Tower (2010), Nanjing South station (2011), the 2014 Youth Olympics and memorial ceremony, the rebuilt Bao'en Temple (2015), the 2021 Lukou outbreak, the 2025 indoor championships | 45 | ~190 |
+
+Expected cards are a guide, not a target. Nanjing was a capital in most eras: much is OUT or already in the
+world grid (the 1842 treaty, the 1937 massacre, the Taiping, the Ming founding). A thin era is correct; do not
+pad.
+
+### Hangzhou (2026-12-03)
+
+Area: Hangzhou prefecture-level city as decided (the old city of Shangcheng and Gongshu with Hefang Street,
+Qinghefang and Wushan, the Southern Song imperial city site on Fenghuang Hill, West Lake with the Su and Bai
+causeways, Gushan, the Leifeng, Baochu and Liuhe pagodas, Jingci temple, the Yue Fei temple and tomb, Lingyin
+temple and Feilai Feng, the Longjing tea hills, Hupao spring, the Xixi wetland, the Grand Canal terminus at
+Gongchen Bridge, the Qiantang river with its tidal bore and the Qian Liu seawall, the Qiantang River Bridge,
+Binjiang, Xiaoshan with Kuahuqiao and the Xiaoshan airport, Yuhang with the Liangzhu city site and dams,
+Linping, Qiantang district, Fuyang (Fuchun river), Lin'an with Qian Liu's tomb, Tonglu, Jiande, Chun'an with
+Qiandao Lake and the Xin'an river dam). Shaoxing, Ningbo (Hemudu, Tiantong temple), Jiaxing (Nanhu, Wuzhen),
+Huzhou (Moganshan) and the Hangzhou Bay Bridge are OUT. Region: east_asia.
+
+- Dates: Chinese lunisolar and reign-era dates per policy.md; check 11th- and 12th-month events at era edges
+  (589, 907, 1126/1127, 1275/1276, 1860/1861, 1948/1949). Wuyue used Central Plains era names and, for some
+  years, its own (Tianbao, Baoda): convert per source. The capital date is disputed: Hangzhou becomes Lin'an
+  "xingzai" (temporary residence) in 1129 and the formal seat in 1138: write the source's year and mark it
+  `disputed` when the source differs. Liangzhu (c. 3300–2300 BCE) and Kuahuqiao (c. 8000–7000 BP) use
+  calibrated radiocarbon dates; Marco Polo's stay at Quinsai is `disputed`. Legendary dates are OUT (Yu the
+  Great moors his boat, the Xi Shi stories). Edge events: the Sui prefecture (589) and Yang Su's wall (591);
+  Qian Liu made King of Wuyue (907); the Jin crossing and the court's flight (1127–1130); Bayan takes Lin'an
+  (lunar 1st month 1276, February 1276); the Taiping raid (March 1860, era `1276_1860`) and the capture
+  (December 1861); the PLA entry (3 May 1949).
+- The OUT rule covers each court and government seated in the area: the Wuyue kings at Xifu (907–978), the
+  Southern Song court at Lin'an (1127–1276), the Yuan Jiang-Zhe branch secretariat, the Ming and Qing Zhejiang
+  provincial governments, the Zhejiang military governors and the ROC and PRC Zhejiang governments: accessions,
+  laws for the realm or province, wars fought elsewhere, treaties (the 1141/1142 Shaoxing peace), provincial
+  elections and party congresses. A ruler's palace, wall, seawall, pagoda, temple, school, canal, lake dredging,
+  city law or fire relief is IN; so are the Southern Song examinations held in the city and the Imperial
+  Academy. The Kangxi and Qianlong southern tours are imperial visits (OUT); their buildings in the city (the
+  West Lake travelling palace, the Wenlan Pavilion, 1782) are IN. Mao's 1954 constitution draft at Liuzhuang is
+  OUT.
+- Main stage (IN as cards): Fang La's capture of Hangzhou (1120), the Jin sack (1130), Yue Fei's death in the
+  Dali Temple prison (1142, unsure: list) and his rehabilitation and tomb (1162–1163), the great Lin'an fires
+  (1201, 1208, 1237), Bayan's entry and the surrender of the Song court (1276), Zhang Shicheng's walls (1359)
+  and Zhu Yuanzhang's capture (1366), the wokou raids (1550s), the Qing capture (1645) and the Manchu garrison
+  city (1648), the Taiping raid (1860), siege and capture (1861) and the recapture (1864), the 1911 rising
+  (5 November), the 14 August 1937 air battle over Jianqiao, the Qiantang River Bridge demolition (23 December
+  1937) and the Japanese entry (24 December 1937), the PLA entry (1949), the Cultural Revolution faction
+  fighting in the city (1967–1975, unsure: list), the Nixon visit and the communiqué drafting (1972, unsure:
+  list), the Qiandao Lake incident (1994).
+- International congresses and games held in the area are IN as city events (the 1929 West Lake Exposition, the
+  2016 G20 summit, the 2022 Asian Games held in 2023, the 2018 FINA short-course world championships).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre589` | Kuahuqiao and its canoe, the Liangzhu city walls, dams and jades, the Liangzhu culture's end, the Qin Qiantang county (c. 222 BCE), Qin Shi Huang at Qiantang (210 BCE, imperial visit: OUT), the Han Qiantang and its seawall, the Sun family of Fuchun, Lingyin temple (326/328, by tradition), Ge Hong on Gushan, Six Dynasties Qiantang | 30 | ~40 |
+| `589_906` | the Sui prefecture and Yang Su's wall (591), the Jiangnan canal reaches Hangzhou (610), Tang Hangzhou, Li Mi's six wells (781), Bai Juyi as prefect and the Bai dike (822–824), Huang Chao's raid, Qian Liu's rise and the Luocheng wall (890–893) | 45 | ~65 |
+| `907_1126` | Wuyue: the seawall (910), the city grown, Jingci (954), Liuhe (970) and Leifeng (975) pagodas, the Wuyue sutras, Yongming Yanshou; the submission to Song (978), the maritime trade office, Shen Kuo of Qiantang, Su Shi's two terms and the Su causeway (1090), Fang La (1120) | 45 | ~95 |
+| `1127_1275` | Lin'an: the Jin sack, the temporary and formal capital, the imperial city on Fenghuang Hill, the Imperial Academy, Yue Fei, the fires, the Guan kilns, the Five Mountains Chan temples, the painting academy (Ma Yuan, Xia Gui), the Ten Scenes of West Lake, the bookshops, Daoji (Ji Gong), Wu Zimu's Mengliang lu (1274) | 45 | ~120 |
+| `1276_1860` | Bayan's entry, the walls razed, Marco Polo, Odoric and Ibn Battuta's Khansa, Zhang Shicheng's walls, Yu Qian of Qiantang, Yang Mengying's dredging (1508), the wokou raids, the Jesuit church (1661), the Manchu garrison, the southern tours (OUT) and the West Lake palace, the Wenlan Pavilion, Ruan Yuan's Gujing Jingshe (1801), the 1860 Taiping raid (edge) | 45 | ~110 |
+| `1861_1948` | the Taiping capture and recapture, Hu Xueyan's Huqingyu Tang (1874), Ding Bing's Wenlan restoration, the Qiushi Academy (1897), the Japanese concession (1896), the Xiling Seal Society (1904), the Shanghai–Hangzhou railway (1909), 1911, the walls and garrison razed (1913), the Leifeng collapse (1924), the 1929 Exposition, Jianqiao and the aviation school (1932), the Qiantang River Bridge (1937), the Japanese occupation, 1945 | 45 | ~170 |
+| `1949_present` | the PLA entry, the Xin'an river dam and Qiandao Lake (1959), Hangzhou Steel, the Cultural Revolution, the 1994 incident, Alibaba (1999), the Xiaoshan airport (2000), the new Leifeng pagoda (2002), the Metro (2012), the UNESCO listings of West Lake (2011), the Grand Canal (2014) and Liangzhu (2019), the G20 (2016), the Asian Games (2023), the AI and robot firms (DeepSeek, Unitree) | 45 | ~200 |
+
+Expected cards are a guide, not a target. Lin'an is the Southern Song capital: the world grid holds the move of
+the court, the 1276 fall and Marco Polo's Quinsai, and the OUT rule takes the court: a thin `1127_1275` is
+correct; do not pad it.
+
+### Hong Kong (2026-12-03)
+
+Area: the Hong Kong SAR as decided (Hong Kong Island with Central and Victoria, Possession Point, Admiralty, Wan
+Chai, Causeway Bay, Happy Valley, the Peak, Pok Fu Lam, Aberdeen, Stanley; Kowloon with Tsim Sha Tsui, Yau Ma
+Tei, Mong Kok, Sham Shui Po, Shek Kip Mei, the Kowloon Walled City, Kai Tak, Lei Cheng Uk, Sung Wong Toi; the
+New Territories with Sha Tin, Tsuen Wan, Tuen Mun, Yuen Long, Kam Tin and its walled villages, Tai Po, Sai Kung,
+Lei Yue Mun, Joss House Bay; Lantau with Tung Chung fort, Tai O, Po Lin and the Big Buddha, Chek Lap Kok
+airport; Lamma, Cheung Chau, Tung Lung Chau; Victoria Harbour, the Shing Mun and Tolo channels). Macau,
+Shenzhen (Nantou, the Xin'an county seat; Shekou), the Humen (Bocca Tigris) forts and Guangzhou are OUT.
+Region: east_asia.
+
+- Dates: Chinese lunisolar and reign-era dates per policy.md before 1841; check 11th- and 12th-month events at
+  the 1840/1841 edge. Disputed: Sung Wong Toi and the last Song emperors in Kowloon (1277–1278), the site of
+  Tamão (Tuen Mun or Lintin) and Jorge Álvares's landing (1513), the founding years of the Tang clan villages:
+  write the source's year and mark it `disputed`. Prehistoric sites (Sham Wan, Chung Hom Wan) use calibrated
+  dates. Edge events: the Convention of Chuenpi (20 January 1841) and the landing at Possession Point (26
+  January 1841); the Japanese attack (8 December 1941) and the surrender (25 December 1941), both in
+  `1941_1966`; the 1967 riots (from May 1967); the handover at midnight 30 June/1 July 1997.
+- The OUT rule: before 1841 the Xin'an county and Guangdong governments sat outside the area: their acts are OUT
+  unless Hong Kong is the subject. The colonial government (1841–1997) is a city government: its laws, governors
+  and Legislative Council are IN, except the governor's acts as Superintendent of Trade for all British trade in
+  China (1843–1859) and the China Station's acts for the fleet. The cessions and leases (1842, 1860, 1898), the
+  Joint Declaration (1984) and the Basic Law (1990) have Hong Kong as subject: IN. The SAR government's acts are
+  IN; acts of the central government in Beijing are OUT unless Hong Kong is the subject (the 2020 National
+  Security Law is IN).
+- Main stage (IN as cards): the Battle of Kowloon (4 September 1839), the landing at Possession Point (1841),
+  the 1857 Esing bakery poisoning, the 1894 plague, the 1899 Six-Day War in the New Territories, the 1922
+  seamen's strike, the 1925–1926 Canton–Hong Kong strike, the battle of Hong Kong and Black Christmas (1941),
+  the 1953 Shek Kip Mei fire, the 1956 Double Ten riots, the 1966 Star Ferry riots, the 1967 riots, the 1972
+  landslides (Po Shan, Sau Mau Ping), the 1989 rallies and the Victoria Park vigils, the 1997 handover
+  ceremony, SARS (2003) and the 1 July 2003 march, the 2014 Umbrella Movement, the 2019–2020 protests and the
+  Polytechnic siege, the 2021 closure of Apple Daily, the 2024 Article 23 law, the Wang Fuk Court fire in Tai
+  Po (November 2025).
+- International congresses and games held in the area are IN as city events (the 1997 IMF/World Bank meetings,
+  the 2005 WTO ministerial, the 2008 Olympic equestrian events at Sha Tin, the 2009 East Asian Games, the
+  Hong Kong Sevens from 1976, Art Basel Hong Kong from 2013, the 2025 National Games events in the city).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1841` | Neolithic Sham Wan and Chung Hom Wan, the Bronze Age rock carvings (Big Wave Bay, Tung Lung Chau), the Lei Cheng Uk Han tomb, the Tang Tuen Mun garrison (736), the Song salt fields, the Joss House Bay Tin Hau inscription (1274), Sung Wong Toi, the Tang clan at Kam Tin and Kat Hing Wai, the Portuguese at Tamão (1513) and the battle of Tunmen (1521), the Great Clearance (1662–1669), the Tung Lung and Tung Chung forts, Cheung Po Tsai, the 1839 battle | 30 | ~45 |
+| `1841_1940` | Possession Point, the cessions (1842, 1860) and the New Territories lease (1898), Queen's Road, the Central market, the Hongkong and Shanghai Bank (1865), the Tung Wah Hospital (1870), the 1874 typhoon, the Peak Tram (1888), the 1894 plague, the Kowloon–Canton railway (1910), the University (1911), the trams (1904), the 1922 and 1925 strikes, the Kowloon Walled City, the Peninsula Hotel (1928), the 1937 typhoon | 45 | ~210 |
+| `1941_1966` | the battle and the occupation, the Stanley camp, the 1945 return, the 1949–1950 refugees, the Shek Kip Mei fire and the resettlement estates, the 1956 riots, the Plover Cove and Shek Pik reservoirs, the 1963 water rationing, City Hall (1962), the Kai Tak runway, the Star Ferry riots | 45 | ~160 |
+| `1967_1996` | the 1967 riots, the Cross-Harbour Tunnel (1972), the 1972 landslides, the ICAC (1974), the MTR (1979), the Hong Kong Sevens, the Joint Declaration (1984), the HSBC building (1985) and the Bank of China tower (1990), the Big Buddha (1993), the Basic Law, the 1989 rallies, the Vietnamese boat people camps, the Walled City demolition (1993–1994), the Tsing Ma bridge | 45 | ~190 |
+| `1997_present` | the handover, the 1997–1998 bird flu, Chek Lap Kok (1998), SARS and the 2003 march, the 2005 WTO meeting, Disneyland (2005), the 2008 equestrian events, the 2014 and 2019 protests, the Hong Kong–Zhuhai–Macau bridge and the high-speed rail (2018), the 2020 law, the M+ museum (2021), the Kai Tak sports park (2025), the 2025 Tai Po fire | 45 | ~210 |
+
+Expected cards are a guide, not a target. Hong Kong was a city-colony and is a city SAR: most of its government
+acts are IN (like Singapore), so the modern eras are dense; acts of London and Beijing stay OUT unless Hong Kong
+is the subject.
+
+### Kathmandu (2026-12-03)
+
+Area: the whole Kathmandu Valley as decided: Kathmandu (Hanuman Dhoka and the Durbar Square, Kasthamandap,
+the Kumari Ghar, Asan, Indra Chowk, Thamel, Rani Pokhari, Tundikhel, Dharahara and Sundhara, Narayanhiti palace,
+Singha Durbar, Thapathali, Teku, Budhanilkantha, Tribhuvan airport, Hadigaon), Patan/Lalitpur (the Durbar Square,
+Krishna Mandir, the Golden Temple, Mahabouddha, the four Ashoka stupas, Bungamati), Bhaktapur (the Durbar
+Square, the 55-window palace, Nyatapola, Thimi), Kirtipur, Swayambhunath, Boudhanath, Pashupatinath on the
+Bagmati, Changu Narayan, Sankhu, Chobhar gorge, Pharping and Dakshinkali; the Bagmati and Vishnumati rivers.
+Banepa, Dhulikhel and Panauti (beyond the rim), Nuwakot, Gorkha, Sindhuli, Lumbini and Janakpur are OUT.
+Region: south_asia.
+
+- Dates: Licchavi inscriptions use the Saka era and then the Manadeva/Amshuvarman era (from 576): convert per
+  source (the Changu Narayan pillar, Samvat 386 = 464 CE). Nepal Sambat starts 20 October 879: NS + 879/880 =
+  CE. Vikram Samvat (official from 1901): VS − 57/56 = CE, the year starts mid-April. Chronicle dates (the
+  Gopalaraja Vamshavali, the later vamshavalis) for the Kirata and Gopala kings and Manjushri draining the lake
+  are legendary: OUT. Traditional or disputed: Ashoka's visit and the Patan stupas, the founding of
+  Swayambhu and Boudha, Gunakamadeva founding Kantipur, the age of Kasthamandap (radiocarbon after 2015 gives
+  the 7th century): mark `disputed`. Edge events: Yaksha Malla's death and the partition (1480/1482); Kirtipur
+  falls (1767) and Kathmandu falls at Indra Jatra (25 September 1768), Patan (6 October 1768) and Bhaktapur
+  (November 1769); the Kot massacre (14–15 September 1846); Tribhuvan's flight (6 November 1950) and return
+  (18 February 1951); the republic (28 May 2008).
+- The OUT rule covers each court and government seated in the area: the Licchavi and Thakuri kings (Managriha,
+  Kailashkut), the unified Malla court before 1482, the Shah kings (from 1768), the Rana prime ministers
+  (1846–1951) and the governments, parliaments and constituent assemblies of Nepal: laws for the kingdom (the
+  1854 Muluki Ain), wars fought elsewhere (1814–1816, the Tibet wars), treaties (Sugauli), coronations,
+  national elections and constitutions. A ruler's palace, temple, tank, water spout, school, hospital, road,
+  city law or quake relief is IN. The three Malla kingdoms (1482–1769) are valley city-states: their acts
+  in the valley are IN (city-state rule), their acts beyond it (the Tibet trade treaties) OUT.
+- Main stage (IN as cards): Shamsuddin Ilyas's raid (1349), the sieges of Kirtipur (1757, 1764, 1767), the
+  Gorkha capture of the three cities (1768–1769), the murder of Rana Bahadur Shah (1806), the Kot (1846) and
+  Bhandarkhal (1846) massacres, Bhimsen Thapa's fall and death in prison (1837–1839, unsure: list), the 1833 and
+  1934 earthquakes, the martyrs' executions (1941: Shukraraj Shastri at Teku, Dharmabhakta, Gangalal, Dasharath
+  Chand), Tribhuvan's flight to the Indian embassy (1950) and return (1951), the 1960 royal coup (unsure: list),
+  the 1988 stadium disaster, the 1990 Jana Andolan and the 6 April shootings, the 2001 royal massacre, the 2006
+  Jana Andolan II, the 2015 earthquake and the Dharahara collapse, the 2018 and 2024 airport crashes, the Gen Z
+  protests and the burning of Singha Durbar and the parliament (8–9 September 2025).
+- International congresses and games held in the area are IN as city events (the 1956 World Fellowship of
+  Buddhists conference, the 1984 and 2019 South Asian Games, the SAARC summits of 1987, 2002 and 2014, the
+  SAARC secretariat from 1987).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre879` | the lake-bed and early finds, the Licchavi inscriptions (Manadeva's pillar, 464), Changu Narayan, Swayambhu and Boudha by tradition, Pashupatinath, the Budhanilkantha Vishnu, Amshuvarman's Kailashkut (c. 605–621), the water spouts (Manga Hiti, 570), Wang Xuance's mission (647/648), Narendradeva, the Hadigaon palace site, Kasthamandap's dating | 35 | ~55 |
+| `879_1481` | Nepal Sambat, the Thakuri kings, Kantipur by tradition, Atisha at Tham Bahil (c. 1041), the Khasa raids (1288 onward), Arniko leaves for Tibet and the Yuan court (1260), the 1255 earthquake, Shamsuddin Ilyas's raid (1349), Jayasthiti Malla's reforms (1382–1395), the Gopalaraja Vamshavali, Yaksha Malla's Bhaktapur and the partition | 45 | ~90 |
+| `1482_1767` | the three kingdoms, Ratna Malla in Kathmandu (1484), Siddhinarasimha's Krishna Mandir (1637), Pratap Malla's inscription (1654), Rani Pokhari (1670) and the Hanuman statue (1672), Bhupatindra's palace and Nyatapola (1702), the Capuchins (from 1715), the Kumari Ghar (1757), the Gorkha blockade and the Kirtipur sieges | 45 | ~130 |
+| `1768_1845` | the Gorkha conquest, the Capuchins expelled (1769), the Basantapur tower (1770), Kathmandu as Gorkha capital, the Kirkpatrick mission (1793, OUT), the British Residency and Brian Hodgson, Rana Bahadur's murder (1806), Bhimsen Thapa's Dharahara and Sundhara (1832), the 1833 earthquake, Bhimsen's fall | 45 | ~95 |
+| `1846_1950` | the Kot and Bhandarkhal massacres, Thapathali Durbar, Durbar High School (1854), Bir Hospital (1889/1890), the Bir Dhara water supply (1891), Singha Durbar (1903/1908), the Pharping hydro plant (1911), Tri-Chandra College (1918), the ropeway (1927), the 1934 earthquake and New Road, the 1941 martyrs, the 1950 flight | 45 | ~150 |
+| `1951_2007` | Tribhuvan's return, the Gauchar airport and Tribhuvan airport, the Royal Hotel (1954), Tribhuvan University (1959), the 1960 coup, Freak Street, the trolleybus (1975–2009), the Bhaktapur Development Project (1974), the 1979 UNESCO listing, the 1988 disaster, 1990, the 2001 massacre, the Melamchi project, 2006 | 45 | ~160 |
+| `2008_present` | the republic and the Narayanhiti museum (2009), the 2014 SAARC summit, the 2015 earthquake and the rebuilding (the new Dharahara, 2021), the 2018 US-Bangla crash, the 2019 South Asian Games, Melamchi water (2021), Mayor Balen Shah (2022), the 2024 Saurya crash, the 2025 Gen Z protests | 45 | ~150 |
+
+Expected cards are a guide, not a target. Kathmandu has been a capital from the Licchavis to now: the world grid
+holds the unification, the Rana years, 1951, 2001 and 2008, and the OUT rule takes the court. Many early dates
+are chronicle traditions: mark them `disputed` and do not pad.
+
+### Yangon (2026-12-03)
+
+Area: Yangon city as decided (the Shwedagon on Singuttara Hill, the Sule and Botataung pagodas, the downtown grid
+with the Strand, the Secretariat, City Hall, the High Court and Bogyoke (Scott) Market, Maha Bandula Park, the
+Kaba Aye pagoda and the Maha Pasana cave, Chauk Htat Gyi, Kandawgyi and Inya lakes, the Martyrs' Mausoleum,
+Yangon University, the Hledan and Kamayut quarters, Insein and its prison, Mingaladon and the airport, the
+Okkalapa, Thaketa and Dagon new towns, Hlaing Tharyar, Shwepyitha, the Yangon (Hlaing) and Bago (Pazundaung)
+rivers) plus Thanlyin (Syriam: de Brito's fort, the Kyaikkhauk pagoda, the refinery, the Thilawa port and
+special economic zone) and Dala. Bago (Pegu), Twante, Naypyidaw and the Irrawaddy delta are OUT. Region:
+southeast_asia.
+
+- Dates: Burmese era (Kawza Thekkayit) years per policy.md: ME + 638/639 = CE; check events in the Burmese
+  months around the 1754/1755 and 1851/1852 edges. Mon and Burmese chronicle dates before 1500 are `low` or
+  `disputed`; the Shwedagon founding by Tapussa and Bhallika is legendary: OUT. Disputed: Shin Sawbu's move to
+  Dagon and her gold leaf (1450s/1460s). Edge events: Alaungpaya takes Dagon and names it Yangon (May 1755);
+  Syriam falls (July 1756, in `1755_1851`); the British capture (April 1852); the Japanese entry (8 March
+  1942); the coup (2 March 1962); the move to Naypyidaw (6 November 2005, era `1962_2005`) and its naming
+  (27 March 2006, edge).
+- The OUT rule covers each government seated in the area: the province of British Burma (from 1862), Burma
+  as a province of British India (1886–1937) and as a separate colony (1937–1948), Ba Maw's State of Burma
+  (1943–1945), the Union of Burma and its military governments (1948–2005): laws for the country, national
+  elections, wars fought elsewhere, treaties, party congresses. A government's secretariat, court, prison,
+  port, railway, school, hospital, city law or fire relief is IN. Before 1852 the Hanthawaddy and Konbaung
+  courts sat outside the area (Pegu, Ava, Amarapura): their acts are OUT unless the city is the subject;
+  their governors' works in the city are IN. Filipe de Brito's Syriam (1599–1613) is a city government: IN.
+  The Rangoon municipality (1874), the Corporation (1922) and the YCDC are IN.
+- Main stage (IN as cards): Anaukpetlun's siege of Syriam and de Brito's execution (1613), Alaungpaya's capture
+  of Dagon (1755) and the siege of Syriam (1756), the British capture of 1824 and the Shwedagon occupation, the
+  1852 capture, the 1920 university strike, the 1930 Indian–Burmese riots, the 1936 student strike, the 1938
+  march and Bo Aung Kyaw's death, the Japanese bombing (23 December 1941), the 1945 recapture, Aung San's
+  assassination at the Secretariat (19 July 1947), the independence ceremony (4 January 1948, unsure: list),
+  the battle of Insein (1949), the 1962 coup and the Student Union demolition (7–8 July 1962), the U Thant
+  funeral crisis (1974), the Martyrs' Mausoleum bombing (9 October 1983), the 8888 uprising and Aung San Suu
+  Kyi's Shwedagon speech (26 August 1988), her house arrest on University Avenue (unsure: list), the 1996
+  student protests, the 2005 bombings, the Saffron Revolution (2007), Cyclone Nargis (2008), the 2021 coup
+  protests and the Hlaing Tharyar massacre (14 March 2021), the 2022 executions in Insein (unsure: list).
+- International congresses and games held in the area are IN as city events (the 1953 Asian Socialist
+  Conference, the Sixth Buddhist Council at Kaba Aye (1954–1956), the SEAP Games of 1961 and 1969).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1755` | the Mon Dagon and the Shwedagon, Binnya U and the early raisings, Shin Sawbu, Dhammazedi's great bell and inscriptions (1484–1485), Syriam and the Kyaikkhauk pagoda, the Portuguese and de Brito (1599–1613), the bell lost in the river (1608), the Dutch and English factories at Syriam (1627, 1647), the French yard, the Restored Hanthawaddy | 30 | ~45 |
+| `1755_1851` | the founding of Yangon, the siege of Syriam, the 1768 earthquake and Hsinbyushin's hti (1774), Singu's bell (1779), the Konbaung governors, the Armenian and Muslim traders, Judson's mission (1813), the 1824 capture and the Shwedagon fort, Tharrawaddy's new town (1841), the fires | 45 | ~85 |
+| `1852_1941` | the 1852 capture, the Fraser grid, the municipality (1874), Rangoon College (1878) and University (1920), the railway (1877), Insein prison (1871), the tramways (1884), the Syriam refinery, the Secretariat (1889–1905), the Strand (1901), the High Court (1911), the General Hospital, Scott Market (1926), City Hall (1936), the strikes and riots, the 1941 bombing | 45 | ~200 |
+| `1942_1961` | the Japanese occupation and the Allied raids, the 1945 recapture, Aung San's assassination, independence, Insein (1949), the Asian Socialist Conference, Kaba Aye and the Sixth Council, the caretaker government's satellite towns (1958–1960), the Inya Lake Hotel, the 1961 SEAP Games | 45 | ~150 |
+| `1962_2005` | the coup, the Student Union demolition, the U Thant crisis, the Karaweik (1974), the 1983 bombing, 8888, the English name Yangon (1989), the forced moves to the new towns, the 1996 protests, the 2005 bombings, the move to Naypyidaw | 45 | ~160 |
+| `2006_present` | the capital gone, the Saffron Revolution, Nargis, Aung San Suu Kyi's release (2010), Thilawa (2015), the Yangon Bus Service (2017), the Circular Railway upgrade, the 2021 protests and Hlaing Tharyar, the 2022 executions, the 2025 earthquake (unsure: list) | 45 | ~140 |
+
+Expected cards are a guide, not a target. Yangon was the capital from 1852 to 2005: the world grid holds 1824,
+1852, the 1947 assassination, independence, 8888, Nargis and the 2021 coup, and the OUT rule takes the national
+governments; English-language sources are thin after 1962: do not pad.
+
+### Melbourne (2026-12-03)
+
+Area: Greater Melbourne as decided, all 31 LGAs (the Hoddle Grid with Collins, Bourke and Swanston Streets,
+Flinders Street station, the Town Hall, the State Library, Parliament House on Spring Street, the Old Melbourne
+Gaol, St Paul's and St Patrick's cathedrals; the Yarra and Maribyrnong rivers; Southbank with the Arts Centre,
+Docklands, Port Melbourne, Williamstown; the Kings Domain with the Shrine and Government House, the Royal
+Botanic Gardens, Carlton with the Royal Exhibition Building and the University, Fitzroy, Collingwood, Richmond,
+the MCG and Yarra Park, Melbourne Park, Albert Park, Flemington racecourse, St Kilda with Luna Park, Brighton,
+Footscray, Heidelberg, Coburg with Pentridge, Keilor, Sunbury with Rupertswood, Werribee, Tullamarine and
+Essendon airports, the Dandenong Ranges with Puffing Billy, the Mornington Peninsula with Point Nepean,
+Sorrento and Portsea, Nillumbik with St Andrews and Strathewen, Healesville). Geelong, the Bellarine Peninsula
+(Queenscliff), Ballarat (Eureka), Bendigo, Hanging Rock and the Macedon Ranges, Kinglake and Marysville,
+Phillip Island and Gippsland are OUT. Region: oceania.
+
+- Dates: Kulin (Wurundjeri, Bunurong, Wathaurong) occupation and the Keilor finds use calibrated dates or
+  `years_ago`; the Keilor dates are `disputed`. Port Phillip filling with the sea (c. 8,000–10,000 years ago)
+  uses `years_ago`. Disputed: the founding date (Batman's treaty 6 June 1835, Fawkner's party lands 30 August
+  1835) and the naming (Bourke, March–April 1837). Edge events: Batman's treaty (1835) and Bourke's
+  proclamation voiding it (26 August 1835); separation from New South Wales (1 July 1851) and the gold news
+  (July–August 1851); the federal parliament opens in the Royal Exhibition Building (9 May 1901, OUT) and
+  leaves for Canberra (9 May 1927, OUT, the era break); the Olympics (22 November – 8 December 1956); Moomba
+  (1955, in `1928_1955`).
+- The OUT rule covers each government seated in the area: the Port Phillip District superintendent (La Trobe,
+  1839–1851), the Colony of Victoria (1851–1900) and the State of Victoria (from 1901), and the Commonwealth
+  while seated in Melbourne (1901–1927): district-, colony-, state- and Commonwealth-wide laws (the 1901
+  Immigration Restriction Act), elections, premiers, cabinets, governors' and Governors-General's acts, wars
+  fought elsewhere. A government's parliament house, government house, gaol, railway, water supply, school,
+  hospital, city law or fire relief is IN. The Melbourne City Council (town 1842, city 1847), the other
+  councils and the Melbourne and Metropolitan Board of Works (1891) are IN. The Eureka Stockade and the
+  Ballarat events are OUT (area); the 1855 Eureka treason trials in Melbourne are unsure: list.
+- Main stage (IN as cards): Batman's treaty (1835), the public hanging of Tunnerminnerwait and Maulboyheenner
+  (20 January 1842), the eight-hour day march (21 April 1856), Burke and Wills leave Royal Park (20 August
+  1860), Ned Kelly hanged at the Old Melbourne Gaol (11 November 1880), the 1890s bank crash (1893), the 1919
+  influenza, the police strike and riots (November 1923), MacArthur's headquarters (1942, unsure: list), the
+  Leonski "Brownout" murders (1942), the West Gate Bridge collapse (15 October 1970), Ash Wednesday in the
+  Dandenongs (1983), the Russell Street bombing (1986), the Hoddle Street and Queen Street massacres (1987),
+  the S11 protests (2000), Black Saturday in Nillumbik (2009, unsure: list), the thunderstorm asthma event
+  (2016), the Bourke Street attacks (2017, 2018), the COVID-19 lockdowns (2020–2021).
+- International congresses and games held in the area are IN as city events (the 1880 and 1888 International
+  Exhibitions, the Melbourne Cup from 1861, the first Test match (March 1877), the 1934 MacRobertson Air Race
+  finish, the 1956 Olympics, the 2006 Commonwealth Games, the Australian Open (from 1905 in the city; Melbourne
+  Park from 1988), the Australian Grand Prix at Albert Park from 1996, the 2000 World Economic Forum meeting,
+  the 2006 G20 finance ministers' meeting, the 2009 Parliament of the World's Religions, the AIDS 2014
+  conference, the 1992 and 2015 Cricket World Cup finals at the MCG).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1835` | the Keilor finds, the Kulin nations and their country, the flooding of Port Phillip, the stone and eel works, the Lady Nelson's entry (February 1802) and Flinders (April 1802), Collins's Sorrento settlement (1803–1804), William Buckley's escape (1803), the sealers and whalers, Batman's arrival (edge) | 25 | ~25 |
+| `1835_1850` | Batman's treaty and its voiding, Fawkner's party, Lonsdale (1836), Bourke's visit and the Hoddle Grid (1837), the first land sales, Fawkner's newspaper (1838), La Trobe (1839), the Aboriginal protectorate and the Merri Creek school, the 1842 hanging, the town (1842) and city (1847), St James's church, the Melbourne Hospital (1848), the first Princes Bridge (1850), the separation news (November 1850) | 45 | ~75 |
+| `1851_1900` | the gold rush population, the University (1853) and Public Library (1856), the Melbourne–Sandridge railway (1854), the MCG (1853), the first football match (1858), the eight-hour day, Burke and Wills, the Melbourne Cup, the Kelly hanging, the Royal Exhibition Building and the exhibitions, the cable trams (1885), the land boom and the 1893 crash, the Heidelberg School (9 by 5 exhibition, 1889), the MMBW sewerage (1897), Parliament House, St Paul's (1891) | 45 | ~220 |
+| `1901_1927` | the federal capital years (OUT), Flinders Street station (1910), the Royal Park zoo, Luna Park (1912), the first Australasian Championships (1905), the electric trains (1919), the 1919 influenza, the 1923 police strike, the Shrine competition, the Capitol Theatre (1924), the Squizzy Taylor era (1927) | 45 | ~150 |
+| `1928_1955` | the Depression, Phar Lap (1930), the Manchester Unity building (1932), the Shrine (1934) and the centenary, the air race, the Housing Commission (1938), the wartime city and the US forces, the Leonski murders, the post-war migrant hostels, the Olympic works, Moomba (1955) | 45 | ~150 |
+| `1956_present` | the Olympics, television (1956), the Myer Music Bowl (1959), the West Gate collapse, Tullamarine (1970), the City Loop (1981–1985), the Arts Centre (1984), the 1986 and 1987 attacks, Melbourne Park (1988), Crown (1994), the Grand Prix (1996), Federation Square (2002), the Commonwealth Games, Black Saturday, the 2017 attack, the lockdowns, the Metro Tunnel (2025) | 45 | ~220 |
+
+Expected cards are a guide, not a target. Melbourne was a colonial and state capital and, from 1901 to 1927, the
+federal seat: acts of those governments are OUT; Kulin dates before 1835 are thin and often `years_ago`.
