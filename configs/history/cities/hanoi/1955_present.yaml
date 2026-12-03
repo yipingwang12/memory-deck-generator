@@ -1,0 +1,729 @@
+# City: Hanoi x 1955 to the present (the DRV capital's city works, the Ba Dinh rallies, the bombing of
+# 1966-1972, the mausoleum, the Doi Moi city, the district changes and the 2008 merger, Noi Bai, the
+# millennium, the metro, the summits, the fires and floods). DRAFT 2026-12-03.
+# Area: Hanoi municipality, post-2008 borders as decided (Hoan Kiem, Ba Dinh, Dong Da, Hai Ba Trung, Tay Ho,
+# Long Bien, Gia Lam, Cau Giay, Ha Dong, Son Tay, Dong Anh, Soc Son with Noi Bai, Ba Vi, My Duc and the rest).
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject").
+# The DRV and SRV are seated in the city: party congresses, national laws, state visits, national parades
+# -> out_refs. City government, district changes, Capital Laws, buildings, transit, summits held in the city
+# and main-stage events (bombing, the Hanoi March, Dong Tam, fires) are IN. World-grid events -> world_refs.
+# Dates: memory pass + web check (45 searches; no unauthorised book copies).
+# Main sources: wikipedia.org (en and vi single articles, Timeline of Hanoi), Vietnamese and foreign news.
+# A building or line -> its opening to the public; a phase -> its start. Cards from 2025 on need two outlets.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1955, peg: lily, confidence: high, source: "Nhan Dan: le chao mung Bac Ho tro lai Thu do",
+     event: "Hundreds of thousands rally at Ba Dinh to welcome the government back to the capital",
+     place: "Ba Dinh Square",
+     scene: "A giant LILY blooms on the new Ba Dinh rostrum, and the cheering crowd welcomes the government home from the Viet Bac jungle."}
+  - {year: 1958, peg: wolf, confidence: high, source: "vi WP: Ha Noi (Lich su)",
+     event: "The four inner districts are abolished and replaced by twelve city blocks (khu pho)",
+     place: "Hanoi People's Committee",
+     scene: "A WOLF tears the map of four inner districts into twelve small city blocks at the Hanoi People's Committee."}
+  - {year: 1959, peg: elbow, confidence: high, source: "vi WP: Ha Noi (Lich su)",
+     event: "The inner city is redivided into eight blocks and Hanoi gains four suburban districts",
+     place: "Hanoi People's Committee",
+     scene: "An ELBOW nudges the city line outward and pushes four new rice-field districts into Hanoi beside eight inner blocks."}
+  - {year: 1961, peg: jet, confidence: high, source: "vi WP: Ha Noi (Lich su)",
+     event: "The National Assembly enlarges Hanoi with communes of Ha Dong, Bac Ninh, Vinh Phuc and Hung Yen",
+     scene: "A JET drags the Hanoi boundary rope across the Red River and pulls in villages of four provinces."}
+  - {year: 1961, peg: jet, confidence: high, source: "vi WP: Ha Noi (Lich su)",
+     event: "Hoan Kiem, Hai Ba Trung, Ba Dinh and Dong Da wards and four suburban districts are set up",
+     scene: "A JET's four contrails paint the names Hoan Kiem, Hai Ba Trung, Ba Dinh and Dong Da over the city."}
+  - {year: 1963, peg: gem, confidence: medium, source: "WP: Hanoi Opera House; sources give 1962-63",
+     event: "Ba Dinh Hall opens and takes over from the Opera House as the National Assembly hall",
+     place: "Ba Dinh Hall",
+     scene: "A huge GEM set in the new Ba Dinh Hall roof lures the deputies out of the Opera House."}
+  - {year: 1964, peg: cherry, confidence: high, source: "WP: Hoa Lo Prison",
+     event: "Everett Alvarez, the first US prisoner of war, is brought to Hoa Lo prison",
+     place: "Hoa Lo Prison",
+     scene: "A guard locks Everett Alvarez in a Hoa Lo cell with only a single CHERRY, the first American prisoner there."}
+  - {year: 1966, peg: judge, confidence: high, source: "WP: Hanoi March",
+     event: "Hanoi March: captured US airmen are paraded through the streets before angry crowds",
+     scene: "A JUDGE leads chained US airmen down Hanoi streets while the crowd throws stones at the parade."}
+  - {year: 1967, peg: jockey, confidence: high, source: "WP: Imperial Citadel of Thang Long",
+     event: "The D67 underground command bunker is built behind Kinh Thien Palace",
+     place: "Kinh Thien Palace",
+     scene: "A JOCKEY rides his horse down the steps into the new D67 bunker under Kinh Thien Palace."}
+  - {year: 1967, peg: jockey, confidence: high, source: "WP: Long Bien Bridge",
+     event: "US Thunderchief bombers drop the central span of the Long Bien (Doumer) bridge",
+     place: "Long Bien Bridge",
+     scene: "A JOCKEY drops bombs from his saddle, and the central span of Long Bien bridge falls into the Red River."}
+  - {year: 1967, peg: jockey, confidence: high, source: "WP: Truc Bach Lake",
+     event: "John McCain is shot down and parachutes into Truc Bach lake",
+     place: "Truc Bach Lake",
+     scene: "A JOCKEY in a flight suit drops by parachute into Truc Bach lake, and villagers drag John McCain out."}
+  - {year: 1967, peg: jockey, confidence: high, source: "WP: Hoa Lo Prison",
+     event: "Hoa Lo opens a new compound for US prisoners, called Little Vegas",
+     place: "Hoa Lo Prison",
+     scene: "A JOCKEY deals cards in the new Little Vegas yard of Hoa Lo, built for more American prisoners."}
+  - {year: 1969, peg: ship, confidence: high, source: "History.com; VOI: Ho Chi Minh funeral",
+     event: "Ho Chi Minh's funeral: a vast crowd mourns at Ba Dinh Square",
+     place: "Ba Dinh Square",
+     scene: "A funeral SHIP of black flags sails slowly across Ba Dinh Square through a weeping crowd."}
+  - {year: 1970, peg: goose, confidence: high, source: "WP: Hoa Lo Prison",
+     event: "After the Son Tay raid, most US prisoners are moved into Hoa Lo",
+     place: "Hoa Lo Prison",
+     scene: "A GOOSE herds the American prisoners from the outlying camps into the crowded cells of Hoa Lo."}
+  - {year: 1972, peg: coin, confidence: high, source: "WP: Long Bien Bridge",
+     event: "The first Linebacker raids hit the Long Bien bridge again",
+     place: "Long Bien Bridge",
+     scene: "A laser-guided COIN rolls along the rails of Long Bien bridge and blows a span into the river."}
+  - {year: 1972, peg: coin, confidence: high, source: "EBSCO; alphahistory: Fonda in Hanoi, July 1972",
+     event: "Jane Fonda visits Hanoi and speaks against the war on Radio Hanoi",
+     place: "Radio Hanoi studio",
+     scene: "Jane Fonda speaks into a giant COIN, the Radio Hanoi microphone, and tells American soldiers to stop the war."}
+  - {year: 1972, peg: coin, confidence: high, source: "WP: Bach Mai Hospital",
+     event: "US bombs destroy Bach Mai Hospital and kill staff and patients",
+     place: "Bach Mai Hospital",
+     scene: "A burning COIN falls through the roof of Bach Mai Hospital and flattens the wards."}
+  - {year: 1972, peg: coin, confidence: high, source: "vi WP: Pho Kham Thien",
+     event: "B-52 carpet bombing of Kham Thien street kills about three hundred people",
+     place: "Kham Thien Street",
+     scene: "A B-52 drops a giant COIN that rolls the whole length of Kham Thien street and flattens every house."}
+  - {year: 1972, peg: coin, confidence: medium, source: "VietNamNet; Atlas Obscura: B-52 wreckage",
+     event: "A downed B-52 bomber falls into Huu Tiep lake in Ngoc Ha",
+     place: "Huu Tiep Lake",
+     scene: "A great COIN-shaped wing of a B-52 splashes into Huu Tiep pond and stays among the water spinach."}
+  - {year: 1973, peg: comb, confidence: high, source: "WP: Operation Homecoming; WP: Gia Lam Airport",
+     event: "Operation Homecoming: the first US prisoners fly out of Gia Lam airport",
+     place: "Gia Lam Airport",
+     scene: "Each freed American prisoner gets a COMB at Gia Lam airport before he climbs into the Hanoi Taxi plane."}
+  - {year: 1978, peg: cave, confidence: high, source: "vi WP: Ha Noi (Lich su)",
+     event: "Second expansion: Son Tay, Ha Dong, Ba Vi, Soc Son and other districts join Hanoi",
+     scene: "A CAVE opens under the city, and Son Tay, Ha Dong and Ba Vi slide through it into Hanoi."}
+  - {year: 1985, peg: waffle, confidence: high, source: "WP: Truc Bach Lake",
+     event: "A monument to the capture of John McCain is put up on Thanh Nien road",
+     place: "Thanh Nien Road",
+     scene: "A carved WAFFLE slab on Thanh Nien road shows John McCain with raised arms, captured at Truc Bach."}
+  - {year: 1991, peg: boot, confidence: high, source: "vi WP: Ha Noi (Lich su)",
+     event: "Hanoi gives Son Tay and five districts back to Ha Tay and Me Linh to Vinh Phu",
+     scene: "A BOOT kicks Son Tay and five districts out of Hanoi and back into Ha Tay province."}
+  - {year: 1993, peg: palm, confidence: high, source: "WP: Hoa Lo Prison",
+     event: "Demolition of most of Hoa Lo prison begins; Hanoi Towers rise on the site",
+     place: "Hoa Lo Prison",
+     scene: "A wrecking ball hung from a PALM tree smashes most of Hoa Lo prison, and only the gatehouse stays."}
+  - {year: 1995, peg: bell, confidence: high, source: "vi WP: Ha Noi (Lich su)",
+     event: "Tay Ho district is created from Ba Dinh wards and Tu Liem villages around West Lake",
+     place: "West Lake",
+     scene: "A BELL rings on West Lake, and a new district, Tay Ho, rises around its shore."}
+  - {year: 1996, peg: peach, confidence: high, source: "vi WP: Ha Noi (Lich su)",
+     event: "Thanh Xuan and Cau Giay become new urban districts",
+     scene: "A PEACH splits into two halves, and the halves become the new districts Thanh Xuan and Cau Giay."}
+  - {year: 1997, peg: pig, confidence: high, source: "QDND: seventh Francophone summit",
+     event: "The seventh Francophonie summit meets in Hanoi, the first in Asia",
+     place: "Hanoi Opera House",
+     scene: "A PIG in a beret hosts the Francophonie leaders in Hanoi, and they elect their first secretary-general."}
+  - {year: 1998, peg: beehive, confidence: high, source: "Nhan Dan special: Hanoi international summits",
+     event: "The sixth ASEAN summit in Hanoi adopts the Hanoi Plan of Action and admits Cambodia",
+     scene: "A BEEHIVE with ten cells hangs in Hanoi, and ASEAN leaders put Cambodia into the tenth cell."}
+  - {year: 1999, peg: pipe, confidence: high, source: "vi WP: Ha Noi (Lich su)",
+     event: "UNESCO names Hanoi a City for Peace",
+     scene: "A UNESCO envoy lights a peace PIPE at Hoan Kiem Lake and names Hanoi a City for Peace."}
+  - {year: 2000, peg: sauce, confidence: high, source: "vi WP: Ha Noi (Lich su)",
+     event: "The state gives Hanoi the title Heroic Capital",
+     scene: "The president pours a golden SAUCE over the city gate and names Hanoi the Heroic Capital."}
+  - {year: 2003, peg: sumo, confidence: high, source: "vi WP: Ha Noi (Lich su)",
+     event: "Long Bien and Hoang Mai become new urban districts",
+     scene: "A SUMO wrestler stamps on Gia Lam and Thanh Tri, and two new districts, Long Bien and Hoang Mai, pop up."}
+  - {year: 2004, peg: sewer, confidence: high, source: "Nhan Dan special; FMPRC: ASEM 5",
+     event: "ASEM Five summit in Hanoi: the Asia-Europe meeting takes in thirteen new members",
+     scene: "A SEWER pipe joins Asia and Europe under Hanoi, and thirteen new member states crawl through it."}
+  - {year: 2006, peg: sushi, confidence: high, source: "WP: Vietnam National Convention Center",
+     event: "The National Convention Center opens in My Dinh; it hosts the APEC summit",
+     place: "My Dinh",
+     scene: "A rolled SUSHI shape gives the National Convention Center its wave roof, ready for the APEC leaders."}
+  - {year: 2008, peg: sofa, confidence: high, source: "vi WP; WP: Hanoi",
+     event: "Merger: all of Ha Tay, Me Linh and four Hoa Binh communes join Hanoi; area triples",
+     scene: "A huge SOFA unfolds across Ha Tay province, and Hanoi stretches out on it to triple its size."}
+  - {year: 2008, peg: sofa, confidence: high, source: "WP: Ba Dinh Hall",
+     event: "Ba Dinh Hall is demolished for a new National Assembly building",
+     place: "Ba Dinh Hall",
+     scene: "A bulldozer shaped like a SOFA rolls over Ba Dinh Hall and flattens it for a new parliament."}
+  - {year: 2009, peg: soap, confidence: high, source: "vi WP: Ha Noi (Lich su)",
+     event: "Ha Dong town becomes an urban district of Hanoi",
+     place: "Ha Dong",
+     scene: "SOAP suds wash the word 'town' off the Ha Dong gate, and it becomes an urban district."}
+  - {year: 2010, peg: dice, confidence: high, source: "WP: Vietnam National Convention Center",
+     event: "Hanoi hosts the sixteenth and seventeenth ASEAN summits",
+     place: "National Convention Center",
+     scene: "ASEAN leaders throw DICE at the National Convention Center to set the order of two summits in one year."}
+  - {year: 2011, peg: tattoo, confidence: high, source: "Inquirer/AFP; RFA: anti-China protests",
+     event: "Sunday anti-China protests march to the Chinese embassy for weeks",
+     place: "Chinese embassy, Hoang Dieu Street",
+     scene: "Protesters with a TATTOO of the Paracels on their arms march each Sunday to the Chinese embassy."}
+  - {year: 2012, peg: tongue, confidence: high, source: "luatvietnam: Luat Thu do 25/2012/QH13",
+     event: "The National Assembly passes the first Capital Law about Hanoi",
+     scene: "A TONGUE licks the seal onto the first Capital Law, a law that is only for Hanoi."}
+  - {year: 2013, peg: tomb, confidence: high, source: "vi WP: Ha Noi (Lich su)",
+     event: "Tu Liem district splits into Bac Tu Liem and Nam Tu Liem",
+     scene: "A TOMB splits down the middle, and Tu Liem becomes two districts, north and south."}
+  - {year: 2014, peg: tower, confidence: high, source: "VietnamPlus; Tap chi Cong Thuong",
+     event: "The new National Assembly building opens on the site of Ba Dinh Hall",
+     place: "Ba Dinh",
+     scene: "A glass TOWER rises on the old Ba Dinh Hall site and opens as the new National Assembly house."}
+  - {year: 2017, peg: dog, confidence: high, source: "WP: Hanoi; Hanoi People's Council vote",
+     event: "The Hanoi People's Council votes to ban motorbikes by the end of the next decade",
+     scene: "A DOG on the council bench barks yes, and Hanoi votes to ban motorbikes from the city."}
+  - {year: 2017, peg: dog, confidence: high, source: "WP: 2017 Hanoi hostage crisis",
+     event: "Dong Tam: villagers hold thirty-eight police hostage in a land dispute",
+     place: "Dong Tam, My Duc",
+     scene: "A guard DOG watches the Dong Tam gate while villagers hold thirty-eight police in the village hall."}
+  - {year: 2018, peg: dove, confidence: high, source: "weforum.org: WEF on ASEAN Hanoi",
+     event: "World Economic Forum on ASEAN meets in Hanoi with a record number of leaders",
+     scene: "A DOVE carries the World Economic Forum banner to Hanoi, and eight heads of government follow it."}
+  - {year: 2020, peg: nose, confidence: high, source: "WP: 2017 Hanoi hostage crisis (raid)",
+     event: "Police raid Dong Tam and kill village elder Le Dinh Kinh",
+     place: "Dong Tam, My Duc",
+     scene: "Before dawn a police NOSE sniffs out Le Dinh Kinh's house in Dong Tam, and the raid kills him."}
+  - {year: 2020, peg: nose, confidence: high, source: "WP: Nguyen Duc Chung",
+     event: "Hanoi mayor Nguyen Duc Chung is detained and later jailed for stealing state secrets",
+     place: "Hanoi People's Committee",
+     scene: "Investigators catch mayor Nguyen Duc Chung by the NOSE as he slips secret files into his briefcase."}
+  - {year: 2024, peg: hanger, confidence: high, source: "VNA; Vietnam News: revised Capital Law",
+     event: "The National Assembly passes a revised Capital Law with more powers for Hanoi",
+     scene: "A coat HANGER holds the new robe of the revised Capital Law, and Hanoi puts it on."}
+  - {year: 2024, peg: hanger, confidence: high, source: "VnExpress; Al Jazeera; Tuoi Tre: 25-26 July",
+     event: "State funeral of Nguyen Phu Trong: crowds line the streets from the funeral hall to Mai Dich cemetery",
+     place: "Tran Thanh Tong street to Mai Dich",
+     scene: "Mourners carry a coat HANGER with Nguyen Phu Trong's jacket from the funeral hall on Tran Thanh Tong street to his grave at Mai Dich."}
+  - {year: 2025, peg: nail, confidence: high, source: "Vietnam News; Dawn/AFP: Hanoi signing, 25 October",
+     event: "Hanoi Convention: dozens of states sign the UN Convention against Cybercrime in Hanoi",
+     place: "National Convention Center",
+     scene: "Delegates NAIL the UN cybercrime treaty to a board in Hanoi and sign it as the Hanoi Convention."}
+  - {year: 2025, peg: nail, confidence: high, source: "VnExpress; Tuoi Tre; AP: parade, 2 September",
+     event: "Eightieth National Day: the biggest military parade in decades marches across Ba Dinh Square",
+     place: "Ba Dinh Square",
+     scene: "A giant NAIL marches at the head of the biggest military parade in decades across Ba Dinh Square on the eightieth National Day."}
+  - {year: 2025, peg: nail, confidence: high, source: "RFA; VnExpress: Directive Twenty",
+     event: "A directive orders petrol motorbikes out of Ring Road One from the next July",
+     place: "Ring Road One",
+     scene: "A NAIL punctures every petrol motorbike tyre inside Ring Road One by the new directive."}
+  - {year: 2026, peg: nacho, confidence: medium, source: "The Star; VOV: revised Capital Law",
+     event: "The National Assembly again revises the Capital Law with many special powers for Hanoi",
+     scene: "A NACHO stacked with extra powers goes to Hanoi as the National Assembly passes another Capital Law."}
+  - {year: 2026, peg: nacho, confidence: high, source: "VnEconomy; VietnamFinance: from 1 July",
+     event: "Hanoi begins to restrict petrol motorbikes in the Hoan Kiem low-emission zone",
+     place: "Hoan Kiem",
+     scene: "A NACHO roadblock stops petrol motorbikes at the edge of the Hoan Kiem low-emission zone."}
+  - {year: 2026, peg: nacho, confidence: high, source: "Dai bieu Nhan dan; CafeF: Resolution 62, 21 Nov",
+     event: "The National Assembly moves parts of two Phu Tho communes and one ward, about 40 square km, into Hanoi",
+     scene: "A NACHO chip breaks off the Phu Tho map and falls inside the Hanoi boundary."}
+  # science
+  - {year: 1958, peg: wolf, confidence: medium, source: "Timeline of Hanoi; WP: Truc Bach Lake (1957-58)",
+     event: "Thanh Nien road is built on the dyke between Truc Bach and West Lake",
+     place: "Thanh Nien Road",
+     scene: "A WOLF pack of young volunteers carries earth and builds Thanh Nien road between the two lakes."}
+  - {year: 1974, peg: car, confidence: high, source: "WP: Thang Long Bridge",
+     event: "Work starts on the Thang Long bridge across the Red River",
+     place: "Thang Long Bridge",
+     scene: "A CAR drives the first pile of the Thang Long bridge into the Red River bed."}
+  - {year: 1978, peg: cave, confidence: medium, source: "Timeline of Hanoi; WP: Noi Bai (citation needed)",
+     event: "Noi Bai airport opens to civil flights next to the Phuc Yen air base",
+     place: "Noi Bai",
+     scene: "Aeroflot and Interflug jets roll out of a CAVE in the Soc Son hills onto the new Noi Bai runway."}
+  - {year: 1985, peg: waffle, confidence: high, source: "WP: Thang Long Bridge",
+     event: "The two-level Thang Long bridge opens after eleven years of work",
+     place: "Thang Long Bridge",
+     scene: "A giant WAFFLE with two layers spans the Red River: trains below, cars above, the Thang Long bridge."}
+  - {year: 1985, peg: waffle, confidence: high, source: "WP: Chuong Duong Bridge; Timeline of Hanoi",
+     event: "The Chuong Duong road bridge opens beside the old Long Bien bridge",
+     place: "Chuong Duong Bridge",
+     scene: "Trucks drive over a long WAFFLE laid beside Long Bien bridge: the new Chuong Duong road bridge."}
+  - {year: 1990, peg: bees, confidence: medium, source: "Urban Transport Magazine; Tuoi Tre News",
+     event: "Hanoi's last trams stop and the tram rails are taken out of the streets",
+     scene: "BEES swarm into the last Hanoi tram and stop it forever, and workers pull up the rails."}
+  - {year: 1995, peg: bell, confidence: high, source: "Timeline of Hanoi",
+     event: "The Francophone Institute for Computer Science (IFI) is founded",
+     scene: "A BELL in the shape of a computer mouse rings to open the Francophone Institute for Computer Science."}
+  - {year: 1998, peg: beehive, confidence: high, source: "Decision 198/1998/QD-TTg (luatvietnam)",
+     event: "The Hoa Lac Hi-Tech Park is set up west of the city",
+     place: "Hoa Lac",
+     scene: "A BEEHIVE of laboratories is set down on the Hoa Lac hills as Vietnam's first hi-tech park."}
+  - {year: 2000, peg: sauce, confidence: high, source: "WP: Bach Mai Hospital",
+     event: "Bach Mai Hospital is partly rebuilt and equipped with a Japanese grant",
+     place: "Bach Mai Hospital",
+     scene: "Japanese engineers pour a SAUCE of new concrete into the bomb-scarred wards of Bach Mai Hospital."}
+  - {year: 2001, peg: soda, confidence: high, source: "WP: Noi Bai International Airport",
+     event: "Noi Bai's Terminal One opens for domestic and international flights",
+     place: "Noi Bai",
+     scene: "A giant SODA can rolls onto the Noi Bai apron and opens up as the new Terminal One."}
+  - {year: 2002, peg: sun, confidence: high, source: "WP: Imperial Citadel of Thang Long",
+     event: "Excavations at Hoang Dieu Street begin to uncover the Ly and Tran royal city",
+     place: "18 Hoang Dieu Street",
+     scene: "The SUN dries the mud at Hoang Dieu Street, and archaeologists lift out Ly dynasty bricks."}
+  - {year: 2006, peg: sushi, confidence: high, source: "WP: Noi Bai International Airport",
+     event: "Noi Bai's second, longer runway opens",
+     place: "Noi Bai",
+     scene: "A plane lands on a SUSHI roll laid along the fields, the new long runway of Noi Bai."}
+  - {year: 2007, peg: ski, confidence: medium, source: "VOV; VietNamNet (WP says 2008)",
+     event: "The Thanh Tri bridge opens to traffic as part of Ring Road Three",
+     place: "Thanh Tri Bridge",
+     scene: "A SKI jumper slides down the long Thanh Tri bridge ramp, the first to cross the Red River on it."}
+  - {year: 2010, peg: dice, confidence: high, source: "QDND: Vinh Tuy bridge opens",
+     event: "The first phase of the Vinh Tuy bridge opens across the Red River",
+     place: "Vinh Tuy Bridge",
+     scene: "DICE roll across the Red River on the new Vinh Tuy bridge and land on the Long Bien side."}
+  - {year: 2011, peg: tattoo, confidence: high, source: "WP: Hanoi Metro",
+     event: "Construction starts on Metro Line Two-A, Cat Linh to Ha Dong",
+     place: "Cat Linh",
+     scene: "A TATTOO needle marks the route of the Cat Linh to Ha Dong metro on the city's arm, and digging starts."}
+  - {year: 2012, peg: tongue, confidence: high, source: "VGP; VietnamPlus: Vinmec hospital",
+     event: "Vinmec Times City, the first Vinmec international hospital, opens",
+     place: "Minh Khai Street",
+     scene: "A doctor checks the TONGUE of the first patient at the new Vinmec hospital in Times City."}
+  - {year: 2015, peg: doll, confidence: high, source: "WP: Nhat Tan Bridge",
+     event: "The cable-stayed Nhat Tan bridge and the Vo Nguyen Giap road to Noi Bai open",
+     place: "Nhat Tan Bridge",
+     scene: "Each of the five towers of the Nhat Tan bridge holds a DOLL by cables over the Red River."}
+  - {year: 2015, peg: doll, confidence: high, source: "WP: Noi Bai International Airport",
+     event: "Noi Bai's international Terminal Two opens",
+     place: "Noi Bai",
+     scene: "A giant DOLL opens her arms as the roof of Noi Bai Terminal Two and welcomes the first flights."}
+  - {year: 2016, peg: dish, confidence: high, source: "WP: Hanoi BRT; vi WP",
+     event: "Hanoi's first bus rapid transit line opens from Kim Ma to Yen Nghia",
+     place: "Kim Ma",
+     scene: "A long DISH on wheels runs in its own lane from Kim Ma to Yen Nghia, the first BRT bus."}
+  - {year: 2019, peg: tuba, confidence: high, source: "Tuoi Tre News; VietNamNet; VTV",
+     event: "Waste oil dumped upstream fouls the Song Da tap water of many Hanoi homes",
+     place: "Song Da water plant",
+     scene: "A TUBA spits black oil into the Song Da water pipe, and Hanoi taps smell of styrene."}
+  - {year: 2023, peg: gnome, confidence: high, source: "WP: Vinh Tuy Bridge",
+     event: "The second Vinh Tuy bridge opens beside the first",
+     place: "Vinh Tuy Bridge",
+     scene: "A GNOME lays a twin bridge beside Vinh Tuy, and eight lanes of traffic now cross."}
+  - {year: 2023, peg: gnome, confidence: high, source: "VGP; The Investor: Ring Road Four",
+     event: "Construction starts on Ring Road Four around the capital region",
+     scene: "A GNOME digs the first shovel of earth for Ring Road Four around the capital region."}
+  - {year: 2024, peg: hanger, confidence: high, source: "WP: Hanoi Metro",
+     event: "The elevated section of Metro Line Three, Nhon to Cau Giay, opens",
+     place: "Nhon",
+     scene: "A coat HANGER hangs the Line Three trains from an elevated track from Nhon to Cau Giay."}
+  - {year: 2025, peg: nail, confidence: high, source: "VNA; Tuoi Tre; ENR: Line Two groundbreaking",
+     event: "Groundbreaking for Metro Line Two under the Old Quarter at Xuan Dinh depot",
+     place: "Xuan Dinh",
+     scene: "A giant NAIL is hammered into the ground at Xuan Dinh to start the metro line under the Old Quarter."}
+  - {year: 2026, peg: nacho, confidence: high, source: "Tuoi Tre; VnEconomy; Railway Gazette",
+     event: "Construction of five metro lines (Lines One, Two, Eight, Ten, Fourteen) begins together",
+     scene: "Five NACHO chips are pushed into the ground at once to start five new Hanoi metro lines."}
+  # religion
+  - {year: 1955, peg: lily, confidence: medium, source: "WP: One Pillar Pagoda; Saigoneer",
+     event: "The One Pillar Pagoda, blown up as the French left, is rebuilt",
+     place: "One Pillar Pagoda",
+     scene: "A LILY grows out of the pond and lifts the rebuilt One Pillar Pagoda back onto its stone column."}
+  - {year: 2008, peg: sofa, confidence: high, source: "HRW; NPR: Thai Ha vigils",
+     event: "Thai Ha parishioners hold prayer vigils to claim back church land; police use tear gas",
+     place: "Thai Ha church",
+     scene: "Parishioners kneel on a SOFA on the disputed Thai Ha land and pray until the police gas them."}
+  - {year: 2010, peg: dice, confidence: high, source: "America Magazine; NCR: Hanoi archbishop",
+     event: "Archbishop Ngo Quang Kiet of Hanoi resigns after his clash with the city over church land",
+     place: "St Joseph's Cathedral",
+     scene: "Archbishop Ngo Quang Kiet throws his DICE away at St Joseph's Cathedral and leaves his see."}
+  - {year: 2010, peg: dice, confidence: medium, source: "vi WP: Ha Noi (Lich su)",
+     event: "UNESCO lists the Giong festival of the Phu Dong and Soc temples",
+     place: "Soc Temple",
+     scene: "Saint Giong rolls a pair of DICE onto the Soc temple steps, and UNESCO lists his festival."}
+  # arts
+  - {year: 1958, peg: wolf, confidence: high, source: "Timeline of Hanoi",
+     event: "The Vietnam Museum of History is set up in the old French school museum",
+     place: "Trang Tien",
+     scene: "A WOLF guards bronze drums in the old French museum on Trang Tien, now the Vietnam Museum of History."}
+  - {year: 1958, peg: wolf, confidence: high, source: "VOV; Tuoi Tre: Nha san Bac Ho",
+     event: "Ho Chi Minh's stilt house is built in the Presidential Palace garden",
+     place: "Presidential Palace",
+     scene: "A WOLF carries wooden posts to the fish pond, and Ho Chi Minh's stilt house stands on them."}
+  - {year: 1959, peg: elbow, confidence: high, source: "Timeline of Hanoi",
+     event: "The Museum of the Revolution is set up",
+     place: "Tong Dan Street",
+     scene: "An ELBOW pushes open the doors of the new Museum of the Revolution on Tong Dan street."}
+  - {year: 1959, peg: elbow, confidence: high, source: "WP: Vietnam Military History Museum",
+     event: "The Army Museum (Military History Museum) opens beside the Flag Tower",
+     place: "Hanoi Flag Tower",
+     scene: "An ELBOW of a soldier props up captured French guns at the new Army Museum by the Flag Tower."}
+  - {year: 1960, peg: cheese, confidence: high, source: "WP: Hanoi Opera House",
+     event: "Eugene Onegin is staged at the Opera House, the return of Western opera",
+     place: "Hanoi Opera House",
+     scene: "Tchaikovsky's Onegin sings a duel aria on a CHEESE wheel at the Hanoi Opera House."}
+  - {year: 1961, peg: jet, confidence: medium, source: "Tien Phong; Dai Doan Ket (built from 1958)",
+     event: "Thong Nhat Park, dug by volunteer labour, is opened",
+     place: "Thong Nhat Park",
+     scene: "A JET of water fills the lake that volunteers dug, and Thong Nhat Park opens to the city."}
+  - {year: 1965, peg: jelly, confidence: high, source: "WP: Co Sao; VietNamNet",
+     event: "Co Sao by Do Nhuan, the first Vietnamese opera, premieres in Hanoi",
+     scene: "A bowl of JELLY trembles as the heroine of Co Sao sings the first Vietnamese opera in Hanoi."}
+  - {year: 1966, peg: judge, confidence: high, source: "Timeline of Hanoi; WP: Fine Arts Museum",
+     event: "The Vietnam Fine Arts Museum opens in a French colonial building on Nguyen Thai Hoc",
+     place: "Nguyen Thai Hoc Street",
+     scene: "A JUDGE hangs lacquer paintings on the walls of the new Fine Arts Museum."}
+  - {year: 1969, peg: ship, confidence: medium, source: "UNIMA; Culture Trip: Thang Long puppets",
+     event: "The puppet troupe that becomes the Thang Long Water Puppet Theatre is founded",
+     scene: "A puppet SHIP floats out of the water, and a nine-person puppet troupe is born."}
+  - {year: 1973, peg: comb, confidence: high, source: "WP: Ho Chi Minh Mausoleum",
+     event: "Work begins on the Ho Chi Minh Mausoleum at Ba Dinh",
+     place: "Ba Dinh Square",
+     scene: "A COMB scratches the outline of the mausoleum into Ba Dinh Square, and work begins."}
+  - {year: 1980, peg: vase, confidence: high, source: "WP: Lenin Park (Hanoi)",
+     event: "Thong Nhat Park is renamed Lenin Park",
+     place: "Thong Nhat Park",
+     scene: "A VASE with Lenin's face is set at the gate, and Thong Nhat Park becomes Lenin Park."}
+  - {year: 1984, peg: fairy, confidence: high, source: "WP: Bui Xuan Phai; VietNamNet",
+     event: "Bui Xuan Phai, long banned, holds his only lifetime solo exhibition",
+     place: "16 Ngo Quyen Street",
+     scene: "A FAIRY unlocks the hall at Ngo Quyen street, and Bui Xuan Phai's Old Quarter streets hang there at last."}
+  - {year: 1984, peg: fairy, confidence: high, source: "Timeline of Hanoi",
+     event: "The Vietnam National Symphony Orchestra is revived",
+     scene: "A FAIRY waves her baton, and the silent Vietnam National Symphony Orchestra plays again."}
+  - {year: 1985, peg: waffle, confidence: high, source: "WP: Lenin Park (Hanoi)",
+     event: "The Lenin statue is unveiled at Chi Lang garden",
+     place: "Chi Lang Garden",
+     scene: "A bronze Lenin steps off a WAFFLE plinth into Chi Lang garden, facing Ba Dinh."}
+  - {year: 1990, peg: bees, confidence: high, source: "WP: Ho Chi Minh Museum",
+     event: "The Ho Chi Minh Museum opens next to the mausoleum",
+     place: "Ba Dinh",
+     scene: "BEES build a white lotus-shaped hive beside the mausoleum: the new Ho Chi Minh Museum."}
+  - {year: 1993, peg: palm, confidence: high, source: "Timeline of Hanoi",
+     event: "Mai Gallery, an early private art gallery, opens",
+     scene: "A PALM frond fans the paintings in Mai Gallery, one of the first private galleries in Hanoi."}
+  - {year: 1993, peg: palm, confidence: high, source: "UNIMA; Culture Trip: Thang Long puppets",
+     event: "Thang Long Water Puppet Theatre moves to Dinh Tien Hoang street by the lake",
+     place: "57B Dinh Tien Hoang",
+     scene: "A wooden PALM tree rises from the water stage of the new puppet theatre beside Hoan Kiem Lake."}
+  - {year: 1995, peg: bell, confidence: high, source: "WP: Vietnamese Women's Museum",
+     event: "The Vietnamese Women's Museum opens",
+     place: "Ly Thuong Kiet Street",
+     scene: "A BELL of silver bangles rings to open the Vietnamese Women's Museum on Ly Thuong Kiet street."}
+  - {year: 1997, peg: pig, confidence: high, source: "WP: Hanoi Opera House",
+     event: "The restored Hanoi Opera House reopens before the Francophonie summit",
+     place: "Hanoi Opera House",
+     scene: "A PIG in overalls paints the last gold leaf on the restored Opera House."}
+  - {year: 2003, peg: sumo, confidence: high, source: "WP: Lenin Park (Hanoi)",
+     event: "Lenin Park takes back the name Thong Nhat Park",
+     place: "Thong Nhat Park",
+     scene: "A SUMO wrestler pushes the Lenin sign into the lake, and the park is Thong Nhat again."}
+  - {year: 2004, peg: sewer, confidence: medium, source: "GPSmyCity; vi sources (fiftieth liberation year)",
+     event: "The bronze statue of Ly Thai To is unveiled by Hoan Kiem Lake",
+     place: "Ly Thai To garden",
+     scene: "Ly Thai To climbs out of a SEWER and takes his bronze stand by Hoan Kiem Lake."}
+  - {year: 2008, peg: sofa, confidence: high, source: "WP: Millennial Anniversary of Hanoi",
+     event: "A countdown clock to the millennium opens at the Ba Kieu temple by the lake",
+     place: "Ba Kieu Temple",
+     scene: "A clock in a SOFA counts down a thousand days by Hoan Kiem Lake."}
+  - {year: 2009, peg: soap, confidence: high, source: "WP: Imperial Citadel of Thang Long",
+     event: "The Thang Long Imperial Citadel becomes the first special national relic",
+     place: "Thang Long Citadel",
+     scene: "SOAP is used to wash the Doan Mon gate, now the first special national relic."}
+  - {year: 2010, peg: dice, confidence: high, source: "WP: Imperial Citadel; vi WP",
+     event: "UNESCO lists the central sector of the Thang Long Imperial Citadel as a World Heritage Site",
+     place: "Thang Long Citadel",
+     scene: "A pair of DICE rolled in Brasilia land on Thang Long, and UNESCO makes the citadel world heritage."}
+  - {year: 2010, peg: dice, confidence: medium, source: "vi WP: Ha Noi (Lich su)",
+     event: "UNESCO lists the doctoral stelae of the Temple of Literature in the Memory of the World",
+     place: "Temple of Literature",
+     scene: "The stone turtles of the Temple of Literature carry DICE on their backs into the UNESCO register."}
+  - {year: 2010, peg: dice, confidence: high, source: "WP: Millennial Anniversary of Hanoi",
+     event: "The thousand-year festival of Thang Long-Hanoi runs for ten days with a parade on Ba Dinh",
+     place: "Ba Dinh Square",
+     scene: "A thousand DICE fall on Ba Dinh Square, and the city celebrates its thousandth birthday."}
+  - {year: 2010, peg: dice, confidence: high, source: "WP: Hanoi Museum",
+     event: "The Hanoi Museum opens, an inverted pyramid in Tu Liem",
+     place: "Pham Hung Road",
+     scene: "A huge DICE cube stands on its point on Pham Hung road and opens as the Hanoi Museum."}
+  - {year: 2010, peg: dice, confidence: high, source: "WP: Vietnamese Women's Museum",
+     event: "The Vietnamese Women's Museum reopens after rebuilding",
+     place: "Ly Thuong Kiet Street",
+     scene: "Women shake DICE in a basket, and the rebuilt Women's Museum opens its new exhibition."}
+  - {year: 2019, peg: tuba, confidence: high, source: "VnExpress; VietNamNet: Creative City",
+     event: "UNESCO names Hanoi a Creative City of Design",
+     scene: "A designer TUBA plays at UNESCO, and Hanoi joins the Creative Cities of Design."}
+  - {year: 2023, peg: gnome, confidence: high, source: "vi WP: Ha Noi (Lich su)",
+     event: "Blackpink play two concerts at My Dinh Stadium",
+     place: "My Dinh Stadium",
+     scene: "A pink GNOME dances with Blackpink on the My Dinh stage before fifty thousand fans."}
+  - {year: 2024, peg: hanger, confidence: high, source: "WP: Vietnam Military History Museum",
+     event: "The new Vietnam Military History Museum opens on Thang Long Avenue",
+     place: "Thang Long Avenue",
+     scene: "A coat HANGER holds tanks and planes in the big new Military History Museum on Thang Long Avenue."}
+  - {year: 2026, peg: nacho, confidence: unverified, source: "WP: Hanoi Opera House",
+     event: "The Hanoi Opera House closes for a two-year restoration",
+     place: "Hanoi Opera House",
+     scene: "A NACHO bag seals the doors of the Opera House while the restorers move in."}
+  # economy
+  - {year: 1958, peg: wolf, confidence: medium, source: "VnEconomy: Habeco; Tap chi Cong Thuong",
+     event: "The state Hanoi Beer Factory, in the old Hommel brewery, brews its first Truc Bach beer",
+     place: "Hoang Hoa Tham Street",
+     scene: "A WOLF laps up the first Truc Bach beer brewed in the old Hommel brewery with Czech help."}
+  - {year: 1958, peg: wolf, confidence: medium, source: "VnEconomy: cong nghiep Ha Noi",
+     event: "The Hanoi Machine Tool Factory (Co khi Ha Noi) opens with Soviet help",
+     place: "Nga Tu So",
+     scene: "A steel WOLF built on Soviet lathes walks out of the new Hanoi Machine Tool Factory."}
+  - {year: 1960, peg: cheese, confidence: high, source: "Tap chi Cong Thuong: Det 8-3",
+     event: "Construction starts on the Eighth of March Textile Factory",
+     place: "Minh Khai",
+     scene: "A wheel of CHEESE spins thread as a thousand workers start to build the Eighth of March textile mill."}
+  - {year: 1961, peg: jet, confidence: high, source: "Nhan Dan; Rang Dong company profile",
+     event: "The Rang Dong light bulb and thermos factory starts work",
+     place: "Khuong Dinh",
+     scene: "A JET of light comes out of the first bulb made at the new Rang Dong factory."}
+  - {year: 1988, peg: fife, confidence: high, source: "WP: FPT Corporation; fpt.vn",
+     event: "Thirteen scientists found FPT, the future technology company, in Hanoi",
+     scene: "A FIFE plays as thirteen scientists start FPT as a food processing company in a Hanoi office."}
+  - {year: 1989, peg: fob, confidence: high, source: "WP: Viettel",
+     event: "Viettel, the army telecom company, is founded in Hanoi",
+     scene: "An army officer hangs a radio FOB on his belt, and Viettel is founded."}
+  - {year: 1992, peg: piano, confidence: high, source: "Historic Hotels; WP: Sofitel Metropole",
+     event: "The Thong Nhat Hotel reopens as the restored Metropole under Accor",
+     place: "Ngo Quyen Street",
+     scene: "A PIANO plays in the white lobby as the Thong Nhat Hotel reopens as the Metropole."}
+  - {year: 1999, peg: pipe, confidence: high, source: "WP: Hanoi Opera House",
+     event: "The Hilton Hanoi Opera Hotel opens next to the Opera House",
+     place: "Le Thanh Tong Street",
+     scene: "A PIPE organ plays at the opening of the Hilton beside the Opera House."}
+  - {year: 2001, peg: soda, confidence: high, source: "Timeline of Hanoi",
+     event: "Trang Tien Plaza opens as a shopping centre",
+     place: "Trang Tien Street",
+     scene: "Shoppers pop SODA cans in the new Trang Tien Plaza across from Hoan Kiem Lake."}
+  - {year: 2003, peg: sumo, confidence: high, source: "WP: Dong Xuan Market",
+     event: "The Dong Xuan night market opens for the SEA Games",
+     place: "Dong Xuan Market",
+     scene: "A SUMO wrestler opens the Dong Xuan night market and buys souvenirs under lanterns."}
+  - {year: 2005, peg: seal, confidence: high, source: "WP: Hanoi Stock Exchange",
+     event: "The Hanoi Securities Trading Center starts trading",
+     place: "Trang Tien Street",
+     scene: "A SEAL claps its flippers on the trading floor as the Hanoi Securities Trading Center opens."}
+  - {year: 2008, peg: sofa, confidence: high, source: "WP: Hanoi",
+     event: "The city bans street vendors from sixty-two streets",
+     scene: "A police SOFA blocks the sidewalk of sixty-two streets, and street vendors must leave."}
+  - {year: 2009, peg: soap, confidence: high, source: "WP: Hanoi Stock Exchange",
+     event: "The Hanoi Stock Exchange is formally opened and starts the UPCoM market",
+     scene: "A bar of SOAP washes the old name off, and the Hanoi Stock Exchange opens UPCoM for unlisted firms."}
+  - {year: 2012, peg: tongue, confidence: high, source: "WP: Landmark 72",
+     event: "Keangnam Landmark Seventy-Two, then the tallest building in Vietnam, opens",
+     place: "Pham Hung Road",
+     scene: "A giant TONGUE licks the top of Keangnam Landmark Seventy-Two, the tallest tower in Vietnam."}
+  - {year: 2014, peg: tower, confidence: high, source: "WP: Lotte Center Hanoi",
+     event: "Lotte Center Hanoi, a sixty-five-floor tower, is completed",
+     place: "Lieu Giai Street",
+     scene: "A TOWER of sixty-five floors at Lieu Giai street is crowned with the Lotte sign."}
+  - {year: 2019, peg: tuba, confidence: high, source: "WP: Hanoi Train Street",
+     event: "Authorities close Train Street cafes to tourists after a train must reroute",
+     place: "Train Street",
+     scene: "A police TUBA blasts on Train Street, and the cafes along the rails must shut."}
+  # society
+  - {year: 1955, peg: lily, confidence: high, source: "WP: Hanoi (climate)",
+     event: "Hanoi records its lowest temperature, about three degrees Celsius",
+     scene: "Ice forms on a LILY leaf in Hoan Kiem Lake as Hanoi has its coldest day."}
+  - {year: 1955, peg: lily, confidence: high, source: "Timeline of Hanoi",
+     event: "The College of Foreign Languages is founded",
+     scene: "A LILY speaks Russian and French on the first day at the new College of Foreign Languages."}
+  - {year: 1956, peg: leech, confidence: high, source: "Timeline of Hanoi; WP: HUST",
+     event: "Hanoi University of Technology (Bach Khoa) is founded",
+     place: "Bach Khoa",
+     scene: "A LEECH sucks oil from a lathe at the new Hanoi University of Technology."}
+  - {year: 1956, peg: leech, confidence: high, source: "Timeline of Hanoi",
+     event: "The Vietnam School of Music, later the national conservatory, is founded",
+     scene: "A LEECH clings to a violin bow in the first class of the new Vietnam School of Music."}
+  - {year: 1956, peg: leech, confidence: high, source: "Timeline of Hanoi",
+     event: "The University of Agriculture and Forestry is founded",
+     scene: "A LEECH from a rice field joins the first class of the University of Agriculture and Forestry."}
+  - {year: 1956, peg: leech, confidence: high, source: "WP: Ha Noi FC (1956)",
+     event: "The Railway Authority football club, an early North Vietnamese club, is founded",
+     scene: "A LEECH rides the steam engine badge of the new Railway Authority football club."}
+  - {year: 1958, peg: wolf, confidence: high, source: "WP: Hang Day Stadium",
+     event: "The rebuilt Hang Day Stadium opens",
+     place: "Hang Day Stadium",
+     scene: "A WOLF runs the first lap of the rebuilt Hang Day Stadium."}
+  - {year: 1959, peg: elbow, confidence: high, source: "Timeline of Hanoi",
+     event: "Hanoi University of Foreign Studies and the Water Resources academy are founded",
+     scene: "An ELBOW turns the tap of a dam model in the new Water Resources academy."}
+  - {year: 1960, peg: cheese, confidence: high, source: "Timeline of Hanoi",
+     event: "The Foreign Trade University is founded",
+     scene: "Students trade a wheel of CHEESE for coffee on the first day of the Foreign Trade University."}
+  - {year: 1961, peg: jet, confidence: high, source: "Timeline of Hanoi",
+     event: "The Cultural College of Hanoi is founded",
+     scene: "A paper JET flies through the open door of the new Cultural College of Hanoi."}
+  - {year: 1962, peg: chain, confidence: high, source: "Timeline of Hanoi",
+     event: "National Archives Center Number One is set up",
+     scene: "A CHAIN locks the first shelves of colonial files in the new National Archives Center."}
+  - {year: 1965, peg: jelly, confidence: high, source: "Timeline of Hanoi (Turley)",
+     event: "Residents begin to evacuate the city before US air raids",
+     scene: "Families pack JELLY jars and carry their children out of Hanoi to the villages before the air raids."}
+  - {year: 1966, peg: judge, confidence: high, source: "Timeline of Hanoi",
+     event: "Le Quy Don Technical University (Military Technical Academy) is founded",
+     scene: "A JUDGE in uniform signs the order that founds the Military Technical Academy."}
+  - {year: 1967, peg: jockey, confidence: medium, source: "WP: Hoan Kiem turtle",
+     event: "A Hoan Kiem giant turtle dies after a fisherman strikes it with a crowbar",
+     place: "Hoan Kiem Lake",
+     scene: "A JOCKEY in a fishing boat hits the sacred Hoan Kiem turtle with a crowbar, and it dies."}
+  - {year: 1969, peg: ship, confidence: high, source: "Timeline of Hanoi",
+     event: "Hanoi Architectural University is founded",
+     scene: "A SHIP made of drawing paper sails into the first studio of Hanoi Architectural University."}
+  - {year: 1977, peg: cake, confidence: high, source: "vi WP: Ha Noi (dan cu)",
+     event: "Hanoi begins to resettle thousands of families in Lam Dong new economic zones",
+     scene: "A CAKE is cut and shared out as thousands of Hanoi families leave for farms in Lam Dong."}
+  - {year: 1980, peg: vase, confidence: high, source: "WP: Ha Noi FC (1956)",
+     event: "The Railway Authority club wins the first national A1 football championship",
+     scene: "A VASE trophy goes to the Railway club, champions of the first national league."}
+  - {year: 1980, peg: vase, confidence: high, source: "Timeline of Hanoi",
+     event: "The Hanoi Institute of Theatre and Cinema is founded",
+     scene: "A VASE breaks on stage in the first class of the Hanoi Institute of Theatre and Cinema."}
+  - {year: 1985, peg: waffle, confidence: high, source: "WP: Hanoi-Amsterdam High School",
+     event: "Hanoi-Amsterdam High School for the Gifted is founded",
+     scene: "A clever student cuts a WAFFLE into perfect fractions on the first day of Hanoi-Amsterdam High School."}
+  - {year: 1988, peg: fife, confidence: high, source: "WP: Hanoi",
+     event: "Mathematics professors found Thang Long University, the first private university",
+     scene: "A FIFE plays an equation as maths professors open Thang Long, the first private university."}
+  - {year: 1993, peg: palm, confidence: high, source: "WP: Vietnam National University, Hanoi",
+     event: "Vietnam National University, Hanoi, is formed from three universities",
+     scene: "Three universities climb one PALM tree and become Vietnam National University, Hanoi."}
+  - {year: 1994, peg: bear, confidence: high, source: "WP: Dong Xuan Market",
+     event: "Fire nearly destroys the Dong Xuan market",
+     place: "Dong Xuan Market",
+     scene: "A BEAR knocks over a stove, and fire nearly destroys the whole Dong Xuan market."}
+  - {year: 1998, peg: beehive, confidence: high, source: "WP: Hoan Kiem turtle",
+     event: "An amateur film proves the giant turtle still lives in Hoan Kiem Lake",
+     place: "Hoan Kiem Lake",
+     scene: "A BEEHIVE camera on the lake shore films the giant turtle surfacing at Hoan Kiem."}
+  - {year: 1998, peg: beehive, confidence: high, source: "WP: Hang Day Stadium",
+     event: "Hang Day Stadium hosts the opening and final of the Tiger Cup",
+     place: "Hang Day Stadium",
+     scene: "A BEEHIVE of fans fills Hang Day Stadium for the Tiger Cup final."}
+  - {year: 1999, peg: pipe, confidence: medium, source: "vi WP: Ha Noi (van hoa)",
+     event: "Fire destroys the Dem Mau Hong disco on Hang Chieu street",
+     place: "Hang Chieu Street",
+     scene: "A smoker's PIPE sets fire to the Dem Mau Hong disco on Hang Chieu street."}
+  - {year: 2003, peg: sumo, confidence: high, source: "WP: My Dinh National Stadium",
+     event: "My Dinh National Stadium opens for the SEA Games",
+     place: "My Dinh",
+     scene: "A SUMO wrestler kicks off the first match in the new My Dinh National Stadium."}
+  - {year: 2006, peg: sushi, confidence: high, source: "Timeline of Hanoi",
+     event: "FPT University is founded",
+     scene: "A SUSHI roll of computer cable is cut to open FPT University."}
+  - {year: 2006, peg: sushi, confidence: high, source: "WP: Hanoi FC",
+     event: "T&T Hanoi football club, the later Hanoi FC, is founded",
+     scene: "A SUSHI chef kicks the first ball for the new T&T club, later Hanoi FC."}
+  - {year: 2007, peg: ski, confidence: high, source: "WP: My Dinh National Stadium",
+     event: "My Dinh hosts AFC Asian Cup matches, among them a semi-final",
+     place: "My Dinh",
+     scene: "A SKI jumper lands in My Dinh Stadium as Asian Cup teams play there."}
+  - {year: 2008, peg: sofa, confidence: high, source: "VOA; NASA; reliefweb",
+     event: "Record rains flood Hanoi, the worst in decades; many people die",
+     scene: "A SOFA floats down a flooded Hanoi street after the heaviest rains in decades."}
+  - {year: 2009, peg: soap, confidence: high, source: "WP: 2009 Asian Indoor Games",
+     event: "Hanoi hosts the third Asian Indoor Games",
+     place: "My Dinh",
+     scene: "An athlete slips on SOAP on the hall floor at the Asian Indoor Games in Hanoi."}
+  - {year: 2010, peg: dice, confidence: high, source: "Timeline of Hanoi",
+     event: "Hanoi hosts the Asian Junior Athletics Championships",
+     place: "My Dinh",
+     scene: "Young runners throw DICE to draw their lanes at the Asian Junior Athletics Championships."}
+  - {year: 2011, peg: tattoo, confidence: high, source: "WP: Hoan Kiem turtle",
+     event: "Soldiers net the sick giant turtle of Hoan Kiem Lake for treatment",
+     place: "Hoan Kiem Lake",
+     scene: "Soldiers net the giant turtle, and a vet puts a healing TATTOO of ointment on its wounds."}
+  - {year: 2012, peg: tongue, confidence: high, source: "WP: Hanoi Pride",
+     event: "Hanoi holds its first LGBT Pride",
+     scene: "A rainbow TONGUE of bicycles rolls through Hanoi in its first Pride."}
+  - {year: 2012, peg: tongue, confidence: high, source: "vi WP: Ha Noi (the thao)",
+     event: "Hanoi wins the right to host the Asian Games",
+     scene: "The Asian Games council puts a medal on Hanoi's TONGUE: it will host the Games."}
+  - {year: 2014, peg: tower, confidence: high, source: "vi WP: Ha Noi (the thao)",
+     event: "Vietnam gives back the Asian Games that Hanoi was to host",
+     scene: "A TOWER of unpaid bills falls, and Hanoi gives back the Asian Games."}
+  - {year: 2016, peg: dish, confidence: high, source: "WP: Hoan Kiem turtle; vi WP",
+     event: "The last known giant turtle of Hoan Kiem Lake is found dead",
+     place: "Hoan Kiem Lake",
+     scene: "A DISH of incense floats on Hoan Kiem Lake beside the last giant turtle, found dead."}
+  - {year: 2016, peg: dish, confidence: high, source: "WP: Hanoi (climate)",
+     event: "A cold wave brings snow to the Ba Vi mountains",
+     place: "Ba Vi",
+     scene: "Snow fills a DISH on the Ba Vi mountain temple steps in a rare cold wave."}
+  - {year: 2016, peg: dish, confidence: high, source: "vi WP: Ha Noi (van hoa)",
+     event: "The Hoan Kiem Lake walking streets open on weekends",
+     place: "Hoan Kiem Lake",
+     scene: "A DISH of street food passes hand to hand on the car-free walking streets around Hoan Kiem Lake."}
+  - {year: 2016, peg: dish, confidence: high, source: "SCMP; VietnamPlus: karaoke fire",
+     event: "A karaoke bar fire on Tran Thai Tong street kills thirteen people",
+     place: "Tran Thai Tong Street",
+     scene: "A welder's spark sets a DISH of fuel on fire, and the Tran Thai Tong karaoke bar burns."}
+  - {year: 2018, peg: dove, confidence: high, source: "Inquirer/AFP; Jakarta Post",
+     event: "Seven people die from drugs at a music festival at the West Lake water park",
+     place: "West Lake Water Park",
+     scene: "A DOVE drops pills over the West Lake music festival, and seven young people die."}
+  - {year: 2019, peg: tuba, confidence: high, source: "RFA; VietNamNet: Rang Dong fire",
+     event: "Fire at the Rang Dong light bulb warehouse releases mercury",
+     place: "Ha Dinh ward",
+     scene: "A TUBA blows mercury smoke out of the burning Rang Dong bulb warehouse over Thanh Xuan."}
+  - {year: 2020, peg: nose, confidence: high, source: "WP: COVID-19 pandemic in Vietnam",
+     event: "Hanoi confirms its first COVID-19 case; Truc Bach street is sealed",
+     place: "Truc Bach",
+     scene: "A traveller's runny NOSE gives Hanoi its first COVID case, and Truc Bach street is sealed."}
+  - {year: 2020, peg: nose, confidence: high, source: "WP: COVID-19 pandemic in Vietnam",
+     event: "A COVID-19 cluster breaks out at Bach Mai Hospital",
+     place: "Bach Mai Hospital",
+     scene: "A NOSE swab at Bach Mai Hospital finds the virus spreading among staff and patients."}
+  - {year: 2020, peg: nose, confidence: high, source: "WP: Hanoi",
+     event: "The first Vietnamese Formula One Grand Prix in Hanoi is cancelled",
+     place: "My Dinh street circuit",
+     scene: "A Formula One car crashes NOSE-first into the empty Hanoi street circuit, and the race is cancelled."}
+  - {year: 2021, peg: ant, confidence: high, source: "NPR; Al Jazeera; VGP",
+     event: "Hanoi starts a strict COVID-19 lockdown under Directive Sixteen",
+     scene: "An ANT colony stays inside its hill as Hanoi locks down for two weeks."}
+  - {year: 2022, peg: nun, confidence: high, source: "vi WP: Ha Noi; WP: Hanoi",
+     event: "Hanoi hosts the thirty-first SEA Games",
+     place: "My Dinh",
+     scene: "A NUN lights the SEA Games torch at My Dinh Stadium."}
+  - {year: 2023, peg: gnome, confidence: high, source: "WP: 2023 Hanoi building fire",
+     event: "A mini-apartment fire in Khuong Ha alley kills fifty-six people",
+     place: "Khuong Ha Street",
+     scene: "A GNOME blocks the only staircase of the Khuong Ha mini-apartment as fire kills fifty-six people."}
+  - {year: 2024, peg: hanger, confidence: high, source: "RFA; VnExpress; VOV: Trung Kinh fire",
+     event: "A boarding house fire off Trung Kinh street kills fourteen, mostly students",
+     place: "Trung Kinh Street",
+     scene: "A coat HANGER of clothes catches fire in a narrow Trung Kinh alley, and fourteen students die."}
+  - {year: 2024, peg: hanger, confidence: high, source: "VnExpress; Al Jazeera: cafe arson",
+     event: "An arsonist sets fire to a cafe on Pham Van Dong street and kills eleven",
+     place: "Pham Van Dong Street",
+     scene: "An angry man throws petrol on a coat HANGER in a Pham Van Dong cafe, and eleven people die."}
+  - {year: 2025, peg: nail, confidence: high, source: "VnExpress; The Star; Vietnam News",
+     event: "Rains from Typhoon Bualoi flood large parts of Hanoi for days",
+     place: "Thang Long Avenue",
+     scene: "A rescue boat ties up to a street sign NAIL on flooded Thang Long Avenue after Typhoon Bualoi."}
+world_refs:
+  - {year: 1956, event: "Vietnam Film Studio is set up in Hanoi", cell: southeast_asia_arts_1945_present}
+  - {year: 1959, event: "Hanoi Film School opens", cell: southeast_asia_arts_1945_present}
+  - {year: 1960, event: "Catholic hierarchy set up with Hanoi as an archdiocese", cell: southeast_asia_religion_1945_present}
+  - {year: 1966, event: "US planes begin to bomb Hanoi and Haiphong", cell: southeast_asia_politics_1945_present}
+  - {year: 1969, event: "Ho Chi Minh dies", cell: southeast_asia_politics_1945_present}
+  - {year: 1970, event: "Son Tay raid finds the prison camp empty", cell: southeast_asia_politics_1945_present}
+  - {year: 1971, event: "Red River Delta flood: dikes break", cell: southeast_asia_society_1945_present}
+  - {year: 1972, event: "Christmas bombing of Hanoi (Linebacker Two)", cell: southeast_asia_politics_1945_present}
+  - {year: 1975, event: "Ho Chi Minh Mausoleum inaugurated", cell: southeast_asia_arts_1945_present}
+  - {year: 1975, event: "Vietnam Institute of Science founded", cell: southeast_asia_science_1945_present}
+  - {year: 1981, event: "Vietnam Buddhist Sangha founded", cell: southeast_asia_religion_1945_present}
+  - {year: 1997, event: "Vietnam Museum of Ethnology opens", cell: southeast_asia_arts_1945_present}
+  - {year: 2000, event: "Bill Clinton visits Vietnam", cell: southeast_asia_politics_1945_present}
+  - {year: 2003, event: "Carlo Urbani identifies SARS in Hanoi", cell: southeast_asia_science_1945_present}
+  - {year: 2003, event: "SARS outbreak in Hanoi", cell: southeast_asia_society_1945_present}
+  - {year: 2003, event: "Vietnam holds the SEA Games (main venues in Hanoi)", cell: southeast_asia_society_1945_present}
+  - {year: 2007, event: "Catholics march to claim the old Hanoi nunciature", cell: southeast_asia_religion_1945_present}
+  - {year: 2008, event: "Hanoi decides to demolish the old nunciature", cell: southeast_asia_religion_1945_present}
+  - {year: 2008, event: "Hanoi hosts the UN Day of Vesak", cell: southeast_asia_religion_1945_present}
+  - {year: 2008, event: "Vietnam wins the AFF Championship at My Dinh", cell: southeast_asia_society_1945_present}
+  - {year: 2014, event: "Oil rig crisis: anti-China protests", cell: southeast_asia_politics_1945_present}
+  - {year: 2019, event: "Trump-Kim summit in Hanoi", cell: east_asia_politics_1945_present}
+  - {year: 2021, event: "Hanoi Metro Line Two-A opens", cell: southeast_asia_science_1945_present}
+  - {year: 2024, event: "Typhoon Yagi floods", cell: southeast_asia_society_1945_present}
+  - {year: 2025, event: "Provinces merged and districts abolished (Hanoi wards and communes)", cell: southeast_asia_politics_1945_present}
+out_refs:
+  - {year: 1956, event: "Nhan Van-Giai Pham writers are purged", reason: "national cultural policy"}
+  - {year: 1959, event: "National Assembly adopts the second constitution in the Opera House", reason: "national law"}
+  - {year: 1960, event: "Third Party Congress meets in Hanoi", reason: "party congress"}
+  - {year: 1975, event: "Victory rally in Hanoi on 15 May", reason: "no source found for a Hanoi rally that day"}
+  - {year: 1976, event: "Hanoi becomes the capital of the unified Socialist Republic", reason: "national government"}
+  - {year: 1995, event: "United States opens its embassy in Hanoi", reason: "diplomatic mission"}
+  - {year: 2016, event: "Barack Obama visits Hanoi", reason: "foreign visit"}
+  - {year: 2023, event: "Joe Biden visits Hanoi", reason: "foreign visit"}
+  - {year: 2024, event: "Vladimir Putin visits Hanoi", reason: "foreign visit"}
+  - {year: 2026, event: "Fourteenth Party Congress at the National Convention Center", reason: "party congress"}
