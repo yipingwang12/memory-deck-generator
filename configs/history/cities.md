@@ -463,10 +463,12 @@ conquest (1768), the Kot massacre (1846), 1951, the republic (2008). Yangon — 
 war (1852), the Japanese (1942), the coup (1962), the capital moves (2005/06). Melbourne — Batman's treaty
 (1835), the gold rush and separation (1851), the federal capital (1901), Canberra (1927), the Olympics (1956).
 
-### Group D areas (PROPOSED by Claude 2026-12-03, not approved)
+### Group D areas (decided 2026-12-03)
 
 The GaWC Alpha tier and the former giants. Several business hubs have a thin city history: few eras.
-Possible changes for the user are marked **(choice)**.
+User choices 2026-12-03: Córdoba in Spain; Brussels with Waterloo; Stockholm with Birka; Patna with Nalanda and
+Vaishali; Houston with Galveston; Milan with Monza, Munich with Dachau, Dhaka with Savar and Sonargaon, San
+Francisco with Oakland and Berkeley kept; Shenzhen kept with 3 eras.
 
 | City | Area | Region |
 |---|---|---|
@@ -480,20 +482,20 @@ Possible changes for the user are marked **(choice)**.
 | Luxembourg (`luxembourg`) | Luxembourg City (the fortress, the Bock casemates, Grund, Kirchberg with the EU institutions); the rest of the Grand Duchy OUT | western_europe |
 | Taipei (`taipei`) | Taipei City + Tamsui (Fort San Domingo) + Banqiao; Keelung OUT | east_asia |
 | Shenzhen (`shenzhen`) | the city (Nantou old town, Dapeng fortress, Shekou, Luohu, Futian, Bao'an); Hong Kong OUT | east_asia |
-| Brussels (`brussels`) | the Brussels-Capital Region (19 communes incl. Laeken) + Tervuren; **(choice)** Waterloo OUT (the world grid holds the battle) | western_europe |
+| Brussels (`brussels`) | the Brussels-Capital Region (19 communes incl. Laeken) + Tervuren + Waterloo (the battlefield, the Lion's Mound, Wellington's HQ) | western_europe |
 | Zurich (`zurich`) | the city (incl. Oerlikon, Altstetten) + Kloten airport; Winterthur OUT | western_europe |
 | San Francisco (`san_francisco`) | the city-county (incl. Alcatraz, the Presidio) + Oakland + Berkeley; Silicon Valley and Marin OUT | north_america |
 | Riyadh (`riyadh`) | Riyadh city + Diriyah (at-Turaif); Kharj OUT | west_asia |
 | Santiago (`santiago`) | Greater Santiago (the 32 communes of Santiago province + Puente Alto and San Bernardo); Valparaíso OUT | latin_america |
 | Düsseldorf (`dusseldorf`) | the city (Altstadt, Kaiserswerth, Benrath palace, the Medienhafen); Neuss and Duisburg OUT | western_europe |
-| Stockholm (`stockholm`) | Stockholm municipality + Solna + Ekerö with Drottningholm and **(choice)** Birka; Sigtuna and Uppsala OUT | western_europe |
+| Stockholm (`stockholm`) | Stockholm municipality + Solna + Ekerö with Drottningholm and Birka (Björkö, Adelsö); Sigtuna and Uppsala OUT | western_europe |
 | Munich (`munich`) | the city (Nymphenburg, the Residenz, Schwabing, the Olympic Park) + Dachau (the camp memorial) + Oberschleissheim; Freising OUT | western_europe |
 | Dublin (`dublin`) | County Dublin (Dublin city, Dún Laoghaire–Rathdown, Fingal, South Dublin: Howth, Clontarf, Tallaght, Kilmainham); Bray OUT | western_europe |
-| Houston (`houston`) | the City of Houston + Harris County (Pasadena, Baytown, the San Jacinto battlefield, the Johnson Space Center at Clear Lake); Galveston OUT | north_america |
+| Houston (`houston`) | the City of Houston + Harris County (Pasadena, Baytown, the San Jacinto battlefield, the Johnson Space Center at Clear Lake) + Galveston island (the port, the 1900 hurricane, Juneteenth 1865) | north_america |
 | Dhaka (`dhaka`) | Dhaka district (Old Dhaka, Lalbagh fort, Ramna, Dhanmondi, Gulshan) + Savar (the national memorial, Rana Plaza) + Sonargaon; Narayanganj city OUT | south_asia |
 | Kaifeng (`kaifeng`) | the prefecture-level city (Song Bianjing, the Iron Pagoda, Daxiangguo Temple, the Dragon Pavilion, the Jewish community site); Zhengzhou OUT | east_asia |
 | Córdoba (`cordoba`) | the Spanish municipality (the Mezquita, the Alcázar, the Roman bridge, the Juderia, Medina Azahara); Seville and Córdoba, Argentina OUT | western_europe |
-| Patna (`patna`) | Patna district (Pataliputra at Kumhrar, Agam Kuan, Patna Sahib, Danapur, Golghar); Vaishali, Nalanda and Bodh Gaya OUT | south_asia |
+| Patna (`patna`) | Patna district (Pataliputra at Kumhrar, Agam Kuan, Patna Sahib, Danapur, Golghar) + Vaishali + Nalanda (the Mahavihara); Rajgir and Bodh Gaya OUT | south_asia |
 
 Court OUT rule applies to each seat of government: Warsaw (from 1596), Luxembourg, Taipei (from 1949), Brussels,
 Riyadh, Santiago, Stockholm, Munich (Bavaria), Dublin, Dhaka (from 1947/1971), Kaifeng (Northern Song),
