@@ -1,0 +1,598 @@
+# City: Quebec City x 1608 to 1759 (the Habitation to the capitulation after the Plains of Abraham). DRAFT 2026-12-03.
+# Area: Quebec City as decided (Old Quebec, Saint-Roch, Saint-Sauveur, Sainte-Foy, Sillery, Charlesbourg, Beauport,
+# Cap-Rouge) plus Wendake, L'Ancienne-Lorette, Levis (Pointe-Levy) and the Ile d'Orleans. Tadoussac, Cap Tourmente OUT.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"). Colonial and diocese acts -> out_refs.
+# World-grid events -> world_refs (founding, Kirke, Jesuit college, Ursulines, Hotel-Dieu, Phips, Plains of Abraham ...).
+# Dates: memory pass + web check (searches within the 45 budget; wikipedia.org answered after a window opened).
+# Main sources: Wikipedia (city, district and building articles), Ville de Quebec heritage pages, Parks Canada
+# (Saint-Louis Forts, Fortifications, Artillery Park), Dictionary of Canadian Biography, Canadian Encyclopedia, Erudit.
+# Edge: the capitulation (18 Sept 1759) is in; the Battle of Sainte-Foy (1760) goes to 1760_1866.
+# A building -> its opening or completion (start only where the source gives no end); a phase -> its start.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1608, peg: sofa, confidence: high, source: "DCB: Jean Duval (hanged at Quebec, July 1608)",
+     event: "Champlain hangs the locksmith Jean Duval for a plot to kill him and sets his head on a pike at the Habitation",
+     place: "the Habitation, Lower Town",
+     scene: "At the Habitation, Champlain's men stand the plotter Jean Duval on a SOFA, kick the SOFA away, and Duval hangs."}
+  - {year: 1620, peg: nose, confidence: high, source: "Ville de Quebec: forts et chateaux Saint-Louis",
+     event: "Champlain begins the first Fort Saint-Louis on Cap Diamant",
+     place: "Cap Diamant",
+     scene: "A giant NOSE pokes up out of Cap Diamant, and Champlain's carpenters nail the first wooden walls of Fort Saint-Louis around it."}
+  - {year: 1626, peg: nacho, confidence: medium, source: "Parks Canada: Saint-Louis Forts timeline (second fort)",
+     event: "Champlain builds a second, stronger Fort Saint-Louis with a stone house inside",
+     place: "Cap Diamant",
+     scene: "Champlain cements a cheesy NACHO into each stone of his second, stronger Fort Saint-Louis on the cliff."}
+  - {year: 1628, peg: knife, confidence: medium, source: "Museum of History: Quebec settlement (Kirke 9-10 July)",
+     event: "Kirke's English fleet sends a demand to surrender; Champlain refuses, and the starving post does not fall this year",
+     place: "the Habitation, Lower Town",
+     scene: "Champlain stabs Kirke's surrender letter onto the Habitation gate with a KNIFE and sends back a bold no."}
+  - {year: 1636, peg: match, confidence: high, source: "Parks Canada: Saint-Louis Forts timeline (third fort)",
+     event: "Governor Montmagny builds the third Fort Saint-Louis",
+     place: "Cap Diamant",
+     scene: "Governor Montmagny strikes a MATCH, burns the old rotten palisade on Cap Diamant, and raises the third Fort Saint-Louis."}
+  - {year: 1656, peg: leech, confidence: low, source: "vermette.net Ile d'Orleans history; Erudit (April 1656)",
+     event: "Mohawk raiders strike the Huron-Wendat refugee village at Anse du Fort on the Ile d'Orleans",
+     place: "Anse du Fort, Ile d'Orleans",
+     scene: "A giant LEECH crawls ashore at Anse du Fort and sucks the Huron-Wendat refugees off the Ile d'Orleans into Mohawk canoes."}
+  - {year: 1661, peg: jet, confidence: low, source: "vermette.net Ile d'Orleans history (1661 attacks)",
+     event: "Iroquois war parties attack settlers on the Ile d'Orleans and around Quebec; many French and Algonquin people die",
+     place: "Ile d'Orleans",
+     scene: "Iroquois raiders swoop over the Ile d'Orleans like a JET and strike the new farms around Quebec."}
+  - {year: 1663, peg: gem, confidence: medium, source: "WP: Timeline of Quebec history (1663-1759), 17 Oct",
+     event: "The town elects Jean-Baptiste Legardeur de Repentigny as the first mayor of Quebec",
+     place: "Quebec",
+     scene: "The voters of Quebec pin a red GEM to Repentigny's coat: the town's first mayor."}
+  - {year: 1673, peg: comb, confidence: high, source: "Erudit (Frontenac police rules, 28 March); Ville de Quebec",
+     event: "Frontenac issues police regulations for the town of Quebec, with its first fire-fighting rules",
+     place: "Quebec",
+     scene: "Frontenac combs the messy streets of Quebec with a giant COMB, raking up rules for order and the first fire rules."}
+  - {year: 1676, peg: cage, confidence: medium, source: "Histoire Quebec (Erudit): general police rules, 11 May",
+     event: "The intendant and the Sovereign Council issue general police regulations for the town of Quebec",
+     place: "Quebec",
+     scene: "The council locks Quebec's market cheats, stray pigs and fire risks in a CAGE: the general police rules for the town."}
+  - {year: 1677, peg: cake, confidence: medium, source: "TFCG: The role of syndic in New France (1647-1677)",
+     event: "Frontenac ends the office of the elected syndic of the Quebec inhabitants",
+     place: "Quebec",
+     scene: "Frontenac cuts the elected syndic of Quebec's inhabitants out of town life like a slice of CAKE and eats him."}
+  - {year: 1686, peg: fish, confidence: medium, source: "Historical marker: Intendant's Palace (de Meulles)",
+     event: "Intendant de Meulles turns Talon's old brewery into the Intendant's Palace",
+     place: "Saint-Charles river bank",
+     scene: "Intendant de Meulles pours the last beer into a FISH tank and moves his office into Talon's old brewery: the Intendant's Palace."}
+  - {year: 1690, peg: bees, confidence: high, source: "WP: Battle of Quebec (1690), 16 Oct",
+     event: "Frontenac answers Phips's demand to surrender: his only reply will come from the mouths of his cannon",
+     place: "Chateau Saint-Louis",
+     scene: "At the Chateau Saint-Louis, Frontenac fills a cannon's mouth with angry BEES and fires them back as his answer to Phips."}
+  - {year: 1690, peg: bees, confidence: high, source: "WP: Battle of Quebec (1690), 18-22 Oct",
+     event: "New England troops under Walley land at Beauport, and the Canadian militia drive them back to their boats",
+     place: "Beauport shore",
+     scene: "Canadian militia throw hives of BEES among Walley's New Englanders on the Beauport mud flats until they run back to the boats."}
+  - {year: 1690, peg: bees, confidence: high, source: "Ville de Quebec: 1608-1755; WP: Ramparts of Quebec City",
+     event: "Quebec builds its first wall: a palisade with eleven redoubts across the landward side of the Upper Town",
+     place: "Upper Town, facing the Plains",
+     scene: "Workers weave a palisade wall of BEES' nests and stakes across the Upper Town, with eleven stone redoubts."}
+  - {year: 1691, peg: boot, confidence: high, source: "Parks Canada: The reasons for a defence system",
+     event: "The French set up the Royal Battery of cannon on the Lower Town shore",
+     place: "Lower Town shore",
+     scene: "A giant BOOT stamps the cannon of the Royal Battery into the Lower Town shore, aimed at the river."}
+  - {year: 1692, peg: piano, confidence: high, source: "Parks Canada: Saint-Louis Forts timeline (fourth fort)",
+     event: "Frontenac builds the fourth Fort Saint-Louis",
+     place: "Cap Diamant",
+     scene: "Frontenac drags a PIANO up Cap Diamant and uses its iron frame as the gate of the fourth Fort Saint-Louis."}
+  - {year: 1693, peg: palm, confidence: high, source: "WP: Battle of Quebec (1690); Parks Canada",
+     event: "Engineer Beaucours begins an earth rampart with bastions around the town",
+     place: "Upper Town",
+     scene: "Engineer Beaucours plants a PALM on each new bastion as his earth rampart rises around Quebec."}
+  - {year: 1693, peg: palm, confidence: medium, source: "WP: Ramparts of Quebec City",
+     event: "The first Saint-Jean Gate opens in the town wall, further east than today",
+     place: "rue Saint-Jean",
+     scene: "Two PALM trunks become the posts of the first Saint-Jean Gate, cut into the wall on rue Saint-Jean."}
+  - {year: 1712, peg: tongue, confidence: high, source: "Parks Canada: The Artillery Park",
+     event: "Work begins on the Dauphine Redoubt",
+     place: "Artillery Park",
+     scene: "Soldiers dig the Dauphine Redoubt's base with a giant TONGUE that licks out the earth."}
+  - {year: 1714, peg: tower, confidence: medium, source: "Ville de Quebec heritage file (second palace, 1714)",
+     event: "The second Intendant's Palace rises on the ruins of the first",
+     place: "Saint-Charles river bank",
+     scene: "Masons stack a stone TOWER on the burnt ruins by the Saint-Charles: the second Intendant's Palace."}
+  - {year: 1716, peg: dish, confidence: medium, source: "Ville de Quebec: fortifications de Quebec",
+     event: "Engineer Chaussegros de Lery proposes one unbroken stone wall in place of the redoubts and stockade",
+     place: "Upper Town",
+     scene: "Chaussegros de Lery draws one unbroken stone wall across Quebec on a big white DISH and serves it to the governor."}
+  - {year: 1720, peg: nose, confidence: high, source: "Ville de Quebec: fortifications de Quebec",
+     event: "Work starts on Chaussegros de Lery's stone wall; money troubles in France soon stop it",
+     place: "Upper Town",
+     scene: "Masons lay the first stones of Lery's wall, but a giant NOSE sneezes, and the French money for it blows away."}
+  - {year: 1745, peg: railway, confidence: high, source: "WP: Ramparts of Quebec City; Parks Canada",
+     event: "After Louisbourg falls, Governor Beauharnois orders the new stone ramparts of Quebec, built further west",
+     place: "western ramparts",
+     scene: "In panic after Louisbourg, Beauharnois lays a RAILWAY of stone blocks across the west side of Quebec: the new ramparts."}
+  - {year: 1748, peg: reef, confidence: high, source: "Parks Canada: The Artillery Park",
+     event: "Chaussegros de Lery completes the Dauphine Redoubt as barracks",
+     place: "Artillery Park",
+     scene: "Lery hangs soldiers' hammocks from a coral REEF inside the finished Dauphine Redoubt, now a barracks."}
+  - {year: 1749, peg: rope, confidence: high, source: "Parks Canada: The Artillery Park",
+     event: "Marine and army soldiers move into the new barracks by the Dauphine Redoubt and stay to the end of French rule",
+     place: "Artillery Park",
+     scene: "Marine soldiers climb a ROPE into the new barracks by the Dauphine Redoubt and stay until the French leave."}
+  - {year: 1759, peg: elbow, confidence: high, source: "WP: Plains of Abraham battle (Ile d'Orleans, 28 June)",
+     event: "Wolfe's army lands on the Ile d'Orleans and opens the siege of Quebec",
+     place: "Saint-Laurent and Sainte-Petronille, Ile d'Orleans",
+     scene: "Wolfe steps from his boat onto the Ile d'Orleans and plants a giant ELBOW in the beach as his first siege post."}
+  - {year: 1759, peg: elbow, confidence: high, source: "RMG: French fireships attacking the fleet, 28 June",
+     event: "French fire ships drift down on the British fleet off Quebec; British sailors tow them aside",
+     place: "river off the Ile d'Orleans",
+     scene: "British sailors use a giant ELBOW to push the burning French fire ships aside, and the fleet stays safe."}
+  - {year: 1759, peg: elbow, confidence: high, source: "CBC History: Bombing ignites the city (12 July)",
+     event: "British batteries at Pointe-Levy begin to bombard the town across the river",
+     place: "Pointe-Levy",
+     scene: "On Pointe-Levy, a British gunner loads a huge iron ELBOW into the mortar and fires it across the river into Quebec."}
+  - {year: 1759, peg: elbow, confidence: medium, source: "WP: Battle of Beauport (Montmorency camp, 10 July)",
+     event: "Wolfe sets up a fortified camp east of the Montmorency Falls",
+     place: "east bank of the Montmorency, above the falls",
+     scene: "On the east bank above the Montmorency Falls, Wolfe props his camp palisade up with his ELBOW and stares across at the French lines."}
+  - {year: 1759, peg: elbow, confidence: high, source: "WP: Battle of Beauport (18-19 July)",
+     event: "British warships slip past the town's guns at night and reach the river above Quebec",
+     place: "river below Cap Diamant",
+     scene: "HMS Sutherland squeezes past Quebec's guns in the dark, rowed upstream by one giant ELBOW."}
+  - {year: 1759, peg: elbow, confidence: high, source: "WP: Battle of Beauport (31 July)",
+     event: "Battle of Beauport: the French on the Beauport shore beat back Wolfe's attack at the Montmorency Falls",
+     place: "Beauport flats below the falls",
+     scene: "On the Beauport flats below the falls, a French militiaman knocks each climbing redcoat back down the slope with his ELBOW."}
+  - {year: 1759, peg: elbow, confidence: high, source: "WP: Timeline of Quebec history 1663-1759 (8-9 Aug)",
+     event: "British shells set the Lower Town on fire; Notre-Dame-des-Victoires and the Place Royale houses burn",
+     place: "Place Royale",
+     scene: "On the Place Royale, a sexton swings his ELBOW at the alarm bell of Notre-Dame-des-Victoires as hot shot sets the Lower Town houses alight."}
+  - {year: 1759, peg: elbow, confidence: high, source: "WP: Battle of the Plains of Abraham; DCB: Ramezay (18 Sept)",
+     event: "Ramezay signs the Articles of Capitulation of Quebec, and British troops take over the town",
+     place: "Quebec",
+     scene: "Ramezay signs the capitulation of Quebec on a drumhead, and Townshend seals it with a tap of his ELBOW."}
+  # science
+  - {year: 1623, peg: gnome, confidence: disputed, source: "Bussieres (Erudit), Parks Canada: 1623; Ville: 1620",
+     event: "Champlain cuts a path from the Habitation up the cliff to Fort Saint-Louis, the start of the Cote de la Montagne",
+     place: "Cote de la Montagne",
+     scene: "A GNOME with a pick cuts a winding path up the cliff from the Habitation to the fort: the Cote de la Montagne."}
+  - {year: 1635, peg: mill, confidence: high, source: "WP: Breakneck Stairs",
+     event: "The Breakneck Steps, the oldest stairway of Quebec, link the Lower Town to the cliff path",
+     place: "Escalier Casse-Cou, Petit-Champlain",
+     scene: "An old MILL wheel turns on its side, and its paddles become the Breakneck Steps up from the Lower Town."}
+  - {year: 1640, peg: horse, confidence: high, source: "WP: Hotel-Dieu de Quebec (first site at Sillery)",
+     event: "The Augustinian nuns open the Hotel-Dieu hospital at its first site in Sillery",
+     place: "Sillery",
+     scene: "A HORSE pulls a cart of sick people to Sillery, where the Augustinian nuns open the first Hotel-Dieu ward."}
+  - {year: 1644, peg: warrior, confidence: high, source: "Parks Canada: Hotel-Dieu de Quebec NHS (1644)",
+     event: "Iroquois raids drive the Hotel-Dieu from Sillery to its present site in the Upper Town",
+     place: "Cote du Palais",
+     scene: "A WARRIOR chases the nuns out of Sillery, and they rebuild the Hotel-Dieu inside Quebec's Upper Town."}
+  - {year: 1654, peg: lawyer, confidence: low, source: "Erudit (Cap-aux-Diamants): view after the enlargement",
+     event: "The Hotel-Dieu of Quebec is enlarged",
+     place: "Cote du Palais",
+     scene: "A LAWYER signs the contract, and builders double the length of the Hotel-Dieu ward on the Cote du Palais."}
+  - {year: 1696, peg: peach, confidence: medium, source: "Canadian Encyclopedia: Hotel-Dieu (oldest part 1696)",
+     event: "Builders put up the oldest part of the Hotel-Dieu that still stands today",
+     place: "Cote du Palais",
+     scene: "Masons set a stone PEACH into the cornerstone of the new Hotel-Dieu wing, the oldest part still standing."}
+  - {year: 1744, peg: warrior, confidence: medium, source: "WP: Ile d'Orleans (Chemin Royal)",
+     event: "Settlers complete the Chemin Royal, the road that circles the whole Ile d'Orleans",
+     place: "Ile d'Orleans",
+     scene: "A WARRIOR marches the full circle of the Ile d'Orleans, and his footsteps become the Chemin Royal."}
+  - {year: 1749, peg: rope, confidence: high, source: "Founders Online: Kalm to Franklin, Quebec, 6 Aug",
+     event: "Swedish naturalist Pehr Kalm arrives at Quebec and botanizes around the town with the physician Gaultier",
+     place: "Quebec",
+     scene: "Pehr Kalm climbs down a ROPE from his ship at Quebec, plant press under his arm, and meets Doctor Gaultier."}
+  # religion
+  - {year: 1626, peg: nacho, confidence: high, source: "WP: Charlesbourg (Notre-Dame-des-Anges seigniory)",
+     event: "The Jesuits receive the seigniory of Notre-Dame-des-Anges on the Saint-Charles River",
+     place: "Saint-Charles River",
+     scene: "The Jesuits scoop up the Notre-Dame-des-Anges land by the Saint-Charles River like a giant NACHO."}
+  - {year: 1633, peg: mummy, confidence: high, source: "WP: Notre-Dame de Quebec Cathedral (chapel 1633)",
+     event: "Champlain builds the chapel of Notre-Dame-de-la-Recouvrance to thank God for the return of Quebec",
+     place: "site of the Notre-Dame cathedral",
+     scene: "A grateful MUMMY unwraps her bandages to cover the altar of Champlain's new chapel, Notre-Dame-de-la-Recouvrance."}
+  - {year: 1641, peg: radio, confidence: medium, source: "Ville de Quebec: Monastere des Ursulines",
+     event: "The Ursulines complete their first monastery in the Upper Town",
+     place: "Ursuline Monastery, rue Donnacona",
+     scene: "A RADIO plays a hymn as the Ursulines carry their beds into their first finished monastery."}
+  - {year: 1651, peg: wallet, confidence: high, source: "WP: Sainte-Petronille; WP: Wendake (1651)",
+     event: "The Jesuits set up a mission for Huron-Wendat refugees on the Ile d'Orleans",
+     place: "Anse du Fort, Sainte-Petronille",
+     scene: "A Jesuit opens his WALLET and buys corn seed for the Huron-Wendat refugees at the new Ile d'Orleans mission."}
+  - {year: 1651, peg: wallet, confidence: medium, source: "Ville de Quebec: Maison des Jesuites (Sillery grant)",
+     event: "The Sillery seigniory is granted to the Christian Indigenous converts, under Jesuit care",
+     place: "Sillery",
+     scene: "A Jesuit hands the deed of Sillery to the Christian converts in a leather WALLET."}
+  - {year: 1661, peg: jet, confidence: high, source: "WP: Ile d'Orleans; WP: Sainte-Famille",
+     event: "Sainte-Famille becomes the first parish on the Ile d'Orleans",
+     place: "Sainte-Famille, Ile d'Orleans",
+     scene: "A JET drops a church bell onto Sainte-Famille: the first parish of the Ile d'Orleans."}
+  - {year: 1662, peg: chain, confidence: medium, source: "WP: Saint-Pierre-de-l'Ile-d'Orleans",
+     event: "Settlers build the first chapel at Saint-Pierre on the Ile d'Orleans",
+     place: "Saint-Pierre, Ile d'Orleans",
+     scene: "Saint-Pierre settlers drag a CHAIN of logs uphill and lock them into their first little chapel."}
+  - {year: 1664, peg: cherry, confidence: high, source: "DCB; Erudit (Cahiers des dix): parish act 15 Sept",
+     event: "Laval erects Notre-Dame de Quebec as a parish, the first Catholic parish in North America north of Mexico",
+     place: "Notre-Dame de Quebec",
+     scene: "Laval drops a CHERRY into the font of Notre-Dame: the first parish north of Mexico is born."}
+  - {year: 1666, peg: judge, confidence: medium, source: "Erudit (Cahiers des dix): cathedral dedication 1666",
+     event: "Laval dedicates the church of Notre-Dame de Quebec to the Immaculate Conception",
+     place: "Notre-Dame de Quebec",
+     scene: "A JUDGE in red robes reads Laval's act and dedicates Notre-Dame church to the Immaculate Conception."}
+  - {year: 1669, peg: ship, confidence: high, source: "WP: Sainte-Foy (Chaumonot chapel)",
+     event: "Father Chaumonot builds the chapel of Notre-Dame-de-Foy for the Huron-Wendat at Sainte-Foy",
+     place: "Sainte-Foy",
+     scene: "Father Chaumonot hauls a SHIP's timbers to Sainte-Foy and builds the Wendat chapel of Notre-Dame-de-Foy."}
+  - {year: 1671, peg: cat, confidence: high, source: "Ville de Quebec: Hopital general (Recollect church 1671-73)",
+     event: "The Recollets build the church of Notre-Dame-des-Anges on the Saint-Charles",
+     place: "Hopital General, Saint-Sauveur",
+     scene: "A CAT curls up on the new altar the Recollets build in their church of Notre-Dame-des-Anges."}
+  - {year: 1674, peg: car, confidence: high, source: "WP: L'Ancienne-Lorette (Chaumonot chapel 1674)",
+     event: "Chaumonot builds a copy of the Holy House of Loreto for the Huron-Wendat at L'Ancienne-Lorette",
+     place: "L'Ancienne-Lorette",
+     scene: "Chaumonot drives a CAR loaded with bricks to L'Ancienne-Lorette and builds a copy of the Holy House of Loreto."}
+  - {year: 1679, peg: cowboy, confidence: high, source: "WP: Ile d'Orleans; WP: Saint-Francois-de-l'Ile-d'Orleans",
+     event: "Saint-Pierre, Saint-Paul (later Saint-Laurent) and Saint-Francois become parishes on the Ile d'Orleans",
+     place: "Ile d'Orleans",
+     scene: "A COWBOY lassoes three villages of the Ile d'Orleans and ties each one to its own new parish church."}
+  - {year: 1679, peg: cowboy, confidence: medium, source: "BAnQ parish records (Saint-Joseph-de-la-Pointe-de-Levy)",
+     event: "The parish of Saint-Joseph-de-la-Pointe-de-Levy begins",
+     place: "Pointe-Levy, Levis",
+     scene: "A COWBOY rides across the ice from Quebec and rings the bell of the new parish at Pointe-Levy."}
+  - {year: 1679, peg: cowboy, confidence: medium, source: "BAnQ parish records (Saint-Charles-Borromee)",
+     event: "The parish of Saint-Charles-Borromee of Charlesbourg begins",
+     place: "Trait-Carre, Charlesbourg",
+     scene: "A COWBOY gallops round the Trait-Carre of Charlesbourg and stops at the middle: the new parish church."}
+  - {year: 1681, peg: foot, confidence: medium, source: "Morrin Centre: English Cathedral of Quebec (8 May 1681)",
+     event: "The king grants the Recollets a site in the Upper Town by the Place d'Armes for a convent and church",
+     place: "Place d'Armes",
+     scene: "The king's grant lands at the FOOT of the Chateau, by the Place d'Armes: the Recollets' new Upper Town site."}
+  - {year: 1684, peg: fairy, confidence: low, source: "WP: Notre-Dame de Quebec Cathedral (Lemire steeple)",
+     event: "Master carpenter Jean Lemire builds the south steeple of Notre-Dame church",
+     place: "Notre-Dame de Quebec",
+     scene: "A FAIRY flies up and sets the cross on top of Jean Lemire's new south steeple of Notre-Dame."}
+  - {year: 1690, peg: bees, confidence: high, source: "WP: Battle of Quebec (1690), Te Deum 5 Nov",
+     event: "After Phips leaves, the town sings a Te Deum, and the new Lower Town church takes the name Notre-Dame-de-la-Victoire",
+     place: "Place Royale",
+     scene: "A swarm of BEES hums the Te Deum in the new Lower Town church, now Notre-Dame-de-la-Victoire."}
+  - {year: 1698, peg: beehive, confidence: high, source: "WP: L'Ancienne-Lorette (parish 1698)",
+     event: "After the Wendat leave, L'Ancienne-Lorette becomes the parish of Notre-Dame-de-l'Annonciation",
+     place: "L'Ancienne-Lorette",
+     scene: "French settlers move into the empty Wendat village and set a BEEHIVE on the altar of their new parish church."}
+  - {year: 1699, peg: pipe, confidence: low, source: "Parish table (rootsweb: Notre-Dame-de-Foye 1699)",
+     event: "Sainte-Foy becomes the parish of Notre-Dame-de-Foy",
+     place: "Sainte-Foy",
+     scene: "The priest of Sainte-Foy blows a PIPE organ chord to open the new parish of Notre-Dame-de-Foy."}
+  - {year: 1700, peg: sauce, confidence: medium, source: "WP: Ursulines of Quebec (18 June)",
+     event: "The Ursulines hold the first feast of the Sacred Heart in the New World at their monastery",
+     place: "Ursuline Monastery",
+     scene: "The Ursulines pour a red SAUCE in the shape of a heart over their altar: the first Sacred Heart feast in America."}
+  - {year: 1711, peg: tattoo, confidence: high, source: "Ville de Quebec: Eglise Notre-Dame-des-Victoires",
+     event: "After Walker's fleet is lost, the Lower Town church is renamed Notre-Dame-des-Victoires",
+     place: "Place Royale",
+     scene: "A sailor gets a TATTOO of a second victory, and the Lower Town church becomes Notre-Dame-des-Victoires."}
+  - {year: 1714, peg: tower, confidence: high, source: "WP: Saint-Jean-de-l'Ile-d'Orleans",
+     event: "Saint-Jean on the Ile d'Orleans becomes a parish",
+     place: "Saint-Jean, Ile d'Orleans",
+     scene: "A bell TOWER rises over Saint-Jean on the Ile d'Orleans as the mission becomes a parish."}
+  - {year: 1717, peg: dog, confidence: medium, source: "Parks Canada / WP: Saint-Pierre church (1716-1718)",
+     event: "The stone church of Saint-Pierre on the Ile d'Orleans is built, now the oldest village church in Quebec (approximate)",
+     place: "Saint-Pierre, Ile d'Orleans",
+     scene: "A DOG carries the last stone into the wall of Saint-Pierre church, the oldest village church in Quebec."}
+  - {year: 1723, peg: gnome, confidence: high, source: "WP: Notre-Dame-des-Victoires Church",
+     event: "Notre-Dame-des-Victoires church in the Lower Town is completed",
+     place: "Place Royale",
+     scene: "A GNOME screws the last bell into place, and Notre-Dame-des-Victoires on the Place Royale is complete."}
+  - {year: 1730, peg: mouse, confidence: medium, source: "Historicplaces.ca: Notre-Dame-de-Lorette (1730)",
+     event: "The Huron-Wendat build the church of Notre-Dame-de-Lorette at Jeune-Lorette",
+     place: "Wendake",
+     scene: "A MOUSE carries a fir branch into the new church of Notre-Dame-de-Lorette at Wendake."}
+  - {year: 1734, peg: hammer, confidence: medium, source: "patrimoine-religieux.qc.ca (Saint-Jean 1734)",
+     event: "The church of Saint-Jean on the Ile d'Orleans is built",
+     place: "Saint-Jean, Ile d'Orleans",
+     scene: "A HAMMER knocks the last nail into the roof of Saint-Jean church on the Ile d'Orleans."}
+  - {year: 1743, peg: ram, confidence: medium, source: "patrimoine-religieux.qc.ca; WP: Ile d'Orleans",
+     event: "The stone church of Sainte-Famille on the Ile d'Orleans is built",
+     place: "Sainte-Famille, Ile d'Orleans",
+     scene: "A RAM butts the three steeples of the new Sainte-Famille church into line."}
+  - {year: 1743, peg: ram, confidence: medium, source: "WP: Notre-Dame de Quebec Cathedral (Lery plans 1743)",
+     event: "Chaussegros de Lery draws the plans to enlarge Notre-Dame cathedral",
+     place: "Notre-Dame de Quebec",
+     scene: "Chaussegros de Lery measures Notre-Dame by walking a RAM down its aisle and draws the bigger cathedral."}
+  - {year: 1759, peg: elbow, confidence: high, source: "WP: Notre-Dame de Quebec Cathedral (fire in siege)",
+     event: "British shells burn Notre-Dame cathedral during the siege",
+     place: "Notre-Dame de Quebec",
+     scene: "In Notre-Dame cathedral, a priest shields the silver altar plate under his ELBOW as British shells set the roof on fire."}
+  # arts
+  - {year: 1640, peg: horse, confidence: low, source: "Erudit (Le Jeune, Relation of 1640)",
+     event: "Settlers act a tragicomedy at Quebec for the dauphin's birthday, the first play on record in the town",
+     place: "Quebec",
+     scene: "An actor rides a HORSE onto a plank stage at Quebec for the first play acted in the town."}
+  - {year: 1648, peg: reef, confidence: high, source: "Parks Canada: Saint-Louis Forts timeline",
+     event: "Montmagny completes the first Chateau Saint-Louis and lays out its upper garden",
+     place: "Dufferin Terrace",
+     scene: "Montmagny parks a coral REEF in the upper garden of his new Chateau Saint-Louis."}
+  - {year: 1658, peg: wolf, confidence: high, source: "Canadiana: La Reception d'Argenson (28 July)",
+     event: "Jesuit college students act La Reception de d'Argenson, a welcome play in several Indigenous languages",
+     place: "Jesuit college",
+     scene: "A student dressed as a WOLF greets Governor d'Argenson in Huron and Algonquin at the Jesuit college."}
+  - {year: 1675, peg: eagle, confidence: high, source: "Ville de Quebec: Maison Francois-Jacquet-dit-Langevin",
+     event: "Roofer Francois Jacquet builds his house in the Upper Town, now the oldest house there",
+     place: "rue Saint-Louis",
+     scene: "An EAGLE drops the first roof slate onto Francois Jacquet's new house on rue Saint-Louis."}
+  - {year: 1686, peg: fish, confidence: high, source: "Canadian Encyclopedia: Place Royale; DCB: Champigny",
+     event: "Intendant Champigny sets a bust of Louis XIV in the Lower Town market, and the square becomes the Place Royale",
+     place: "Place Royale",
+     scene: "Champigny lifts the bronze head of Louis XIV out of a FISH crate and sets it on a pedestal in the market."}
+  - {year: 1693, peg: palm, confidence: high, source: "WP: Old Parliament Building (Quebec)",
+     event: "Bishop Saint-Vallier begins the bishop's palace and its chapel by the cliff",
+     place: "Parc Montmorency",
+     scene: "Saint-Vallier plants a PALM at the cliff edge and builds his bishop's palace around it."}
+  - {year: 1694, peg: bear, confidence: high, source: "WP: Chateau St. Louis; Parks Canada timeline",
+     event: "Frontenac begins the second Chateau Saint-Louis",
+     place: "Dufferin Terrace",
+     scene: "A BEAR knocks down the old Chateau, and Frontenac builds the second Chateau Saint-Louis on the same cliff."}
+  - {year: 1719, peg: tuba, confidence: high, source: "WP: Chateau St. Louis (1719-1723)",
+     event: "Chaussegros de Lery adds a pavilion and two wings to the Chateau Saint-Louis",
+     place: "Dufferin Terrace",
+     scene: "Chaussegros de Lery blows a TUBA, and two new wings swing out from the Chateau Saint-Louis."}
+  - {year: 1730, peg: mouse, confidence: high, source: "Erudit / Canadian Encyclopedia: Levasseur contract 13 June",
+     event: "Pierre-Noel Levasseur signs to carve the high altar retable of the Ursuline chapel",
+     place: "Ursuline chapel",
+     scene: "A MOUSE gnaws the first curls into the wooden altar screen Levasseur carves for the Ursuline chapel."}
+  - {year: 1734, peg: hammer, confidence: medium, source: "WP: Ile d'Orleans (Manoir Mauvide-Genest)",
+     event: "Royal surgeon Jean Mauvide builds the manor house now called Manoir Mauvide-Genest",
+     place: "Saint-Jean, Ile d'Orleans",
+     scene: "Surgeon Jean Mauvide swaps his scalpel for a HAMMER and builds his stone manor on the Ile d'Orleans."}
+  - {year: 1747, peg: rock, confidence: high, source: "Ville de Quebec: Eglise Notre-Dame-des-Victoires",
+     event: "Thankful sailors give Notre-Dame-des-Victoires a painting of the ship L'Aimable Marthe saved from wreck",
+     place: "Place Royale",
+     scene: "A ROCK almost sinks L'Aimable Marthe, and her sailors hang the painting of their rescue in Notre-Dame-des-Victoires."}
+  - {year: 1752, peg: lion, confidence: high, source: "Ville de Quebec: Maison Chevalier",
+     event: "Merchant Jean-Baptiste Chevalier builds his house and shop in the Lower Town",
+     place: "Petit-Champlain",
+     scene: "A LION guards the door of merchant Chevalier's new stone house and shop in the Lower Town."}
+  - {year: 1755, peg: lily, confidence: high, source: "Parks Canada: Saint-Louis Forts timeline (1755)",
+     event: "The second Chateau Saint-Louis is enlarged again",
+     place: "Dufferin Terrace",
+     scene: "A giant LILY grows out of the Chateau Saint-Louis and pushes out a new wing."}
+  # economy
+  - {year: 1731, peg: moth, confidence: medium, source: "Ville de Quebec: Hopital general (mill 1731)",
+     event: "The Hopital General rebuilds its mill on the Saint-Charles in stone",
+     place: "Saint-Charles River",
+     scene: "A giant MOTH beats its wings and turns the wheel of the Hopital General's new stone mill on the Saint-Charles."}
+  - {year: 1738, peg: movie, confidence: high, source: "DCB: Levasseur (royal shipyard approved 1738)",
+     event: "Minister Maurepas approves a royal shipyard at Quebec to build king's ships",
+     place: "Saint-Charles River",
+     scene: "Maurepas watches a MOVIE of oak forests and Quebec slipways and signs the order for a royal shipyard."}
+  - {year: 1742, peg: rhino, confidence: low, source: "BAnQ doc (Le Canada, first king's ship ordered)",
+     event: "The royal shipyard launches the Canada, its first king's ship",
+     place: "Saint-Charles River",
+     scene: "A RHINO charges down the slipway and pushes the king's ship Canada into the Saint-Charles."}
+  - {year: 1744, peg: warrior, confidence: medium, source: "WP: French ship Caribou (1744), launch 13 May",
+     event: "The royal shipyard launches the Caribou",
+     place: "Saint-Charles River",
+     scene: "A WARRIOR cuts the rope with his sword, and the Caribou slides off the Quebec slipway."}
+  - {year: 1748, peg: reef, confidence: low, source: "WP ship table only (launch 13 June)",
+     event: "The royal shipyard launches the Saint-Laurent, a ship of sixty guns",
+     place: "Cul-de-Sac",
+     scene: "The Saint-Laurent slides off the Cul-de-Sac slipway and rides over a REEF of foam into the river."}
+  - {year: 1750, peg: lasso, confidence: high, source: "Canadiana: The King's ship L'Orignal sunk at Quebec",
+     event: "The warship Orignal breaks in two at her launch and sinks in the river",
+     place: "Cul-de-Sac",
+     scene: "A giant LASSO catches the launching Orignal, pulls her bow and stern apart, and she sinks at the Cul-de-Sac."}
+  - {year: 1753, peg: llama, confidence: medium, source: "Journal Le Tour: That Sinking Feeling (Algonquin)",
+     event: "The royal shipyard launches the Algonquin",
+     place: "Cul-de-Sac",
+     scene: "A LLAMA pushes the new Algonquin off the slipway with its nose."}
+  # society
+  - {year: 1608, peg: sofa, confidence: medium, source: "WP: History of Quebec City (Provencher: 20 of 28)",
+     event: "Scurvy and dysentery kill 20 of the 28 men in the first winter at the Habitation",
+     place: "the Habitation, Lower Town",
+     scene: "Sick men lie on a SOFA in the Habitation through the first winter; only eight of them get up again."}
+  - {year: 1617, peg: dog, confidence: high, source: "WP: Louis Hebert (arrives 15 July)",
+     event: "Apothecary Louis Hebert and Marie Rollet arrive with their children, the first family to farm at Quebec",
+     place: "Upper Town, near the Seminary",
+     scene: "A DOG pulls Louis Hebert's plough up the cliff, and the first family farm in Quebec begins."}
+  - {year: 1618, peg: dove, confidence: disputed, source: "WP: Marie Rollet (1618); WP: Louis Hebert (1617)",
+     event: "Anne Hebert marries Etienne Jonquest, the first marriage recorded at Quebec",
+     place: "Quebec",
+     scene: "A white DOVE carries the ring to Anne Hebert and Etienne Jonquest at the first wedding in Quebec."}
+  - {year: 1618, peg: dove, confidence: high, source: "Ville de Quebec: 1608-1755 (Ludovica memoir)",
+     event: "Champlain proposes to build a city named Ludovica on the Saint-Charles River",
+     place: "Saint-Charles River",
+     scene: "A DOVE flies over the Saint-Charles with Champlain's plan of a great city, Ludovica, but never lands."}
+  - {year: 1620, peg: nose, confidence: high, source: "DCB: Boulle, Helene (comes to Canada in 1620)",
+     event: "Champlain brings his young wife, Helene Boulle, to live at Quebec",
+     place: "the Habitation, Lower Town",
+     scene: "Helene Boulle steps off the ship holding her NOSE against the fur smell of the Habitation, her new home."}
+  - {year: 1623, peg: gnome, confidence: high, source: "WP: Louis Hebert (fief Sault-au-Matelot)",
+     event: "Louis Hebert receives the fief of Sault-au-Matelot, the first seigneurial grant in New France",
+     place: "Sault-au-Matelot",
+     scene: "A GNOME hands Louis Hebert the key to Sault-au-Matelot, the first seigneury of New France."}
+  - {year: 1627, peg: ink, confidence: high, source: "WP: Louis Hebert (25 Jan)",
+     event: "Louis Hebert dies after a fall on the ice",
+     place: "Upper Town",
+     scene: "Louis Hebert slips on a puddle of black INK frozen on the ice and dies of the fall."}
+  - {year: 1634, peg: hammer, confidence: high, source: "WP: Robert Giffard de Moncel (15 Jan)",
+     event: "Robert Giffard receives the seigneury of Beauport and brings Percheron settlers",
+     place: "Beauport",
+     scene: "Robert Giffard drives the first stake of Beauport with a HAMMER, and Percheron farmers step ashore."}
+  - {year: 1635, peg: mill, confidence: medium, source: "WP: Plains of Abraham (Abraham Martin)",
+     event: "River pilot Abraham Martin settles at Quebec; the Plains of Abraham later take his name",
+     place: "Plains of Abraham",
+     scene: "Abraham Martin grazes his cows beside a MILL on the plateau that will carry his name."}
+  - {year: 1635, peg: mill, confidence: high, source: "WP: Timeline of Quebec history (1608-1662), 25 Dec",
+     event: "Champlain dies at Quebec on Christmas Day",
+     place: "Quebec",
+     scene: "On Christmas Day the MILL by the fort stops turning: Champlain is dead."}
+  - {year: 1636, peg: match, confidence: medium, source: "Erudit (Cap-aux-Diamants): Montmagny plan of 1636",
+     event: "Montmagny and surveyor Jean Bourdon lay out a plan of streets for the Upper Town",
+     place: "Place d'Armes",
+     scene: "Montmagny lights a MATCH and burns the street plan of the Upper Town into the ground from the Place d'Armes."}
+  - {year: 1636, peg: match, confidence: high, source: "WP: Levis (Lauzon seigniory)",
+     event: "The seigniory of Lauzon is created on the south shore, the start of Levis",
+     place: "Levis",
+     scene: "A MATCH lights a beacon on the south shore: the new seigniory of Lauzon, the future Levis."}
+  - {year: 1640, peg: horse, confidence: medium, source: "histoiresainteducanada.ca: Our Lady of Recovery",
+     event: "Fire destroys the church of Notre-Dame-de-la-Recouvrance",
+     place: "site of the Notre-Dame cathedral",
+     scene: "A HORSE kicks over a lamp, and Notre-Dame-de-la-Recouvrance burns to the ground."}
+  - {year: 1647, peg: rock, confidence: high, source: "DCB: Couture; WP: Guillaume Couture (15 May)",
+     event: "Guillaume Couture becomes the first settler at Pointe-Levy",
+     place: "Pointe-Levy, Levis",
+     scene: "Guillaume Couture lands on a ROCK at Pointe-Levy and builds the first settler's house on top of it."}
+  - {year: 1648, peg: reef, confidence: medium, source: "WP: St. Charles Garnier College (stone building 1648)",
+     event: "The Jesuit college moves into a stone building",
+     place: "Jesuit college, Upper Town",
+     scene: "The Jesuits build their new stone college on a REEF of rock in the Upper Town."}
+  - {year: 1650, peg: lasso, confidence: medium, source: "WP: Wendake; Canadian Encyclopedia: Hurons-Wendat",
+     event: "Several hundred Huron-Wendat survivors of the fall of Huronia reach Quebec",
+     place: "Quebec",
+     scene: "A LASSO of canoes pulls the Huron-Wendat refugees down the river to Quebec."}
+  - {year: 1653, peg: llama, confidence: medium, source: "WP: Saint-Sauveur, Quebec City",
+     event: "Priest Jean Le Sueur receives land on the Saint-Charles slope, in today's Saint-Sauveur",
+     place: "Saint-Sauveur",
+     scene: "A LLAMA drags a fence down the slope to the river: Jean Le Sueur's new land in Saint-Sauveur."}
+  - {year: 1665, peg: jelly, confidence: high, source: "Erudit (Drouin): Trait-Carre history from 1665",
+     event: "The Jesuits lay out the Trait-Carre of Charlesbourg, a square village with radiating farm lots",
+     place: "Trait-Carre, Charlesbourg",
+     scene: "The Jesuits pour JELLY into a square mould, and it sets as the Trait-Carre village of Charlesbourg."}
+  - {year: 1666, peg: judge, confidence: high, source: "DCB: Louis Jolliet (2 July)",
+     event: "Louis Jolliet defends a philosophy thesis at the Jesuit college before Laval and Talon",
+     place: "Jesuit college",
+     scene: "A JUDGE in a wig scores Louis Jolliet's Latin thesis at the Jesuit college, and Talon joins the debate."}
+  - {year: 1667, peg: jockey, confidence: medium, source: "WP: Charlesbourg (Bourg-Royal 1667; BAnQ gives 1666)",
+     event: "Talon founds the village of Bourg-Royal north of Quebec",
+     place: "Bourg-Royal, Charlesbourg",
+     scene: "A JOCKEY gallops round Talon's new village of Bourg-Royal and marks its square of farm lots."}
+  - {year: 1668, peg: chef, confidence: high, source: "WP: Petit Seminaire de Quebec; Ville de Quebec",
+     event: "Laval founds the Petit Seminaire of Quebec, a boarding school for boys",
+     place: "Seminary, Upper Town",
+     scene: "A CHEF serves soup to the first boarders of Laval's Petit Seminaire."}
+  - {year: 1682, peg: oven, confidence: high, source: "grandquebec.com (4 Aug); Can. Enc.: Place Royale",
+     event: "A great fire burns most of the Lower Town; the owners must rebuild in stone",
+     place: "Lower Town, rue Notre-Dame",
+     scene: "A tailor's OVEN on rue Notre-Dame bursts into flame, and fire burns most of the Lower Town."}
+  - {year: 1686, peg: fish, confidence: disputed, source: "Monastere des Augustines (21 Oct 1686); Can. Enc. (1685)",
+     event: "Fire burns the Ursuline monastery for the second time",
+     place: "Ursuline Monastery",
+     scene: "A burning FISH oil lamp falls in the Ursuline monastery, and it burns a second time."}
+  - {year: 1698, peg: beehive, confidence: high, source: "DCB: Buade de Frontenac (buried in the Recollet church)",
+     event: "Funeral of Governor Frontenac; the town buries him in the Recollet church",
+     place: "Recollet church, Place d'Armes",
+     scene: "At the Recollet church by the Place d'Armes, the whole town files past Frontenac's coffin, and a BEEHIVE of mourners hums the requiem."}
+  - {year: 1701, peg: soda, confidence: medium, source: "Rousseau, La Monongahela (wikisource scan); Cahiers des dix",
+     event: "Fire burns the Seminary of Quebec while the priests and pupils are away at their farm",
+     place: "Seminary, Upper Town",
+     scene: "A bottle of SODA left in the sun sets the Seminary roof on fire while the pupils work on the farm."}
+  - {year: 1702, peg: sun, confidence: high, source: "Museum of History: Virtual museum of New France; TFCG",
+     event: "A smallpox epidemic starts at Quebec and kills about a tenth of the town in six months",
+     place: "Quebec",
+     scene: "The SUN rises over Quebec on rows of smallpox graves: a tenth of the town dies."}
+  - {year: 1705, peg: seal, confidence: medium, source: "Cahiers des dix (Laval sees seminary burn 1701 and 1705)",
+     event: "Fire burns the rebuilt Seminary of Quebec a second time",
+     place: "Seminary, Upper Town",
+     scene: "A SEAL flops into the Seminary kitchen, knocks the stove over, and the rebuilt Seminary burns again."}
+  - {year: 1713, peg: tomb, confidence: high, source: "Erudit / grandquebec: Palais de l'intendant (5-6 Jan)",
+     event: "Fire destroys the Intendant's Palace; four people die",
+     place: "Saint-Charles river bank",
+     scene: "Fire turns the Intendant's Palace into a TOMB for four people on a January night."}
+  - {year: 1716, peg: dish, confidence: medium, source: "Census table (search summary: 2,285 in Quebec)",
+     event: "The census counts about two thousand three hundred people in the town of Quebec",
+     place: "Quebec",
+     scene: "A census clerk stacks two thousand three hundred names of Quebec people on a DISH."}
+  - {year: 1725, peg: nail, confidence: medium, source: "Ville de Quebec heritage file (fire 28 Dec 1725)",
+     event: "Fire badly damages the second Intendant's Palace",
+     place: "Saint-Charles river bank",
+     scene: "A red-hot NAIL in the chimney sets the second Intendant's Palace on fire."}
+  - {year: 1727, peg: ink, confidence: high, source: "Ville de Quebec: Hopital general (Saint-Vallier buried)",
+     event: "Bishop Saint-Vallier dies and is buried in the Hopital General he founded",
+     place: "Hopital General, Saint-Sauveur",
+     scene: "The nuns write Saint-Vallier's name in black INK in the burial book of his own Hopital General."}
+  - {year: 1744, peg: warrior, confidence: medium, source: "Census table (search summary: 5,051 in Quebec)",
+     event: "A parish census counts about five thousand people in Quebec",
+     place: "Quebec",
+     scene: "A WARRIOR with a tally stick counts five thousand people in Quebec's parish census."}
+  - {year: 1746, peg: roach, confidence: high, source: "Canadian Encyclopedia: Typhus",
+     event: "Sick sailors of the d'Anville fleet bring typhus to the Hotel-Dieu; nurses and priests die",
+     place: "Hotel-Dieu",
+     scene: "A ROACH crawls out of a sailor's hammock in the Hotel-Dieu and spreads typhus to the nurses."}
+  - {year: 1755, peg: lily, confidence: high, source: "Ville de Quebec: Augustines (fire); TFCG (7 June)",
+     event: "Fire guts the Hotel-Dieu and its monastery",
+     place: "Hotel-Dieu",
+     scene: "A LILY bouquet beside a candle catches fire, and flames gut the Hotel-Dieu."}
+  - {year: 1755, peg: lily, confidence: medium, source: "Museum of History: Virtual museum of New France",
+     event: "Smallpox strikes Quebec as an epidemic again",
+     place: "Quebec",
+     scene: "Smallpox spots bloom on Quebec's people like a field of LILY flowers."}
+  - {year: 1757, peg: log, confidence: medium, source: "Archambault, RHAF (bread ration four ounces)",
+     event: "Famine at Quebec: the bread ration falls to four ounces a day, and horse meat replaces part of it",
+     place: "Quebec",
+     scene: "The baker of Quebec cuts a LOG-shaped loaf into slices of four ounces: famine rations."}
+  - {year: 1759, peg: elbow, confidence: high, source: "Canadian Encyclopedia: Montcalm (shell crater)",
+     event: "Montcalm dies of his wounds and is buried in a shell crater in the Ursuline chapel",
+     place: "Ursuline chapel",
+     scene: "In the Ursuline chapel, two nuns bend at the ELBOW and lower Montcalm's coffin into a shell crater in the floor."}
+  - {year: 1759, peg: elbow, confidence: medium, source: "WP: St. Charles Garnier College",
+     event: "The Jesuit college closes when British rule begins",
+     place: "Jesuit college, Upper Town",
+     scene: "A redcoat bars the Jesuit college door with his ELBOW, and the school closes."}
+  - {year: 1759, peg: elbow, confidence: high, source: "Ville de Quebec: Hopital general",
+     event: "During the siege, the Hopital General shelters civilians who flee the town",
+     place: "Hopital General, Saint-Sauveur",
+     scene: "The nuns of the Hopital General link ELBOW to ELBOW and pull fleeing townspeople inside their walls."}
+world_refs:
+  - {year: 1608, event: "Champlain founds Quebec", cell: north_america_politics_1500_1800}
+  - {year: 1615, event: "Recollets reach Quebec; first Mass", cell: north_america_religion_1500_1800}
+  - {year: 1620, event: "Recollets complete Notre-Dame-des-Anges convent", cell: north_america_religion_1500_1800}
+  - {year: 1625, event: "Jesuits arrive at Quebec", cell: north_america_religion_1500_1800}
+  - {year: 1629, event: "Kirke brothers capture Quebec", cell: north_america_politics_1500_1800}
+  - {year: 1629, event: "English capture forces the Recollets and Jesuits out", cell: north_america_religion_1500_1800}
+  - {year: 1629, event: "Olivier Le Jeune, first recorded enslaved African in New France", cell: north_america_society_1500_1800}
+  - {year: 1632, event: "England returns Quebec to France", cell: north_america_politics_1500_1800}
+  - {year: 1632, event: "Le Jeune writes the first yearly Jesuit Relation from Quebec", cell: north_america_religion_1500_1800}
+  - {year: 1635, event: "Jesuit college opens in Quebec", cell: north_america_society_1500_1800}
+  - {year: 1637, event: "Jesuits found the Sillery mission", cell: north_america_religion_1500_1800}
+  - {year: 1639, event: "Augustinian nuns found the Hotel-Dieu of Quebec", cell: north_america_religion_1500_1800}
+  - {year: 1639, event: "Ursulines open the first school for girls", cell: north_america_society_1500_1800}
+  - {year: 1646, event: "Le Cid acted at Quebec", cell: north_america_arts_1500_1800}
+  - {year: 1647, event: "First church of Notre-Dame de Quebec built", cell: north_america_religion_1500_1800}
+  - {year: 1650, event: "Fire destroys the Ursuline convent", cell: north_america_religion_1500_1800}
+  - {year: 1659, event: "Bishop Laval arrives at Quebec", cell: north_america_religion_1500_1800}
+  - {year: 1663, event: "Charlevoix earthquake shakes the St. Lawrence valley", cell: north_america_society_1500_1800}
+  - {year: 1663, event: "First Filles du roi arrive", cell: north_america_society_1500_1800}
+  - {year: 1663, event: "Laval founds the Seminary of Quebec", cell: north_america_society_1500_1800}
+  - {year: 1665, event: "Carignan-Salieres Regiment arrives in Quebec", cell: north_america_politics_1500_1800}
+  - {year: 1666, event: "Boutet teaches navigation at the Jesuit college", cell: north_america_science_1500_1800}
+  - {year: 1668, event: "Talon's royal brewery at Quebec", cell: north_america_economy_1500_1800}
+  - {year: 1670, event: "Frere Luc arrives in Quebec", cell: north_america_arts_1500_1800}
+  - {year: 1670, event: "Recollets return to New France", cell: north_america_religion_1500_1800}
+  - {year: 1672, event: "Marie de l'Incarnation dies at Quebec", cell: north_america_religion_1500_1800}
+  - {year: 1682, event: "Quebec merchants found the Compagnie du Nord", cell: north_america_economy_1500_1800}
+  - {year: 1685, event: "Deshayes times a lunar eclipse at Quebec", cell: north_america_science_1500_1800}
+  - {year: 1688, event: "Work begins on Notre-Dame-des-Victoires", cell: north_america_religion_1500_1800}
+  - {year: 1690, event: "Phips fails to take Quebec", cell: north_america_politics_1500_1800}
+  - {year: 1692, event: "Saint-Vallier founds the Hopital General of Quebec", cell: north_america_religion_1500_1800}
+  - {year: 1694, event: "Tartuffe affair at Quebec", cell: north_america_arts_1500_1800}
+  - {year: 1697, event: "Christian Wendat move to Jeune-Lorette (Wendake)", cell: north_america_religion_1500_1800}
+  - {year: 1700, event: "Sarrazin's mastectomy at the Hotel-Dieu", cell: north_america_science_1500_1800}
+  - {year: 1708, event: "Laval dies at Quebec", cell: north_america_religion_1500_1800}
+  - {year: 1737, event: "Chemin du Roy between Quebec and Montreal complete", cell: north_america_economy_1500_1800}
+  - {year: 1742, event: "Gaultier starts a weather station at Quebec", cell: north_america_science_1500_1800}
+  - {year: 1759, event: "Battle of the Plains of Abraham", cell: north_america_politics_1500_1800}
+out_refs:
+  - {year: 1626, event: "Champlain's farm at Cap Tourmente", reason: "outside the area (Saint-Joachim)"}
+  - {year: 1627, event: "Richelieu creates the Company of One Hundred Associates", reason: "colony-wide company"}
+  - {year: 1628, event: "Kirke brothers seize the One Hundred Associates' fleet", reason: "outside the area (lower river)"}
+  - {year: 1636, event: "Governor Montmagny arrives at Quebec", reason: "colonial governor"}
+  - {year: 1645, event: "Communaute des Habitants takes the fur monopoly", reason: "colony-wide company"}
+  - {year: 1647, event: "Council of Quebec created", reason: "colonial government"}
+  - {year: 1663, event: "New France becomes a royal province with a Sovereign Council", reason: "colonial government"}
+  - {year: 1666, event: "Talon's census of New France", reason: "colony-wide census"}
+  - {year: 1672, event: "Frontenac becomes governor of New France", reason: "colonial governor"}
+  - {year: 1674, event: "Diocese of Quebec created; Laval first bishop", reason: "diocese act"}
+  - {year: 1685, event: "Intendant de Meulles issues card money", reason: "colony-wide money"}
+  - {year: 1688, event: "Saint-Vallier becomes second bishop of Quebec", reason: "diocese act"}
+  - {year: 1709, event: "Raudot ordinance on slavery", reason: "colony-wide law"}
+  - {year: 1711, event: "Walker's fleet against Quebec wrecks in the St. Lawrence", reason: "outside the area (Ile aux Oeufs)"}
+  - {year: 1756, event: "Montcalm arrives at Quebec to command the French troops", reason: "national army"}
