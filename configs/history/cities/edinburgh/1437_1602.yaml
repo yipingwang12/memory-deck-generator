@@ -1,0 +1,849 @@
+# City: Edinburgh x 1437 to 1602 (the seat of the Stewart kings, to the Union of the Crowns). DRAFT 2026-12-04.
+# Area: City of Edinburgh council area (Old Town, Canongate, Holyrood, Leith, Newhaven, Cramond, Corstorphine,
+# Craigmillar, South Queensferry) plus Rosslyn Chapel and Musselburgh. Inchkeith (Fife) is OUT.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"). National events -> out_refs.
+# World-grid events -> world_refs (world cell year). Dates: memory pass + web check (23 searches; no unauthorised
+# book copies). Main sources: wikipedia.org (Timeline of Edinburgh history and articles per site), Canmore,
+# Historic Environment Scotland, National Library of Scotland, British History Online (burgh records), edinburghtrades.
+# Old Scots year (25 March new year, to 1599) -> the Common Era year of the day (Blackfriars grant, March 1566/7 -> 1567).
+# A work -> its first public appearance; a building -> start of work unless the text says "opens" or "finished".
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1437, peg: mug, confidence: high, source: "BHO: Edinburgh burgh records (24 Feb 1436/7)",
+     event: "Council ordinance: the common vennel is closed at the common cost, and each tenement is walled at the back and side",
+     scene: "Twelve chosen men pass round a MUG of common money and wall up the common vennel, tenement by tenement."}
+  - {year: 1440, peg: horse, confidence: medium, source: "HES; Undiscovered Scotland (1440s, Preston)",
+     event: "Craigmillar Castle: Sir William Preston builds the inner curtain wall round the tower (approximate)",
+     place: "Craigmillar Castle",
+     scene: "A cart HORSE hauls stone in a ring round Craigmillar tower as Preston's masons raise the curtain wall."}
+  - {year: 1440, peg: horse, confidence: high, source: "WP: Edinburgh Castle; Timeline of Edinburgh (Nov)",
+     event: "Black Dinner: the young Earl of Douglas and his brother are seized at a feast in David's Tower and beheaded",
+     place: "David's Tower",
+     scene: "A black HORSE gallops into the feast in David's Tower, and Crichton's men drag the boy Earl of Douglas and his brother out to die."}
+  - {year: 1450, peg: lasso, confidence: high, source: "WP: Edinburgh town walls",
+     event: "James II's charter lets the burgesses build a defensive wall, the King's Wall",
+     place: "south side of the High Street",
+     scene: "The burgesses throw a stone LASSO round the town on the ridge, and James II's charter makes it the King's Wall."}
+  - {year: 1457, peg: log, confidence: high, source: "WP: Edinburgh Castle; WP: Mons Meg",
+     event: "The great bombard Mons Meg, a gift from Burgundy, arrives at Edinburgh Castle",
+     place: "Edinburgh Castle",
+     scene: "Gunners roll a huge LOG of iron up the Castle Rock: Mons Meg, the Burgundian gift, comes to stay."}
+  - {year: 1464, peg: cherry, confidence: high, source: "WP: Edinburgh Castle",
+     event: "Edinburgh Castle: a new approach road up the rock is made for the royal guns",
+     place: "Edinburgh Castle",
+     scene: "A giant CHERRY rolls down the new castle road, wide enough at last for the royal gun train."}
+  - {year: 1472, peg: coin, confidence: high, source: "WP: Edinburgh town walls (28 April)",
+     event: "James III's charter orders houses on and outside the King's Wall to be pulled down",
+     place: "King's Wall",
+     scene: "James III flips a COIN, and the houses built against the King's Wall are pulled down to clear it."}
+  - {year: 1474, peg: car, confidence: medium, source: "WP: Edinburgh Castle (first record)",
+     event: "Edinburgh Castle: an armoury that makes guns is first recorded",
+     place: "Edinburgh Castle",
+     scene: "Smiths in the new castle armoury bolt a gun barrel onto a CAR chassis and wheel it out."}
+  - {year: 1479, peg: cowboy, confidence: high, source: "WP: Edinburgh Castle",
+     event: "Albany gets his guards drunk and escapes from David's Tower down a rope",
+     place: "David's Tower",
+     scene: "A COWBOY throws a rope up to David's Tower, and the Duke of Albany slides down past his drunken guards."}
+  - {year: 1482, peg: oven, confidence: high, source: "WP: Edinburgh Castle (22 July-29 Sept)",
+     event: "Albany and an English army trap James III in Edinburgh Castle for two months",
+     place: "Edinburgh Castle",
+     scene: "Albany's army seals James III inside Edinburgh Castle like bread in an OVEN for two summer months."}
+  - {year: 1482, peg: oven, confidence: medium, source: "randomscottishhistory (Golden Charter); ed.ac.uk (1482/3)",
+     event: "Golden Charter: James III makes the provost and bailies sheriffs inside the burgh",
+     place: "Old Tolbooth",
+     scene: "James III bakes a gold charter in an OVEN and hands it hot to the provost, now sheriff of his own town."}
+  - {year: 1511, peg: tattoo, confidence: medium, source: "WP: Craigmillar Castle (barony; c. outer court)",
+     event: "Craigmillar becomes a barony, and the outer courtyard wall is built",
+     place: "Craigmillar Castle",
+     scene: "Simon Preston gets a TATTOO of the new barony arms as masons wrap Craigmillar in its outer courtyard wall."}
+  - {year: 1514, peg: tower, confidence: medium, source: "BHO burgh extracts 1514 (17 March tax); Witchery",
+     event: "After Flodden, the council taxes every resident to pay for the new Flodden Wall",
+     place: "Grassmarket",
+     scene: "Each burgess drops coins into a TOWER-shaped box, and the council starts the Flodden Wall at the Grassmarket."}
+  - {year: 1514, peg: tower, confidence: medium, source: "WP: Edinburgh town walls",
+     event: "The West Port gate is built at the west end of the Grassmarket",
+     place: "West Port",
+     scene: "A gate TOWER rises at the end of the Grassmarket and closes the road west: the new West Port."}
+  - {year: 1515, peg: doll, confidence: medium, source: "WP: Edinburgh town walls (around)",
+     event: "The Bristo Port is built in the Flodden Wall near Greyfriars (approximate)",
+     place: "Bristo Port",
+     scene: "Masons wall a DOLL into the arch of the new Bristo Port as a gatekeeper beside Greyfriars."}
+  - {year: 1516, peg: dish, confidence: medium, source: "WP: Cowgate",
+     event: "The Cowgate Port gate is built in the town wall at St Mary's Wynd",
+     place: "Cowgate",
+     scene: "Drovers' cows must lick a DISH of salt at the new Cowgate Port before the gate lets them in."}
+  - {year: 1520, peg: nose, confidence: high, source: "WP: Cleanse the Causeway (30 April)",
+     event: "Cleanse the Causeway: Douglases drive the Hamiltons out of the High Street",
+     place: "High Street",
+     scene: "Angus's Douglases punch every Hamilton on the NOSE and sweep them down the High Street causeway."}
+  - {year: 1537, peg: mug, confidence: high, source: "WP: Janet Douglas, Lady Glamis (17 July)",
+     event: "Janet Douglas, Lady Glamis, is burnt for treason on the Castlehill",
+     place: "Castlehill",
+     scene: "Lady Glamis's poison MUG, the treason charge, burns with her on the Castlehill before her son's eyes."}
+  - {year: 1544, peg: warrior, confidence: high, source: "WP: Burning of Edinburgh (7 May)",
+     event: "Hertford's English army lands at Granton and burns Edinburgh, Holyrood Palace and the Abbey",
+     place: "Netherbow",
+     scene: "An English WARRIOR storms through the Netherbow with a torch, and Edinburgh and Holyrood burn for three days."}
+  - {year: 1544, peg: warrior, confidence: high, source: "WP: King's Wark; WP: Siege of Leith",
+     event: "The English take and burn Leith and loot the guns and shot of the King's Wark",
+     place: "King's Wark, Leith",
+     scene: "A WARRIOR rolls stolen cannonballs out of the King's Wark onto English ships, then sets Leith alight."}
+  - {year: 1544, peg: warrior, confidence: high, source: "WP: Craigmillar Castle (8 May)",
+     event: "English troops burn Craigmillar Castle the day after the sack of Edinburgh",
+     place: "Craigmillar Castle",
+     scene: "A mounted WARRIOR rides south from the burning town and throws his torch into Craigmillar's great hall."}
+  - {year: 1547, peg: rock, confidence: high, source: "WP: Siege of Leith (11 Sept); WP: Holyrood Abbey",
+     event: "After Pinkie the English army camps on Leith Links and damages Holyrood Abbey again",
+     place: "Leith Links",
+     scene: "English tents pin down Leith Links with a ROCK on each rope, and soldiers smash Holyrood Abbey's roof."}
+  - {year: 1548, peg: reef, confidence: high, source: "WP: Siege of Leith (16 June)",
+     event: "French troops land at Leith and begin to fortify the port with bastions",
+     place: "Leith",
+     scene: "French ships slip past the REEF into Leith, and Strozzi, carried in a chair, sets men digging bastions."}
+  - {year: 1548, peg: reef, confidence: high, source: "WP: Edinburgh Castle",
+     event: "Edinburgh Castle gets the Spur, an early Italian-style earthen bastion",
+     place: "Edinburgh Castle",
+     scene: "Engineers heap earth like a REEF in front of the castle gate and shape it into the angled Spur."}
+  - {year: 1559, peg: elbow, confidence: high, source: "WP: St Giles' Cathedral (29 June)",
+     event: "The army of the Lords of the Congregation enters Edinburgh without a fight",
+     place: "Netherbow Port",
+     scene: "The Lords of the Congregation ELBOW the guards aside at the gate and march into Edinburgh unopposed."}
+  - {year: 1560, peg: cheese, confidence: high, source: "WP: Siege of Leith (6-11 April)",
+     event: "Siege of Leith: the English camp at Restalrig and land their siege guns",
+     place: "Restalrig",
+     scene: "Grey of Wilton sets up camp at Restalrig and wedges his siege guns behind a wall of CHEESE wheels."}
+  - {year: 1560, peg: cheese, confidence: high, source: "WP: Leith; WP: Siege of Leith (7 May)",
+     event: "Siege of Leith: the English and Scots storm the walls with ladders that are too short",
+     place: "Leith walls",
+     scene: "Attackers stack CHEESE wheels under ladders that stop short of Leith's ramparts, and the assault fails."}
+  - {year: 1560, peg: cheese, confidence: medium, source: "WP: Siege of Leith (demolition order)",
+     event: "After the siege, Edinburgh townsfolk are ordered to level the ramparts of Leith",
+     place: "Leith",
+     scene: "Edinburgh townsfolk slice Leith's ramparts flat like a CHEESE until bastion and curtain are level with the ground."}
+  - {year: 1561, peg: jet, confidence: medium, source: "randomscottishhistory; BHO burgh extracts 1561",
+     event: "Robin Hood riot: apprentices break into the Tolbooth after the council bans the May game",
+     place: "Old Tolbooth",
+     scene: "A JET of apprentices in Robin Hood green blasts the Tolbooth door open with sledgehammers after the ban."}
+  - {year: 1562, peg: chain, confidence: medium, source: "WP: Old Tolbooth (6 Feb; OS year 1561)",
+     event: "The queen orders the Old Tolbooth pulled down, and the council builds a new tolbooth at St Giles'",
+     place: "St Giles'",
+     scene: "Workmen drag the Old Tolbooth's CHAIN of cells over to St Giles' and wall up a new tolbooth there."}
+  - {year: 1564, peg: cherry, confidence: high, source: "WP: Maiden (guillotine)",
+     event: "The provost and magistrates order the Maiden, a beheading machine",
+     place: "Mercat Cross",
+     scene: "The provost tests the new Maiden on a CHERRY, and the blade drops clean through it."}
+  - {year: 1565, peg: jelly, confidence: high, source: "Canmore: Leith, Tolbooth Wynd",
+     event: "Leith Tolbooth is finished with Queen Mary's arms on its front",
+     place: "Tolbooth Wynd, Leith",
+     scene: "Leith masons set Queen Mary's arms in JELLY-soft mortar over the door of their new tolbooth."}
+  - {year: 1565, peg: jelly, confidence: medium, source: "electricscotland Leith history; Leith pleading",
+     event: "Edinburgh gets the superiority of Leith from Queen Mary in return for a loan",
+     place: "Leith",
+     scene: "Queen Mary pledges Leith to Edinburgh on a plate of JELLY for ten thousand merks."}
+  - {year: 1566, peg: judge, confidence: high, source: "WP: David Rizzio (9 March)",
+     event: "David Rizzio is stabbed to death in the queen's supper room at Holyroodhouse",
+     place: "Holyroodhouse",
+     scene: "A JUDGE in black leads the lords who drag Rizzio from Mary's supper table and stab him to death."}
+  - {year: 1566, peg: judge, confidence: high, source: "WP: Craigmillar Castle (Nov-Dec)",
+     event: "Craigmillar Bond: nobles at Craigmillar Castle agree to get rid of Darnley",
+     place: "Craigmillar Castle",
+     scene: "A JUDGE in Craigmillar Castle seals the nobles' secret bond to remove Darnley while Queen Mary recovers upstairs."}
+  - {year: 1571, peg: cat, confidence: high, source: "WP: Marian civil war; WP: Edinburgh town walls",
+     event: "Lang Siege begins: Kirkcaldy holds the Castle for Mary, and Morton's men besiege the town",
+     place: "Edinburgh Castle",
+     scene: "Kirkcaldy, like a CAT on a wall, holds the Castle Rock for Mary while Morton's men ring the town."}
+  - {year: 1571, peg: cat, confidence: high, source: "WP: Edinburgh town walls; Canmore: Netherbow Port",
+     event: "The Netherbow Port is rebuilt with a clock tower and a stone spire",
+     place: "Netherbow Port",
+     scene: "A CAT climbs the new clock spire of the rebuilt Netherbow Port and sits on the hour hand."}
+  - {year: 1571, peg: cat, confidence: high, source: "WP: Holyrood Palace (25 July)",
+     event: "Kirkcaldy's guns in Blackfriars Yard bombard the king's men inside Holyroodhouse",
+     place: "Blackfriars Yard",
+     scene: "Kirkcaldy's gunners fire a howling CAT from the cannon in Blackfriars Yard into the king's men at Holyrood."}
+  - {year: 1571, peg: cat, confidence: medium, source: "WP: Old Tolbooth (October, chronicle)",
+     event: "During the siege the tower of the Old Tolbooth is taken down",
+     place: "Old Tolbooth",
+     scene: "Soldiers knock down the Old Tolbooth's tower stone by stone to free a CAT stuck on top."}
+  - {year: 1571, peg: cat, confidence: medium, source: "WP: Marian civil war (10 June)",
+     event: "Queen's men and king's men fight at the Gallow Hill of Leith",
+     place: "Shrubhill, Leith",
+     scene: "Queen's men and king's men scrap like an alley CAT fight under the gallows on the Gallow Hill of Leith."}
+  - {year: 1572, peg: coin, confidence: high, source: "WP: Edinburgh Castle; WP: Marian civil war",
+     event: "A truce in July lifts the blockade of the town during the Lang Siege",
+     place: "High Street",
+     scene: "English envoys toss a COIN between the Castle and the town, and the truce opens the High Street again."}
+  - {year: 1572, peg: coin, confidence: medium, source: "WP: Merchiston Tower; WP: Marian civil war",
+     event: "The Castle garrison attacks Merchiston Tower, held for the king",
+     place: "Merchiston Tower",
+     scene: "Castle gunners fire a ball the size of a giant COIN into Merchiston Tower, and it stays in the wall."}
+  - {year: 1573, peg: comb, confidence: high, source: "WP: Edinburgh Castle (1 January)",
+     event: "The truce ends, and Kirkcaldy's Castle guns bombard the town",
+     place: "Old Fishmarket Close",
+     scene: "Castle cannonballs rake the closes of the High Street like a COMB when the truce ends on New Year's Day."}
+  - {year: 1573, peg: comb, confidence: high, source: "WP: St Cuthbert's Church (17 January)",
+     event: "Castle defenders set fire to St Cuthbert's Church, held by Morton's troops",
+     place: "St Cuthbert's Church",
+     scene: "A raider from the Castle drags a burning COMB of thatch across St Cuthbert's roof, and Morton's men flee."}
+  - {year: 1573, peg: comb, confidence: high, source: "WP: Marian civil war (17-28 May)",
+     event: "English guns batter the Castle for twelve days, and Kirkcaldy surrenders",
+     place: "Edinburgh Castle",
+     scene: "Drury's English batteries shatter David's Tower, and Kirkcaldy waves a white COMB from the ruins to surrender."}
+  - {year: 1573, peg: comb, confidence: high, source: "WP: Mercat Cross; WP: James Mosman (3 Aug)",
+     event: "Kirkcaldy of Grange and the goldsmith James Mosman are hanged at the Mercat Cross",
+     place: "Mercat Cross",
+     scene: "The hangman combs Kirkcaldy's hair with a COMB before he and Mosman, the queen's coiner, hang at the Mercat Cross."}
+  - {year: 1573, peg: comb, confidence: high, source: "WP: Edinburgh Castle (1573-1588)",
+     event: "Regent Morton begins the Half Moon Battery on the ruins of David's Tower",
+     place: "Edinburgh Castle",
+     scene: "Morton's masons build the Half Moon Battery round the broken tower in the curve of a giant COMB."}
+  - {year: 1581, peg: foot, confidence: high, source: "WP: Maiden (guillotine)",
+     event: "Regent Morton is beheaded by the Maiden, the machine he brought to the town",
+     place: "Mercat Cross",
+     scene: "Morton puts his FOOT on the step of the Maiden he once paid for, and its blade takes his head."}
+  - {year: 1583, peg: foam, confidence: high, source: "WP: Incorporated Trades of Edinburgh",
+     event: "The Act of Sett: James VI's decree gives six craft deacons full seats on the town council",
+     place: "Old Tolbooth",
+     scene: "James VI blows the FOAM off the merchants' ale and gives six craft deacons full seats on the council."}
+  - {year: 1584, peg: fairy, confidence: high, source: "WP: Edinburgh Castle (Schaw)",
+     event: "Edinburgh Castle: William Schaw finishes the upper parts of the new gatehouse",
+     place: "Portcullis Gate",
+     scene: "A FAIRY sets the last carved stone on top of Schaw's new castle gatehouse over the portcullis."}
+  - {year: 1588, peg: fife, confidence: medium, source: "WP: Timeline of Edinburgh history",
+     event: "Over seven hundred merchants and seven hundred craftsmen enlist to defend the town against the Armada",
+     place: "Burgh Muir",
+     scene: "A FIFE player marches merchants and craftsmen onto the Burgh Muir to drill against the Spanish Armada."}
+  - {year: 1591, peg: boot, confidence: high, source: "WP: Raid of Holyrood (27 December)",
+     event: "Raid of Holyrood: the Earl of Bothwell and his men attack the palace at night",
+     place: "Holyroodhouse",
+     scene: "Bothwell kicks in the Holyroodhouse door with his BOOT at night, but the king's guard drives him off."}
+  - {year: 1591, peg: boot, confidence: high, source: "WP: Canongate Tolbooth",
+     event: "Canongate Tolbooth is built, the burgh's courthouse and prison",
+     place: "Canongate",
+     scene: "Bellenden plants a giant BOOT on the Canongate and turns it into the turreted Canongate Tolbooth."}
+  - {year: 1593, peg: palm, confidence: high, source: "WP: Raid of Holyrood (24 July)",
+     event: "Bothwell in disguise slips into Holyroodhouse and forces his way into the king's bedchamber",
+     place: "Holyroodhouse",
+     scene: "Bothwell hides behind a potted PALM in Holyroodhouse, then bursts into the king's bedchamber."}
+  - {year: 1594, peg: bear, confidence: medium, source: "WP: Siege of Leith; WP: Timeline of Edinburgh",
+     event: "Bothwell's men repair the old Leith ramparts but fail to take the town",
+     place: "Leith",
+     scene: "Bothwell's men patch Leith's ramparts, but a BEAR of a town militia chases them away from Edinburgh."}
+  - {year: 1596, peg: peach, confidence: high, source: "WP: St Giles'; clan-forbes.org (17 December)",
+     event: "A tumult at St Giles' and the Tolbooth: an armed crowd confronts James VI",
+     place: "St Giles'",
+     scene: "Thousands pour out of St Giles' and hurl a PEACH at the Tolbooth window while James VI sits in council."}
+  - {year: 1600, peg: sauce, confidence: medium, source: "Search: Executed Today; Tudor Society (19 Nov)",
+     event: "The embalmed bodies of the Earl of Gowrie and his brother are hanged and quartered at the Mercat Cross",
+     place: "Mercat Cross",
+     scene: "The hangman pours SAUCE over the embalmed Gowrie brothers, then hangs and quarters their bodies at the Mercat Cross."}
+  # science
+  - {year: 1479, peg: cowboy, confidence: medium, source: "WP: Timeline of Edinburgh history",
+     event: "A hospital is set up in Leith Wynd",
+     place: "Leith Wynd",
+     scene: "A COWBOY carries the sick down Leith Wynd to the new hospital and lays them on its first beds."}
+  - {year: 1493, peg: palm, confidence: high, source: "WP: Holyrood Abbey (Bellenden)",
+     event: "Abbot Bellenden builds a toll bridge over the Water of Leith, Bellenden's Bridge",
+     place: "Water of Leith",
+     scene: "Abbot Bellenden holds out his PALM for a toll from every cart on his new bridge over the Water of Leith."}
+  - {year: 1505, peg: seal, confidence: high, source: "WP: Royal College of Surgeons of Edinburgh",
+     event: "The town council's seal of cause incorporates the barber-surgeons, later the Royal College of Surgeons",
+     place: "Old Tolbooth",
+     scene: "A SEAL in a barber's apron presses the council's seal of cause, and the surgeons become a craft."}
+  - {year: 1555, peg: lily, confidence: high, source: "WP: Trinity House of Leith (stone 1555)",
+     event: "The mariners of Leith build their hospital, Trinity House, in the Kirkgate",
+     place: "Kirkgate, Leith",
+     scene: "Leith sailors carve a LILY on the foundation stone of Trinity House, their hospital for old seamen."}
+  - {year: 1567, peg: jockey, confidence: high, source: "WP: Trinity College Kirk (November)",
+     event: "Regent Moray gives Trinity Hospital and its lands to the town for the poor",
+     place: "Trinity Hospital",
+     scene: "A JOCKEY rides Moray's grant to Provost Preston, and the town takes over Trinity Hospital."}
+  - {year: 1591, peg: boot, confidence: medium, source: "OS Name Book via Canmore search (Greenside)",
+     event: "The old Carmelite site at Greenside becomes a hospital for lepers",
+     place: "Greenside",
+     scene: "Lepers leave one BOOT each in a row at the door of the new Greenside hospital in the ruined friary."}
+  - {year: 1597, peg: pig, confidence: high, source: "WP: Musselburgh",
+     event: "Musselburgh's old bridge over the Esk is rebuilt with a third arch",
+     place: "Musselburgh",
+     scene: "A PIG trots over the third arch, new on the old Musselburgh bridge across the Esk."}
+  # religion
+  - {year: 1441, peg: radio, confidence: medium, source: "WP: List of monastic houses (1 March 1440/1)",
+     event: "A Carmelite friary is founded at South Queensferry",
+     place: "South Queensferry",
+     scene: "A RADIO plays plainsong in the new Carmelite friary at Queensferry, by the ferry pier."}
+  - {year: 1446, peg: roach, confidence: medium, source: "WP: Rosslyn Chapel (charter from Rome)",
+     event: "Rosslyn: William Sinclair gets a charter from Rome to found a collegiate chapel",
+     place: "Roslin",
+     scene: "A ROACH carries the papal charter from Rome to Roslin, and Sinclair may found his collegiate chapel."}
+  - {year: 1455, peg: lily, confidence: high, source: "WP: St Giles' Cathedral (Preston Aisle)",
+     event: "St Giles': the town council starts the Preston Aisle",
+     place: "St Giles'",
+     scene: "The council lays a stone LILY in St Giles' floor where the Preston Aisle begins."}
+  - {year: 1458, peg: wolf, confidence: disputed, source: "WP: Greyfriars Kirk (1453 or 1458)",
+     event: "Observant Franciscans settle at the Grassmarket, the Greyfriars friary",
+     place: "Grassmarket",
+     scene: "A WOLF lies down at the friars' feet as the Grey Friars settle at the corner of the Grassmarket."}
+  - {year: 1460, peg: cheese, confidence: high, source: "WP: Trinity College Kirk",
+     event: "Mary of Guelders founds Trinity College Kirk and its hospital",
+     place: "Trinity College Kirk",
+     scene: "Mary of Guelders sets a CHEESE on the altar for the poor of her new Trinity College Kirk and hospital."}
+  - {year: 1460, peg: cheese, confidence: high, source: "WP: St Giles' Cathedral (Hoerhen)",
+     event: "St Giles': the Great Bell is cast in Flanders with the arms of Guelders",
+     place: "St Giles'",
+     scene: "Flemish founders pour the Great Bell of St Giles' into a mould shaped like a Dutch CHEESE."}
+  - {year: 1463, peg: gem, confidence: medium, source: "WP: St Giles' (dendro 1460-1467)",
+     event: "St Giles': the crown steeple is built on the tower (approximate)",
+     place: "St Giles'",
+     scene: "Masons set a GEM on the top of the new crown steeple of St Giles'."}
+  - {year: 1462, peg: chain, confidence: high, source: "WP: Trinity College Kirk (25 March)",
+     event: "Mary of Guelders' charter sets out the rules of Trinity College",
+     place: "Trinity College Kirk",
+     scene: "Mary of Guelders hangs her charter on a gold CHAIN in Trinity College, and the canons read its rules."}
+  - {year: 1467, peg: jockey, confidence: high, source: "WP: St Giles' Cathedral (Feb 1467)",
+     event: "St Giles' becomes a collegiate church with a provost and canons",
+     place: "St Giles'",
+     scene: "A papal JOCKEY gallops in with Paul II's bull, and St Giles' gets a provost and sixteen canons."}
+  - {year: 1470, peg: goose, confidence: high, source: "WP: St Giles' Cathedral",
+     event: "The pope frees St Giles' from the Bishop of St Andrews",
+     place: "St Giles'",
+     scene: "A GOOSE carries the Bishop of St Andrews' key out of St Giles', now free of his control."}
+  - {year: 1477, peg: cake, confidence: high, source: "HES: St Triduana's Chapel (c. 1477)",
+     event: "Restalrig: James III endows a royal chapel, the hexagonal St Triduana's Aisle",
+     place: "Restalrig",
+     scene: "James III cuts a six-sided CAKE, the plan of his new St Triduana's chapel at Restalrig."}
+  - {year: 1483, peg: foam, confidence: high, source: "WP: South Leith Parish Church",
+     event: "South Leith: St Mary's chapel, later the parish church, is built",
+     place: "Kirkgate, Leith",
+     scene: "Sea FOAM washes up the Kirkgate as Leith masons raise St Mary's chapel."}
+  - {year: 1487, peg: fox, confidence: high, source: "HES: Restalrig collegiate church (papal 1487)",
+     event: "Restalrig church becomes a collegiate church, the Deanery of Restalrig",
+     place: "Restalrig",
+     scene: "A FOX in a dean's hood leads the new college of priests into Restalrig church."}
+  - {year: 1487, peg: fox, confidence: medium, source: "WP: South Leith Parish Church",
+     event: "St Mary's chapel in South Leith is dedicated",
+     place: "Kirkgate, Leith",
+     scene: "A FOX sprinkles holy water on the new walls as St Mary's in South Leith is dedicated."}
+  - {year: 1493, peg: palm, confidence: high, source: "WP: Holyrood Abbey (Bellenden)",
+     event: "Abbot Bellenden builds St Ninian's chapel in North Leith",
+     place: "North Leith",
+     scene: "Bellenden plants a PALM by the river and builds St Ninian's chapel beside it in North Leith."}
+  - {year: 1503, peg: sumo, confidence: medium, source: "WP: Burgh Muir (c.)",
+     event: "A chapel of St Roque, saint of the plague-stricken, is built on the Burgh Muir (approximate)",
+     place: "Burgh Muir",
+     scene: "A SUMO wrestler carries plague victims to the new chapel of St Roque on the Burgh Muir."}
+  - {year: 1512, peg: tongue, confidence: high, source: "WP: Sciennes; WP: Burgh Muir",
+     event: "Sir John Crawfurd builds a chapel of the two Saint Johns on the Burgh Muir",
+     place: "Sciennes",
+     scene: "Crawfurd sticks out his TONGUE at the plague and builds a chapel to the two Saint Johns on the muir."}
+  - {year: 1513, peg: tomb, confidence: high, source: "WP: St Giles'; WP: Walter Chepman",
+     event: "St Giles': the Chepman Aisle, founded by the printer Walter Chepman, is consecrated",
+     place: "St Giles'",
+     scene: "Chepman prints his own name on the TOMB slab of the aisle he builds in St Giles'."}
+  - {year: 1517, peg: dog, confidence: high, source: "WP: Sciennes; WP: Burgh Muir",
+     event: "Widows of Flodden found the Dominican convent of St Catherine of Siena at Sciennes",
+     place: "Sciennes",
+     scene: "Flodden widows and a faithful DOG walk to the Burgh Muir and found St Catherine's convent at Sciennes."}
+  - {year: 1518, peg: dove, confidence: high, source: "WP: St Giles' Cathedral",
+     event: "St Giles': the finished Holy Blood Aisle is given to the Confraternity of the Holy Blood",
+     place: "St Giles'",
+     scene: "A DOVE carries a drop of holy blood into the new Lauder aisle, given to its confraternity."}
+  - {year: 1520, peg: nose, confidence: high, source: "Canmore: Greenside Carmelite friary",
+     event: "The magistrates give Greenside to the Carmelite friars for a friary",
+     place: "Greenside",
+     scene: "The bailies lead the Carmelites by the NOSE up to Greenside and give them the old playfield."}
+  - {year: 1531, peg: moth, confidence: high, source: "WP: Trinity College Kirk (8 April)",
+     event: "Trinity College's provost hires the mason Robert Dennis to finish the church for life",
+     place: "Trinity College Kirk",
+     scene: "A MOTH eats the old contract, and Dennis signs to work on Trinity College Kirk for life."}
+  - {year: 1534, peg: hammer, confidence: high, source: "thereformation.info; WP martyrs list (26/27 Aug)",
+     event: "Protestants David Stratton and Norman Gourlay are burnt at the Rood of Greenside",
+     place: "Rood of Greenside",
+     scene: "A HAMMER nails the heresy charge to the stake at Greenside where Stratton and Gourlay burn."}
+  - {year: 1539, peg: map, confidence: medium, source: "search: Foxe; Knox works (28 Feb-1 Mar)",
+     event: "Thomas Forret and other Protestants are burnt for heresy on the Castlehill",
+     place: "Castlehill",
+     scene: "Forret's MAP of the gospel in Scots burns with him on the Castlehill fire."}
+  - {year: 1540, peg: horse, confidence: medium, source: "WP: Edinburgh Castle",
+     event: "St Mary's church in Edinburgh Castle becomes an armoury",
+     place: "Edinburgh Castle",
+     scene: "A war HORSE stands at the altar of St Mary's in the Castle, now a store for guns and armour."}
+  - {year: 1541, peg: radio, confidence: high, source: "WP: Magdalen Chapel (1541-1544)",
+     event: "Building of the Magdalen Chapel and almshouse in the Cowgate begins",
+     place: "Cowgate",
+     scene: "Janet Rynd tunes a RADIO to her late husband's wish and starts the Magdalen Chapel in the Cowgate."}
+  - {year: 1550, peg: lasso, confidence: medium, source: "WP: St Cuthbert's (Ales, 1550)",
+     event: "St Cuthbert's is rebuilt after the English sack, the 'new parish church' (approximate)",
+     place: "St Cuthbert's Church",
+     scene: "Masons LASSO the burnt walls of St Cuthbert's and pull up the new parish church below the Castle."}
+  - {year: 1552, peg: lion, confidence: high, source: "WP: St Giles'; WP: Andrew Mansioun (1552-1554)",
+     event: "St Giles': Robert Fendour and Andrew Mansioun carve new choir stalls",
+     place: "St Giles'",
+     scene: "Mansioun carves a LION on each new choir stall in St Giles'."}
+  - {year: 1555, peg: lily, confidence: high, source: "WP: St Giles' Cathedral (October)",
+     event: "The town council burns English Protestant books outside St Giles'",
+     place: "St Giles'",
+     scene: "Bailies toss English gospel books on a fire outside St Giles', and the ashes fall on a LILY."}
+  - {year: 1557, peg: log, confidence: high, source: "WP: St Giles' Cathedral (July)",
+     event: "The statue of St Giles is stolen, drowned in the Nor Loch and burnt",
+     place: "Nor Loch",
+     scene: "Reformers float St Giles' wooden statue like a LOG in the Nor Loch, then burn it."}
+  - {year: 1558, peg: wolf, confidence: high, source: "Knox, History; openvirtualworlds (1 Sept)",
+     event: "St Giles' Day riot: a crowd smashes the borrowed saint's image in the procession",
+     place: "High Street",
+     scene: "A WOLF of a crowd snatches the saint's image from the St Giles' Day procession and smashes it on the causeway."}
+  - {year: 1559, peg: elbow, confidence: high, source: "WP: Greyfriars Kirk (June); WP: monastic houses",
+     event: "A mob sacks the Greyfriars and Blackfriars friaries",
+     place: "Grassmarket",
+     scene: "A rioter puts his ELBOW through the Greyfriars' windows, and the mob strips the friaries bare."}
+  - {year: 1559, peg: elbow, confidence: high, source: "WP: Holyrood Abbey",
+     event: "A mob destroys the altars of Holyrood Abbey",
+     place: "Holyrood Abbey",
+     scene: "A Reformer smashes Holyrood Abbey's altar stones with his ELBOW while others loot the church."}
+  - {year: 1559, peg: elbow, confidence: high, source: "WP: St Giles' (29 June); WP: Timeline",
+     event: "John Knox first preaches in St Giles', and the council makes him its minister",
+     place: "St Giles'",
+     scene: "Knox leans an ELBOW on the pulpit of St Giles' and preaches; the council names him minister."}
+  - {year: 1560, peg: cheese, confidence: high, source: "WP: Restalrig (December)",
+     event: "Restalrig collegiate church is ordered to be pulled down as a place of idolatry",
+     place: "Restalrig",
+     scene: "Reformers cut Restalrig kirk into pieces like a CHEESE after the order to pull it down."}
+  - {year: 1561, peg: jet, confidence: high, source: "WP: St Giles' Cathedral",
+     event: "St Giles' kirkyard is closed to burials",
+     place: "St Giles'",
+     scene: "A gravedigger turns a JET of water on the full kirkyard of St Giles', and burials stop there."}
+  - {year: 1565, peg: jelly, confidence: high, source: "WP: Greyfriars Kirk",
+     event: "The last Greyfriars buildings are pulled down for stone for the New Tolbooth",
+     place: "Greyfriars",
+     scene: "Carters wobble the Greyfriars' stones like JELLY up the hill to build the New Tolbooth."}
+  - {year: 1567, peg: jockey, confidence: high, source: "WP: monastic houses (13 March 1566/7)",
+     event: "The Blackfriars' site is granted to the magistrates and town council",
+     place: "Blackfriars",
+     scene: "A JOCKEY drops the deed of the Blackfriars' land on the council table."}
+  - {year: 1567, peg: jockey, confidence: high, source: "WP: Sciennes",
+     event: "The Sciennes convent is destroyed and its nuns are dispersed",
+     place: "Sciennes",
+     scene: "A JOCKEY on a Reformer's horse rides through St Catherine's convent, and the Sciennes nuns scatter."}
+  - {year: 1570, peg: goose, confidence: high, source: "WP: Holyrood Abbey (1570-1573); WP: Holyrood Palace",
+     event: "Holyrood Abbey: the ruined choir and transepts are pulled down and an east gable closes the nave",
+     place: "Holyrood Abbey",
+     scene: "A GOOSE flies through the gap as masons pull down Holyrood's choir and wall up the nave's east end."}
+  - {year: 1572, peg: coin, confidence: high, source: "WP: St Giles' Cathedral (9 November)",
+     event: "John Knox preaches his last sermon in St Giles'",
+     place: "St Giles'",
+     scene: "The weak old Knox drops his last COIN into the plate after his final sermon in St Giles'."}
+  - {year: 1581, peg: foot, confidence: medium, source: "WP: St Giles' Cathedral (around)",
+     event: "St Giles' is split by walls into the East Kirk and the Great Kirk (approximate)",
+     place: "St Giles'",
+     scene: "A giant FOOT stamps a wall into the middle of St Giles', and one church becomes the East and Great Kirks."}
+  - {year: 1584, peg: fairy, confidence: high, source: "WP: Trinity College Kirk; WP: Greyfriars Kirk",
+     event: "The council divides the town into four parishes; Trinity College Kirk serves the north-east",
+     place: "Trinity College Kirk",
+     scene: "A FAIRY cuts the town map into four parishes and gives the north-east quarter to Trinity College Kirk."}
+  - {year: 1592, peg: piano, confidence: high, source: "WP: Rosslyn Chapel",
+     event: "Rosslyn Chapel's altars are destroyed",
+     place: "Roslin",
+     scene: "Reformers drop a PIANO on Rosslyn's altars and break them to pieces."}
+  - {year: 1593, peg: palm, confidence: high, source: "WP: St Cuthbert's Church",
+     event: "St Cuthbert's gets the 'Little Kirk' extension, a rebuilt steeple and a slate roof",
+     place: "St Cuthbert's Church",
+     scene: "A PALM leaf of thatch blows off St Cuthbert's as slaters roof the new Little Kirk."}
+  - {year: 1598, peg: beehive, confidence: high, source: "WP: St Giles'; WP: Greyfriars Kirk",
+     event: "Edinburgh is split into four parishes; the West or Tolbooth Kirk opens in St Giles'",
+     place: "St Giles'",
+     scene: "St Giles' becomes a BEEHIVE of four parishes, and the new Tolbooth Kirk buzzes in its upper storey."}
+  - {year: 1599, peg: pipe, confidence: high, source: "WP: Corstorphine Old Parish Church; WP: Gogar",
+     event: "Gogar parish is joined to Corstorphine, and Gogar church closes",
+     place: "Corstorphine",
+     scene: "The Gogar minister knocks out his PIPE, locks the church, and walks his flock to Corstorphine."}
+  - {year: 1601, peg: soda, confidence: high, source: "WP: Greyfriars Kirk",
+     event: "The council decides to build a new church in the Greyfriars burial ground",
+     place: "Greyfriars",
+     scene: "The councillors toast with SODA over a plan to build a new kirk in the Greyfriars burial ground."}
+  - {year: 1602, peg: sun, confidence: high, source: "WP: Greyfriars Kirk; Undiscovered Scotland",
+     event: "Building of Greyfriars Kirk begins under Clement Russell",
+     place: "Greyfriars",
+     scene: "Under a hot SUN, Clement Russell's masons lay the first stones of Greyfriars Kirk among the graves."}
+  # arts
+  - {year: 1454, peg: lawyer, confidence: medium, source: "WP: Merchiston Tower (around)",
+     event: "Alexander Napier builds Merchiston Tower (approximate)",
+     place: "Merchiston",
+     scene: "A LAWYER draws up the deeds as Alexander Napier's masons raise Merchiston Tower."}
+  - {year: 1470, peg: goose, confidence: medium, source: "WP: John Knox House",
+     event: "The house later called John Knox House is built on the High Street (approximate)",
+     place: "Netherbow",
+     scene: "A GOOSE nests on the wooden gallery of the new house by the Netherbow, later John Knox House."}
+  - {year: 1501, peg: soda, confidence: high, source: "WP: Holyrood Palace (1501-1505)",
+     event: "James IV begins a Gothic palace beside Holyrood Abbey",
+     place: "Holyrood",
+     scene: "James IV pops a SODA bottle to start his new palace next to Holyrood Abbey."}
+  - {year: 1508, peg: sofa, confidence: high, source: "NLS: first dated Scottish book (4 April)",
+     event: "Chepman and Myllar print The Complaint of the Black Knight, the first dated book in Scotland",
+     place: "Cowgate",
+     scene: "Myllar pulls the first dated Scottish book off the press and sinks onto a SOFA to read the Black Knight."}
+  - {year: 1510, peg: dice, confidence: high, source: "HES; SCARF dendrochronology (felled 1509/10)",
+     event: "Edinburgh Castle: the hammerbeam roof of James IV's Great Hall is built",
+     place: "Edinburgh Castle",
+     scene: "Carpenters roll DICE for who climbs the new hammerbeam roof of the castle's Great Hall."}
+  - {year: 1510, peg: dice, confidence: high, source: "WP: Walter Chepman",
+     event: "Chepman's press prints the Aberdeen Breviary",
+     place: "Cowgate",
+     scene: "Chepman throws DICE marked with saints' days and prints the Aberdeen Breviary."}
+  - {year: 1512, peg: tongue, confidence: high, source: "WP: Holyrood Palace",
+     event: "A lion house and menagerie are built in the Holyrood palace gardens",
+     place: "Holyrood",
+     scene: "The king's lion licks its keeper with a rough TONGUE in the new lion house at Holyrood."}
+  - {year: 1520, peg: nose, confidence: medium, source: "WP: St Giles' (around)",
+     event: "The Fetternear Banner is made for the Holy Blood confraternity of St Giles' (approximate)",
+     place: "St Giles'",
+     scene: "Embroiderers stitch Christ's bleeding wounds, and a red NOSE on a mourner, into the Fetternear Banner."}
+  - {year: 1528, peg: knife, confidence: high, source: "WP: Holyrood Palace (1528-1536)",
+     event: "James V begins the north-west tower of Holyrood Palace",
+     place: "Holyrood",
+     scene: "James V cuts the turf with a KNIFE where his new north-west tower at Holyrood will stand."}
+  - {year: 1529, peg: knob, confidence: medium, source: "WP: Moubray House",
+     event: "Andrew Moubray builds the back-land of Moubray House in Trunk's Close (approximate)",
+     place: "Trunk's Close",
+     scene: "Moubray turns a brass KNOB, and the new back-land of his house opens on Trunk's Close."}
+  - {year: 1550, peg: lasso, confidence: high, source: "WP: Gladstone's Land; Canmore",
+     event: "The tenement later called Gladstone's Land is built in the Lawnmarket",
+     place: "Lawnmarket",
+     scene: "Builders LASSO six storeys together into the new Lawnmarket tenement, later Gladstone's Land."}
+  - {year: 1554, peg: lawyer, confidence: high, source: "WP: A Satire of the Three Estates (14 August)",
+     event: "Lyndsay's Satire of the Three Estates is played on the Greenside playfield",
+     place: "Greenside",
+     scene: "A crooked LAWYER struts across the Greenside stage in Lyndsay's Satire, and the watching clergy fume."}
+  - {year: 1559, peg: elbow, confidence: high, source: "WP: Holyrood Palace (May)",
+     event: "Mary of Guise puts a new Flemish altarpiece in the Holyrood chapel royal",
+     place: "Holyroodhouse",
+     scene: "Mansioun nudges the new Flemish altarpiece into its frame with his ELBOW in Holyrood's chapel royal."}
+  - {year: 1565, peg: jelly, confidence: medium, source: "WP: Craig House, Edinburgh",
+     event: "Old Craig House is rebuilt (date stone)",
+     place: "Craiglockhart",
+     scene: "A mason presses the date stone into JELLY-soft mortar over the door of Old Craig House."}
+  - {year: 1570, peg: goose, confidence: high, source: "Canmore: Huntly House (Acheson)",
+     event: "John Acheson joins three Canongate tenements into one house, later Huntly House",
+     place: "Canongate",
+     scene: "A GOOSE waddles through three Canongate tenements that Acheson joins into one house."}
+  - {year: 1570, peg: goose, confidence: high, source: "WP: St Giles' Cathedral",
+     event: "St Giles': Murdoch Walker and John Ryotell make Regent Moray's monument",
+     place: "St Giles'",
+     scene: "A stone GOOSE guards the brass plaque on Regent Moray's new monument in St Giles'."}
+  - {year: 1576, peg: cage, confidence: high, source: "WP: Thomas Bassendyne",
+     event: "Thomas Bassandyne prints the New Testament, the first printed in Scotland",
+     place: "Netherbow",
+     scene: "Bassandyne frees the New Testament from a CAGE of type at his Netherbow press, the first in Scotland."}
+  - {year: 1579, peg: cowboy, confidence: high, source: "WP: Thomas Bassendyne",
+     event: "The Bassandyne Bible, the first complete Bible printed in Scotland, appears",
+     place: "Netherbow",
+     scene: "A COWBOY rides into every parish with a copy of the new Bassandyne Bible on his saddle."}
+  - {year: 1590, peg: bees, confidence: medium, source: "WP: John MacMorran; WP: Timeline (c.)",
+     event: "Bailie John MacMorran builds Riddle's Court off the Lawnmarket (approximate)",
+     place: "Lawnmarket",
+     scene: "BEES swarm round MacMorran's new courtyard house off the Lawnmarket, the richest in town."}
+  - {year: 1590, peg: bees, confidence: medium, source: "WP: Lauriston Castle (around)",
+     event: "Archibald Napier rebuilds Lauriston Castle as a tower house (approximate)",
+     place: "Lauriston",
+     scene: "BEES hum in the garden as Napier's new tower house rises on the ruins of Lauriston."}
+  - {year: 1590, peg: bees, confidence: medium, source: "WP: St Giles' Cathedral",
+     event: "Twenty-one weather vanes are put on the crown steeple of St Giles'",
+     place: "St Giles'",
+     scene: "Twenty-one weather vanes swing on St Giles' crown steeple and scatter a swarm of BEES."}
+  - {year: 1598, peg: beehive, confidence: medium, source: "WP: Royal Mile (July)",
+     event: "High School scholars put on a satirical play at the Tolbooth",
+     place: "Old Tolbooth",
+     scene: "Schoolboys stage a satire at the Tolbooth and poke a BEEHIVE dressed as a bailie."}
+  - {year: 1602, peg: sun, confidence: high, source: "WP: A Satire of the Three Estates",
+     event: "Robert Charteris prints the full text of Lyndsay's Satire of the Three Estates",
+     place: "High Street",
+     scene: "Charteris dries the first full printed Satire of the Three Estates in the SUN outside his shop."}
+  # economy
+  - {year: 1451, peg: wallet, confidence: medium, source: "WP: Timeline of Edinburgh history",
+     event: "The Incorporation of Skinners is first recorded",
+     place: "Old Town",
+     scene: "A skinner stitches a fur WALLET, and the Skinners' craft appears in the town records."}
+  - {year: 1457, peg: log, confidence: medium, source: "WP: Timeline of Edinburgh history",
+     event: "The deacon of the goldsmiths begins to assay and mark gold and silver work",
+     place: "High Street",
+     scene: "The goldsmiths' deacon stamps his mark on a silver cup on a chopping LOG after the assay."}
+  - {year: 1459, peg: elbow, confidence: medium, source: "WP: King's Wark (June)",
+     event: "Leith: roof tiles arrive for the King's Wark, the royal store and arsenal",
+     place: "King's Wark, Leith",
+     scene: "Workmen pass roof tiles ELBOW to ELBOW up a ladder onto the King's Wark at Leith."}
+  - {year: 1474, peg: car, confidence: medium, source: "WP: Timeline of Edinburgh history",
+     event: "The furriers and tailors become incorporated crafts",
+     place: "Old Town",
+     scene: "Tailors and furriers pile into one CAR and drive to get their seal of cause."}
+  - {year: 1475, peg: eagle, confidence: high, source: "edinburghtrades: Wrights and Masons (15 Oct)",
+     event: "The wrights and masons get their seal of cause from the town council",
+     place: "St Giles'",
+     scene: "An EAGLE drops the council's seal of cause onto the joint altar of the wrights and masons."}
+  - {year: 1475, peg: eagle, confidence: medium, source: "WP: Timeline of Edinburgh history",
+     event: "The websters, the weavers' craft, are incorporated",
+     place: "Old Town",
+     scene: "An EAGLE weaves its nest on a loom, and the websters become an incorporated craft."}
+  - {year: 1477, peg: cake, confidence: high, source: "WP: Royal Mile; WP: Grassmarket",
+     event: "James III's charter fixes the town's market places, the Grassmarket among them",
+     place: "Grassmarket",
+     scene: "James III cuts the town like a CAKE: here the cattle market in the Grassmarket, there the cloth stalls."}
+  - {year: 1482, peg: oven, confidence: low, source: "WP: Incorporated Trades (said to, no document)",
+     event: "James III is said to give the crafts their banner, the Blue Blanket (traditional date)",
+     place: "Old Town",
+     scene: "The craftsmen bake a blue banner in an OVEN, the Blue Blanket, said to be James III's gift."}
+  - {year: 1483, peg: foam, confidence: medium, source: "edinburghtrades: Hammermen (2 May; timeline 1477)",
+     event: "The hammermen, the metalworkers, get their seal of cause",
+     place: "Cowgate",
+     scene: "Hammermen quench hot iron in FOAM-topped water to celebrate their new seal of cause."}
+  - {year: 1485, peg: waffle, confidence: medium, source: "WP: Timeline of Edinburgh history",
+     event: "The burgh makes strict rules against trade with the people of Leith",
+     place: "Leith",
+     scene: "An Edinburgh bailie snatches a WAFFLE from a Leith baker: no deals with Leith men."}
+  - {year: 1488, peg: fife, confidence: medium, source: "WP: Timeline of Edinburgh history",
+     event: "The fleshers, the butchers, get their seal of cause",
+     place: "Old Town",
+     scene: "A flesher plays a FIFE on his chopping block to celebrate the butchers' seal of cause."}
+  - {year: 1492, peg: piano, confidence: medium, source: "WP: Timeline of Edinburgh history",
+     event: "The goldsmiths leave the hammermen and form their own incorporation; the baxters incorporate",
+     place: "High Street",
+     scene: "Goldsmiths carry a gilded PIANO out of the hammermen's hall, and bakers bring bread to their own new craft."}
+  - {year: 1498, peg: beehive, confidence: high, source: "WP: Edinburgh Castle",
+     event: "Edinburgh Castle: the master gunner Robert Borthwick casts bronze guns",
+     place: "Edinburgh Castle",
+     scene: "Borthwick pours bronze into a gun mould shaped like a BEEHIVE in the castle foundry."}
+  - {year: 1500, peg: sauce, confidence: medium, source: "WP: Timeline of Edinburgh history",
+     event: "The waulkers, the cloth-fullers, get their seal of cause",
+     place: "Water of Leith",
+     scene: "Waulkers stamp wool in a tub of SAUCE-thick water by the Water of Leith, now a chartered craft."}
+  - {year: 1504, peg: sewer, confidence: high, source: "WP: Newhaven, Edinburgh",
+     event: "James IV makes Newhaven a new harbour and shipyard for his warship",
+     place: "Newhaven",
+     scene: "James IV digs a SEWER-wide channel at Newhaven and makes a new harbour for his great ship."}
+  - {year: 1507, peg: ski, confidence: high, source: "historyofinformation; WP: Walter Chepman (Sept)",
+     event: "James IV grants Chepman and Myllar the first licence to print in Scotland",
+     place: "Cowgate",
+     scene: "Chepman and Myllar SKI down the Blackfriars Wynd with James IV's printing licence."}
+  - {year: 1510, peg: dice, confidence: medium, source: "WP: Timeline of Edinburgh history",
+     event: "Edinburgh buys Newhaven from the Crown",
+     place: "Newhaven",
+     scene: "The provost wins Newhaven from the king with a throw of DICE, and the harbour belongs to the town."}
+  - {year: 1511, peg: tattoo, confidence: high, source: "WP: Great Michael (12 Oct; timeline 1512)",
+     event: "The Great Michael, the largest ship afloat, is launched at Newhaven",
+     place: "Newhaven",
+     scene: "The Great Michael slides into the Forth at Newhaven with a TATTOO of the royal arms on her bow."}
+  - {year: 1518, peg: dove, confidence: high, source: "WP: Moubray House (seal of cause)",
+     event: "The Edinburgh Merchants' Guild is set up by seal of cause",
+     place: "St Giles'",
+     scene: "A DOVE carries the seal of cause to Adam Hoppar, master of the new Merchants' Guild."}
+  - {year: 1530, peg: mouse, confidence: medium, source: "WP: Timeline of Edinburgh history",
+     event: "The bonnetmakers get their seal of cause",
+     place: "Old Town",
+     scene: "A MOUSE peeps out of a blue bonnet as the bonnetmakers get their seal of cause."}
+  - {year: 1559, peg: elbow, confidence: high, source: "WP: Mints of Scotland",
+     event: "The mint moves from Holyrood into Edinburgh Castle for safety",
+     place: "Edinburgh Castle",
+     scene: "Coiners carry the dies up to the Castle tucked under each ELBOW before the Reformers can seize them."}
+  - {year: 1562, peg: chain, confidence: high, source: "WP: Incorporated Trades of Edinburgh",
+     event: "The crafts form the Convenery of Trades of Edinburgh",
+     place: "Old Town",
+     scene: "The craft deacons link hands in a CHAIN and form the Convenery of Trades."}
+  - {year: 1572, peg: coin, confidence: medium, source: "WP: Newhaven, Edinburgh",
+     event: "The Society of Free Fishermen of Newhaven is first recorded",
+     place: "Newhaven",
+     scene: "Newhaven fishermen drop a COIN each into the box of their Society of Free Fishermen."}
+  - {year: 1574, peg: car, confidence: high, source: "WP: Mints of Scotland",
+     event: "The mint moves to Cardinal Beaton's lodging in the Cowgate",
+     place: "Cowgate",
+     scene: "A CAR full of coining irons rolls down to Cardinal Beaton's old house in the Cowgate."}
+  - {year: 1590, peg: bees, confidence: medium, source: "WP: Timeline; WP: Mungo Russell",
+     event: "Scotland's first paper mill opens at Dalry Mills",
+     place: "Dalry",
+     scene: "BEES chew wood into paper, like the first Scottish paper mill at Dalry Mills."}
+  - {year: 1590, peg: bees, confidence: high, source: "WP: Robert Waldegrave (licence by March)",
+     event: "The English printer Robert Waldegrave gets a licence to print in Edinburgh",
+     place: "High Street",
+     scene: "Waldegrave flees London's BEES of bishops and sets up his licensed press in Edinburgh."}
+  - {year: 1596, peg: peach, confidence: medium, source: "curiousedinburgh; realmarykingsclose (1596/1598)",
+     event: "The Society of Brewers is formed to control brewing in the town",
+     place: "Bristo",
+     scene: "Brewers drop a PEACH into the first vat of the new Society of Brewers at Bristo."}
+  - {year: 1598, peg: beehive, confidence: high, source: "WP: Mints of Scotland",
+     event: "The mint is handed to two Edinburgh financiers, Thomas Foulis and Robert Jousie",
+     place: "Cowgate",
+     scene: "Foulis and Jousie take the mint keys and turn it into a BEEHIVE of busy coiners."}
+  # society
+  - {year: 1456, peg: leech, confidence: high, source: "Canmore: Greenside; OS Name Book",
+     event: "James II gives Greenside to the town as a ground for tournaments and sports",
+     place: "Greenside",
+     scene: "Knights joust on Greenside, and a LEECH-doctor waits by the lists of James II's new ground."}
+  - {year: 1497, peg: pig, confidence: high, source: "WP: Inchkeith (Sept); WP: Timeline",
+     event: "The council sends people with grandgore, syphilis, out to Inchkeith",
+     place: "Leith shore",
+     scene: "Bailies herd the grandgore sufferers into a boat at Leith like a PIG herd and ship them to Inchkeith."}
+  - {year: 1499, peg: pipe, confidence: medium, source: "haddingtonshistory: Plagues of Edinburgh",
+     event: "Plague: the council bans travellers from Haddington and Peebles on pain of death",
+     place: "West Port",
+     scene: "A town guard blocks the gate with a PIPE and turns back travellers from plague-struck Haddington."}
+  - {year: 1505, peg: seal, confidence: high, source: "WP: Royal High School, Edinburgh",
+     event: "The town school is called a 'high school', the first known use of the term",
+     place: "Holyrood",
+     scene: "A SEAL balances a slate reading 'high school' on its nose, the first time the words appear."}
+  - {year: 1508, peg: sofa, confidence: high, source: "WP: Burgh Muir; WP: Bruntsfield Links",
+     event: "James IV lets the council feu the Burgh Muir and clear its woods",
+     place: "Burgh Muir",
+     scene: "Woodmen fell the Burgh Muir oaks and build a SOFA, and the council feus the open land."}
+  - {year: 1511, peg: tattoo, confidence: medium, source: "WP: Burgh Muir (record of feuars)",
+     event: "The first sixteen feuars get plots on the Burgh Muir by the Burgh Loch",
+     place: "Burgh Loch",
+     scene: "Each of sixteen feuars gets a TATTOO of his plot number by the Burgh Loch."}
+  - {year: 1517, peg: dog, confidence: high, source: "WP: Craigmillar Castle (September)",
+     event: "Plague in Edinburgh: the infant James V is moved to Craigmillar",
+     place: "Craigmillar Castle",
+     scene: "A guard DOG pulls the cart that carries the infant king out of plague-struck Edinburgh to Craigmillar."}
+  - {year: 1520, peg: nose, confidence: medium, source: "Scotsman: Bruntsfield and plague (5 April)",
+     event: "The council orders the beggars' huts on the Burgh Muir unroofed",
+     place: "Burgh Muir",
+     scene: "Officers hold their NOSE and pull the roofs off the beggars' huts on the Burgh Muir."}
+  - {year: 1530, peg: mouse, confidence: medium, source: "haddingtonshistory; JSSSH (October)",
+     event: "Plague returns; the council drowns two women for bringing in the pest",
+     place: "Nor Loch",
+     scene: "A plague MOUSE squeaks on the bank as the council drowns two women for hiding the pest."}
+  - {year: 1541, peg: radio, confidence: high, source: "WP: Holyrood Park",
+     event: "James V walls in Arthur's Seat and the crags: Holyrood Park is made",
+     place: "Holyrood Park",
+     scene: "James V walls in Arthur's Seat and listens to his new park on a RADIO tuned to the deer."}
+  - {year: 1555, peg: lily, confidence: high, source: "WP: Royal High School (1555-1569)",
+     event: "The High School moves to Cardinal Beaton's house in Blackfriars Wynd",
+     place: "Blackfriars Wynd",
+     scene: "Schoolboys carry their desks and a LILY to the master's room in Cardinal Beaton's house."}
+  - {year: 1555, peg: lily, confidence: medium, source: "WP: Leith",
+     event: "Leith gives all boys free schooling",
+     place: "Leith",
+     scene: "Every Leith boy gets a slate and a LILY on his first day at the free school."}
+  - {year: 1562, peg: chain, confidence: high, source: "WP: Greyfriars Kirk",
+     event: "Queen Mary gives the Greyfriars grounds to the town as a burial ground",
+     place: "Greyfriars Kirkyard",
+     scene: "The sexton unlocks the CHAIN on the new gate, and the Greyfriars grounds become the town's graveyard."}
+  - {year: 1563, peg: gem, confidence: high, source: "WP: Kirk o' Field",
+     event: "The town council buys the Kirk o' Field buildings from their provost",
+     place: "Kirk o' Field",
+     scene: "The council pays for Kirk o' Field with a GEM worth a thousand pounds."}
+  - {year: 1566, peg: judge, confidence: high, source: "WP: Royal High School, Edinburgh",
+     event: "Queen Mary moves the High School from Holyrood Abbey to the town council",
+     place: "Blackfriars Wynd",
+     scene: "A JUDGE hands the High School's keys from the abbot of Holyrood to the town council."}
+  - {year: 1568, peg: chef, confidence: medium, source: "WP: Burgh Muir; NLS plague; BHO (13 Oct)",
+     event: "Plague: the council appoints cleansers on the Burgh Muir for the sick",
+     place: "Burgh Muir",
+     scene: "A CHEF boils plague clothes in a cauldron on the Burgh Muir for the town's new cleansers."}
+  - {year: 1578, peg: cave, confidence: high, source: "WP: Royal High School, Edinburgh",
+     event: "The High School moves into a new building in the Blackfriars' yard",
+     place: "High School Yards",
+     scene: "Boys climb out of a dark CAVE of a classroom into the new High School in the Blackfriars' yard."}
+  - {year: 1580, peg: vase, confidence: high, source: "WP: University of Edinburgh",
+     event: "Clement Litill's gift of books founds the library of the town's college",
+     place: "Kirk o' Field",
+     scene: "Clement Litill's books spill out of a VASE and become the first shelf of the college library."}
+  - {year: 1583, peg: foam, confidence: high, source: "WP: University of Edinburgh (14 October)",
+     event: "The Tounis College opens at Kirk o' Field with Robert Rollock as regent",
+     place: "Kirk o' Field",
+     scene: "Rollock blows the FOAM off his ale and greets eighty students on the first day of the Tounis College."}
+  - {year: 1583, peg: foam, confidence: medium, source: "WP: St Cuthbert's Church",
+     event: "St Cuthbert's kirk session gives badges to licensed beggars",
+     place: "St Cuthbert's Church",
+     scene: "A beggar shows his pewter badge, and the St Cuthbert's elder pours him a mug with FOAM on top."}
+  - {year: 1585, peg: waffle, confidence: high, source: "WP: Edinburgh plague of 1585 (30 April)",
+     event: "The great plague begins with a death in Fishmarket Close",
+     place: "Fishmarket Close",
+     scene: "A fishwife drops her WAFFLE in Fishmarket Close, the first to die of the plague."}
+  - {year: 1585, peg: waffle, confidence: high, source: "WP: Edinburgh plague of 1585",
+     event: "The plague closes the town's college from May to February",
+     place: "Kirk o' Field",
+     scene: "Rollock nails a WAFFLE-iron grid over the college door: closed for the plague."}
+  - {year: 1585, peg: waffle, confidence: high, source: "WP: Burgh Muir",
+     event: "A great foul lodge is built on the Burgh Muir for the plague sick",
+     place: "Burgh Muir",
+     scene: "Carpenters build the plague lodge on the Burgh Muir in a WAFFLE grid of huts."}
+  - {year: 1586, peg: fish, confidence: high, source: "WP: Burgh Muir (Provost Little)",
+     event: "The council auctions lots on the Wester and Easter Muir",
+     place: "Burgh Muir",
+     scene: "Provost Little auctions muir lots, and each buyer pays with a FISH from Newhaven."}
+  - {year: 1587, peg: fox, confidence: high, source: "WP: University of Edinburgh",
+     event: "The college's first class graduates: forty-seven masters of arts",
+     place: "Kirk o' Field",
+     scene: "A FOX in a gown hands out degrees to the forty-seven first graduates of the Tounis College."}
+  - {year: 1591, peg: boot, confidence: high, source: "WP: Agnes Sampson (28 January)",
+     event: "Agnes Sampson, accused in the North Berwick witch trials, is strangled and burnt on Castlehill",
+     place: "Castlehill",
+     scene: "The executioner kicks Agnes Sampson's BOOT into the fire after her body burns on the Castlehill."}
+  - {year: 1591, peg: boot, confidence: high, source: "WP: Euphame MacCalzean (25 June)",
+     event: "Euphame MacCalzean is burnt alive for witchcraft below the Castle",
+     place: "Castlehill",
+     scene: "Euphame MacCalzean's lady's BOOT is the last thing to burn on the Castle Hill slope."}
+  - {year: 1591, peg: boot, confidence: medium, source: "WP: Mercat Cross, Edinburgh",
+     event: "The parricide John Dickson is broken on the rack at the Mercat Cross",
+     place: "Mercat Cross",
+     scene: "The hangman tightens an iron BOOT on John Dickson, the parricide, on the wheel at the Mercat Cross."}
+  - {year: 1592, peg: piano, confidence: medium, source: "WP: Timeline of Edinburgh history",
+     event: "The St Giles' kirk session takes the first census of Edinburgh",
+     place: "St Giles'",
+     scene: "Elders count heads on PIANO keys: one key for each adult in the town's first census."}
+  - {year: 1595, peg: bell, confidence: high, source: "WP: John MacMorran (15 September)",
+     event: "Bailie John MacMorran is shot dead by boys holding the High School in a barring-out",
+     place: "High School Yards",
+     scene: "MacMorran rings the school BELL to end the barring-out, and a schoolboy's shot kills him."}
+  - {year: 1596, peg: peach, confidence: medium, source: "WP: St Cuthbert's Church",
+     event: "A parish school at St Cuthbert's is first recorded",
+     place: "St Cuthbert's Church",
+     scene: "The St Cuthbert's schoolmaster gives a PEACH to the first pupil on his roll."}
+  - {year: 1597, peg: pig, confidence: high, source: "WP: Edinburgh plague of 1585 (1597 section)",
+     event: "Plague returns; building work at Greyfriars stops",
+     place: "Greyfriars",
+     scene: "A plague PIG roots among the half-dug Greyfriars foundations after the masons flee."}
+  - {year: 1597, peg: pig, confidence: medium, source: "WP: St Cuthbert's Church",
+     event: "A wall is built round St Cuthbert's churchyard to keep out grazing animals",
+     place: "St Cuthbert's Church",
+     scene: "The new wall shuts a PIG out of St Cuthbert's churchyard, where sheep grazed until now."}
+  - {year: 1599, peg: pipe, confidence: high, source: "WP: Incorporated Trades; freimaurer-wiki (31 July)",
+     event: "The Lodge of Edinburgh (Mary's Chapel) writes its oldest surviving minute",
+     place: "Mary's Chapel",
+     scene: "A master mason lights his PIPE and writes the oldest surviving lodge minute at Mary's Chapel."}
+  - {year: 1600, peg: sauce, confidence: high, source: "WP: Jean Kincaid; WP: Mercat Cross (5 July)",
+     event: "Lady Warriston is beheaded by the Maiden for her husband's murder",
+     place: "Girth Cross, Canongate",
+     scene: "Lady Warriston spills poison SAUCE no more: the Maiden takes her head at the Girth Cross."}
+  - {year: 1600, peg: sauce, confidence: medium, source: "WP: Leith (from at least)",
+     event: "Leith Races are run on Leith Sands",
+     place: "Leith Sands",
+     scene: "Racehorses splash through puddles like SAUCE on Leith Sands in the first recorded Leith Races."}
+world_refs:
+  - {year: 1456, event: "Rosslyn Chapel: building work begins", cell: western_europe_arts_500_1500}
+  - {year: 1503, event: "James IV marries Margaret Tudor in Edinburgh", cell: western_europe_politics_1500_1800}
+  - {year: 1532, event: "College of Justice and Court of Session founded", cell: western_europe_politics_1500_1800}
+  - {year: 1547, event: "English win at Pinkie", cell: western_europe_politics_1500_1800}
+  - {year: 1560, event: "Treaty of Edinburgh", cell: western_europe_politics_1500_1800}
+  - {year: 1560, event: "Reformation Parliament adopts the Scots Confession", cell: western_europe_religion_1500_1800}
+  - {year: 1561, event: "Mary Queen of Scots returns to Scotland", cell: western_europe_politics_1500_1800}
+  - {year: 1567, event: "Darnley murdered at Kirk o' Field", cell: western_europe_politics_1500_1800}
+  - {year: 1582, event: "University of Edinburgh chartered by James VI", cell: western_europe_society_1500_1800}
+out_refs:
+  - {year: 1437, event: "James II crowned at Holyrood Abbey", reason: "coronation"}
+  - {year: 1438, event: "Parliament first meets in the Edinburgh tolbooth", reason: "national parliament"}
+  - {year: 1449, event: "James II marries Mary of Guelders at Holyrood", reason: "royal marriage"}
+  - {year: 1469, event: "James III marries Margaret of Denmark at Holyrood", reason: "royal marriage"}
+  - {year: 1507, event: "Tournament of the Wild Knight and the Black Lady", reason: "royal court event"}
+  - {year: 1538, event: "Royal entry of Mary of Guise into Edinburgh", reason: "royal ceremony"}
+  - {year: 1540, event: "Mary of Guise crowned at Holyrood Abbey", reason: "coronation"}
+  - {year: 1543, event: "James V buried at Holyrood Abbey", reason: "royal funeral"}
+  - {year: 1554, event: "Mary of Guise made regent by Parliament", reason: "national government"}
+  - {year: 1559, event: "Articles of Leith signed on Leith Links", reason: "national truce"}
+  - {year: 1560, event: "Mary of Guise dies in Edinburgh Castle", reason: "royal death"}
+  - {year: 1560, event: "First General Assembly of the Church of Scotland", reason: "national church"}
+  - {year: 1561, event: "Royal entry of Mary Queen of Scots into Edinburgh", reason: "royal ceremony"}
+  - {year: 1565, event: "Mary marries Darnley at Holyrood", reason: "royal marriage"}
+  - {year: 1566, event: "James VI born in Edinburgh Castle", reason: "royal birth"}
+  - {year: 1567, event: "Mary marries Bothwell at Holyroodhouse", reason: "royal marriage"}
+  - {year: 1567, event: "Regent Moray proclaimed at the Mercat Cross", reason: "national government"}
+  - {year: 1570, event: "Regent Moray buried in St Giles'", reason: "regent's funeral"}
+  - {year: 1579, event: "State entry of James VI into Edinburgh", reason: "royal ceremony"}
+  - {year: 1590, event: "Anne of Denmark crowned at Holyrood and her entry", reason: "coronation"}
+  - {year: 1599, event: "Scottish year to begin on 1 January", reason: "national law"}
