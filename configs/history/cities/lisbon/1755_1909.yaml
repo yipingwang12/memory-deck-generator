@@ -1,0 +1,798 @@
+# City: Lisbon x 1755 to 1909 (the earthquake city rebuilt by Pombal, the French years, the liberal wars,
+# the Regeneration city of avenues, lifts and trams, the last years of the monarchy). DRAFT 2026-12-03.
+# Area: Lisbon municipality (Baixa, Chiado, Bairro Alto, Alfama, Mouraria, Graca, Avenida da Liberdade, Estrela,
+# Lapa, Alcantara, Belem, Ajuda, Campo de Ourique, Campo Grande, Benfica, Lumiar, Olivais) plus Almada and Sintra
+# municipality (Pena, Monserrate, Seteais, Regaleira, Queluz). Cascais, Oeiras, Loures, Mafra, Setubal are OUT.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject").
+# Royal, national and Cortes events -> out_refs; the city as main stage (occupation, risings, riots,
+# attacks and public executions in its streets) -> cards. World-grid events -> world_refs (world cell year).
+# Dates: memory pass + web check (32 of 45 searches; no unauthorised book copies). Main sources:
+# wikipedia.org (en: Timeline of Lisbon and per-site articles; pt: per-site articles, list of Lisbon mayors),
+# Parques de Sintra, Museu do Fado, newspaper archives (Papers Past, The Spectator), university theses.
+# A work -> first public appearance (opening, premiere, first exhibition). A building -> its opening or
+# completion; "work begins" only where the event text says so. A phase -> its start.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1759, peg: elbow, confidence: high, source: "WP: Tavora affair",
+     event: "The Tavora family and their servants are tortured and executed on a scaffold at Belem",
+     place: "Belem",
+     scene: "An ELBOW pushes the Tavoras one by one onto the Belem scaffold, and the executioner breaks their limbs on the wheel."}
+  - {year: 1774, peg: car, confidence: medium, source: "WP: Timeline of Lisbon",
+     event: "The city archives move into the rebuilt Lisbon City Hall",
+     place: "Lisbon City Hall",
+     scene: "A CAR full of city charters backs up to the new Lisbon City Hall and unloads the archives inside."}
+  - {year: 1782, peg: oven, confidence: high, source: "pt WP: Forte do Bom Sucesso",
+     event: "The Fort of Bom Sucesso is finished beside the Belem Tower",
+     place: "Belem",
+     scene: "A giant OVEN bakes the stone walls of the Fort of Bom Sucesso next to the Belem Tower."}
+  - {year: 1801, peg: soda, confidence: high, source: "pt WP: Intendencia-Geral da Policia",
+     event: "The Royal Police Guard is formed to keep order in the streets of Lisbon",
+     scene: "A fizzing SODA bottle shoots the first Royal Police Guard patrol onto the dark streets of Lisbon."}
+  - {year: 1807, peg: ski, confidence: medium, source: "historyofwar.org: Junot's invasion",
+     event: "Crowds riot in Lisbon when Junot raises the French flag over public buildings",
+     place: "Rossio",
+     scene: "Lisbon rioters hurl a SKI at the French flag that Junot raises over the public buildings."}
+  - {year: 1808, peg: sofa, confidence: medium, source: "openedition: French propaganda in Portugal",
+     event: "Junot's army goes on British ships and leaves Lisbon after the Convention of Sintra",
+     place: "Tagus quays",
+     scene: "A SOFA carries Junot up the gangplank onto a British ship, and the French army sails out of Lisbon."}
+  - {year: 1817, peg: dog, confidence: medium, source: "ipl.pt thesis: Gomes Freire conspiracy",
+     event: "The other Gomes Freire conspirators are hanged on the Campo de Santana, later the Martyrs of the Fatherland square",
+     place: "Campo de Santana",
+     scene: "On the Campo de Santana a black DOG pulls the trapdoor under the liberal conspirators of Gomes Freire."}
+  - {year: 1820, peg: nose, confidence: high, source: "Infopedia: Revolucao de 1820",
+     event: "Troops and people of Lisbon rise on the fifteenth of September and remove the regency governors",
+     scene: "A giant NOSE sneezes the regency governors out of Lisbon as troops and crowds cheer the liberal rising."}
+  - {year: 1822, peg: nun, confidence: high, source: "pt WP: presidentes da Camara de Lisboa",
+     event: "The first elected Lisbon City Council takes office in place of the old Senate of the Chamber",
+     place: "Lisbon City Hall",
+     scene: "A NUN counts the first city votes and seats the elected councillors where the old Senate sat."}
+  - {year: 1824, peg: hanger, confidence: high, source: "pt WP: Abrilada",
+     event: "Abrilada: Prince Miguel's troops seize Lisbon and hold King John at the Bemposta palace",
+     place: "Bemposta palace",
+     scene: "A coat HANGER hooks King John inside the Bemposta palace while Miguel's soldiers take the streets."}
+  - {year: 1831, peg: moth, confidence: high, source: "WP: Battle of the Tagus (1831)",
+     event: "A French squadron forces the Tagus entrance and captures Miguelist ships before Lisbon",
+     place: "Tagus",
+     scene: "A huge MOTH flies ahead of the French squadron as it smashes past the forts and seizes Miguel's ships off Lisbon."}
+  - {year: 1831, peg: moth, confidence: medium, source: "WP: Timeline of Lisbon",
+     event: "Government troops put down a liberal military revolt in Lisbon",
+     place: "Campo de Ourique",
+     scene: "Absolutist soldiers trap the mutinous liberal regiment under a giant MOTH net and drag the rebels away."}
+  - {year: 1833, peg: mummy, confidence: high, source: "pt WP: Batalha da Cova da Piedade",
+     event: "Battle of Cova da Piedade: Terceira's liberals defeat the Miguelists near Cacilhas",
+     place: "Cova da Piedade, Almada",
+     scene: "A MUMMY unwinds its bandages to trip the Miguelist army at Cova da Piedade, and Terceira wins."}
+  - {year: 1833, peg: mummy, confidence: high, source: "Parques de Sintra: liberal army enters Lisbon",
+     event: "The liberal army of the Duke of Terceira enters Lisbon on the twenty-fourth of July",
+     place: "Cais do Sodre",
+     scene: "A MUMMY rows the Duke of Terceira across the Tagus and his liberal army marches into Lisbon."}
+  - {year: 1833, peg: mummy, confidence: high, source: "WP: Campolide; Spectator report",
+     event: "Bourmont's Miguelist army attacks the Lisbon lines at Campolide and fails",
+     place: "Campolide",
+     scene: "From behind the Campolide lines a MUMMY flings stones until Bourmont's Miguelist attack breaks and runs."}
+  - {year: 1834, peg: hammer, confidence: high, source: "WP: Sao Bento Palace",
+     event: "The parliament moves into the empty Sao Bento monastery",
+     place: "Sao Bento",
+     scene: "A HAMMER knocks the monks' cells into a debating hall, and the deputies take their seats at Sao Bento."}
+  - {year: 1836, peg: match, confidence: high, source: "WP: September Revolution",
+     event: "September Revolution: the National Guard and Lisbon crowds force a return to the constitution of the year twenty-two",
+     place: "Rossio",
+     scene: "A MATCH lights the crowd in the Rossio, and the National Guard brings back the old constitution."}
+  - {year: 1836, peg: match, confidence: high, source: "pt.WP: Belenzada (4-5 November)",
+     event: "Belenzada: the queen's counter-coup at Belem fails against the National Guard",
+     place: "Belem palace",
+     scene: "The queen strikes a MATCH at Belem to burn the September constitution, but the National Guard blows it out."}
+  - {year: 1838, peg: movie, confidence: high, source: "WP: Rossio massacre",
+     event: "Rossio massacre: government troops fire on the radical National Guard and kill about a hundred people",
+     place: "Rossio",
+     scene: "A giant MOVIE projector beams army volleys across the Rossio, and the radical National Guard falls."}
+  - {year: 1846, peg: roach, confidence: medium, source: "WP en, pt: Emboscada (6 October)",
+     event: "Emboscada: the queen ambushes Palmela at the royal palace and dismisses his cabinet",
+     place: "Royal palace, Lisbon",
+     scene: "A ROACH ambushes Palmela at the palace door, and the queen dismisses him on the spot."}
+  - {year: 1852, peg: lion, confidence: high, source: "WP: Belem, Lisbon",
+     event: "The new municipalities of Belem and Olivais split from Lisbon",
+     place: "Belem",
+     scene: "A LION tears the map of Lisbon and drags Belem and Olivais away as two separate towns."}
+  - {year: 1867, peg: jockey, confidence: high, source: "WP: Sao Bento Palace",
+     event: "Colson turns the monks' chapter house at Sao Bento into the session room of parliament",
+     place: "Sao Bento",
+     scene: "A JOCKEY rides through the old chapter house at Sao Bento and lays out the new benches for the deputies."}
+  - {year: 1878, peg: cave, confidence: high, source: "pt WP: presidentes da Camara de Lisboa",
+     event: "Rosa Araujo becomes mayor of Lisbon, the mayor of the Avenida da Liberdade",
+     place: "Lisbon City Hall",
+     scene: "Rosa Araujo climbs out of a CAVE under the City Hall with the plan for the Avenida in his hands."}
+  - {year: 1885, peg: waffle, confidence: high, source: "WP: Belem, Lisbon",
+     event: "Lisbon takes back Belem and the Olivais parishes into the city",
+     place: "Belem",
+     scene: "A giant WAFFLE iron presses Belem and Olivais back into the city of Lisbon."}
+  - {year: 1885, peg: waffle, confidence: high, source: "Diario da Republica: Cadeia Penitenciaria",
+     event: "The Lisbon Penitentiary opens, a star of six wings at Campolide",
+     place: "Campolide",
+     scene: "A WAFFLE grid of six cell wings locks the first hooded prisoners inside the new Campolide penitentiary."}
+  - {year: 1890, peg: bees, confidence: high, source: "Papers Past: Lisbon riot reports",
+     event: "After the British Ultimatum crowds attack the British consulate in Lisbon",
+     place: "British consulate",
+     scene: "Angry students throw BEES through the windows of the British consulate and tear down the royal arms."}
+  - {year: 1903, peg: sumo, confidence: high, source: "WP: Sao Bento Palace",
+     event: "Ventura Terra's new chamber of deputies opens at Sao Bento after the fire",
+     place: "Sao Bento",
+     scene: "A SUMO wrestler pushes up the new columns and portico of Ventura Terra's chamber at Sao Bento."}
+  - {year: 1908, peg: sofa, confidence: high, source: "WP: Municipal Library Elevator Coup",
+     event: "Police arrest republican plotters at the Municipal Library lift and stop their coup",
+     place: "Elevador da Biblioteca",
+     scene: "Police lift a SOFA off the Municipal Library lift and find the republican plotters hiding inside."}
+  - {year: 1908, peg: sofa, confidence: high, source: "Mediacoes article; Almeida study",
+     event: "Republicans win the Lisbon city council election on the first of November",
+     place: "Lisbon City Hall",
+     scene: "Republican voters carry a SOFA into the City Hall and seat their new councillors on it."}
+  # science
+  - {year: 1768, peg: chef, confidence: high, source: "pt WP: Jardim Botanico da Ajuda",
+     event: "The Royal Botanical Garden of Ajuda is founded",
+     place: "Ajuda",
+     scene: "A CHEF plants rare seeds in neat terraces and founds the Royal Botanical Garden at Ajuda."}
+  - {year: 1775, peg: eagle, confidence: high, source: "WP: Sao Jose Hospital",
+     event: "The main city hospital moves into the old Jesuit college as the Hospital of Sao Jose",
+     place: "Sao Jose Hospital",
+     scene: "An EAGLE carries the sick from the ruined All Saints hospital into the Jesuit college of Sao Jose."}
+  - {year: 1780, peg: vase, confidence: high, source: "WP: Timeline of Lisbon",
+     event: "Oil lamps light the streets of Lisbon for the first time",
+     scene: "A VASE of oil feeds the first street lamps, and Lisbon's streets glow at night."}
+  - {year: 1825, peg: nail, confidence: high, source: "WP: Sao Jose Hospital",
+     event: "King John creates the Royal School of Surgery at the Sao Jose hospital",
+     place: "Sao Jose Hospital",
+     scene: "A NAIL serves as the first scalpel at the new Royal School of Surgery in the Sao Jose hospital."}
+  - {year: 1834, peg: hammer, confidence: high, source: "WP: Mae d'Agua das Amoreiras",
+     event: "The Mae d'Agua reservoir at Amoreiras is finished and the Aguas Livres system is complete",
+     place: "Amoreiras",
+     scene: "A HAMMER fixes the last roof stone on the Mae d'Agua, and aqueduct water fills the Amoreiras tank."}
+  - {year: 1848, peg: reef, confidence: high, source: "Cardoso study; Floene history",
+     event: "The City Council gives the gas street-lighting contract to the Lisbon Gas Lighting Company",
+     scene: "A REEF of gas pipes grows under the Chiado and the first gas lamps flare above it."}
+  - {year: 1848, peg: reef, confidence: high, source: "pt WP: Convento de Rilhafoles",
+     event: "Rilhafoles, the first psychiatric hospital in Portugal, opens in a former convent",
+     place: "Rilhafoles",
+     scene: "A REEF of quiet garden walls closes round the old Rilhafoles convent, the first asylum in the country."}
+  - {year: 1852, peg: lion, confidence: high, source: "WP: Aguas Livres Aqueduct",
+     event: "The walkway over the Aguas Livres aqueduct is closed for good",
+     place: "Alcantara valley",
+     scene: "A LION lies across the gate of the Aguas Livres walkway and lets no one cross the valley again."}
+  - {year: 1865, peg: jelly, confidence: high, source: "WP: Santa Apolonia railway station",
+     event: "Santa Apolonia station opens as the Lisbon terminus of the railway",
+     place: "Santa Apolonia",
+     scene: "A train of JELLY wobbles into the new Santa Apolonia terminus on the river."}
+  - {year: 1870, peg: goose, confidence: high, source: "WP: Trams in Lisbon",
+     event: "Saldanha opens the Larmanjat guided-rail line from Lisbon to Lumiar",
+     place: "Lumiar",
+     scene: "A GOOSE pulls the odd Larmanjat car along its single rail from Lisbon to Lumiar."}
+  - {year: 1873, peg: comb, confidence: high, source: "WP: Trams in Lisbon",
+     event: "The first horse tramway in Lisbon starts service on the seventeenth of November",
+     scene: "A COMB of horses pulls the first Lisbon tramcar along new rails."}
+  - {year: 1875, peg: eagle, confidence: high, source: "WP: Lisbon Geographic Society",
+     event: "The Lisbon Geographic Society is founded",
+     scene: "An EAGLE drops a map of Africa on the table, and the Lisbon Geographic Society is born."}
+  - {year: 1877, peg: cake, confidence: high, source: "pt WP: Hospital de Dona Estefania",
+     event: "The Dona Estefania children's hospital is founded",
+     place: "Estefania",
+     scene: "A birthday CAKE for Queen Estefania opens the doors of the new children's hospital."}
+  - {year: 1878, peg: cave, confidence: high, source: "WP: Lisbon Astronomical Observatory",
+     event: "A decree founds the Lisbon Astronomical Observatory in the Tapada da Ajuda",
+     place: "Tapada da Ajuda",
+     scene: "From a CAVE in the Tapada da Ajuda an astronomer points the new telescope at the zenith stars."}
+  - {year: 1878, peg: cave, confidence: high, source: "pt WP: Jardim Botanico de Lisboa",
+     event: "The Lisbon Botanical Garden of the Polytechnic School opens",
+     place: "Principe Real",
+     scene: "A CAVE of palm trees and cascades opens below the Polytechnic School as the botanical garden."}
+  - {year: 1878, peg: cave, confidence: medium, source: "Coimbra-Evora study cites Diario de Noticias",
+     event: "The first electric arc lamps light the Chiado",
+     place: "Chiado",
+     scene: "A CAVE man switches on the first electric arc lamps in the Chiado."}
+  - {year: 1879, peg: cowboy, confidence: high, source: "WP: Passeio Publico (Lisbon)",
+     event: "Work starts on the Avenida da Liberdade and the Passeio Publico is cut down",
+     place: "Passeio Publico",
+     scene: "A COWBOY lassoes the trees of the Passeio Publico and drags them away for the new avenue."}
+  - {year: 1880, peg: vase, confidence: high, source: "pt WP: Estacao Elevatoria dos Barbadinhos",
+     event: "The Alviela aqueduct water reaches Lisbon and the Barbadinhos steam pumping station starts work",
+     place: "Barbadinhos",
+     scene: "A huge VASE fills with Alviela water as the Barbadinhos steam pumps push it into Lisbon homes."}
+  - {year: 1882, peg: oven, confidence: high, source: "WP: Timeline of Lisbon",
+     event: "The Marques de Pombal roundabout is laid out at the top of the Avenida",
+     place: "Marques de Pombal",
+     scene: "A giant OVEN tray marks out the great round square at the top of the Avenida."}
+  - {year: 1884, peg: fairy, confidence: high, source: "pt WP: Elevador do Lavra",
+     event: "The Lavra funicular, the first in Lisbon, opens on the nineteenth of April",
+     place: "Calcada do Lavra",
+     scene: "A FAIRY tows the first funicular car up the steep Calcada do Lavra."}
+  - {year: 1885, peg: waffle, confidence: high, source: "WP: Ascensor da Gloria",
+     event: "The Gloria funicular opens from the Restauradores to the Bairro Alto",
+     place: "Calcada da Gloria",
+     scene: "A WAFFLE counterweight full of water pulls the Gloria car up to the Bairro Alto."}
+  - {year: 1886, peg: fish, confidence: high, source: "WP: Avenida da Liberdade",
+     event: "Mayor Rosa Araujo opens the Avenida da Liberdade",
+     place: "Avenida da Liberdade",
+     scene: "A FISH swims up the wide new Avenida da Liberdade as the mayor cuts the ribbon."}
+  - {year: 1887, peg: fox, confidence: high, source: "WP: Sintra Line",
+     event: "The Sintra railway opens from Alcantara to Sintra",
+     place: "Sintra",
+     scene: "A FOX drives the first train from Alcantara up the hill to Sintra."}
+  - {year: 1888, peg: fife, confidence: high, source: "pt WP: Linha de Cintura",
+     event: "The Lisbon Belt railway opens from Benfica to Santa Apolonia",
+     place: "Benfica",
+     scene: "A FIFE player marches round the north of Lisbon and lays the belt railway from Benfica to Santa Apolonia."}
+  - {year: 1889, peg: fob, confidence: high, source: "pt WP: Estacao do Cais do Sodre",
+     event: "The first part of the Cascais railway opens from Pedroucos",
+     place: "Pedroucos",
+     scene: "A watch FOB swings as the first Cascais train leaves the Pedroucos platform."}
+  - {year: 1890, peg: bees, confidence: high, source: "WP: Trams in Lisbon",
+     event: "The first cable tram line in Lisbon opens from the Praca Camoes to the Estrela",
+     place: "Estrela",
+     scene: "A cable made of BEES pulls the tramcar up from the Praca Camoes to the Estrela."}
+  - {year: 1891, peg: boot, confidence: high, source: "pt WP: Tunel do Rossio",
+     event: "Rossio station and the Rossio rail tunnel open on the eleventh of June",
+     place: "Rossio station",
+     scene: "A BOOT kicks open the horseshoe doors of Rossio station, and a train rushes out of the tunnel."}
+  - {year: 1892, peg: piano, confidence: high, source: "WP: Ascensor da Bica",
+     event: "The Bica funicular starts service down the Rua da Bica",
+     place: "Rua da Bica",
+     scene: "A PIANO slides down the narrow Rua da Bica as the counterweight of the new funicular."}
+  - {year: 1893, peg: palm, confidence: high, source: "WP: Trams in Lisbon",
+     event: "The Graca cable tram line opens",
+     place: "Graca",
+     scene: "A PALM tree grows a steel cable that hauls the tramcar up to Graca."}
+  - {year: 1895, peg: bell, confidence: high, source: "pt WP: Estacao do Cais do Sodre",
+     event: "The Cascais railway reaches its terminus at the Cais do Sodre",
+     place: "Cais do Sodre",
+     scene: "A BELL rings as the Cascais train rolls into the new Cais do Sodre terminus."}
+  - {year: 1895, peg: bell, confidence: high, source: "pt WP: Instituto Bacteriologico Camara Pestana",
+     event: "The Royal Bacteriological Institute of Lisbon becomes a separate institute",
+     place: "Sao Jose Hospital",
+     scene: "Camara Pestana rings a BELL under the microscope, and the bacteriology lab leaves the hospital."}
+  - {year: 1897, peg: pig, confidence: high, source: "pt WP: Elevador do Municipio",
+     event: "The Municipal Library lift opens on the twelfth of January",
+     place: "Largo do Municipio",
+     scene: "A PIG rides the new vertical lift up from the City Hall square to the library."}
+  - {year: 1899, peg: pipe, confidence: high, source: "WP: Trams in Lisbon",
+     event: "A third cable tram line opens in Lisbon",
+     place: "Sao Sebastiao",
+     scene: "A long PIPE becomes the cable slot of the third tram line through Sao Sebastiao."}
+  - {year: 1901, peg: soda, confidence: high, source: "WP: Trams in Lisbon",
+     event: "The first electric tram runs from the Cais do Sodre to Alges on the thirty-first of August",
+     place: "Cais do Sodre",
+     scene: "A SODA can sparks on the wire, and the first electric tram runs from Cais do Sodre."}
+  - {year: 1902, peg: sun, confidence: high, source: "WP: Santa Justa Lift",
+     event: "The Santa Justa lift starts service between the Baixa and the Carmo",
+     place: "Rua de Santa Justa",
+     scene: "The SUN shines through the iron tower as the Santa Justa lift carries its first riders to the Carmo."}
+  - {year: 1902, peg: sun, confidence: high, source: "WP: Timeline of Lisbon",
+     event: "The Institute of Hygiene and Tropical Medicine is founded",
+     scene: "A tropical SUN opens the doors of the new Institute of Tropical Medicine and lets in the fever patients."}
+  - {year: 1904, peg: sewer, confidence: high, source: "pt WP: Eletricos de Sintra",
+     event: "The Sintra electric tram opens towards Colares and the sea",
+     place: "Sintra",
+     scene: "The Sintra tram plunges into a SEWER tunnel and comes out at Colares on the way to the sea."}
+  - {year: 1909, peg: soap, confidence: medium, source: "pt WP: Central Tejo",
+     event: "The first Tejo power station is built at Belem",
+     place: "Belem",
+     scene: "A bar of SOAP feeds the boiler of the first Tejo power station, and Belem lights up."}
+  # religion
+  - {year: 1760, peg: cheese, confidence: high, source: "pt WP: Igreja da Memoria",
+     event: "The first stone of the Memory Church is laid at Ajuda where the king survived the attack",
+     place: "Ajuda",
+     scene: "A wheel of CHEESE seals the first stone of the Memory Church on the spot where the king survived."}
+  - {year: 1767, peg: jockey, confidence: high, source: "pt WP: Igreja de Santo Antonio de Lisboa",
+     event: "Work starts on the new church of Saint Anthony beside the cathedral",
+     place: "Sao Antonio",
+     scene: "A JOCKEY gallops round the ruins and marks out the new church of Saint Anthony beside the Se."}
+  - {year: 1779, peg: cowboy, confidence: high, source: "WP: Estrela Basilica",
+     event: "The first stone of the Estrela Basilica is laid on the twenty-fourth of October",
+     place: "Estrela",
+     scene: "A COWBOY ropes the first cornerstone of the Estrela Basilica into place for Queen Maria."}
+  - {year: 1784, peg: fairy, confidence: high, source: "pt WP: Basilica dos Martires",
+     event: "The rebuilt basilica of Our Lady of the Martyrs opens in the Chiado",
+     place: "Chiado",
+     scene: "A FAIRY rings the bells of the new basilica of the Martyrs over the Chiado."}
+  - {year: 1790, peg: bees, confidence: high, source: "WP: Estrela Basilica",
+     event: "The Estrela Basilica is finished with its great white dome",
+     place: "Estrela",
+     scene: "BEES build the white dome of the Estrela Basilica, the last stone of Queen Maria's vow."}
+  - {year: 1822, peg: nun, confidence: high, source: "WP: St George's Church, Lisbon",
+     event: "The Anglican chapel of St George is dedicated in the British Cemetery",
+     place: "British Cemetery",
+     scene: "A NUN from England unlocks the new chapel of St George among the British graves."}
+  - {year: 1833, peg: mummy, confidence: high, source: "WP: Jeronimos Monastery",
+     event: "A decree ends the Jeronimos Monastery and gives it to the Casa Pia",
+     place: "Jeronimos",
+     scene: "A MUMMY leads the last monks out of the Jeronimos and hands the keys to the Casa Pia orphans."}
+  - {year: 1868, peg: chef, confidence: high, source: "WP: British Cemetery, Lisbon",
+     event: "A new Jewish cemetery opens in Lisbon",
+     scene: "A CHEF carves Hebrew letters on the first stone of the new Jewish cemetery."}
+  - {year: 1889, peg: fob, confidence: high, source: "WP: St George's Church, Lisbon",
+     event: "The new Anglican church of St George is consecrated after the fire",
+     place: "Estrela",
+     scene: "A watch FOB hangs from the bell rope of the rebuilt St George's church near the Estrela."}
+  - {year: 1904, peg: sewer, confidence: high, source: "pt WP: Sinagoga Shaare Tikva",
+     event: "The Shaare Tikva synagogue opens, the first purpose-built synagogue in Lisbon for centuries",
+     place: "Rua Alexandre Herculano",
+     scene: "A SEWER cover lifts in the courtyard and reveals the hidden Shaare Tikva synagogue."}
+  # arts
+  - {year: 1755, peg: lily, confidence: high, source: "pt.WP: Opera do Tejo (31 March)",
+     event: "The Tagus Royal Opera opens with Perez's Alessandro nell'Indie",
+     place: "Ribeira palace",
+     scene: "Caffarelli sings to a gilded LILY on the stage as the Tagus Royal Opera opens beside the palace."}
+  - {year: 1761, peg: jet, confidence: high, source: "WP: Palace of Ajuda",
+     event: "The Real Barraca, the wooden royal palace at Ajuda, is finished",
+     place: "Ajuda",
+     scene: "A JET drops timber walls onto the Ajuda hill, and the wooden Real Barraca is ready."}
+  - {year: 1775, peg: eagle, confidence: high, source: "WP: Praca do Comercio",
+     event: "Machado de Castro's equestrian statue of King Joseph is unveiled in the Praca do Comercio",
+     place: "Praca do Comercio",
+     scene: "An EAGLE lands on the bronze horse of King Joseph in the middle of the Praca do Comercio."}
+  - {year: 1779, peg: cowboy, confidence: high, source: "WP: Palace of Queluz",
+     event: "The Robillion wing and colonnade of the Queluz palace are finished",
+     place: "Queluz",
+     scene: "A COWBOY rides along the new Doric colonnade of the Robillion wing at Queluz."}
+  - {year: 1782, peg: oven, confidence: high, source: "pt WP: Teatro do Salitre",
+     event: "The Salitre theatre opens on the Calcada do Salitre",
+     place: "Calcada do Salitre",
+     scene: "Actors pull a stage from an OVEN and open the Salitre theatre."}
+  - {year: 1787, peg: fox, confidence: high, source: "WP: Seteais Palace",
+     event: "The Seteais palace of the Dutch consul Gildemeester is finished at Sintra",
+     place: "Seteais",
+     scene: "A FOX in a Dutch hat lays the last stone of Gildemeester's Seteais palace."}
+  - {year: 1787, peg: fox, confidence: high, source: "WP: National Coach Museum",
+     event: "The Royal Riding School of the Belem palace is built",
+     place: "Belem",
+     scene: "A FOX in riding boots trains the royal horses in the new Belem riding school."}
+  - {year: 1789, peg: fob, confidence: medium, source: "WP: Monserrate Palace",
+     event: "The merchant Gerard de Visme builds a neo-Gothic house at Monserrate",
+     place: "Monserrate",
+     scene: "A watch FOB swings over the ruined chapel as de Visme puts up a neo-Gothic house at Monserrate."}
+  - {year: 1793, peg: palm, confidence: medium, source: "WP: Monserrate Palace",
+     event: "William Beckford rents Monserrate and lays out a landscape garden",
+     place: "Monserrate",
+     scene: "William Beckford plants a PALM tree in his new landscape garden at Monserrate."}
+  - {year: 1796, peg: peach, confidence: high, source: "WP: Palace of Ajuda",
+     event: "Work starts on the stone Ajuda Palace on the site of the burnt Real Barraca",
+     place: "Ajuda",
+     scene: "A PEACH stone sprouts into the first stone walls of the new Ajuda palace."}
+  - {year: 1802, peg: sun, confidence: high, source: "WP: Seteais Palace",
+     event: "A neoclassical arch joins the two wings of the Seteais palace",
+     place: "Seteais",
+     scene: "The SUN god builds a neoclassical arch to join the two wings of Seteais."}
+  - {year: 1838, peg: movie, confidence: high, source: "WP: Pena Palace",
+     event: "King Ferdinand buys the ruined Pena monastery and the Moorish Castle at Sintra",
+     place: "Pena",
+     scene: "Ferdinand pays with a MOVIE ticket and the ruined Pena monastery is his."}
+  - {year: 1840, peg: horse, confidence: high, source: "WP: Castle of the Moors",
+     event: "Ferdinand starts to restore the Moorish Castle at Sintra",
+     place: "Moorish Castle",
+     scene: "A HORSE drags stones back onto the broken towers of the Moorish Castle."}
+  - {year: 1842, peg: rhino, confidence: high, source: "WP: Pena Palace",
+     event: "Work starts on the Pena Palace on the Sintra hill",
+     place: "Pena",
+     scene: "A RHINO carries the first red and yellow blocks of the Pena Palace up the Sintra hill."}
+  - {year: 1845, peg: railway, confidence: high, source: "pt WP: Teatro Gymnasio",
+     event: "The Ginasio theatre opens in the Rua Nova da Trindade",
+     place: "Chiado",
+     scene: "A RAILWAY carriage rolls onto the stage of the new Ginasio theatre."}
+  - {year: 1846, peg: roach, confidence: high, source: "WP: D. Maria II National Theatre",
+     event: "The Dona Maria II National Theatre opens on the north side of the Rossio",
+     place: "Rossio",
+     scene: "A ROACH runs across the stage on the first night of the new national theatre in the Rossio."}
+  - {year: 1846, peg: roach, confidence: high, source: "Museu do Fado: Severa",
+     event: "The fado singer Maria Severa dies in the Rua do Capelao in the Mouraria",
+     place: "Mouraria",
+     scene: "A ROACH stops her guitar, and Maria Severa dies in the Rua do Capelao."}
+  - {year: 1851, peg: wallet, confidence: high, source: "pt WP: Museu Militar de Lisboa",
+     event: "The Artillery Museum, now the Military Museum, is created at the army arsenal",
+     place: "Santa Apolonia",
+     scene: "A WALLET full of cannon balls opens as the Artillery Museum at the army arsenal."}
+  - {year: 1854, peg: lawyer, confidence: high, source: "WP: Pena Palace",
+     event: "The Pena Palace is finished",
+     place: "Pena",
+     scene: "A LAWYER signs the last plan, and the coloured Pena Palace stands finished on its peak."}
+  - {year: 1856, peg: leech, confidence: high, source: "WP: Monserrate Palace",
+     event: "The English merchant Francis Cook takes the lease of Monserrate",
+     place: "Monserrate",
+     scene: "Francis Cook pulls a LEECH off the ruined walls of Monserrate and signs the lease."}
+  - {year: 1863, peg: gem, confidence: high, source: "WP: Monserrate Palace",
+     event: "Francis Cook buys Monserrate and starts the new palace with James Knowles",
+     place: "Monserrate",
+     scene: "Francis Cook pays for Monserrate with a giant GEM, and James Knowles starts the Indian-style palace."}
+  - {year: 1864, peg: cherry, confidence: high, source: "WP: Carmo Convent",
+     event: "The ruined Carmo convent is given to the Portuguese Archaeologists, who make it a museum",
+     place: "Largo do Carmo",
+     scene: "A CHERRY tree grows in the roofless Carmo nave as archaeologists set out their museum."}
+  - {year: 1867, peg: jockey, confidence: high, source: "pt WP: Monumento a Camoes",
+     event: "The monument to Camoes by Vitor Bastos is unveiled in the Largo de Camoes",
+     place: "Largo de Camoes",
+     scene: "A JOCKEY lifts the bronze Camoes onto his pedestal in the Chiado square."}
+  - {year: 1867, peg: jockey, confidence: high, source: "WP: Teatro da Trindade",
+     event: "The Trindade theatre opens on the thirtieth of November",
+     place: "Chiado",
+     scene: "A JOCKEY gallops onto the stage of the new Trindade theatre on its first night."}
+  - {year: 1869, peg: ship, confidence: high, source: "Parques de Sintra: Chalet brochure",
+     event: "The Chalet of the Countess of Edla is finished in the Pena park",
+     place: "Pena park",
+     scene: "A SHIP of cork sails into the Pena park and becomes the Alpine chalet of the Countess of Edla."}
+  - {year: 1870, peg: goose, confidence: high, source: "WP: Column of Pedro IV",
+     event: "The statue of Pedro IV goes up on its column in the Rossio",
+     place: "Rossio",
+     scene: "A GOOSE flies up the tall Rossio column and sets King Pedro on top."}
+  - {year: 1873, peg: comb, confidence: medium, source: "WP: Rua Augusta Arch; Praca do Comercio says later",
+     event: "The Rua Augusta Arch is finished over the entrance to the Baixa",
+     place: "Rua Augusta",
+     scene: "A COMB of stone teeth forms the top of the Rua Augusta Arch, at last finished."}
+  - {year: 1875, peg: eagle, confidence: high, source: "pt WP: Ze Povinho",
+     event: "Bordalo Pinheiro's cartoon figure Ze Povinho first appears in A Lanterna Magica",
+     scene: "An EAGLE snatches the taxpayer's coins, and Ze Povinho appears for the first time in a Lisbon cartoon."}
+  - {year: 1880, peg: vase, confidence: high, source: "WP: Lisbon City Hall",
+     event: "The new Lisbon City Hall by Domingos Parente da Silva is finished",
+     place: "Praca do Municipio",
+     scene: "A white VASE crowns the finished front of the new Lisbon City Hall."}
+  - {year: 1881, peg: foot, confidence: medium, source: "pt WP: Grupo do Leao",
+     event: "The Grupo do Leao painters hold their first exhibition",
+     scene: "A FOOT kicks open the gallery door, and the naturalist painters of the Grupo do Leao show their pictures."}
+  - {year: 1882, peg: oven, confidence: high, source: "DN: Exposicao Retrospectiva de Arte Ornamental",
+     event: "King Luis opens the exhibition of Portuguese and Spanish ornamental art at the Janelas Verdes palace",
+     place: "Janelas Verdes",
+     scene: "King Luis opens an OVEN door and gold monstrances spill into the Janelas Verdes exhibition."}
+  - {year: 1884, peg: fairy, confidence: high, source: "WP: National Museum of Ancient Art",
+     event: "The National Museum of Fine Arts and Archaeology is founded at the Janelas Verdes",
+     place: "Janelas Verdes",
+     scene: "A FAIRY hangs the first paintings in the new national museum at the Janelas Verdes."}
+  - {year: 1885, peg: waffle, confidence: medium, source: "pt WP: Grupo do Leao",
+     event: "Columbano's group portrait of the Grupo do Leao is unveiled at the Leao de Ouro beer hall",
+     place: "Leao de Ouro",
+     scene: "The painters toast with a WAFFLE as Columbano unveils their portrait in the Leao de Ouro."}
+  - {year: 1886, peg: fish, confidence: high, source: "WP: Monument to the Restorers",
+     event: "The Monument to the Restorers is unveiled in the Praca dos Restauradores",
+     place: "Restauradores",
+     scene: "A FISH carves the victories of the Restorers on the new obelisk in the Restauradores."}
+  - {year: 1888, peg: fife, confidence: high, source: "pt WP: Teatro da Avenida",
+     event: "The Avenida theatre opens on the Avenida da Liberdade",
+     place: "Avenida da Liberdade",
+     scene: "A FIFE band opens the curtain of the new Avenida theatre."}
+  - {year: 1890, peg: bees, confidence: high, source: "WP: Coliseu dos Recreios",
+     event: "The Coliseu dos Recreios opens on the fourteenth of August",
+     place: "Rua das Portas de Santo Antao",
+     scene: "BEES swarm under the great iron dome of the new Coliseu dos Recreios."}
+  - {year: 1893, peg: palm, confidence: high, source: "pt WP: Museu Nacional de Arqueologia",
+     event: "Leite de Vasconcelos founds the Portuguese Ethnographic Museum, now the National Archaeology Museum",
+     place: "Jeronimos",
+     scene: "A PALM leaf points Leite de Vasconcelos to the first case of his ethnographic museum."}
+  - {year: 1894, peg: bear, confidence: high, source: "WP: Teatro Sao Luiz",
+     event: "The Dona Amelia theatre, now the Sao Luiz, opens on the twenty-second of May",
+     place: "Chiado",
+     scene: "A BEAR in a ball gown dances with the queen on the first night of the Dona Amelia theatre."}
+  - {year: 1896, peg: peach, confidence: high, source: "WP: Teatro Sao Luiz",
+     event: "The Dona Amelia theatre installs a cinematograph and shows the first films shot in Portugal",
+     place: "Chiado",
+     scene: "A PEACH rolls across the screen in the first films shot in Portugal at the Dona Amelia theatre."}
+  - {year: 1899, peg: pipe, confidence: high, source: "IMSLP: Serrana (Keil)",
+     event: "Alfredo Keil's opera Serrana has its premiere at the Sao Carlos theatre",
+     place: "Sao Carlos",
+     scene: "A PIPE plays the mountain tune of Keil's Serrana on its first night at Sao Carlos."}
+  - {year: 1901, peg: soda, confidence: medium, source: "Museu do Fado: Severa",
+     event: "Julio Dantas's play A Severa, the story of the Mouraria fado singer, first appears",
+     place: "Mouraria",
+     scene: "A SODA bottle pops as the audience cheers Julio Dantas's play about the fado singer Severa."}
+  - {year: 1904, peg: sewer, confidence: high, source: "WP: Quinta da Regaleira",
+     event: "Work starts on the Quinta da Regaleira for Carvalho Monteiro",
+     place: "Regaleira",
+     scene: "A SEWER digger breaks ground for Carvalho Monteiro's new Quinta da Regaleira."}
+  - {year: 1905, peg: seal, confidence: high, source: "WP: National Coach Museum",
+     event: "Queen Amelia opens the Royal Coach Museum in the Belem riding school",
+     place: "Belem",
+     scene: "A SEAL pulls a golden coach into the Belem riding school for the new coach museum."}
+  # economy
+  - {year: 1757, peg: log, confidence: high, source: "pt WP: Real Fabrica das Sedas",
+     event: "The crown takes over the silk factory at the Rato as the Royal Silk Factory",
+     place: "Rato",
+     scene: "A LOG of silk thread rolls into the Rato, and the crown runs the Royal Silk Factory."}
+  - {year: 1764, peg: cherry, confidence: high, source: "WP: Lawrence's Hotel",
+     event: "Lawrence's Hotel opens at Sintra",
+     place: "Sintra",
+     scene: "A CHERRY-red innkeeper opens Lawrence's Hotel at Sintra and hands the keys to the first guests."}
+  - {year: 1767, peg: jockey, confidence: high, source: "pt WP: Real Fabrica de Louca do Rato",
+     event: "The Royal Pottery Factory of the Rato is founded",
+     place: "Rato",
+     scene: "A JOCKEY rides out of the Rato kiln on a stack of new faience plates."}
+  - {year: 1768, peg: chef, confidence: high, source: "pt WP: Imprensa Nacional",
+     event: "The Royal Printing House is created",
+     scene: "A CHEF stamps the royal arms on the first sheet of the new Royal Printing House."}
+  - {year: 1769, peg: ship, confidence: high, source: "WP: Euronext Lisbon",
+     event: "The Assembly of Businessmen, the first Lisbon stock exchange, starts in the Praca do Comercio",
+     place: "Praca do Comercio",
+     scene: "A SHIP unloads share papers into the arcades, and the first Lisbon exchange begins."}
+  - {year: 1771, peg: cat, confidence: high, source: "pt WP: Cordoaria Nacional",
+     event: "Pombal orders the Royal Rope Factory at Junqueira",
+     place: "Junqueira",
+     scene: "A CAT unravels its ball of yarn along the long Junqueira rope walk."}
+  - {year: 1773, peg: comb, confidence: high, source: "pt WP: Livraria Bertrand",
+     event: "The Bertrand bookshop returns to the rebuilt Chiado",
+     place: "Chiado",
+     scene: "A COMB parts the pages as the Bertrand bookshop opens again in the Chiado."}
+  - {year: 1775, peg: eagle, confidence: high, source: "pt WP: Praca da Figueira",
+     event: "A royal decree gives the Praca da Figueira site to the city for a market",
+     place: "Praca da Figueira",
+     scene: "An EAGLE drops a royal decree onto the empty hospital site, and the Figueira market starts."}
+  - {year: 1782, peg: oven, confidence: high, source: "pt WP: Martinho da Arcada",
+     event: "Domenico Mignani opens the Italian Coffee House, now the Martinho da Arcada",
+     place: "Praca do Comercio",
+     scene: "An OVEN roasts the first coffee beans under the arcades of the Praca do Comercio."}
+  - {year: 1822, peg: nun, confidence: high, source: "pt WP: Banco de Lisboa",
+     event: "The Bank of Lisbon opens to the public on the twenty-first of August",
+     scene: "A NUN counts the first banknotes printed in Portugal at the new Bank of Lisbon."}
+  - {year: 1829, peg: knob, confidence: high, source: "pt WP: Confeitaria Nacional",
+     event: "The Confeitaria Nacional opens in the Praca da Figueira",
+     place: "Praca da Figueira",
+     scene: "A KNOB of sugar candy opens the door of the new Confeitaria Nacional."}
+  - {year: 1836, peg: match, confidence: high, source: "pt WP: Cervejaria Trindade",
+     event: "The Trindade beer hall opens in the old Trinity convent",
+     place: "Trindade",
+     scene: "A MATCH lights the stove under the brew vats in the old Trinity convent."}
+  - {year: 1837, peg: mug, confidence: high, source: "WP: Pastel de nata",
+     event: "The Pasteis de Belem bakery opens with the monks' custard tart recipe",
+     place: "Belem",
+     scene: "A MUG of coffee waits as the first custard tarts come out of the Pasteis de Belem oven."}
+  - {year: 1864, peg: cherry, confidence: high, source: "pt WP: Banco Nacional Ultramarino",
+     event: "The Banco Nacional Ultramarino is founded in Lisbon",
+     scene: "A CHERRY from the colonies drops into the vault of the new Banco Nacional Ultramarino."}
+  - {year: 1864, peg: cherry, confidence: high, source: "WP: Timeline of Lisbon",
+     event: "The Diario de Noticias newspaper starts publication",
+     scene: "A CHERRY seller hands out the first issue of the Diario de Noticias for a few coins."}
+  - {year: 1865, peg: jelly, confidence: medium, source: "pt WP: Companhia Uniao Fabril",
+     event: "The Companhia Uniao Fabril gets its licence to make soap and candles",
+     scene: "A bar of JELLY soap and a candle stamp the licence of the new CUF company."}
+  - {year: 1872, peg: coin, confidence: high, source: "WP: Carris",
+     event: "The Carris tram company is founded",
+     scene: "A COIN drops into the fare box of the new Carris company."}
+  - {year: 1877, peg: cake, confidence: high, source: "pt WP: Mercado de Santa Clara",
+     event: "The iron market of Santa Clara opens near the Feira da Ladra",
+     place: "Santa Clara",
+     scene: "A CAKE stall opens under the iron roof of the new Santa Clara market."}
+  - {year: 1882, peg: oven, confidence: high, source: "pt WP: Mercado da Ribeira",
+     event: "The Ribeira market opens on the first of January",
+     place: "Cais do Sodre",
+     scene: "Fish sellers pile sardines on an OVEN-hot pavement as the Ribeira market opens."}
+  - {year: 1882, peg: oven, confidence: high, source: "WP: Timeline of Lisbon",
+     event: "The Anglo-Portuguese Telephone Company starts telephone service in Lisbon",
+     scene: "A telephone rings inside an OVEN, and the first Lisbon subscribers lift the receiver."}
+  - {year: 1885, peg: waffle, confidence: high, source: "pt WP: Praca da Figueira",
+     event: "The new iron market hall opens in the Praca da Figueira",
+     place: "Praca da Figueira",
+     scene: "The royal family cuts a WAFFLE to open the iron market hall of the Praca da Figueira."}
+  - {year: 1887, peg: fox, confidence: high, source: "pt WP: Porto de Lisboa",
+     event: "Work starts on the new port of Lisbon on the thirty-first of October",
+     place: "Alcantara",
+     scene: "A FOX digs the first dock basin as the king opens the great port works."}
+  - {year: 1892, peg: piano, confidence: high, source: "pt WP: Hotel Avenida Palace",
+     event: "The Avenida Palace hotel opens beside Rossio station",
+     place: "Restauradores",
+     scene: "A PIANO plays in the lobby of the new Avenida Palace hotel beside the station."}
+  - {year: 1894, peg: bear, confidence: high, source: "pt WP: Armazens do Chiado",
+     event: "The Grandes Armazens do Chiado department store opens",
+     place: "Chiado",
+     scene: "A BEAR rides the stairs of the new Chiado department store with perfume and jewels."}
+  - {year: 1905, peg: seal, confidence: high, source: "WP: Cafe A Brasileira",
+     event: "Adriano Telles opens the Cafe A Brasileira in the Rua Garrett",
+     place: "Rua Garrett",
+     scene: "A SEAL balances a cup of Brazilian coffee at the door of A Brasileira."}
+  - {year: 1907, peg: ski, confidence: high, source: "DN: Francisco Grandella",
+     event: "Francisco Grandella opens his large department store with an electric lift",
+     place: "Rua do Ouro",
+     scene: "A SKI lift carries shoppers to the top of the new Grandella store."}
+  # society
+  - {year: 1758, peg: wolf, confidence: high, source: "Porto repository thesis; UNESCO",
+     event: "The plan of Manuel da Maia and Eugenio dos Santos for the new Baixa is approved",
+     place: "Baixa",
+     scene: "A WOLF draws the straight grid of the new Baixa streets with its claws."}
+  - {year: 1759, peg: elbow, confidence: high, source: "pt WP: Aula do Comercio",
+     event: "The Aula do Comercio, the first state school of accounting, opens",
+     scene: "An ELBOW guides the pen as the first accounting pupils fill their ledgers at the Aula do Comercio."}
+  - {year: 1764, peg: cherry, confidence: high, source: "WP: Passeio Publico (Lisbon)",
+     event: "The Passeio Publico, a walled public garden, opens",
+     place: "Passeio Publico",
+     scene: "A CHERRY tree blooms behind the high walls of the new Passeio Publico."}
+  - {year: 1766, peg: judge, confidence: high, source: "pt WP: Real Colegio dos Nobres",
+     event: "The Royal College of Nobles opens in the old Jesuit noviciate",
+     place: "Cotovia",
+     scene: "A JUDGE in a wig greets the noble boys at the opening of the College of Nobles."}
+  - {year: 1780, peg: vase, confidence: high, source: "WP: Casa Pia",
+     event: "Pina Manique founds the Casa Pia for orphans and poor children",
+     place: "Castelo de Sao Jorge",
+     scene: "Pina Manique fills a VASE with bread for the orphans of the new Casa Pia."}
+  - {year: 1787, peg: fox, confidence: medium, source: "WP: Timeline of Lisbon",
+     event: "The rebuilt Rua Nova do Almada opens",
+     place: "Chiado",
+     scene: "A FOX runs down the new Rua Nova do Almada between the fresh facades."}
+  - {year: 1790, peg: bees, confidence: medium, source: "WP: Timeline of Lisbon",
+     event: "The Royal Academy of Fortification, Artillery and Drawing is founded",
+     scene: "BEES draw the plans of forts for the cadets of the new Royal Academy of Fortification."}
+  - {year: 1794, peg: bear, confidence: high, source: "WP: Palace of Ajuda",
+     event: "Fire destroys the wooden Real Barraca palace at Ajuda",
+     place: "Ajuda",
+     scene: "A BEAR knocks over a lamp, and the wooden Real Barraca at Ajuda burns down."}
+  - {year: 1796, peg: peach, confidence: high, source: "WP: National Library of Portugal",
+     event: "A decree creates the Royal Public Library of the Court, now the National Library",
+     scene: "A PEACH opens like a book, and the Royal Public Library lends its first volumes."}
+  - {year: 1801, peg: soda, confidence: medium, source: "WP: Timeline of Lisbon",
+     event: "Street name signs go up in Lisbon",
+     scene: "A SODA fountain sprays paint, and the first street names appear on Lisbon corners."}
+  - {year: 1821, peg: ant, confidence: high, source: "WP: Passeio Publico (Lisbon)",
+     event: "King John orders the walls of the Passeio Publico torn down and opens it to all classes",
+     place: "Passeio Publico",
+     scene: "An ANT army carries away the walls of the Passeio Publico, and all classes walk in."}
+  - {year: 1833, peg: mummy, confidence: high, source: "Cambridge Open Engage: cholera in Portugal",
+     event: "Cholera reaches Lisbon in June on English ships",
+     scene: "A MUMMY wrapped in sick sheets steps off an English ship and brings cholera to Lisbon."}
+  - {year: 1833, peg: mummy, confidence: high, source: "WP: Prazeres Cemetery",
+     event: "The Prazeres cemetery is founded for the cholera dead",
+     place: "Prazeres",
+     scene: "A MUMMY digs the first grave in the new Prazeres cemetery at Campo de Ourique."}
+  - {year: 1833, peg: mummy, confidence: high, source: "WP: Alto de Sao Joao Cemetery",
+     event: "The Alto de Sao Joao cemetery is founded in the east of the city",
+     place: "Alto de Sao Joao",
+     scene: "Gravediggers lower a MUMMY into the first grave of the Alto de Sao Joao cemetery."}
+  - {year: 1835, peg: mill, confidence: medium, source: "WP: Timeline of Lisbon",
+     event: "The public Ajuda cemetery is established",
+     place: "Ajuda",
+     scene: "A MILL grinds the stones for the walls of the new Ajuda cemetery."}
+  - {year: 1835, peg: mill, confidence: high, source: "pt WP: Conservatorio Nacional de Lisboa",
+     event: "Bomtempo's Conservatory of Music opens at the Casa Pia",
+     place: "Casa Pia",
+     scene: "A MILL wheel turns the pages of Bomtempo's scores at the new Conservatory of Music."}
+  - {year: 1836, peg: match, confidence: high, source: "WP: D. Maria II National Theatre",
+     event: "Fire destroys the Estaus palace, the old Inquisition seat on the Rossio",
+     place: "Rossio",
+     scene: "A MATCH falls on the old Inquisition palace of the Estaus, and it burns to the ground."}
+  - {year: 1836, peg: match, confidence: high, source: "WP: Lisbon School of Fine Arts",
+     event: "The Academy of Fine Arts is founded in the old Sao Francisco convent",
+     place: "Chiado",
+     scene: "A MATCH lights the oil lamps over the first easels of the Academy of Fine Arts."}
+  - {year: 1836, peg: match, confidence: high, source: "pt WP: Escola Medico-Cirurgica",
+     event: "The Lisbon Medical-Surgical School is created",
+     place: "Sao Jose Hospital",
+     scene: "A MATCH sterilises the scalpel at the first lesson of the Medical-Surgical School."}
+  - {year: 1837, peg: mug, confidence: high, source: "pt WP: Escola Politecnica de Lisboa",
+     event: "The Polytechnic School of Lisbon is founded",
+     place: "Principe Real",
+     scene: "A MUG of ink spills over the first algebra lesson of the Polytechnic School."}
+  - {year: 1841, peg: radio, confidence: high, source: "WP: Diogo Alves",
+     event: "The robber and murderer Diogo Alves is hanged at the Cais do Tojo",
+     place: "Cais do Tojo",
+     scene: "A RADIO mast becomes the gallows where Diogo Alves hangs at the Cais do Tojo."}
+  - {year: 1843, peg: ram, confidence: high, source: "pt WP: Escola Politecnica de Lisboa",
+     event: "Fire destroys the Cotovia noviciate of the Polytechnic School",
+     place: "Principe Real",
+     scene: "A RAM kicks over a lamp, and the Polytechnic School building burns to the ground."}
+  - {year: 1846, peg: roach, confidence: high, source: "pt WP: Gremio Literario de Lisboa",
+     event: "The Gremio Literario club is founded",
+     place: "Chiado",
+     scene: "A ROACH reads a novel in the armchair of the new Gremio Literario club."}
+  - {year: 1852, peg: lion, confidence: high, source: "pt WP: Instituto Industrial",
+     event: "Fontes Pereira de Melo creates the Lisbon Industrial Institute",
+     scene: "A LION turns a lathe in the first workshop of the Lisbon Industrial Institute."}
+  - {year: 1856, peg: leech, confidence: medium, source: "ISCTE: cholera epidemics in Portugal",
+     event: "Cholera strikes Lisbon again",
+     scene: "A LEECH sucks the strength of the sick in the Sao Jose wards as cholera returns."}
+  - {year: 1856, peg: leech, confidence: high, source: "pt WP: Associacao Naval de Lisboa",
+     event: "The Royal Naval Association, a rowing and sailing club, is founded",
+     place: "Tagus",
+     scene: "A LEECH clings to the oar as the first race of the Royal Naval Association starts."}
+  - {year: 1857, peg: log, confidence: high, source: "Wellcome: yellow fever report",
+     event: "Yellow fever kills thousands in Lisbon",
+     scene: "A yellow LOG of fever burns in every Lisbon street, and thousands die by Christmas."}
+  - {year: 1860, peg: cheese, confidence: medium, source: "pt WP: Ginasio Clube Portugues",
+     event: "The Ginasio Clube Portugues gymnastics club is founded",
+     scene: "Young men do pull-ups on a giant CHEESE bar in the first gym of the Ginasio Clube."}
+  - {year: 1863, peg: gem, confidence: high, source: "WP: Lisbon City Hall",
+     event: "Fire destroys the Lisbon City Hall on the nineteenth of November",
+     place: "Praca do Municipio",
+     scene: "A burning GEM falls from the roof, and fire destroys the Lisbon City Hall."}
+  - {year: 1864, peg: cherry, confidence: high, source: "pt WP: Lisboa (census)",
+     event: "The first modern census counts almost two hundred thousand people in Lisbon",
+     scene: "A census clerk counts CHERRY stones, one for each of almost two hundred thousand Lisboetas."}
+  - {year: 1871, peg: cat, confidence: high, source: "pt WP: Conferencias do Casino",
+     event: "Antero de Quental and Eca de Queiros give the Casino Democratic Lectures until the government bans them",
+     place: "Casino Lisbonense",
+     scene: "A CAT jumps on the lectern, and the government closes the Casino lectures of Antero and Eca."}
+  - {year: 1875, peg: eagle, confidence: low, source: "WP: Timeline of Lisbon",
+     event: "A boating accident on the Tagus kills dozens",
+     place: "Tagus",
+     scene: "An EAGLE dives onto the crowded boat, and dozens drown in the Tagus."}
+  - {year: 1880, peg: vase, confidence: high, source: "Univ. Aberta: Dia de Camoes",
+     event: "A civic procession marks the third centenary of Camoes, and his remains go to the Jeronimos",
+     place: "Jeronimos",
+     scene: "A VASE holding the bones of Camoes leads the civic procession to the Jeronimos."}
+  - {year: 1883, peg: foam, confidence: low, source: "WP: Timeline of Lisbon; Papers Past",
+     event: "A fire breaks out at the dockyard in December",
+     place: "Arsenal",
+     scene: "A FOAM-spitting dragon sets fire to the dockyard sheds in December."}
+  - {year: 1884, peg: fairy, confidence: high, source: "WP: Lisbon Zoo",
+     event: "The Lisbon Zoo opens on the twenty-eighth of May",
+     place: "Sao Sebastiao da Pedreira",
+     scene: "A FAIRY opens the cages, and the first visitors meet the animals of the Lisbon Zoo."}
+  - {year: 1888, peg: fife, confidence: disputed, source: "Lisbon archive: approved 1888; others give 1889",
+     event: "Ressano Garcia's plan for the Avenidas Novas north of the Avenida is approved",
+     place: "Avenidas Novas",
+     scene: "A FIFE player marches north and pipes out the straight Avenidas Novas of Ressano Garcia."}
+  - {year: 1889, peg: fob, confidence: high, source: "WP: First football match in Portugal",
+     event: "Portuguese players beat an English team in the first football match in Lisbon, at Campo Pequeno",
+     place: "Campo Pequeno",
+     scene: "A watch FOB swings as the Portuguese team beats the English at Campo Pequeno."}
+  - {year: 1892, peg: piano, confidence: high, source: "WP: Campo Pequeno Bullring",
+     event: "The Campo Pequeno bullring opens in neo-Moorish style",
+     place: "Campo Pequeno",
+     scene: "A bull charges a grand PIANO in the ring of the new Campo Pequeno arena."}
+  - {year: 1893, peg: palm, confidence: high, source: "pt WP: Mercado da Ribeira",
+     event: "Fire destroys the east side of the Ribeira market",
+     place: "Cais do Sodre",
+     scene: "A burning PALM tree falls on the Ribeira market and burns its east side."}
+  - {year: 1895, peg: bell, confidence: high, source: "WP: Sao Bento Palace",
+     event: "Fire destroys the session room of the chamber of deputies at Sao Bento",
+     place: "Sao Bento",
+     scene: "A fire BELL rings too late, and the deputies' hall at Sao Bento burns."}
+  - {year: 1900, peg: sauce, confidence: high, source: "pt WP: Lisboa (census)",
+     event: "The census counts more than three hundred and fifty thousand people in Lisbon",
+     scene: "A bowl of SAUCE spills over the census sheet with more than three hundred and fifty thousand Lisboetas."}
+  - {year: 1903, peg: sumo, confidence: medium, source: "WP: Timeline of Lisbon",
+     event: "The park at the top of the Avenida is named Edward VII Park after the king's visit",
+     place: "Parque Eduardo VII",
+     scene: "A SUMO wrestler in a crown names the hill park after King Edward."}
+  - {year: 1904, peg: sewer, confidence: high, source: "WP: S.L. Benfica",
+     event: "Sport Lisboa, the club that becomes Benfica, is founded",
+     place: "Belem",
+     scene: "A SEWER pipe becomes the first goal of Sport Lisboa in Belem."}
+  - {year: 1906, peg: sushi, confidence: high, source: "WP: Sporting CP",
+     event: "Sporting Clube de Portugal is founded",
+     place: "Lumiar",
+     scene: "A plate of SUSHI is the prize at the founding of Sporting Clube de Portugal."}
+  - {year: 1907, peg: ski, confidence: high, source: "WP: Sporting CP",
+     event: "Eight Sport Lisboa players move to Sporting, and Sporting opens its first ground",
+     place: "Sitio das Mouras",
+     scene: "Eight players SKI from Sport Lisboa to Sporting's new ground, and the derby rivalry begins."}
+  - {year: 1908, peg: sofa, confidence: high, source: "WP: S.L. Benfica",
+     event: "Sport Lisboa joins Grupo Sport Benfica and becomes Sport Lisboa e Benfica",
+     place: "Benfica",
+     scene: "Two clubs sit on one SOFA and become Sport Lisboa e Benfica."}
+  - {year: 1909, peg: soap, confidence: high, source: "pt WP: Escola Secundaria de Camoes",
+     event: "The Liceu Camoes school building by Ventura Terra opens",
+     place: "Avenidas Novas",
+     scene: "A bar of SOAP scrubs the new desks of Ventura Terra's Liceu Camoes on opening day."}
+  - {year: 1909, peg: soap, confidence: medium, source: "WP: Timeline of Lisbon",
+     event: "The City Museum of Lisbon is established",
+     scene: "A SOAP bubble holds old Lisbon maps in the new City Museum."}
+world_refs:
+  - {year: 1755, event: "Grao-Para and Maranhao Company founded", cell: latin_america_economy_1500_1800}
+  - {year: 1755, event: "Lisbon earthquake, fire and tsunami", cell: western_europe_society_1500_1800}
+  - {year: 1758, event: "Tavora attempt on King Joseph near Belem", cell: western_europe_politics_1500_1800}
+  - {year: 1761, event: "Malagrida garrotted and burned in Lisbon", cell: western_europe_religion_1500_1800}
+  - {year: 1779, event: "Lisbon Academy of Sciences founded", cell: western_europe_science_1500_1800}
+  - {year: 1793, event: "Teatro de Sao Carlos opens", cell: western_europe_arts_1500_1800}
+  - {year: 1807, event: "French troops enter Lisbon; court sails to Brazil", cell: western_europe_politics_1800_1945}
+  - {year: 1846, event: "Banco de Portugal founded from the Bank of Lisbon", cell: western_europe_economy_1800_1945}
+  - {year: 1856, event: "First railway opens, Lisbon to Carregado", cell: western_europe_economy_1800_1945}
+  - {year: 1876, event: "Caixa Geral de Depositos founded", cell: western_europe_economy_1800_1945}
+  - {year: 1888, event: "Eca de Queiros publishes The Maias", cell: western_europe_arts_1800_1945}
+  - {year: 1908, event: "Regicide in the Praca do Comercio", cell: western_europe_politics_1800_1945}
+  - {year: 1909, event: "Benavente earthquake shakes Lisbon", cell: western_europe_society_1800_1945}
+out_refs:
+  - {year: 1760, event: "Intendancy General of the Police of the Court and Kingdom created", reason: "national police body (unsure)"}
+  - {year: 1777, event: "Maria I acclaimed; Pombal dismissed", reason: "royal accession"}
+  - {year: 1794, event: "Court moves to the Queluz palace", reason: "royal residence"}
+  - {year: 1808, event: "Convention of Sintra signed", reason: "treaty"}
+  - {year: 1810, event: "Setembrizada: liberals deported from Lisbon to the Azores", reason: "national police measure"}
+  - {year: 1821, event: "King John VI returns from Brazil to Lisbon", reason: "royal return"}
+  - {year: 1822, event: "First Portuguese constitution", reason: "national law"}
+  - {year: 1828, event: "Miguel lands in Lisbon and takes the throne", reason: "royal accession"}
+  - {year: 1858, event: "Pedro V marries Stephanie in Lisbon", reason: "royal marriage"}
+  - {year: 1886, event: "Carlos marries Amelie of Orleans in Lisbon", reason: "royal marriage"}
+  - {year: 1889, event: "Carlos I accedes to the throne", reason: "royal accession"}
+  - {year: 1890, event: "British Ultimatum delivered to the government", reason: "national diplomacy"}
+  - {year: 1907, event: "Joao Franco rules by decree", reason: "national government"}
+  - {year: 1908, event: "Manuel II acclaimed king", reason: "royal accession"}
