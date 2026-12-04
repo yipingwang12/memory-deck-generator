@@ -1,0 +1,780 @@
+# City: Kyiv x 1941 to 1990 (the war, the occupation, Soviet rebuilding, to the Revolution on Granite). DRAFT 2026-12-04.
+# Area: the city of Kyiv (Upper Town, Podil, Pechersk, Khreshchatyk, Babyn Yar with Syrets, Holosiiv, Obolon,
+# Darnytsia and the left bank, the Dnipro islands, Zhuliany) plus Vyshhorod and Bucha, Irpin and Hostomel.
+# Chernihiv, Pereiaslav, Boryspil airport, Brovary and Chernobyl are OUT.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"). Kyiv is the capital of the
+# Ukrainian SSR from 1934: republic and Union acts -> out_refs, unless the city is the subject (Hero City,
+# city council) or the main stage (the occupation, the blasts, the public hanging, the rallies).
+# World-grid events -> world_refs. Dates: memory pass + web check (searches within the budget of 45).
+# Main sources: wikipedia.org (en and uk: Kyiv Metro, Timeline of Kyiv, Khreshchatyk, bridges, museums,
+# hotels, Antonov), nuremberg.media, Papers Past, KHPG museum, Encyclopedia of Ukraine, Radio Svoboda.
+# A work -> first public appearance (premiere, opening); a building -> its opening or completion.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1941, peg: radio, confidence: high, source: "WP: Timeline of Kyiv",
+     event: "First German air raid hits Kyiv on the first day of the war",
+     place: "Zhuliany airfield",
+     scene: "A RADIO falls from a German bomber onto Zhuliany airfield and explodes, and Kyiv's war starts at dawn."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP: Kyiv Fortified Region",
+     event: "Kirponos orders the pillboxes of the Kyiv Fortified Region armed again",
+     place: "Irpin river line",
+     scene: "Kirponos stuffs a field RADIO into each old concrete pillbox on the Irpin line and arms the Kyiv Fortified Region again."}
+  - {year: 1941, peg: radio, confidence: medium, source: "Warfare History Network: Battle of Kiev",
+     event: "Defence of Kyiv: paratroopers counterattack on the city's south-west edge near Zhuliany",
+     place: "Holosiiv forest",
+     scene: "Rodimtsev's paratroopers charge out of Holosiiv forest behind a shouting RADIO and push the Germans back from Kyiv's edge."}
+  - {year: 1941, peg: radio, confidence: medium, source: "WP: Trolleybuses in Kyiv",
+     event: "Retreating Soviet troops blow up the city's power stations and leave Kyiv without electricity",
+     scene: "A RADIO in a Podil flat falls silent as retreating Soviet sappers blow up the city's power stations and Kyiv goes dark."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP: Khreshchatyk",
+     event: "Khreshchatyk blasts: Soviet radio-controlled mines blow up the main street five days after the German entry",
+     place: "Khreshchatyk",
+     scene: "A RADIO signal from far away sets off the hidden mines, and Khreshchatyk's buildings collapse in fire under the German officers."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP: Oleksander Ohloblyn",
+     event: "Historian Ohloblyn becomes head of the Kyiv city council under the German occupation",
+     scene: "The Germans hang a captured RADIO round the historian Ohloblyn's neck as his chain of office, and he heads the Kyiv city council."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP: Volodymyr Bahaziy",
+     event: "Bahaziy replaces Ohloblyn as head of the Kyiv city administration",
+     scene: "Bahaziy pulls the RADIO chain of office off Ohloblyn's neck and takes over the Kyiv city administration."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP: Timeline of Kyiv (Bundesarchiv)",
+     event: "German Security Service sets up its prison in Kyiv",
+     scene: "An SD officer bolts a RADIO to a cell door as its lock and turns a Kyiv building into the German Security Service prison."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP: Khreshchatyk; WP: European Square",
+     event: "Germans rename Khreshchatyk Eichhornstrasse and the square at its end Adolf-Hitler-Platz",
+     place: "European Square",
+     scene: "German soldiers use a RADIO mast as the signpost and nail Eichhornstrasse over Khreshchatyk and Adolf-Hitler-Platz over the square at its end."}
+  - {year: 1942, peg: rhino, confidence: high, source: "WP: Volodymyr Bahaziy",
+     event: "Germans arrest Mayor Bahaziy and shoot him at Babyn Yar with other nationalists",
+     place: "Babyn Yar",
+     scene: "A RHINO in a Gestapo cap charges into the mayor's office, carries Bahaziy away and tramples him into the Babyn Yar ravine."}
+  - {year: 1942, peg: rhino, confidence: high, source: "WP: Mayor of Kyiv",
+     event: "Forostivsky becomes the last head of the city under the German occupation",
+     scene: "Forostivsky climbs onto a RHINO in front of the city hall and rides in as occupied Kyiv's last mayor."}
+  - {year: 1942, peg: rhino, confidence: high, source: "WP: Timeline of Kyiv (Stalag camps)",
+     event: "Germans set up a large prisoner-of-war camp, a Stalag, in Darnytsia",
+     place: "Darnytsia",
+     scene: "A RHINO drags barbed wire around a Darnytsia field and fences in thousands of Soviet prisoners of war."}
+  - {year: 1942, peg: rhino, confidence: high, source: "WP: Syrets concentration camp",
+     event: "Syrets concentration camp opens beside Babyn Yar",
+     place: "Syrets",
+     scene: "A RHINO butts the posts of the Syrets camp fence into the ground a few hundred metres from Babyn Yar."}
+  - {year: 1943, peg: ram, confidence: high, source: "WP: Syrets concentration camp",
+     event: "Prisoners forced to burn the Babyn Yar bodies revolt and some escape",
+     place: "Babyn Yar",
+     scene: "A RAM smashes the bunker door at Babyn Yar, and the prisoners who burned the bodies break out into the night."}
+  - {year: 1943, peg: ram, confidence: high, source: "WP: Mayor of Kyiv",
+     event: "Leonid Lebed becomes head of the city after the liberation",
+     scene: "Leonid Lebed rides a RAM through the ruins of Khreshchatyk and takes the keys of liberated Kyiv's city hall."}
+  - {year: 1944, peg: warrior, confidence: high, source: "WP: Kyiv pogrom (1945)",
+     event: "On the anniversary of the invasion, attackers beat Jews in the streets of Kyiv",
+     scene: "A WARRIOR back from the front leads a gang through Kyiv's streets and beats Jewish neighbours on the war's anniversary."}
+  - {year: 1944, peg: warrior, confidence: medium, source: "Search: Mayor of Kyiv list",
+     event: "Fedir Mokiienko becomes chairman of the Kyiv city executive committee",
+     scene: "A WARRIOR hands Mokiienko the chairman's seal of the city executive committee in a half-ruined Kyiv office."}
+  - {year: 1945, peg: railway, confidence: high, source: "WP: Kyiv pogrom (1945)",
+     event: "A soldiers' funeral turns into an anti-Jewish pogrom in Kyiv",
+     scene: "The funeral procession leaves the RAILWAY station square, turns into a mob, and beats Jews along the Kyiv streets."}
+  - {year: 1946, peg: roach, confidence: high, source: "nuremberg.media: Tribunal in Kiev",
+     event: "Kyiv trial of German police and officers for crimes in Ukraine opens at the Officers' House",
+     place: "Red Army Officers' House",
+     scene: "A ROACH crawls across the tribunal table in the Officers' House as the Kyiv trial of German police begins."}
+  - {year: 1946, peg: roach, confidence: high, source: "Papers Past: Public hangings",
+     event: "Sentenced Germans are hanged in public before a huge crowd on Kalinin Square",
+     place: "Kalinin Square (Maidan)",
+     scene: "A black ROACH climbs the gallows rope on Kalinin Square, and the condemned Germans hang before a huge crowd."}
+  - {year: 1947, peg: rock, confidence: medium, source: "Search: Mayor of Kyiv list",
+     event: "Oleksii Davydov starts his long term as chairman of the Kyiv city executive committee",
+     scene: "Davydov plants a heavy ROCK on the chairman's chair and stays on it for sixteen years of rebuilding."}
+  - {year: 1965, peg: jelly, confidence: high, source: "calend.ru: Hero City statute",
+     event: "Kyiv receives the title Hero City with the Order of Lenin and the Gold Star",
+     scene: "A golden JELLY shaped like a star wobbles onto the city flag as Kyiv is named a Hero City."}
+  - {year: 1965, peg: jelly, confidence: high, source: "uk.WP: Shadows of Forgotten Ancestors (film)",
+     event: "Dziuba, Chornovil and Stus protest arrests at the premiere of Shadows of Forgotten Ancestors",
+     place: "Ukraina cinema",
+     scene: "Dziuba walks on stage at the Ukraina cinema, knocks the premiere JELLY off the table, and asks the hall to protest the arrests."}
+  - {year: 1966, peg: judge, confidence: high, source: "KHPG museum: Babyn Yar rally",
+     event: "Unofficial rally at Babyn Yar: Dziuba and Nekrasov speak for the murdered Jews",
+     place: "Babyn Yar",
+     scene: "A JUDGE in a black robe calls the forgotten dead to order at Babyn Yar, and Dziuba and Nekrasov testify."}
+  - {year: 1968, peg: chef, confidence: high, source: "WP: Vasyl Makukh",
+     event: "Vasyl Makukh sets himself on fire on Khreshchatyk against Soviet rule and the invasion of Czechoslovakia",
+     place: "Khreshchatyk near Bessarabka",
+     scene: "A CHEF's petrol can spills on Makukh near Bessarabka, and he burns on Khreshchatyk shouting for a free Ukraine."}
+  - {year: 1972, peg: coin, confidence: high, source: "KHPG dissident museum; WP: 1972-73 purge (12 Jan)",
+     event: "KGB arrests Stus, Sverstiuk, Svitlychny and other Sixtiers in Kyiv in the January wave",
+     place: "Kyiv KGB, Volodymyrska Street",
+     scene: "A KGB man flips a COIN on Volodymyrska Street: heads for Stus, tails for Sverstiuk, and both go to the cells."}
+  - {year: 1979, peg: cowboy, confidence: medium, source: "Search: Mayor of Kyiv list",
+     event: "Valentyn Zghurskyi becomes chairman of the Kyiv city executive committee for eleven years",
+     scene: "A COWBOY tosses his hat on the city executive's desk, and Zghurskyi rides into Kyiv's chairman's seat."}
+  - {year: 1986, peg: fish, confidence: high, source: "sed-rada.gov.ua; Obozrevatel: 1 May",
+     event: "May Day parade goes ahead on Khreshchatyk five days after Chernobyl, with schoolchildren among the marchers",
+     place: "Khreshchatyk",
+     scene: "Schoolchildren march down Khreshchatyk waving paper FISH on sticks while the radioactive wind turns toward Kyiv."}
+  - {year: 1988, peg: fife, confidence: medium, source: "Radio Svoboda: first rallies",
+     event: "First permitted mass rally in Kyiv demands ecological truth after Chernobyl",
+     place: "Republican Stadium square",
+     scene: "A FIFE pipes tens of thousands of Kyivans onto the stadium square, and they shout for the truth about Chernobyl."}
+  - {year: 1988, peg: fife, confidence: medium, source: "Radio Svoboda: Green World history",
+     event: "Ukrainian Culturological Club holds the first unpermitted Chernobyl anniversary rally on Khreshchatyk",
+     place: "Khreshchatyk",
+     scene: "A lone FIFE plays a lament on Khreshchatyk, and the Culturological Club's marchers remember Chernobyl until police break them up."}
+  - {year: 1990, peg: bees, confidence: high, source: "RFE/RL; Euromaidan Press: 21 January",
+     event: "Day of Unity: the human chain to Lviv starts in Kyiv at Sofia Square, then Bohdan Khmelnytsky Square",
+     place: "Sofia Square",
+     scene: "A swarm of BEES links up from Sofia Square in one line, and the chain of hands hums west toward Lviv."}
+  - {year: 1990, peg: bees, confidence: high, source: "WP: Kyiv City Council",
+     event: "First democratic election of the Kyiv city council",
+     place: "Kyiv City Council",
+     scene: "BEES carry ballots in swarms into the Kyiv city council hall and elect its first democratic council."}
+  - {year: 1990, peg: bees, confidence: high, source: "WP: Kyiv City Council; WP: Khreshchatyk",
+     event: "Blue-and-yellow flag is raised over the Kyiv City Council building",
+     place: "Khreshchatyk",
+     scene: "A swarm of BEES lifts the blue-and-yellow flag up the city council's flagpole above a cheering Khreshchatyk crowd."}
+  - {year: 1990, peg: bees, confidence: medium, source: "visnyk-nanu.org.ua: mayors of Kyiv",
+     event: "Arnold Nazarchuk becomes the first head of the newly elected city council",
+     scene: "BEES crown Nazarchuk with a honeycomb as the new city council chooses its first head."}
+  - {year: 1990, peg: bees, confidence: medium, source: "visnyk-nanu.org.ua: mayors of Kyiv",
+     event: "Hryhorii Malyshevskyi takes over as head of the Kyiv city council",
+     scene: "BEES chase Mosiiuk from the acting chair, and Malyshevskyi sits down as head of the Kyiv council."}
+  # science
+  - {year: 1944, peg: warrior, confidence: high, source: "WP: Trolleybuses in Kyiv",
+     event: "Trams run again in liberated Kyiv on route thirteen",
+     scene: "A WARRIOR back from the front pushes the first tram of route thirteen out of the depot, and Kyiv trams run again."}
+  - {year: 1944, peg: warrior, confidence: high, source: "WP: Trolleybuses in Kyiv",
+     event: "First trolleybus route reopens from Lva Tolstoho Square to the Dzerzhinsky plant",
+     place: "Lva Tolstoho Square",
+     scene: "A WARRIOR hooks the trolley poles back on the wire, and the first trolleybus rolls from Lva Tolstoho Square again."}
+  - {year: 1944, peg: warrior, confidence: high, source: "uk.WP: Main Astronomical Observatory",
+     event: "Main Astronomical Observatory of the Academy of Sciences is founded in Holosiiv",
+     place: "Holosiiv",
+     scene: "A WARRIOR trades his rifle for a telescope and plants the new Main Astronomical Observatory in Holosiiv forest."}
+  - {year: 1945, peg: railway, confidence: high, source: "WP: Kyiv Metro",
+     event: "Soviet government orders Kyiv to build an underground metro",
+     scene: "The government stamps an order on a RAILWAY map of Kyiv and pushes the line under the ground for a metro."}
+  - {year: 1948, peg: reef, confidence: medium, source: "Global Energy Monitor: Dashava-Kiev pipeline",
+     event: "Dashava-Kyiv gas pipeline starts to bring natural gas to the city",
+     scene: "A gas pipe crawls over a coral REEF of hills from Dashava and lights the first natural-gas flames in Kyiv."}
+  - {year: 1949, peg: rope, confidence: high, source: "WP: Kyiv Metro",
+     event: "Construction of the first Kyiv metro line starts",
+     scene: "Miners lower themselves on a ROPE into the first shaft, and digging of Kyiv's first metro line begins."}
+  - {year: 1949, peg: rope, confidence: high, source: "WP: Kyiv International Airport (Zhuliany)",
+     event: "Zhuliany airport gets its terminal building",
+     place: "Zhuliany",
+     scene: "Workers haul the terminal's spire up with a ROPE, and Zhuliany airport finally gets its passenger building."}
+  - {year: 1949, peg: rope, confidence: high, source: "uk.WP: Main Astronomical Observatory",
+     event: "Main Astronomical Observatory in Holosiiv opens",
+     place: "Holosiiv",
+     scene: "Academician Orlov cuts a ROPE across the dome door, and the Holosiiv observatory opens to the stars."}
+  - {year: 1951, peg: wallet, confidence: high, source: "WP: Trams in Kyiv",
+     event: "Tram line on the Klovskyi Descent opens while lines in the centre are removed",
+     place: "Klovskyi Descent",
+     scene: "A WALLET pays for new rails on the Klovskyi Descent while the city rips the central tram tracks out."}
+  - {year: 1952, peg: lion, confidence: high, source: "WP: Kyiv Planetarium",
+     event: "Kyiv Planetarium opens",
+     scene: "A LION sits under the dome of the new Kyiv Planetarium and roars at the projected stars on opening day."}
+  - {year: 1954, peg: lawyer, confidence: high, source: "WP: Trams in Kyiv",
+     event: "Tram line on the Paton Bridge joins the two banks again",
+     place: "Paton Bridge",
+     scene: "A LAWYER signs the last rail joint on the Paton Bridge, and trams cross the Dnipro again for the first time since the war."}
+  - {year: 1956, peg: leech, confidence: high, source: "WP: Trams in Kyiv",
+     event: "Tram line on Diahonalna Street opens on the left bank",
+     place: "Diahonalna Street",
+     scene: "A LEECH sucks the new rails onto Diahonalna Street, and the left-bank tram line opens."}
+  - {year: 1957, peg: log, confidence: high, source: "WP: Timeline of Kyiv",
+     event: "Pedestrian bridge to Trukhaniv Island opens",
+     place: "Trukhaniv Island",
+     scene: "Walkers cross a floating LOG to Trukhaniv Island until the new pedestrian bridge opens above them."}
+  - {year: 1957, peg: log, confidence: high, source: "uk.WP: Glushkov Institute of Cybernetics",
+     event: "Academy of Sciences founds its Computing Centre in Kyiv, later Glushkov's Institute of Cybernetics",
+     scene: "Glushkov carves binary digits into a LOG and founds the Academy's Computing Centre in Kyiv."}
+  - {year: 1957, peg: log, confidence: medium, source: "WP: Antonov An-10",
+     event: "Antonov's An-10 airliner, designed in Kyiv, makes its first flight",
+     scene: "A LOG-shaped fuselage with four propellers lifts off, and Antonov's An-10 airliner makes its first flight."}
+  - {year: 1958, peg: wolf, confidence: high, source: "WP: Kyiv Funicular",
+     event: "Kyiv funicular is rebuilt with new cars",
+     place: "Funicular, Volodymyrska Hill",
+     scene: "A WOLF hauls the new funicular car up Volodymyrska Hill on its teeth after the rebuild."}
+  - {year: 1958, peg: wolf, confidence: high, source: "WP: Trams in Kyiv",
+     event: "Tram line opens on the Kharkivske Highway",
+     place: "Kharkivske Highway",
+     scene: "A WOLF runs ahead of the first tram on the Kharkivske Highway and clears the new line."}
+  - {year: 1959, peg: elbow, confidence: high, source: "WP: Antonov",
+     event: "Antonov starts building its flight-test base at Hostomel",
+     place: "Hostomel",
+     scene: "Antonov's engineers ELBOW the pines aside at Hostomel and lay the runway of the new flight-test base."}
+  - {year: 1959, peg: elbow, confidence: medium, source: "WP: Antonov An-24",
+     event: "Antonov's An-24 regional airliner makes its first flight",
+     scene: "A test pilot leans his ELBOW out of the An-24 cockpit as the regional airliner first leaves the ground."}
+  - {year: 1960, peg: cheese, confidence: high, source: "uk.WP: Institute for Nuclear Research",
+     event: "Research reactor starts in Kyiv, the first nuclear reactor in Soviet Ukraine",
+     scene: "Physicists drop a wheel of CHEESE into the cooling pool as the first nuclear reactor in Ukraine starts in Kyiv."}
+  - {year: 1960, peg: cheese, confidence: high, source: "WP: Kyiv Metro",
+     event: "Kyiv Metro opens with five stations from Vokzalna to Dnipro",
+     place: "Vokzalna station",
+     scene: "A giant CHEESE rolls through the new tunnel from Vokzalna to Dnipro and opens the Kyiv Metro."}
+  - {year: 1961, peg: jet, confidence: high, source: "WP: Kyiv Central Bus Station",
+     event: "Central Bus Station opens on Moskovska Square",
+     place: "Demiivska Square",
+     scene: "A JET engine strapped to a bus roars out of the new Central Bus Station on Moskovska Square."}
+  - {year: 1962, peg: chain, confidence: high, source: "uk.WP: Glushkov Institute of Cybernetics",
+     event: "Computing Centre becomes the Institute of Cybernetics under Glushkov",
+     scene: "Glushkov links his computers in a CHAIN and names the Kyiv Computing Centre the Institute of Cybernetics."}
+  - {year: 1963, peg: gem, confidence: high, source: "WP: Kyiv Metro",
+     event: "Metro extends west to Politekhnichnyi Instytut and Zavod Bilshovyk",
+     place: "Politekhnichnyi Instytut station",
+     scene: "A GEM lamp lights the tunnel as the metro pushes west to Politekhnichnyi Instytut and Zavod Bilshovyk."}
+  - {year: 1963, peg: gem, confidence: high, source: "uk.WP: Rybalskyi Bridge",
+     event: "Rybalskyi cable-stayed bridge opens to the harbour island",
+     place: "Rybalskyi island",
+     scene: "A giant GEM tops the pylon whose steel cables hold up the new Rybalskyi Bridge to the harbour island."}
+  - {year: 1964, peg: cherry, confidence: high, source: "WP: Kyiv Hydroelectric Power Plant",
+     event: "Kyiv hydroelectric station at Vyshhorod starts its first generator",
+     place: "Vyshhorod dam",
+     scene: "A CHERRY dropped into the Vyshhorod turbine spins it, and the first Kyiv hydroelectric generator starts."}
+  - {year: 1964, peg: cherry, confidence: high, source: "WP: Kyiv Reservoir",
+     event: "Kyiv Reservoir starts to fill behind the Vyshhorod dam",
+     place: "Vyshhorod",
+     scene: "A giant bowl of CHERRY juice spills, and the Kyiv Reservoir rises behind the Vyshhorod dam and drowns the villages."}
+  - {year: 1964, peg: cherry, confidence: high, source: "uk.WP: Bortnychi aeration station",
+     event: "Bortnychi sewage treatment station opens its first block",
+     place: "Bortnychi",
+     scene: "A CHERRY pit spins in the first Bortnychi aeration tank as the city's sewage is treated for the first time there."}
+  - {year: 1964, peg: cherry, confidence: high, source: "uk.WP: Hryshko National Botanical Garden",
+     event: "National Botanical Garden opens to visitors",
+     place: "Zvirynets",
+     scene: "CHERRY trees in bloom open their gates, and visitors walk into the new Botanical Garden above the Dnipro."}
+  - {year: 1965, peg: jelly, confidence: high, source: "WP: Kyiv Metro Bridge",
+     event: "Metro Bridge opens across the Dnipro",
+     place: "Metro Bridge",
+     scene: "A long JELLY wobbles across the Dnipro and sets hard as the Metro Bridge, and trains roll over it."}
+  - {year: 1965, peg: jelly, confidence: high, source: "WP: Kyiv Metro",
+     event: "Metro reaches the left bank: Hidropark, Livoberezhna and Darnytsia open",
+     place: "Darnytsia",
+     scene: "Commuters slide on JELLY from Hidropark to Darnytsia as the metro reaches the left-bank estates."}
+  - {year: 1965, peg: jelly, confidence: medium, source: "WP: Antonov An-22",
+     event: "Antonov's giant An-22 transport aircraft makes its first flight",
+     scene: "A JELLY-filled cargo hold does not stop the giant An-22 from lifting off on its first flight."}
+  - {year: 1968, peg: chef, confidence: high, source: "WP: Kyiv Hydroelectric Power Plant",
+     event: "Last of the twenty generators of the Kyiv hydroelectric station starts",
+     place: "Vyshhorod dam",
+     scene: "A CHEF switches on the twentieth turbine like a mixer, and the Kyiv hydroelectric station is complete."}
+  - {year: 1968, peg: chef, confidence: high, source: "WP: Kyiv Metro",
+     event: "Metro extends to Komsomolska station with a new depot",
+     place: "Komsomolska station",
+     scene: "A CHEF serves the first train at Komsomolska station and the new repair depot beside it."}
+  - {year: 1970, peg: goose, confidence: high, source: "WP: Kyiv Pumped Storage Power Plant",
+     event: "Kyiv pumped-storage power plant starts its first unit",
+     place: "Vyshhorod",
+     scene: "A GOOSE flaps water uphill into the upper basin at Vyshhorod, and the first pumped-storage unit starts."}
+  - {year: 1970, peg: goose, confidence: high, source: "uk.WP: Institute for Nuclear Research",
+     event: "Institute for Nuclear Research is founded at the Kyiv reactor",
+     scene: "A GOOSE lays a glowing egg beside the reactor, and the Institute for Nuclear Research is founded."}
+  - {year: 1971, peg: cat, confidence: high, source: "WP: Kyiv Metro",
+     event: "Metro reaches Sviatoshyn in the west",
+     place: "Sviatoshyn",
+     scene: "A CAT rides the first train west and jumps out at Sviatoshyn, the new end of the line."}
+  - {year: 1971, peg: cat, confidence: high, source: "WP: Kyiv Metro",
+     event: "Construction of the second metro line starts",
+     scene: "A CAT digs the first hole under Podil, and work on Kyiv's second metro line begins."}
+  - {year: 1972, peg: coin, confidence: high, source: "WP: Kyiv Metro",
+     event: "Metro carries its billionth passenger at Arsenalna",
+     place: "Arsenalna station",
+     scene: "A golden COIN drops in the turnstile at Arsenalna, and the billionth metro passenger walks through."}
+  - {year: 1972, peg: coin, confidence: high, source: "WP: Kyiv Pumped Storage Power Plant",
+     event: "Kyiv pumped-storage power plant is completed",
+     place: "Vyshhorod",
+     scene: "Engineers drop the last COIN into the pumped-storage plant's meter, and the Vyshhorod station is complete."}
+  - {year: 1976, peg: cage, confidence: high, source: "uk.WP: North Bridge (Kyiv)",
+     event: "Moskovskyi (North) cable-stayed bridge opens",
+     place: "North Bridge",
+     scene: "A tall steel CAGE of cables rises over the Dnipro, and the Moskovskyi Bridge opens to traffic."}
+  - {year: 1976, peg: cage, confidence: high, source: "WP: Kyiv Metro",
+     event: "Second metro line opens its first three stations under the centre",
+     place: "Poshtova Ploshcha station",
+     scene: "A CAGE lift drops passengers into Poshtova Ploshcha as the second metro line opens its first stations."}
+  - {year: 1978, peg: cave, confidence: high, source: "WP: Kyiv Light Rail",
+     event: "Kyiv rapid tram (light rail) starts service",
+     scene: "A rapid tram shoots out of a CAVE-like underpass, and Kyiv's light rail starts to carry passengers."}
+  - {year: 1978, peg: cave, confidence: high, source: "WP: Kyiv Metro",
+     event: "Pionerska station opens at the east end of the first metro line",
+     place: "Pionerska (Lisova) station",
+     scene: "Pioneers in red scarves march out of a forest CAVE, and Pionerska station opens at the line's east end."}
+  - {year: 1980, peg: vase, confidence: high, source: "WP: Kyiv Metro",
+     event: "Second metro line extends north to Petrivka and Prospekt Korniichuka",
+     place: "Obolon",
+     scene: "A VASE of flowers rides the first train north to Prospekt Korniichuka, and the line reaches Obolon."}
+  - {year: 1981, peg: foot, confidence: high, source: "WP: Kyiv Metro",
+     event: "Second metro line extends south to Lva Tolstoho and Respublikanskyi Stadion",
+     place: "Respublikanskyi Stadion station",
+     scene: "Football fans ride the metro south, and the first FOOT on the platform kicks a ball out at Respublikanskyi Stadion."}
+  - {year: 1982, peg: oven, confidence: medium, source: "WP: Antonov An-124 Ruslan",
+     event: "Antonov's Ruslan, then the largest aircraft in series production, makes its first flight",
+     scene: "A giant OVEN door opens in the Ruslan's nose, and the huge freighter lifts off on its first flight."}
+  - {year: 1983, peg: foam, confidence: high, source: "WP: Pivdennyi Bridge",
+     event: "Construction of the Pivdennyi (South) Bridge starts",
+     place: "Pivdennyi Bridge",
+     scene: "FOAM churns round the first pier in the Dnipro as work on the Pivdennyi Bridge begins."}
+  - {year: 1983, peg: foam, confidence: high, source: "uk.WP: North Bridge (Kyiv)",
+     event: "First trolleybus line crosses the Dnipro on the Moskovskyi Bridge to Voskresenka",
+     place: "Moskovskyi Bridge",
+     scene: "A trolleybus covered in FOAM from a car wash crosses the Moskovskyi Bridge on the first line to Voskresenka."}
+  - {year: 1983, peg: foam, confidence: high, source: "uk.WP: Parkovyi Bridge",
+     event: "Old pedestrian bridge to Trukhaniv Island is replaced by a copy",
+     place: "Parkovyi Bridge",
+     scene: "Workers spray FOAM on the old Parkovyi Bridge, lift it off, and set a new copy in its place."}
+  - {year: 1984, peg: fairy, confidence: high, source: "WP: Kyiv Metro",
+     event: "Second metro line extends to Chervonoarmiiska and Dzerzhynska",
+     place: "Lybidska station",
+     scene: "A FAIRY waves her wand, and Chervonoarmiiska and Dzerzhynska stations open at the south end of the line."}
+  - {year: 1984, peg: fairy, confidence: high, source: "WP: Kyiv Funicular",
+     event: "Funicular is renovated and its lower station gets a new front",
+     place: "Poshtova Square",
+     scene: "A FAIRY repaints the lower funicular station on Poshtova Square, and the renovated cars climb again."}
+  - {year: 1984, peg: fairy, confidence: high, source: "uk.WP: North Bridge (Kyiv)",
+     event: "Trolleybus line across the Moskovskyi Bridge reaches Troieshchyna",
+     place: "Troieshchyna",
+     scene: "A FAIRY pulls the trolleybus wires to Troieshchyna, and the new estate gets its first line across the river."}
+  - {year: 1986, peg: fish, confidence: high, source: "WP: Kyiv Metro",
+     event: "Second, long transfer tunnel opens between Khreshchatyk and October Revolution Square stations",
+     place: "Khreshchatyk station",
+     scene: "Commuters swim like a FISH shoal through the new long tunnel between Khreshchatyk and the square station."}
+  - {year: 1987, peg: fox, confidence: high, source: "WP: Kyiv Metro",
+     event: "Old metro tunnel between Vokzalna and Khreshchatyk closes for six months for the third line",
+     place: "Vokzalna station",
+     scene: "A FOX digs a new burrow under the old tunnel, and trains stop between Vokzalna and Khreshchatyk for half a year."}
+  - {year: 1987, peg: fox, confidence: high, source: "WP: Kyiv Metro",
+     event: "Leninska (Teatralna) station opens",
+     place: "Teatralna station",
+     scene: "A FOX in a theatre cloak takes a bow on the platform as Leninska station opens beside the opera."}
+  - {year: 1987, peg: fox, confidence: high, source: "WP: Kyiv Planetarium",
+     event: "Planetarium moves to its new building",
+     scene: "A FOX carries the star projector in its mouth to the planetarium's new building."}
+  - {year: 1988, peg: fife, confidence: high, source: "WP: Kyiv Metro",
+     event: "Obolon metro depot opens for the second line",
+     place: "Obolon",
+     scene: "A FIFE whistles the trains into the new Obolon depot, and the second line gets its own yard."}
+  - {year: 1989, peg: fob, confidence: high, source: "WP: Kyiv Metro",
+     event: "Third metro line opens with Zoloti Vorota, Palats Sportu and Mechnykova",
+     place: "Zoloti Vorota station",
+     scene: "A golden watch FOB opens the Zoloti Vorota gate, and the third metro line starts on the last day of the year."}
+  - {year: 1990, peg: bees, confidence: high, source: "WP: Kyiv Metro",
+     event: "Metro stations lose their Soviet names: Chervona Ploshcha becomes Kontraktova Ploshcha",
+     place: "Kontraktova Square",
+     scene: "BEES strip the red letters off Chervona Ploshcha station and spell out Kontraktova Ploshcha."}
+  - {year: 1990, peg: bees, confidence: high, source: "WP: Pivdennyi Bridge",
+     event: "Pivdennyi (South) Bridge opens for cars and the metro",
+     place: "Pivdennyi Bridge",
+     scene: "BEES swarm along the single tall pylon, and the Pivdennyi Bridge opens on Christmas Day."}
+  # religion
+  - {year: 1941, peg: radio, confidence: high, source: "WP: Kyiv Pechersk Lavra",
+     event: "Kyiv Pechersk Lavra opens again as a monastery under the German occupation",
+     place: "Kyiv Pechersk Lavra",
+     scene: "A monk hides the Soviet RADIO in a cave and rings the Lavra bell as the monastery opens again."}
+  - {year: 1961, peg: jet, confidence: high, source: "WP: Kyiv Pechersk Lavra",
+     event: "Soviet authorities close the Kyiv Pechersk Lavra again and send the monks away",
+     place: "Kyiv Pechersk Lavra",
+     scene: "A JET roars over the Lavra domes as officials lock the gate and send the monks away."}
+  - {year: 1968, peg: chef, confidence: high, source: "WP: Andriyivskyy Descent",
+     event: "St Andrew's Church opens as a museum",
+     place: "St Andrew's Church",
+     scene: "A CHEF hands out tickets at the door of St Andrew's Church, now a museum for visitors."}
+  - {year: 1988, peg: fife, confidence: high, source: "WP: Kyiv Pechersk Lavra",
+     event: "Lavra monastic life starts again for the Millennium of the baptism of Rus'",
+     place: "Far Caves, Lavra",
+     scene: "A FIFE leads the monks back into the Far Caves as the Lavra opens again for the Millennium."}
+  - {year: 1990, peg: bees, confidence: high, source: "WP: Kyiv Pechersk Lavra (UNESCO)",
+     event: "St Sophia's Cathedral and the Kyiv Pechersk Lavra become a UNESCO World Heritage Site",
+     place: "St Sophia's Cathedral",
+     scene: "BEES build a honeycomb with the UNESCO emblem on St Sophia's golden dome and the Lavra bell tower."}
+  # arts
+  - {year: 1942, peg: rhino, confidence: high, source: "WP: Ohloblyn; WP: Timeline of Kyiv",
+     event: "Kyiv Archive Museum of the Transitional Period opens to compare Soviet and German rule",
+     scene: "A stuffed RHINO stands in the Archive Museum hall between Soviet and German posters, and Ohloblyn guides the visitors."}
+  - {year: 1942, peg: rhino, confidence: high, source: "WP: National Art Museum of Ukraine",
+     event: "Germans merge the art museums into the State Museum of East European Art",
+     scene: "A RHINO pushes the Ukrainian and Russian paintings into one hall, and the Germans call it the Museum of East European Art."}
+  - {year: 1944, peg: warrior, confidence: high, source: "uk.WP: Hotel Ukraina (Kyiv)",
+     event: "Competition opens for the best plan to rebuild Kyiv and Khreshchatyk",
+     place: "Khreshchatyk",
+     scene: "A WARRIOR spreads plans for a new Khreshchatyk on the rubble, and architects compete to rebuild Kyiv."}
+  - {year: 1944, peg: warrior, confidence: high, source: "WP: National Philharmonic of Ukraine",
+     event: "Philharmonic hall on European Square starts concerts again",
+     place: "Philharmonic, European Square",
+     scene: "A WARRIOR lays down his gun and picks up a violin as the Philharmonic hall plays again."}
+  - {year: 1944, peg: warrior, confidence: high, source: "WP: National Art Museum of Ukraine",
+     event: "National Art Museum gets back its own status after the occupation",
+     scene: "A WARRIOR carries the Ukrainian paintings back into their own museum and hangs its old name over the door."}
+  - {year: 1946, peg: roach, confidence: high, source: "WP: Ivan Franko National Academic Drama Theater",
+     event: "Franko Theatre stages The Cherry Orchard, Chekhov's first production there",
+     place: "Franko Theatre",
+     scene: "A ROACH crawls across the stage of the Franko Theatre as the axe falls on The Cherry Orchard."}
+  - {year: 1946, peg: roach, confidence: high, source: "WP: Vladimir Lenin monument, Kyiv",
+     event: "Merkurov's red granite Lenin statue is unveiled opposite the Bessarabka market",
+     place: "Bessarabska Square",
+     scene: "A red ROACH climbs to the top of Merkurov's granite Lenin as the statue is unveiled by Bessarabka."}
+  - {year: 1949, peg: rope, confidence: high, source: "WP: Taras Shevchenko National Museum",
+     event: "Taras Shevchenko Museum opens in the Tereshchenko mansion",
+     place: "Shevchenko Boulevard",
+     scene: "Curators lift Shevchenko's paintings on a ROPE into the mansion, and the Shevchenko Museum opens."}
+  - {year: 1950, peg: lasso, confidence: high, source: "uk.WP: National Circus of Ukraine",
+     event: "Post-war circus opens in a temporary building",
+     scene: "A cowgirl swings her LASSO in the ring as the first post-war Kyiv circus opens."}
+  - {year: 1951, peg: wallet, confidence: high, source: "WP: Pershyi; WP: Khreshchatyk 26",
+     event: "Kyiv television centre on Khreshchatyk starts regular broadcasts",
+     place: "Khreshchatyk 26",
+     scene: "A WALLET-sized screen in a Kyiv flat lights up as the Khreshchatyk television centre starts regular broadcasts."}
+  - {year: 1954, peg: lawyer, confidence: high, source: "WP: Mykola Shchors monument",
+     event: "Equestrian monument to Shchors is unveiled",
+     place: "Shevchenko Boulevard",
+     scene: "A LAWYER pulls the cloth off the bronze horse, and Shchors rides out over the boulevard."}
+  - {year: 1955, peg: lily, confidence: high, source: "WP: Ukrainian National Academy of Music",
+     event: "Rebuilt Conservatory opens with a new concert hall",
+     place: "Conservatory, Maidan",
+     scene: "A LILY grows out of the organ pipes as the rebuilt Conservatory opens its new concert hall."}
+  - {year: 1957, peg: log, confidence: high, source: "WP: Park of Eternal Glory",
+     event: "Memorial of Eternal Glory with the Tomb of the Unknown Soldier opens",
+     place: "Park of Eternal Glory",
+     scene: "A burning LOG starts the eternal flame beside the obelisk in the Park of Eternal Glory."}
+  - {year: 1957, peg: log, confidence: high, source: "WP: Dovzhenko Film Studios",
+     event: "Kyiv film studio takes Dovzhenko's name",
+     scene: "A LOG carved with Dovzhenko's face is set at the gate, and the Kyiv film studio takes his name."}
+  - {year: 1959, peg: elbow, confidence: high, source: "WP: October Palace",
+     event: "Rebuilt October Palace of Culture opens as a concert hall",
+     place: "October Palace",
+     scene: "A pianist pushes his ELBOW into the keys as the rebuilt October Palace opens as a concert hall."}
+  - {year: 1960, peg: cheese, confidence: high, source: "uk.WP: National Circus of Ukraine",
+     event: "New circus building opens on Victory Square",
+     place: "Victory Square",
+     scene: "A clown juggles CHEESE wheels under the new dome as the Victory Square circus opens."}
+  - {year: 1962, peg: chain, confidence: high, source: "WP: National Philharmonic of Ukraine",
+     event: "Kyiv Philharmonic is named after the composer Lysenko",
+     place: "Philharmonic, European Square",
+     scene: "A CHAIN with Lysenko's medallion is hung on the Philharmonic door, and the hall takes his name."}
+  - {year: 1965, peg: jelly, confidence: high, source: "uk.WP: Lesya Ukrainka monument (Kyiv)",
+     event: "Monument to Lesya Ukrainka is set in the City Garden opposite the Mariinskyi Palace",
+     place: "City Garden",
+     scene: "A JELLY mould of Lesya Ukrainka sets into bronze in the City Garden opposite the Mariinskyi Palace."}
+  - {year: 1969, peg: ship, confidence: high, source: "WP: Museum of Historical Treasures of Ukraine",
+     event: "Museum of Historical Treasures opens in the Lavra",
+     place: "Kyiv Pechersk Lavra",
+     scene: "A treasure SHIP docks at the Lavra and unloads Scythian gold into the new Museum of Historical Treasures."}
+  - {year: 1969, peg: ship, confidence: high, source: "uk.WP: Museum of Folk Architecture",
+     event: "Government founds the open-air Museum of Folk Architecture at Pyrohiv",
+     place: "Pyrohiv",
+     scene: "A SHIP sails up to Pyrohiv loaded with old wooden churches and windmills for the new open-air museum."}
+  - {year: 1970, peg: goose, confidence: high, source: "uk.WP: Palace Ukraina",
+     event: "Palace of Culture Ukraina opens",
+     place: "Velyka Vasylkivska Street",
+     scene: "A GOOSE sings the first note on the giant stage as the Palace Ukraina opens."}
+  - {year: 1971, peg: cat, confidence: high, source: "WP: National Opera of Ukraine",
+     event: "Opera house stages the ballet Romeo and Juliet that runs for over forty years",
+     place: "Opera house",
+     scene: "A CAT leaps onto the opera balcony as Romeo, and the new Romeo and Juliet ballet begins its long run."}
+  - {year: 1973, peg: comb, confidence: high, source: "uk.WP: Lesya Ukrainka monument (Kyiv)",
+     event: "Main monument to Lesya Ukrainka is unveiled on the square named after her",
+     place: "Lesya Ukrainka Square",
+     scene: "Lesya Ukrainka pulls a bronze COMB through her hair as her big monument is unveiled on her own square."}
+  - {year: 1975, peg: eagle, confidence: high, source: "WP: Park of Eternal Glory",
+     event: "Alley of Hero Cities is laid out to the Tomb of the Unknown Soldier",
+     place: "Park of Eternal Glory",
+     scene: "An EAGLE drops a stone for each hero city along the new alley to the Tomb of the Unknown Soldier."}
+  - {year: 1976, peg: cage, confidence: high, source: "KHPG museum: Babyn Yar monument",
+     event: "Soviet monument at Babyn Yar is unveiled without naming the Jewish victims",
+     place: "Babyn Yar",
+     scene: "A bronze CAGE of falling figures rises at Babyn Yar, but its plaque says nothing about the Jews."}
+  - {year: 1976, peg: cage, confidence: high, source: "uk.WP: Museum of Folk Architecture",
+     event: "Pyrohiv open-air museum opens to visitors",
+     place: "Pyrohiv",
+     scene: "A bird CAGE swings open in a Pyrohiv windmill, and visitors walk into the open-air museum for the first time."}
+  - {year: 1976, peg: cage, confidence: medium, source: "kyivcity.gov.ua: Skovoroda monument",
+     event: "Monument to the philosopher Skovoroda is set on Kontraktova Square",
+     place: "Kontraktova Square",
+     scene: "Skovoroda escapes a bronze CAGE and walks barefoot onto Kontraktova Square as his monument."}
+  - {year: 1977, peg: cake, confidence: high, source: "WP: Maidan Nezalezhnosti",
+     event: "Kalinin Square is rebuilt and renamed October Revolution Square",
+     place: "Maidan Nezalezhnosti",
+     scene: "A red CAKE with October Revolution written in icing lands on Kalinin Square, and the square takes the new name."}
+  - {year: 1978, peg: cave, confidence: high, source: "WP: Left Bank Theatre",
+     event: "Drama and Comedy Theatre on the Left Bank is founded",
+     place: "Left bank",
+     scene: "Actors set up a stage in a CAVE on the left bank, and the first theatre on that side of the river is born."}
+  - {year: 1978, peg: cave, confidence: high, source: "uk.WP: Museum of the History of Kyiv",
+     event: "Museum of the History of Kyiv is founded",
+     scene: "Historians fill a CAVE with old Kyiv maps and found the Museum of the History of Kyiv."}
+  - {year: 1979, peg: cowboy, confidence: high, source: "WP: Left Bank Theatre",
+     event: "Left Bank Theatre gives its first premiere",
+     place: "Left bank",
+     scene: "A COWBOY gallops on stage at the Left Bank Theatre's first premiere and the audience cheers."}
+  - {year: 1979, peg: cowboy, confidence: high, source: "WP: Timeline of Kyiv",
+     event: "Kyiv Youth Theatre is founded",
+     scene: "A young COWBOY lassoes a group of students and founds the Kyiv Youth Theatre."}
+  - {year: 1981, peg: foot, confidence: high, source: "WP: Timeline of Kyiv",
+     event: "Samson fountain on Kontraktova Square is rebuilt",
+     place: "Kontraktova Square",
+     scene: "Samson puts his FOOT on the lion again as the rebuilt fountain flows on Kontraktova Square."}
+  - {year: 1981, peg: foot, confidence: high, source: "WP: National Opera of Ukraine",
+     event: "Ballet about Princess Olga premieres at the opera for the city's anniversary",
+     place: "Opera house",
+     scene: "The ballerina as Olga stamps her FOOT and burns the Drevlian town on the opera stage."}
+  - {year: 1982, peg: oven, confidence: high, source: "WP: Golden Gate, Kyiv",
+     event: "Golden Gate is rebuilt over its ruins for the anniversary",
+     place: "Golden Gate",
+     scene: "Builders bake new bricks in an OVEN beside the ruins, and the Golden Gate rises again for the anniversary."}
+  - {year: 1982, peg: oven, confidence: high, source: "WP: Ukrainian House",
+     event: "Kyiv branch of the Lenin Museum opens on Lenin Komsomol Square",
+     place: "European Square",
+     scene: "An OVEN of glass and concrete opens on the square, and inside it the Kyiv Lenin Museum shows its relics."}
+  - {year: 1982, peg: oven, confidence: high, source: "uk.WP: Founders of Kyiv monument",
+     event: "Monument to the founders Kyi, Shchek, Khoryv and Lybid is unveiled",
+     place: "Dnipro embankment",
+     scene: "Kyi, Shchek, Khoryv and Lybid sail out of a bronze OVEN in their boat onto the Dnipro embankment."}
+  - {year: 1982, peg: oven, confidence: high, source: "uk.WP: Museum of the History of Kyiv",
+     event: "Museum of the History of Kyiv opens in the Klov Palace",
+     place: "Klov Palace",
+     scene: "A tiled OVEN in the Klov Palace warms the new halls as the Museum of the History of Kyiv opens."}
+  - {year: 1982, peg: oven, confidence: high, source: "WP: People's Friendship Arch",
+     event: "Arch of the Friendship of Peoples is unveiled",
+     place: "Khreshchatyi Park",
+     scene: "A rainbow of steel bends out of an OVEN over the Dnipro slope, and the Friendship Arch is unveiled."}
+  - {year: 1982, peg: oven, confidence: medium, source: "Search: Hero City obelisk, museum page",
+     event: "Obelisk to the Hero City of Kyiv is set on Victory Square",
+     place: "Victory Square",
+     scene: "A stone obelisk pulled hot from an OVEN is set up on Victory Square for the Hero City."}
+  - {year: 1983, peg: foam, confidence: high, source: "WP: Timeline of Kyiv",
+     event: "Kyiv Theatre of Ukrainian Folklore Berehynia is founded",
+     scene: "Singers in embroidered shirts dance through FOAM from a river, and the Berehynia folklore theatre is founded."}
+  - {year: 1984, peg: fairy, confidence: high, source: "WP: Park of Eternal Glory",
+     event: "Park of Eternal Glory is rebuilt for the anniversary of the liberation",
+     place: "Park of Eternal Glory",
+     scene: "A FAIRY sweeps the Park of Eternal Glory, and new paths and steps appear for the liberation anniversary."}
+  - {year: 1985, peg: waffle, confidence: high, source: "WP: Timeline of Kyiv",
+     event: "Opera and Ballet Theatre for Children and Youth is founded",
+     scene: "Children eat a WAFFLE in the stalls as the new Opera and Ballet Theatre for Children opens its curtain."}
+  - {year: 1989, peg: fob, confidence: high, source: "WP: Andriyivskyy Descent",
+     event: "Statue of Pronia Prokopivna and Svyryd Holokhvastov is set on the Andriivskyi Descent",
+     place: "Andriivskyi Descent",
+     scene: "Svyryd Holokhvastov swings a gold watch FOB at Pronia, and the statue of the couple appears on the Andriivskyi Descent."}
+  # economy
+  - {year: 1941, peg: radio, confidence: high, source: "WP: Arsenal Factory",
+     event: "Arsenal factory is moved east to Perm",
+     place: "Arsenal, Pechersk",
+     scene: "A RADIO on the Pechersk siding calls out each wagon of lathes as the Arsenal factory leaves for Perm."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP: Dovzhenko Film Studios",
+     event: "Kyiv film studio is moved to Tashkent",
+     scene: "The Kyiv film studio packs its cameras into a giant RADIO cabinet and ships it east by rail to Tashkent."}
+  - {year: 1945, peg: railway, confidence: high, source: "WP: Kyiv Motorcycle Plant",
+     event: "Kyiv Motorcycle Factory is founded",
+     scene: "A motorcycle roars along a RAILWAY sleeper track out of the old tank repair works, and the Kyiv Motorcycle Factory is born."}
+  - {year: 1946, peg: roach, confidence: high, source: "WP: Kyiv Motorcycle Plant",
+     event: "First Kyivlianyn motorcycle leaves the factory",
+     scene: "A ROACH rides the first Kyivlianyn motorcycle out of the factory gate."}
+  - {year: 1952, peg: lion, confidence: high, source: "WP: Antonov",
+     event: "Antonov's design bureau moves from Novosibirsk to Kyiv",
+     scene: "A LION pulls Antonov's design bureau on a sledge from Novosibirsk to Kyiv."}
+  - {year: 1956, peg: leech, confidence: high, source: "WP: Kyiv cake",
+     event: "Karl Marx Confectionery Factory starts to make the Kyiv cake",
+     scene: "A LEECH sucks the cashew cream out of the first Kyiv cake at the Karl Marx confectionery factory."}
+  - {year: 1958, peg: wolf, confidence: high, source: "WP: Expocenter of Ukraine",
+     event: "Exhibition of Achievements of the National Economy opens",
+     place: "Holosiiv",
+     scene: "A WOLF prizes the best tractor and pig at the opening of the Exhibition of Achievements in Holosiiv."}
+  - {year: 1960, peg: cheese, confidence: high, source: "WP: TsUM Kyiv",
+     event: "TsUM department store installs escalators, among the first in Ukraine",
+     place: "TsUM",
+     scene: "Shoppers ride the first escalator in TsUM carrying a wheel of CHEESE up to the next floor."}
+  - {year: 1961, peg: jet, confidence: high, source: "uk.WP: Hotel Ukraina (Kyiv)",
+     event: "Hotel Moskva opens above Khreshchatyk",
+     place: "Maidan Nezalezhnosti",
+     scene: "A JET lands on the spire of the new Hotel Moskva, and the hotel opens above the square."}
+  - {year: 1961, peg: jet, confidence: high, source: "WP: Timeline of Kyiv; WP: Kyiv River Port",
+     event: "River station passenger terminal opens on Poshtova Square",
+     place: "Poshtova Square",
+     scene: "A JET boat pulls up to the new River Station on Poshtova Square, and passengers walk in."}
+  - {year: 1964, peg: cherry, confidence: high, source: "WP: Hotel Dnipro",
+     event: "Hotel Dnipro opens on the site of the old Hotel Yevropa",
+     place: "European Square",
+     scene: "A CHERRY on a tall slab of cake, Hotel Dnipro opens on European Square."}
+  - {year: 1984, peg: fairy, confidence: high, source: "uk.WP: Salut Hotel",
+     event: "Salyut hotel, shaped like a spaceship, opens in Pechersk",
+     place: "Pechersk",
+     scene: "A FAIRY lands her spaceship on a Pechersk corner, and it opens as the round Salyut hotel."}
+  # society
+  - {year: 1941, peg: radio, confidence: high, source: "WP: Olympic National Sports Complex",
+     event: "Republican Stadium opening is cancelled because the war starts the same day",
+     place: "Republican Stadium",
+     scene: "The scoreboard of the new Republican Stadium turns into a RADIO that broadcasts the invasion, and the opening game is cancelled."}
+  - {year: 1941, peg: radio, confidence: medium, source: "historicalsites.se: Kiev Pavlov Hospital",
+     event: "Germans murder the Jewish patients of the Pavlov psychiatric hospital",
+     place: "Pavlov hospital, Kyrylivska",
+     scene: "A RADIO in the Pavlov hospital office on Kyrylivska reads out the German order, and the Jewish patients are taken away and murdered."}
+  - {year: 1942, peg: rhino, confidence: high, source: "WP: Olympic National Sports Complex",
+     event: "Stadium reopens under the Germans as the All-Ukrainian Stadium",
+     place: "Republican Stadium",
+     scene: "A RHINO kicks off the first match at the reopened All-Ukrainian Stadium under German flags."}
+  - {year: 1942, peg: rhino, confidence: high, source: "WP: The Death Match",
+     event: "Death Match: bakery team Start beats the German Flakelf a second time",
+     place: "Zenit stadium",
+     scene: "A RHINO in a Start shirt charges through the German defence and scores again at the Zenit stadium."}
+  - {year: 1942, peg: rhino, confidence: high, source: "WP: Olena Teliha",
+     event: "Poet Olena Teliha is shot at Babyn Yar",
+     place: "Babyn Yar",
+     scene: "A RHINO tramples Olena Teliha's poems into the snow at Babyn Yar as she is shot."}
+  - {year: 1942, peg: rhino, confidence: medium, source: "memorialmuseums.org: Pavlov hospital",
+     event: "Germans kill the remaining Pavlov hospital patients in gas vans",
+     place: "Pavlov hospital, Kyrylivska",
+     scene: "A RHINO-sized gas van backs up to the Pavlov hospital, and the last patients are killed inside."}
+  - {year: 1943, peg: ram, confidence: medium, source: "WP: Babi Yar",
+     event: "Germans shoot three Dynamo players of the Start team at Syrets",
+     place: "Syrets camp",
+     scene: "A RAM butts the goalkeeper Trusevych against the Syrets fence, and the guards shoot the three Dynamo players."}
+  - {year: 1943, peg: ram, confidence: high, source: "WP: Babi Yar",
+     event: "Germans dig up and burn the bodies at Babyn Yar to hide the massacre",
+     place: "Babyn Yar",
+     scene: "A RAM pulls the bodies out of the ravine, and Blobel's men burn them on rails to hide Babyn Yar."}
+  - {year: 1944, peg: warrior, confidence: high, source: "WP: Taras Shevchenko National University of Kyiv",
+     event: "Kyiv University resumes classes after the liberation",
+     place: "University, Volodymyrska Street",
+     scene: "A WARRIOR in a greatcoat sits back at a university desk, and lectures resume in liberated Kyiv."}
+  - {year: 1947, peg: rock, confidence: high, source: "WP: National Aviation University",
+     event: "Kyiv Institute of the Civil Air Fleet is founded",
+     scene: "A ROCK painted with a propeller marks the founding of the Kyiv Institute of the Civil Air Fleet."}
+  - {year: 1954, peg: lawyer, confidence: high, source: "WP: Kyiv Polytechnic Institute",
+     event: "Publishing and printing institute is founded in Kyiv",
+     scene: "A LAWYER stamps the first textbook off the press, and the Kyiv printing institute is founded."}
+  - {year: 1957, peg: log, confidence: high, source: "WP: Pyrohiv",
+     event: "Village of Pyrohiv joins the city",
+     place: "Pyrohiv",
+     scene: "Villagers roll a LOG over the boundary line, and Pyrohiv becomes part of Kyiv."}
+  - {year: 1960, peg: cheese, confidence: high, source: "WP: Palace of Sports, Kyiv",
+     event: "Palace of Sports opens",
+     place: "Palace of Sports",
+     scene: "Athletes roll a giant CHEESE across the ice as the Palace of Sports opens."}
+  - {year: 1960, peg: cheese, confidence: high, source: "WP: Taras Shevchenko National University of Kyiv",
+     event: "Kyiv University admits its first international students",
+     place: "University, Volodymyrska Street",
+     scene: "Foreign students share CHEESE in the red university hall on the day the first international students arrive."}
+  - {year: 1961, peg: jet, confidence: high, source: "WP: FC Dynamo Kyiv",
+     event: "Dynamo Kyiv becomes the first club from outside Moscow to win the Soviet league",
+     scene: "A JET flies the Soviet championship trophy from Moscow to Kyiv for Dynamo, the first winner outside the capital."}
+  - {year: 1962, peg: chain, confidence: high, source: "WP: 1961 Kurenivka mudslide",
+     event: "Party leaders order the Babyn Yar ravine filled in for a park",
+     place: "Babyn Yar",
+     scene: "Bulldozers in a CHAIN fill the Babyn Yar ravine with earth to make a park over the dead."}
+  - {year: 1962, peg: chain, confidence: high, source: "WP: BC Budivelnyk",
+     event: "Budivelnyk basketball club is formed",
+     scene: "Builders hang a CHAIN net on the hoop, and the Budivelnyk basketball club is formed."}
+  - {year: 1964, peg: cherry, confidence: high, source: "Encyclopedia of Ukraine; uahistory.com",
+     event: "Arson fire destroys Ukrainian manuscripts in the Academy of Sciences library",
+     scene: "Pohruzhalsky drops a burning CHERRY bomb in the Ukrainian section, and the library's old manuscripts burn."}
+  - {year: 1965, peg: jelly, confidence: high, source: "WP: Lisovyi masyv",
+     event: "Building of the Lisovyi housing estate starts beside the Bykivnia forest",
+     place: "Lisovyi masyv",
+     scene: "Concrete panels set like JELLY next to the Bykivnia forest, and the Lisovyi estate starts to rise."}
+  - {year: 1966, peg: judge, confidence: high, source: "WP: Kyiv TV Tower",
+     event: "Lukianivka Jewish cemetery is closed and families must move their dead",
+     place: "Lukianivka",
+     scene: "A JUDGE nails a closure order on the Lukianivka Jewish cemetery gate and gives families six months."}
+  - {year: 1967, peg: jockey, confidence: high, source: "WP: Olympic National Sports Complex",
+     event: "Republican Stadium is rebuilt with a second tier for a hundred thousand fans",
+     place: "Republican Stadium",
+     scene: "A JOCKEY rides round the new upper tier as the Republican Stadium grows to a hundred thousand seats."}
+  - {year: 1967, peg: jockey, confidence: high, source: "WP: Berezniaky",
+     event: "Building of the Berezniaky estate starts on the left bank",
+     place: "Berezniaky",
+     scene: "A JOCKEY gallops across the left-bank sand as cranes start the Berezniaky estate."}
+  - {year: 1967, peg: jockey, confidence: high, source: "WP: Timeline of Kyiv",
+     event: "State Library for Children is founded",
+     scene: "A small JOCKEY rides a rocking horse into the new State Library for Children."}
+  - {year: 1968, peg: chef, confidence: high, source: "WP: Timeline of Kyiv; uk.WP: Hydropark",
+     event: "Hydropark leisure park opens on the Dnipro islands",
+     place: "Hydropark",
+     scene: "A CHEF grills fish on the new Hydropark beach as the island leisure park opens."}
+  - {year: 1970, peg: goose, confidence: medium, source: "UNIAN: Kyiv flood photo report",
+     event: "Spring flood, the largest of the century in Kyiv, covers Trukhaniv Island and Hydropark",
+     place: "Hydropark",
+     scene: "A GOOSE swims through the flooded Hidropark station as the spring flood covers Trukhaniv Island."}
+  - {year: 1970, peg: goose, confidence: high, source: "WP: Kyiv Zoo",
+     event: "Kyiv Zoo opens its large bird pavilion",
+     place: "Kyiv Zoo",
+     scene: "A GOOSE leads the flock into the Kyiv Zoo's huge new bird pavilion."}
+  - {year: 1972, peg: coin, confidence: high, source: "WP: Feofaniya",
+     event: "Feofaniia is declared a park",
+     place: "Feofaniia",
+     scene: "A COIN thrown in the Feofaniia pond turns the old monastery woods into a park."}
+  - {year: 1975, peg: eagle, confidence: high, source: "WP: 1975 European Super Cup",
+     event: "Dynamo beats Bayern in Kyiv and wins the European Super Cup",
+     place: "Republican Stadium",
+     scene: "An EAGLE in Dynamo colours snatches the Super Cup from Bayern at the Republican Stadium."}
+  - {year: 1975, peg: eagle, confidence: high, source: "WP: Baikove Cemetery",
+     event: "Modern crematorium opens at the Baikove cemetery",
+     place: "Baikove cemetery",
+     scene: "An EAGLE circles the new concrete crematorium at Baikove cemetery as it opens."}
+  - {year: 1975, peg: eagle, confidence: high, source: "WP: Vynohradar",
+     event: "Building of the Vynohradar estate starts",
+     place: "Vynohradar",
+     scene: "An EAGLE drops the first concrete panel on the old vineyards, and the Vynohradar estate begins."}
+  - {year: 1977, peg: cake, confidence: high, source: "WP: Olympic National Sports Complex",
+     event: "Record crowd fills the Republican Stadium for Dynamo against Bayern",
+     place: "Republican Stadium",
+     scene: "A hundred thousand fans share one giant CAKE as the record crowd watches Dynamo play Bayern."}
+  - {year: 1979, peg: cowboy, confidence: medium, source: "Obozrevatel: Podil flood photos",
+     event: "Spring flood turns part of Podil into a Venice",
+     place: "Podil",
+     scene: "A COWBOY rows a boat down a flooded Podil street, and the low town looks like Venice."}
+  - {year: 1980, peg: vase, confidence: high, source: "WP: Olympic National Sports Complex",
+     event: "Republican Stadium hosts football matches of the Moscow Olympics",
+     place: "Republican Stadium",
+     scene: "An Olympic VASE of flowers stands in the centre circle as the Republican Stadium hosts Olympic football."}
+  - {year: 1982, peg: oven, confidence: high, source: "WP: 1500th anniversary of Kiev (medal)",
+     event: "Kyiv celebrates its fifteen-hundredth year, and a jubilee medal is handed out",
+     scene: "A giant OVEN bakes a birthday cake with fifteen hundred candles, and Kyivans get jubilee medals."}
+  - {year: 1986, peg: fish, confidence: medium, source: "Fakty: Chernobyl child evacuation",
+     event: "Children of Kyiv are sent south away from the Chernobyl fallout",
+     scene: "A FISH-shaped bus carries Kyiv's children south to the sea, away from the Chernobyl fallout."}
+  - {year: 1988, peg: fife, confidence: high, source: "WP: Troieshchyna",
+     event: "Village of Troieshchyna joins the city for a huge new estate",
+     place: "Troieshchyna",
+     scene: "A FIFE plays at the boundary post as Troieshchyna village joins Kyiv for its new tower blocks."}
+  - {year: 1989, peg: fob, confidence: high, source: "WP: BC Budivelnyk",
+     event: "Budivelnyk wins the Soviet basketball championship",
+     scene: "A gold FOB swings from the Budivelnyk captain's neck as the Kyiv team wins the Soviet title."}
+  - {year: 1989, peg: fob, confidence: high, source: "WP: Khreshchatyk",
+     event: "Part of the Central Post Office collapses in heavy rain and kills about a dozen people",
+     place: "Central Post Office, Maidan",
+     scene: "A watch FOB stops as part of the Central Post Office collapses in the rain onto people inside."}
+  - {year: 1989, peg: fob, confidence: high, source: "WP: Baikove Cemetery",
+     event: "Poet Vasyl Stus and other dissidents are reburied at Baikove cemetery",
+     place: "Baikove cemetery",
+     scene: "Mourners lay a pocket watch FOB on Stus's coffin as thousands rebury him at Baikove cemetery."}
+
+world_refs:
+  - {year: 1941, event: "German troops enter Kyiv", cell: eastern_europe_politics_1800_1945}
+  - {year: 1941, event: "Babi Yar: over thirty thousand Kyiv Jews shot", cell: eastern_europe_society_1800_1945}
+  - {year: 1941, event: "Dormition Cathedral of the Lavra blown up", cell: eastern_europe_religion_1800_1945}
+  - {year: 1942, event: "First Ostarbeiter train leaves Kyiv for Germany", cell: eastern_europe_society_1800_1945}
+  - {year: 1943, event: "Soviet troops liberate Kyiv", cell: eastern_europe_politics_1800_1945}
+  - {year: 1951, event: "MESM computer shown in Kyiv (Feofaniia)", cell: eastern_europe_science_1945_present}
+  - {year: 1953, event: "Paton Bridge, first all-welded large bridge", cell: eastern_europe_science_1945_present}
+  - {year: 1961, event: "Kurenivka mudslide from the Babyn Yar waste dam", cell: eastern_europe_society_1945_present}
+  - {year: 1965, event: "Shadows of Forgotten Ancestors premieres (Dovzhenko studio)", cell: eastern_europe_arts_1945_present}
+  - {year: 1973, event: "Kyiv television tower opens", cell: eastern_europe_arts_1945_present}
+  - {year: 1976, event: "Ukrainian Helsinki Group founded in Kyiv", cell: eastern_europe_society_1945_present}
+  - {year: 1981, event: "Motherland monument unveiled with the war museum", cell: eastern_europe_arts_1945_present}
+  - {year: 1988, event: "Antonov Mriya first flight from Kyiv", cell: eastern_europe_science_1945_present}
+  - {year: 1989, event: "Rukh founding congress in Kyiv", cell: eastern_europe_politics_1945_present}
+  - {year: 1990, event: "Mstyslav enthroned patriarch at St Sophia's", cell: eastern_europe_religion_1945_present}
+  - {year: 1990, event: "Revolution on Granite student hunger strike", cell: eastern_europe_society_1945_present}
+
+out_refs:
+  - {year: 1941, event: "Kyiv encirclement closes east of the Dnipro at Lokhvytsia", reason: "outside the area"}
+  - {year: 1945, event: "Ukrainian SSR becomes a founding member of the United Nations", reason: "republic government"}
+  - {year: 1954, event: "Crimea is transferred to the Ukrainian SSR", reason: "Union decree"}
+  - {year: 1966, event: "Kuznetsov's documentary novel Babi Yar is printed in Moscow", reason: "outside the area"}
+  - {year: 1970, event: "Artist Alla Horska is murdered at Vasylkiv", reason: "outside the area"}
+  - {year: 1975, event: "Dynamo Kyiv wins the Cup Winners' Cup in Basel", reason: "outside the area"}
+  - {year: 1986, event: "Chernobyl reactor explodes", reason: "outside the area"}
+  - {year: 1990, event: "Ukrainian SSR declares sovereignty", reason: "republic parliament"}
+  - {year: 1990, event: "Premier Masol resigns after the student hunger strike", reason: "republic government"}
