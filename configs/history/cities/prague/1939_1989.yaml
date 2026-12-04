@@ -1,0 +1,806 @@
+# City: Prague x 1939 to 1989 (occupation, Communist rule, the Velvet Revolution). DRAFT 2026-12-03.
+# Area: the capital city of Prague (cities.md, Prague section). Lidice, Terezín, Karlštejn and Mělník are OUT.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"). Protectorate, state and party acts -> out_refs;
+# the city as main stage (occupation, executions, air raids, uprising, invasion, protests) -> cards. World-grid events -> world_refs (world year).
+# Dates: memory pass + web check (searches within the 45 budget; no unauthorised book copies). Main sources: cs.wikipedia.org
+# (Dějiny Prahy era articles, building, bridge, estate and theatre articles), en.wikipedia.org, Radio Prague, CZSO, prague.eu,
+# archiweb, ČT24, Yad Vashem, bpb.
+# Calendar: Gregorian. A building -> its opening or completion; a work -> its first public appearance; a phase -> its start.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1939, peg: map, confidence: high, source: "cs.WP: Seznam primátorů Prahy",
+     event: "Otakar Klapka becomes mayor of Prague after Petr Zenkl resigns",
+     place: "Old Town Hall",
+     scene: "Otakar Klapka unrolls a MAP of Prague on the Old Town Hall desk and signs it as the new mayor."}
+  - {year: 1939, peg: map, confidence: high, source: "en.WP: Josef Pfitzner",
+     event: "The occupiers make the German historian Josef Pfitzner deputy mayor of Prague",
+     place: "New Town Hall",
+     scene: "Josef Pfitzner repaints the street names on the city MAP in German from his deputy mayor's office."}
+  - {year: 1939, peg: map, confidence: high, source: "en.WP: Jan Opletal",
+     event: "Independence Day protest: police shoot the worker Václav Sedláček dead and wound the student Jan Opletal",
+     place: "Žitná Street and Wenceslas Square",
+     scene: "A police bullet tears through the protest MAP that Jan Opletal holds up on Žitná Street."}
+  - {year: 1939, peg: map, confidence: high, source: "en.WP: Jan Opletal",
+     event: "Jan Opletal's coffin leaves the Institute of Pathology and thousands of students march in protest",
+     place: "Albertov",
+     scene: "Thousands of students carry a giant MAP of the Czech lands behind Opletal's coffin down from Albertov."}
+  - {year: 1939, peg: map, confidence: high, source: "en.WP: Jan Opletal (Sonderaktion Prag)",
+     event: "SS raid on student hostels: nine student leaders are shot at the Ruzyně barracks and over a thousand students go to Sachsenhausen",
+     place: "Hlávka hostel and Ruzyně barracks",
+     scene: "SS men tear a student's MAP off the Hlávka hostel wall, and nine leaders face rifles at Ruzyně."}
+  - {year: 1939, peg: map, confidence: high, source: "cs.WP: Petschkův palác",
+     event: "The Gestapo makes the Petschek bank palace its headquarters and torture prison",
+     place: "Petschek Palace, New Town",
+     scene: "Gestapo officers pin a MAP of suspects to the wall of the Petschek Palace cellar."}
+  - {year: 1940, peg: horse, confidence: high, source: "cs.WP: Seznam primátorů Prahy",
+     event: "The occupiers remove Mayor Klapka; Alois Říha becomes mayor of Prague",
+     place: "New Town Hall",
+     scene: "A Gestapo HORSE kicks Mayor Klapka out of the town hall, and Alois Říha rides it in."}
+  - {year: 1941, peg: radio, confidence: high, source: "en.WP: Bombing of Prague",
+     event: "First air raid on Prague: British bombers drop a few firebombs on the city at night",
+     place: "Prague",
+     scene: "A RADIO wails the air-raid alarm at night while four British firebombs drop on Prague roofs."}
+  - {year: 1941, peg: radio, confidence: high, source: "ceskenoviny: Otokar Klapka",
+     event: "Former mayor Otakar Klapka is shot during Heydrich's first martial law",
+     place: "Ruzyně barracks",
+     scene: "A German RADIO reads Otakar Klapka's death sentence, and a firing squad shoots the former mayor."}
+  - {year: 1942, peg: rhino, confidence: high, source: "en.WP: Operation Anthropoid",
+     event: "Reinhard Heydrich dies of his wounds in Bulovka Hospital",
+     place: "Bulovka Hospital",
+     scene: "A RHINO-hide bandage fails on Heydrich's wound, and he dies in a Bulovka Hospital bed."}
+  - {year: 1942, peg: rhino, confidence: high, source: "en.WP: Kobylisy Shooting Range",
+     event: "Mass shootings start at the Kobylisy shooting range after the attack on Heydrich; about five hundred people die there",
+     place: "Kobylisy shooting range",
+     scene: "An armoured RHINO pushes Czech prisoners against the Kobylisy range wall, where rifles shoot them every day."}
+  - {year: 1942, peg: rhino, confidence: high, source: "en.WP: Operation Anthropoid",
+     event: "SS troops besiege the parachutists in the crypt of the Church of Saints Cyril and Methodius; all seven die",
+     place: "Resslova Street",
+     scene: "A RHINO of an SS fire engine pumps water into the crypt of Saints Cyril and Methodius in Resslova Street."}
+  - {year: 1942, peg: rhino, confidence: high, source: "cs WP: Alois Eliáš (19 June 1942)",
+     event: "The Germans shoot Prime Minister Alois Eliáš at the Kobylisy shooting range",
+     place: "Kobylisy shooting range",
+     scene: "The German squad at Kobylisy fires from behind a stone RHINO, and Prime Minister Eliáš falls against the earth bank."}
+  - {year: 1943, peg: ram, confidence: high, source: "en.WP: Pankrác Prison",
+     event: "The Nazis start guillotine executions inside Pankrác prison; over a thousand people die there",
+     place: "Pankrác prison",
+     scene: "A guillotine blade drops on a RAM-headed block in a Pankrác prison cell."}
+  - {year: 1944, peg: warrior, confidence: high, source: "en.WP: Bombing of Prague",
+     event: "Two aircraft drop about twelve bombs on the municipal power plant",
+     place: "Holešovice power plant",
+     scene: "A WARRIOR plane dives at noon and drops bombs on the Holešovice power plant chimneys."}
+  - {year: 1945, peg: railway, confidence: high, source: "en.WP: Bombing of Prague",
+     event: "American bombers hit Prague by mistake instead of Dresden; over seven hundred die, and the Emmaus towers and Vinohrady synagogue burn",
+     place: "Vinohrady, Nusle, Emmaus",
+     scene: "Lost American bombers follow the wrong RAILWAY line to Prague and set the Emmaus towers on fire."}
+  - {year: 1945, peg: railway, confidence: high, source: "en.WP: Bombing of Prague",
+     event: "Palm Sunday raid: American bombers attack the ČKD works in Vysočany and the Kbely and Letňany airfields",
+     place: "Vysočany and Kbely",
+     scene: "Bombs on Palm Sunday twist the RAILWAY sidings of the ČKD works in Vysočany into knots."}
+  - {year: 1945, peg: railway, confidence: high, source: "en.WP: Prague uprising",
+     event: "Prague uprising starts: insurgents fight the Germans for the radio building",
+     place: "Vinohradská Street",
+     scene: "Insurgents tear up a RAILWAY sleeper and ram it through the door of the radio building on Vinohradská."}
+  - {year: 1945, peg: railway, confidence: high, source: "en.WP: Prague uprising",
+     event: "After a radio call, citizens build over a thousand barricades in one night",
+     place: "streets of Prague",
+     scene: "Citizens pile tram rails and RAILWAY sleepers into barricades across the streets overnight."}
+  - {year: 1945, peg: railway, confidence: high, source: "cs.WP: Dějiny Prahy (1938–1945)",
+     event: "German fire burns the Old Town Hall during the uprising",
+     place: "Old Town Square",
+     scene: "A German tank shell sets a RAILWAY of flame running along the Old Town Hall's east wing."}
+  - {year: 1945, peg: railway, confidence: high, source: "en.WP: Prague uprising",
+     event: "SS troops take Masaryk station and murder about fifty surrendered fighters and civilians",
+     place: "Masaryk station",
+     scene: "SS men line up captured fighters on the RAILWAY platform of Masaryk station and shoot them."}
+  - {year: 1945, peg: railway, confidence: high, source: "cs.WP: Dějiny Prahy (1938–1945)",
+     event: "Red Army tanks enter Prague from Ruzyně and end the occupation",
+     place: "Ruzyně to the centre",
+     scene: "Soviet tanks crush the German RAILWAY barrier at Ruzyně and roll on into the cheering centre."}
+  - {year: 1945, peg: railway, confidence: high, source: "cs.WP: Seznam primátorů Prahy",
+     event: "Václav Vacek, a Communist, becomes chairman of the Prague National Committee",
+     place: "New Town Hall",
+     scene: "Václav Vacek pulls a RAILWAY points lever in the New Town Hall and switches the city committee onto a red track."}
+  - {year: 1945, peg: railway, confidence: high, source: "cs.WP: Seznam primátorů Prahy",
+     event: "Petr Zenkl returns as mayor of Prague",
+     place: "Wilson station",
+     scene: "Petr Zenkl steps off a RAILWAY carriage from Buchenwald at Wilson station and goes straight back to the mayor's office."}
+  - {year: 1945, peg: railway, confidence: high, source: "echo24; iprima: Pfitzner execution",
+     event: "Former deputy mayor Josef Pfitzner is hanged in public before tens of thousands",
+     place: "Pankrác, court square",
+     scene: "A RAILWAY signal post serves as the gallows where Pfitzner hangs before a huge Pankrác crowd."}
+  - {year: 1946, peg: roach, confidence: high, source: "en.WP: Karl Hermann Frank",
+     event: "Karl Hermann Frank is hanged in the Pankrác prison yard before about five thousand people",
+     place: "Pankrác prison",
+     scene: "A ROACH crawls over the gallows rope as Karl Hermann Frank drops in the Pankrác yard."}
+  - {year: 1946, peg: roach, confidence: high, source: "en.WP: Pankrác Prison",
+     event: "Kurt Daluege, Heydrich's successor, is hanged at Pankrác prison",
+     place: "Pankrác prison",
+     scene: "A ROACH runs across Kurt Daluege's boots as the Pankrác hangman tightens the noose."}
+  - {year: 1946, peg: roach, confidence: high, source: "cs.WP: Seznam primátorů Prahy",
+     event: "Václav Vacek becomes mayor of Prague again and holds office for eight years",
+     place: "New Town Hall",
+     scene: "Václav Vacek sweeps a ROACH off the mayor's chair and sits down for eight years."}
+  - {year: 1948, peg: reef, confidence: high, source: "Radio Prague; CTU: student march",
+     event: "Thousands of students march to the Castle to support President Beneš; police stop them in Nerudova Street",
+     place: "Nerudova Street",
+     scene: "Police block Nerudova Street with a REEF of rifles and turn back the students' march to the Castle."}
+  - {year: 1948, peg: reef, confidence: high, source: "cs WP: Únor 1948 (21 Feb)",
+     event: "Gottwald speaks to the great Communist rally on the Old Town Square from the Kinský Palace",
+     place: "Kinský Palace, Old Town Square",
+     scene: "Gottwald stands on the Kinský Palace balcony like a captain on a REEF and shouts to the crowd that fills the square."}
+  - {year: 1949, peg: rope, confidence: medium, source: "cs.WP: Dějiny Prahy (1945–1974)",
+     event: "Prague becomes part of the Prague Region and is divided into sixteen districts",
+     place: "Prague",
+     scene: "A ROPE cuts the city map into sixteen district pieces."}
+  - {year: 1954, peg: lawyer, confidence: high, source: "cs.WP: Seznam primátorů Prahy",
+     event: "Adolf Svoboda becomes mayor of Prague",
+     place: "New Town Hall",
+     scene: "A LAWYER reads the oath, and Adolf Svoboda signs it as the new mayor."}
+  - {year: 1960, peg: cheese, confidence: high, source: "cs.WP: Dějiny Prahy (1945–1974)",
+     event: "New administrative division: ten districts, Prague 1 to Prague 10",
+     place: "Prague",
+     scene: "A wheel of CHEESE is cut into ten numbered slices, one for each new Prague district."}
+  - {year: 1964, peg: cherry, confidence: high, source: "cs.WP: Seznam primátorů Prahy",
+     event: "Ludvík Černý becomes mayor of Prague",
+     place: "New Town Hall",
+     scene: "Ludvík Černý pins a CHERRY to his lapel and takes the mayor's chair."}
+  - {year: 1968, peg: chef, confidence: high, source: "en.WP: Battle for Czechoslovak Radio",
+     event: "Battle for the Czechoslovak Radio building: citizens burn Soviet tanks; about seventeen people die",
+     place: "Vinohradská Street",
+     scene: "A CHEF hurls a burning pan into a Soviet tank's fuel drum outside the radio building."}
+  - {year: 1968, peg: chef, confidence: high, source: "cs.WP: Dějiny Prahy (1945–1974)",
+     event: "Soviet soldiers fire on the National Museum, which they think is the radio station",
+     place: "Wenceslas Square",
+     scene: "A confused CHEF in Soviet uniform fires his gun at the National Museum, sure it is the radio."}
+  - {year: 1968, peg: chef, confidence: high, source: "cs WP: Vysočanský sjezd KSČ (22 Aug)",
+     event: "The secret party congress meets in the ČKD works at Vysočany the day after the invasion",
+     place: "ČKD works, Vysočany",
+     scene: "A CHEF hides the party delegates in the ČKD works canteen at Vysočany, and they hold their congress in secret."}
+  - {year: 1969, peg: ship, confidence: high, source: "en.WP: Jan Zajíc",
+     event: "The student Jan Zajíc burns himself to death on Wenceslas Square",
+     place: "Wenceslas Square",
+     scene: "Jan Zajíc sets himself alight in the passage on Wenceslas Square, beside a SHIP-shaped memorial for Palach."}
+  - {year: 1969, peg: ship, confidence: high, source: "cs.WP: Hokejové události",
+     event: "Hockey riots: after a win over the Soviet team, crowds fill Wenceslas Square and wreck the Aeroflot office",
+     place: "Wenceslas Square",
+     scene: "Hockey fans throw a model SHIP through the Aeroflot window on Wenceslas Square."}
+  - {year: 1969, peg: ship, confidence: high, source: "cs.WP: Dějiny Prahy (1945–1974)",
+     event: "Army and police crush the demonstrations on the first anniversary of the invasion",
+     place: "Wenceslas Square",
+     scene: "Army trucks flood Wenceslas Square and sink the crowd's protest SHIP on the anniversary."}
+  - {year: 1970, peg: goose, confidence: high, source: "cs.WP: Seznam primátorů Prahy",
+     event: "Zdeněk Zuska becomes mayor of Prague",
+     place: "New Town Hall",
+     scene: "Zdeněk Zuska arrives on a GOOSE and takes the mayor's chair for eleven years."}
+  - {year: 1973, peg: comb, confidence: high, source: "cs.WP: Nová budova Národního muzea",
+     event: "The Federal Assembly building by Karel Prager is finished on top of the old stock exchange",
+     place: "Wenceslas Square",
+     scene: "Karel Prager lifts a giant COMB of glass and steel onto the roof of the old stock exchange."}
+  - {year: 1981, peg: foot, confidence: high, source: "cs.WP: Seznam primátorů Prahy",
+     event: "František Štafa becomes mayor of Prague",
+     place: "New Town Hall",
+     scene: "František Štafa kicks the mayor's door open with his FOOT and takes office."}
+  - {year: 1988, peg: fife, confidence: high, source: "cs.WP: Seznam primátorů Prahy",
+     event: "Zdeněk Horčík becomes mayor of Prague",
+     place: "New Town Hall",
+     scene: "Zdeněk Horčík plays a FIFE as he walks into the town hall as the new mayor."}
+  - {year: 1988, peg: fife, confidence: high, source: "cs.WP: Dějiny Prahy (1980–1990)",
+     event: "First large protests against the regime, on the invasion anniversary and on Independence Day",
+     place: "Wenceslas Square",
+     scene: "Protesters on Wenceslas Square play a FIFE loudly until police break the march."}
+  - {year: 1988, peg: fife, confidence: high, source: "cs.WP: Dějiny Prahy (1980–1990)",
+     event: "First permitted opposition rally, on Human Rights Day",
+     place: "Škroupovo Square",
+     scene: "A FIFE gives the first allowed opposition rally its opening note on Škroupovo Square."}
+  - {year: 1989, peg: fob, confidence: high, source: "cs.WP: Palachův týden",
+     event: "Palach Week: police break up daily protests on Wenceslas Square with water cannon",
+     place: "Wenceslas Square",
+     scene: "Police water cannon blast a FOB watch out of a protester's hand on Wenceslas Square."}
+  - {year: 1989, peg: fob, confidence: high, source: "cs.WP: Dějiny Prahy (1980–1990)",
+     event: "Protests on the invasion anniversary and on Independence Day fill Wenceslas Square",
+     place: "Wenceslas Square",
+     scene: "A crowd swings a giant FOB watch: the time for change has come on Wenceslas Square."}
+  - {year: 1989, peg: fob, confidence: high, source: "cs.WP: Dějiny Prahy (1980–1990)",
+     event: "East German refugees climb into the West German embassy garden and camp there",
+     place: "Lobkowicz Palace, Malá Strana",
+     scene: "East Germans climb the Lobkowicz Palace fence and hang their FOB watches on the garden tents."}
+  - {year: 1989, peg: fob, confidence: high, source: "cs.WP: Seznam primátorů Prahy",
+     event: "Josef Hájek becomes the last Communist mayor of Prague",
+     place: "New Town Hall",
+     scene: "Josef Hájek winds the FOB watch of the last Communist mayor; it stops after six weeks."}
+  - {year: 1989, peg: fob, confidence: high, source: "en.WP: Velvet Revolution; Letná",
+     event: "About eight hundred thousand people rally on Letná plain against the regime",
+     place: "Letná plain",
+     scene: "Eight hundred thousand people jingle their keys on Letná, and a giant FOB key unlocks the regime's door."}
+  - {year: 1989, peg: fob, confidence: high, source: "bpb; Radio Prague: Genscher",
+     event: "Genscher tells thousands of East German refugees from the embassy balcony that they can go west",
+     place: "Lobkowicz Palace, Malá Strana",
+     scene: "Genscher dangles a FOB key from the Lobkowicz Palace balcony, and four thousand refugees cheer."}
+  # science
+  - {year: 1939, peg: map, confidence: high, source: "cs WP: Zavedení pravostranného provozu (26 Mar)",
+     event: "Prague traffic changes from the left to the right side of the road, nine days after the rest of the Protectorate",
+     place: "U Hybernů crossroads",
+     scene: "Policemen turn the city MAP of Prague over at three in the morning, and every car moves to the right."}
+  - {year: 1944, peg: warrior, confidence: medium, source: "cs.WP: Praha hlavní nádraží",
+     event: "The second Vinohrady railway tunnel is complete",
+     place: "Vinohrady",
+     scene: "A WARRIOR digs the second Vinohrady railway tunnel with a sword and shield."}
+  - {year: 1946, peg: roach, confidence: high, source: "cs.WP: Štefánikův most",
+     event: "Workers take down the old Franz Joseph chain bridge",
+     place: "Vltava",
+     scene: "A giant ROACH chews through the chains of the old Franz Joseph bridge."}
+  - {year: 1946, peg: roach, confidence: high, source: "cs.WP: Most Barikádníků",
+     event: "The Troja bridge takes the name Bridge of the Barricade Fighters",
+     place: "Holešovice",
+     scene: "A ROACH paints the new name 'Barricade Fighters' on the Troja bridge."}
+  - {year: 1948, peg: reef, confidence: high, source: "cs.WP: Trolejbusová doprava v Praze",
+     event: "A trolleybus line climbs to the Strahov stadium",
+     place: "Strahov",
+     scene: "A trolleybus climbs the Strahov hill on a REEF of coral rails."}
+  - {year: 1951, peg: wallet, confidence: high, source: "cs.WP: Štefánikův most",
+     event: "The new Šverma (Štefánik) bridge opens",
+     place: "Vltava, New Town to Letná",
+     scene: "A WALLET full of coins pays for the last span of the new Šverma bridge."}
+  - {year: 1952, peg: lion, confidence: medium, source: "cs.WP: Československá akademie věd",
+     event: "A law sets up the Czechoslovak Academy of Sciences, seated in Prague",
+     place: "Národní",
+     scene: "A LION roars at the first meeting of the new Academy of Sciences on Národní."}
+  - {year: 1953, peg: llama, confidence: high, source: "cs.WP: Štefánikův most",
+     event: "The Letná road tunnel opens",
+     place: "Letná",
+     scene: "A LLAMA walks first through the new Letná tunnel."}
+  - {year: 1959, peg: elbow, confidence: high, source: "cs.WP: Trolejbusová doprava v Praze",
+     event: "The trolleybus network reaches its largest size, about fifty-seven km",
+     place: "Prague",
+     scene: "An ELBOW pushes the trolleybus wires out to their furthest end."}
+  - {year: 1960, peg: cheese, confidence: high, source: "prague.eu; novinky: planetarium",
+     event: "The Prague Planetarium opens in Stromovka park",
+     place: "Stromovka",
+     scene: "A wheel of CHEESE rises as the moon in the dome of the new Stromovka planetarium."}
+  - {year: 1962, peg: chain, confidence: high, source: "ČT24: T3 tram since November",
+     event: "Tatra T3 trams start regular service in Prague",
+     place: "Prague",
+     scene: "A CHAIN of red-and-cream T3 trams leaves the Smíchov works for the city streets."}
+  - {year: 1964, peg: cherry, confidence: high, source: "cs.WP: Branický most",
+     event: "The Braník railway bridge opens with the southern rail link",
+     place: "Braník",
+     scene: "A CHERRY rolls across the Braník bridge rails ahead of the first train."}
+  - {year: 1964, peg: cherry, confidence: high, source: "cs.WP: Mosty v Praze",
+     event: "The Peace Race bridge replaces the old Zbraslav bridge",
+     place: "Zbraslav",
+     scene: "A cyclist throws a CHERRY onto the new Peace Race bridge at Zbraslav."}
+  - {year: 1965, peg: jelly, confidence: high, source: "cs.WP: Lanová dráha na Petřín",
+     event: "A landslide after long rains damages the Petřín funicular; it closes",
+     place: "Petřín",
+     scene: "A JELLY-soft slope slides down Petřín and breaks the funicular track."}
+  - {year: 1967, peg: jockey, confidence: high, source: "cs.WP: Praha hlavní nádraží",
+     event: "Building starts on the underground line at the main station; the government then chooses a metro instead of a tram",
+     place: "Main station",
+     scene: "A JOCKEY rides a digger into the pit at the main station for the first metro station."}
+  - {year: 1967, peg: jockey, confidence: high, source: "cs.WP: Sídliště Prosek",
+     event: "The Vysočany viaduct links the new Prosek estate to Vysočany",
+     place: "Vysočany",
+     scene: "A JOCKEY gallops his horse over the new Vysočany viaduct up to Prosek."}
+  - {year: 1967, peg: jockey, confidence: medium, source: "cs.WP: Ústřední čistírna odpadních vod",
+     event: "The central wastewater treatment plant on Emperor's Island is complete",
+     place: "Císařský ostrov, Troja",
+     scene: "A JOCKEY rides a mud boat through the tanks of the new treatment plant on Emperor's Island."}
+  - {year: 1968, peg: chef, confidence: high, source: "cs.WP: Dějiny Prahy (1945–1974)",
+     event: "The new northern part of Ruzyně airport opens",
+     place: "Ruzyně",
+     scene: "A CHEF cuts the ribbon on the new Ruzyně terminal with a kitchen knife."}
+  - {year: 1971, peg: cat, confidence: high, source: "cs.WP: Fakultní nemocnice v Motole",
+     event: "Motol University Hospital forms from the children's hospital at Karlov and the Motol city hospital",
+     place: "Motol",
+     scene: "A CAT nurse carries a sick child from Karlov to the new Motol University Hospital."}
+  - {year: 1971, peg: cat, confidence: high, source: "cs.WP: IKEM",
+     event: "The Institute for Clinical and Experimental Medicine (IKEM) is founded from six research institutes",
+     place: "Krč",
+     scene: "A CAT in a lab coat joins six research labs into one institute, IKEM, at Krč."}
+  - {year: 1972, peg: coin, confidence: high, source: "cs.WP: Trolejbusová doprava v Praze",
+     event: "The last trolleybus returns to its depot; trolleybus service in Prague ends",
+     place: "Prague",
+     scene: "The last trolleybus drops a COIN in the depot box and switches off its poles."}
+  - {year: 1972, peg: coin, confidence: disputed, source: "cs.WP Úpravna vody Želivka 1972; en.WP 1973",
+     event: "Drinking water from the Želivka river first reaches Prague",
+     place: "Prague",
+     scene: "A COIN dropped in a Prague tap releases the first Želivka water."}
+  - {year: 1973, peg: comb, confidence: high, source: "cs.WP: Nuselský most",
+     event: "The Nusle bridge opens over the Nusle valley, with a tube for the metro inside",
+     place: "Nusle valley",
+     scene: "A giant COMB lies across the Nusle valley, and metro trains run through its hollow spine."}
+  - {year: 1974, peg: car, confidence: high, source: "cs.WP: Dějiny Prahy (1974–1980)",
+     event: "Prague metro opens: line C, from Sokolovská to Kačerov",
+     place: "Line C",
+     scene: "A red CAR rolls into the new metro tunnel between Sokolovská and Kačerov."}
+  - {year: 1976, peg: cage, confidence: high, source: "cs.WP: Mosty v Praze",
+     event: "The Holešovice railway bridge opens",
+     place: "Holešovice",
+     scene: "A train in a CAGE crosses the new Holešovice railway bridge."}
+  - {year: 1978, peg: cave, confidence: high, source: "en.WP: Prague Metro",
+     event: "Metro line A opens, from Dejvická to Náměstí Míru",
+     place: "Line A",
+     scene: "A CAVE opens under the Castle hill, and the first line A train runs through it."}
+  - {year: 1978, peg: cave, confidence: high, source: "cs.WP: Severojižní magistrála",
+     event: "The north-south trunk road opens from Rumunská Street to the Hlávka bridge",
+     place: "New Town",
+     scene: "A CAVE of concrete opens along the old museum, and the trunk road runs through it to the Hlávka bridge."}
+  - {year: 1979, peg: cowboy, confidence: high, source: "cs.WP: Dějiny Prahy (1974–1980)",
+     event: "The new departure hall of the main station opens",
+     place: "Main station",
+     scene: "A COWBOY rides into the new main station hall and buys a ticket."}
+  - {year: 1980, peg: vase, confidence: high, source: "cs.WP: Most Barikádníků",
+     event: "The new Bridge of the Barricade Fighters opens",
+     place: "Holešovice to Troja",
+     scene: "A giant VASE stands on each pier of the new Barricade Fighters bridge."}
+  - {year: 1980, peg: vase, confidence: high, source: "en.WP: Prague Metro",
+     event: "Metro line A goes east to Želivského and line C goes south to Háje",
+     place: "Lines A and C",
+     scene: "Workers dig two new metro tunnels from a buried VASE, east to Želivského and south to Háje."}
+  - {year: 1983, peg: foam, confidence: high, source: "cs.WP: Barrandovský most",
+     event: "The southern half of the Barrandov bridge opens",
+     place: "Barrandov",
+     scene: "FOAM spills over the half-built Barrandov bridge as its first cars cross."}
+  - {year: 1984, peg: fairy, confidence: high, source: "en.WP: Prague Metro",
+     event: "Metro line C goes north from Florenc to Nádraží Holešovice",
+     place: "Line C",
+     scene: "A FAIRY waves her wand, and line C runs north under the Vltava to Holešovice."}
+  - {year: 1985, peg: waffle, confidence: high, source: "cs.WP: Lanová dráha na Petřín",
+     event: "The Petřín funicular reopens after twenty years",
+     place: "Petřín",
+     scene: "A WAFFLE-shaped car climbs Petřín again after twenty years."}
+  - {year: 1985, peg: waffle, confidence: high, source: "en.WP: Prague Metro",
+     event: "Metro line B opens, from Smíchovské nádraží to Florenc",
+     place: "Line B",
+     scene: "A yellow WAFFLE iron rolls through the new line B tunnel."}
+  - {year: 1985, peg: waffle, confidence: high, source: "en.WP: Prague Metro",
+     event: "Anděl metro station opens as Moskevská, on the same day as a Prague station in Moscow",
+     place: "Smíchov",
+     scene: "Moscow and Prague swap a WAFFLE, and Smíchov's new station takes the name Moskevská."}
+  - {year: 1988, peg: fife, confidence: high, source: "cs.WP: Barrandovský most",
+     event: "The northern half of the Barrandov bridge opens",
+     place: "Barrandov",
+     scene: "A FIFE plays as the last half of the Barrandov bridge opens."}
+  - {year: 1989, peg: fob, confidence: high, source: "cs.WP: Nemocnice Na Homolce",
+     event: "Na Homolce Hospital opens for the party and state elite",
+     place: "Motol",
+     scene: "A party boss hangs his gold FOB watch on a bed at the new Na Homolce Hospital."}
+  # religion
+  - {year: 1951, peg: wallet, confidence: high, source: "en.WP: History of the Jews in Prague",
+     event: "The bomb-damaged Vinohrady synagogue is pulled down",
+     place: "Vinohrady",
+     scene: "Demolition men pay from a fat WALLET to pull down the ruined Vinohrady synagogue towers."}
+  - {year: 1952, peg: lion, confidence: disputed, source: "cs.WP Betlémská kaple 1952; en.WP timeline 1954",
+     event: "The rebuilt Bethlehem Chapel is finished",
+     place: "Bethlehem Square",
+     scene: "A LION roars Hus's sermons from the pulpit of the rebuilt Bethlehem Chapel."}
+  - {year: 1960, peg: cheese, confidence: high, source: "en.WP: Pinkas Synagogue",
+     event: "The Pinkas Synagogue memorial with the names of about eighty thousand Holocaust victims opens",
+     place: "Josefov",
+     scene: "Painters write the victims' names on the Pinkas walls with ink made from CHEESE-white lime."}
+  - {year: 1968, peg: chef, confidence: high, source: "en.WP: Pinkas Synagogue",
+     event: "The Pinkas Synagogue memorial closes to the public",
+     place: "Josefov",
+     scene: "A CHEF locks the Pinkas Synagogue door and hides the key in his apron."}
+  - {year: 1968, peg: chef, confidence: medium, source: "pragitecture: Emmaus monastery",
+     event: "Emmaus church gets new concrete shell spires in place of the towers lost in the bombing",
+     place: "Emmaus, New Town",
+     scene: "A CHEF pipes two curved concrete spires like cream onto the bombed Emmaus church."}
+  # arts
+  - {year: 1942, peg: rhino, confidence: high, source: "en.WP: Jewish Museum in Prague",
+     event: "The Central Jewish Museum is set up to store objects from closed Jewish communities",
+     place: "Josefov",
+     scene: "A RHINO carries crates of Torah scrolls from closed communities into the Central Jewish Museum."}
+  - {year: 1945, peg: railway, confidence: high, source: "en.WP: Jewish Museum in Prague",
+     event: "The Jewish Museum starts work again and opens its first post-war exhibition",
+     place: "Josefov",
+     scene: "Curators in Josefov hang a RAILWAY lantern over the museum door, and the first post-war exhibition opens."}
+  - {year: 1945, peg: railway, confidence: high, source: "cs.WP: Památník sovětských tankistů",
+     event: "A Soviet tank goes on a plinth as the memorial to the liberators",
+     place: "Štefánik Square, Smíchov",
+     scene: "Workers bolt a Soviet tank onto a plinth of RAILWAY rails on Štefánik Square in Smíchov."}
+  - {year: 1945, peg: railway, confidence: high, source: "denik.cz; prague.eu: State Opera",
+     event: "The New German Theatre becomes the Czech Theatre of the Fifth of May",
+     place: "Wilsonova Street",
+     scene: "A RAILWAY sign painter changes the German theatre's name board to the Theatre of the Fifth of May."}
+  - {year: 1945, peg: railway, confidence: high, source: "ČT24; Radio Prague: Spejbl and Hurvínek",
+     event: "Josef Skupa's Spejbl and Hurvínek puppet theatre moves from Plzeň to Prague",
+     place: "Vinohrady",
+     scene: "Spejbl and Hurvínek ride a RAILWAY carriage from Plzeň to their new Prague stage."}
+  - {year: 1949, peg: rope, confidence: high, source: "cs.WP: Stalinův pomník",
+     event: "Gottwald lays the foundation stone of the Stalin monument on Letná",
+     place: "Letná",
+     scene: "Gottwald ties a golden ROPE to the foundation stone of the Stalin monument on Letná."}
+  - {year: 1949, peg: rope, confidence: medium, source: "prague.eu: Prague Castle Riding School",
+     event: "The Prague Castle riding school becomes an exhibition hall",
+     place: "Prague Castle",
+     scene: "A horse on a ROPE leaves the castle riding school, and paintings move in."}
+  - {year: 1949, peg: rope, confidence: high, source: "prague.eu: State Opera",
+     event: "The Theatre of the Fifth of May takes the name Smetana Theatre",
+     place: "Wilsonova Street",
+     scene: "A ROPE pulls up a new sign, 'Smetana Theatre', over the former German theatre."}
+  - {year: 1950, peg: lasso, confidence: high, source: "cs.WP: Národní památník na Vítkově",
+     event: "The bronze equestrian statue of Jan Žižka is unveiled on Vítkov hill",
+     place: "Vítkov",
+     scene: "Jan Žižka on his bronze horse swings a LASSO from the top of Vítkov hill."}
+  - {year: 1952, peg: lion, confidence: high, source: "cs.WP: Památník národního písemnictví",
+     event: "The Memorial of National Culture, later the Museum of Czech Literature, moves into the seized Strahov monastery",
+     place: "Strahov",
+     scene: "A LION guards the books of the new literature museum in the seized Strahov monastery."}
+  - {year: 1953, peg: llama, confidence: high, source: "Acta Musei Nationalis Pragae: Lenin museum",
+     event: "The Lenin Museum opens in the People's House in Hybernská Street",
+     place: "Hybernská Street",
+     scene: "A LLAMA in a Lenin cap greets the first visitors of the museum in Hybernská Street."}
+  - {year: 1953, peg: llama, confidence: medium, source: "navystavisti.cz; cs.WP: Výstaviště Praha",
+     event: "The Exhibition Grounds become the Julius Fučík Park of Culture and Rest",
+     place: "Holešovice",
+     scene: "A LLAMA pulls the old Exhibition Grounds sign down and hangs up Fučík's name."}
+  - {year: 1954, peg: lawyer, confidence: high, source: "Acta Musei Nationalis Pragae: Gottwald museum",
+     event: "The Klement Gottwald Museum opens in the old savings bank in Rytířská Street",
+     place: "Rytířská Street",
+     scene: "A LAWYER opens the vault of the old savings bank and finds the Gottwald Museum inside."}
+  - {year: 1955, peg: lily, confidence: medium, source: "cs.WP: Divadlo ABC",
+     event: "Jan Werich takes over the ABC theatre",
+     place: "Vodičkova Street",
+     scene: "Jan Werich hands a LILY to the audience on his first night as head of the ABC theatre."}
+  - {year: 1957, peg: log, confidence: high, source: "en.WP: Timeline of Prague",
+     event: "The Reduta jazz club opens on Národní",
+     place: "Národní",
+     scene: "A LOG drum starts the first jazz night at the Reduta club on Národní."}
+  - {year: 1958, peg: wolf, confidence: high, source: "en.WP: Timeline of Prague",
+     event: "The Theatre on the Balustrade is founded",
+     place: "Anenské Square",
+     scene: "A WOLF leans on the balustrade and opens the new theatre."}
+  - {year: 1959, peg: elbow, confidence: high, source: "cs.WP: Laterna magika",
+     event: "Laterna Magika starts in Prague as a company of the National Theatre",
+     place: "Adria palace",
+     scene: "Dancers jump through a film screen and an ELBOW pokes out from the projected image at the Adria palace."}
+  - {year: 1959, peg: elbow, confidence: high, source: "cs.WP: Divadlo Semafor",
+     event: "Jiří Suchý and Jiří Šlitr found the Semafor theatre",
+     place: "Prague",
+     scene: "Jiří Suchý bends his ELBOW like a traffic signal arm to start the Semafor theatre."}
+  - {year: 1959, peg: elbow, confidence: medium, source: "archiweb; visitczechia: Expo 58 pavilion",
+     event: "The Czechoslovak restaurant from Expo 58 in Brussels is moved to Letná",
+     place: "Letná park",
+     scene: "Workers carry the Brussels glass restaurant on one bent ELBOW and set it on Letná hill."}
+  - {year: 1962, peg: chain, confidence: high, source: "en.WP: Timeline of Prague",
+     event: "The Stalin monument on Letná is blown up",
+     place: "Letná",
+     scene: "Explosives break the CHAIN of granite figures behind Stalin on Letná."}
+  - {year: 1963, peg: gem, confidence: high, source: "cs.WP: Anežský klášter",
+     event: "The National Gallery takes over the St Agnes convent and starts its restoration",
+     place: "Old Town",
+     scene: "A National Gallery curator finds a GEM in the ruined cloister of St Agnes and claims the convent."}
+  - {year: 1965, peg: jelly, confidence: high, source: "cs.WP: Činoherní klub",
+     event: "The Činoherní klub theatre starts",
+     place: "Ve Smečkách Street",
+     scene: "Actors slide on JELLY into the cellar of the new Činoherní klub."}
+  - {year: 1965, peg: jelly, confidence: high, source: "cs.WP: Divadlo za branou",
+     event: "Otomar Krejča's Theatre Beyond the Gate opens with Topol's Cat on the Rails",
+     place: "Národní",
+     scene: "A cat on the rails eats JELLY at the first night of Krejča's Theatre Beyond the Gate."}
+  - {year: 1965, peg: jelly, confidence: high, source: "prague.eu: Prague Castle Picture Gallery",
+     event: "The Prague Castle Picture Gallery opens to the public",
+     place: "Prague Castle",
+     scene: "Old masters' paintings slide out of a JELLY mould onto the walls of the new Castle gallery."}
+  - {year: 1967, peg: jockey, confidence: high, source: "cs.WP: Divadlo Járy Cimrmana",
+     event: "The Jára Cimrman Theatre plays its first public show",
+     place: "Malostranská beseda",
+     scene: "A JOCKEY in a bowler hat introduces the made-up genius Jára Cimrman at the Malostranská beseda."}
+  - {year: 1967, peg: jockey, confidence: high, source: "en.WP: Prague Quadrennial",
+     event: "First Prague Quadrennial exhibition of stage design",
+     place: "Prague",
+     scene: "A JOCKEY rides across the first Prague Quadrennial stage sets."}
+  - {year: 1972, peg: coin, confidence: high, source: "cs.WP: Divadlo za branou",
+     event: "The regime closes the Theatre Beyond the Gate",
+     place: "Národní",
+     scene: "Officials drop a COIN in the slot and the curtain of the Theatre Beyond the Gate comes down for good."}
+  - {year: 1978, peg: cave, confidence: high, source: "en.WP: Trade Fair Palace",
+     event: "The burned Trade Fair Palace goes to the National Gallery for its modern art",
+     place: "Holešovice",
+     scene: "A gallery director finds a CAVE of ashes in the Trade Fair Palace and claims it for modern art."}
+  - {year: 1978, peg: cave, confidence: high, source: "cs.WP: Divadlo Ypsilon",
+     event: "Studio Ypsilon moves from Liberec to Prague",
+     place: "Spálená Street",
+     scene: "Studio Ypsilon's actors climb out of a CAVE in Liberec and come up in a Prague theatre."}
+  - {year: 1980, peg: vase, confidence: high, source: "en.WP: Statue of Ivan Konev",
+     event: "The statue of Marshal Ivan Konev is unveiled",
+     place: "Bubeneč",
+     scene: "Marshal Konev's bronze statue rises out of a VASE in Bubeneč on Victory Day."}
+  - {year: 1980, peg: vase, confidence: high, source: "en.WP: Lennon Wall",
+     event: "After John Lennon's murder, an unknown artist paints his face on a wall in Malá Strana",
+     place: "Grand Priory Square",
+     scene: "An unknown artist paints John Lennon's face on a VASE and sets it into the Malá Strana wall."}
+  - {year: 1981, peg: foot, confidence: high, source: "cs.WP: Kongresové centrum Praha",
+     event: "The Palace of Culture opens above the Nusle valley",
+     place: "Vyšehrad",
+     scene: "A giant FOOT steps on the Nusle valley and leaves the Palace of Culture."}
+  - {year: 1981, peg: foot, confidence: high, source: "en.WP: Lennon Wall",
+     event: "Secret police paint over the Lennon wall in green",
+     place: "Grand Priory Square",
+     scene: "A secret policeman's FOOT kicks over a can of green paint onto Lennon's face."}
+  - {year: 1983, peg: foam, confidence: high, source: "cs.WP: Nová scéna (Praha)",
+     event: "The National Theatre reopens after rebuilding, with the new New Stage",
+     place: "Národní",
+     scene: "FOAM bubbles out of the National Theatre doors at the reopening, a hundred years after the first."}
+  - {year: 1984, peg: fairy, confidence: high, source: "cs.WP: Nová scéna (Praha)",
+     event: "Laterna Magika makes the New Stage its home",
+     place: "New Stage, Národní",
+     scene: "A FAIRY projects her film on the glass of the New Stage for Laterna Magika."}
+  - {year: 1985, peg: waffle, confidence: high, source: "cs.WP: Žižkovský vysílač",
+     event: "Foundation stone of the Žižkov television tower",
+     place: "Mahler gardens, Žižkov",
+     scene: "A WAFFLE is the foundation stone of the Žižkov television tower."}
+  # economy
+  - {year: 1941, peg: radio, confidence: high, source: "en.WP: Barrandov Studios",
+     event: "The occupiers start three large sound stages at the Barrandov film studios",
+     place: "Barrandov",
+     scene: "A RADIO crew hoists the steel frame of three huge film stages at Barrandov."}
+  - {year: 1951, peg: wallet, confidence: high, source: "en.WP: Trade Fair Palace",
+     event: "Trade fairs end in the Trade Fair Palace; it becomes offices for foreign trade companies",
+     place: "Holešovice",
+     scene: "Clerks stuff the Trade Fair Palace halls with files and close the last trade fair's WALLET."}
+  - {year: 1953, peg: llama, confidence: high, source: "cs.WP: Dějiny Prahy (1945–1974)",
+     event: "Czechoslovak Television starts regular broadcasts from the Měšťanská beseda building",
+     place: "Vladislavova Street",
+     scene: "A LLAMA reads the first news on Czechoslovak Television from the Měšťanská beseda studio."}
+  - {year: 1956, peg: leech, confidence: disputed, source: "Radio Prague 1956; en.WP opening 1957",
+     event: "Hotel International, in socialist-realist style, opens in Dejvice",
+     place: "Dejvice",
+     scene: "A LEECH climbs the tower of the new Hotel International in Dejvice."}
+  - {year: 1958, peg: wolf, confidence: high, source: "archiweb; prague.eu: Hotel Jalta",
+     event: "Hotel Jalta opens on Wenceslas Square, with a secret bunker below",
+     place: "Wenceslas Square",
+     scene: "A WOLF guards the secret bunker under the new Hotel Jalta on Wenceslas Square."}
+  - {year: 1974, peg: car, confidence: high, source: "archiweb; en.WP: Fairmont Golden Prague",
+     event: "Hotel InterContinental, the first five-star hotel in the country, opens",
+     place: "Na Františku",
+     scene: "A CAR with five stars on its roof parks at the new InterContinental hotel."}
+  - {year: 1975, peg: eagle, confidence: high, source: "cs.WP: Kotva (obchodní dům)",
+     event: "Kotva department store opens",
+     place: "Republic Square",
+     scene: "An EAGLE drops an anchor on the roof of the new Kotva department store."}
+  - {year: 1975, peg: eagle, confidence: high, source: "e15; ČT24: Máj department store",
+     event: "Máj department store opens on Národní",
+     place: "Národní",
+     scene: "An EAGLE flies down the glass escalator tube of the new Máj department store."}
+  - {year: 1981, peg: foot, confidence: high, source: "cs.WP: Hotel Praha",
+     event: "Hotel Praha opens in Dejvice for Communist Party guests",
+     place: "Dejvice",
+     scene: "A party guest puts his FOOT up on the curved balcony of the new Hotel Praha."}
+  - {year: 1988, peg: fife, confidence: high, source: "cs.WP: Corinthia Towers",
+     event: "Hotel Forum, a high-rise, opens at Pankrác",
+     place: "Pankrác",
+     scene: "A FIFE player plays on the roof of the new Hotel Forum tower at Pankrác."}
+  # society
+  - {year: 1939, peg: map, confidence: high, source: "Radio Prague: 7 May 1939",
+     event: "Poet Karel Hynek Mácha's reburial at Vyšehrad becomes a mass protest",
+     place: "Vyšehrad cemetery",
+     scene: "Mourners carry a MAP of the lost borders behind Mácha's coffin to Vyšehrad."}
+  - {year: 1941, peg: radio, confidence: high, source: "Yad Vashem: Transport A",
+     event: "First transport of a thousand Prague Jews leaves for the Łódź ghetto",
+     place: "Radiotrh and Bubny station, Holešovice",
+     scene: "A RADIO in the Bubny station office reads out the names of the first Jews to go to Łódź."}
+  - {year: 1945, peg: railway, confidence: high, source: "en.WP: Academy of Performing Arts in Prague",
+     event: "A presidential decree founds the Academy of Performing Arts",
+     place: "Prague",
+     scene: "A RAILWAY ticket of the presidential decree admits the first acting students to the new academy."}
+  - {year: 1947, peg: rock, confidence: high, source: "en.WP: 1947 World Ice Hockey Championships",
+     event: "First post-war ice hockey world championship, at Štvanice stadium",
+     place: "Štvanice island",
+     scene: "A hockey puck smashes a ROCK of ice on Štvanice island at the first post-war world championship."}
+  - {year: 1948, peg: reef, confidence: high, source: "en.WP: Strahov Stadium",
+     event: "The eleventh Sokol slet at Strahov turns into a protest against the Communists",
+     place: "Strahov stadium",
+     scene: "Sokol gymnasts form a living REEF on Strahov field and turn their backs on the Communists."}
+  - {year: 1948, peg: reef, confidence: high, source: "en.WP: Peace Race",
+     event: "First Peace Race cycling race, between Prague and Warsaw",
+     place: "Prague",
+     scene: "A cyclist rides over a REEF on the first Peace Race from Prague to Warsaw."}
+  - {year: 1948, peg: reef, confidence: high, source: "en.WP: Dukla Prague",
+     event: "The army football club ATK Praha, later Dukla, is founded",
+     place: "Prague",
+     scene: "Army footballers kick a ball off a coral REEF and found ATK Praha."}
+  - {year: 1949, peg: rope, confidence: high, source: "cs.WP: Národní památník na Vítkově",
+     event: "A fallen soldier of the Dukla battle is buried at the Vítkov memorial",
+     place: "Vítkov",
+     scene: "Soldiers lower a coffin on a ROPE into the grave in front of the Vítkov memorial."}
+  - {year: 1950, peg: lasso, confidence: medium, source: "cs.WP: Stalinův pomník",
+     event: "Slavia's stadium on Letná plain is pulled down to make room for the Stalin monument",
+     place: "Letná",
+     scene: "A LASSO pulls down the stands of Slavia's Letná stadium."}
+  - {year: 1952, peg: lion, confidence: high, source: "cs.WP: Česká zemědělská univerzita",
+     event: "The College of Agriculture is founded",
+     place: "Prague",
+     scene: "A LION ploughs the first field of the new College of Agriculture."}
+  - {year: 1953, peg: llama, confidence: disputed, source: "cs.WP: Vítkov (1953 and 1954–1962 in one article)",
+     event: "Gottwald's embalmed body goes on display in a mausoleum in the Vítkov memorial",
+     place: "Vítkov",
+     scene: "A LLAMA guards Gottwald's glass coffin in the Vítkov mausoleum."}
+  - {year: 1953, peg: llama, confidence: high, source: "cs.WP: Vysoká škola ekonomická",
+     event: "The University of Economics is founded",
+     place: "Žižkov",
+     scene: "A LLAMA counts coins on an abacus at the new University of Economics."}
+  - {year: 1953, peg: llama, confidence: high, source: "en.WP: Eden Arena",
+     event: "Slavia plays its first match at the new Eden stadium",
+     place: "Vršovice",
+     scene: "A LLAMA kicks off the first match at Slavia's new Eden stadium."}
+  - {year: 1954, peg: lawyer, confidence: medium, source: "ČT24: Podle manipulačního řádu",
+     event: "July flood on the Vltava; the empty Slapy dam takes part of the wave",
+     place: "Vltava",
+     scene: "A LAWYER in waders measures the July Vltava flood at the Prague quay."}
+  - {year: 1955, peg: lily, confidence: high, source: "en.WP: Spartakiad (Czechoslovakia)",
+     event: "First national Spartakiad at Strahov stadium",
+     place: "Strahov stadium",
+     scene: "Thousands of gymnasts in white form a giant LILY on Strahov field."}
+  - {year: 1959, peg: elbow, confidence: high, source: "cs.WP: Dějiny Prahy (1945–1974)",
+     event: "Building starts on Petřiny, the first prefabricated housing estate",
+     place: "Petřiny",
+     scene: "An ELBOW pushes the first concrete panel into place at Petřiny."}
+  - {year: 1960, peg: cheese, confidence: high, source: "en.WP: Spartakiad (Czechoslovakia)",
+     event: "Second Spartakiad: about three-quarters of a million gymnasts perform",
+     place: "Strahov stadium",
+     scene: "Gymnasts at Strahov form a giant wheel of CHEESE with their bodies."}
+  - {year: 1960, peg: cheese, confidence: high, source: "CZSO: history of Prague's territory",
+     event: "Three villages and parts of two more join Prague",
+     place: "Prague edge",
+     scene: "A wheel of CHEESE rolls out of Prague and comes back with three villages stuck to it."}
+  - {year: 1961, peg: jet, confidence: high, source: "cs.WP: Dějiny Prahy (1945–1974)",
+     event: "The census counts over one million people in Prague for the first time",
+     place: "Prague",
+     scene: "A JET writes 'one million' in smoke over Prague after the census."}
+  - {year: 1961, peg: jet, confidence: high, source: "cs.WP: Sídliště Invalidovna",
+     event: "The first block of the Invalidovna estate opens with ten show flats",
+     place: "Karlín",
+     scene: "A JET flies past the first Invalidovna block as visitors tour its ten show flats."}
+  - {year: 1962, peg: chain, confidence: high, source: "cs.WP: Národní památník na Vítkově",
+     event: "The Vítkov mausoleum closes and Gottwald's body is cremated",
+     place: "Vítkov",
+     scene: "A CHAIN breaks the glass of Gottwald's coffin, and his body goes into the furnace."}
+  - {year: 1963, peg: gem, confidence: high, source: "en.WP: Strahov Stadium",
+     event: "Strahov stadium holds the first speedway world championship round in the country",
+     place: "Strahov stadium",
+     scene: "Speedway riders throw up cinders like a GEM spray at Strahov."}
+  - {year: 1963, peg: gem, confidence: medium, source: "CTU thesis: Výstaviště",
+     event: "The Matějská fair moves to the Exhibition Grounds for good",
+     place: "Holešovice",
+     scene: "A GEM-studded carousel rolls from Dejvice into the Holešovice Exhibition Grounds."}
+  - {year: 1964, peg: cherry, confidence: high, source: "cs.WP: Sídliště Prosek",
+     event: "Building starts on the Prosek housing estate",
+     place: "Prosek",
+     scene: "A CHERRY picker lifts the first concrete panel at Prosek."}
+  - {year: 1965, peg: jelly, confidence: high, source: "Radio Prague: Ginsberg King of May",
+     event: "Students crown Allen Ginsberg King of May; the police expel him soon after",
+     place: "Prague",
+     scene: "Students crown Allen Ginsberg with a JELLY crown as King of May."}
+  - {year: 1965, peg: jelly, confidence: high, source: "cs.WP: Velký strahovský stadion",
+     event: "Third Spartakiad at Strahov stadium",
+     place: "Strahov stadium",
+     scene: "Thousands of gymnasts at Strahov wobble like JELLY in perfect lines."}
+  - {year: 1966, peg: judge, confidence: high, source: "cs.WP: Severní Město",
+     event: "Letňany joins Prague",
+     place: "Letňany",
+     scene: "A JUDGE stamps the paper that joins Letňany to Prague."}
+  - {year: 1968, peg: chef, confidence: high, source: "CZSO: history of Prague's territory",
+     event: "Twenty-one villages join Prague",
+     place: "Prague edge",
+     scene: "A CHEF stirs twenty-one villages into the Prague pot."}
+  - {year: 1969, peg: ship, confidence: high, source: "janpalach.cz: funeral",
+     event: "Jan Palach's funeral procession from the Carolinum draws hundreds of thousands",
+     place: "Carolinum to Olšany",
+     scene: "Hundreds of thousands follow Palach's coffin like the wake of a SHIP from the Carolinum."}
+  - {year: 1970, peg: goose, confidence: high, source: "en.WP: Spartakiad (Czechoslovakia)",
+     event: "The Spartakiad is cancelled after the invasion",
+     place: "Strahov stadium",
+     scene: "A GOOSE walks alone across the empty Strahov field where the Spartakiad is cancelled."}
+  - {year: 1971, peg: cat, confidence: high, source: "cs.WP: Jižní Město",
+     event: "Building starts on the Jižní Město housing estate",
+     place: "Chodov and Háje",
+     scene: "A CAT drives the first bulldozer into the fields of Chodov."}
+  - {year: 1972, peg: coin, confidence: high, source: "en.WP: 1972 World Ice Hockey Championships",
+     event: "Prague holds the ice hockey world championship and the home team wins",
+     place: "Prague",
+     scene: "The home team flips a COIN into the cup and wins the world title in Prague."}
+  - {year: 1973, peg: comb, confidence: high, source: "en.WP: Olga Hepnarová",
+     event: "Olga Hepnarová drives a truck into people at a tram stop and kills eight",
+     place: "Strossmayer Square",
+     scene: "A runaway truck with a COMB on its grille mows down people at the Strossmayer Square tram stop."}
+  - {year: 1973, peg: comb, confidence: high, source: "en.WP: Aeroflot Flight 141",
+     event: "An Aeroflot jet crashes short of Ruzyně airport; sixty-six of the hundred on board die",
+     place: "Ruzyně",
+     scene: "A Soviet jet falls like a dropped COMB short of the Ruzyně runway and burns."}
+  - {year: 1973, peg: comb, confidence: high, source: "cs.WP: Velký strahovský stadion",
+     event: "Strahov holds a Spartakiad of the friendly armies, the first large event there after the invasion",
+     place: "Strahov stadium",
+     scene: "Soldiers from friendly armies march at Strahov in step, like the teeth of a COMB."}
+  - {year: 1974, peg: car, confidence: high, source: "CZSO: history of Prague's territory",
+     event: "Thirty villages join Prague in its last large expansion",
+     place: "Prague edge",
+     scene: "A CAR tows thirty village signs into Prague."}
+  - {year: 1974, peg: car, confidence: high, source: "en.WP: Trade Fair Palace",
+     event: "A six-day fire guts the Trade Fair Palace",
+     place: "Holešovice",
+     scene: "A burning CAR in the fourth-floor paint shop sets the Trade Fair Palace on fire for six days."}
+  - {year: 1975, peg: eagle, confidence: high, source: "en.WP: Olga Hepnarová",
+     event: "Olga Hepnarová is hanged at Pankrác: the last woman executed in the country",
+     place: "Pankrác prison",
+     scene: "An EAGLE perches on the Pankrác gallows as the last woman is hanged."}
+  - {year: 1975, peg: eagle, confidence: high, source: "en.WP: Inex-Adria Aviopromet Flight 450",
+     event: "A Yugoslav charter jet hits the hillside at Suchdol on approach to Ruzyně; seventy-nine die",
+     place: "Suchdol",
+     scene: "A charter jet clips an EAGLE above the Vltava gorge and crashes into the Suchdol slope."}
+  - {year: 1975, peg: eagle, confidence: medium, source: "en.WP: Spartakiad (Czechoslovakia)",
+     event: "The Spartakiad returns to Strahov stadium",
+     place: "Strahov stadium",
+     scene: "Gymnasts at Strahov spread their arms like a giant EAGLE as the Spartakiad returns."}
+  - {year: 1976, peg: cage, confidence: high, source: "cs.WP: Jižní Město",
+     event: "The first families move into Jižní Město",
+     place: "Háje and Chodov",
+     scene: "A CAGE lift carries the first family up a Jižní Město tower block."}
+  - {year: 1978, peg: cave, confidence: high, source: "en.WP: 1978 European Athletics Championships",
+     event: "The European Athletics Championships take place at the Evžen Rošický stadium",
+     place: "Strahov",
+     scene: "A sprinter runs out of a CAVE onto the Rošický stadium track for the European final."}
+  - {year: 1980, peg: vase, confidence: high, source: "cs.WP: Sídliště Černý Most",
+     event: "The first Černý Most housing estate is finished",
+     place: "Černý Most",
+     scene: "A VASE of flowers stands at each door of the new Černý Most estate."}
+  - {year: 1980, peg: vase, confidence: high, source: "en.WP: Spartakiad (Czechoslovakia)",
+     event: "Spartakiad at Strahov stadium, with army units on the field",
+     place: "Strahov stadium",
+     scene: "Soldiers at the Strahov Spartakiad balance a giant VASE on their raised arms."}
+  - {year: 1981, peg: foot, confidence: high, source: "cs.WP: Sídliště Barrandov",
+     event: "Building starts on the Barrandov housing estate",
+     place: "Barrandov",
+     scene: "A giant FOOT stamps the first foundations of the Barrandov estate on the cliff top."}
+  - {year: 1982, peg: oven, confidence: high, source: "cs.WP: Jihozápadní Město",
+     event: "The first residents move into the Stodůlky estate of Jihozápadní Město",
+     place: "Stodůlky",
+     scene: "A family bakes in the OVEN of their new Stodůlky flat on the first day."}
+  - {year: 1985, peg: waffle, confidence: high, source: "en.WP: Spartakiad (Czechoslovakia)",
+     event: "The last Spartakiad at Strahov stadium",
+     place: "Strahov stadium",
+     scene: "The last Spartakiad gymnasts form a giant WAFFLE grid on Strahov field."}
+  - {year: 1985, peg: waffle, confidence: high, source: "en.WP: 1985 Ice Hockey World Championships",
+     event: "Prague holds the ice hockey world championship again",
+     place: "Prague",
+     scene: "A hockey player scores with a WAFFLE in the Prague world championship."}
+world_refs:
+  - {year: 1939, event: "German occupation of Bohemia and Moravia; Protectorate proclaimed", cell: eastern_europe_politics_1800_1945}
+  - {year: 1939, event: "Germans close the Czech universities after the student protests", cell: eastern_europe_society_1800_1945}
+  - {year: 1942, event: "Bishop Gorazd shot after the parachutists hid in his cathedral", cell: eastern_europe_religion_1800_1945}
+  - {year: 1942, event: "Operation Anthropoid: Heydrich attacked in Libeň", cell: eastern_europe_politics_1800_1945}
+  - {year: 1946, event: "First Prague Spring music festival", cell: eastern_europe_arts_1945_present}
+  - {year: 1948, event: "Communist coup: Gottwald takes full power", cell: eastern_europe_politics_1945_present}
+  - {year: 1948, event: "Jan Masaryk found dead below the Czernin Palace window", cell: eastern_europe_politics_1945_present}
+  - {year: 1950, event: "Action K: police empty the monasteries", cell: eastern_europe_religion_1945_present}
+  - {year: 1955, event: "Stalin monument unveiled on Letná", cell: eastern_europe_arts_1945_present}
+  - {year: 1957, event: "SAPO, first Czechoslovak computer", cell: eastern_europe_science_1945_present}
+  - {year: 1959, event: "Heyrovský: Nobel Prize for polarography", cell: eastern_europe_science_1945_present}
+  - {year: 1961, event: "Wichterle casts the first hydrogel contact lenses", cell: eastern_europe_science_1945_present}
+  - {year: 1963, event: "Havel's The Garden Party premieres", cell: eastern_europe_arts_1945_present}
+  - {year: 1965, event: "Havel's The Memorandum premieres", cell: eastern_europe_arts_1945_present}
+  - {year: 1968, event: "The Plastic People of the Universe form", cell: eastern_europe_arts_1945_present}
+  - {year: 1968, event: "Warsaw Pact invasion of Czechoslovakia", cell: eastern_europe_politics_1945_present}
+  - {year: 1969, event: "Jan Palach burns himself on Wenceslas Square", cell: eastern_europe_politics_1945_present}
+  - {year: 1969, event: "Jan Palach's self-immolation", cell: eastern_europe_society_1945_present}
+  - {year: 1977, event: "Charter 77 published", cell: eastern_europe_politics_1945_present}
+  - {year: 1977, event: "Jan Patočka dies after police questioning", cell: eastern_europe_religion_1945_present}
+  - {year: 1986, event: "Holý and De Clercq: antiviral nucleotide analogues", cell: eastern_europe_science_1945_present}
+  - {year: 1989, event: "Civic Forum founded in the Činoherní klub", cell: eastern_europe_politics_1945_present}
+  - {year: 1989, event: "Velvet Revolution: student march of 17 November on Národní", cell: eastern_europe_politics_1945_present}
+out_refs:
+  - {year: 1939, event: "Hitler spends the night at Prague Castle", reason: "Reich leader visit"}
+  - {year: 1941, event: "Heydrich arrives as acting Reich Protector and declares martial law", reason: "Protectorate government"}
+  - {year: 1945, event: "President Beneš returns to Prague", reason: "head of state"}
+  - {year: 1950, event: "Show trial of Milada Horáková", reason: "national court case"}
+  - {year: 1952, event: "Slánský trial", reason: "national court case"}
+  - {year: 1953, event: "Gottwald dies; state funeral", reason: "head of state funeral"}
+  - {year: 1969, event: "Prague becomes capital of the Czech Socialist Republic", reason: "federal law"}
+  - {year: 1973, event: "Treaty of Prague between Czechoslovakia and West Germany", reason: "treaty"}
+  - {year: 1976, event: "Trial of the Plastic People of the Universe", reason: "national court case"}
+  - {year: 1987, event: "Gorbachev visits Prague", reason: "state visit"}
+  - {year: 1989, event: "General strike of 27 November", reason: "national strike"}
+  - {year: 1989, event: "Havel elected president in the Vladislav Hall", reason: "national election"}
