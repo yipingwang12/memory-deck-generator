@@ -1,0 +1,976 @@
+# City: Budapest x 1873 to 1944 (unification, Andrassy ut and the Opera, the Grand Boulevard, the first
+# electric tram, the Millennium and the underground, the Parliament and the Basilica, Bloody Thursday,
+# 1918-1919, Barczy's programme, the interwar city, the Eucharistic Congress, the 1944 occupation, the ghetto
+# and the start of the siege). DRAFT 2026-12-05.
+# Area: Budapest, all 23 districts, plus the Godollo palace (cities.md). Region: eastern_europe.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject").
+# National government, parliament, court and royal events -> out_refs; the city as main stage (Bloody
+# Thursday, the Chain Bridge battle, Tisza's murder, the monitor revolt, the 1930 march, air raids, the 1944
+# occupation and siege) -> cards. World-grid events -> world_refs (world cell year).
+# Dates: memory pass + web check (searches within the 45 budget; no unauthorised book copies). Main sources:
+# en.wikipedia.org and hu.wikipedia.org (Timeline of Budapest, Mayor of Budapest, per-site articles), hvg.hu,
+# telex.hu, welovebudapest, hungaricana and museum-digital records, paperspast press reports.
+# A work -> first public appearance (opening, premiere, consecration). A phase -> its start.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1873, peg: comb, confidence: high, source: "WP: Mayor of Budapest (25 October)",
+     event: "The new General Assembly of Budapest, four hundred members, holds its first session",
+     place: "Pest County Hall, Varmegyehaza",
+     scene: "A giant COMB rakes four hundred councillors from Buda, Pest and Obuda into one row of seats for the first assembly."}
+  - {year: 1873, peg: comb, confidence: high, source: "WP: Mayor of Budapest (4 November)",
+     event: "The assembly elects Karoly Kamermayer as the first mayor of Budapest",
+     place: "Pest County Hall",
+     scene: "Kamermayer combs his beard with a silver COMB, and the comb's teeth count his votes as the assembly makes him first mayor."}
+  - {year: 1873, peg: comb, confidence: high, source: "WP: Timeline of Budapest; hu: list of lord mayors",
+     event: "Karoly Rath becomes the first lord mayor of the united capital",
+     place: "Pest County Hall",
+     scene: "A COMB is handed to Karoly Rath like a sceptre, and its golden teeth spell lord mayor of Budapest."}
+  - {year: 1873, peg: comb, confidence: medium, source: "WP: Timeline of Budapest (Lisiak)",
+     event: "The city adopts the united coat of arms of Budapest",
+     scene: "A heraldic COMB splits the shield in two, drawing the Buda and Pest arms together into one new coat of arms."}
+  - {year: 1892, peg: piano, confidence: medium, source: "hungaricana: Budapest arms and colours (from 1892)",
+     event: "Budapest takes the title of capital and royal residence (szekesfovaros)",
+     scene: "A PIANO plays a fanfare on the Castle Hill while gold letters slide onto it: capital and royal residence."}
+  - {year: 1896, peg: peach, confidence: medium, source: "hu WP: Budapesti Fegyhaz es Borton (founded 1896)",
+     event: "Kozma utca: the Budapest Penitentiary (Gyujtofoghaz) opens in Kobanya",
+     place: "Kozma utca, Kobanya",
+     scene: "Warders in Kozma utca handcuff a giant PEACH and lock it in the first cell of the new Kobanya penitentiary."}
+  - {year: 1896, peg: peach, confidence: high, source: "hu WP: Igazsagugyi palota (built 1893-1896)",
+     event: "Kossuth ter: Hauszmann's Palace of Justice for the Curia is completed",
+     place: "Kossuth ter",
+     scene: "A judge in a wig weighs a giant PEACH on the scales above Hauszmann's new Palace of Justice facade."}
+  - {year: 1897, peg: pig, confidence: disputed, source: "mandadb: Szabadsag ter (cleared 1897-1899); decree 1894",
+     event: "Lipotvaros: workers start to pull down the Neugebaude barracks, where Batthyany was shot",
+     place: "Szabadsag ter",
+     scene: "A PIG digs under the Neugebaude walls with its snout until the hated barracks fall into rubble."}
+  - {year: 1905, peg: seal, confidence: medium, source: "Szabadsag (Debrecen), 6 September: planned for the 15th",
+     event: "Red Friday: about a hundred thousand workers surround the Parliament for universal suffrage",
+     place: "Kossuth ter",
+     scene: "A SEAL balances a red ballot box on its nose and leads a hundred thousand workers around the Parliament."}
+  - {year: 1906, peg: sushi, confidence: high, source: "hu WP: Barczy Istvan (19 June)",
+     event: "The new assembly elects Istvan Barczy as mayor",
+     place: "New City Hall, Varoshaz utca",
+     scene: "Barczy rolls up a mat of SUSHI and the councillors eat it as they vote him mayor."}
+  - {year: 1912, peg: tongue, confidence: high, source: "hu WP: Vervoros csutortok (23 May)",
+     event: "Bloody Thursday: police and troops break up the great suffrage demonstration",
+     place: "Rakoczi ut and Ulloi ut",
+     scene: "A huge TONGUE of strikers licks down Rakoczi ut until police and troops cut it with sabres."}
+  - {year: 1912, peg: tongue, confidence: high, source: "hu WP: Kovacs Gyula (politikus) (7 June)",
+     event: "Opposition member Gyula Kovacs fires a revolver at Speaker Istvan Tisza in the Parliament chamber, then at himself",
+     place: "Parliament, Kossuth ter",
+     scene: "Kovacs tries to silence Tisza's sharp TONGUE with three revolver shots across the chamber; all miss, and he shoots himself."}
+  - {year: 1918, peg: dove, confidence: high, source: "hu WP: Barczy Istvan (10 April)",
+     event: "Istvan Barczy is elected lord mayor of Budapest",
+     place: "New City Hall",
+     scene: "A white DOVE drops the lord mayor's chain onto Barczy's shoulders in the assembly hall."}
+  - {year: 1918, peg: dove, confidence: high, source: "WP: Aster Revolution (28 October)",
+     event: "Chain Bridge battle: police fire on a crowd that marches to the Buda Castle",
+     place: "Chain Bridge",
+     scene: "A DOVE leads the crowd across the Chain Bridge toward the castle, and police volleys scatter its feathers."}
+  - {year: 1918, peg: dove, confidence: high, source: "WP: Hungarian National Council (25 October)",
+     event: "Karolyi's party, the Radicals and the Social Democrats form the Hungarian National Council in Pest",
+     place: "Karolyi Palace, then the Hotel Astoria",
+     scene: "Three party leaders tie their hands together round a DOVE in Pest, and the bird becomes the National Council's badge."}
+  - {year: 1918, peg: dove, confidence: medium, source: "WP: Aster Revolution; hu WP: Astoria (30 October)",
+     event: "Hotel Astoria: Karolyi speaks to the crowd from the first floor as the revolution starts",
+     place: "Hotel Astoria",
+     scene: "A DOVE with an aster in its beak lands on the Astoria balcony as Karolyi speaks to the crowd below."}
+  - {year: 1918, peg: dove, confidence: high, source: "index.hu; welovebudapest (31 October)",
+     event: "Roheim villa: soldiers shoot former prime minister Istvan Tisza in his home",
+     place: "Hermina ut, Zuglo",
+     scene: "A black DOVE flies into the Roheim villa on Hermina ut, and soldiers' shots kill Tisza beside it."}
+  - {year: 1919, peg: tuba, confidence: high, source: "WP: Mayor of Budapest",
+     event: "The Soviet Republic deposes Mayor Tivadar Body and sets a directorate over the city",
+     place: "New City Hall",
+     scene: "A red TUBA blows Mayor Body out of his chair, and a directorate marches into the City Hall."}
+  - {year: 1919, peg: tuba, confidence: medium, source: "hungarianconservative.com; Kaposvar museum photo (24 June)",
+     event: "Monitor revolt: Danube monitors fire on the Soviet House and Ludovika cadets rise",
+     place: "Ludovika Academy and the Danube",
+     scene: "A TUBA on a Danube monitor's deck blasts shells at the Soviet House while Ludovika cadets storm out."}
+  - {year: 1920, peg: nose, confidence: high, source: "WP: Mayor of Budapest (1 April)",
+     event: "Jeno Sipocz is appointed government commissioner over the capital",
+     place: "New City Hall",
+     scene: "Sipocz pinches the city's NOSE and leads it like a bull: the government commissioner now outranks the mayor."}
+  - {year: 1920, peg: nose, confidence: high, source: "WP: Mayor of Budapest",
+     event: "Karoly Wolff's Christian Municipal Party wins an absolute majority in the city election",
+     scene: "A NOSE sniffs the ballot boxes, and every vote it smells carries Wolff's Christian party to a majority."}
+  - {year: 1922, peg: nun, confidence: high, source: "hu WP: Barczy Istvan (3 April)",
+     event: "Erzsebetvaros Democratic Circle: right-wing terrorists bomb a dinner for Barczy and kill eight people",
+     place: "Dohany utca",
+     scene: "A NUN carries a cake into the Democratic Circle in Dohany utca, and it explodes among the diners."}
+  - {year: 1924, peg: hanger, confidence: medium, source: "WP: Mayor of Budapest",
+     event: "A new municipal law for Budapest limits the capital's self-government",
+     scene: "A HANGER hooks the city's charter and pulls it into the government's wardrobe."}
+  - {year: 1930, peg: mouse, confidence: high, source: "WP: Mayor of Budapest; hu WP: districts",
+     event: "Act XVIII reorganises Budapest's government and adds new districts",
+     scene: "A MOUSE chews new district lines into the city map, and the law's seal stamps fourteen squares."}
+  - {year: 1930, peg: mouse, confidence: high, source: "paperspast and Sagvari (1 September)",
+     event: "The largest interwar workers' march for work and bread ends in police shooting",
+     place: "Nepszinhaz utca and the Grand Boulevard",
+     scene: "A starving MOUSE leads tens of thousands down the Boulevard begging for bread, and police shots stop it."}
+  - {year: 1934, peg: hammer, confidence: high, source: "WP: Mayor of Budapest",
+     event: "Act XII: the regent must confirm the election of the mayor and his deputies",
+     scene: "Horthy brings down a HAMMER on the mayor's election paper: no mayor without the regent's yes."}
+  - {year: 1934, peg: hammer, confidence: medium, source: "WP: Mayor of Budapest (December)",
+     event: "The assembly elects Karoly Szendy as mayor",
+     place: "New City Hall",
+     scene: "Szendy hammers his name into the City Hall door with a HAMMER as the new mayor."}
+  - {year: 1939, peg: map, confidence: high, source: "WP: Dohany Street Synagogue (3 February)",
+     event: "Arrow Cross men throw a bomb at the Dohany Street Synagogue",
+     place: "Dohany utca",
+     scene: "An Arrow Cross MAP shows the Dohany Street Synagogue in red, and a bomb lands exactly on that spot."}
+  - {year: 1942, peg: rhino, confidence: high, source: "core.ac.uk: Budapest air war; paperspast (4 September)",
+     event: "First air raid on Budapest: Soviet bombers hit the city at night",
+     scene: "A RHINO with wings drops Soviet bombs on Budapest at night, the city's first air raid."}
+  - {year: 1944, peg: warrior, confidence: high, source: "dailynewshungary; photo archive (3 April)",
+     event: "First American daylight raid: Liberator bombers hit the Budapest rail yards",
+     place: "Ferencvaros rail yard",
+     scene: "A WARRIOR rides a Liberator bomber over the Ferencvaros rail yard and hurls bombs on the tracks."}
+  - {year: 1944, peg: warrior, confidence: high, source: "hu WP: Astoria Szallo",
+     event: "Hotel Astoria becomes the Gestapo headquarters",
+     place: "Hotel Astoria",
+     scene: "A Gestapo WARRIOR takes the Astoria's front desk and turns the guest rooms into cells."}
+  - {year: 1944, peg: warrior, confidence: medium, source: "WP: Mayor of Budapest; hu WP: list of mayors",
+     event: "Mayor Szendy is removed and Akos Farkas runs the city",
+     place: "New City Hall",
+     scene: "A WARRIOR lifts Szendy out of the mayor's chair and puts Akos Farkas in it."}
+  - {year: 1944, peg: warrior, confidence: high, source: "WP: Siege of Budapest (3 November)",
+     event: "The first Soviet tanks appear on the outskirts of the capital",
+     place: "Soroksar and the eastern outskirts",
+     scene: "A WARRIOR in a Soviet tank rolls to the edge of Budapest, and the countdown to the siege begins."}
+  - {year: 1944, peg: warrior, confidence: high, source: "WP: Siege of Budapest (26 December)",
+     event: "Soviet troops cut the road to Vienna and close the ring around Budapest: the siege begins",
+     place: "Buda hills, Vienna road",
+     scene: "A Soviet WARRIOR stretches a steel chain across the Vienna road in the Buda hills and padlocks the city inside."}
+  - {year: 1944, peg: warrior, confidence: high, source: "WP: Siege of Budapest (27 December)",
+     event: "The defenders lose Ferihegy airport, cutting air supply to the city",
+     place: "Ferihegy",
+     scene: "A WARRIOR plants a red flag on the half-built Ferihegy terminal, and German supply planes turn away."}
+  - {year: 1944, peg: warrior, confidence: medium, source: "WP: Siege of Budapest (ultimatum 29 December)",
+     event: "Soviet envoys bring a surrender ultimatum and die on the way back",
+     place: "Ulloi ut and Budafoki ut",
+     scene: "A WARRIOR under a white flag carries the surrender ultimatum into the city, and gunfire cuts him down on his return."}
+  - {year: 1944, peg: warrior, confidence: high, source: "WP: Budapest Ghetto (24 December)",
+     event: "Arrow Cross men occupy the Swedish embassy building in Gyopar utca",
+     place: "Gyopar utca",
+     scene: "An Arrow Cross WARRIOR kicks open the Swedish embassy door in Gyopar utca on Christmas Eve."}
+  - {year: 1944, peg: warrior, confidence: high, source: "hu WP: Budapest fopolgarmestere (8 November)",
+     event: "Szalasi appoints Gyula Mohay lord mayor",
+     place: "New City Hall",
+     scene: "Szalasi's WARRIOR pins the lord mayor's badge on Mohay's Arrow Cross uniform."}
+  # science
+  - {year: 1874, peg: car, confidence: high, source: "WP: Budapest Cog-wheel Railway (24 June)",
+     event: "Cog-wheel railway opens from Varosmajor up the Svab Hill",
+     place: "Varosmajor to Svabhegy",
+     scene: "A steam CAR with cogged wheels climbs from Varosmajor up the Svab Hill, gripping the rack like teeth."}
+  - {year: 1876, peg: cage, confidence: high, source: "WP: Andrassy Avenue; hu WP: Andrassy ut (20 August)",
+     event: "Sugarut (later Andrassy ut) opens as the city's grand radial avenue",
+     place: "Andrassy ut",
+     scene: "A gilded CAGE rolls down the new straight avenue from the Inner City to the City Park, opening it."}
+  - {year: 1876, peg: cage, confidence: high, source: "hu WP: Margit hid; hvg.hu (opened 1876)",
+     event: "Margaret Bridge opens as the second permanent Danube bridge",
+     place: "Margaret Bridge",
+     scene: "A bird CAGE hangs from Margaret Bridge's bent middle pier as the first carriages cross."}
+  - {year: 1877, peg: cake, confidence: high, source: "WP and hu WP: Nyugati station (28 October)",
+     event: "Nyugati (Western) railway station opens, built by the Eiffel company",
+     place: "Nyugati ter",
+     scene: "A CAKE shaped like Eiffel's glass and iron hall slides onto the Grand Boulevard, and trains steam out of it."}
+  - {year: 1877, peg: cake, confidence: high, source: "hu WP: Osszekoto vasuti hid (23 October)",
+     event: "Southern connecting railway bridge opens between Ferencvaros and Kelenfold",
+     place: "Southern railway bridge",
+     scene: "A long CAKE spans the Danube between Ferencvaros and Kelenfold, and the first goods train runs over its icing."}
+  - {year: 1878, peg: cave, confidence: medium, source: "WP: Heroes' Square (1878); hu: hot water found 1877",
+     event: "City Park: Vilmos Zsigmondy's artesian well reaches hot water at great depth",
+     place: "Varosliget",
+     scene: "Zsigmondy drills into a CAVE deep under the City Park, and hot water shoots up the bore."}
+  - {year: 1878, peg: cave, confidence: medium, source: "WP: Timeline of Budapest",
+     event: "Electric public lighting is first installed in the city centre",
+     place: "Inner City",
+     scene: "Miners in a CAVE pass up electric lamps that light the Inner City streets."}
+  - {year: 1879, peg: cowboy, confidence: high, source: "hu WP: Margit hid (horse tram 1879)",
+     event: "Horse trams start to cross Margaret Bridge",
+     place: "Margaret Bridge",
+     scene: "A COWBOY drives a horse tram over Margaret Bridge, cracking his whip along the new rails."}
+  - {year: 1881, peg: foot, confidence: high, source: "hu WP: Fovarosi Vizmuvek",
+     event: "Budaujlak waterworks opens with seventy thousand cubic metres a day",
+     place: "Budaujlak",
+     scene: "A giant FOOT pumps a pedal at Budaujlak, and clean water flows into Buda's pipes."}
+  - {year: 1883, peg: foam, confidence: high, source: "hu WP: Fovarosi Vizmuvek",
+     event: "Pest and Buda water networks are joined across Margaret Bridge",
+     place: "Margaret Bridge",
+     scene: "A water pipe of FOAM runs over Margaret Bridge and joins Pest's and Buda's systems."}
+  - {year: 1884, peg: fairy, confidence: high, source: "hu WP: Keleti palyaudvar (16 August)",
+     event: "Central (later Keleti) railway station opens on Baross ter",
+     place: "Baross ter",
+     scene: "A FAIRY taps the great glass arch on Baross ter with her wand, and the first train leaves Keleti."}
+  - {year: 1885, peg: waffle, confidence: high, source: "hu WP: Szent Istvan Korhaz (5 August)",
+     event: "Ulloi ut: Hauszmann's New Hospital (Saint Stephen's Hospital) opens",
+     place: "Ulloi ut",
+     scene: "A nurse serves a hot WAFFLE to the first patient in Hauszmann's new pavilion hospital on Ulloi ut."}
+  - {year: 1887, peg: fox, confidence: high, source: "WP: Trams in Budapest (28 November)",
+     event: "First electric tram runs on the Grand Boulevard from Nyugati to Kiraly utca",
+     place: "Nagykorut",
+     scene: "A red FOX drives the first Siemens electric tram from Nyugati ter to Kiraly utca, sparks at its tail."}
+  - {year: 1887, peg: fox, confidence: high, source: "hu WP: Budapesti HEV (7 August)",
+     event: "First suburban railway (HEV) opens from the Kozvagohid to Soroksar",
+     place: "Kozvagohid to Soroksar",
+     scene: "A FOX stokes the little steam engine from the slaughterhouse gate to Soroksar on the first HEV line."}
+  - {year: 1887, peg: fox, confidence: high, source: "Geza Kresz entries (WP; emergency-live)",
+     event: "Geza Kresz founds the Budapest Volunteer Ambulance Society",
+     place: "Szena ter",
+     scene: "A FOX in a white coat carries a stretcher, and Geza Kresz names it the city's first ambulance man."}
+  - {year: 1888, peg: fife, confidence: high, source: "hu WP: Budapesti HEV (17 August)",
+     event: "Suburban railway opens through Obuda toward Szentendre",
+     place: "Filatorigat, Obuda",
+     scene: "A FIFE whistles the departure at Filatorigat, and the HEV train runs north through Obuda."}
+  - {year: 1889, peg: fob, confidence: high, source: "WP: Trams in Budapest (20 July)",
+     event: "Second electric line opens from Egyetem ter to Fiumei ut",
+     place: "Kalvin ter",
+     scene: "A watch FOB swings like a pendulum as the second electric tram rolls through Kalvin ter."}
+  - {year: 1890, peg: bees, confidence: high, source: "WP: Budapest Cog-wheel Railway",
+     event: "Cog-wheel railway extends to the Szechenyi Hill",
+     place: "Szechenyi-hegy",
+     scene: "BEES pull the cog-wheel train up past Svabhegy to the top of the Szechenyi Hill."}
+  - {year: 1893, peg: palm, confidence: medium, source: "WP: Timeline of Budapest (Turnock)",
+     event: "First large electric power plant for the city is built",
+     scene: "A PALM tree grows inside the new power hall, and every leaf glows with electric light."}
+  - {year: 1894, peg: bear, confidence: high, source: "hu WP: Szent Laszlo Korhaz",
+     event: "Saint Ladislaus Hospital opens for infectious diseases",
+     place: "Gyali ut",
+     scene: "A BEAR in a nurse's cap guards the isolation wards of the new Saint Ladislaus Hospital."}
+  - {year: 1894, peg: bear, confidence: high, source: "hu WP: Margit hid (electric tram 1894)",
+     event: "Electric trams replace horse trams on Margaret Bridge",
+     place: "Margaret Bridge",
+     scene: "A BEAR unhitches the horses on Margaret Bridge and pushes the first electric tram across."}
+  - {year: 1896, peg: peach, confidence: high, source: "hu WP: Szabadsag hid (Franz Joseph drives the last rivet)",
+     event: "Franz Joseph Bridge (Liberty Bridge) opens at the Customs House",
+     place: "Fovam ter",
+     scene: "Franz Joseph hammers a silver PEACH into the bridge as its last rivet, and the Franz Joseph Bridge opens."}
+  - {year: 1896, peg: peach, confidence: high, source: "hu WP: Nagykorut (31 August)",
+     event: "The Grand Boulevard is handed to the city, complete for the Millennium",
+     place: "Nagykorut",
+     scene: "A PEACH rolls along the whole curve of the Grand Boulevard from the Danube back to the Danube."}
+  - {year: 1898, peg: beehive, confidence: high, source: "hu WP: Szent Janos Korhaz (3 August)",
+     event: "New Saint John's Hospital opens in Buda",
+     place: "Diosarok",
+     scene: "A BEEHIVE of white pavilions hums open in Diosarok as the new Saint John's Hospital."}
+  - {year: 1898, peg: beehive, confidence: high, source: "hu WP: villamosvonal-halozata",
+     event: "Electric trams replace the last horse trams, except on Margaret Island",
+     scene: "A BEEHIVE swarms over the last horse tram depot, and electric cars roll out in its place."}
+  - {year: 1899, peg: pipe, confidence: medium, source: "WP: Timeline of Budapest (Nemes)",
+     event: "Lechner's Hungarian Royal Geological Institute building is completed",
+     place: "Stefania ut",
+     scene: "A blue tiled PIPE runs up through Lechner's Geological Institute and sprays fossils from its roof."}
+  - {year: 1900, peg: sauce, confidence: high, source: "hu WP: Margit-sziget; Margit hid",
+     event: "A branch bridge links Margaret Bridge to Margaret Island",
+     place: "Margaret Island",
+     scene: "SAUCE pours down a new branch ramp from Margaret Bridge onto the island, ending the boat-only era."}
+  - {year: 1903, peg: sumo, confidence: high, source: "hu WP: Erzsebet hid (Budapest, 1903-1945)",
+     event: "Elisabeth Bridge opens with one single great chain span",
+     place: "Esku ter",
+     scene: "A SUMO wrestler hangs from the single great span of the Elisabeth Bridge and it does not sag."}
+  - {year: 1904, peg: sewer, confidence: high, source: "hu WP: Fovarosi Vizmuvek",
+     event: "Kaposztasmegyer waterworks is completed after the cholera of the early nineties",
+     place: "Kaposztasmegyer",
+     scene: "A SEWER pipe runs backwards: clean river-filtered water flows from Kaposztasmegyer into Pest."}
+  - {year: 1909, peg: soap, confidence: high, source: "telex.hu; welovebudapest (17 October)",
+     event: "Bleriot flies before two hundred thousand people, the first flight in Hungary",
+     place: "Kispest drill ground",
+     scene: "Bleriot's monoplane lifts off a giant SOAP bar on the Kispest drill ground as the crowd roars."}
+  - {year: 1909, peg: soap, confidence: medium, source: "hu WP: Budapest tortenete (1909-1910)",
+     event: "Electric street lighting is introduced across the city",
+     scene: "SOAP bubbles float over the avenues and each one glows as an electric street lamp."}
+  - {year: 1909, peg: soap, confidence: medium, source: "WP: BME (campus 1909, move 1910)",
+     event: "The Technical University's new campus on the Buda embankment is completed",
+     place: "Muegyetem rakpart",
+     scene: "Engineers scrub the new campus towers on the Buda bank with SOAP before the opening."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "hu WP: Margit-sziget (Zielinski, reinforced concrete)",
+     event: "Margaret Island water tower is built in reinforced concrete",
+     place: "Margaret Island",
+     scene: "A giant TATTOO of concrete lattice wraps the octagonal water tower on Margaret Island."}
+  - {year: 1913, peg: tomb, confidence: high, source: "hu WP: Osszekoto vasuti hid (load test November)",
+     event: "New southern connecting railway bridge replaces the corroded first one",
+     place: "Southern railway bridge",
+     scene: "A TOMB swallows the rusted old railway bridge while the new steel one takes the test locomotives."}
+  - {year: 1914, peg: tower, confidence: high, source: "hu WP: Obudai Gazgyar (13 June)",
+     event: "Obuda gasworks officially opens on the Homokos meadow",
+     place: "Obuda, Homokos-dulo",
+     scene: "A gas TOWER rises at the Obuda works and its flame lights the opening ceremony."}
+  - {year: 1914, peg: tower, confidence: high, source: "hu WP: Erzsebet hid (trams from 1914)",
+     event: "Trams start to cross the Elisabeth Bridge",
+     place: "Elisabeth Bridge",
+     scene: "A TOWER of tram cars stacks up at the Elisabeth Bridge until the first one rolls across."}
+  - {year: 1916, peg: dish, confidence: high, source: "hu WP: Matyasfoldi repuloter",
+     event: "Matyasfold airfield is built for the Hungarian General Machine Factory's aircraft",
+     place: "Matyasfold",
+     scene: "A DISH-shaped hangar opens at Matyasfold, and test aircraft roll out of it."}
+  - {year: 1918, peg: dove, confidence: high, source: "hu WP: Budapesti HEV (2 November)",
+     event: "Karolyi's government merges trams and suburban railways into one company, the BEVV",
+     scene: "A DOVE carries every tram and HEV ticket into one nest: the united city railway."}
+  - {year: 1926, peg: nacho, confidence: high, source: "hu WP: Corvin Aruhaz (23 December)",
+     event: "First traffic signal (electric policeman) in Hungary works at Blaha Lujza ter",
+     place: "Blaha Lujza ter",
+     scene: "A NACHO glows red and green on a post at Blaha Lujza ter, directing traffic."}
+  - {year: 1926, peg: nacho, confidence: high, source: "hu WP: Matyasfoldi repuloter",
+     event: "Matyasfold airfield becomes the first public airport of Budapest",
+     place: "Matyasfold",
+     scene: "Passengers climb from a NACHO-shaped airliner at Matyasfold, the city's first public airport."}
+  - {year: 1929, peg: knob, confidence: high, source: "WP: Budapest Cog-wheel Railway (2 July)",
+     event: "Electric cars replace steam on the cog-wheel railway",
+     place: "Varosmajor",
+     scene: "A brass KNOB on the new electric cog car turns, and it climbs the Svab Hill without smoke."}
+  - {year: 1931, peg: moth, confidence: high, source: "hu WP: Keleti palyaudvar",
+     event: "Overhead electric wires are strung over the tracks of Keleti station",
+     place: "Keleti station",
+     scene: "A MOTH flies along the new wires above Keleti's tracks and lights them with a spark."}
+  - {year: 1935, peg: mill, confidence: high, source: "hu WP: Margit hid (May)",
+     event: "Work starts to widen Margaret Bridge to the south",
+     place: "Margaret Bridge",
+     scene: "A MILL grinds the south edge of Margaret Bridge wider, two new lanes coming out of its stones."}
+  - {year: 1937, peg: mug, confidence: high, source: "hu WP: Petofi hid; WP: Petofi Bridge",
+     event: "Horthy Miklos Bridge (Petofi Bridge) opens and closes the Grand Boulevard ring",
+     place: "Boraros ter",
+     scene: "A MUG is set down on each bank at Boraros ter, and a steel bridge pours between them."}
+  - {year: 1937, peg: mug, confidence: high, source: "WP: Tungsram (June 1937)",
+     event: "Ujpest: Tungsram's laboratory sends continuous television pictures",
+     place: "Tungsram works, Ujpest",
+     scene: "A MUG on a Tungsram screen in Ujpest moves for the first time: live television pictures."}
+  - {year: 1939, peg: map, confidence: high, source: "WP: Arpad Bridge",
+     event: "Work starts on the Arpad Bridge to Obuda",
+     place: "Obuda",
+     scene: "A MAP of Obuda unrolls across the Danube, and workers start the Arpad Bridge piers along its line."}
+  - {year: 1940, peg: horse, confidence: high, source: "WP: Budapest Ferenc Liszt International Airport",
+     event: "A highway to the planned airport is begun (finished three years later)",
+     place: "Ulloi ut to Ferihegy",
+     scene: "A HORSE gallops out along a fresh concrete road from the city toward the airport field."}
+  - {year: 1942, peg: rhino, confidence: high, source: "WP: Budapest Ferenc Liszt International Airport",
+     event: "Work starts on Ferihegy airport to Karoly David's aircraft-shaped terminal plan",
+     place: "Ferihegy",
+     scene: "A RHINO stamps the shape of an aircraft into the Ferihegy field, and builders pour the terminal there."}
+  # religion
+  - {year: 1874, peg: car, confidence: high, source: "WP: Matthias Church; hu WP: Matyas-templom",
+     event: "Matthias Church: Frigyes Schulek starts the great neo-Gothic rebuilding",
+     place: "Matthias Church, Castle Hill",
+     scene: "Schulek drives a CAR up to the Matthias Church and unloads Gothic pinnacles to rebuild it."}
+  - {year: 1879, peg: cowboy, confidence: high, source: "szentferencplebania.hu; welovebudapest (April)",
+     event: "Ferencvaros: Ybl's parish church of Saint Francis on Bakats ter is consecrated",
+     place: "Bakats ter",
+     scene: "A COWBOY lassoes the twin towers of Ybl's new church on Bakats ter and rings in its consecration."}
+  - {year: 1893, peg: palm, confidence: high, source: "WP and hu WP: Matthias Church",
+     event: "Matthias Church: Schulek's reconstruction is largely complete",
+     place: "Matthias Church",
+     scene: "A PALM frond waves from the coloured roof tiles of the finished Matthias Church."}
+  - {year: 1898, peg: beehive, confidence: high, source: "WP: Matthias Church",
+     event: "Matthias Church: the remains of King Bela III and Agnes of Antioch are buried in the north chapel",
+     place: "Matthias Church",
+     scene: "A BEEHIVE of monks carries King Bela III's bones into the north chapel of the Matthias Church."}
+  - {year: 1901, peg: soda, confidence: medium, source: "hu WP: Regnum Marianum page (8 December)",
+     event: "Rozsak tere: Steindl's neo-Gothic church of Saint Elisabeth is consecrated",
+     place: "Rozsak tere",
+     scene: "A can of SODA fizzes over the altar as Steindl's church of Saint Elisabeth is consecrated on Rozsak tere."}
+  - {year: 1913, peg: tomb, confidence: high, source: "hu WP: Kazinczy utcai zsinagoga (29 September)",
+     event: "Kazinczy utca: the Lofflers' Art Nouveau Orthodox synagogue is completed",
+     place: "Kazinczy utca",
+     scene: "A TOMB-quiet courtyard opens in Kazinczy utca as the Lofflers' Orthodox synagogue gets its permit."}
+  - {year: 1913, peg: tomb, confidence: high, source: "hu WP: Fasori reformatus templom (built to 1913)",
+     event: "Varosligeti fasor: Aladar Arkay's Reformed church is completed",
+     place: "Varosligeti fasor",
+     scene: "A TOMB lid of glazed folk-art tiles becomes the roof of Arkay's Reformed church on the fasor."}
+  - {year: 1915, peg: doll, confidence: high, source: "hu WP: Vajdahunyad vara (8 August)",
+     event: "Vajdahunyad Castle: the chapel in the Romanesque wing is consecrated",
+     place: "Vajdahunyad Castle",
+     scene: "A DOLL priest blesses the little Jak-style chapel inside Vajdahunyad Castle."}
+  - {year: 1926, peg: nacho, confidence: medium, source: "aleteia; showcaves (blessed 23 May)",
+     event: "Gellert Hill: the Pauline cave church is blessed",
+     place: "Gellert Hill cave",
+     scene: "A NACHO-shaped altar stone is carried into the Gellert Hill cave, and the Paulines bless their rock church."}
+  - {year: 1931, peg: moth, confidence: high, source: "WP: Dohany Street Synagogue; hu WP: Hosok temploma",
+     event: "Dohany Street: the Heroes' Temple and the Jewish Museum are added to the synagogue",
+     place: "Wesselenyi utca",
+     scene: "A MOTH settles on the names of the war dead in the new Heroes' Temple beside the Dohany Synagogue."}
+  - {year: 1931, peg: moth, confidence: high, source: "WP: St. Stephen's Basilica",
+     event: "Pope Pius XI makes Saint Stephen's a minor basilica",
+     place: "Saint Stephen's Basilica",
+     scene: "A MOTH flies from Rome to the Basilica's dome and drops the papal title of minor basilica."}
+  - {year: 1931, peg: moth, confidence: high, source: "hu WP: Regnum Marianum (templom) (14 June)",
+     event: "Varosliget: the Regnum Marianum church is consecrated",
+     place: "Varosliget edge, Dozsa Gyorgy ut",
+     scene: "A giant MOTH spreads its wings in a cross over the new Regnum Marianum church as the primate consecrates it."}
+  # arts
+  - {year: 1875, peg: eagle, confidence: high, source: "hu WP Nepszinhaz (wikiwand); carthalia (15 October)",
+     event: "People's Theatre (Nepszinhaz) by Fellner and Helmer opens on the outer edge of Pest",
+     place: "Blaha Lujza ter",
+     scene: "An EAGLE opens its wings over the stage of the new People's Theatre, and the curtain rises."}
+  - {year: 1877, peg: cake, confidence: high, source: "WP: Hall of Art, Budapest",
+     event: "The National Fine Arts Society opens the first Hall of Art (Mucsarnok) on the avenue",
+     place: "Andrassy ut",
+     scene: "A CAKE decorated with oil paintings is cut in the first Hall of Art on Andrassy ut."}
+  - {year: 1879, peg: cowboy, confidence: high, source: "WP: Franz Liszt Academy of Music",
+     event: "Andrassy ut: the Music Academy's first own building (the Old Academy) is completed",
+     place: "Andrassy ut",
+     scene: "A COWBOY strums a guitar on the balcony of the new Music Academy house where Liszt will live."}
+  - {year: 1880, peg: vase, confidence: high, source: "BTM museum-digital print (23 May)",
+     event: "Engel's statue of Istvan Szechenyi is unveiled near the Chain Bridge",
+     place: "Szechenyi ter",
+     scene: "A VASE on a pedestal cracks open and Szechenyi's bronze statue steps out, facing his Chain Bridge."}
+  - {year: 1882, peg: oven, confidence: medium, source: "BTM catering museum note (unveiled 1882)",
+     event: "Izso and Huszar's statue of Sandor Petofi is unveiled on the Danube bank",
+     place: "Petofi ter",
+     scene: "An OVEN casts Petofi in bronze, and he raises his arm to recite on the Danube bank."}
+  - {year: 1882, peg: oven, confidence: disputed, source: "WP: Buda Castle (1875-1882); hu WP: Budavari Palota (to 1883)",
+     event: "Ybl's Varkert Bazar arcades at the foot of the Castle Hill are completed",
+     place: "Ybl Miklos ter",
+     scene: "An OVEN bakes long terraces of arcades at the foot of the Castle Hill: Ybl's Varkert Bazar."}
+  - {year: 1885, peg: waffle, confidence: high, source: "opera.jegy.hu; OSZK (14 March)",
+     event: "Ferenc Erkel's opera King Stephen premieres at the Opera House",
+     place: "Opera House",
+     scene: "A WAFFLE shaped like the holy crown is lifted at the Opera as Erkel's King Stephen premieres."}
+  - {year: 1887, peg: fox, confidence: medium, source: "kozterkep via sygic (Deak monument 1887)",
+     event: "Huszar's monument to Ferenc Deak is set up on the square by the Chain Bridge",
+     place: "Szechenyi ter",
+     scene: "A FOX curls at the feet of Deak's seated statue as it is unveiled near the Academy."}
+  - {year: 1888, peg: fife, confidence: high, source: "WP and hu WP: Hungarian State Opera House",
+     event: "Gustav Mahler becomes director of the Budapest Opera",
+     place: "Opera House",
+     scene: "Mahler plays a FIFE in the orchestra pit, and the Opera's golden age starts under his baton."}
+  - {year: 1889, peg: fob, confidence: high, source: "WP: Symphony No. 1 (Mahler) (20 November)",
+     event: "Mahler's First Symphony premieres at the Vigado",
+     place: "Vigado",
+     scene: "A watch FOB ticks like a funeral march as Mahler conducts his First Symphony at the Vigado."}
+  - {year: 1889, peg: fob, confidence: high, source: "WP: Capital Circus of Budapest (27 June)",
+     event: "Ede Wulff opens his circus building in the City Park",
+     place: "Varosliget",
+     scene: "A FOB hangs from the ringmaster Wulff's waistcoat as he opens the City Park circus."}
+  - {year: 1893, peg: palm, confidence: medium, source: "WP hu: Strobl Alajos (works list, 1893)",
+     event: "Strobl's statue of Janos Arany is unveiled at the National Museum",
+     place: "National Museum garden",
+     scene: "Strobl pulls a PALM leaf cover off the bronze Arany, and the poet sits unveiled in the National Museum garden."}
+  - {year: 1894, peg: bear, confidence: medium, source: "WP: Timeline of Budapest (BTM timeline)",
+     event: "Aquincum Museum opens at the Roman ruins in Obuda",
+     place: "Aquincum",
+     scene: "A BEAR digs up Roman columns at Aquincum, and the new museum displays them."}
+  - {year: 1894, peg: bear, confidence: high, source: "hu WP: Budapesti Operettszinhaz",
+     event: "Somossy Orfeum by Fellner and Helmer opens in Nagymezo utca",
+     place: "Nagymezo utca",
+     scene: "A BEAR in a top hat dances the cancan on the stage of the new Somossy Orfeum."}
+  - {year: 1896, peg: peach, confidence: high, source: "hu WP: Vigszinhaz (1 May)",
+     event: "Comedy Theatre (Vigszinhaz) opens with a play by Jokai",
+     place: "Szent Istvan korut",
+     scene: "A smiling PEACH bounces onto the stage of the new Comedy Theatre for Jokai's opening play."}
+  - {year: 1896, peg: peach, confidence: high, source: "WP: Hall of Art; hu WP: Mucsarnok",
+     event: "Schickedanz and Herzog's new Hall of Art (Mucsarnok) on the square is completed",
+     place: "Heroes' Square",
+     scene: "Workers hoist a golden PEACH onto the last column, and the temple front of the new Hall of Art is complete."}
+  - {year: 1896, peg: peach, confidence: medium, source: "victorian-cinema.net; famoushotels (10 May; Somossy claim 29 April)",
+     event: "First Lumiere film shows in Budapest at the Royal Hotel cafe",
+     place: "Erzsebet korut",
+     scene: "A PEACH is projected onto a sheet in the Royal Hotel cafe, and the audience gasps at the moving picture."}
+  - {year: 1896, peg: peach, confidence: high, source: "WP and hu WP: Vajdahunyad Castle",
+     event: "Alpar's timber Vajdahunyad Castle is built for the Millennium Exhibition",
+     place: "Varosliget",
+     scene: "A wooden castle sprouts from a PEACH stone on the City Park lake for the Millennium Exhibition."}
+  - {year: 1896, peg: peach, confidence: high, source: "WP: Heroes' Square",
+     event: "Work starts on the Millennium Monument at the end of Andrassy ut",
+     place: "Heroes' Square",
+     scene: "Workers set a giant PEACH at the end of Andrassy ut as the base of the Millennium column."}
+  - {year: 1897, peg: pig, confidence: high, source: "hu WP: Magyar Szinhaz (16 October)",
+     event: "Hungarian Theatre (Magyar Szinhaz) opens on Izabella ter",
+     place: "Hevesi Sandor ter",
+     scene: "A PIG in tights recites on the first night of the Hungarian Theatre on Izabella ter."}
+  - {year: 1897, peg: pig, confidence: high, source: "hu WP: Vajdahunyad vara (12 September)",
+     event: "Vajdahunyad Castle reopens as the Royal Hungarian Agricultural Museum",
+     place: "Varosliget",
+     scene: "A prize PIG leads visitors through Vajdahunyad Castle, reopened as the Agricultural Museum."}
+  - {year: 1898, peg: beehive, confidence: high, source: "WP: Museum of Ethnography (Budapest)",
+     event: "The Ethnographic Museum opens its first permanent exhibition in the Varkert Bazar",
+     place: "Varkert Bazar",
+     scene: "A BEEHIVE of carved folk objects fills the Varkert Bazar for the first ethnography exhibition."}
+  - {year: 1898, peg: beehive, confidence: high, source: "hu WP: Keleti palyaudvar",
+     event: "Statue of Gabor Baross is set up in front of Keleti station",
+     place: "Baross ter",
+     scene: "A BEEHIVE hums on the plinth until Baross's statue rises from it in front of Keleti."}
+  - {year: 1899, peg: pipe, confidence: high, source: "WP: Hungarian Technical and Transportation Museum; Timeline",
+     event: "Transport Museum opens in the City Park",
+     place: "Varosliget",
+     scene: "A PIPE-smoking engine driver parks the first locomotive in the new Transport Museum."}
+  - {year: 1900, peg: sauce, confidence: high, source: "WP: Heroes' Square",
+     event: "The square at the end of Andrassy ut is mostly complete and gets its name",
+     place: "Heroes' Square",
+     scene: "A river of SAUCE spreads to form a great paved square at the end of the avenue."}
+  - {year: 1900, peg: sauce, confidence: high, source: "hu WP: Budai Vigado (20 January)",
+     event: "Kallina's Buda Vigado concert hall opens in the Vizivaros",
+     place: "Corvin ter",
+     scene: "A pot of SAUCE simmers in the ballroom of the new Buda Vigado on Corvin ter."}
+  - {year: 1900, peg: sauce, confidence: high, source: "hu WP: Budavari Palota (Rona, 1900)",
+     event: "Rona's equestrian statue of Prince Eugene of Savoy is set up at the palace",
+     place: "Royal Palace terrace",
+     scene: "Prince Eugene's horse rears on the palace terrace, its hoof in a SAUCE boat."}
+  - {year: 1901, peg: soda, confidence: high, source: "WP: Heroes' Square",
+     event: "The archangel Gabriel is raised on top of the Millennium column",
+     place: "Heroes' Square",
+     scene: "A SODA fountain jets Gabriel up the tall column on the square."}
+  - {year: 1901, peg: soda, confidence: high, source: "hu WP: A tancz (30 April)",
+     event: "Urania: The Dance, the first Hungarian film, is shown",
+     place: "Urania, Rakoczi ut",
+     scene: "A dancer pours SODA on the stage of the Urania as the first Hungarian film rolls."}
+  - {year: 1901, peg: soda, confidence: high, source: "hu WP: Budavari Palota (Vastagh, set up 1901)",
+     event: "Vastagh's statue of the Horse-herder is set up at the Royal Palace",
+     place: "Royal Palace",
+     scene: "The Horse-herder throws a lasso around a SODA bottle on the palace terrace."}
+  - {year: 1903, peg: sumo, confidence: high, source: "MEK: Kiraly Szinhaz lexicon (6 November)",
+     event: "Kiraly Theatre opens in Kiraly utca with Huszka's operetta Golden Flower",
+     place: "Kiraly utca",
+     scene: "A SUMO wrestler in sequins opens the Kiraly Theatre singing Huszka's Golden Flower."}
+  - {year: 1903, peg: sumo, confidence: medium, source: "welovebudapest; Commons file (Ligeti, 1903)",
+     event: "Ligeti's statue of Anonymus is set up in the City Park",
+     place: "Vajdahunyad Castle",
+     scene: "A hooded SUMO wrestler sits writing a chronicle: Ligeti's Anonymus in the City Park."}
+  - {year: 1904, peg: sewer, confidence: high, source: "WP: Matthias Fountain",
+     event: "Strobl's Matthias Fountain is inaugurated at the Royal Palace",
+     place: "Royal Palace",
+     scene: "A SEWER outlet feeds the Matthias Fountain, and water spills past King Matthias and his stag."}
+  - {year: 1904, peg: sewer, confidence: high, source: "hu WP: Szent Gellert-szobor",
+     event: "Jankovits's statue of Saint Gellert rises above the Elisabeth Bridge",
+     place: "Gellert Hill",
+     scene: "Saint Gellert lifts his cross over a SEWER mouth above the Elisabeth Bridge."}
+  - {year: 1904, peg: sewer, confidence: medium, source: "search summary: WP and Gramofon (18 November)",
+     event: "Kacsoh's musical John the Valiant premieres at the Kiraly Theatre",
+     place: "Kiraly utca",
+     scene: "John the Valiant rides out of a SEWER into fairyland on the Kiraly Theatre stage."}
+  - {year: 1906, peg: sushi, confidence: high, source: "hu WP: Szepmuveszeti Muzeum (1 December)",
+     event: "The Museum of Fine Arts opens on Heroes' Square",
+     place: "Heroes' Square",
+     scene: "A SUSHI chef carves Greek columns for the Museum of Fine Arts, and the king opens it."}
+  - {year: 1906, peg: sushi, confidence: high, source: "Ligeti (unveiling 1906) via search summary",
+     event: "Equestrian statue of Gyula Andrassy is unveiled by the Parliament",
+     place: "Kossuth ter",
+     scene: "Andrassy's horse eats SUSHI from a plate by the Parliament's south front."}
+  - {year: 1906, peg: sushi, confidence: high, source: "bea.fszek.hu photo (21 May)",
+     event: "Statue of Saint Stephen is unveiled by the Fisherman's Bastion",
+     place: "Fisherman's Bastion",
+     scene: "Saint Stephen rides past the Fisherman's Bastion holding a SUSHI roll as his double cross."}
+  - {year: 1907, peg: ski, confidence: high, source: "WP: Franz Liszt Academy of Music",
+     event: "Music Academy moves into its Art Nouveau building on Liszt Ferenc ter",
+     place: "Liszt Ferenc ter",
+     scene: "A SKI jumper lands on the roof of the new Music Academy beside Liszt's bronze figure."}
+  - {year: 1907, peg: ski, confidence: high, source: "hu WP: Vajdahunyad vara (9 June)",
+     event: "The king opens the Agricultural Museum exhibition in the stone Vajdahunyad Castle",
+     place: "Varosliget",
+     scene: "A SKI pole points the king into the stone halls of the Agricultural Museum."}
+  - {year: 1908, peg: sofa, confidence: high, source: "WP and hu WP: Vajdahunyad Castle",
+     event: "Vajdahunyad Castle is completed in stone and brick",
+     place: "Varosliget",
+     scene: "A SOFA of stone fills the last Romanesque hall, and Vajdahunyad Castle stands complete."}
+  - {year: 1908, peg: sofa, confidence: high, source: "WP: Buda Castle (15 January)",
+     event: "Queen Elisabeth Memorial Museum opens in the Krisztinavaros wing",
+     place: "Royal Palace",
+     scene: "Queen Elisabeth's own SOFA is set in the memorial rooms of the Krisztinavaros wing."}
+  - {year: 1908, peg: sofa, confidence: medium, source: "search summary (Kallos and Telcs, 1908)",
+     event: "Kallos and Telcs's marble Vorosmarty monument is set up on Gizella ter",
+     place: "Vorosmarty ter",
+     scene: "Vorosmarty sits on a marble SOFA, the people of his poem around him."}
+  - {year: 1908, peg: sofa, confidence: high, source: "WP: National Theatre (Budapest); hu WP: Magyar Szinhaz",
+     event: "The National Theatre company moves into the People's Theatre building",
+     place: "Blaha Lujza ter",
+     scene: "Actors carry a SOFA from the old National Theatre into the People's Theatre."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "WP: Erkel Theatre; hu WP: Erkel Szinhaz (December)",
+     event: "People's Opera (later Erkel Theatre), the largest theatre in Hungary, opens",
+     place: "Kobanya utca, Tisza Kalman ter",
+     scene: "A TATTOO artist inks three thousand seats into the new People's Opera."}
+  - {year: 1912, peg: tongue, confidence: high, source: "WP: Buda Castle",
+     event: "Hauszmann's enlarged Royal Palace is officially inaugurated",
+     place: "Castle Hill",
+     scene: "A TONGUE of new wings licks out along the Castle Hill: Hauszmann's palace is complete."}
+  - {year: 1913, peg: tomb, confidence: high, source: "hu WP: Magyar Szinhaz (demolished 1913-1914)",
+     event: "Demolition of the old National Theatre building at the Astoria corner starts",
+     place: "Rakoczi ut, Astoria",
+     scene: "A TOMB is dug where the old National Theatre stood, and wreckers fill it with its stones."}
+  - {year: 1917, peg: dog, confidence: high, source: "WP and hu WP: Erkel Theatre",
+     event: "People's Opera reopens rebuilt as the City Theatre",
+     place: "Tisza Kalman ter",
+     scene: "A DOG in a usher's coat guides the first audience into the rebuilt City Theatre."}
+  - {year: 1919, peg: tuba, confidence: high, source: "WP and hu WP: Heroes' Square (1 May)",
+     event: "May Day: the Millennium Monument is draped in red cloth and Habsburg statues removed",
+     place: "Heroes' Square",
+     scene: "A TUBA blows red cloth over the whole Millennium Monument on May Day."}
+  - {year: 1922, peg: nun, confidence: high, source: "hu WP: Budapesti Operettszinhaz (22 December)",
+     event: "Blumenthal reopens the old Somossy Orfeum as an operetta theatre",
+     place: "Nagymezo utca",
+     scene: "A NUN sings an operetta duet on the reopened Nagymezo utca stage."}
+  - {year: 1925, peg: nail, confidence: high, source: "WP: Franz Liszt Academy of Music",
+     event: "The Music Academy takes the name of Franz Liszt",
+     place: "Liszt Ferenc ter",
+     scene: "A NAIL fixes Liszt's name over the Music Academy door."}
+  - {year: 1927, peg: ink, confidence: high, source: "Kossuth Memorial (WP, 6 November)",
+     event: "Horvay's Kossuth Memorial is unveiled at the Parliament",
+     place: "Kossuth ter",
+     scene: "A pot of INK spills over the square, and from the puddle Horvay's Kossuth monument rises."}
+  - {year: 1929, peg: knob, confidence: high, source: "hu WP: Hosok tere (26 May)",
+     event: "Millennium Monument and the Heroes' Memorial Stone are inaugurated",
+     place: "Heroes' Square",
+     scene: "A KNOB is turned and the Heroes' Stone slides into place before the finished Millennium Monument."}
+  - {year: 1929, peg: knob, confidence: high, source: "WP: Museum of Ethnography (Budapest)",
+     event: "Ethnographic Museum reopens in a school building on Konyves Kalman korut",
+     place: "Tisztviselotelep",
+     scene: "A brass KNOB opens thirty schoolrooms full of folk costumes in Tisztviselotelep."}
+  - {year: 1932, peg: moon, confidence: high, source: "WP and hu WP: Heroes' Square",
+     event: "The square is officially named Heroes' Square",
+     place: "Heroes' Square",
+     scene: "The MOON shines down on a new street sign: Heroes' Square."}
+  - {year: 1932, peg: moon, confidence: high, source: "welovebudapest; bea.fszek photo (25 September)",
+     event: "Zala's Queen Elisabeth memorial is unveiled in a domed hall on Esku ter",
+     place: "Esku ter (today Marcius 15. ter)",
+     scene: "Queen Elisabeth sits under a domed hall on Esku ter while a crescent MOON lights her bronze face."}
+  - {year: 1936, peg: match, confidence: high, source: "IMSLP; filharmonikusok.hu (2 September)",
+     event: "Kodaly's Te Deum of Buda Castle premieres in the Matthias Church",
+     place: "Matthias Church",
+     scene: "A MATCH lights the candles in the Matthias Church, and Kodaly's Te Deum begins."}
+  - {year: 1937, peg: mug, confidence: medium, source: "welovebudapest: Kossuth ter (1937)",
+     event: "Equestrian statue of Ferenc Rakoczi II is unveiled at the Parliament",
+     place: "Kossuth ter",
+     scene: "Rakoczi raises a MUG of wine from his rearing horse at the Parliament."}
+  # economy
+  - {year: 1873, peg: comb, confidence: high, source: "WP: Budapest Stock Exchange (May)",
+     event: "First real crash on the Budapest stock exchange",
+     place: "Lloyd building, Pest",
+     scene: "A COMB snaps tooth by tooth as share prices fall on the Pest exchange."}
+  - {year: 1874, peg: car, confidence: medium, source: "WP: Timeline of Budapest (Chambers)",
+     event: "Ybl's Main Customs House (Fovamhaz) is built on the Danube bank",
+     place: "Fovam ter",
+     scene: "A CAR loaded with customs crates drives straight into Ybl's new Customs House."}
+  - {year: 1878, peg: cave, confidence: high, source: "WP: Ganz Works",
+     event: "Ganz works sets up its electrical department under Karoly Zipernowsky",
+     place: "Ganz works, Vizivaros",
+     scene: "Zipernowsky lights a lamp in a CAVE under the Ganz works, opening its electrical department."}
+  - {year: 1882, peg: oven, confidence: high, source: "WP: Manfred Weiss Steel and Metal Works",
+     event: "Berthold and Manfred Weiss found a cannery in Pest",
+     place: "Lipotvaros",
+     scene: "The Weiss brothers pull tins of meat from an OVEN in their new Pest cannery."}
+  - {year: 1885, peg: waffle, confidence: high, source: "WP: Ganz Works (May)",
+     event: "National General Exhibition opens in the City Park, with Ganz's AC lighting",
+     place: "Varosliget",
+     scene: "A WAFFLE iron powered by Ganz transformers lights up the National Exhibition in the City Park."}
+  - {year: 1885, peg: waffle, confidence: medium, source: "WP: Timeline of Budapest",
+     event: "Confectioner Jozsef Dobos presents his Dobos torte",
+     scene: "Dobos stacks a WAFFLE of sponge layers and seals it with a hard caramel top."}
+  - {year: 1886, peg: fish, confidence: high, source: "WP: Manfred Weiss Steel and Metal Works",
+     event: "Weiss factory starts to make cartridge cases for the army",
+     scene: "A FISH swims out of a Weiss tin, and the tin turns into a brass cartridge case."}
+  - {year: 1892, peg: piano, confidence: high, source: "WP: Manfred Weiss Steel and Metal Works",
+     event: "Csepel: the Weiss infantry ammunition factory starts production",
+     place: "Csepel",
+     scene: "A PIANO full of cartridges rolls off the line at the new Weiss works on Csepel Island."}
+  - {year: 1894, peg: bear, confidence: high, source: "WP: Anantara New York Palace (23 October)",
+     event: "New York Palace and its New York cafe open on the Grand Boulevard",
+     place: "Erzsebet korut",
+     scene: "A BEAR in a waistcoat serves coffee in the gilded New York cafe on the Boulevard."}
+  - {year: 1896, peg: peach, confidence: high, source: "WP: Tungsram",
+     event: "Ujpest: the United Incandescent Lamp company (later Tungsram) is founded",
+     place: "Ujpest",
+     scene: "Ujpest engineers screw a glowing PEACH into a socket and sign the papers of the new lamp company, the future Tungsram."}
+  - {year: 1896, peg: peach, confidence: high, source: "hu WP: millenniumi unnepsegek (2 May)",
+     event: "The king opens the National Millennium Exhibition in the City Park",
+     place: "Varosliget",
+     scene: "A PEACH the size of a pavilion opens in the City Park, and the Millennium Exhibition pours out."}
+  - {year: 1897, peg: pig, confidence: high, source: "hu WP: Kozponti Vasarcsarnok",
+     event: "Pecz's Central Market Hall and four district market halls open on one day",
+     place: "Fovam ter",
+     scene: "A PIG trots under the iron roof of the Central Market Hall on its opening day."}
+  - {year: 1901, peg: soda, confidence: high, source: "hu WP: Postatakarekpenztar",
+     event: "Lechner's Postal Savings Bank building in Hold utca is handed over",
+     place: "Hold utca",
+     scene: "Bees from a SODA can fly to the roof of Lechner's Postal Savings Bank and settle on its gold beehives."}
+  - {year: 1905, peg: seal, confidence: high, source: "WP: Budapest Stock Exchange",
+     event: "The stock exchange moves into Alpar's Exchange Palace on Szabadsag ter",
+     place: "Szabadsag ter",
+     scene: "A SEAL balances share certificates on its nose in the hall of the new Exchange Palace."}
+  - {year: 1905, peg: seal, confidence: high, source: "WP: Hungarian National Bank",
+     event: "Alpar's Budapest head office of the Austro-Hungarian Bank is inaugurated",
+     place: "Szabadsag ter",
+     scene: "A SEAL stamps banknotes in the new bank palace across Szabadsag ter."}
+  - {year: 1906, peg: sushi, confidence: high, source: "WP: Ganz Works",
+     event: "Largest cold store in Europe opens in Toth Kalman utca",
+     place: "Toth Kalman utca",
+     scene: "A SUSHI chef stores his fish in the giant new cold store in Toth Kalman utca."}
+  - {year: 1907, peg: ski, confidence: medium, source: "WP: Gresham Palace (done 1906, opened 1907); hu WP (1907)",
+     event: "Gresham Palace opens as the Budapest office of the London Gresham insurance company",
+     place: "Szechenyi ter",
+     scene: "A SKI slope of peacock tiles leads into the Gresham Palace arcade."}
+  - {year: 1913, peg: tomb, confidence: medium, source: "hu WP: Parizsi udvar (handed over 1912 or 1913)",
+     event: "Parizsi udvar arcade of the Inner City Savings Bank is completed",
+     place: "Ferenciek tere",
+     scene: "A TOMB-dark arcade glows with stained glass as the Parizsi udvar opens."}
+  - {year: 1914, peg: tower, confidence: high, source: "hu WP: Astoria Szallo (14 March)",
+     event: "Hotel Astoria opens at the Kiskorut corner",
+     place: "Astoria",
+     scene: "A TOWER of suitcases fills the lobby of the new Hotel Astoria."}
+  - {year: 1914, peg: tower, confidence: high, source: "WP: Budapest Stock Exchange (27 July)",
+     event: "War closes the Budapest stock exchange",
+     place: "Szabadsag ter",
+     scene: "A TOWER of share papers falls over in the Exchange Palace as war shuts it."}
+  - {year: 1918, peg: dove, confidence: high, source: "WP: Gellert Baths; hu WP",
+     event: "Gellert Hotel and Baths open below Gellert Hill",
+     place: "Szent Gellert ter",
+     scene: "A DOVE bathes in the Art Nouveau pool of the new Gellert Baths."}
+  - {year: 1922, peg: nun, confidence: high, source: "hu WP: Budapesti HEV (27 December)",
+     event: "The city creates the transport company BSzKRt to take over the tram lines",
+     scene: "A NUN collects all the tram tickets of Budapest into one city-owned company box."}
+  - {year: 1925, peg: nail, confidence: high, source: "hu WP: Magyar Radio (1 December)",
+     event: "Hungarian radio starts regular broadcasts from a studio in Rakoczi ut",
+     place: "Rakoczi ut",
+     scene: "A NAIL hammered into the studio wall in Rakoczi ut holds the first radio microphone."}
+  - {year: 1925, peg: nail, confidence: high, source: "hu WP: Budapesti Nemzetkozi Vasar (18 April)",
+     event: "The spring fair takes the name Budapest International Fair",
+     place: "Iparcsarnok, Varosliget",
+     scene: "A NAIL pins the new name, Budapest International Fair, to the Industry Hall door."}
+  - {year: 1926, peg: nacho, confidence: high, source: "hu WP: Corvin Aruhaz (1 March)",
+     event: "Corvin department store opens at Blaha Lujza ter",
+     place: "Blaha Lujza ter",
+     scene: "A NACHO tray slides down to shoppers on the first day of the Corvin department store."}
+  - {year: 1926, peg: nacho, confidence: high, source: "hu WP: New York-palota (Tarjan, 1926)",
+     event: "Vilmos Tarjan opens the first espresso bar of Budapest in the Royal Hotel",
+     place: "Erzsebet korut",
+     scene: "A NACHO dipped in espresso: Tarjan serves the first espresso in the Royal Hotel."}
+  - {year: 1926, peg: nacho, confidence: medium, source: "hu WP: Csepeli Szabadkikoto (opened 1926)",
+     event: "Csepel free port opens on the Danube",
+     place: "Csepel",
+     scene: "A NACHO boat sails into the new Csepel free port and unloads grain."}
+  - {year: 1928, peg: knife, confidence: high, source: "hu WP: Magyar Radio",
+     event: "Radio moves into its first studio palace in Sandor utca",
+     place: "Brody Sandor utca",
+     scene: "A KNIFE cuts the ribbon on the radio's new studio palace in Sandor utca."}
+  - {year: 1928, peg: knife, confidence: high, source: "hu WP: Csepeli Szabadkikoto",
+     event: "Csepel free port: the thirteen-storey MAHART grain warehouse is completed",
+     place: "Csepel",
+     scene: "A KNIFE slices grain sacks open at the top of the tall MAHART granary."}
+  - {year: 1931, peg: moth, confidence: high, source: "WP: Budapest Stock Exchange (14 July)",
+     event: "The bank crisis closes the stock exchange",
+     place: "Szabadsag ter",
+     scene: "A MOTH eats the share ledgers, and the exchange closes in the bank crisis."}
+  - {year: 1931, peg: moth, confidence: high, source: "hu WP: Corvin Aruhaz",
+     event: "Corvin store installs the first escalator in Hungary",
+     place: "Blaha Lujza ter",
+     scene: "A MOTH rides the first escalator in Hungary up through the Corvin store."}
+  # society
+  - {year: 1875, peg: eagle, confidence: medium, source: "WP: Timeline of Budapest (Haydn: 26 June)",
+     event: "A great summer storm and cloudburst floods parts of the city",
+     scene: "An EAGLE beats its wings and whips a summer storm over the city."}
+  - {year: 1876, peg: cage, confidence: high, source: "hungarianconservative.com; Bodovics study",
+     event: "Ice flood: the Danube floods Buda, Ujpest, the Taban and Margaret Island",
+     place: "Vizivaros and Taban",
+     scene: "A bird CAGE floats down a flooded Buda street as the ice flood covers Margaret Island."}
+  - {year: 1876, peg: cage, confidence: high, source: "WP: Budapest Zoo",
+     event: "The zoo's first lion house opens",
+     place: "Varosliget",
+     scene: "A lion paces in a new iron CAGE, the first lion house of the City Park zoo."}
+  - {year: 1876, peg: cage, confidence: high, source: "BTM via museum-digital: Deak funeral (3 February)",
+     event: "Ferenc Deak's funeral procession leaves the Academy square for Kerepesi cemetery",
+     place: "Academy square to Kerepesi",
+     scene: "Black horses draw Deak's coffin in a glass CAGE from the Academy square, and silent crowds walk it to Kerepesi."}
+  - {year: 1880, peg: vase, confidence: medium, source: "WP: Timeline of Budapest (Britannica)",
+     event: "Census: the united city has about three hundred and sixty thousand people",
+     scene: "A census clerk counts heads into a giant VASE until it overflows."}
+  - {year: 1881, peg: foot, confidence: medium, source: "WP: Szechenyi thermal bath",
+     event: "City Park: a small Artesian bath opens at Zsigmondy's well",
+     place: "Varosliget",
+     scene: "A FOOT dips into the steaming water of the first Artesian bath in the City Park."}
+  - {year: 1882, peg: oven, confidence: high, source: "WP: BME",
+     event: "The Technical University moves to a campus near the National Museum",
+     place: "Muzeum korut",
+     scene: "Students carry their drawing boards in an OVEN to the new campus by the National Museum."}
+  - {year: 1885, peg: waffle, confidence: high, source: "WP: Ujpest (16 June); Timeline",
+     event: "Ujpest Torna Egylet sports club (Ujpest FC) is founded",
+     place: "Ujpest",
+     scene: "A purple WAFFLE kicks the first ball at the founding of Ujpest's gymnastics club."}
+  - {year: 1885, peg: waffle, confidence: high, source: "WP: Fiume Road Graveyard; hu WP",
+     event: "The assembly declares Kerepesi cemetery a cemetery of honour",
+     place: "Fiumei ut",
+     scene: "A WAFFLE wreath is laid on the gate of Kerepesi as it becomes the city's cemetery of honour."}
+  - {year: 1886, peg: fish, confidence: high, source: "hu WP: Uj koztemeto (1 May)",
+     event: "New Public Cemetery opens at Rakoskeresztur",
+     place: "Rakoskeresztur",
+     scene: "A FISH swims through the grass of the vast new cemetery at Rakoskeresztur."}
+  - {year: 1887, peg: fox, confidence: high, source: "hu WP: Fiumei uti sirkert (1884-1887)",
+     event: "Kerepesi: Ferenc Deak's mausoleum is completed",
+     place: "Fiumei ut",
+     scene: "A FOX guards the dome of Deak's mausoleum at Kerepesi."}
+  - {year: 1893, peg: palm, confidence: high, source: "hu WP: Kozma utcai izraelita temeto",
+     event: "Kozma utca Jewish cemetery opens next to the New Public Cemetery",
+     place: "Kozma utca",
+     scene: "A PALM shades the gate of the new Jewish cemetery in Kozma utca."}
+  - {year: 1894, peg: bear, confidence: high, source: "hu WP: Farkasreti temeto (1 April)",
+     event: "Farkasret cemetery opens in Buda",
+     place: "Farkasret",
+     scene: "A BEAR digs the first grave on the Farkasret hillside."}
+  - {year: 1894, peg: bear, confidence: high, source: "MNL: Kossuth funeral (1 April); Index",
+     event: "The city buries Lajos Kossuth at Kerepesi before huge crowds; the court stays away",
+     place: "Hall of Art to Kerepesi",
+     scene: "A black BEAR carries Kossuth's coffin from the Hall of Art to Kerepesi through a city of mourners."}
+  - {year: 1895, peg: bell, confidence: medium, source: "WP: Timeline of Budapest",
+     event: "Budapest hosts the European Figure Skating Championships",
+     place: "Varosliget ice rink",
+     scene: "A BELL rings on the City Park ice as skaters from all Europe compete."}
+  - {year: 1895, peg: bell, confidence: high, source: "hu WP: Varosligeti Mujegpalya",
+     event: "City Park: Francsek's neo-Baroque skating hall is built",
+     place: "Varosliget ice rink",
+     scene: "A BELL tower tops Francsek's new skating hall on the City Park lake."}
+  - {year: 1900, peg: sauce, confidence: medium, source: "WP: Timeline of Budapest (Haydn)",
+     event: "Census: Budapest passes seven hundred thousand people",
+     scene: "SAUCE overflows from the city's pot: over seven hundred thousand people."}
+  - {year: 1904, peg: sewer, confidence: high, source: "hu WP: Fasori Evangelikus Gimnazium",
+     event: "The Lutheran Gymnasium moves into its new building on Varosligeti fasor",
+     place: "Varosligeti fasor",
+     scene: "A SEWER worker carries school desks into the new Lutheran Gymnasium on the fasor."}
+  - {year: 1907, peg: ski, confidence: high, source: "WP: Ujpest",
+     event: "Ujpest becomes a town",
+     place: "Ujpest",
+     scene: "A SKI jumper lands in Ujpest's square and plants a town charter in the snow."}
+  - {year: 1907, peg: ski, confidence: high, source: "WP: Budapest Zoo",
+     event: "The city takes over the bankrupt zoo at auction",
+     place: "Varosliget",
+     scene: "A SKI lift carries the zoo's animals into the city's hands."}
+  - {year: 1908, peg: sofa, confidence: high, source: "WP: Wekerletelep",
+     event: "Kispest: building starts on the Wekerle workers' garden estate",
+     place: "Wekerletelep, Kispest",
+     scene: "A SOFA is carried into the first cottage of the Wekerle garden estate."}
+  - {year: 1908, peg: sofa, confidence: high, source: "hu WP: Margit-sziget (Act XLVIII)",
+     event: "Margaret Island becomes a public garden of the city",
+     place: "Margaret Island",
+     scene: "A SOFA is set under the island's oaks for every citizen: Margaret Island is a public park."}
+  - {year: 1909, peg: soap, confidence: high, source: "hu WP: Fiumei uti sirkert (25 November)",
+     event: "Kerepesi: Lajos Kossuth is reburied in his new mausoleum",
+     place: "Fiumei ut",
+     scene: "A SOAP-white mausoleum opens at Kerepesi as Kossuth's coffin is carried in."}
+  - {year: 1909, peg: soap, confidence: high, source: "hu WP: Budapest tortenete; Barczy Istvan",
+     event: "Barczy's programme starts to build city schools and small flats",
+     scene: "Barczy hands each child a SOAP bar in one of his fifty new schools."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "hu WP: Hidegkuti Nandor Stadion (FTC 1911)",
+     event: "FTC opens its sports ground in Ulloi ut",
+     place: "Ulloi ut",
+     scene: "A green TATTOO of an eagle covers the new FTC stadium wall in Ulloi ut."}
+  - {year: 1912, peg: tongue, confidence: high, source: "hu WP: Hidegkuti Nandor Stadion (31 March)",
+     event: "MTK's Hungaria korut stadium opens",
+     place: "Hungaria korut",
+     scene: "A blue TONGUE licks the white chalk lines of MTK's new stadium on Hungaria korut."}
+  - {year: 1912, peg: tongue, confidence: high, source: "WP: Budapest Zoo (20 May)",
+     event: "The rebuilt zoo reopens with Kos and Zrumeczky's buildings",
+     place: "Varosliget",
+     scene: "An elephant's TONGUE tastes the tiles of Kos's new elephant house as the zoo reopens."}
+  - {year: 1912, peg: tongue, confidence: high, source: "hu WP: Nepszallo",
+     event: "The People's Hostel (Nepszallo) for homeless workers opens in Arena ut",
+     place: "Dozsa Gyorgy ut",
+     scene: "A TONGUE of soup ladles feeds the first guests of the People's Hostel."}
+  - {year: 1913, peg: tomb, confidence: high, source: "hu WP: Hosok tere (16 June)",
+     event: "Szechenyi Baths open in the City Park",
+     place: "Varosliget",
+     scene: "A TOMB-sized domed bath opens in the City Park, and men play chess in the hot water."}
+  - {year: 1916, peg: dish, confidence: high, source: "hu WP: Kiss Bela; WP: Bela Kiss (May)",
+     event: "Cinkota: police find the bodies of murdered women in Bela Kiss's metal drums",
+     place: "Cinkota",
+     scene: "A DISH of tin hides a dead woman in each of Bela Kiss's drums in Cinkota."}
+  - {year: 1919, peg: tuba, confidence: high, source: "hu WP: Palatinus Strandfurdo",
+     event: "Palatinus open-air bath opens on Margaret Island",
+     place: "Margaret Island",
+     scene: "A TUBA blows water out over the new Palatinus beach on Margaret Island."}
+  - {year: 1920, peg: nose, confidence: high, source: "encyclopedia.com; paperspast (February)",
+     event: "Officers murder Nepszava journalists Bela Somogyi and Bela Bacso and throw them in the Danube",
+     place: "Danube bank",
+     scene: "A NOSE floats down the Danube from the bodies of the two murdered Nepszava journalists."}
+  - {year: 1927, peg: ink, confidence: high, source: "WP: Gellert Baths",
+     event: "Gellert Baths add an outdoor wave pool",
+     place: "Szent Gellert ter",
+     scene: "An INK-blue wave rolls across the new outdoor pool of the Gellert Baths."}
+  - {year: 1927, peg: ink, confidence: high, source: "WP: Szechenyi thermal bath",
+     event: "Szechenyi Baths add public baths and an outdoor section",
+     place: "Varosliget",
+     scene: "INK-dark winter steam rises from the new outdoor pool of the Szechenyi Baths."}
+  - {year: 1930, peg: mouse, confidence: high, source: "hu WP: Hajos Alfred Nemzeti Sportuszoda",
+     event: "Margaret Island: Alfred Hajos's covered national sports pool opens",
+     place: "Margaret Island",
+     scene: "A MOUSE swims lengths in Hajos's new covered pool on Margaret Island."}
+  - {year: 1933, peg: mummy, confidence: high, source: "WP: 4th World Scout Jamboree (2-13 August)",
+     event: "Fourth World Scout Jamboree is held at Godollo in the royal palace park",
+     place: "Godollo palace park",
+     scene: "A MUMMY wrapped in scout scarves pitches a tent in the Godollo palace park."}
+  - {year: 1933, peg: mummy, confidence: high, source: "hu WP: Petofi hid (Taban 1933-1936)",
+     event: "Demolition of the old Taban quarter begins",
+     place: "Taban",
+     scene: "A MUMMY knocks down the crooked Taban houses one by one."}
+  - {year: 1936, peg: match, confidence: high, source: "WP: 1936 Hungarian Grand Prix (21 June)",
+     event: "First Hungarian Grand Prix motor race runs in the Nepliget",
+     place: "Nepliget",
+     scene: "A MATCH lights the fuel, and Nuvolari's car roars round the Nepliget circuit."}
+  - {year: 1936, peg: match, confidence: disputed, source: "hu WP: Hosok tere (1936); WP: Szechenyi bath (1938)",
+     event: "Szechenyi Baths: a second hot spring well is drilled",
+     place: "Varosliget",
+     scene: "A MATCH-thin drill finds a second hot spring under the Szechenyi Baths."}
+  - {year: 1944, peg: warrior, confidence: high, source: "hu WP: Budapesti getto (15 June)",
+     event: "Mayor Farkas orders the city's Jews into yellow-star houses",
+     scene: "A WARRIOR paints a yellow star on two thousand front doors across Budapest."}
+  - {year: 1944, peg: warrior, confidence: high, source: "WP: History of Budapest (8 November)",
+     event: "Arrow Cross men gather Jews at the Ujlak brickyard in Obuda and start the death march to Austria",
+     place: "Ujlak brickyard, Obuda",
+     scene: "A WARRIOR drives seventy thousand people out of the Obuda brickyard on foot toward Austria."}
+  - {year: 1944, peg: warrior, confidence: high, source: "WP: Margaret Bridge (4 November)",
+     event: "Margaret Bridge explodes by accident while Germans prime it for demolition",
+     place: "Margaret Bridge",
+     scene: "A tram's spark lights a WARRIOR's fuse, and Margaret Bridge falls with the crowded tram."}
+  - {year: 1944, peg: warrior, confidence: medium, source: "WP: International Ghetto; yellowstarhouses.org",
+     event: "Ujlipotvaros: protected houses of the neutral legations form the International Ghetto",
+     place: "Szent Istvan park, Ujlipotvaros",
+     scene: "A WARRIOR is stopped at the door of a Swiss-protected house in the International Ghetto."}
+world_refs:
+  - {year: 1873, event: "Pest, Buda and Obuda unite as Budapest", cell: eastern_europe_politics_1800_1945}
+  - {year: 1875, event: "Liszt and Erkel open the Academy of Music", cell: eastern_europe_arts_1800_1945}
+  - {year: 1877, event: "Rabbinical Seminary of Budapest opens", cell: eastern_europe_religion_1800_1945}
+  - {year: 1881, event: "First Hungarian telephone exchange opens in Budapest", cell: eastern_europe_science_1800_1945}
+  - {year: 1883, event: "The Tragedy of Man first staged at the National Theatre", cell: eastern_europe_arts_1800_1945}
+  - {year: 1884, event: "Ybl's Royal Hungarian Opera House opens", cell: eastern_europe_arts_1800_1945}
+  - {year: 1884, event: "Closed-core transformer at the Ganz works", cell: eastern_europe_science_1800_1945}
+  - {year: 1888, event: "MTK sports club founded", cell: eastern_europe_society_1800_1945}
+  - {year: 1892, event: "Cholera epidemic in Budapest", cell: eastern_europe_society_1800_1945}
+  - {year: 1893, event: "Telefon Hirmondo telephone news service", cell: eastern_europe_science_1800_1945}
+  - {year: 1894, event: "Feszty's panorama The Arrival of the Hungarians opens", cell: eastern_europe_arts_1800_1945}
+  - {year: 1896, event: "Lechner's Museum of Applied Arts opens", cell: eastern_europe_arts_1800_1945}
+  - {year: 1896, event: "Millennium Underground opens under Andrassy ut", cell: eastern_europe_economy_1800_1945}
+  - {year: 1896, event: "Budapest underground railway, first on the mainland", cell: eastern_europe_science_1800_1945}
+  - {year: 1899, event: "Ferencvaros sports club founded", cell: eastern_europe_society_1800_1945}
+  - {year: 1902, event: "Schulek's Fisherman's Bastion complete", cell: eastern_europe_arts_1800_1945}
+  - {year: 1904, event: "Steindl's Parliament building complete", cell: eastern_europe_arts_1800_1945}
+  - {year: 1904, event: "Bartok's Kossuth premieres in Budapest", cell: eastern_europe_arts_1800_1945}
+  - {year: 1904, event: "Just and Hanaman tungsten filament lamp patent", cell: eastern_europe_science_1800_1945}
+  - {year: 1905, event: "Saint Stephen's Basilica completed and consecrated", cell: eastern_europe_religion_1800_1945}
+  - {year: 1909, event: "Molnar's Liliom premieres", cell: eastern_europe_arts_1800_1945}
+  - {year: 1909, event: "First Hungarian-built airplane flies at Rakosmezo", cell: eastern_europe_science_1800_1945}
+  - {year: 1917, event: "Bartok's The Wooden Prince premieres", cell: eastern_europe_arts_1800_1945}
+  - {year: 1918, event: "Bartok's Bluebeard's Castle premieres", cell: eastern_europe_arts_1800_1945}
+  - {year: 1918, event: "Aster Revolution; Karolyi government", cell: eastern_europe_politics_1800_1945}
+  - {year: 1918, event: "Republic proclaimed under Karolyi", cell: eastern_europe_politics_1800_1945}
+  - {year: 1919, event: "Hungarian Soviet Republic proclaimed", cell: eastern_europe_politics_1800_1945}
+  - {year: 1919, event: "Romanian army takes Budapest", cell: eastern_europe_politics_1800_1945}
+  - {year: 1919, event: "Horthy enters Budapest", cell: eastern_europe_politics_1800_1945}
+  - {year: 1923, event: "Kodaly's Psalmus Hungaricus for the city's jubilee", cell: eastern_europe_arts_1800_1945}
+  - {year: 1924, event: "Hungarian National Bank founded", cell: eastern_europe_economy_1800_1945}
+  - {year: 1926, event: "Kodaly's Hary Janos premieres", cell: eastern_europe_arts_1800_1945}
+  - {year: 1931, event: "Biro shows the ballpoint pen at the Budapest International Fair", cell: eastern_europe_science_1800_1945}
+  - {year: 1938, event: "International Eucharistic Congress in Budapest", cell: eastern_europe_religion_1800_1945}
+  - {year: 1940, event: "Jendrassik Cs-1 turboprop engine runs", cell: eastern_europe_science_1800_1945}
+  - {year: 1944, event: "Germany occupies Hungary", cell: eastern_europe_politics_1800_1945}
+  - {year: 1944, event: "Arrow Cross coup after Horthy's failed exit", cell: eastern_europe_politics_1800_1945}
+  - {year: 1944, event: "Horthy stops the deportations; Budapest Jews spared", cell: eastern_europe_society_1800_1945}
+  - {year: 1944, event: "Kasztner train leaves Budapest", cell: eastern_europe_society_1800_1945}
+  - {year: 1944, event: "Wallenberg arrives and issues protective passes", cell: eastern_europe_society_1800_1945}
+  - {year: 1944, event: "Budapest ghetto walled in", cell: eastern_europe_society_1800_1945}
+  - {year: 1944, event: "Arrow Cross men shoot Jews into the Danube", cell: eastern_europe_society_1800_1945}
+out_refs:
+  - {year: 1885, event: "Construction of the Parliament building starts", reason: "national parliament"}
+  - {year: 1896, event: "Millennium festivities and procession of the Holy Crown", reason: "national celebration"}
+  - {year: 1896, event: "Parliament holds a Millennium session in the new building", reason: "national parliament"}
+  - {year: 1916, event: "Coronation of Charles IV in the Matthias Church", reason: "coronation"}
+  - {year: 1920, event: "Parliament elects Horthy regent", reason: "head of state"}
+  - {year: 1920, event: "Horthy moves into the Royal Palace", reason: "head of state"}
+  - {year: 1932, event: "Sallai and Furst executed in Budapest", reason: "national court"}
+  - {year: 1933, event: "Lakihegy radio mast completed", reason: "outside the area"}
+  - {year: 1941, event: "Prime Minister Teleki dies in the Sandor Palace", reason: "head of government"}
