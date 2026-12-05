@@ -1,0 +1,751 @@
+# City: Barcelona x 1137 to 1713 (the Consell de Cent city of the Crown of Aragon to the start of the last siege). DRAFT 2026-12-05.
+# Area: the municipality, all ten districts (Ciutat Vella with the Barri Gòtic, the Call, La Ribera, the Raval and La Rambla;
+# Montjuïc, the Drassanes and the port; Pedralbes, Sarrià, Gràcia, Horta and the Vall d'Hebron), plus L'Hospitalet de Llobregat
+# (Bellvitge), Badalona (Sant Jeroni de la Murtra) and the Colònia Güell. Montserrat, Terrassa, Sant Cugat and Tarragona are OUT.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"). Counts, kings, Corts and Generalitat acts -> out_refs;
+# their buildings in the city and the city as main stage (sieges, revolts, attacks, autos-da-fé) -> cards. World-grid events -> world_refs.
+# Dates: memory pass + web check (26 of 45 searches; no unauthorised book copies). Main sources: wikipedia.org raw pages
+# (ca: Història de Barcelona, Muralles, Consell de Cent, Casa de la Ciutat, Drassanes, Catedral, Llotja, Port, siege articles;
+# en: Timeline of Barcelona), Enciclopèdia Catalana, MUHBA and Arxiu Històric pages, UB history pages, ISTC.
+# A building -> start of work or opening as the event says; a work -> its first public appearance; a phase -> its start.
+# Dates before October 1582 are Julian (Catalan documents use the Nativity year; none here changes the year). Peg: last two digits.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1249, peg: rope, confidence: high, source: "ca.WP: Consell de Cent",
+     event: "James I names four paers to run the city: the start of city self-government",
+     place: "Barcelona",
+     scene: "James I hands a ROPE of office to four paers, and they tie Barcelona's first city government together."}
+  - {year: 1258, peg: wolf, confidence: high, source: "ca.WP: Consell de Cent",
+     event: "James I puts eight consellers in place of the paers, with a council of two hundred",
+     place: "Barcelona",
+     scene: "A WOLF pack of eight consellers chases out the four paers and calls two hundred citizens to advise them."}
+  - {year: 1260, peg: cheese, confidence: disputed, source: "ca.WP: La Rambla, Història (1260); Muralles (1285)",
+     event: "A new town wall from Sant Pere to the Drassanes encloses the new suburbs (approximate)",
+     place: "La Rambla",
+     scene: "Masons stack the new wall along the Rambla stream so high that a CHEESE wheel rolled from the top takes all day."}
+  - {year: 1265, peg: jelly, confidence: high, source: "ca.WP: Consell de Cent",
+     event: "A royal privilege fixes the city assembly at one hundred jurats: the Consell de Cent",
+     place: "Barcelona",
+     scene: "A royal JELLY mould sets the assembly into exactly one hundred jurats, and the Consell de Cent is born."}
+  - {year: 1274, peg: car, confidence: high, source: "ca.WP: Consell de Cent",
+     event: "The number of consellers is set at five, chosen each year on Saint Andrew's Day",
+     place: "Barcelona",
+     scene: "A CAR with exactly five seats carries the new consellers, picked every Saint Andrew's Day, to their year of office."}
+  - {year: 1284, peg: fairy, confidence: high, source: "ca.WP: Casa de la Ciutat (Barcelona)",
+     event: "Peter III grants the Recognoverunt proceres, a privilege that confirms the city's customs",
+     place: "Palau Reial Major",
+     scene: "A FAIRY taps Peter III's pen, and he signs the Recognoverunt proceres, one hundred sixteen chapters of city rights."}
+  - {year: 1285, peg: waffle, confidence: medium, source: "ca.WP: Història de Barcelona",
+     event: "Berenguer Oller leads a popular revolt for a share of city power and is hanged",
+     place: "Barcelona",
+     scene: "Berenguer Oller waves a WAFFLE iron at the patricians to demand power for the poor, and the king hangs him."}
+  - {year: 1295, peg: bell, confidence: medium, source: "ca.WP: Muralles de Barcelona",
+     event: "The Portal Nou gate opens in the new wall",
+     place: "Portal Nou",
+     scene: "A huge BELL hangs in the arch of the new Portal Nou and rings each time a cart enters the wall."}
+  - {year: 1325, peg: nail, confidence: medium, source: "ca.WP: Consell de Cent",
+     event: "The Trentenari, a small council of a quarter of the jurats, is set up (approximate)",
+     place: "Barcelona",
+     scene: "A NAIL pins a quarter of the jurats to the bench, and they meet alone as the Trentenari."}
+  - {year: 1357, peg: log, confidence: high, source: "ca.WP: Muralles de Barcelona",
+     event: "War with Castile: the Consell de Cent buys three Montjuïc quarries to strengthen the walls",
+     place: "Montjuïc",
+     scene: "The Consell de Cent rolls a LOG down Montjuïc from its three new quarries to the weak wall."}
+  - {year: 1359, peg: elbow, confidence: high, source: "en.WP: Battle of Barcelona (1359), 9-11 June",
+     event: "A Castilian fleet attacks the harbour; bombards on a Catalan ship drive it off, the city's first known firearms",
+     place: "Barcelona beach",
+     scene: "A bombard shot from the Catalan flagship hits the Castilian admiral's ELBOW, and Peter the Cruel's fleet sails away."}
+  - {year: 1368, peg: chef, confidence: high, source: "ca.WP: Muralles de Barcelona",
+     event: "Work starts on the Raval wall, the third city wall",
+     place: "El Raval",
+     scene: "A CHEF hauls stones in his apron to begin the Raval wall around the gardens west of the Rambla."}
+  - {year: 1369, peg: ship, confidence: high, source: "ca.WP: Casa de la Ciutat (Barcelona)",
+     event: "The council buys a house for its meetings, and Pere Llobet builds the Saló de Cent",
+     place: "Plaça Sant Jaume",
+     scene: "Pere Llobet tips a SHIP upside down, and its arched keel becomes the roof of the new Saló de Cent."}
+  - {year: 1373, peg: comb, confidence: high, source: "ca.WP: Casa de la Ciutat (Barcelona)",
+     event: "The Consell de Cent holds its first meeting in the new Saló de Cent",
+     place: "Saló de Cent",
+     scene: "A giant COMB parts the hundred jurats into their rows for the first session in the Saló de Cent."}
+  - {year: 1389, peg: fob, confidence: high, source: "ca.WP: Història de Barcelona",
+     event: "The city is divided into four quarters around the Plaça del Blat",
+     place: "Plaça del Blat",
+     scene: "A watch FOB swings over the Plaça del Blat and its chain cuts the city into four quarters."}
+  - {year: 1399, peg: pipe, confidence: high, source: "ca.WP: Casa de la Ciutat (Barcelona)",
+     event: "Arnau Bargués builds the Gothic façade of the city hall",
+     place: "Carrer de la Ciutat",
+     scene: "Arnau Bargués pipes the stone tracery of the city hall's Gothic façade out of a builder's PIPE like icing."}
+  - {year: 1400, peg: sauce, confidence: high, source: "ca.WP: Palau de la Generalitat (3 Dec)",
+     event: "The Generalitat buys Pere Brunet's house, the core of its future palace",
+     place: "Carrer de Sant Honorat",
+     scene: "Three deputies pay Pere Brunet in a bowl of SAUCE, and his Sant Honorat house becomes the Generalitat palace."}
+  - {year: 1410, peg: dice, confidence: high, source: "ca.WP: Palau de la Generalitat",
+     event: "Marc Safont starts work on the Gothic Palau de la Generalitat",
+     place: "Palau de la Generalitat",
+     scene: "Young Marc Safont rolls DICE carved from stone and builds the Gothic Generalitat palace with them."}
+  - {year: 1416, peg: dish, confidence: medium, source: "ca.WP: Història de Barcelona",
+     event: "Vectigal dispute: conseller Joan Fiveller makes Ferdinand I's court pay the city meat tax",
+     place: "Palau Reial Major",
+     scene: "Joan Fiveller slams the empty tax DISH in front of Ferdinand I until the court pays the city's meat tax."}
+  - {year: 1453, peg: llama, confidence: high, source: "ca.WP: Història de Barcelona",
+     event: "The Busca party of merchants and artisans takes control of city government",
+     place: "Casa de la Ciutat",
+     scene: "A LLAMA of the Busca kicks the Biga patricians out of the Saló de Cent and seats the artisans."}
+  - {year: 1455, peg: lily, confidence: medium, source: "ca.WP: Consell de Cent",
+     event: "Alfonso V fixes the share of each estate in the city council",
+     place: "Casa de la Ciutat",
+     scene: "Alfonso V hands each estate a fixed number of LILY stems: the seats it holds in the council."}
+  - {year: 1464, peg: cherry, confidence: disputed, source: "en.WP: Consell de Cent, 1463; ca.WP: Consell del Principat",
+     event: "Barcelona proclaims Peter the Constable of Portugal count, and he enters the city",
+     scene: "Barcelona's councillors crown Peter the Constable with a wreath of CHERRY branches as he rides into the city as count."}
+  - {year: 1472, peg: coin, confidence: high, source: "ca.WP: Monestir de Pedralbes (24 Oct)",
+     event: "John II's army takes Barcelona; the Capitulation of Pedralbes ends the civil war",
+     place: "Pedralbes",
+     scene: "At Pedralbes, starving Barcelona hands John II one last COIN and surrenders, ending ten years of civil war."}
+  - {year: 1492, peg: piano, confidence: high, source: "ca.WP: Palau Reial Major (7 Dec)",
+     event: "Joan de Canyamars stabs Ferdinand II in the neck on the palace steps",
+     place: "Palau Reial Major",
+     scene: "On the palace steps Joan de Canyamars swings a PIANO wire and a blade at Ferdinand's neck."}
+  - {year: 1493, peg: palm, confidence: high, source: "en.WP: Christopher Columbus (Kamen); ca.WP: Salo del Tinell",
+     event: "Ferdinand and Isabella receive Columbus in the Salo del Tinell after his first voyage",
+     place: "Salo del Tinell",
+     scene: "In the Salo del Tinell, Columbus lays a PALM from the Indies at the feet of Ferdinand and Isabella."}
+  - {year: 1498, peg: beehive, confidence: high, source: "ca.WP: Casa de la Ciutat (Barcelona)",
+     event: "Consellers are now chosen by lot, names drawn from a bag",
+     place: "Casa de la Ciutat",
+     scene: "A BEEHIVE serves as the ballot bag, and each conseller's name flies out with a bee."}
+  - {year: 1513, peg: tomb, confidence: high, source: "ca.WP: Muralles de Barcelona",
+     event: "The sea wall begins with the Llevant bastion",
+     place: "Baluard de Llevant",
+     scene: "Masons sink a stone TOMB into the beach as the first block of the Llevant bastion of the sea wall."}
+  - {year: 1527, peg: ink, confidence: high, source: "ca.WP: Muralles de Barcelona",
+     event: "The Migdia bastion is added to the sea wall",
+     place: "Baluard de Migdia",
+     scene: "Builders seal the Migdia bastion with black INK mortar to stop the waves."}
+  - {year: 1527, peg: ink, confidence: medium, source: "ca.WP: Sant Jeroni de la Murtra",
+     event: "Pirates raid Badalona",
+     place: "Badalona",
+     scene: "Pirates paint Badalona's beach with INK-black sails and carry off its people."}
+  - {year: 1540, peg: horse, confidence: high, source: "ca.WP: Muralles de Barcelona",
+     event: "The Sant Ramon bastion closes the west end of the sea front",
+     place: "Plaça del Vi",
+     scene: "A stone HORSE rears on the new Sant Ramon bastion at the west end of the sea wall."}
+  - {year: 1542, peg: rhino, confidence: medium, source: "ca.WP: Muralles de Barcelona",
+     event: "Captain general Alba and the consellers decide to make the walls a modern fortress",
+     place: "Barcelona walls",
+     scene: "Alba and the consellers ride a RHINO along the old walls and order bastions at every weak point."}
+  - {year: 1552, peg: lion, confidence: high, source: "ca.WP: Drassanes Reials de Barcelona",
+     event: "Work starts on the King's bastion beside the Drassanes",
+     place: "Drassanes",
+     scene: "A stone LION is set on the new King's bastion that guards the Drassanes dock."}
+  - {year: 1554, peg: lawyer, confidence: high, source: "ca.WP: Muralles de Barcelona",
+     event: "Work starts on the Portal de Mar, the sea gate",
+     place: "Portal de Mar",
+     scene: "A LAWYER reads the city's tolls aloud as masons start the arch of the new Portal de Mar."}
+  - {year: 1621, peg: ant, confidence: medium, source: "ca.WP: Consell de Cent",
+     event: "A reform fixes the Consell de Cent at one hundred forty-four jurats",
+     place: "Saló de Cent",
+     scene: "An ANT colony of one hundred forty-four jurats files into the Saló de Cent under the new reform."}
+  - {year: 1637, peg: mug, confidence: medium, source: "ca.WP: Muralles de Barcelona",
+     event: "The Consell de Cent drafts a plan of earthworks to strengthen the walls",
+     place: "Barcelona walls",
+     scene: "The consellers raise a MUG of beer over a map of earthworks they plan in front of each gate."}
+  - {year: 1640, peg: horse, confidence: high, source: "ca.WP: Castell de Montjuïc",
+     event: "Citizens build the first fort on Montjuïc in thirty days",
+     place: "Montjuïc",
+     scene: "A HORSE drags earth and stone up Montjuïc day and night until the fort stands in thirty days."}
+  - {year: 1641, peg: radio, confidence: high, source: "ca.WP: Castell de Montjuïc (26 Jan)",
+     event: "Battle of Montjuïc: the city militia and French troops drive off the royal army",
+     place: "Montjuïc",
+     scene: "A RADIO on Montjuïc blasts the city drums, and the Vélez army falls back down the hill."}
+  - {year: 1641, peg: radio, confidence: high, source: "ca.WP: Història de Barcelona",
+     event: "The guilds win two conseller seats in the city government",
+     place: "Casa de la Ciutat",
+     scene: "A RADIO announces that two guild masters now sit among the consellers."}
+  - {year: 1642, peg: rhino, confidence: high, source: "ca.WP: Batalla naval de Barcelona (1642)",
+     event: "Naval battle off Barcelona: a French-Catalan fleet attacks the Spanish fleet",
+     place: "Barcelona harbour",
+     scene: "A RHINO charges out of the harbour at the head of the French-Catalan fleet against the Spanish ships."}
+  - {year: 1651, peg: wallet, confidence: high, source: "ca.WP: Setge de Barcelona (1651-1652) (4 Aug)",
+     event: "Don Juan José of Austria's army begins the siege of Barcelona",
+     place: "Barcelona walls",
+     scene: "Don Juan José buckles a WALLET of royal gold to his belt and rings Barcelona with his army."}
+  - {year: 1652, peg: lion, confidence: high, source: "ca.WP: Setge de Barcelona (1651-1652) (11 Oct)",
+     event: "Barcelona surrenders; the crown takes the walls, the Drassanes and Montjuïc",
+     place: "Barcelona",
+     scene: "Hungry Barcelona hands a tame LION, the keys of its walls and Montjuïc, to the royal army."}
+  - {year: 1672, peg: coin, confidence: medium, source: "ca.WP: Muralles de Barcelona",
+     event: "The crown starts the Portal Nou and Àngel bastions",
+     place: "Portal de l'Àngel",
+     scene: "Royal engineers pay with a COIN for every stone of the new bastions at the Portal Nou and the Àngel."}
+  - {year: 1691, peg: boot, confidence: high, source: "Search: French bombard Barcelona 11-12 July",
+     event: "A French fleet under d'Estrées bombards the city",
+     place: "Barcelona",
+     scene: "A French BOOT kicks bombs over the sea wall for two days, and roofs burn across Barcelona."}
+  - {year: 1694, peg: bear, confidence: high, source: "ca.WP: Castell de Montjuïc",
+     event: "The Montjuïc fort is rebuilt as a castle",
+     place: "Montjuïc",
+     scene: "A BEAR claws the old Montjuïc fort into the shape of a castle with bastions."}
+  - {year: 1697, peg: pig, confidence: high, source: "ca.WP: Setge de Barcelona (1697)",
+     event: "Vendôme's French army takes Barcelona after a siege of two months",
+     place: "Barcelona",
+     scene: "Vendôme's PIG roots under the walls for two months until Barcelona falls to the French."}
+  - {year: 1698, peg: beehive, confidence: medium, source: "ca.WP: Setge de Barcelona (1697) (9 Jan)",
+     event: "The French leave Barcelona after the Peace of Ryswick",
+     place: "Barcelona",
+     scene: "French soldiers march out of the gates, each one with a BEEHIVE on his back, after the Ryswick peace."}
+  - {year: 1701, peg: soda, confidence: medium, source: "ca.WP: Col·legi de Cordelles",
+     event: "Street riots between university students and Cordelles college students",
+     place: "La Rambla",
+     scene: "A university student sprays a Cordelles student with a shaken SODA bottle, and riots spread down the Rambla."}
+  - {year: 1704, peg: sewer, confidence: high, source: "ca.WP: Setge de Barcelona (1705) (27 May)",
+     event: "An allied landing under George of Hesse-Darmstadt fails to take the city",
+     place: "Barcelona beach",
+     scene: "Darmstadt's marines climb out of a SEWER on the beach, find the city closed, and row back to the fleet."}
+  - {year: 1705, peg: seal, confidence: high, source: "ca.WP: Castell de Montjuïc (17 Sep)",
+     event: "Peterborough's allied troops storm Montjuïc castle",
+     place: "Montjuïc",
+     scene: "A SEAL leads Peterborough's men up Montjuïc in the night, and they storm the castle."}
+  - {year: 1705, peg: seal, confidence: high, source: "ca.WP: Setge de Barcelona (1705) (9 Oct)",
+     event: "Barcelona capitulates to the allies after a month of bombardment",
+     place: "Barcelona",
+     scene: "Viceroy Velasco seals the capitulation with a wax SEAL, and Barcelona opens to the allies."}
+  - {year: 1706, peg: sushi, confidence: high, source: "ca.WP: Setge de Barcelona (1706) (3 Apr)",
+     event: "Philip V's army besieges Barcelona by land and sea",
+     place: "Barcelona",
+     scene: "Philip V serves SUSHI on his flagship while his army closes round Barcelona by land and sea."}
+  - {year: 1706, peg: sushi, confidence: high, source: "ca.WP: Castell de Montjuïc (25 Apr)",
+     event: "Philip V's troops retake Montjuïc castle",
+     place: "Montjuïc",
+     scene: "Bourbon soldiers roll a giant SUSHI roll up Montjuïc and crush the red-coat garrison out of the castle."}
+  - {year: 1706, peg: sushi, confidence: high, source: "ca.WP: Setge de Barcelona (1706) (12 May)",
+     event: "An allied fleet relieves the city and Philip V flees",
+     place: "Barcelona harbour",
+     scene: "An English fleet sails in on a tide of SUSHI rice, and Philip V runs from Barcelona in the dark."}
+  - {year: 1713, peg: tomb, confidence: high, source: "ca.WP: Setge de Barcelona (1713-1714) (25 July)",
+     event: "The Duke of Pópoli's Bourbon army begins the last siege of Barcelona",
+     place: "Barcelona walls",
+     scene: "Pópoli's army digs a TOMB-shaped trench around Barcelona and the long siege begins."}
+  - {year: 1713, peg: tomb, confidence: high, source: "ca.WP: Setge de Barcelona (1713-1714) (30 Nov)",
+     event: "Rafael Casanova becomes conseller en cap, head of the besieged city",
+     place: "Casa de la Ciutat",
+     scene: "On a TOMB slab in the Saló de Cent, Rafael Casanova swears to lead the besieged city as conseller en cap."}
+  # science
+  - {year: 1166, peg: judge, confidence: high, source: "MedCat: Bernat Marcús",
+     event: "Work starts on the Hospital d'en Marcús for pilgrims and the poor",
+     place: "Carrer Carders",
+     scene: "A JUDGE reads Bernat Marcús's will, and workmen start the pilgrims' hospital on the road north."}
+  - {year: 1219, peg: tuba, confidence: medium, source: "MUHBA hospitals guide (before 1219)",
+     event: "Canon Joan Colom founds the Hospital d'en Colom outside the walls (approximate)",
+     place: "El Raval",
+     scene: "Canon Colom blows a TUBA outside the walls to call the sick to his new hospital."}
+  - {year: 1308, peg: sofa, confidence: medium, source: "ca.WP: Hospital de la Santa Creu",
+     event: "The Hospital Desvilar, or of the Almoina, is founded",
+     place: "Barcelona",
+     scene: "A SOFA for the sick is carried into the new Desvilar hospital of the Almoina."}
+  - {year: 1401, peg: soda, confidence: high, source: "ca.WP: Hospital de la Santa Creu (1 Feb)",
+     event: "The Consell de Cent and the cathedral chapter merge six hospitals into the Hospital de la Santa Creu",
+     place: "El Raval",
+     scene: "Six hospital beds float on a wave of SODA into one great hall: the Hospital de la Santa Creu."}
+  - {year: 1407, peg: ski, confidence: high, source: "ca.WP: Hospital de la Santa Creu",
+     event: "Guillem Abiell signs the contract for the hospital cloister",
+     place: "Hospital de la Santa Creu",
+     scene: "Guillem Abiell signs his cloister contract on a SKI and slides it to the hospital board."}
+  - {year: 1417, peg: dog, confidence: medium, source: "MUHBA: Barcelona hospitalària",
+     event: "The Hospital de la Santa Creu issues its first ordinances for staff",
+     place: "Hospital de la Santa Creu",
+     scene: "A DOG carries the new staff ordinances from ward to ward and barks out each nurse's duty."}
+  - {year: 1515, peg: doll, confidence: high, source: "AHCB: 1515 epidemic, Sant Cristòfol hospital",
+     event: "Plague: the councillors open the Sant Cristòfol pest house by the Drassanes gate",
+     place: "Drassanes gate",
+     scene: "A DOLL wrapped in plague rags is carried out the Drassanes gate to the new Sant Cristòfol pest house."}
+  - {year: 1599, peg: pipe, confidence: medium, source: "ca.WP: Hospital de la Santa Creu",
+     event: "The Congregation of the Nativity, lay women, start nursing at the Santa Creu",
+     place: "Hospital de la Santa Creu",
+     scene: "Lay women of the Nativity congregation boil a PIPE of hot water to wash the patients of the Santa Creu."}
+  - {year: 1629, peg: knob, confidence: high, source: "ca.WP: Hospital de la Santa Creu (25 Mar)",
+     event: "Work starts on the Casa de Convalescència of the hospital",
+     place: "Carrer del Carme",
+     scene: "A brass door KNOB is set into the first wall of the Casa de Convalescència for recovering patients."}
+  - {year: 1694, peg: bear, confidence: medium, source: "ca.WP: Història de Barcelona",
+     event: "Joan d'Alós publishes De corde hominis, a defence of Harvey's blood circulation",
+     place: "Barcelona",
+     scene: "Joan d'Alós shows a BEAR's beating heart to Barcelona doctors to prove Harvey's blood circulation."}
+  # religion
+  - {year: 1141, peg: radio, confidence: medium, source: "Enciclopèdia: Santa Anna (conventional date)",
+     event: "Canons of the Holy Sepulchre found the monastery of Santa Anna (approximate)",
+     place: "Santa Anna",
+     scene: "A RADIO calls canons of the Holy Sepulchre from Jerusalem, and they found the house of Santa Anna."}
+  - {year: 1157, peg: log, confidence: medium, source: "ca.WP: Història de Barcelona",
+     event: "The church of Sant Antoni Abat is founded in the Raval",
+     place: "El Raval",
+     scene: "A LOG fire burns for Saint Anthony in front of the new church in the Raval fields."}
+  - {year: 1161, peg: jet, confidence: medium, source: "MUHBA: Barcelona hospitalària",
+     event: "The cathedral founds the Pia Almoina to feed the poor",
+     place: "Pla de la Seu",
+     scene: "A JET of soup sprays from the cathedral's new Pia Almoina into the bowls of the poor."}
+  - {year: 1188, peg: fife, confidence: high, source: "ca.WP: Santa Maria del Pi",
+     event: "Santa Maria del Pi is first recorded as a parish",
+     place: "Plaça del Pi",
+     scene: "A FIFE plays under the pine tree of Santa Maria del Pi as the parish is entered in the record."}
+  - {year: 1219, peg: tuba, confidence: high, source: "Enciclopèdia: Santa Caterina de Barcelona",
+     event: "The Dominicans arrive in Barcelona at Bishop Berenguer de Palou's call",
+     place: "Barcelona",
+     scene: "Bishop Berenguer de Palou plays a TUBA to call the first Dominican friars into Barcelona."}
+  - {year: 1223, peg: gnome, confidence: high, source: "Enciclopèdia: Santa Caterina de Barcelona",
+     event: "The city gives the Dominicans the chapel of Saint Catherine: the convent of Santa Caterina",
+     place: "Santa Caterina",
+     scene: "A GNOME hands the Dominicans the key of Saint Catherine's chapel, and the convent begins."}
+  - {year: 1232, peg: moon, confidence: medium, source: "ca.WP: Basílica de la Mercè",
+     event: "Peter Nolasco buys land between the old town and the sea for the Mercy convent",
+     place: "La Mercè",
+     scene: "Peter Nolasco stakes his new plot by the sea under a full MOON for the Mercy convent."}
+  - {year: 1236, peg: match, confidence: medium, source: "ca.WP: Convent de Sant Francesc de Barcelona",
+     event: "The Franciscans build their first church at the Framenors convent",
+     place: "Framenors",
+     scene: "A MATCH lights the first candle in the Franciscans' little church by the shore."}
+  - {year: 1247, peg: rock, confidence: medium, source: "ca.WP: Convent de Sant Francesc de Barcelona",
+     event: "Work starts on the large Gothic church of the Framenors",
+     place: "Framenors",
+     scene: "A ROCK is laid as the first stone of the big Framenors church."}
+  - {year: 1249, peg: rope, confidence: medium, source: "ca.WP: Basílica de la Mercè",
+     event: "Work starts on the first church of the Mercy order",
+     place: "La Mercè",
+     scene: "Mercedarian friars climb a ROPE ladder to set the first arch of their church."}
+  - {year: 1292, peg: piano, confidence: medium, source: "ca.WP: Història de Barcelona",
+     event: "The Carmelite convent is founded in the Raval",
+     place: "Carrer del Carme",
+     scene: "A PIANO plays plainsong in the Raval fields as the Carmelites found their convent."}
+  - {year: 1298, peg: beehive, confidence: high, source: "ca.WP: Catedral de Barcelona",
+     event: "Work starts on the Gothic cathedral, at the apse",
+     place: "Barcelona Cathedral",
+     scene: "A BEEHIVE of masons swarms over the Romanesque cathedral and starts the Gothic apse."}
+  - {year: 1302, peg: sun, confidence: high, source: "ca.WP: Capella de Santa Àgata",
+     event: "James II and Blanche of Naples start the palace chapel of Santa Àgata",
+     place: "Plaça del Rei",
+     scene: "The SUN shines through the Roman wall where James II begins the palace chapel."}
+  - {year: 1306, peg: sushi, confidence: medium, source: "ca.WP: Call de Barcelona",
+     event: "Jewish refugees from France build the Synagogue of the French in the Call",
+     place: "El Call",
+     scene: "Refugees from France share SUSHI on the floor of their new Synagogue of the French in the Call."}
+  - {year: 1319, peg: tuba, confidence: medium, source: "ca.WP: Història de Barcelona",
+     event: "The Corpus Christi procession is first held in Barcelona",
+     place: "Barcelona streets",
+     scene: "A TUBA leads the first Corpus Christi procession through the streets, with giants and dragons behind."}
+  - {year: 1320, peg: nose, confidence: disputed, source: "ca.WP: Història (1319); heritage register (1320)",
+     event: "Work starts on the Gothic church of Santa Maria del Pi",
+     place: "Plaça del Pi",
+     scene: "A NOSE-shaped keystone is set as masons begin the wide single nave of Santa Maria del Pi."}
+  - {year: 1326, peg: nacho, confidence: high, source: "ca.WP: Monestir de Pedralbes (26 Mar)",
+     event: "Queen Elisenda buys the Pedralbes estate and work on the monastery starts",
+     place: "Pedralbes",
+     scene: "Queen Elisenda pays for the Pedralbes farm with a NACHO and orders a convent for the Poor Clares."}
+  - {year: 1327, peg: ink, confidence: high, source: "ca.WP: Monestir de Pedralbes (3 May)",
+     event: "The Poor Clares' monastery of Pedralbes is consecrated",
+     place: "Pedralbes",
+     scene: "The bishop dips his finger in holy INK and marks the cross that consecrates Pedralbes."}
+  - {year: 1338, peg: movie, confidence: medium, source: "ca.WP: Catedral de Barcelona",
+     event: "The cathedral's apse, radial chapels and crypt are finished",
+     place: "Barcelona Cathedral",
+     scene: "A MOVIE camera films the last vault of the cathedral apse and crypt closing over the altar."}
+  - {year: 1339, peg: map, confidence: high, source: "ca.WP: Catedral de Barcelona",
+     event: "Saint Eulalia's relics are moved into the new crypt of the cathedral",
+     place: "Barcelona Cathedral",
+     scene: "A MAP of the cathedral guides the procession that carries Saint Eulalia's bones into the new crypt."}
+  - {year: 1342, peg: rhino, confidence: medium, source: "ca.WP: Història de Barcelona",
+     event: "Work starts on the Gothic church of Sants Just i Pastor",
+     place: "Plaça de Sant Just",
+     scene: "A RHINO pushes down the old walls of Sants Just i Pastor so the Gothic church can rise."}
+  - {year: 1362, peg: chain, confidence: medium, source: "ca.WP: Història de Barcelona",
+     event: "The monastery of Montalegre is founded in the Raval",
+     place: "El Raval",
+     scene: "A CHAIN of nuns walks into the new Montalegre monastery in the Raval."}
+  - {year: 1393, peg: palm, confidence: high, source: "ca.WP: Sant Jeroni de la Vall d'Hebron (18 Oct)",
+     event: "The monastery of Sant Jeroni de la Vall d'Hebron is founded on Collserola",
+     place: "Vall d'Hebron",
+     scene: "Queen Violant plants a PALM on Collserola, and eight Hieronymite monks found Sant Jeroni there."}
+  - {year: 1401, peg: soda, confidence: high, source: "ca.WP: Història de Barcelona",
+     event: "Martin I closes the Call: the Jewish quarter ends",
+     place: "El Call",
+     scene: "Martin I pours SODA over the last lamp of the Call, and the Jewish quarter goes dark for good."}
+  - {year: 1405, peg: seal, confidence: medium, source: "ca.WP: Catedral de Barcelona",
+     event: "Saint Severus's relics come from Sant Cugat to the cathedral, with Martin I present",
+     place: "Barcelona Cathedral",
+     scene: "A SEAL balances Saint Severus's reliquary on its nose all the way from Sant Cugat to the cathedral."}
+  - {year: 1416, peg: dish, confidence: high, source: "ca.WP: Sant Jeroni de la Murtra",
+     event: "Bertran Nicolau moves his Hieronymite monks to the Murtra estate: Sant Jeroni de la Murtra",
+     place: "Badalona",
+     scene: "Bertran Nicolau carries his monks on a DISH over the hills to their new home at the Murtra in Badalona."}
+  - {year: 1422, peg: nun, confidence: medium, source: "ca.WP: Catedral de Barcelona",
+     event: "Work starts on the cathedral's octagonal lantern tower",
+     place: "Barcelona Cathedral",
+     scene: "A NUN climbs the scaffold and lays the first ring of the cathedral's octagonal lantern."}
+  - {year: 1423, peg: gnome, confidence: medium, source: "Enciclopèdia: Santa Anna de Barcelona",
+     event: "The canons of Santa Eulàlia del Camp merge into Santa Anna",
+     place: "Santa Anna",
+     scene: "A GNOME leads the canons of Santa Eulàlia del Camp through the gate into Santa Anna."}
+  - {year: 1432, peg: moon, confidence: high, source: "ca.WP: Palau de la Generalitat",
+     event: "Marc Safont begins the Gothic chapel of Sant Jordi in the Generalitat palace",
+     place: "Palau de la Generalitat",
+     scene: "A crescent MOON hangs in the vault Marc Safont starts for the chapel of Saint George."}
+  - {year: 1448, peg: reef, confidence: medium, source: "en.WP: Timeline of Barcelona",
+     event: "Main work on the Gothic cathedral is completed",
+     place: "Barcelona Cathedral",
+     scene: "A REEF of scaffolding falls away from the cathedral as its Gothic work is declared complete."}
+  - {year: 1453, peg: llama, confidence: high, source: "Search: Enciclopèdia, plaque (1453)",
+     event: "Santa Maria del Pi is consecrated",
+     place: "Plaça del Pi",
+     scene: "A LLAMA carries the oil with which the bishop of Terranova consecrates Santa Maria del Pi."}
+  - {year: 1460, peg: cheese, confidence: high, source: "ca.WP: Santa Maria del Pi",
+     event: "Work starts on the bell tower of Santa Maria del Pi",
+     place: "Plaça del Pi",
+     scene: "A wheel of CHEESE is hoisted as the first stone of the Pi's octagonal bell tower."}
+  - {year: 1487, peg: fox, confidence: disputed, source: "MUHBA (1487); ca.WP Història (1486)",
+     event: "The new Inquisition sets up its court in the Palau Reial Major; councillors must swear to it",
+     place: "Palau Reial Major",
+     scene: "A FOX in an inquisitor's hood moves into the Palau Reial Major and makes the consellers swear obedience."}
+  - {year: 1488, peg: fife, confidence: high, source: "ca.WP: Història de Barcelona",
+     event: "The Barcelona Inquisition holds its first auto-da-fé and burns four people",
+     place: "Plaça del Rei",
+     scene: "A FIFE plays the dead march as the first auto-da-fé burns four people in Barcelona."}
+  - {year: 1493, peg: palm, confidence: medium, source: "ca.WP: Ermita de Bellvitge",
+     event: "Barcelona gives the stone to rebuild the Bellvitge chapel",
+     place: "L'Hospitalet de Llobregat",
+     scene: "A PALM rope pulls Barcelona's gift of stone across the Llobregat plain to rebuild Bellvitge chapel."}
+  - {year: 1524, peg: hanger, confidence: high, source: "Search: Manresa Ignatian bibliography",
+     event: "Ignatius of Loyola settles in Barcelona to study Latin",
+     place: "Barcelona",
+     scene: "Ignatius hangs his pilgrim's cloak on a HANGER and sits down with schoolboys to learn Latin."}
+  - {year: 1545, peg: railway, confidence: disputed, source: "Search: Enciclopèdia (1545); others (1544)",
+     event: "The Jesuits found the college of Betlem on the Rambla",
+     place: "La Rambla",
+     scene: "The first Jesuits ride a RAILWAY handcar up the Rambla to found the Betlem college."}
+  - {year: 1562, peg: chain, confidence: medium, source: "ca.WP: Convent dels Àngels",
+     event: "Work starts on the Dominican nuns' convent dels Àngels",
+     place: "Carrer dels Àngels",
+     scene: "A CHAIN of Dominican nuns passes stones hand to hand to start the convent dels Àngels."}
+  - {year: 1586, peg: fish, confidence: medium, source: "ca.WP: Mercat de la Boqueria",
+     event: "The Discalced Carmelites found the Josepets convent on the Rambla",
+     place: "La Rambla",
+     scene: "A FISH from the Boqueria stalls is the first gift the barefoot Carmelites take at their Rambla convent."}
+  - {year: 1671, peg: cat, confidence: medium, source: "ca.WP: Església de Betlem",
+     event: "Fire destroys the first Jesuit church of Betlem",
+     place: "La Rambla",
+     scene: "A CAT knocks over a candle, and the Jesuit church of Betlem burns to the ground."}
+  - {year: 1681, peg: foot, confidence: high, source: "ca.WP: Església de Betlem (8 Apr)",
+     event: "The first stone of the new Baroque church of Betlem is laid",
+     place: "La Rambla",
+     scene: "A giant FOOT stamps the first stone of the new Betlem church into the Rambla."}
+  - {year: 1687, peg: fox, confidence: medium, source: "ca.WP: Història de Barcelona",
+     event: "Fra Josep de la Concepció builds the Josepets church in Gràcia",
+     place: "Gràcia",
+     scene: "A FOX in a friar's habit sketches the Josepets church on the road to Gràcia."}
+  - {year: 1699, peg: pipe, confidence: high, source: "ca.WP: Església de Sant Sever",
+     event: "Work starts on the Baroque church of Sant Sever",
+     place: "Carrer de Sant Sever",
+     scene: "A PIPE organ arrives before the walls as work starts on Sant Sever's Baroque church."}
+  # arts
+  - {year: 1346, peg: roach, confidence: high, source: "ca.WP: Monestir de Pedralbes",
+     event: "Ferrer Bassa paints the murals of the Sant Miquel chapel at Pedralbes",
+     place: "Pedralbes",
+     scene: "Ferrer Bassa crushes a ROACH into his paint and covers the Sant Miquel chapel with Giotto-style murals."}
+  - {year: 1352, peg: lion, confidence: high, source: "ca.WP: Llotja de Mar",
+     event: "Pere Llobet builds a porch on the beach for the merchants: the first Llotja",
+     place: "Pla de Palau",
+     scene: "A LION lies in the shade of Pere Llobet's new beach porch where merchants strike their deals."}
+  - {year: 1359, peg: elbow, confidence: high, source: "ca.WP: Saló del Tinell",
+     event: "Guillem Carbonell starts the Saló del Tinell for Peter IV",
+     place: "Plaça del Rei",
+     scene: "Guillem Carbonell bends each great arch of the Saló del Tinell around his own ELBOW."}
+  - {year: 1368, peg: chef, confidence: high, source: "ca.WP: Palau Reial Menor",
+     event: "Peter IV starts rebuilding the old Templar house as the Palau Reial Menor",
+     place: "Palau Reial Menor",
+     scene: "A royal CHEF moves into the old Templar kitchen as Peter IV turns it into a palace."}
+  - {year: 1393, peg: palm, confidence: medium, source: "Search: Enciclopèdia, Jocs Florals de Barcelona",
+     event: "John I founds the Consistori de la Gaia Ciència: the Floral Games of Barcelona",
+     place: "Barcelona",
+     scene: "John I crowns a poet with a PALM frond at the first Floral Games of Barcelona."}
+  - {year: 1394, peg: bear, confidence: high, source: "ca.WP: Catedral de Barcelona",
+     event: "Pere Sanglada is commissioned to carve the cathedral choir stalls",
+     place: "Barcelona Cathedral",
+     scene: "A BEAR sits in the first choir stall that Pere Sanglada carves for the cathedral."}
+  - {year: 1418, peg: dove, confidence: medium, source: "ca.WP: Història de Barcelona",
+     event: "Pere Johan carves the Saint George medallion of the Generalitat façade",
+     place: "Palau de la Generalitat",
+     scene: "Pere Johan's Saint George spears the dragon as a DOVE flies out of the medallion on the façade."}
+  - {year: 1437, peg: mug, confidence: medium, source: "ca.WP: Palau de la Generalitat",
+     event: "Bernat Martorell paints the altarpiece of the Sant Jordi chapel",
+     place: "Palau de la Generalitat",
+     scene: "Bernat Martorell paints Saint George lifting a MUG of the dragon's blood on the chapel altarpiece."}
+  - {year: 1465, peg: jelly, confidence: high, source: "ca.WP: Capella de Santa Àgata",
+     event: "Jaume Huguet paints the Altarpiece of the Constable for the Santa Àgata chapel",
+     place: "Plaça del Rei",
+     scene: "Jaume Huguet paints the Epiphany in golden JELLY for Constable Peter of Portugal's altarpiece."}
+  - {year: 1473, peg: comb, confidence: medium, source: "Search: ISTC, Ethica, Barcelona about 1473",
+     event: "The first book is printed in Barcelona, Aristotle's Ethics (approximate)",
+     place: "Barcelona",
+     scene: "A printer pulls Aristotle's Ethics from his press with a COMB, the first page printed in Barcelona."}
+  - {year: 1475, peg: eagle, confidence: medium, source: "Search: Eumed, Perottus grammar",
+     event: "First dated book printed in Barcelona, Perotti's Latin grammar",
+     place: "Barcelona",
+     scene: "An EAGLE perches on Perotti's grammar, the first Barcelona book with a printed date."}
+  - {year: 1495, peg: bell, confidence: medium, source: "ca.WP: Catedral de Barcelona",
+     event: "Gil de Fontanet's baptistery window to Bermejo's design is made for the cathedral",
+     place: "Barcelona Cathedral",
+     scene: "A BELL rings as light pours through Bermejo's new baptistery window in the cathedral."}
+  - {year: 1510, peg: dice, confidence: medium, source: "ca.WP: Casa de l'Ardiaca",
+     event: "Archdeacon Lluís Desplà gives his house a Renaissance portal (approximate)",
+     place: "Casa de l'Ardiaca",
+     scene: "Lluís Desplà rolls DICE carved with Roman letters and sets them in his new portal."}
+  - {year: 1517, peg: dog, confidence: high, source: "ca.WP: Catedral de Barcelona",
+     event: "Bartolomé Ordóñez designs the carved oak screens of the cathedral choir",
+     place: "Barcelona Cathedral",
+     scene: "A DOG gnaws the oak until Bartolomé Ordóñez carves it into Renaissance choir screens."}
+  - {year: 1520, peg: nose, confidence: high, source: "ca.WP: Llibre de Coch (15 Nov)",
+     event: "Master Robert's Llibre de Coch, the oldest known printed cookbook of Iberia, is printed",
+     place: "Barcelona",
+     scene: "A chef's NOSE sniffs each recipe as the Llibre de Coch comes off the Barcelona press."}
+  - {year: 1540, peg: horse, confidence: medium, source: "ca.WP: Catedral de Barcelona",
+     event: "The cathedral's Renaissance organ is completed",
+     place: "Barcelona Cathedral",
+     scene: "A HORSE pumps the bellows as the cathedral's new Renaissance organ plays its first chord."}
+  - {year: 1549, peg: rope, confidence: high, source: "ca.WP: Palau del Lloctinent",
+     event: "Antoni Carbonell starts the Palau del Lloctinent",
+     place: "Plaça del Rei",
+     scene: "Antoni Carbonell hoists the coffered ceiling of the Palau del Lloctinent up on a ROPE."}
+  - {year: 1555, peg: lily, confidence: high, source: "ca.WP: Palau del Lloctinent",
+     event: "The Mirador del Rei Martí tower is built at the palace",
+     place: "Plaça del Rei",
+     scene: "A LILY grows out of the top floor of the new five-floor Mirador tower."}
+  - {year: 1579, peg: cowboy, confidence: high, source: "ca.WP: Teatre Principal (30 Apr)",
+     event: "The Hospital de la Santa Creu gets the sole right to stage plays: the city's first theatre",
+     place: "La Rambla",
+     scene: "A COWBOY sells tickets for the hospital's new theatre, and the takings pay for the sick."}
+  - {year: 1596, peg: peach, confidence: high, source: "ca.WP: Teatre Principal",
+     event: "Work starts on a stone theatre building, the Casa de Comèdies",
+     place: "La Rambla",
+     scene: "Actors throw a PEACH at the builders as the stone Casa de Comèdies rises on the Rambla."}
+  - {year: 1597, peg: pig, confidence: high, source: "ca.WP: Palau de la Generalitat",
+     event: "Pere Blai starts the Renaissance façade of the Generalitat palace",
+     place: "Plaça Sant Jaume",
+     scene: "A PIG roots up the old houses so Pere Blai can start the Generalitat's Renaissance façade."}
+  - {year: 1641, peg: radio, confidence: high, source: "Search: Guillamet (June)",
+     event: "Jaume Romeu prints the Gazeta, Barcelona's first newspaper",
+     place: "Barcelona",
+     scene: "A RADIO announcer hands Jaume Romeu the war news, and he prints the first Barcelona Gazeta."}
+  - {year: 1647, peg: rock, confidence: medium, source: "ca.WP: Història de Barcelona",
+     event: "Pere Cuquet paints murals in the rooms of the city hall",
+     place: "Casa de la Ciutat",
+     scene: "Pere Cuquet stands on a ROCK to paint the high walls of the city hall rooms."}
+  - {year: 1668, peg: chef, confidence: medium, source: "ca.WP: Història de Barcelona",
+     event: "Work starts on the Palau del Virrei, the old cloth hall",
+     place: "Pla de Palau",
+     scene: "A CHEF unrolls a bolt of cloth across the site of the new Palau del Virrei."}
+  - {year: 1673, peg: comb, confidence: high, source: "ca.WP: Història de Barcelona",
+     event: "Tramulles and Bonifàs set up the fountain of Santa Eulàlia, the oldest monument still in place",
+     place: "Plaça del Pedró",
+     scene: "A COMB of water jets crowns Saint Eulalia on the new fountain at the Plaça del Pedró."}
+  - {year: 1678, peg: cave, confidence: medium, source: "ca.WP: Història de Barcelona",
+     event: "Francesc Grau and Domènec Rovira make the tomb of Saint Oleguer in the cathedral",
+     place: "Barcelona Cathedral",
+     scene: "Saint Oleguer sleeps in a marble CAVE carved by Grau and Rovira in the cathedral."}
+  - {year: 1691, peg: boot, confidence: high, source: "ca.WP: Hospital de la Santa Creu",
+     event: "Bernat Vilar sets a Baroque column under the cross in the hospital courtyard",
+     place: "Hospital de la Santa Creu",
+     scene: "Bernat Vilar twists a BOOT lace into the spiral column that lifts the hospital's courtyard cross."}
+  - {year: 1700, peg: sauce, confidence: high, source: "Search: AHCB, Enciclopèdia (3 June)",
+     event: "The Acadèmia dels Desconfiats, a literary academy, is founded",
+     place: "Barcelona",
+     scene: "Fourteen scholars dip their pens in SAUCE and found the Academy of the Distrustful."}
+  - {year: 1708, peg: sofa, confidence: high, source: "ca.WP: Llotja de Mar (2 July)",
+     event: "Caldara's Il più bel nome, the first opera in Barcelona, premieres in the Llotja",
+     place: "Llotja de Mar",
+     scene: "A SOFA is carried onto the Llotja stage for the premiere of Caldara's Il più bel nome."}
+  # economy
+  - {year: 1217, peg: dog, confidence: high, source: "Search: Boqueria official history",
+     event: "Meat stalls stand at the Boqueria gate: the start of the Boqueria market",
+     place: "La Rambla",
+     scene: "A DOG steals a chop from the first meat stall at the Boqueria gate."}
+  - {year: 1243, peg: ram, confidence: medium, source: "ca.WP: Drassanes Reials de Barcelona",
+     event: "A royal charter of James I first uses the word Drassanes for the shipyard",
+     place: "Drassanes",
+     scene: "A RAM butts open James I's charter, where the word Drassanes appears for the first time."}
+  - {year: 1280, peg: vase, confidence: medium, source: "ca.WP: Drassanes Reials de Barcelona",
+     event: "Peter III starts the royal shipyards, the Drassanes (approximate)",
+     place: "Drassanes",
+     scene: "Peter III plants a VASE of seawater on the beach and orders the royal shipyards built around it."}
+  - {year: 1290, peg: bees, confidence: medium, source: "ca.WP: Drassanes Reials de Barcelona",
+     event: "The first eight bays of the Drassanes are built (approximate)",
+     place: "Drassanes",
+     scene: "BEES build eight long wax bays on the beach: the first sheds of the Drassanes."}
+  - {year: 1378, peg: cave, confidence: high, source: "ca.WP: Drassanes Reials de Barcelona",
+     event: "The Consell de Cent proposes to roof the Drassanes so galleys stop rotting",
+     place: "Drassanes",
+     scene: "The consellers drag the rotting galleys into a CAVE of new roofs at the Drassanes."}
+  - {year: 1384, peg: fairy, confidence: high, source: "ca.WP: Llotja de Mar",
+     event: "Pere Arvei starts the Gothic hall of the Llotja exchange",
+     place: "Llotja de Mar",
+     scene: "A FAIRY waves her wand, and Pere Arvei's Gothic columns rise in the Llotja trading hall."}
+  - {year: 1390, peg: bees, confidence: high, source: "ca.WP: Drassanes Reials de Barcelona",
+     event: "The king and the city agree to enlarge the Drassanes",
+     place: "Drassanes",
+     scene: "BEES swarm out of the Drassanes and double its size under the new deal of king and city."}
+  - {year: 1423, peg: gnome, confidence: high, source: "ca.WP: Drassanes Reials de Barcelona",
+     event: "Twelve galleys are built at the same time in the Drassanes",
+     place: "Drassanes",
+     scene: "A GNOME foreman runs between twelve galley hulls, all on the Drassanes stocks at once."}
+  - {year: 1438, peg: movie, confidence: high, source: "ca.WP: Port de Barcelona",
+     event: "Alfonso V grants the licence to build a harbour and mole",
+     place: "Barcelona beach",
+     scene: "Alfonso V signs the harbour licence in Naples and sends a MOVIE of the new mole to the consellers."}
+  - {year: 1439, peg: map, confidence: high, source: "ca.WP: Port de Barcelona (2 Aug)",
+     event: "The first stone of the mole is laid; a ship full of stones is sunk as its base",
+     place: "Barcelona beach",
+     scene: "Workers sink a ship of stones and set a MAP of the future mole on top as its first stone."}
+  - {year: 1447, peg: rock, confidence: medium, source: "ca.WP: Santa Maria del Pi",
+     event: "The guild of retail shopkeepers, the Tenders Revenedors, is founded",
+     place: "Plaça del Pi",
+     scene: "Shopkeepers stack a ROCK of cheese on the counter to found the guild of Tenders Revenedors."}
+  - {year: 1457, peg: log, confidence: high, source: "ca.WP: Llotja de Mar",
+     event: "Marc Safont builds the Consolat de Mar hall over the Llotja",
+     place: "Llotja de Mar",
+     scene: "A LOG raft carries the sea consuls up to their new hall that Marc Safont builds over the Llotja."}
+  - {year: 1470, peg: goose, confidence: high, source: "Search: Boqueria official history (Dec)",
+     event: "A pig market opens on the site of the Boqueria",
+     place: "La Rambla",
+     scene: "A GOOSE herds pigs into the new pig market on the Boqueria site."}
+  - {year: 1474, peg: car, confidence: high, source: "ca.WP: Port de Barcelona (11 Sep)",
+     event: "The consellers begin the Moll de la Santa Creu breakwater",
+     place: "Torre Nova",
+     scene: "The conseller en cap drives a CAR onto the beach and hammers the first stake of the Santa Creu mole."}
+  - {year: 1484, peg: fairy, confidence: high, source: "Search: ISTC, Enciclopèdia",
+     event: "The Llibre del Consolat de Mar, the sea-trade code, is first printed",
+     place: "Barcelona",
+     scene: "A FAIRY flies the first printed Book of the Consulate of the Sea to every captain in the port."}
+  - {year: 1568, peg: chef, confidence: high, source: "Search: Museu Marítim de Barcelona",
+     event: "The Drassanes build the Real, Don John of Austria's flagship galley",
+     place: "Drassanes",
+     scene: "A CHEF launches Don John's royal galley from the Drassanes with a bottle of olive oil."}
+  - {year: 1578, peg: cave, confidence: medium, source: "ca.WP: Drassanes Reials de Barcelona",
+     event: "The Generalitat takes over the running of the Drassanes",
+     place: "Drassanes",
+     scene: "Generalitat deputies hang their banner in the CAVE-like halls of the Drassanes."}
+  - {year: 1609, peg: soap, confidence: medium, source: "en.WP: Timeline of Barcelona (Davies)",
+     event: "The Bank of Barcelona is set up",
+     place: "Barcelona",
+     scene: "A bar of SOAP slides across the counter of the new Bank of Barcelona as the first deposit."}
+  - {year: 1618, peg: dove, confidence: high, source: "ca.WP: Drassanes Reials de Barcelona",
+     event: "The Generalitat adds three new bays to the Drassanes",
+     place: "Drassanes",
+     scene: "A white DOVE carries each beam to the three new bays that the Generalitat adds to the Drassanes."}
+  - {year: 1653, peg: llama, confidence: medium, source: "ca.WP: Drassanes Reials de Barcelona",
+     event: "The Drassanes become a barracks after the city's surrender",
+     place: "Drassanes",
+     scene: "A LLAMA of the royal army sleeps in the empty slipway where galleys once stood."}
+  - {year: 1696, peg: peach, confidence: medium, source: "ca.WP: Port de Barcelona",
+     event: "The harbour works are finished after forty years",
+     place: "Port de Barcelona",
+     scene: "A PEACH tossed off the end of the finished mole marks forty years of harbour works."}
+  # society
+  - {year: 1333, peg: mummy, confidence: high, source: "ca.WP: Història de Barcelona",
+     event: "The first bad year: famine after failed harvests kills thousands",
+     place: "Barcelona",
+     scene: "A MUMMY of hunger walks through the empty grain market in the first bad year."}
+  - {year: 1348, peg: reef, confidence: high, source: "ca.WP: Història de Barcelona",
+     event: "The Black Death strikes Barcelona and kills most of the consellers",
+     place: "Barcelona",
+     scene: "A REEF of plague corpses blocks the Saló de Cent, and most consellers die."}
+  - {year: 1387, peg: fox, confidence: medium, source: "ca.WP: Història de Barcelona",
+     event: "John I holds a bullfight in the palace courtyard, now the Plaça del Rei",
+     place: "Plaça del Rei",
+     scene: "A FOX teases a bull in John I's palace courtyard during the first recorded bullfight."}
+  - {year: 1392, peg: piano, confidence: medium, source: "ca.WP: Història de Barcelona",
+     event: "The Lullian school of Barcelona is founded",
+     place: "Barcelona",
+     scene: "A PIANO plays Ramon Llull's letter wheels as his followers open their school in Barcelona."}
+  - {year: 1401, peg: soda, confidence: high, source: "ca.WP: Consell de Cent",
+     event: "Martin I grants a privilege for an Estudi General of medicine and arts",
+     place: "Barcelona",
+     scene: "Martin I pours a SODA over the doctors' books and founds the medical school of Barcelona."}
+  - {year: 1403, peg: sumo, confidence: medium, source: "ca.WP: Palau Reial Major",
+     event: "Martin I enlarges the Plaça del Rei for tournaments",
+     place: "Plaça del Rei",
+     scene: "A SUMO wrestler shoves the houses back, and Martin I's square is wide enough for tournaments."}
+  - {year: 1428, peg: knife, confidence: high, source: "ca.WP: Història de Barcelona",
+     event: "The Candlemas earthquake kills about twenty-two people in Barcelona",
+     place: "Santa Maria del Mar",
+     scene: "A KNIFE of shock splits the rose window of Santa Maria del Mar during the Candlemas earthquake."}
+  - {year: 1440, peg: horse, confidence: high, source: "ca.WP: La Rambla",
+     event: "The Rambla stream is diverted north, outside the new walls",
+     place: "La Rambla",
+     scene: "A HORSE drags the Rambla stream north out of the city, and a dry path is left inside the walls."}
+  - {year: 1450, peg: lasso, confidence: high, source: "Search: UB history (3 Sep)",
+     event: "Alfonso V grants the privilege that founds the Estudi General, the University of Barcelona",
+     place: "Barcelona",
+     scene: "Alfonso V throws a LASSO around the city's schools and pulls them into one university."}
+  - {year: 1530, peg: mouse, confidence: medium, source: "ca.WP: Història de Barcelona",
+     event: "Plague kills about six thousand people in four months",
+     place: "Barcelona",
+     scene: "A MOUSE carries plague fleas from house to house, and six thousand die in four months."}
+  - {year: 1536, peg: match, confidence: high, source: "ca.WP: Universitat de Barcelona",
+     event: "The university's own building opens at the top of the Rambla",
+     place: "Canaletes",
+     scene: "A MATCH lights the lamps of the new university building at the top of the Rambla."}
+  - {year: 1559, peg: elbow, confidence: high, source: "Search: Scripta (UV), Universidad de Barcelona",
+     event: "The council and the doctors agree, and the University of Barcelona starts teaching",
+     place: "La Rambla",
+     scene: "An ELBOW nudges the doctors and consellers to shake hands, and the university opens its classes."}
+  - {year: 1583, peg: foam, confidence: disputed, source: "Search: city guide (1583); others (1581)",
+     event: "The Casa de Misericòrdia for poor children is founded",
+     place: "Carrer d'Elisabets",
+     scene: "Diego Pérez de Valdivia carries orphans in a big FOAM bath to the new house of mercy."}
+  - {year: 1589, peg: fob, confidence: medium, source: "Search: time.graphics (MHC); AHCB Espuche",
+     event: "Plague kills about eleven thousand; the deputies flee, the consellers stay",
+     place: "Barcelona",
+     scene: "The consellers stay to fight the plague, and one holds a watch FOB to time each death cart."}
+  - {year: 1593, peg: palm, confidence: medium, source: "ca.WP: Col·legi de Cordelles",
+     event: "Miquel de Cordelles builds the college for young nobles",
+     place: "La Rambla",
+     scene: "A PALM tree shades the gate of the new Cordelles college for noble boys."}
+  - {year: 1651, peg: wallet, confidence: high, source: "Search: Gimbernat (January)",
+     event: "Plague enters Barcelona and spreads through the city",
+     place: "Barcelona",
+     scene: "A WALLET of plague coins passes from hand to hand, and the city fills with the sick."}
+  - {year: 1702, peg: sun, confidence: high, source: "ca.WP: La Rambla",
+     event: "The first trees, two hundred eighty poplars, are planted on the Rambla",
+     place: "La Rambla",
+     scene: "The SUN shines on two hundred eighty young poplars planted along the Rambla."}
+world_refs:
+  - {year: 1145, event: "Plato of Tivoli translates Savasorda's book of areas in Barcelona", cell: western_europe_science_500_1500}
+  - {year: 1218, event: "Peter Nolasco founds the Mercedarians in Barcelona", cell: western_europe_religion_500_1500}
+  - {year: 1258, event: "James I lets Barcelona merchants settle trade disputes in their own court", cell: western_europe_economy_500_1500}
+  - {year: 1263, event: "Disputation of Barcelona", cell: western_europe_religion_500_1500}
+  - {year: 1285, event: "Peter III strikes the silver croat of Barcelona", cell: western_europe_economy_500_1500}
+  - {year: 1329, event: "First stone of Santa Maria del Mar", cell: western_europe_arts_500_1500}
+  - {year: 1384, event: "Santa Maria del Mar consecrated", cell: western_europe_arts_500_1500}
+  - {year: 1391, event: "Pogroms across Spain, the Call of Barcelona sacked", cell: western_europe_society_500_1500}
+  - {year: 1401, event: "Taula de Canvi city bank opens", cell: western_europe_economy_500_1500}
+  - {year: 1435, event: "Barcelona insurance ordinance", cell: western_europe_economy_500_1500}
+  - {year: 1443, event: "Lluis Dalmau's Virgin of the Councillors", cell: western_europe_arts_500_1500}
+  - {year: 1490, event: "Bermejo's Pieta for Canon Despla", cell: western_europe_arts_500_1500}
+  - {year: 1543, event: "Poems of Boscan and Garcilaso published in Barcelona", cell: western_europe_arts_1500_1800}
+  - {year: 1640, event: "Corpus de Sang riot starts the Catalan Revolt", cell: western_europe_politics_1500_1800}
+out_refs:
+  - {year: 1137, event: "Betrothal of Ramon Berenguer IV and Petronilla of Aragon", reason: "dynastic union"}
+  - {year: 1228, event: "James I holds the Corts in the Palau Reial Major for the Majorca campaign", reason: "royal Corts"}
+  - {year: 1365, event: "The Diputació del General settles its seat in Barcelona", reason: "Generalitat"}
+  - {year: 1410, event: "Martin I dies at the Valldonzella monastery", reason: "royal death"}
+  - {year: 1461, event: "Charles of Viana dies in Barcelona", reason: "royal death"}
+  - {year: 1493, event: "Six natives brought by Columbus are baptised in the cathedral", reason: "royal reception (unsure)"}
+  - {year: 1493, event: "Treaty of Barcelona returns Roussillon and Cerdanya", reason: "treaty"}
+  - {year: 1519, event: "Charles V holds a chapter of the Golden Fleece in the cathedral", reason: "royal ceremony"}
+  - {year: 1529, event: "Treaty of Barcelona between Charles V and Clement VII", reason: "treaty"}
+  - {year: 1535, event: "Charles V assembles the Tunis fleet at Barcelona", reason: "imperial campaign"}
+  - {year: 1599, event: "Philip III holds the Corts in Barcelona", reason: "royal Corts"}
+  - {year: 1641, event: "Pau Claris proclaims the Catalan Republic, then Louis XIII count of Barcelona", reason: "Generalitat"}
+  - {year: 1687, event: "The Mercè is declared patron of the diocese", reason: "diocesan act"}
+  - {year: 1701, event: "Philip V swears the Catalan constitutions in Barcelona", reason: "royal Corts"}
+  - {year: 1705, event: "Archduke Charles is proclaimed king as Charles III in Barcelona", reason: "royal ceremony"}
+  - {year: 1708, event: "Archduke Charles marries Elisabeth Christine at Santa Maria del Mar", reason: "royal wedding"}
+  - {year: 1713, event: "The Junta de Braços votes to resist Philip V", reason: "Catalan estates"}
