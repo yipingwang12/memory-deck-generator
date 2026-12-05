@@ -1,0 +1,693 @@
+# City: Carthage-Tunis x 1881 to 1955 (the French protectorate: French troops in Tunis, the Ville Nouvelle and the
+# Avenue Jules-Ferry, the trams and the TGM, the port canal, the hospitals and schools, the new suburb municipalities,
+# the cathedrals at Carthage and Tunis, the Jellaz trial, the Axis occupation and the Allied raids, the last council
+# reforms). DRAFT 2026-12-05.
+# Area: Greater Tunis (Tunis, Ariana, Ben Arous, Manouba governorates: Carthage, La Goulette, Sidi Bou Said, La Marsa,
+# Le Bardo, Hammam-Lif, Rades, Megrine). Utica, Kairouan, Bizerte and Zaghouan are OUT.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"); excavations at Carthage under science.
+# The bey's and the resident-general's national acts -> out_refs unless the city is the subject.
+# World-grid events -> world_refs (north_africa cells, world year kept).
+# Dates: memory pass + web check (18 of 45 searches; no unauthorised book copies).
+# Main sources: wikipedia.org (fr: Histoire de Tunis after Sebag, Maire de Tunis, Compagnie des tramways de Tunis,
+# church, hospital, school and suburb articles; en: Timeline of Tunis, Tunis, Tunis Grand Prix, Farhat Hached),
+# entreprises-coloniales.fr (tram reports), webdo.tn, FRUS 1952-54, IRMC, Spectator archive.
+# A work -> its first public appearance (opening, premiere, publication).
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1881, peg: foot, confidence: medium, source: "Spectator 15 Oct 1881; search: entry 12 Oct",
+     event: "French troops march into the city of Tunis and occupy it",
+     place: "Bab El Bhar",
+     scene: "A French army FOOT stamps through the Bab El Bhar gate in October, and the troops occupy Tunis itself."}
+  - {year: 1881, peg: foot, confidence: high, source: "fr.WP: Bab Saadoun",
+     event: "The one-arch Bab Saadoun gate is replaced by a new gate with three arches",
+     scene: "A giant FOOT kicks down the narrow Bab Saadoun arch, and masons raise a wider gate with three arches."}
+  - {year: 1881, peg: foot, confidence: high, source: "fr.WP: Bab El Khadra",
+     event: "The arch of the Bab El Khadra gate is made wider for traffic",
+     scene: "A carter's FOOT shoves the stones of Bab El Khadra apart until the arch is wide enough for carts."}
+  - {year: 1882, peg: oven, confidence: high, source: "fr.WP: Maire de Tunis (October)",
+     event: "A French receiver takes control of the Tunis municipal finances",
+     place: "the municipality, Tunis medina",
+     scene: "A French receiver locks the Tunis city cash box inside an OVEN and keeps the only key."}
+  - {year: 1883, peg: foam, confidence: high, source: "fr.WP: Maire de Tunis (31 October decree)",
+     event: "A beylical decree sets the Tunis municipal council at seventeen members, eight of them Europeans",
+     scene: "Seventeen councillors climb out of a tub of FOAM onto the Tunis council benches, and eight are Europeans."}
+  - {year: 1884, peg: fairy, confidence: medium, source: "webdo.tn: La Goulette commune (10 June)",
+     event: "La Goulette becomes a municipality, the first commune of the northern suburbs",
+     scene: "A FAIRY taps La Goulette's harbour with her wand, and the port town becomes the first suburb commune."}
+  - {year: 1885, peg: waffle, confidence: high, source: "fr.WP: Histoire de Tunis; Maire de Tunis",
+     event: "Mohamed Asfouri becomes both Cheikh El Medina and president of the Tunis municipality",
+     scene: "Mohamed Asfouri balances two hats on one WAFFLE: the old Cheikh El Medina and the new municipal president."}
+  - {year: 1885, peg: waffle, confidence: high, source: "fr.WP: Maire de Tunis (10 June)",
+     event: "Appointment by decree replaces the election of the Tunisian councillors of Tunis",
+     scene: "The ballot box of the Tunis council is pressed flat in a WAFFLE iron, and the bey's decree now names the councillors."}
+  - {year: 1892, peg: piano, confidence: medium, source: "fr.WP: Avenue Habib-Bourguiba (1890-1892); en.WP Timeline",
+     event: "The French consulate on the Marine avenue is enlarged with two wings and a ballroom as the Residence",
+     scene: "Workmen push a grand PIANO into the new ballroom, and the old French consulate grows two wings and becomes the Residence."}
+  - {year: 1893, peg: palm, confidence: high, source: "fr.WP: Sidi Bou Saïd",
+     event: "Sidi Bou Said becomes a municipality and takes the saint's name",
+     scene: "A PALM tree on the cliff top is crowned with a town sign: the village becomes the municipality of Sidi Bou Said."}
+  - {year: 1899, peg: pipe, confidence: high, source: "fr.WP: Hammam Lif (9 March decree)",
+     event: "Hammam-Lif becomes a municipality",
+     scene: "Hot spring steam whistles out of a PIPE and writes Hammam-Lif's name on the first municipal register."}
+  - {year: 1901, peg: soda, confidence: medium, source: "en.WP: Timeline of Tunis (Britannica 1910)",
+     event: "The Palais de Justice of Tunis is built",
+     scene: "A judge cools his first verdict with a SODA on the steps of the newly built Tunis Palais de Justice."}
+  - {year: 1902, peg: sun, confidence: high, source: "fr.WP: Maire de Tunis",
+     event: "Sadok Ghileb becomes Cheikh El Medina of Tunis",
+     scene: "The noon SUN lights Sadok Ghileb's chain of office as he becomes Cheikh El Medina of Tunis."}
+  - {year: 1908, peg: sofa, confidence: high, source: "fr.WP: Ariana (1 July)",
+     event: "Ariana becomes a municipality",
+     scene: "Ariana's rose growers sit on a garden SOFA and sign the papers that make the village a municipality."}
+  - {year: 1909, peg: soap, confidence: high, source: "fr.WP: Le Bardo (8 May)",
+     event: "Le Bardo becomes a municipality",
+     scene: "A palace servant scrubs a fresh municipal sign with SOAP and nails it on the Bardo gate: Le Bardo is a commune."}
+  - {year: 1909, peg: soap, confidence: high, source: "fr.WP: Ezzahra (10 September)",
+     event: "Saint-Germain, now Ezzahra, becomes a municipality",
+     scene: "Beach settlers blow SOAP bubbles that spell Saint-Germain, the new seaside municipality south of Tunis."}
+  - {year: 1912, peg: tongue, confidence: high, source: "fr.WP: Affaire du Djellaz (30 June verdict)",
+     event: "The criminal court of Tunis gives its verdict on the Jellaz rioters and condemns seven to death",
+     place: "the Tunis court",
+     scene: "At two in the morning a judge's TONGUE reads out the Jellaz verdict: seven men are condemned to death."}
+  - {year: 1912, peg: tongue, confidence: high, source: "fr.WP: Affaire du Djellaz (26 October)",
+     event: "Two Jellaz convicts, El Guettari and Djardjar, are executed in public at Bab Saadoun",
+     place: "Bab Saadoun square",
+     scene: "The guillotine's blade falls like a steel TONGUE on Bab Saadoun square, and El Guettari and Djardjar die."}
+  - {year: 1912, peg: tongue, confidence: high, source: "fr.WP: La Marsa",
+     event: "La Marsa becomes a municipality",
+     scene: "A long TONGUE of beach at La Marsa is drawn on the map as a new municipality, beside the bey's summer palace."}
+  - {year: 1912, peg: tongue, confidence: high, source: "fr.WP: Maire de Tunis",
+     event: "Mustapha Dinguizli becomes Cheikh El Medina of Tunis",
+     scene: "Mustapha Dinguizli speaks his oath with a careful TONGUE and becomes Cheikh El Medina of Tunis."}
+  - {year: 1915, peg: doll, confidence: high, source: "fr.WP: Maire de Tunis",
+     event: "Khelil Bouhageb becomes Cheikh El Medina of Tunis",
+     scene: "A DOLL in a chechia is set on the city chair, and Khelil Bouhageb takes it as Cheikh El Medina."}
+  - {year: 1919, peg: tuba, confidence: high, source: "fr.WP: Carthage (15 June decree)",
+     event: "Carthage becomes a municipality by beylical decree",
+     scene: "A TUBA sounds over the Byrsa hill as the beylical decree makes Carthage a municipality."}
+  - {year: 1926, peg: nacho, confidence: high, source: "fr.WP: Maire de Tunis",
+     event: "Chedly El Okby becomes Cheikh El Medina of Tunis",
+     scene: "Chedly El Okby is sworn in as Cheikh El Medina over a plate of NACHO chips in the municipal hall."}
+  - {year: 1932, peg: moon, confidence: high, source: "fr.WP: Maire de Tunis",
+     event: "Ali Sakkat becomes Cheikh El Medina of Tunis",
+     scene: "A crescent MOON hangs over the medina roofs the night Ali Sakkat becomes Cheikh El Medina."}
+  - {year: 1934, peg: hammer, confidence: high, source: "fr.WP: Maire de Tunis",
+     event: "Abdeljelil Zaouche becomes Cheikh El Medina of Tunis",
+     scene: "Abdeljelil Zaouche strikes the council bell with a HAMMER on his first day as Cheikh El Medina."}
+  - {year: 1935, peg: mill, confidence: high, source: "fr.WP: Maire de Tunis; en.WP Rachidia",
+     event: "Mustapha Sfar becomes Cheikh El Medina of Tunis",
+     scene: "Mustapha Sfar turns a city MILL wheel that grinds out his new title, Cheikh El Medina of Tunis."}
+  - {year: 1937, peg: mug, confidence: medium, source: "fr.WP: Evenements du 9 avril 1938; La Presse",
+     event: "Abdelaziz Thaalbi comes back to Tunis from exile and crowds give him a triumphal welcome",
+     scene: "Crowds in Tunis raise a MUG of mint tea to Thaalbi, the Destour founder home from exile."}
+  - {year: 1939, peg: map, confidence: high, source: "fr.WP: Bab El Bhar",
+     event: "The Bab El Bhar gate is cleared of the buildings around it",
+     scene: "A town planner's MAP shows only the arch of Bab El Bhar; workmen tear down the shops that hid it."}
+  - {year: 1941, peg: radio, confidence: high, source: "fr.WP: Maire de Tunis",
+     event: "Mohamed Saadallah becomes Cheikh El Medina of Tunis",
+     scene: "A war RADIO crackles in the municipal hall as Mohamed Saadallah becomes Cheikh El Medina."}
+  - {year: 1942, peg: rhino, confidence: high, source: "fr.WP: Maire de Tunis",
+     event: "Aziz Djellouli becomes Cheikh El Medina of Tunis",
+     scene: "A RHINO charges into the council room, and Aziz Djellouli takes over the city in the year of occupation."}
+  - {year: 1942, peg: rhino, confidence: high, source: "fr.WP: La Manouba (23 July decree)",
+     event: "La Manouba becomes a municipality",
+     scene: "A RHINO grazing among the Manouba palaces is chased off, and the gardens become a municipality."}
+  - {year: 1942, peg: rhino, confidence: high, source: "en.WP: History of the Jews in Tunisia (23 Nov)",
+     event: "German occupiers arrest Moises Borgel, president of the Tunis Jewish community, and other leaders",
+     scene: "German soldiers ride an armoured RHINO into the Hara and drag away Moises Borgel and the community leaders."}
+  - {year: 1942, peg: rhino, confidence: medium, source: "fr.WP: Histoire de Tunis (Sebag)",
+     event: "Allied air raids on Tunis begin; in the campaign they kill several hundred people, most in the European town",
+     place: "port, station and European town",
+     scene: "An Allied bomber shaped like a RHINO drops bombs on the Tunis port and station, and houses near them burn."}
+  - {year: 1943, peg: ram, confidence: high, source: "fr.WP: Histoire de Tunis; Compagnie des tramways",
+     event: "Bombs destroy the La Goulette power station, and the Tunis trams almost stop",
+     place: "La Goulette",
+     scene: "A RAM butts the La Goulette power station into rubble, and the Tunis trams go dark."}
+  - {year: 1943, peg: ram, confidence: high, source: "en.WP: Tunis; Tunisian campaign (20 May)",
+     event: "Allied armies hold a victory parade on the Avenue Jules-Ferry",
+     scene: "A RAM with ribbons on its horns leads the Allied victory parade down the Avenue Jules-Ferry."}
+  - {year: 1943, peg: ram, confidence: high, source: "fr.WP: Maire de Tunis",
+     event: "Chedly Haider becomes Cheikh El Medina of Tunis and keeps the post to independence",
+     scene: "Chedly Haider rides a RAM up to the municipal hall and stays Cheikh El Medina to independence."}
+  - {year: 1945, peg: railway, confidence: high, source: "fr.WP: Maire de Tunis (15 September)",
+     event: "A decree gives Tunis an elected council of eighteen Tunisian and eighteen French members",
+     scene: "A RAILWAY ticket machine prints two equal rows of seats: eighteen Tunisian and eighteen French councillors."}
+  - {year: 1947, peg: rock, confidence: high, source: "en.WP: Al-Zaytuna Mosque (5 December)",
+     event: "Thousands demonstrate at the Zaytuna mosque against the UN partition of Palestine",
+     scene: "Six thousand protesters pile ROCK upon rock around the Zaytuna and shout against the partition of Palestine."}
+  - {year: 1953, peg: llama, confidence: high, source: "fr.WP: Maire de Tunis (12 March decree)",
+     event: "A decree raises the Tunis municipal council to forty members",
+     scene: "Forty councillors ride into the Tunis council hall on one patient LLAMA."}
+  - {year: 1953, peg: llama, confidence: high, source: "FRUS 1952-54 vol XI: Tunis telegram 2 May",
+     event: "Gunmen kill Chadly Kastalli, second vice-president of the Tunis municipal council",
+     scene: "A LLAMA spits at the gun, too late: Chadly Kastalli, vice-president of the Tunis council, is shot dead."}
+  - {year: 1953, peg: llama, confidence: medium, source: "en.WP: Timeline of Tunis; FRUS 1952-54",
+     event: "Nationalists boycott the municipal elections in Tunis",
+     scene: "A LLAMA eats every ballot paper outside the Tunis polling station: the nationalists boycott the vote."}
+  - {year: 1954, peg: lawyer, confidence: high, source: "fr.WP: Maire de Tunis (4 March)",
+     event: "The Tunis municipal council grows to forty-two members",
+     scene: "A LAWYER reads the new decree and adds two chairs: the Tunis council now has forty-two members."}
+  - {year: 1955, peg: lily, confidence: high, source: "fr.WP: Farhat Hached (1955, Kasbah mausoleum)",
+     event: "Farhat Hached's body is brought to a mausoleum in the Kasbah of Tunis",
+     scene: "A white LILY is laid on Farhat Hached's coffin as it enters the new mausoleum in the Kasbah."}
+  # science
+  - {year: 1882, peg: oven, confidence: high, source: "webdo.tn: TRH (26 June)",
+     event: "The Tunis–Rades–Hammam-Lif railway opens to the southern suburbs",
+     scene: "A steam engine with an OVEN for a boiler pulls the first train from Tunis to Rades and Hammam-Lif."}
+  - {year: 1883, peg: foam, confidence: high, source: "en.WP: Hammam-Lif",
+     event: "Captain De Prudhomme finds the ruins of an ancient synagogue at Hammam-Lif",
+     scene: "A French captain digs his garden and FOAM of sand slides off a mosaic floor: an ancient synagogue."}
+  - {year: 1887, peg: fox, confidence: high, source: "fr.WP: Histoire de Tunis (Sebag)",
+     event: "The first horse trams run round the medina and from Bab El Bhar to the Marine",
+     scene: "A FOX trots ahead of the first horse tram as it rolls from Bab El Bhar down to the Marine."}
+  - {year: 1888, peg: fife, confidence: high, source: "fr.WP: Histoire de Tunis; Lac de Tunis",
+     event: "The Batignolles company starts to dig a ship channel across the Lake of Tunis",
+     scene: "A dredger plays a FIFE as its buckets cut the first metres of the ship channel across the Lake of Tunis."}
+  - {year: 1890, peg: bees, confidence: high, source: "fr.WP: Hopital Habib-Thameur (18 Dec)",
+     event: "Italian doctors open a hospital in the Ben Ayed palace in Halfaouine",
+     place: "Halfaouine",
+     scene: "BEES buzz in the Ben Ayed palace garden as Italian doctors open their first hospital in Halfaouine."}
+  - {year: 1891, peg: boot, confidence: medium, source: "fr.WP: Parc du Belvedere (garden of the year before)",
+     event: "The Tunis trial garden is set up to grow plants for the city",
+     place: "the jardin d'essais",
+     scene: "A gardener's BOOT presses the first seedlings into the new Tunis trial garden."}
+  - {year: 1894, peg: bear, confidence: high, source: "fr.WP: Histoire de Tunis",
+     event: "The Marine tram line is extended to the new port",
+     scene: "A BEAR pulls the Marine horse tram the last stretch to the new port quay."}
+  - {year: 1896, peg: peach, confidence: high, source: "fr.WP: Histoire de Tunis",
+     event: "A tram line opens from Bab El Bhar to Bab El Khadra",
+     scene: "A PEACH rolls along the new rails from Bab El Bhar to Bab El Khadra, the first tram to that gate."}
+  - {year: 1897, peg: pig, confidence: high, source: "fr.WP: Hopital Charles-Nicolle (9 June)",
+     event: "The French civil hospital, later Charles-Nicolle hospital, is founded at Bab Saadoun",
+     place: "Bab Saadoun",
+     scene: "A PIG in a nurse's cap guards the door of the new French civil hospital at Bab Saadoun."}
+  - {year: 1899, peg: pipe, confidence: high, source: "fr.WP: Hopital Habib-Thameur (21 May)",
+     event: "The first stone of the new Italian hospital is laid at Bab El Fellah",
+     scene: "A mason taps the first stone of the Italian hospital at Bab El Fellah with a lead PIPE."}
+  - {year: 1899, peg: pipe, confidence: high, source: "fr.WP: Musee national de Carthage",
+     event: "The Saint-Louis museum at Carthage is renamed the Lavigerie museum",
+     place: "Byrsa hill",
+     scene: "A White Father blows a PIPE of incense and paints Lavigerie's name over the Saint-Louis museum door."}
+  - {year: 1900, peg: sauce, confidence: high, source: "fr.WP: Histoire de Tunis",
+     event: "Three new tram lines open, to the slaughterhouse, the Belvedere and Bab Saadoun",
+     scene: "A tram driver pours SAUCE on three new rail lines that run to the slaughterhouse, the Belvedere and Bab Saadoun."}
+  - {year: 1900, peg: sauce, confidence: high, source: "fr.WP: Histoire de Tunis",
+     event: "A power station is built at Bab Saadoun for the trams",
+     scene: "A pot of SAUCE boils on the first dynamo of the Bab Saadoun power station that feeds the trams."}
+  - {year: 1900, peg: sauce, confidence: high, source: "entreprises-coloniales: Tramways de Tunis",
+     event: "The Tunis tram network changes to electric traction",
+     scene: "A spark jumps from the wire into a SAUCE pan on the tram roof: Tunis trams now run on electricity."}
+  - {year: 1900, peg: sauce, confidence: high, source: "fr.WP: Avenue Habib-Bourguiba",
+     event: "The Avenue de la Marine is renamed Avenue Jules-Ferry",
+     scene: "A painter dips his brush in tomato SAUCE and writes Avenue Jules-Ferry over the old Marine avenue sign."}
+  - {year: 1900, peg: sauce, confidence: high, source: "fr.WP: Hopital Habib-Thameur (15 March)",
+     event: "The new Italian hospital opens at Bab El Fellah",
+     scene: "Italian nurses serve SAUCE over pasta to the first patients of the new Bab El Fellah hospital."}
+  - {year: 1901, peg: soda, confidence: high, source: "fr.WP: Thermes d'Antonin",
+     event: "The Antonine Baths at Carthage are listed as a historic monument",
+     scene: "An inspector puts a SODA bottle seal on the Antonine Baths: they are now a listed monument."}
+  - {year: 1904, peg: sewer, confidence: high, source: "fr.WP: Institut Pasteur de Tunis; Place Pasteur",
+     event: "The Pasteur Institute moves into its neo-Moorish building by Raphael Guy on the Place Pasteur",
+     scene: "Raphael Guy builds the neo-Moorish Pasteur Institute over a SEWER, and the lab moves to Place Pasteur."}
+  - {year: 1905, peg: seal, confidence: high, source: "fr.WP: La Goulette",
+     event: "The tram company gets leave to build a thermal power station at La Goulette",
+     scene: "A SEAL balances a coal lump on its nose at La Goulette, the site of the new power station."}
+  - {year: 1907, peg: ski, confidence: high, source: "fr.WP: Hopital Habib-Thameur",
+     event: "The Italian hospital takes the name of Giuseppe Garibaldi",
+     scene: "Garibaldi in his red shirt arrives on a SKI and writes his name over the Italian hospital door."}
+  - {year: 1908, peg: sofa, confidence: high, source: "entreprises-coloniales: CGFT 1909 report (June)",
+     event: "The electric TGM railway opens from Tunis to La Goulette, Carthage and La Marsa",
+     scene: "Bathers ride an electric SOFA on rails from Tunis across the lake to La Goulette, Carthage and La Marsa."}
+  - {year: 1908, peg: sofa, confidence: high, source: "fr.WP: Compagnie des tramways de Tunis",
+     event: "Tram lines are extended from the Belvedere to Ariana and from Bab Saadoun to the Bardo and La Manouba",
+     scene: "A SOFA on tram wheels carries families out past the Belvedere to Ariana, and past Bab Saadoun to the Bardo."}
+  - {year: 1908, peg: sofa, confidence: high, source: "fr.WP: Histoire de Tunis; La Goulette",
+     event: "The La Goulette power station starts work",
+     scene: "A stoker sleeps on a SOFA beside the boilers as the La Goulette power station lights its first lamps."}
+  - {year: 1909, peg: soap, confidence: medium, source: "Search: La Tunisie Medicale (Nicolle, hygiene office)",
+     event: "Charles Nicolle directs the Tunis municipal hygiene office and isolates the sick at the La Rabta lazaret",
+     place: "La Rabta",
+     scene: "Nicolle scrubs every patient with SOAP at the La Rabta lazaret as head of the Tunis hygiene office."}
+  - {year: 1920, peg: nose, confidence: high, source: "en.WP: Tunis-Carthage International Airport",
+     event: "The first seaplane base in Tunisia opens on the Lake of Tunis",
+     scene: "A seaplane lands on the Lake of Tunis on its NOSE float, at the first seaplane base of the country."}
+  - {year: 1924, peg: hanger, confidence: high, source: "fr.WP: Carthage",
+     event: "The marine research station at Salammbo is founded, now the national sea institute",
+     place: "Salammbo",
+     scene: "A fish skeleton hangs on a coat HANGER in the new Salammbo marine station beside the Punic ports."}
+  - {year: 1925, peg: nail, confidence: high, source: "fr.WP: Tophet de Carthage",
+     event: "Kelsey and Harden make the first American dig at the tophet of Carthage",
+     place: "Salammbo",
+     scene: "Kelsey and Harden NAIL a string grid over the tophet and dig the first American trench."}
+  - {year: 1926, peg: nacho, confidence: high, source: "fr.WP: Histoire de Tunis",
+     event: "Air Union opens a seaplane line from Antibes by Ajaccio to Tunis",
+     scene: "A seaplane drops a NACHO tray of mail on the Lake of Tunis at the end of the new line from Antibes."}
+  - {year: 1929, peg: knob, confidence: high, source: "fr.WP: Histoire de Tunis",
+     event: "Seaplane lines open from Tunis to Marignane and to Rome",
+     scene: "A pilot turns the throttle KNOB, and seaplanes leave the Lake of Tunis for Marignane and Rome."}
+  - {year: 1930, peg: mouse, confidence: high, source: "fr.WP: Histoire de Tunis",
+     event: "The first two bus lines start, to Franceville and Mutuelleville and to Montfleury",
+     scene: "A MOUSE drives the first Tunis bus up to Mutuelleville, and a second mouse drives one to Montfleury."}
+  - {year: 1931, peg: moth, confidence: high, source: "fr.WP: La Manouba (1 July)",
+     event: "The Razi psychiatric hospital opens at La Manouba",
+     scene: "A MOTH circles the lamp of the first ward of the Razi psychiatric hospital at La Manouba."}
+  - {year: 1934, peg: hammer, confidence: high, source: "fr.WP: Tophet de Carthage (1934-1936)",
+     event: "Father Lapeyre digs a plot beside the tophet",
+     scene: "Father Lapeyre swings a HAMMER on the plot next to the tophet and fills crates with urns and stelae."}
+  - {year: 1936, peg: match, confidence: medium, source: "fr.WP: Institut Pasteur de Tunis",
+     event: "Charles Nicolle dies in Tunis, and his grave is in the Pasteur Institute",
+     scene: "A lit MATCH flickers out over Charles Nicolle's grave in the garden of the Tunis Pasteur Institute."}
+  - {year: 1938, peg: movie, confidence: medium, source: "en.WP: Tunis-Carthage airport (1938; 1940 also given)",
+     event: "The El Aouina airfield opens for the Paris–Tunis air route",
+     place: "El Aouina",
+     scene: "A MOVIE camera films the first airliner from Paris landing on the new El Aouina airfield."}
+  - {year: 1938, peg: movie, confidence: high, source: "fr.WP: Hopital Habib-Thameur (9 May)",
+     event: "The first stone of an extension of the Garibaldi hospital is laid",
+     scene: "A MOVIE crew films the first stone of the larger Garibaldi hospital at Bab El Fellah."}
+  - {year: 1944, peg: warrior, confidence: high, source: "fr.WP: Hopital Habib-Thameur (25 May, 6 June)",
+     event: "The French state takes over the Garibaldi hospital and renames it the Liberation hospital",
+     scene: "A Free French WARRIOR tears Garibaldi's name off the hospital and nails up Hopital de la Liberation."}
+  - {year: 1944, peg: warrior, confidence: high, source: "fr.WP: Thermes d'Antonin (1944-1956)",
+     event: "Gilbert Charles-Picard starts to clear and consolidate the Antonine Baths",
+     scene: "A WARRIOR from Picard's team shovels the sand off the Antonine Baths and props up the walls."}
+  - {year: 1946, peg: roach, confidence: high, source: "fr.WP: Hopital Charles-Nicolle",
+     event: "The French civil hospital is renamed Charles-Nicolle hospital",
+     scene: "A ROACH runs off the old sign as the French civil hospital takes the name of Charles Nicolle."}
+  - {year: 1947, peg: rock, confidence: high, source: "fr.WP: Tophet de Carthage; Musee de Carthage",
+     event: "Pierre Cintas finds the 'Cintas chapel' deposit in the tophet",
+     scene: "Cintas lifts a ROCK in the tophet and finds a small chapel of urns and pots under it."}
+  - {year: 1951, peg: wallet, confidence: high, source: "fr.WP: Thermes d'Antonin",
+     event: "A building thought to be a schola is dug out near the Antonine Baths",
+     scene: "A digger finds a Roman WALLET in a room near the Antonine Baths, and he calls the room a schola."}
+  - {year: 1952, peg: lion, confidence: high, source: "fr.WP: Thermes d'Antonin",
+     event: "The underground chapel of Asterius is rebuilt in the Antonine Baths park",
+     scene: "A stone LION from the Asterius chapel is carried into the Antonine Baths park, and the chapel is rebuilt."}
+  # religion
+  - {year: 1881, peg: foot, confidence: high, source: "fr.WP: Cathedrale Saint-Vincent-de-Paul (7 Nov)",
+     event: "Lavigerie lays the first stone of a pro-cathedral on the Marine avenue",
+     scene: "Lavigerie sets his FOOT on the first stone of the pro-cathedral on the Marine avenue."}
+  - {year: 1884, peg: fairy, confidence: high, source: "fr.WP: Eglise Sainte-Croix de Tunis",
+     event: "Fire breaks out in the Sainte-Croix church in the medina",
+     scene: "A careless FAIRY drops her candle, and fire runs through the Sainte-Croix church in the medina."}
+  - {year: 1890, peg: bees, confidence: high, source: "fr.WP: Cathedrale Saint-Vincent-de-Paul (19 May)",
+     event: "Lavigerie lays the first stone of the new Saint-Vincent-de-Paul cathedral",
+     scene: "BEES swarm on the stone that Lavigerie lays for the new cathedral of Saint Vincent de Paul."}
+  - {year: 1892, peg: piano, confidence: high, source: "fr.WP: Cathedrale Saint-Vincent-de-Paul (1 Sept)",
+     event: "Work begins on the Saint-Vincent-de-Paul cathedral",
+     place: "the old Saint-Antoine cemetery",
+     scene: "A PIANO is rolled off the old Saint-Antoine cemetery, and the cathedral builders start to dig."}
+  - {year: 1892, peg: piano, confidence: high, source: "en.WP: Acropolium of Carthage",
+     event: "Cardinal Lavigerie is buried in the Saint-Louis cathedral at Carthage",
+     scene: "Lavigerie's coffin rides on a black PIANO into the Saint-Louis cathedral and is buried there."}
+  - {year: 1894, peg: bear, confidence: high, source: "fr.WP: Mosquee Zitouna; en.WP Al-Zaytuna Mosque",
+     event: "The Zaytuna mosque gets a new minaret in the Almohad style",
+     scene: "A BEAR climbs the new Zaytuna minaret, carved like the Almohad tower of the Kasbah mosque."}
+  - {year: 1898, peg: beehive, confidence: high, source: "fr.WP: Eglise Saint-Augustin-et-Saint-Fidele",
+     event: "Maltese Augustinian friars take over the parish church of La Goulette",
+     scene: "Maltese friars carry a BEEHIVE into the La Goulette church as they take the parish."}
+  - {year: 1901, peg: soda, confidence: high, source: "fr.WP: Eglise anglicane Saint-Georges (February)",
+     event: "The Anglican church of St George is consecrated on the old Protestant cemetery",
+     place: "Bab Carthagena",
+     scene: "The bishop of Gibraltar toasts with a SODA as he consecrates St George's on the old Protestant cemetery."}
+  - {year: 1901, peg: soda, confidence: high, source: "fr.WP: Eglise orthodoxe Saint-Georges (7 January)",
+     event: "The Greek Orthodox church of St George, with onion domes, opens",
+     scene: "SODA bubbles rise like the onion domes of the new Greek Orthodox church of St George."}
+  - {year: 1910, peg: dice, confidence: high, source: "fr.WP: Cathedrale Saint-Vincent-de-Paul",
+     event: "Louis Queyrel finishes the two towers of the Saint-Vincent-de-Paul cathedral",
+     scene: "Queyrel throws a DICE to the top of each new tower, and the cathedral loses its wooden belfries."}
+  - {year: 1911, peg: tattoo, confidence: medium, source: "fr.WP: Eglise Sainte-Jeanne-d'Arc de Tunis",
+     event: "The church of Sainte-Jeanne-d'Arc is built",
+     place: "rue de l'Angola",
+     scene: "Joan of Arc with a sword TATTOO guards the door of the new church that bears her name."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "fr.WP: Eglise Saint-Joseph de Tunis (8 Feb)",
+     event: "The first stone of the Saint-Joseph chapel is laid in Little Sicily",
+     place: "Little Sicily",
+     scene: "A Sicilian mason with a TATTOO of Saint Joseph lays the chapel's first stone in Little Sicily."}
+  - {year: 1913, peg: tomb, confidence: high, source: "fr.WP: Eglise Saint-Joseph de Tunis (13 April)",
+     event: "Archbishop Combes blesses the new Saint-Joseph chapel",
+     place: "Little Sicily",
+     scene: "Archbishop Combes sprinkles holy water on a TOMB-cold floor and blesses the Saint-Joseph chapel."}
+  - {year: 1926, peg: nacho, confidence: high, source: "fr.WP: Institut des belles lettres arabes (18 Nov)",
+     event: "The White Fathers found the study centre that becomes the Institute of Arab Letters (IBLA)",
+     scene: "A White Father shares a NACHO with his Arabic teacher on the first day of the IBLA study centre."}
+  - {year: 1927, peg: ink, confidence: medium, source: "fr.WP: La Marsa",
+     event: "The Keren Yeshua synagogue is founded at La Marsa",
+     scene: "A rabbi writes the name Keren Yeshua in INK over the door of the new La Marsa synagogue."}
+  - {year: 1931, peg: moth, confidence: high, source: "en.WP: Hajjamine Mosque",
+     event: "Ahmed Ben Lamine restores the Hajjamine mosque in the medina",
+     scene: "A MOTH flies out of the dusty prayer hall as Ben Lamine restores the Hajjamine mosque."}
+  - {year: 1933, peg: mummy, confidence: high, source: "fr.WP: Grande synagogue de Tunis (June)",
+     event: "Work begins on the Great Synagogue of Tunis by Victor Valensi",
+     scene: "A MUMMY-wrapped scaffold rises as work begins on Victor Valensi's Great Synagogue."}
+  - {year: 1935, peg: mill, confidence: high, source: "en.WP: El Omrane Mosque",
+     event: "The El Omrane mosque is built for the new district",
+     scene: "A MILL in the new El Omrane district grinds stone for its own new mosque."}
+  - {year: 1941, peg: radio, confidence: high, source: "fr.WP: Eglise Saint-Joseph de Tunis (14 June)",
+     event: "The new Saint-Joseph church opens in Little Sicily",
+     scene: "A wartime RADIO broadcasts the bells as the new Saint-Joseph church opens in Little Sicily."}
+  - {year: 1954, peg: lawyer, confidence: high, source: "fr.WP: Eglise Saint-Augustin-et-Saint-Fidele",
+     event: "The La Goulette church takes Saint Augustine as a second patron",
+     scene: "A LAWYER adds Saint Augustine's name to the La Goulette church deed for his sixteen-hundredth birthday."}
+  - {year: 1955, peg: lily, confidence: high, source: "fr.WP: Eglise Saint-Joseph de Tunis",
+     event: "The Saint-Joseph church gets its bell tower",
+     scene: "A bell shaped like a LILY is hung in the new tower of the Saint-Joseph church."}
+  # arts
+  - {year: 1882, peg: oven, confidence: high, source: "fr.WP: Le Bardo (7 Nov decree)",
+     event: "A beylical decree creates the national museum at the Bardo",
+     scene: "The bey's scribe bakes the museum decree in an OVEN, and the Bardo museum is born."}
+  - {year: 1885, peg: waffle, confidence: high, source: "fr.WP: Bibliotheque nationale de Tunisie (8 March)",
+     event: "A decree founds the French Library, now the National Library of Tunisia",
+     scene: "A librarian stacks Tissot's books on a WAFFLE stand, the first shelf of the new French Library."}
+  - {year: 1899, peg: pipe, confidence: medium, source: "fr.WP: Avenue Habib-Bourguiba (1899-1956); 1911 also given",
+     event: "A statue of Jules Ferry goes up on the Place d'Afrique",
+     scene: "Jules Ferry in bronze smokes a PIPE on his new plinth at the head of the avenue."}
+  - {year: 1900, peg: sauce, confidence: high, source: "fr.WP: Le Bardo (Sebag)",
+     event: "The Arab collections of the museum go on show in Mahmoud Bey's palace at the Bardo",
+     scene: "A curator ladles SAUCE into Hafsid bowls in Mahmoud Bey's palace, the new Arab art rooms."}
+  - {year: 1901, peg: soda, confidence: high, source: "fr.WP: Parc du Belvedere (September)",
+     event: "A neo-Moorish casino opens at the entrance of the Belvedere park",
+     scene: "Gamblers clink SODA glasses at the new neo-Moorish casino at the Belvedere gate."}
+  - {year: 1908, peg: sofa, confidence: high, source: "en.WP: Tunis (October)",
+     event: "The Omnia Pathe, the first cinema of Tunis, opens",
+     scene: "Viewers sink into a velvet SOFA at the Omnia Pathe, the first cinema in Tunis."}
+  - {year: 1909, peg: soap, confidence: high, source: "fr.WP: Theatre municipal de Tunis",
+     event: "The first Municipal Theatre hall is pulled down for a larger one",
+     scene: "A stagehand pours SOAP on the old seats and slides them out as the first theatre hall is pulled down."}
+  - {year: 1910, peg: dice, confidence: high, source: "fr.WP: Bibliotheque nationale de Tunisie",
+     event: "Part of the library moves into the old El Attarine barracks",
+     place: "souk El Attarine",
+     scene: "A librarian throws a DICE and the book carts roll into the old El Attarine barracks."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "fr.WP: Theatre municipal de Tunis (4 January)",
+     event: "The Municipal Theatre reopens in Lucien Woog's new hall",
+     scene: "An actress with a rose TATTOO opens Lucien Woog's new hall of the Municipal Theatre."}
+  - {year: 1915, peg: doll, confidence: high, source: "fr.WP: Sidi Bou Said (28 August decree)",
+     event: "A decree protects Sidi Bou Said and fixes its blue and white colours",
+     scene: "A DOLL in blue and white is set on every door: the decree protects Sidi Bou Said's colours."}
+  - {year: 1922, peg: nun, confidence: medium, source: "en.WP: Ennejma Ezzahra (built 1912-1922)",
+     event: "Baron d'Erlanger finishes his palace Ennejma Ezzahra at Sidi Bou Said",
+     scene: "A NUN tunes the oud in Baron d'Erlanger's finished palace, Ennejma Ezzahra."}
+  - {year: 1925, peg: nail, confidence: medium, source: "WP: Elie-Jean Vezien (1925); kapitalis",
+     event: "A statue of Cardinal Lavigerie is put up at Bab El Bhar",
+     scene: "Workmen NAIL Cardinal Lavigerie's bronze statue to its base in front of Bab El Bhar."}
+  - {year: 1928, peg: knife, confidence: medium, source: "fr.WP: Villa Baizeau (1928; design 1929 also)",
+     event: "Le Corbusier designs the Villa Baizeau at Carthage, his only Tunisian work",
+     scene: "Le Corbusier cuts concrete slabs with a KNIFE and stacks them into the Villa Baizeau at Carthage."}
+  - {year: 1929, peg: knob, confidence: high, source: "fr.WP: Place Pasteur",
+     event: "A statue of Paul Cambon is unveiled",
+     place: "Place Pasteur",
+     scene: "Paul Cambon's bronze hand turns a door KNOB as his statue is unveiled near the Belvedere."}
+  - {year: 1931, peg: moth, confidence: high, source: "fr.WP: Avenue Habib-Bourguiba (Sebag)",
+     event: "Le Colisee, with arcades, a cafe and a cinema, is built on the avenue",
+     scene: "A MOTH flies into the projector beam of Le Colisee, the new arcade cinema on the avenue."}
+  - {year: 1932, peg: moon, confidence: medium, source: "fr.WP: Sidi Bou Said",
+     event: "Baron Rodolphe d'Erlanger, patron of Arab music, dies at Sidi Bou Said",
+     scene: "The MOON shines on Ennejma Ezzahra the night Baron d'Erlanger dies there."}
+  - {year: 1938, peg: movie, confidence: high, source: "en.WP: Radio Tunis (October)",
+     event: "Radio Tunis is founded",
+     scene: "A MOVIE star speaks the first words into the microphone of the new Radio Tunis."}
+  - {year: 1946, peg: roach, confidence: high, source: "en.WP: Tunis",
+     event: "The first film club of Tunis opens",
+     scene: "A ROACH sits in the front row of the first Tunis film club and never misses a film."}
+  - {year: 1954, peg: lawyer, confidence: high, source: "en.WP: Tunis",
+     event: "Salah El Mahdi founds the Musical Troupe of the City of Tunis",
+     scene: "A LAWYER signs the papers, and Salah El Mahdi raises his baton over the new City of Tunis troupe."}
+  # economy
+  - {year: 1884, peg: fairy, confidence: high, source: "fr.WP: Banque de Tunisie (23 September)",
+     event: "The Banque de Tunisie is founded",
+     scene: "A FAIRY drops the first gold coin into the vault of the new Banque de Tunisie."}
+  - {year: 1886, peg: fish, confidence: high, source: "fr.WP: Histoire de Tunis",
+     event: "A Belgian company wins the concession for the first horse tram lines",
+     scene: "Joseph Closon trades a FISH for the tram concession, and his Belgian company wins Tunis."}
+  - {year: 1887, peg: fox, confidence: high, source: "fr.WP: Abattoirs de la municipalite",
+     event: "The municipal slaughterhouse of Tunis is built",
+     scene: "A FOX sneaks into the new municipal slaughterhouse of Tunis on its first day."}
+  - {year: 1889, peg: fob, confidence: high, source: "fr.WP: La Depeche tunisienne",
+     event: "The French daily La Depeche tunisienne begins",
+     scene: "The editor swings a watch FOB over the first issue of La Depeche tunisienne."}
+  - {year: 1891, peg: boot, confidence: medium, source: "fr.WP: Marche central (1 January)",
+     event: "The government takes over the Central Market, the Fondouk El Ghalla",
+     scene: "A government BOOT kicks open the doors of the Fondouk El Ghalla, now the Central Market."}
+  - {year: 1894, peg: bear, confidence: high, source: "fr.WP: Histoire de Tunis (12 April)",
+     event: "The Company of the ports of Tunis, Sousse and Sfax gets the port concession",
+     scene: "A BEAR signs the port concession with its paw for the Company of the ports of Tunis, Sousse and Sfax."}
+  - {year: 1896, peg: peach, confidence: high, source: "fr.WP: Compagnie des tramways de Tunis",
+     event: "The French general tram company (CGFT) gets a tram concession in Tunis",
+     scene: "A PEACH is the price: the French general tram company buys its Tunis concession."}
+  - {year: 1901, peg: soda, confidence: high, source: "fr.WP: Compagnie des tramways (1901; takeover 1 Jan next year)",
+     event: "The city buys the Belgian tram network and gives it to the French company",
+     scene: "The mayor pays for the Belgian trams with a crate of SODA and hands them to the French company."}
+  - {year: 1903, peg: sumo, confidence: high, source: "fr.WP: Compagnie des tramways de Tunis; en.WP Timeline",
+     event: "The Compagnie des tramways de Tunis is founded",
+     scene: "A SUMO wrestler signs the founding deed of the Compagnie des tramways de Tunis."}
+  - {year: 1905, peg: seal, confidence: high, source: "fr.WP: Compagnie des tramways (13 December decree)",
+     event: "The tram company receives the concession of the Tunis–La Goulette–La Marsa railway",
+     scene: "A SEAL juggles three station signs, Tunis, La Goulette, La Marsa: the tram company gets the TGM."}
+  - {year: 1908, peg: sofa, confidence: high, source: "fr.WP: Megrine",
+     event: "The Megrine metal company sets up a lead smelter",
+     place: "Megrine",
+     scene: "A lead SOFA is cast in the new Megrine smelter, the first product of the metal company."}
+  - {year: 1914, peg: tower, confidence: disputed, source: "en.WP: Hotel Majestic 1914; fr.WP 1912; webdo 1911-1914",
+     event: "The Hotel Majestic opens, with an Art Nouveau facade",
+     place: "Avenue de Paris",
+     scene: "A white TOWER of curved balconies rises on the Avenue de Paris: the Hotel Majestic."}
+  - {year: 1918, peg: dove, confidence: high, source: "fr.WP: Marche central",
+     event: "The Central Market passes to the city of Tunis",
+     scene: "A DOVE carries the Central Market keys from the government to the city hall."}
+  - {year: 1932, peg: moon, confidence: high, source: "fr.WP: Avenue Habib-Bourguiba (Sebag)",
+     event: "The Hotel Claridge is built on the avenue",
+     scene: "A guest steps off the MOON onto the roof terrace of the new Hotel Claridge."}
+  - {year: 1937, peg: mug, confidence: high, source: "fr.WP: Histoire de Tunis (27 December)",
+     event: "A beylical decree gives the ports to the Office of the ports of Tunis, Sousse and Sfax",
+     scene: "A port official stamps the decree with a MUG of coffee: the new ports office runs Tunis harbour."}
+  - {year: 1948, peg: reef, confidence: high, source: "en.WP: Tunisair",
+     event: "Tunisair is founded and makes Tunis airport its base",
+     scene: "A DC-3 named Tunisair lands on a coral REEF of runway lights at the Tunis airport, its new base."}
+  - {year: 1951, peg: wallet, confidence: high, source: "fr.WP: Celtia",
+     event: "The Tunis brewery company SFBT launches Celtia beer",
+     scene: "A brewer pulls the first Celtia bottle out of his WALLET and pours it for Tunis drinkers."}
+  - {year: 1953, peg: llama, confidence: high, source: "fr.WP: Compagnie des tramways de Tunis",
+     event: "The tram company becomes the Tunisian Electricity and Transport Company",
+     scene: "A LLAMA carries the new nameplate: the tram company is now the Tunisian Electricity and Transport Company."}
+  # society
+  - {year: 1882, peg: oven, confidence: high, source: "fr.WP: Lycee Carnot de Tunis (9 October)",
+     event: "The Saint-Charles college opens in Tunis, later the Lycee Carnot",
+     scene: "Schoolboys warm their hands at an OVEN on the first day of the Saint-Charles college."}
+  - {year: 1884, peg: fairy, confidence: high, source: "fr.WP: Lycee Alaoui (14 December)",
+     event: "The Alaoui college is founded on Ali Bey's initiative",
+     scene: "A FAIRY in a chechia opens the doors of the Alaoui college for Ali Bey."}
+  - {year: 1884, peg: fairy, confidence: high, source: "fr.WP: Megrine (1884-1893)",
+     event: "A racecourse opens at Megrine",
+     scene: "A FAIRY rides the winning horse past the post on the new Megrine racecourse."}
+  - {year: 1885, peg: waffle, confidence: high, source: "fr.WP: Eglise anglicane Saint-Georges",
+     event: "Burials stop in the British cemetery; Europeans must use the new municipal cemetery at Bab El Khadra",
+     scene: "A gravedigger lays a WAFFLE on the last British grave, then takes his spade to Bab El Khadra."}
+  - {year: 1889, peg: fob, confidence: high, source: "fr.WP: Lycee Carnot de Tunis (2 Nov)",
+     event: "The clergy hand the Saint-Charles college to the state, and it becomes a lycee",
+     scene: "A priest hands a gold watch FOB and the college keys to the French state."}
+  - {year: 1891, peg: boot, confidence: high, source: "fr.WP: Histoire de Tunis (Sebag table)",
+     event: "Census counts about one hundred and fourteen thousand people in the city of Tunis",
+     scene: "A census taker's BOOT climbs every medina stair and counts one hundred and fourteen thousand people."}
+  - {year: 1892, peg: piano, confidence: high, source: "fr.WP: Parc du Belvedere",
+     event: "Work begins on the Belvedere park on an old olive grove",
+     scene: "A PIANO rolls down the olive slopes as gardeners begin the Belvedere park."}
+  - {year: 1894, peg: bear, confidence: high, source: "fr.WP: Lycee Carnot de Tunis",
+     event: "The Lycee of Tunis takes the name of the murdered French president Sadi Carnot",
+     scene: "A BEAR in mourning carries the name Carnot to the gate of the Tunis lycee."}
+  - {year: 1894, peg: bear, confidence: high, source: "fr.WP: Cimetiere du Borgel",
+     event: "Chief rabbi Elie Borgel opens the new Jewish cemetery of Tunis",
+     scene: "A BEAR digs the first grave as Rabbi Elie Borgel opens the new Jewish cemetery."}
+  - {year: 1896, peg: peach, confidence: high, source: "en.WP: Al-Zaytuna Mosque; University of Ez-Zitouna",
+     event: "The Zaytuna mosque university adds physics, political economy and French",
+     scene: "A Zaytuna sheikh drops a PEACH to show the students physics, a new subject next to French."}
+  - {year: 1901, peg: soda, confidence: high, source: "fr.WP: College Sadiki",
+     event: "Sadiki College moves into new buildings on the Kasbah heights",
+     scene: "Sadiki pupils toast with SODA in their new college buildings on the Kasbah heights."}
+  - {year: 1901, peg: soda, confidence: high, source: "fr.WP: Histoire de Tunis (Sebag table)",
+     event: "Census counts about one hundred and forty-six thousand people in the city",
+     scene: "A SODA seller counts one hundred and forty-six thousand customers in the census year."}
+  - {year: 1904, peg: sewer, confidence: high, source: "fr.WP: Racing Club de Tunis (15 Sept)",
+     event: "The Football Club of Tunis, the first football club of Tunisia, is founded; it becomes the Racing Club",
+     scene: "A football falls into a SEWER on the first day of the Football Club of Tunis."}
+  - {year: 1905, peg: seal, confidence: medium, source: "en.WP: Tunis",
+     event: "A Muslim association brings Alaoui and Sadiki pupils together for gymnastics",
+     scene: "A SEAL does handstands as Alaoui and Sadiki pupils join the new Muslim gymnastics club."}
+  - {year: 1906, peg: sushi, confidence: medium, source: "fr.WP: Carthage",
+     event: "The first European villas are built at Carthage",
+     scene: "A colonial official eats SUSHI on the terrace of one of the first European villas at Carthage."}
+  - {year: 1907, peg: ski, confidence: high, source: "en.WP: Tunis (9 June)",
+     event: "The first football match in Tunis: Lycee Alaoui against Lycee Carnot ends in a draw",
+     scene: "A SKI marks the halfway line as Lycee Alaoui and Lycee Carnot play the first match to a draw."}
+  - {year: 1909, peg: soap, confidence: high, source: "fr.WP: Lycee Alaoui",
+     event: "The Alaoui college moves into its new building on the rue d'Arles",
+     scene: "Pupils carry SOAP and slates into the new Alaoui building on the rue d'Arles."}
+  - {year: 1910, peg: dice, confidence: high, source: "fr.WP: Parc du Belvedere",
+     event: "The Belvedere casino is officially opened",
+     scene: "A mayor rolls a DICE across the green table: the Belvedere casino is officially open."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "fr.WP: Stade gaulois (28 January)",
+     event: "The Stade gaulois sports club is officially registered",
+     scene: "A Gaulish warrior with a TATTOO signs the club book of the Stade gaulois."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "fr.WP: Lycee de la rue du Pacha",
+     event: "Fernand-Michel Guesnier builds the new school for Muslim girls on the rue du Pacha",
+     scene: "Girls draw a henna TATTOO of Guesnier's arches on their hands in their new school on the rue du Pacha."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "fr.WP: Histoire de Tunis (Sebag table)",
+     event: "Census counts about one hundred and sixty-two thousand people in the city",
+     scene: "A census clerk with a TATTOO of the medina counts one hundred and sixty-two thousand people."}
+  - {year: 1912, peg: tongue, confidence: medium, source: "en.WP: Tunis",
+     event: "Thousands of French gymnasts meet in Tunis for a regional festival",
+     scene: "Thousands of French gymnasts stick out their TONGUE in one line at the Tunis festival."}
+  - {year: 1917, peg: dog, confidence: high, source: "fr.WP: Union sportive tunisienne",
+     event: "The Union sportive tunisienne is founded after fights at a match",
+     scene: "A DOG chases both teams off the pitch, and officials found the Union sportive tunisienne."}
+  - {year: 1921, peg: ant, confidence: high, source: "fr.WP: Histoire de Tunis (Sebag table)",
+     event: "Census counts about one hundred and seventy-two thousand people in the city",
+     scene: "An ANT colony of census clerks counts one hundred and seventy-two thousand people in Tunis."}
+  - {year: 1925, peg: nail, confidence: high, source: "fr.WP: Megrine",
+     event: "The Megrine estate is sold in lots for settlers and suburban gardens",
+     scene: "A surveyor hammers a NAIL into each plot as the Megrine estate is sold in lots."}
+  - {year: 1927, peg: ink, confidence: high, source: "fr.WP: Cimetiere du Borgel",
+     event: "A Christian cemetery opens next to the Borgel Jewish cemetery",
+     scene: "A priest writes the first name in INK in the book of the new Christian cemetery at Borgel."}
+  - {year: 1928, peg: knife, confidence: high, source: "en.WP: Tunis Grand Prix (3 June)",
+     event: "The first Tunis Grand Prix is run on a street circuit at Le Bardo; Lehoux wins",
+     scene: "Lehoux's Bugatti slices through the Bardo streets like a KNIFE and wins the first Tunis Grand Prix."}
+  - {year: 1931, peg: moth, confidence: high, source: "en.WP: Tunis Grand Prix",
+     event: "The Tunis Grand Prix moves to a large road circuit between Tunis and Carthage",
+     scene: "A MOTH flies the new triangle of roads from Tunis to Carthage, the Grand Prix circuit."}
+  - {year: 1931, peg: moth, confidence: high, source: "fr.WP: Histoire de Tunis (Sebag table)",
+     event: "Census counts about two hundred thousand people in the city",
+     scene: "A MOTH lands on each lamp of the two hundred thousand people counted in Tunis."}
+  - {year: 1933, peg: mummy, confidence: high, source: "en.WP: Tunis Grand Prix",
+     event: "Nuvolari and Borzacchini win first and second for Scuderia Ferrari at the Tunis Grand Prix",
+     place: "Carthage circuit",
+     scene: "A MUMMY waves the flag as Nuvolari and Borzacchini bring two Ferrari Alfas home first at Carthage."}
+  - {year: 1935, peg: mill, confidence: high, source: "en.WP: Tunis Grand Prix",
+     event: "Varzi wins the Tunis Grand Prix for Auto Union",
+     place: "Carthage circuit",
+     scene: "Varzi's silver Auto Union spins the sails of a MILL as it wins at Carthage."}
+  - {year: 1936, peg: match, confidence: high, source: "fr.WP: Hara (Tunis) (1936-1938)",
+     event: "The first demolitions begin in the Hara, the old Jewish quarter",
+     scene: "A MATCH is struck for the dynamite, and the first houses of the Hara fall."}
+  - {year: 1936, peg: match, confidence: high, source: "fr.WP: Histoire de Tunis (Sebag table)",
+     event: "Census counts about two hundred and twenty thousand people in the city",
+     scene: "A clerk lights a MATCH to read the census sheet: two hundred and twenty thousand people in Tunis."}
+  - {year: 1938, peg: movie, confidence: high, source: "fr.WP: Ariana",
+     event: "The Ariana sports club, AS Ariana, is founded",
+     scene: "A MOVIE camera films the first kick-off of the new AS Ariana club."}
+  - {year: 1939, peg: map, confidence: high, source: "en.WP: AS Marsa",
+     event: "The Club Musulman, now AS Marsa, is founded at La Marsa",
+     scene: "Players draw the pitch on a MAP of La Marsa as the Club Musulman is founded."}
+  - {year: 1942, peg: rhino, confidence: high, source: "fr.WP: Stade Chedly-Zouiten",
+     event: "The Stade Geo-Andre opens in the Belvedere district",
+     scene: "A RHINO runs the first lap of the new Stade Geo-Andre at the Belvedere."}
+  - {year: 1944, peg: warrior, confidence: high, source: "fr.WP: Gammarth (5 January)",
+     event: "Gammarth is chosen for a French military cemetery on its heights",
+     scene: "A dead WARRIOR's helmet marks the first grave on the Gammarth heights, the new French military cemetery."}
+  - {year: 1944, peg: warrior, confidence: high, source: "en.WP: CS Hammam-Lif",
+     event: "The Club Sportif de Hammam-Lif is founded",
+     scene: "A WARRIOR in green and white kicks off for the new Club Sportif de Hammam-Lif."}
+  - {year: 1945, peg: railway, confidence: high, source: "Search: IRMC Planel; Bendana (HAL)",
+     event: "The Institute of Higher Studies of Tunis opens with law, letters, sciences and Islamic studies",
+     scene: "Students step off a RAILWAY carriage into the new Institute of Higher Studies of Tunis."}
+  - {year: 1948, peg: reef, confidence: high, source: "en.WP: Stade Tunisien (7 July)",
+     event: "Stade Tunisien is founded at Le Bardo",
+     scene: "Bardo players dive off a REEF in red and green to celebrate the new Stade Tunisien."}
+  - {year: 1948, peg: reef, confidence: high, source: "fr.WP: Megrine (1 July decree)",
+     event: "Megrine and the Lescure estate join to form the municipality of Megrine",
+     scene: "Two fishermen on one REEF shake hands: old Megrine and the Lescure estate become one municipality."}
+  - {year: 1948, peg: reef, confidence: high, source: "fr.WP: Cimetiere du Borgel (April)",
+     event: "A memorial to the Jews who died under the Axis occupation is unveiled at the Borgel cemetery",
+     scene: "A stone REEF of names rises at Borgel for the Jews who died under the Axis occupation."}
+  - {year: 1952, peg: lion, confidence: high, source: "fr.WP: Carthage",
+     event: "The Lycee of Carthage-Presidence is built",
+     scene: "A stone LION guards the gate of the new Carthage-Presidence lycee."}
+  - {year: 1953, peg: llama, confidence: high, source: "fr.WP: El Menzah",
+     event: "The first El Menzah housing estate, now El Menzah I, is laid out",
+     scene: "A LLAMA trots between the first villas of El Menzah I on the hills north of Tunis."}
+  - {year: 1953, peg: llama, confidence: high, source: "fr.WP: Megrine",
+     event: "The modern Sidi Rezig estate is laid out at Megrine",
+     scene: "A LLAMA pulls a cart of concrete to the new flat-roofed houses of Sidi Rezig."}
+  - {year: 1955, peg: lily, confidence: high, source: "en.WP: Tunis Grand Prix",
+     event: "The Tunis Grand Prix returns as a sports car race on a Belvedere park circuit",
+     scene: "Sports cars swerve round a giant LILY bed on the new Belvedere park circuit."}
+world_refs:
+  - {year: 1881, event: "French invasion; Treaty of Bardo makes Tunisia a French protectorate", cell: north_africa_politics_1800_1945}
+  - {year: 1883, event: "La Marsa Convention: France takes control of Tunisia's government", cell: north_africa_politics_1800_1945}
+  - {year: 1884, event: "Lavigerie becomes Archbishop of Carthage, primate of Africa", cell: north_africa_religion_1800_1945}
+  - {year: 1884, event: "Building of Saint Louis Cathedral on Byrsa Hill begins", cell: north_africa_religion_1800_1945}
+  - {year: 1885, event: "Muhammad Abduh visits Tunis and meets reformist ulama", cell: north_africa_religion_1800_1945}
+  - {year: 1888, event: "Alaoui Museum, now the Bardo, is founded in a Tunis palace", cell: north_africa_arts_1800_1945}
+  - {year: 1890, event: "Saint Louis Cathedral at Carthage is completed", cell: north_africa_religion_1800_1945}
+  - {year: 1893, event: "Loir sets up the rabies laboratory that becomes the Pasteur Institute of Tunis", cell: north_africa_science_1800_1945}
+  - {year: 1893, event: "A ship canal across the Lake of Tunis opens", cell: north_africa_science_1800_1945}
+  - {year: 1894, event: "First Salon tunisien art show opens", cell: north_africa_arts_1800_1945}
+  - {year: 1896, event: "Khaldouniya association opens to teach modern subjects in Tunis", cell: north_africa_society_1800_1945}
+  - {year: 1896, event: "Chikly gives the first film shows in Tunis", cell: north_africa_arts_1800_1945}
+  - {year: 1897, event: "Cathedral of Saint Vincent de Paul opens in Tunis", cell: north_africa_religion_1800_1945}
+  - {year: 1899, event: "Split of the Tunis Jews into Granas and Twansa is cancelled", cell: north_africa_society_1800_1945}
+  - {year: 1900, event: "First school for Muslim girls opens on the Rue du Pacha in Tunis", cell: north_africa_society_1800_1945}
+  - {year: 1900, event: "Loir's laboratory takes the name Institut Pasteur de Tunis", cell: north_africa_science_1800_1945}
+  - {year: 1902, event: "Theatre municipal de Tunis opens on the Avenue Jules-Ferry", cell: north_africa_arts_1800_1945}
+  - {year: 1903, event: "Charles Nicolle becomes director of the Pasteur Institute of Tunis", cell: north_africa_science_1800_1945}
+  - {year: 1903, event: "Abduh visits Tunis again and speaks to the Khalduniyya", cell: north_africa_religion_1800_1945}
+  - {year: 1904, event: "Kandinsky and Munter arrive in Tunis for a winter of painting", cell: north_africa_arts_1800_1945}
+  - {year: 1907, event: "Young Tunisians start their newspaper Le Tunisien", cell: north_africa_politics_1800_1945}
+  - {year: 1908, event: "Qardahi's Egyptian troupe performs in Tunis", cell: north_africa_arts_1800_1945}
+  - {year: 1908, event: "Nicolle and Manceaux find Toxoplasma in a gundi", cell: north_africa_science_1800_1945}
+  - {year: 1909, event: "Tunisian actors first appear on stage at the Theatre Rossini", cell: north_africa_arts_1800_1945}
+  - {year: 1909, event: "Nicolle shows that body lice carry typhus", cell: north_africa_science_1800_1945}
+  - {year: 1911, event: "Jellaz affair: riot over the Jellaz cemetery in Tunis", cell: north_africa_politics_1800_1945}
+  - {year: 1911, event: "Tunis elites form the first Tunisian theatre troupes", cell: north_africa_arts_1800_1945}
+  - {year: 1912, event: "Tunis tram boycott; Young Tunisian leaders exiled", cell: north_africa_politics_1800_1945}
+  - {year: 1914, event: "Klee, Macke and Moilliet paint in Tunisia; Klee finds colour at Kairouan", cell: north_africa_arts_1800_1945}
+  - {year: 1919, event: "Esperance Sportive de Tunis is founded", cell: north_africa_society_1800_1945}
+  - {year: 1920, event: "Club Africain is founded in Tunis", cell: north_africa_society_1800_1945}
+  - {year: 1920, event: "Destour party founded", cell: north_africa_politics_1800_1945}
+  - {year: 1921, event: "The Tophet of Carthage, a field of child burial urns, is found", cell: north_africa_science_1800_1945}
+  - {year: 1922, event: "Naceur Bey threatens to abdicate in support of the Destour", cell: north_africa_politics_1800_1945}
+  - {year: 1922, event: "Chikly's Zohra, the first Tunisian fiction film, premieres", cell: north_africa_arts_1800_1945}
+  - {year: 1923, event: "Yahia Turki is the first Tunisian to show at the Salon tunisien", cell: north_africa_arts_1800_1945}
+  - {year: 1923, event: "An art centre opens in Tunis; it later becomes the School of Fine Arts", cell: north_africa_arts_1800_1945}
+  - {year: 1924, event: "Mohamed Ali El Hammi founds the CGTT, the first Tunisian trade union", cell: north_africa_society_1800_1945}
+  - {year: 1924, event: "Manoubia Ouertani is the first Tunisian woman to take off her veil in public", cell: north_africa_society_1800_1945}
+  - {year: 1927, event: "Tunis-Film, the first Tunisian film distributor, is founded", cell: north_africa_arts_1800_1945}
+  - {year: 1928, event: "Nicolle receives the Nobel Prize for his typhus work in Tunis", cell: north_africa_science_1800_1945}
+  - {year: 1929, event: "Shabbi gives his lecture on poetic imagination in Tunis", cell: north_africa_arts_1800_1945}
+  - {year: 1929, event: "Habiba Menchari lectures without a veil in Tunis; Bourguiba objects", cell: north_africa_society_1800_1945}
+  - {year: 1930, event: "Catholic Eucharistic Congress at Carthage angers Tunisian Muslims", cell: north_africa_religion_1800_1945}
+  - {year: 1930, event: "Tunis art centre becomes the School of Fine Arts", cell: north_africa_arts_1800_1945}
+  - {year: 1933, event: "Sharia court rules on naturalised Muslims' burial; riots in Tunis and Kairouan", cell: north_africa_religion_1800_1945}
+  - {year: 1934, event: "La Rachidia is founded to save Tunisian malouf music", cell: north_africa_arts_1800_1945}
+  - {year: 1934, event: "Shabbi dies in Tunis at twenty-five", cell: north_africa_arts_1800_1945}
+  - {year: 1935, event: "La Rachidia gives its first concert at the Theatre municipal", cell: north_africa_arts_1800_1945}
+  - {year: 1936, event: "Bchira Ben Mrad founds the Muslim Union of Tunisian Women", cell: north_africa_society_1800_1945}
+  - {year: 1937, event: "Great Synagogue of Tunis opens", cell: north_africa_religion_1800_1945}
+  - {year: 1938, event: "Ninth of April riots in Tunis; Neo-Destour leaders arrested", cell: north_africa_politics_1800_1945}
+  - {year: 1942, event: "German and Italian troops land in Tunisia", cell: north_africa_politics_1800_1945}
+  - {year: 1942, event: "German occupiers send more than five thousand Tunisian Jews to forced labour camps", cell: north_africa_society_1800_1945}
+  - {year: 1943, event: "Allies take Tunis; Axis armies in Africa surrender", cell: north_africa_politics_1800_1945}
+  - {year: 1944, event: "Tunis-Carthage airport is built up from the war airfield", cell: north_africa_science_1800_1945}
+  - {year: 1946, event: "Farhat Hached founds the UGTT trade-union federation", cell: north_africa_politics_1945_present}
+  - {year: 1946, event: "Census counts about three hundred and sixty thousand people in Tunis", cell: north_africa_society_1945_present}
+  - {year: 1949, event: "Bourguiba returns to Tunis after four years in Cairo", cell: north_africa_politics_1945_present}
+  - {year: 1949, event: "Painters of the École de Tunis hold their first group show", cell: north_africa_arts_1945_present}
+  - {year: 1952, event: "The Red Hand assassinates union leader Farhat Hached", cell: north_africa_politics_1945_present}
+  - {year: 1954, event: "Carthage speech: Mendès France grants Tunisia internal autonomy", cell: north_africa_politics_1945_present}
+  - {year: 1955, event: "Bourguiba returns from exile in triumph", cell: north_africa_politics_1945_present}
+out_refs:
+  - {year: 1882, event: "Dar El Bey becomes the seat of the grand vizier and the bey's chancery", reason: "protectorate government"}
+  - {year: 1884, event: "Railway from Tunis reaches Algeria", reason: "national railway network"}
+  - {year: 1885, event: "Decree sets how all municipalities of the Regency work", reason: "law for the whole country"}
+  - {year: 1885, event: "The French minister in Tunis becomes resident-general", reason: "protectorate government"}
+  - {year: 1894, event: "Railway from Tunis reaches Bizerte", reason: "national railway network"}
+  - {year: 1906, event: "Typhus epidemic in Tunisia", reason: "national; Tunis share not found"}
+  - {year: 1910, event: "Decree eases French naturalisation of Tunisians", reason: "law for the whole country"}
+  - {year: 1932, event: "First issue of L'Action tunisienne", reason: "national press and party politics"}
+  - {year: 1933, event: "Destour congress in Tunis elects the young team", reason: "party congress (unsure)"}
+  - {year: 1937, event: "Second Neo-Destour congress, rue du Tribunal", reason: "party congress (unsure)"}
+  - {year: 1938, event: "Neo-Destour is dissolved", reason: "national government act"}
+  - {year: 1943, event: "Bourguiba returns to Tunis from Italian custody", reason: "national politics (unsure)"}
+  - {year: 1952, event: "Resident-general arrests Chenik and his ministers", reason: "protectorate government"}
+  - {year: 1953, event: "Prince Azzedine Bey, the heir, is shot dead in his palace", reason: "beylical court; palace place not found"}
+  - {year: 1955, event: "A French high commissioner replaces the resident-general", reason: "protectorate government"}
+  - {year: 1955, event: "Salah Ben Youssef returns and holds rallies in Tunis", reason: "national party conflict (unsure)"}

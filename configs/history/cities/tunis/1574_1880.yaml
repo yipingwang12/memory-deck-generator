@@ -1,0 +1,538 @@
+# City: Carthage-Tunis x 1574 to 1880 (Sinan Pasha's conquest, the deys and the Muradid and Husainid beys, the
+# Andalusi refugees, the Ottoman mosques, madrasas, tourbas and souks, the Bardo, the Algerian sieges, the Venetian
+# bombardments of La Goulette, the plagues, the Zaghouan aqueduct, the municipality, the first railways, Carthage
+# digs and the Catholic missions). DRAFT 2026-12-05.
+# Area: Greater Tunis (Tunis, Ariana, Ben Arous and Manouba governorates: the medina, the Kasbah, Le Bardo, La Goulette,
+# Carthage, Sidi Bou Said, La Marsa, Rades, Hammam-Lif, La Manouba, Tebourba and El Battan). Porto Farina, Bizerte,
+# Zaghouan, Testour, Kairouan, Sousse and Sfax are OUT.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"). Acts of the deys and beys for the whole
+# regency (accessions, treaties, laws, wars fought elsewhere) -> out_refs. World-grid events -> world_refs.
+# Madrasas count as schools (society); mausoleums (tourbas) and palaces as arts.
+# Dates: memory pass + web check (18 searches of a budget of 45; no unauthorised book copies).
+# Main sources: en.wikipedia.org and fr.wikipedia.org (Histoire de Tunis, Medina de Tunis, mosque, madrasa, tourba,
+# souk, palace and bey articles, Revolutions of Tunis, Siege of Tunis 1705, Venetian bombardments, Zaghouan aqueduct,
+# Transport ferroviaire en Tunisie), webdo.tn chronicles, GCatholic.
+# Dates: Hijri (AH) years converted to CE; when an AH year covers two CE years the first is used (medium).
+# A building -> its completion or opening unless the event text says "begins"; a phase -> its start.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1574, peg: car, confidence: high, source: "WP: Conquest of Tunis (1574)",
+     event: "Sinan Pasha's army takes the Spanish presidio of La Goulette after a siege",
+     place: "La Goulette fort",
+     scene: "An Ottoman siege CAR rams the gate of the Spanish presidio at La Goulette, and seven thousand defenders give up the fort."}
+  - {year: 1574, peg: car, confidence: medium, source: "fr WP: La Goulette; webdo: forts of Tunis",
+     event: "The Ottomans enlarge the Karraka fort at La Goulette after the capture",
+     place: "Karraka, La Goulette",
+     scene: "A CAR full of Turkish masons drives round the Karraka at La Goulette and adds a new ring of thick walls."}
+  - {year: 1574, peg: car, confidence: medium, source: "fr WP: Kasbah de Tunis",
+     event: "The Ottoman pasha repairs the battered Kasbah walls and makes the Kasbah his residence",
+     place: "Kasbah of Tunis",
+     scene: "The new pasha parks his CAR inside the Kasbah of Tunis and patches its shell-holes with fresh stone before he moves in."}
+  - {year: 1695, peg: bell, confidence: high, source: "WP: Revolutions of Tunis",
+     event: "The people of Tunis open the gates to Muhammad Bey al-Muradi after the Algerian occupation",
+     place: "Tunis gates",
+     scene: "A BELL rings over Bab el Jazira, and the townspeople swing the gates open for Muhammad Bey to ride back in."}
+  - {year: 1698, peg: beehive, confidence: high, source: "WP: Revolutions of Tunis",
+     event: "The Dey of Algiers, Ali Khodja, is defeated outside the walls of Tunis",
+     place: "Tunis walls",
+     scene: "Defenders throw a BEEHIVE from the Tunis walls, and Dey Ali Khodja's Algerian army runs from the stinging swarm."}
+  - {year: 1705, peg: seal, confidence: high, source: "WP: Siege of Tunis (1705)",
+     event: "An Algerian army besieges Tunis; Husayn Bey pays a ransom and the Dey leaves",
+     place: "Ben-Medjous camp",
+     scene: "A SEAL balances a sack of 150,000 piastres on its nose and carries it to the Algerian camp, and the besiegers go home."}
+  - {year: 1742, peg: rhino, confidence: high, source: "fr WP: Ali Ier Pacha",
+     event: "A French punitive squadron fails before the bastion of La Goulette",
+     place: "La Goulette bastion",
+     scene: "The La Goulette bastion charges out like a RHINO and butts Louis XV's punitive ships back out to sea."}
+  - {year: 1752, peg: lion, confidence: medium, source: "WP: Abu l-Hasan Ali I; fr WP: Juifs en Tunisie (June 1752)",
+     event: "Younes, son of Ali Pasha, seizes Tunis; his father besieges him in the citadel",
+     place: "Kasbah of Tunis",
+     scene: "The young LION Younes roars from the Kasbah of Tunis, and his father Ali Pasha besieges his own cub until it flees."}
+  - {year: 1784, peg: fairy, confidence: high, source: "WP: Venetian bombardments of the Beylik of Tunis",
+     event: "Emo's Venetian fleet slips into La Goulette harbour by night and retakes a captured Neapolitan ship",
+     place: "La Goulette harbour",
+     scene: "A FAIRY guides Venetian boats into La Goulette harbour at night, cuts a captured Neapolitan ship loose and tows it away."}
+  - {year: 1785, peg: waffle, confidence: high, source: "WP: Venetian bombardments of the Beylik of Tunis",
+     event: "Venetian floating batteries bombard the forts of La Goulette",
+     place: "La Goulette",
+     scene: "Emo builds a floating WAFFLE of casks and spars, puts his heaviest gun on it and shells the forts of La Goulette."}
+  - {year: 1795, peg: bell, confidence: medium, source: "fr WP: Dar El Bey",
+     event: "Hammouda Pasha rebuilds Dar El Bey, the palace of government by the Kasbah, and adds a storey",
+     place: "Dar El Bey",
+     scene: "Hammouda Pasha hangs a great BELL on a new top storey that his builders add to Dar El Bey."}
+  - {year: 1816, peg: dish, confidence: high, source: "fr WP: Mahmoud Bey",
+     event: "Janissaries meet at Souk Ettrouk, rise in Tunis and arrest the chief officials of the city",
+     place: "Souk Ettrouk",
+     scene: "Janissaries bang a DISH in Souk Ettrouk to call the revolt, then march out at dawn to arrest the mufti and the cadi."}
+  - {year: 1830, peg: mouse, confidence: medium, source: "fr WP: Kasbah de Tunis",
+     event: "The ruined Dar el-Dey palace in the Kasbah is pulled down (approximate)",
+     place: "Kasbah of Tunis",
+     scene: "A MOUSE gnaws the last beam of the crumbling Dar el-Dey, and the old palace of the deys falls into the Kasbah yard."}
+  - {year: 1839, peg: map, confidence: high, source: "WP: Le Bardo",
+     event: "An artillery barracks opens at the Bardo",
+     scene: "Gunners unroll a MAP of the Bardo and mark a new artillery barracks outside the palace walls."}
+  - {year: 1839, peg: map, confidence: medium, source: "fr WP: Musee militaire national (Tunisie)",
+     event: "Hammouda Pasha's summer palace at La Manouba becomes an army command post",
+     place: "Palais de la Rose, La Manouba",
+     scene: "Officers pin a battle MAP over the rose-painted walls of the La Manouba palace, and the summer house becomes army headquarters."}
+  - {year: 1847, peg: rock, confidence: high, source: "WP: Ahmad I ibn Mustafa (1847-1848)",
+     event: "Ahmed Bey restores the Bab el Bhar sea gate",
+     place: "Bab el Bhar",
+     scene: "Ahmed Bey's masons set a fresh ROCK keystone in the arch of Bab el Bhar, the sea gate of Tunis."}
+  - {year: 1858, peg: wolf, confidence: high, source: "fr WP: Maire de Tunis; Dar Hussein",
+     event: "A decree creates the municipality of Tunis; its first council meets in Dar Hussein",
+     place: "Dar Hussein",
+     scene: "A WOLF chairs the first council of the new Tunis municipality round a table in Dar Hussein, with ten notables beside it."}
+  - {year: 1860, peg: cheese, confidence: medium, source: "fr WP: Histoire de Tunis",
+     event: "General Husseïn becomes governor of Tunis and head of its municipality",
+     place: "Dar Hussein",
+     scene: "General Husseïn takes the big CHEESE of office, the governor's seal of Tunis, and also keeps the chair of the city council."}
+  - {year: 1860, peg: cheese, confidence: high, source: "fr WP: Bab El Bhar",
+     event: "A new gate is built in the axis of the future Avenue de la Marine at the French consul's request",
+     place: "Bab el Bhar",
+     scene: "Masons cut a gate through the wall like a hole in a CHEESE, lined up with Roches's planned Avenue de la Marine."}
+  - {year: 1860, peg: cheese, confidence: disputed, source: "WP: Timeline of Tunis (1860); WP: Medina of Tunis (1865)",
+     event: "Demolition of the medina walls of Tunis begins",
+     place: "medina walls",
+     scene: "Workmen slice the crumbling medina wall of Tunis like an old CHEESE and cart the pieces away."}
+  - {year: 1861, peg: jet, confidence: medium, source: "fr WP: Bab Souika",
+     event: "The Bab Souika gate is pulled down",
+     place: "Bab Souika",
+     scene: "A JET of water from a fire pump knocks down the old Bab Souika gate near Halfaouine."}
+  - {year: 1861, peg: jet, confidence: medium, source: "fr WP: Sidi Brahim Riahi",
+     event: "Mufti Tahar Riahi leads a protest in Tunis over the famine and corrupt ministers",
+     scene: "Mufti Tahar Riahi leads the hungry crowd of Tunis, and their angry shout hits the ministers like a JET engine."}
+  - {year: 1872, peg: coin, confidence: medium, source: "fr WP: Sadok Bey",
+     event: "The bronze cannons of the Tunis and La Goulette walls are sold for the treasury",
+     scene: "Each bronze cannon on the walls of Tunis and La Goulette melts into a COIN that drops into the empty treasury."}
+  - {year: 1872, peg: coin, confidence: high, source: "fr WP: Maire de Tunis (2 June 1872)",
+     event: "The bey creates a special administration to clean the city of Tunis",
+     scene: "Street sweepers of the new cleaning office of Tunis are each paid one COIN per cart of rubbish from the souks."}
+
+  # science
+  - {year: 1690, peg: bees, confidence: high, source: "fr WP: Tebourba; Mohamed Bey El Mouradi",
+     event: "The El Battan dam-bridge with sixteen arches is built on the Medjerda",
+     place: "El Battan, Tebourba",
+     scene: "BEES build sixteen wax arches across the Medjerda at El Battan, and the river water turns the fulling mills."}
+  - {year: 1832, peg: moon, confidence: medium, source: "WP: Christian Tuxen Falbe; Bair, Cybergeo",
+     event: "Danish consul Falbe draws the first modern map of Tunis and Carthage",
+     scene: "Falbe measures Tunis and Carthage by MOON light and draws the first exact map of the two cities."}
+  - {year: 1833, peg: mummy, confidence: high, source: "fr WP: Site archeologique de Carthage",
+     event: "Falbe publishes the first survey of the ruins of Carthage",
+     place: "Carthage",
+     scene: "A MUMMY climbs out of the Carthage ruins and poses while Falbe prints the first plan of the ancient remains."}
+  - {year: 1838, peg: movie, confidence: medium, source: "WP: Christian Tuxen Falbe",
+     event: "A scientific expedition with Falbe studies the ruins of Carthage",
+     place: "Carthage",
+     scene: "Falbe's expedition films a MOVIE of the Carthage ruins, scene by scene, for the scholars in Paris."}
+  - {year: 1843, peg: ram, confidence: medium, source: "fr WP: Chapelle Saint-Louis de Carthage",
+     event: "Abbe Bourgade opens a hospital in Tunis for patients of all religions",
+     scene: "Abbe Bourgade's hospital door is opened by a RAM, which lets in Muslim, Jewish and Christian sick people alike."}
+  - {year: 1856, peg: leech, confidence: high, source: "WP: Nathan Davis (traveller)",
+     event: "Nathan Davis begins excavations at Carthage for the British Museum",
+     place: "Carthage, Gammarth",
+     scene: "A LEECH sucks Roman mosaics off the Carthage floor for Nathan Davis, who packs them in cases for the British Museum."}
+  - {year: 1859, peg: elbow, confidence: medium, source: "fr WP: Chapelle Saint-Louis (Beule plan)",
+     event: "Beule digs on Byrsa hill and draws its plan",
+     place: "Byrsa hill",
+     scene: "Beule digs his ELBOW deep into Byrsa hill and finds the Punic walls under the Roman ones."}
+  - {year: 1859, peg: elbow, confidence: high, source: "fr WP: Aqueduc de Zaghouan",
+     event: "Engineer Pierre Colin begins to restore the Zaghouan aqueduct to bring water to Tunis",
+     scene: "Pierre Colin puts his ELBOW grease into the broken Roman aqueduct and repairs it arch by arch towards Tunis."}
+  - {year: 1861, peg: jet, confidence: high, source: "fr WP: Aqueduc de Zaghouan (3 August 1861)",
+     event: "Water from Zaghouan arrives in Tunis again through the restored aqueduct",
+     scene: "A JET of Zaghouan spring water shoots out at the Tunis end of the restored aqueduct after centuries dry."}
+  - {year: 1865, peg: jelly, confidence: medium, source: "fr WP: Sadok Bey",
+     event: "Ficus trees are planted along the Avenue de la Marine (approximate)",
+     place: "Avenue de la Marine",
+     scene: "Gardeners plant ficus trees in pots of JELLY in two straight rows along the new Avenue de la Marine."}
+  - {year: 1872, peg: coin, confidence: high, source: "webdo: Tunis 1872, public lighting",
+     event: "The British Foreign Gas Company gets the concession and builds a gasworks by the Lake of Tunis",
+     place: "Lake of Tunis shore",
+     scene: "The British gas company drops a COIN in the bey's box and builds a gasworks on the lake shore."}
+  - {year: 1873, peg: comb, confidence: high, source: "fr WP: Aqueduc de Zaghouan",
+     event: "Caillat's water pipes inside Tunis are completed",
+     scene: "Caillat lays water pipes through the medina like the teeth of a COMB, one to each quarter of Tunis."}
+  - {year: 1874, peg: car, confidence: medium, source: "webdo: Tunis 1872, public lighting",
+     event: "The first gas street lanterns are lit in Tunis (approximate)",
+     scene: "A lamp-lighter's CAR stops at each of fifteen new lanterns, and gaslight shines on a Tunis street."}
+  - {year: 1875, peg: eagle, confidence: high, source: "WP: Le Bardo",
+     event: "A railway links Tunis with the Bardo",
+     place: "Le Bardo",
+     scene: "An EAGLE pulls the first train from Tunis to the Bardo palace along the new rails."}
+  - {year: 1877, peg: cake, confidence: high, source: "fr WP: Transport ferroviaire en Tunisie (30 April 1877)",
+     event: "Work begins on the Medjerda railway from Tunis towards Algeria",
+     scene: "Batignolles workers cut a CAKE shaped like a locomotive to start the Medjerda line out of Tunis."}
+  - {year: 1877, peg: cake, confidence: medium, source: "fr WP: Gare de Tunis",
+     event: "The Gare du Sud, the French station of the Bone-Guelma line, opens (approximate)",
+     place: "Gare du Sud",
+     scene: "The first ticket office of the Gare du Sud in Tunis sells its tickets from a giant CAKE."}
+  - {year: 1878, peg: cave, confidence: high, source: "fr WP: Transport ferroviaire en Tunisie (24 June 1878)",
+     event: "The railway from Tunis to Tebourba opens",
+     scene: "The first Bone-Guelma train leaves Tunis and runs through a CAVE to Tebourba on the Medjerda."}
+  - {year: 1878, peg: cave, confidence: high, source: "fr WP: Site archeologique de Carthage",
+     event: "Pere Delattre uncovers the Damous el Karita basilica at Carthage",
+     place: "Damous el Karita",
+     scene: "Pere Delattre digs into a CAVE on the Carthage plateau and finds the great Damous el Karita basilica."}
+  - {year: 1879, peg: cowboy, confidence: high, source: "fr WP: Hopital Aziza Othmana (5 February 1879)",
+     event: "Sadok Bey's decree founds the Sadiki hospital for the poor in the old Bchamkia barracks",
+     place: "Kasbah square",
+     scene: "A COWBOY ropes the soldiers out of the Bchamkia barracks, and nurses carry in the poor patients of the new Sadiki hospital."}
+
+  # religion
+  - {year: 1584, peg: fairy, confidence: low, source: "fr WP: Mosquee de la Kasbah (inscription; citation needed)",
+     event: "Ottoman works at the Kasbah mosque; it takes the Hanafi rite",
+     place: "Kasbah mosque",
+     scene: "A Turkish FAIRY taps the Kasbah mosque with her wand, and the Hanafi rite of the Ottomans begins there."}
+  - {year: 1598, peg: beehive, confidence: medium, source: "fr WP: Mosquee El Ksar",
+     event: "The El Ksar Mosque passes to the Hanafi rite (approximate)",
+     place: "El Ksar Mosque",
+     scene: "Turkish soldiers fill the El Ksar Mosque like a BEEHIVE and pray there in the Hanafi way."}
+  - {year: 1612, peg: tongue, confidence: disputed, source: "fr WP: Mosquee Youssef Dey (inscription 1612); Youssef Dey (1616)",
+     event: "Youssef Dey builds his oratory near the Kasbah, later the first Ottoman-style mosque of Tunis",
+     place: "Youssef Dey Mosque",
+     scene: "Youssef Dey's TONGUE reads the foundation inscription aloud as his oratory rises beside the Kasbah."}
+  - {year: 1637, peg: mug, confidence: high, source: "fr WP: Mosquee Zitouna",
+     event: "The Zaytuna Mosque gets a new eastern gallery",
+     place: "Zaytuna Mosque",
+     scene: "A neighbouring imam pays the masons of the Zaytuna's new eastern gallery with a MUG of mint tea each."}
+  - {year: 1652, peg: lion, confidence: high, source: "fr WP: Mosquee Zitouna",
+     event: "Hammouda Pasha builds a new minaret for the Zaytuna Mosque",
+     place: "Zaytuna Mosque",
+     scene: "A stone LION climbs Hammouda Pasha's new minaret of the Zaytuna and roars the call to prayer."}
+  - {year: 1654, peg: lawyer, confidence: high, source: "fr WP: Mausolee Sidi Ben Arous",
+     event: "Hammouda Pasha remodels the zawiya of Sidi Ben Arous",
+     place: "Rue Sidi Ben Arous",
+     scene: "A LAWYER signs the deed for Hammouda Pasha's rebuilding of the zawiya of Sidi Ben Arous, patron of the Tunis poor."}
+  - {year: 1662, peg: chain, confidence: high, source: "fr WP: Eglise Sainte-Croix de Tunis",
+     event: "Jean Le Vacher founds the Catholic parish of Sainte-Croix for the Christian captives",
+     scene: "Jean Le Vacher links every slave chapel of Tunis into one CHAIN, the new parish of Sainte-Croix."}
+  - {year: 1685, peg: waffle, confidence: medium, source: "WP: Timeline of Tunis",
+     event: "The first community of Livornese Jews, the Grana, forms in Tunis",
+     place: "Hara",
+     scene: "Merchants from Livorno bake an Italian WAFFLE in the Hara of Tunis and found the first Grana community."}
+  - {year: 1741, peg: radio, confidence: high, source: "fr WP: Juifs en Tunisie; Ali II Bey (July 1741)",
+     event: "Rabbis Taieb and Lumbroso sign the takkanah that splits the Grana and the Twansa into two communities",
+     place: "Hara",
+     scene: "A RADIO in the Hara of Tunis announces the rabbis' takkanah: Grana and Twansa now keep separate synagogues and taxes."}
+  - {year: 1784, peg: fairy, confidence: medium, source: "fr WP: Histoire des Juifs en Tunisie",
+     event: "The Grana and Twansa agreement is renewed",
+     place: "Hara",
+     scene: "A FAIRY stamps the old Grana and Twansa agreement again, and its terms are good for another century."}
+  - {year: 1813, peg: tomb, confidence: high, source: "WP: Sabkha Mosque",
+     event: "Minister Youssef Saheb Ettabaa restores the Sabkha Mosque",
+     place: "Sabkha Mosque",
+     scene: "Youssef Saheb Ettabaa lifts the Hafsid Sabkha Mosque out of its TOMB of ruin and opens it again."}
+  - {year: 1814, peg: tower, confidence: high, source: "fr WP: Mosquee Saheb Ettabaa",
+     event: "The Saheb Ettabaa Mosque, built by European slaves for the minister, opens at Halfaouine",
+     place: "Halfaouine",
+     scene: "European slaves raise the minaret TOWER of the Saheb Ettabaa Mosque at Halfaouine with Italian columns below."}
+  - {year: 1833, peg: mummy, confidence: high, source: "fr WP: Eglise Sainte-Croix de Tunis",
+     event: "The bey lets Father Louis de Marsala buy the old Trinitarian hospital for Catholic worship",
+     scene: "Father Louis de Marsala unwraps the empty Trinitarian hospital like a MUMMY and turns its ward into a chapel."}
+  - {year: 1837, peg: mug, confidence: high, source: "fr WP: Eglise Sainte-Croix de Tunis (31 December 1837)",
+     event: "The new Sainte-Croix church in the medina is blessed",
+     scene: "A priest sprinkles holy water from a MUG over the plain new church of Sainte-Croix, which has no cross outside."}
+  - {year: 1840, peg: horse, confidence: high, source: "fr WP: Chapelle Saint-Louis de Carthage (25 August 1840)",
+     event: "The first stone of the Saint-Louis chapel is laid on Byrsa hill",
+     place: "Byrsa hill",
+     scene: "A HORSE drags an antique statue base up Byrsa hill, and the consul lays it as the chapel's first stone."}
+  - {year: 1841, peg: radio, confidence: high, source: "fr WP: Chapelle Saint-Louis de Carthage (25 August 1841)",
+     event: "The Saint-Louis chapel at Carthage opens on the day of Saint Louis's death",
+     place: "Byrsa hill",
+     scene: "A RADIO on Byrsa hill broadcasts the first Mass in the new Saint-Louis chapel to all Europeans of Tunis."}
+  - {year: 1843, peg: ram, confidence: high, source: "GCatholic: Archdiocese of Tunis (21 March 1843)",
+     event: "The Catholic mission of Tunis becomes an apostolic vicariate",
+     scene: "A RAM with a bishop's mitre butts open the door of the Tunis mission, which now has its own vicar apostolic."}
+  - {year: 1846, peg: roach, confidence: high, source: "fr WP: Mausolee Sidi Abdelkader",
+     event: "The Qadiriyya zawiya of Sidi Abdelkader is built on the Rue du Divan",
+     place: "Rue du Divan",
+     scene: "A ROACH carries the green flag of the Qadiriyya brotherhood into its new zawiya on the Rue du Divan."}
+  - {year: 1852, peg: lion, confidence: medium, source: "fr WP: Mausolee Sidi Ali Chiha (1852-1857)",
+     event: "Minister Mustapha Khaznadar builds the Aissawa zawiya of Sidi Ali Chiha",
+     place: "Rue du Salut",
+     scene: "Aissawa dancers tame a LION in the new zawiya of Sidi Ali Chiha that Khaznadar gives to their brotherhood."}
+  - {year: 1865, peg: jelly, confidence: high, source: "fr WP: Eglise Sainte-Croix de Tunis",
+     event: "The rebuilt Sainte-Croix church is completed",
+     scene: "The cracked walls of Sainte-Croix wobble like JELLY, so builders replace them with a solid new church."}
+  - {year: 1877, peg: cake, confidence: medium, source: "fr WP: Eglise anglicane Saint-Georges de Tunis",
+     event: "Sadok Bey grants land for the iron chapel of Sainte-Augustine to the London Society among the Jews",
+     place: "Rue d'Espagne",
+     scene: "London missionaries bolt together an iron chapel on Rue d'Espagne, shaped like a tin CAKE mould."}
+  - {year: 1878, peg: cave, confidence: medium, source: "fr WP: Sidi Brahim Riahi",
+     event: "Sadok Bey has Moroccan craftsmen decorate the zawiya of Sidi Brahim Riahi",
+     scene: "Moroccan craftsmen carve the plaster of Sidi Brahim Riahi's zawiya until it glitters like a jewelled CAVE."}
+
+  # arts
+  - {year: 1630, peg: mouse, confidence: medium, source: "fr WP: Dar Hammouda Pacha",
+     event: "Prince Hammouda builds his medina palace, Dar Hammouda Pacha (approximate)",
+     scene: "A MOUSE runs through the marble courtyard of Dar Hammouda Pacha, where the prince lives with Aziza Othmana."}
+  - {year: 1643, peg: ram, confidence: high, source: "fr WP: Hammouda Pacha Bey",
+     event: "Hammouda Pasha buys the old Hafsid Bardo palace from the militia diwan",
+     place: "Le Bardo",
+     scene: "Hammouda Pasha pays the janissary diwan with a RAM and takes the keys of the Hafsid pleasure palace at the Bardo."}
+  - {year: 1647, peg: rock, confidence: high, source: "fr WP: Tourba d'Ahmed Khodja (inscription)",
+     event: "The mausoleum of Dey Ahmed Khodja is completed",
+     scene: "Dey Ahmed Khodja's name is carved in ROCK over the door of his new mausoleum in the medina."}
+  - {year: 1690, peg: bees, confidence: medium, source: "fr WP: Medina de Tunis",
+     event: "Romdhane Bey builds his palace, Dar Romdhane Bey (approximate)",
+     place: "Place Ramadhan Bey",
+     scene: "BEES swarm round the honey-coloured walls of Romdhane Bey's new palace on the square that takes his name."}
+  - {year: 1710, peg: dice, confidence: high, source: "fr WP: Premiere tourba de Hussein Ier Bey (1122 AH)",
+     event: "The first tomb of Husayn I Bey is completed near his family house",
+     scene: "Husayn I Bey throws DICE carved on his new tomb, sure that the founder of a dynasty needs a mausoleum early."}
+  - {year: 1710, peg: dice, confidence: medium, source: "fr WP: Tourba de Kara Mustapha Dey (1121 AH)",
+     event: "The mausoleum of Kara Mustapha Dey is completed",
+     scene: "Kara Mustapha Dey's mausoleum is cut from blocks of marble as square as DICE."}
+  - {year: 1729, peg: knob, confidence: high, source: "fr WP: Tourba de Hussein Ier Bey",
+     event: "The second mausoleum of Husayn I Bey is completed",
+     scene: "A gilded KNOB tops the dome of Husayn I Bey's second mausoleum, finished five years after work began."}
+  - {year: 1750, peg: lasso, confidence: medium, source: "fr WP: Hammam Lif",
+     event: "Prince Ali builds a pavilion by the Ain El Bey spring at Hammam-Lif (approximate)",
+     place: "Hammam-Lif",
+     scene: "Prince Ali throws a LASSO round the hot spring of Hammam-Lif and builds his bathing pavilion beside it."}
+  - {year: 1752, peg: lion, confidence: high, source: "fr WP: Medina de Tunis; Tourba d'Ali Pacha",
+     event: "Tourbet El Bacha, the marble mausoleum of Ali Pasha and his sons, is built",
+     scene: "A marble LION guards the coloured marble walls of Tourbet El Bacha, the tomb Ali Pasha builds for his family."}
+  - {year: 1793, peg: palm, confidence: high, source: "fr WP: Musee militaire national (Tunisie)",
+     event: "Hammouda Pasha builds his summer palace, Borj El Kebir (Palais de la Rose), at La Manouba",
+     place: "La Manouba",
+     scene: "Hammouda Pasha plants a PALM grove round his new summer palace at La Manouba, later called the Rose Palace."}
+  - {year: 1800, peg: sauce, confidence: medium, source: "fr WP: Ambassade de France en Tunisie",
+     event: "A Tunis notable builds the house later called Dar El Kamila in a large park at La Marsa",
+     place: "La Marsa",
+     scene: "A rich Tunis notable pours SAUCE on his garden party at his new house in a park at La Marsa."}
+  - {year: 1819, peg: tuba, confidence: high, source: "fr WP: Dar Lasram; WP: Timeline of Tunis",
+     event: "Dar Lasram, the palace of Hammouda Lasram, is completed after seven years",
+     place: "Dar Lasram",
+     scene: "A TUBA plays in the tiled courtyard of Dar Lasram to celebrate the end of seven years of building."}
+  - {year: 1826, peg: nacho, confidence: high, source: "fr WP: Hammam Lif",
+     event: "Husayn II Bey builds a residence at Hammam-Lif for his family and court",
+     place: "Hammam-Lif",
+     scene: "Husayn II Bey's court eats NACHO chips by the hot springs at his new residence in Hammam-Lif."}
+  - {year: 1826, peg: nacho, confidence: disputed, source: "webdo: theatres (1826; other articles 1842, 1854)",
+     event: "The Teatro Tapia, the first theatre of Tunis, opens on the Rue Zarkoun",
+     place: "Rue Zarkoun",
+     scene: "Actors of the new Teatro Tapia throw NACHO chips to the first theatre audience of Tunis."}
+  - {year: 1855, peg: lily, confidence: medium, source: "WP: Dar al-Taj Palace; fr WP: La Marsa",
+     event: "Muhammad Bey strips the Mohamedia palace to rebuild Dar al-Taj at La Marsa",
+     place: "La Marsa",
+     scene: "Muhammad Bey carries Mohamedia's marble, tiles and LILY carvings to La Marsa and rebuilds Dar al-Taj with them."}
+  - {year: 1860, peg: cheese, confidence: medium, source: "fr WP: Palais Kheireddine (1860-1870)",
+     event: "Building of minister Kheireddine's Italianate palace begins on the Rue du Tribunal",
+     place: "Rue du Tribunal",
+     scene: "Italian builders lay the first stones of Kheireddine's palace and pay the medina masons in CHEESE from Sicily."}
+  - {year: 1862, peg: chain, confidence: medium, source: "fr WP: Rades",
+     event: "General Allala Ben Frija builds a large Hispano-Arab house at Rades",
+     place: "Rades",
+     scene: "General Allala Ben Frija hangs a CHAIN of lanterns in the garden of his large new house at Rades."}
+  - {year: 1869, peg: ship, confidence: high, source: "WP: Ksar Said Palace",
+     event: "Sadok Bey moves into the rebuilt Ksar Said palace, taken from an executed minister",
+     place: "Ksar Said",
+     scene: "Sadok Bey sails a SHIP of furniture into Ksar Said and renames the dead minister's palace the Blessed Palace."}
+  - {year: 1875, peg: eagle, confidence: high, source: "WP: Alfred Louis Delattre",
+     event: "Pere Delattre founds the Musee Lavigerie on Byrsa hill",
+     place: "Byrsa hill",
+     scene: "An EAGLE drops Punic lamps and coins into the glass cases of Delattre's new museum on Byrsa hill."}
+
+  # economy
+  - {year: 1612, peg: tongue, confidence: high, source: "fr WP: Souk El Berka",
+     event: "Youssef Dey builds Souk El Berka, the slave market of Tunis",
+     place: "Souk El Berka",
+     scene: "An auctioneer's TONGUE calls the prices of captives in Youssef Dey's new Souk El Berka."}
+  - {year: 1620, peg: nose, confidence: medium, source: "fr WP: Souks de Tunis",
+     event: "Youssef Dey builds Souk El Trouk for Turkish traders and craftsmen (approximate)",
+     place: "Souk El Trouk",
+     scene: "Turkish tailors in Youssef Dey's new Souk El Trouk measure cloth from NOSE to fingertip."}
+  - {year: 1660, peg: cheese, confidence: high, source: "fr WP: Fondouk des Francais (1659-1660)",
+     event: "The Fondouk des Francais, inn and consulate of French merchants, is built",
+     place: "Fondouk des Francais",
+     scene: "French merchants stack wheels of CHEESE in the courtyard of their new fondouk, which is also the consulate."}
+  - {year: 1691, peg: boot, confidence: medium, source: "fr WP: Souk Ech-Chaouachine (1691-1692)",
+     event: "Mohamed Bey orders the souk of the chechia makers",
+     place: "Souk Ech-Chaouachine",
+     scene: "A chechia maker stretches red felt over a BOOT tree in Mohamed Bey's new Souk Ech-Chaouachine."}
+  - {year: 1756, peg: leech, confidence: low, source: "fr WP: Souk El Blaghgia (citation needed)",
+     event: "Souk El Blaghgia, the slipper makers' market, is rebuilt",
+     place: "Souk El Blaghgia",
+     scene: "A LEECH falls off a new yellow slipper in the rebuilt Souk El Blaghgia."}
+  - {year: 1765, peg: jelly, confidence: medium, source: "fr WP: Fondouk des Francais",
+     event: "Consul de Saizieu issues the eight-article rules of the Fondouk des Francais",
+     place: "Fondouk des Francais",
+     scene: "Consul de Saizieu nails eight rules to the fondouk gate, written in JELLY that sets hard overnight."}
+  - {year: 1821, peg: ant, confidence: high, source: "WP: Tunisian navy (1705-1881)",
+     event: "A storm drives twenty-one ships aground in the Gulf of Tunis, among them the bey's three frigates",
+     place: "La Goulette",
+     scene: "The storm flicks the bey's three frigates onto the La Goulette beach like an ANT flicks crumbs."}
+  - {year: 1835, peg: mill, confidence: high, source: "fr WP: Protectorat francais de Tunisie",
+     event: "A dock, quays and stores are built at La Goulette",
+     place: "La Goulette",
+     scene: "A water MILL pumps the new dock at La Goulette dry while workers build quays and warehouses round it."}
+  - {year: 1847, peg: rock, confidence: high, source: "WP: Le Bardo",
+     event: "A mint in the Bardo palace begins to strike the coins of the regency",
+     place: "Le Bardo",
+     scene: "The new Bardo mint hammers each silver ROCK into a coin of the regency."}
+  - {year: 1872, peg: coin, confidence: high, source: "fr WP: Aqueduc de Zaghouan",
+     event: "Kheireddine grants the Tunis water service to four generals for thirty years",
+     scene: "Four generals drop a COIN in a Tunis fountain each time a family draws water, under their new thirty-year concession."}
+  - {year: 1875, peg: eagle, confidence: medium, source: "webdo: history of the post offices",
+     event: "The first post office of Tunis opens on the Avenue de France",
+     place: "Avenue de France",
+     scene: "A post EAGLE delivers the first letters to the new post office on the Avenue de France."}
+  - {year: 1880, peg: vase, confidence: high, source: "techno-science: TGM; webdo: TGM",
+     event: "The Italian Rubattino company buys the Tunis-Goulette-Marsa railway from its British owners",
+     scene: "Rubattino's agent carries a Venetian VASE full of lire to the British owners and takes the TGM railway."}
+  - {year: 1880, peg: vase, confidence: high, source: "fr WP: Protectorat francais de Tunisie",
+     event: "The Batignolles company gets the concession for the port of Tunis",
+     scene: "The Batignolles engineers pour the Lake of Tunis into a VASE to plan the deep new port."}
+
+  # society
+  - {year: 1626, peg: nacho, confidence: high, source: "fr WP: Medersa Andaloussiya",
+     event: "Andalusian exiles build their madrasa, the Medersa Andaloussiya",
+     place: "Bab Souika",
+     scene: "Andalusian exiles pay for their new madrasa near Bab Souika with Spanish NACHO dishes from home."}
+  - {year: 1648, peg: reef, confidence: medium, source: "fr WP: Eglise anglicane Saint-Georges",
+     event: "English merchant Samuel Webb is buried in the Protestant cemetery, its oldest grave",
+     scene: "Samuel Webb's ship hits a REEF of grief, and he gets the first grave in the Protestant cemetery of Tunis."}
+  - {year: 1675, peg: eagle, confidence: medium, source: "fr WP: Medersa Mouradiyya (1666-1675)",
+     event: "Murad II completes the Mouradiyya madrasa on the site of the janissary barracks",
+     place: "near the Zaytuna",
+     scene: "An EAGLE drives the janissaries out of their barracks, and Murad II puts Maliki students in their place."}
+  - {year: 1710, peg: dice, confidence: disputed, source: "fr WP: Medersa Al Husseiniya Al Sughra (1710); tourba page (1712)",
+     event: "Husayn I Bey's madrasa Al Husseiniya Al Sughra is completed",
+     scene: "Students of the Husseiniya Sughra play DICE with their ink pots on its first day of class."}
+  - {year: 1714, peg: tower, confidence: high, source: "fr WP: Medersa Ennakhla",
+     event: "Husayn I Bey builds the Ennakhla madrasa, the madrasa of the palm",
+     scene: "A palm trunk grows like a TOWER in the courtyard of Husayn I Bey's new Ennakhla madrasa."}
+  - {year: 1756, peg: leech, confidence: high, source: "fr WP: Medersa Bir Lahjar",
+     event: "Ali Pasha builds the El Achouria madrasa",
+     scene: "A LEECH-doctor treats the masons who finish Ali Pasha's El Achouria madrasa in the last months of his reign."}
+  - {year: 1757, peg: log, confidence: high, source: "fr WP: Medersa Bir Lahjar",
+     event: "The Bir Lahjar madrasa, ordered by Ali Pasha, is completed after his death",
+     scene: "Builders roll the last cedar LOG into the Bir Lahjar madrasa, although Ali Pasha, who ordered it, is dead."}
+  - {year: 1777, peg: cake, confidence: high, source: "fr WP: Medersa Al Husseiniya Al Kubra (1191 AH)",
+     event: "Ali II Bey builds the large madrasa Al Husseiniya Al Kubra with forty rooms",
+     scene: "Ali II Bey cuts a CAKE into forty slices, one for each student room of the Husseiniya Kubra."}
+  - {year: 1794, peg: bear, confidence: medium, source: "fr WP: Histoire de Tunis; webdo: epidemics (March 1794)",
+     event: "Plague returns to Tunis and stays for several years",
+     scene: "The plague prowls the Tunis souks like a BEAR and keeps coming back for several years."}
+  - {year: 1804, peg: sewer, confidence: medium, source: "fr WP: Eglise anglicane Saint-Georges",
+     event: "The Protestant cemetery of Tunis is placed under the name of Saint George",
+     scene: "Saint George kills a dragon in a SEWER beside the Protestant cemetery, which now takes his name."}
+  - {year: 1825, peg: nail, confidence: medium, source: "fr WP: Sidi Bou Said",
+     event: "The village of Sidi Bou Said opens to non-Muslims",
+     place: "Sidi Bou Said",
+     scene: "The last NAIL comes out of the ban board at Sidi Bou Said, and non-Muslims may walk up into the village."}
+  - {year: 1837, peg: mug, confidence: high, source: "fr WP: Moustapha Bey (February 1837)",
+     event: "All young men of Tunis aged ten to twenty-five are counted for the regular army",
+     scene: "Census clerks of Tunis write the name of every boy aged ten to twenty-five on a MUG for the army."}
+  - {year: 1840, peg: horse, confidence: high, source: "webdo: Vialar; WP: Sisters of St Joseph of the Apparition",
+     event: "Emilie de Vialar's Sisters of Saint Joseph open a girls' school on the Rue Sidi Saber",
+     place: "Rue Sidi Saber",
+     scene: "Emilie de Vialar rides a HORSE up the Rue Sidi Saber and opens a girls' school for all faiths."}
+  - {year: 1840, peg: horse, confidence: medium, source: "fr WP: Universite Zitouna",
+     event: "Ahmed Bey restores the Zaytuna library as the El Ahmadiyya, with modern science books (approximate)",
+     place: "Zaytuna Mosque",
+     scene: "A HORSE carries crates of new science books into the Zaytuna library that Ahmed Bey restores."}
+  - {year: 1845, peg: railway, confidence: disputed, source: "WP: Carnot high school (1845); fr WP: Chapelle Saint-Louis (1843)",
+     event: "Abbe Bourgade opens the College Saint-Louis, the first French school, in the medina",
+     scene: "Abbe Bourgade builds a toy RAILWAY in the medina classroom of his College Saint-Louis, the first French school."}
+  - {year: 1855, peg: lily, confidence: medium, source: "webdo: origins of the Catholic schools",
+     event: "The Christian Brothers open a boys' school on the Rue de la Kasbah",
+     place: "Rue de la Kasbah",
+     scene: "The Christian Brothers pin a white LILY on each boy who enters their new school on the Rue de la Kasbah."}
+  - {year: 1855, peg: lily, confidence: medium, source: "webdo: origins of the Catholic schools",
+     event: "The Sisters of Saint Joseph open a school at La Goulette",
+     place: "La Goulette",
+     scene: "A LILY floats in the harbour at La Goulette, where the Sisters of Saint Joseph open their port school."}
+  - {year: 1857, peg: log, confidence: medium, source: "fr WP: Histoire de Tunis; Ambassade de France",
+     event: "French consul Leon Roches gets leave to build outside the walls: the European town begins",
+     scene: "Leon Roches drags a LOG out through the sea gate and marks the first plot of the new European town."}
+  - {year: 1858, peg: wolf, confidence: medium, source: "webdo: origins of the Catholic schools",
+     event: "A second Christian Brothers school opens on the Rue de l'Eglise in the old Danish consulate",
+     place: "Rue de l'Eglise",
+     scene: "A WOLF in a school cap reads at a desk in the old Danish consulate, now the second Brothers' school."}
+  - {year: 1862, peg: chain, confidence: high, source: "fr WP: Sadok Bey (12 January 1862)",
+     event: "The bey opens the new French consulate on the Avenue de la Marine",
+     place: "Avenue de la Marine",
+     scene: "Sadok Bey cuts a gold CHAIN across the door of the new French consulate on the Avenue de la Marine."}
+  - {year: 1868, peg: chef, confidence: high, source: "fr WP: Ecole militaire du Bardo",
+     event: "The Bardo military school closes for lack of money",
+     place: "Le Bardo",
+     scene: "The bankrupt CHEF of the Bardo military school serves the cadets one last meal and locks the doors."}
+  - {year: 1878, peg: cave, confidence: high, source: "webdo: Alliance schools; WP: David Cazes",
+     event: "The Alliance Israelite Universelle opens its first school in Tunis",
+     place: "Rue des Salines",
+     scene: "Jewish pupils leave the dark CAVE of the old Hara schoolroom for the bright new Alliance school on Rue des Salines."}
+  - {year: 1880, peg: vase, confidence: high, source: "webdo: Lycee Carnot origins",
+     event: "Lavigerie's College Saint-Louis opens at Carthage with fifty-one boarders",
+     place: "Carthage",
+     scene: "Cardinal Lavigerie fills a Punic VASE with fifty-one name cards, one for each boarder of his new Carthage college."}
+
+world_refs:
+  - {year: 1574, event: "Ottomans retake Tunis; the Hafsid dynasty ends", cell: north_africa_politics_1500_1800}
+  - {year: 1591, event: "Junior officers overthrow senior officers; the dey rules Tunis", cell: north_africa_politics_1500_1800}
+  - {year: 1595, event: "Othman Dey builds Dar Othman", cell: north_africa_arts_1500_1800}
+  - {year: 1609, event: "Uthman Dey welcomes the Moriscos from Spain", cell: north_africa_society_1500_1800}
+  - {year: 1624, event: "Soubhan Allah Mosque built by Andalusian exiles", cell: north_africa_arts_1500_1800}
+  - {year: 1624, event: "Capuchin mission in Tunis gets its first superior", cell: north_africa_religion_1500_1800}
+  - {year: 1631, event: "Youssef Dey Mosque", cell: north_africa_arts_1500_1800}
+  - {year: 1645, event: "Lazarist Louis Guerin sent to the slaves of Tunis", cell: north_africa_religion_1500_1800}
+  - {year: 1647, event: "Jean Le Vacher reaches Tunis in a plague", cell: north_africa_religion_1500_1800}
+  - {year: 1648, event: "Ksar Mosque minaret rebuilt", cell: north_africa_arts_1500_1800}
+  - {year: 1655, event: "Hammouda Pacha Mosque", cell: north_africa_arts_1500_1800}
+  - {year: 1662, event: "Hospital of al-Azzafin founded", cell: north_africa_science_1500_1800}
+  - {year: 1673, event: "Beys defeat the janissary revolt in Tunis", cell: north_africa_politics_1500_1800}
+  - {year: 1686, event: "Algerian army sacks Tunis", cell: north_africa_politics_1500_1800}
+  - {year: 1692, event: "Sidi Mahrez Mosque", cell: north_africa_arts_1500_1800}
+  - {year: 1694, event: "Algerian army pillages Tunis", cell: north_africa_politics_1500_1800}
+  - {year: 1710, event: "Bab Jazira Mosque", cell: north_africa_arts_1500_1800}
+  - {year: 1710, event: "Grana split from the Twansa", cell: north_africa_religion_1500_1800}
+  - {year: 1722, event: "Trinitarian hospital for Christian captives", cell: north_africa_religion_1500_1800}
+  - {year: 1726, event: "El Jedid Mosque", cell: north_africa_arts_1500_1800}
+  - {year: 1735, event: "Ali Pasha takes Tunis", cell: north_africa_politics_1500_1800}
+  - {year: 1752, event: "Madrasa El Bachia", cell: north_africa_arts_1500_1800}
+  - {year: 1754, event: "Madrasa Slimania", cell: north_africa_arts_1500_1800}
+  - {year: 1756, event: "Algiers takes Tunis; Ali I strangled", cell: north_africa_politics_1500_1800}
+  - {year: 1777, event: "Tourbet el Bey opens", cell: north_africa_arts_1500_1800}
+  - {year: 1784, event: "Plague kills hundreds a day in Tunis", cell: north_africa_society_1500_1800}
+  - {year: 1811, event: "Hammouda Pasha crushes the janissary revolt in Tunis", cell: north_africa_politics_1800_1945}
+  - {year: 1816, event: "Lord Exmouth makes the bey end Christian slavery", cell: north_africa_politics_1800_1945}
+  - {year: 1818, event: "Plague kills up to fifty thousand in Tunis", cell: north_africa_society_1800_1945}
+  - {year: 1840, event: "Bardo military school founded", cell: north_africa_society_1800_1945}
+  - {year: 1840, event: "Ahmad Bey's cloth mill at Tebourba", cell: north_africa_economy_1800_1945}
+  - {year: 1841, event: "Tunis slave market closed", cell: north_africa_society_1800_1945}
+  - {year: 1842, event: "Decree organises teaching at the Zaytuna", cell: north_africa_religion_1800_1945}
+  - {year: 1847, event: "Dar al-Mal issues the first banknotes", cell: north_africa_economy_1800_1945}
+  - {year: 1849, event: "Cholera epidemic in Tunisia", cell: north_africa_society_1800_1945}
+  - {year: 1857, event: "Batto Sfez executed in Tunis", cell: north_africa_religion_1800_1945}
+  - {year: 1857, event: "Tunis Hara no longer locked at night", cell: north_africa_society_1800_1945}
+  - {year: 1860, event: "Al-Ra'id al-Tunisi and the state press start", cell: north_africa_society_1800_1945}
+  - {year: 1867, event: "Cholera epidemic, also in Tunis", cell: north_africa_society_1800_1945}
+  - {year: 1872, event: "Tunis-La Goulette-La Marsa railway opens", cell: north_africa_science_1800_1945}
+  - {year: 1874, event: "Habous council set up", cell: north_africa_religion_1800_1945}
+  - {year: 1875, event: "Khayr al-Din's Zaytuna study decree", cell: north_africa_religion_1800_1945}
+  - {year: 1875, event: "Sadiki College founded", cell: north_africa_society_1800_1945}
+
+out_refs:
+  - {year: 1593, event: "Othman Dey elected by the militia", reason: "regency government"}
+  - {year: 1613, event: "Murad Bey founds the Muradid line of beys", reason: "regency government"}
+  - {year: 1662, event: "Peace treaties with England and the Dutch Republic", reason: "treaty"}
+  - {year: 1705, event: "Husayn ibn Ali proclaimed bey by the divan", reason: "accession"}
+  - {year: 1797, event: "Treaty with the United States", reason: "treaty"}
+  - {year: 1819, event: "Franco-British squadron brings the anti-corsair decision to the Bardo", reason: "regency diplomacy"}
+  - {year: 1828, event: "The Turkish militia is dissolved", reason: "regency army"}
+  - {year: 1830, event: "Husayn II cedes the Saint Louis site at Carthage to France", reason: "treaty"}
+  - {year: 1836, event: "Cholera epidemic in Tunisia (place not stated)", reason: "national epidemic; no source names Tunis"}
+  - {year: 1837, event: "Grand vizier Chakir Saheb Ettabaa strangled at the Bardo", reason: "court"}
+  - {year: 1845, event: "Duke of Montpensier received at La Goulette", reason: "royal visit"}
+  - {year: 1849, event: "Garibaldi not allowed to land at La Goulette", reason: "regency decision"}
+  - {year: 1856, event: "Cholera epidemic in Tunisia (place not stated)", reason: "national epidemic; no source names Tunis"}
+  - {year: 1857, event: "Fundamental Pact proclaimed at the Bardo", reason: "regency law"}
+  - {year: 1861, event: "Constitution promulgated", reason: "regency law"}
+  - {year: 1864, event: "Mejba revolt", reason: "national revolt outside the city"}
+  - {year: 1868, event: "Italo-Tunisian treaty of La Goulette", reason: "treaty"}
+  - {year: 1869, event: "International Financial Commission set up", reason: "regency finance"}
+  - {year: 1880, event: "Khayr al-Din sells the Enfida estate", reason: "outside the area"}
