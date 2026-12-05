@@ -1,0 +1,614 @@
+# City: Cape Town x 1652 to 1805 (the Fort de Goede Hoop and the Company's Garden, the free burghers on the Liesbeek,
+# the war of 1659-1660 and the almond hedge, the Castle, the first church, the Slave Lodge, Constantia, Simon's Town,
+# the Old Town House, the French years, the Thibault and Anreith buildings, the British occupation and the mutinies,
+# the Batavian years). DRAFT 2026-12-05.
+# Area: the City of Cape Town metro (City Bowl, Bo-Kaap, the Castle and the Company's Garden; Table Mountain, Signal
+# Hill and Devil's Peak; Woodstock, Mowbray, Rondebosch, Newlands, Wynberg, Constantia, Tokai; Hout Bay, Clifton,
+# Sea Point, Green Point; Muizenberg, Simon's Town and False Bay; Robben Island; Bellville, Kuils River, Bloubergstrand,
+# Somerset West). Stellenbosch, Paarl, Drakenstein, Franschhoek and Saldanha Bay are OUT.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject").
+# VOC commander and governor, Council of Policy, British and Batavian colony acts -> out_refs. World-grid events ->
+# world_refs (world cell year). Edge: Blaauwberg (January 1806) opens the next era.
+# Dates: memory pass + web check (26 of 45 searches; raw Wikipedia pages at wikipedia.org; no unauthorised book
+# copies). Main sources: en.wikipedia.org (Timeline of Cape Town, Castle of Good Hope, Fortifications of the Cape
+# Peninsula, Shipwrecks of Cape Town, Groote Kerk, Hout Bay, Thibault, Anreith, decade pages "16x0s in South Africa");
+# SAHO (Cape Town timeline 1300-1997, slavery timeline, coastal fortifications, Old Town House, Simon's Town Museum);
+# Heritage Portal; SANParks; IRSH (Cambridge) on the naval mutinies.
+# A work -> first public appearance (opening, first issue). A phase -> its start.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1652, peg: lion, confidence: high, source: "WP: Fort of Good Hope; SAHO Cape Town timeline",
+     event: "Van Riebeeck's men build the Fort de Goede Hoop of clay and timber on the Table Bay shore",
+     place: "the Grand Parade",
+     scene: "A LION digs the clay walls of the Fort de Goede Hoop with its paws while van Riebeeck's men nail the timber."}
+  - {year: 1654, peg: lawyer, confidence: high, source: "WP: Redoubt Duijnhoop (Jan-Feb, 22 April report)",
+     event: "Redoubt Duijnhoop, a clay and timber fort, is built at the mouth of the Salt River",
+     scene: "A LAWYER stamps clay into Redoubt Duijnhoop at the Salt River mouth and signs it ready for defence."}
+  - {year: 1657, peg: log, confidence: medium, source: "WP: Fortifications of the Cape Peninsula",
+     event: "Redoubt Coornhoop is built to guard the new burgher farms on the Liesbeek",
+     place: "Mowbray",
+     scene: "A LOG wall rises as Redoubt Coornhoop at Mowbray and stands guard over the new burgher farms."}
+  - {year: 1658, peg: wolf, confidence: high, source: "SAHO Cape Town timeline (10 July); WP: Autshumato",
+     event: "Van Riebeeck banishes Autshumao (Herry) to Robben Island",
+     scene: "A WOLF drags Autshumao into a rowing boat and drops him on Robben Island, banished by van Riebeeck."}
+  - {year: 1659, peg: elbow, confidence: medium, source: "WP: 1650s in South Africa (1 May)",
+     event: "Van Riebeeck sets up the Burgher Militia",
+     scene: "Free burghers ELBOW into line on the fort square as van Riebeeck musters the first Burgher Militia."}
+  - {year: 1659, peg: elbow, confidence: medium, source: "WP: Fortifications of the Cape Peninsula",
+     event: "The redoubts Kyckuyt, Keert de Koe, Houdt den Bul and Ruyterwacht are built along the Liesbeek line",
+     scene: "A giant ELBOW pushes four redoubts into the ground along the Liesbeek: Kyckuyt, Keert de Koe, Houdt den Bul, Ruyterwacht."}
+  - {year: 1659, peg: elbow, confidence: high, source: "SAHO Cape Town timeline (December)",
+     event: "Autshumao escapes from Robben Island in a leaky boat",
+     scene: "Autshumao paddles a leaky boat with his ELBOW and escapes from Robben Island back to the Table Bay shore."}
+  - {year: 1660, peg: cheese, confidence: high, source: "WP: Kirstenbosch NBG; SAHO Cape Town timeline",
+     event: "Van Riebeeck has a hedge of wild almond and bramble planted at Kirstenbosch as the colony border",
+     scene: "A wall of CHEESE wheels sprouts wild almond and bramble across Kirstenbosch and becomes van Riebeeck's border hedge."}
+  - {year: 1660, peg: cheese, confidence: medium, source: "WP: Doman (April-May); WP: Dutch Cape Colony",
+     event: "Peace ends the first Khoekhoe-Dutch war, and the Khoekhoe lose the Liesbeek land to the settlers",
+     scene: "Khoekhoe leaders and van Riebeeck cut a peace CHEESE at the fort; the Liesbeek grazing land stays with the Dutch."}
+  - {year: 1666, peg: judge, confidence: high, source: "WP: Castle of Good Hope (2 January); SAHO",
+     event: "The first foundation stones of the stone Castle are laid",
+     scene: "A JUDGE in black robes lays the first foundation stone of the stone Castle beside Table Bay."}
+  - {year: 1673, peg: comb, confidence: medium, source: "WP: Muizenberg (February); WP: 1670s in South Africa",
+     event: "Het Posthuys, a Company lookout post, is built at Muizenberg",
+     place: "Muizenberg",
+     scene: "A soldier rakes the False Bay horizon with a COMB from the new lookout post, Het Posthuys at Muizenberg."}
+  - {year: 1674, peg: car, confidence: high, source: "WP: Fort of Good Hope (2 May)",
+     event: "The garrison moves into the Castle, and the council orders the old fort pulled down",
+     scene: "A CAR rams the old clay Fort de Goede Hoop to the ground as the garrison moves into the Castle."}
+  - {year: 1679, peg: cowboy, confidence: high, source: "WP: Castle of Good Hope (26 April)",
+     event: "The Castle is complete; its five bastions get the names of the titles of William of Orange",
+     scene: "A COWBOY brands Leerdam, Buuren, Katzenellenbogen, Nassau and Oranje on the five finished Castle bastions."}
+  - {year: 1682, peg: oven, confidence: high, source: "WP: Castle of Good Hope",
+     event: "A new gate replaces the old Castle entrance that faced the sea",
+     scene: "Masons bake an OVEN-hot brick arch into the new Castle gate and turn the entrance away from the sea."}
+  - {year: 1684, peg: fairy, confidence: high, source: "WP: Castle of Good Hope",
+     event: "A bell tower is built over the main gate of the Castle",
+     scene: "A FAIRY flies up and lifts the new bell tower onto the main gate of the Castle."}
+  - {year: 1686, peg: fish, confidence: high, source: "WP: Cape Peninsula Urban Police (July)",
+     event: "The burgher councillors hire watchmen to patrol the streets at night",
+     scene: "A watchman swings a glowing FISH lantern down the dark streets: the burgher councillors start paid night patrols."}
+  - {year: 1696, peg: peach, confidence: high, source: "WP: Greenmarket Square",
+     event: "A burgher watch house is built on Greenmarket Square",
+     place: "Greenmarket Square",
+     scene: "A giant PEACH rolls onto the empty Greenmarket Square and hardens into the first burgher watch house."}
+  - {year: 1699, peg: pipe, confidence: medium, source: "WP: Timeline of Cape Town (Brown 1906)",
+     event: "The Parade ground is laid out on the site of the old fort",
+     place: "the Grand Parade",
+     scene: "A drill sergeant blows his PIPE and marches the soldiers onto the new Parade ground."}
+  - {year: 1706, peg: sushi, confidence: high, source: "WP: Adam Tas (arrested 28 February)",
+     event: "Van der Stel has Adam Tas arrested, brought to Cape Town in chains and locked in the Castle's Black Hole",
+     place: "Castle of Good Hope",
+     scene: "Van der Stel's guards roll Adam Tas up in chains like SUSHI and push him into the Castle's dark Black Hole."}
+  - {year: 1725, peg: nail, confidence: medium, source: "WP: Chavonnes Battery (1714-25); SAHO: 1726",
+     event: "The Chavonnes Battery, the Water Castle at the foot of the Lion's Rump, is finished",
+     scene: "A giant NAIL pins the last stone of the Chavonnes Battery onto the rocks below the Lion's Rump."}
+  - {year: 1743, peg: ram, confidence: medium, source: "WP: Muizenberg",
+     event: "Sergeant Wynand Muys commands a small post on Zandvlei; Muizenberg gets its name from him",
+     place: "Zandvlei",
+     scene: "Sergeant Wynand Muys ties a RAM at his small post by Zandvlei, and the mountain above takes his name, Muizenberg."}
+  - {year: 1744, peg: warrior, confidence: medium, source: "WP: Fortifications of the Cape Peninsula",
+     event: "The Sea Lines, Fort Knokke and the Imhoff Battery are built along the Table Bay shore",
+     scene: "A WARRIOR digs the Sea Lines with his shield and plants Fort Knokke and the Imhoff Battery on the shore."}
+  - {year: 1755, peg: lily, confidence: high, source: "WP: 1750s in South Africa; SAHO: Old Town House",
+     event: "The foundation stone of the new Burgher Watch House (Old Town House) is laid",
+     place: "Greenmarket Square",
+     scene: "Burgher councillors press a stone LILY into the ground as the foundation stone of the new Burgher Watch House."}
+  - {year: 1761, peg: jet, confidence: high, source: "SAHO: Old Town House; WP: Greenmarket Square",
+     event: "The Old Town House is finished, and the Burgher Council meets in it",
+     place: "Greenmarket Square",
+     scene: "A JET of fountain water christens the finished Old Town House, and the Burgher Council sits down inside."}
+  - {year: 1777, peg: cake, confidence: high, source: "SAHO: Simon's Town Museum; WP: Simon's Town",
+     event: "Governor van Plettenberg builds The Residency at Simon's Town as his winter house",
+     place: "Simon's Town",
+     scene: "Governor van Plettenberg cuts a CAKE in The Residency, his new winter house at Simon's Town."}
+  - {year: 1781, peg: foot, confidence: high, source: "WP: Fortifications of the Cape Peninsula",
+     event: "The French Lines are built across the east side of the town",
+     place: "Woodstock",
+     scene: "A French soldier's giant FOOT stamps the earth walls of the French Lines across Woodstock."}
+  - {year: 1781, peg: foot, confidence: high, source: "Heritage Portal / WP: West Fort (1 May)",
+     event: "The Council of Policy decides to build a twenty-gun battery, West Fort, at the Hout Bay entrance",
+     place: "Hout Bay",
+     scene: "Dutch councillors put their FOOT down: twenty cannon will guard the Hout Bay entrance at West Fort."}
+  - {year: 1781, peg: foot, confidence: high, source: "SA Military History Society: Heros off Simon's Bay, June",
+     event: "Suffren's French fleet reaches Simon's Bay before the British, and its troops march to defend Cape Town",
+     place: "Simon's Bay",
+     scene: "Suffren's soldiers set FOOT on the Simon's Bay beach before the British come and march north to guard Cape Town."}
+  - {year: 1782, peg: oven, confidence: high, source: "WP: Louis Michel Thibault (April)",
+     event: "The French Pondicherry Regiment and the Luxembourg Legion land in Cape Town to defend it",
+     scene: "An army OVEN rolls off the transports first as the Pondicherry Regiment and the Luxembourg Legion land in Cape Town."}
+  - {year: 1782, peg: oven, confidence: medium, source: "SANParks: East Fort (1782-83); Heritage Portal",
+     event: "The Pondicherry Regiment builds East Fort on the eastern shore of Hout Bay",
+     place: "Hout Bay",
+     scene: "French soldiers shape a squat stone OVEN into East Fort on the Hout Bay slope and point its guns at the bay."}
+  - {year: 1784, peg: fairy, confidence: medium, source: "WP: History of Cape Town; SAHO (1781-1784)",
+     event: "The French troops leave Cape Town",
+     scene: "A FAIRY waves her wand, and the French garrison marches out of Cape Town onto the homebound ships."}
+  - {year: 1787, peg: fox, confidence: high, source: "WP: Amsterdam Battery (1781-87)",
+     event: "The Amsterdam Battery, built with Suffren's help, is finished near the harbour",
+     scene: "A FOX fires the first salute from the finished Amsterdam Battery on the Table Bay shore."}
+  - {year: 1787, peg: fox, confidence: high, source: "WP: Wurttemberg Cape Regiment",
+     event: "The Wurttemberg Cape Regiment arrives to garrison the town",
+     scene: "A FOX in a Wurttemberg coat leads the new German regiment into the Cape Town barracks."}
+  - {year: 1793, peg: palm, confidence: medium, source: "WP: Fortifications of the Cape Peninsula",
+     event: "The Boetselaar and Zoutman batteries are built at Simon's Town",
+     place: "Simon's Town",
+     scene: "A gunner slaps wet mortar with his PALM into the Boetselaar and Zoutman batteries above Simon's Bay."}
+  - {year: 1794, peg: bear, confidence: medium, source: "WP: Fortifications; Heritage Portal",
+     event: "The Klein Gibraltar battery is built to guard the rear of the Hout Bay forts",
+     place: "Hout Bay",
+     scene: "A BEAR rolls boulders into Klein Gibraltar, the new battery that guards the back of the Hout Bay forts."}
+  - {year: 1795, peg: bell, confidence: high, source: "WP: Fortifications of the Cape Peninsula",
+     event: "The British build the King's, Prince of Wales's and York blockhouses on Devil's Peak",
+     place: "Devil's Peak",
+     scene: "A BELL clangs from each of three new British blockhouses on Devil's Peak: King's, Prince of Wales's and York."}
+  - {year: 1795, peg: bell, confidence: medium, source: "WP: Wynberg (16 Sept); WP Wynberg base: camp 1797",
+     event: "British troops camp at Wynberg, and the farm village grows into a garrison town",
+     place: "Wynberg",
+     scene: "A camp BELL calls British redcoats to their tents at Wynberg, and the farm village becomes a garrison."}
+  - {year: 1796, peg: peach, confidence: high, source: "WP: Simon's Town; SA heritage list (Craig's order)",
+     event: "The British build a Martello tower at Simon's Town",
+     place: "Simon's Town",
+     scene: "Royal Engineers stack round stones on a PEACH stone and build the Martello tower at Simon's Town."}
+  - {year: 1796, peg: peach, confidence: medium, source: "ancestry24: Burgher councillors; 1829 Cape Town article",
+     event: "The Burgher Senate replaces the burgher councillors and runs the town",
+     scene: "British officers cut the old burgher council like a PEACH, and the new Burgher Senate takes the town's affairs."}
+  - {year: 1797, peg: pig, confidence: high, source: "IRSH (Cambridge): Simon's Bay mutiny, 7-12 October",
+     event: "Sailors of the British squadron mutiny in Simon's Bay",
+     place: "Simon's Bay",
+     scene: "A ship's PIG leads the sailors over the rail as they take the British warships in Simon's Bay in mutiny."}
+  - {year: 1797, peg: pig, confidence: high, source: "IRSH (Cambridge): Table Bay mutiny, 7 November",
+     event: "A second naval mutiny breaks out in Table Bay",
+     scene: "Table Bay sailors shut their officers in the PIG pen below deck and start a second mutiny."}
+  - {year: 1803, peg: sumo, confidence: high, source: "SAHO: 21 February 1803 (flag hoisted at Castle)",
+     event: "The British garrison marches out, and the Batavian flag goes up over the Castle",
+     place: "Castle of Good Hope",
+     scene: "A SUMO wrestler hauls the British flag down the Castle pole and hoists the Batavian tricolour in its place."}
+  - {year: 1804, peg: sewer, confidence: medium, source: "WP: Timeline of Cape Town; WP: Coat of arms of Cape Town",
+     event: "Cape Town starts to use its own coat of arms",
+     scene: "A SEWER worker paints the new Cape Town coat of arms on his cart: the town now uses its own arms."}
+  - {year: 1804, peg: sewer, confidence: medium, source: "WP: Wynberg Military Base",
+     event: "The Batavian army buys Tennant's farm and sets up a permanent camp at Wynberg",
+     place: "Wynberg",
+     scene: "Batavian soldiers dig a SEWER for the permanent camp they build on Tennant's farm at Wynberg."}
+  - {year: 1804, peg: sewer, confidence: medium, source: "WP: Louis Michel Thibault (works list)",
+     event: "Thibault builds the guardhouse at the top of Government Avenue",
+     place: "Government Avenue",
+     scene: "Thibault sets his new guardhouse at the top of Government Avenue over a SEWER drain and posts a sentry."}
+  # science
+  - {year: 1652, peg: lion, confidence: high, source: "WP: Company's Garden (29 April)",
+     event: "The gardener Hendrik Boom prepares the first ground of the Company's Garden for seed",
+     place: "the Company's Garden",
+     scene: "A LION pulls the plough through the first beds of the Company's Garden for the gardener Hendrik Boom."}
+  - {year: 1652, peg: lion, confidence: high, source: "WP: Jan van Riebeeck (17 December)",
+     event: "Van Riebeeck records a comet, the first seen from South Africa",
+     scene: "A LION on the fort wall roars at a bright comet, and van Riebeeck writes the first South African comet in his journal."}
+  - {year: 1662, peg: chain, confidence: high, source: "WP: Hout Bay",
+     event: "A rough track over Constantia Nek links the Boschheuvel road at Kirstenbosch to Hout Bay",
+     place: "Constantia Nek",
+     scene: "Ox teams drag a CHAIN over Constantia Nek and cut a rough track from Kirstenbosch down to Hout Bay."}
+  - {year: 1685, peg: waffle, confidence: high, source: "SCross / SAAO-ASSA: Tachard at the Cape, June",
+     event: "The Jesuit Guy Tachard sets up a temporary observatory in a pavilion of the Company's Garden",
+     place: "the Company's Garden",
+     scene: "Father Tachard props his telescope on a WAFFLE iron in a Company's Garden pavilion and watches Jupiter's moons."}
+  - {year: 1693, peg: palm, confidence: medium, source: "SAHO Cape Town timeline; WP: 1690s in South Africa",
+     event: "The road from Cape Town to Hout Bay over Constantia Nek is finished",
+     place: "Constantia Nek",
+     scene: "Road builders lay PALM logs over Constantia Nek and finish the road from Cape Town to Hout Bay."}
+  - {year: 1743, peg: ram, confidence: high, source: "WP: Mouille Point",
+     event: "Work begins on van Imhoff's mouille, a breakwater at Green Point",
+     place: "Mouille Point",
+     scene: "A RAM butts boulders into the Green Point surf to start van Imhoff's mouille breakwater."}
+  - {year: 1772, peg: coin, confidence: low, source: "WP: Timeline of Cape Town (Brown 1906)",
+     event: "A new hospital is founded in Cape Town",
+     scene: "The Company tips a chest of COIN into the walls of a new Cape Town hospital."}
+  # religion
+  - {year: 1652, peg: lion, confidence: high, source: "WP: Groote Kerk, Cape Town (12 May)",
+     event: "The visiting pastor Backerus holds the first communion at the fort",
+     scene: "A LION kneels at the table as the visiting pastor Backerus gives the first communion at the new fort."}
+  - {year: 1653, peg: llama, confidence: high, source: "WP: Groote Kerk, Cape Town (24 August)",
+     event: "The first baptism takes place at the fort",
+     scene: "A LLAMA carries the water bowl to the first baptism at the Cape fort."}
+  - {year: 1654, peg: lawyer, confidence: high, source: "SAHO Cape Town timeline (6 April)",
+     event: "Van Riebeeck orders a yearly day of prayer and thanks on the date of his landing",
+     scene: "A LAWYER reads van Riebeeck's order at the fort: each year on landing day, the settlers will pray and give thanks."}
+  - {year: 1658, peg: wolf, confidence: medium, source: "WP: Islam in South Africa",
+     event: "The Mardyckers, the first free Muslims on record at the Cape, arrive",
+     scene: "A WOLF guides the Mardyckers, the first free Muslims on record at the Cape, off their ship onto the beach."}
+  - {year: 1667, peg: jockey, confidence: medium, source: "WP: Islam in South Africa",
+     event: "The first Muslim political exiles, the Orang Cayen, are banished to the Cape",
+     scene: "A JOCKEY gallops ahead of the Orang Cayen, the first Muslim political exiles, as the Company lands them at the Cape."}
+  - {year: 1672, peg: coin, confidence: medium, source: "WP: Groote Kerk, Cape Town",
+     event: "Church services move into De Kat, a section of the Castle",
+     scene: "The congregation drops its collection COIN into a new box: Sunday services move into De Kat in the Castle."}
+  - {year: 1678, peg: cave, confidence: high, source: "WP: Groote Kerk, Cape Town",
+     event: "The foundations of the first church building, later the Groote Kerk, are laid",
+     place: "Adderley Street",
+     scene: "Builders dig a CAVE-deep trench for the foundations of the first church on the Groote Kerk site."}
+  - {year: 1682, peg: oven, confidence: disputed, source: "WP: Klein Constantia; WP: Constantia (1681 or 1682)",
+     event: "Sheikh Abdurachman Matebe Shah dies in exile; his kramat at Klein Constantia marks the place",
+     place: "Klein Constantia",
+     scene: "Pilgrims bake bread in an OVEN beside the Klein Constantia kramat where Sheikh Abdurachman Matebe Shah dies in exile."}
+  - {year: 1744, peg: warrior, confidence: medium, source: "WP: Islam in South Africa; SAHO Cape Town timeline",
+     event: "The Yemeni imams Tuan Said Alowie and Hadjie Matarim are imprisoned on Robben Island",
+     scene: "A WARRIOR guard chains the Yemeni imams Tuan Said Alowie and Hadjie Matarim in the Robben Island quarry."}
+  - {year: 1754, peg: lawyer, confidence: medium, source: "WP: Robben Island (Moturu kramat)",
+     event: "Sayed Abdurahman Moturu, one of the first imams of Cape Town, dies in exile on Robben Island",
+     scene: "A LAWYER reads the last will of Sayed Abdurahman Moturu, the imam who dies in exile on Robben Island."}
+  - {year: 1781, peg: foot, confidence: medium, source: "WP: Groote Kerk, Cape Town",
+     event: "The enlarged Groote Kerk opens",
+     place: "Adderley Street",
+     scene: "Worshippers set FOOT in the enlarged Groote Kerk as its new wing opens for services."}
+  - {year: 1793, peg: palm, confidence: medium, source: "VOC FM; WP: Islam in South Africa",
+     event: "Tuan Guru, freed from Robben Island, opens a madrasah in Dorp Street, the first Muslim school at the Cape",
+     place: "Dorp Street, Bo-Kaap",
+     scene: "Tuan Guru opens his PALM over the first pupils of his Dorp Street madrasah, the first Muslim school at the Cape."}
+  - {year: 1799, peg: pipe, confidence: medium, source: "Lonely Planet; Vos biography (April)",
+     event: "Michiel Vos and other Cape Town churchmen found the South African Missionary Society",
+     scene: "Michiel Vos passes a PIPE round the circle of Cape Town churchmen as they found the South African Missionary Society."}
+  - {year: 1805, peg: seal, confidence: medium, source: "WP: Jacobus Nelissen (4 October); Daily Maverick",
+     event: "Three Dutch Catholic priests arrive; a room in the Castle becomes the first Catholic chapel in Cape Town",
+     scene: "A SEAL hauls three Dutch priests ashore, and a room in the Castle becomes Cape Town's first Catholic chapel."}
+  # arts
+  - {year: 1700, peg: sauce, confidence: high, source: "WP: Tuynhuys",
+     event: "The Company builds the Tuynhuys beside the Garden as a house for important visitors",
+     place: "the Company's Garden",
+     scene: "The Company serves SAUCE to its noble guests in the new Tuynhuys beside the Garden."}
+  - {year: 1732, peg: moon, confidence: medium, source: "WP: Koopmans-de Wet House",
+     event: "The first flat-roofed house at the Cape is built; whale oil keeps the roof dry",
+     scene: "A MOON shines on the first flat roof at the Cape, which builders seal with whale oil."}
+  - {year: 1778, peg: cave, confidence: high, source: "WP: Rust en Vreugd",
+     event: "Rust en Vreugd is built as the house of the Company official Willem Cornelis Boers",
+     place: "Buitenkant Street",
+     scene: "Willem Cornelis Boers hides a cool CAVE of rooms inside his new house, Rust en Vreugd."}
+  - {year: 1783, peg: foam, confidence: medium, source: "WP: Anton Anreith",
+     event: "Anreith carves the King David relief on the organ loft of the Lutheran church",
+     place: "Strand Street",
+     scene: "Anreith blows the wood FOAM off his chisel and finishes King David on the Lutheran organ loft."}
+  - {year: 1787, peg: fox, confidence: medium, source: "WP: Louis Michel Thibault (1787-88)",
+     event: "Thibault designs Papenboom in Newlands for Dirk Gysbert van Reenen",
+     place: "Newlands",
+     scene: "A FOX sketches the plan with its tail as Thibault designs Papenboom in Newlands for van Reenen."}
+  - {year: 1790, peg: bees, confidence: high, source: "WP: Castle of Good Hope (1786-90); Culture Trip",
+     event: "Thibault and Anreith finish the new Kat balcony in the Castle",
+     scene: "BEES swarm round the carved new Kat balcony that Thibault and Anreith finish in the Castle courtyard."}
+  - {year: 1792, peg: piano, confidence: high, source: "WP: Lutheran Church in Strand Street; WP: Anreith",
+     event: "Anreith gives the Lutheran church in Strand Street a new front",
+     place: "Strand Street",
+     scene: "A PIANO plays from the Lutheran church in Strand Street as Anreith sets the last stone of its new front."}
+  - {year: 1792, peg: piano, confidence: medium, source: "WP: Louis Michel Thibault (1791-92)",
+     event: "Thibault designs the front gable of Stellenberg at Wynberg for Rhenius",
+     place: "Wynberg",
+     scene: "Thibault balances a PIANO on the new front gable of Stellenberg, Rhenius' house at Wynberg."}
+  - {year: 1795, peg: bell, confidence: medium, source: "WP: Louis Michel Thibault (works list)",
+     event: "Thibault designs the new front of the manor house of Tokai",
+     place: "Tokai",
+     scene: "Thibault hangs a BELL in the gable of the new front of Tokai manor below the Constantiaberg."}
+  - {year: 1800, peg: sauce, confidence: high, source: "SAHO / ESAT: first issue 16 August",
+     event: "Walker and Robertson publish the first Cape Town Gazette and African Advertiser",
+     scene: "A printer spills SAUCE on the first copy of the Cape Town Gazette and African Advertiser as it leaves the press."}
+  - {year: 1800, peg: sauce, confidence: medium, source: "WP: The Vineyard Hotel (February)",
+     event: "The Barnards build The Vineyard at Newlands, the first English-style house at the Cape",
+     place: "Newlands",
+     scene: "Lady Anne Barnard pours SAUCE on her roast in The Vineyard, the first English-style house at the Cape."}
+  - {year: 1803, peg: sumo, confidence: medium, source: "WP: Thibault (1801-03); WP timeline: 1802",
+     event: "Thibault's temple of the Lodge de Goede Hoop is finished",
+     place: "Stalplein",
+     scene: "A SUMO wrestler guards the door of the Masonic temple that Thibault finishes for the Lodge de Goede Hoop."}
+  # economy
+  - {year: 1652, peg: lion, confidence: medium, source: "WP: Hout Bay (22 November)",
+     event: "Van Riebeeck writes of the timber cove of Hout Bay in his journal",
+     place: "Hout Bay",
+     scene: "A LION drags a felled yellowwood out of the forest cove that van Riebeeck names Hout Bay."}
+  - {year: 1654, peg: lawyer, confidence: high, source: "WP: Robben Island",
+     event: "Settlers keep livestock on Robben Island and let rabbits loose there for passing ships",
+     scene: "A LAWYER writes Robben Island into the stock book as a pasture for sheep and loose rabbits."}
+  - {year: 1655, peg: lily, confidence: medium, source: "SAHO Cape Town timeline",
+     event: "Van Riebeeck has the first vine planted in the Company's Garden",
+     place: "the Company's Garden",
+     scene: "The first Cape vine climbs out of a LILY pot in the Company's Garden."}
+  - {year: 1655, peg: lily, confidence: medium, source: "SAHO Cape Town timeline",
+     event: "Maize seed comes to the Cape from the Netherlands",
+     scene: "A LILY flower opens and spills the first maize seed that the Dutch ship brings to the Cape."}
+  - {year: 1656, peg: leech, confidence: medium, source: "WP: Company's Garden; winemag (May)",
+     event: "The first trial crops are sown on the Liesbeek at Rondebosch",
+     place: "Rondebosch",
+     scene: "A LEECH clings to the plough as the settlers sow the first trial crops on the Liesbeek at Rondebosch."}
+  - {year: 1657, peg: log, confidence: high, source: "WP: Groote Schuur; winemag",
+     event: "The Company builds a granary, the Groote Schuur, on the slopes of Devil's Peak",
+     place: "Rondebosch",
+     scene: "Company carpenters roll a LOG into the walls of the big barn, the Groote Schuur granary."}
+  - {year: 1660, peg: cheese, confidence: high, source: "WP: Shipwrecks of Cape Town (19 May)",
+     event: "The French ship La Marechale is wrecked near the Salt River mouth",
+     scene: "A north-west gale smashes La Marechale like a CHEESE wheel on the sand at the Salt River mouth."}
+  - {year: 1660, peg: cheese, confidence: medium, source: "WP: Shipwrecks of Cape Town",
+     event: "The Dutch vessel Schapenjacht is wrecked on Robben Island",
+     scene: "The Schapenjacht runs onto Robben Island and cracks open like a CHEESE crate on the rocks."}
+  - {year: 1668, peg: chef, confidence: high, source: "WP: Hout Bay",
+     event: "The first permit to cut and saw wood in the Hout Bay forest is granted",
+     place: "Hout Bay",
+     scene: "A CHEF waves the first permit to cut and saw the Hout Bay forest and fires up his saw pit."}
+  - {year: 1672, peg: coin, confidence: medium, source: "WP: Somerset West",
+     event: "Dutch soldiers set up a cattle post at the site of Somerset West",
+     place: "Somerset West",
+     scene: "A Dutch soldier trades a COIN for cattle at the new cattle post below the Helderberg."}
+  - {year: 1677, peg: cake, confidence: high, source: "WP: Hout Bay",
+     event: "The first lease of farmland at Hout Bay is signed",
+     place: "Hout Bay",
+     scene: "A CAKE seals the first farm lease at Hout Bay, signed at the Fort de Goede Hoop."}
+  - {year: 1680, peg: vase, confidence: high, source: "WP: Eversdal",
+     event: "Land at Eversdal is leased from the Company and starts as a farm",
+     place: "Bellville",
+     scene: "A VASE of wheat marks the farm at Eversdal that a settler leases from the Company."}
+  - {year: 1680, peg: vase, confidence: medium, source: "WP: Kuils River",
+     event: "The Company opens a refreshment post at Kuils River",
+     place: "Kuils River",
+     scene: "A VASE of fresh water stands ready at the Company's new refreshment post at Kuils River."}
+  - {year: 1681, peg: foot, confidence: high, source: "WP: Hout Bay",
+     event: "Two farms, Ruyteplatts and Kronendal, start at Hout Bay",
+     place: "Hout Bay",
+     scene: "A FOOT steps over the boundary line between Ruyteplatts and Kronendal, the first two Hout Bay farms."}
+  - {year: 1682, peg: oven, confidence: high, source: "WP: Steenberg Estate",
+     event: "Catharina Ras founds the farm Steenberg",
+     place: "Tokai",
+     scene: "Catharina Ras builds a bread OVEN on Steenberg, the farm she founds below the mountain."}
+  - {year: 1683, peg: foam, confidence: medium, source: "WP: Wynberg",
+     event: "Simon van der Stel grants Liesbeek land at Wynberg to Herman Weeckens",
+     place: "Wynberg",
+     scene: "Herman Weeckens washes FOAM off his new Wynberg land grant from Simon van der Stel."}
+  - {year: 1692, peg: piano, confidence: high, source: "WP: Woodstock",
+     event: "Three freehold farms, Zonnebloem, Leliebloem and Roodebloem, start on the slopes of Devil's Peak",
+     place: "Woodstock",
+     scene: "A PIANO plays three tunes, Zonnebloem, Leliebloem and Roodebloem, for the new farms on Devil's Peak."}
+  - {year: 1692, peg: piano, confidence: high, source: "WP: Shipwrecks of Cape Town (5-10 June)",
+     event: "A north-west gale wrecks the Goede Hoop, the Orange and the Hogergeest near the Salt River mouth",
+     scene: "A gale throws a PIANO-heavy surf onto the Goede Hoop, the Orange and the Hogergeest and wrecks them at Salt River."}
+  - {year: 1694, peg: bear, confidence: medium, source: "WP: Newlands",
+     event: "The first licensed brewery at the Cape starts at Papenboom in Newlands",
+     place: "Newlands",
+     scene: "A BEAR drinks the first beer brewed under licence at Papenboom in Newlands."}
+  - {year: 1694, peg: bear, confidence: high, source: "WP: Shipwrecks of Cape Town (20 January)",
+     event: "The jacht Dageraad, carrying treasure from the Goude Buys, is wrecked on Robben Island",
+     scene: "A BEAR claws open the treasure chests of the Dageraad as she breaks up on Robben Island."}
+  - {year: 1695, peg: bell, confidence: low, source: "WP: 1690s in South Africa (2 November)",
+     event: "Three thousand oak trees are planted at Wynberg on Simon van der Stel's order",
+     place: "Wynberg",
+     scene: "Simon van der Stel rings a BELL and his men plant three thousand oak trees at Wynberg."}
+  - {year: 1697, peg: pig, confidence: high, source: "WP: Shipwrecks of Cape Town (24 May)",
+     event: "A north-west gale wrecks the Oosterland and the Waddinxveen in Table Bay",
+     scene: "A PIG on deck squeals as the gale drives the Oosterland and the Waddinxveen onto the Table Bay shore."}
+  - {year: 1698, peg: beehive, confidence: high, source: "WP: Shipwrecks of Cape Town; WP: 1690s (27 May)",
+     event: "The Huis te Craijestein is wrecked at Oudekraal on her first voyage",
+     place: "Oudekraal",
+     scene: "A BEEHIVE breaks loose from the Huis te Craijestein as she wrecks at Oudekraal on her first voyage."}
+  - {year: 1700, peg: sauce, confidence: high, source: "WP: Vergelegen",
+     event: "Governor Willem Adriaan van der Stel settles the estate Vergelegen",
+     place: "Somerset West",
+     scene: "Willem Adriaan van der Stel pours SAUCE over his first harvest at his new estate, Vergelegen."}
+  - {year: 1700, peg: sauce, confidence: high, source: "WP: Newlands",
+     event: "Willem Adriaan van der Stel gets land at Newlands and names the estate Nieuwland",
+     place: "Newlands",
+     scene: "A SAUCE river runs through Nieuwland, the Newlands estate that Willem Adriaan van der Stel gets."}
+  - {year: 1705, peg: seal, confidence: high, source: "WP: Stellenberg, Bellville",
+     event: "Johannes Blesius gets the farm Stellenburgh, now in Bellville",
+     place: "Bellville",
+     scene: "A SEAL flops onto the farm Stellenburgh as Johannes Blesius takes it over."}
+  - {year: 1714, peg: tower, confidence: high, source: "WP: Kenridge (17 October)",
+     event: "The governor grants the farm Blommesteijn, now Kenridge, to Theuns Dirksz van Schalkwyk",
+     place: "Kenridge",
+     scene: "Theuns van Schalkwyk climbs a TOWER of flowers on Blommesteijn, the farm the governor grants him."}
+  - {year: 1728, peg: knife, confidence: high, source: "WP: Shipwrecks of Cape Town; WP: 1720s (3 July)",
+     event: "A north-west gale wrecks the Middenrak and the Stabroek near the Salt River mouth",
+     scene: "A gale cuts the cables of the Middenrak and the Stabroek like a KNIFE and wrecks them at Salt River."}
+  - {year: 1740, peg: horse, confidence: high, source: "WP: Shipwrecks of Cape Town (6 May)",
+     event: "The ship Vis is wrecked at night off Green Point",
+     place: "Green Point",
+     scene: "A HORSE gallops along the Green Point rocks at night as the ship Vis breaks up there."}
+  - {year: 1742, peg: rhino, confidence: high, source: "WP: Shipwrecks of Cape Town",
+     event: "The Company bans its ships from anchoring in Table Bay in winter, from mid-May to mid-August",
+     scene: "A RHINO blocks Table Bay every winter: the Company bans its ships from the stormy anchorage."}
+  - {year: 1743, peg: ram, confidence: high, source: "SAHO: Simon's Town Museum; WP: Naval Base Simon's Town",
+     event: "Van Imhoff orders storehouses at Simon's Bay, the new winter anchorage; Simon's Town begins",
+     place: "Simon's Town",
+     scene: "Van Imhoff's RAM butts up the walls of the first storehouses at Simon's Bay, the new winter harbour."}
+  - {year: 1772, peg: coin, confidence: high, source: "WP: Cook's second voyage; RMG (29-30 Oct)",
+     event: "Cook's Resolution anchors in Table Bay, and Anders Sparrman joins the voyage in Cape Town",
+     scene: "Cook pays Anders Sparrman one COIN in Cape Town, and the Swede joins the Resolution as botanist."}
+  - {year: 1773, peg: comb, confidence: high, source: "WP: Wolraad Woltemade (1 June)",
+     event: "Wolraad Woltemade rides into the surf to rescue sailors from the wrecked Jonge Thomas and drowns",
+     place: "Salt River mouth",
+     scene: "Wolraad Woltemade rides his horse through the surf like a COMB and pulls sailors from the Jonge Thomas until he drowns."}
+  - {year: 1778, peg: cave, confidence: disputed, source: "WP: Klein Constantia 1778; WP: Groot Constantia 1779",
+     event: "Hendrik Cloete buys Groot Constantia and plants large vineyards",
+     place: "Constantia",
+     scene: "Hendrik Cloete carries the deed into the CAVE of the Groot Constantia cellar: the estate is now his."}
+  - {year: 1782, peg: oven, confidence: high, source: "Heritage Portal; WP: De Nieuwe Molen",
+     event: "The windmill De Nieuwe Molen is built for the Burgher Council near the Black River",
+     place: "Maitland",
+     scene: "Flour pours from De Nieuwe Molen into an OVEN as the Burgher Council's new windmill turns by the Black River."}
+  - {year: 1784, peg: fairy, confidence: high, source: "WP: Shipwrecks of Cape Town (27 January)",
+     event: "The French ship of the line Severe is wrecked at Bloubergstrand",
+     place: "Bloubergstrand",
+     scene: "A FAIRY cannot lift the French warship Severe off the sand, and she wrecks at Bloubergstrand."}
+  - {year: 1788, peg: fife, confidence: high, source: "Cape Argus; Bligh narrative (24 May, 38 days)",
+     event: "Bligh's Bounty anchors at Simon's Bay for repairs",
+     place: "Simon's Bay",
+     scene: "A FIFE plays as Bligh's leaking Bounty anchors in Simon's Bay for five weeks of repairs."}
+  - {year: 1789, peg: fob, confidence: low, source: "SAHO Cape Town timeline",
+     event: "The first overseas mail service in South Africa starts",
+     scene: "A postman hangs the first overseas mail bag on his watch FOB and hands it to a homebound ship."}
+  - {year: 1790, peg: bees, confidence: high, source: "WP: Shipwrecks of Cape Town (12 April)",
+     event: "A gale drives the British ship Guardian and two other ships ashore in Table Bay",
+     scene: "BEES swarm off the rigging as a gale drives the iceberg-damaged Guardian ashore in Table Bay."}
+  - {year: 1792, peg: piano, confidence: high, source: "Frescura: GPO Cape Town (2 March); SAHO",
+     event: "A post office opens in the Castle, and Adriaan Vincent Bergh becomes the first postmaster",
+     place: "Castle of Good Hope",
+     scene: "Adriaan Bergh sorts letters on top of a PIANO in the Castle's new post office."}
+  - {year: 1793, peg: palm, confidence: medium, source: "UBA history (23 April); Nedbank: 1792",
+     event: "The Lombard Bank, the first bank in South Africa, opens in Cape Town",
+     scene: "A teller counts rix-dollars into a customer's PALM as the Lombard Bank opens its doors."}
+  - {year: 1793, peg: palm, confidence: medium, source: "WP: Greenmarket Square (1 August)",
+     event: "Sturk's tobacconist opens on Greenmarket Square",
+     place: "Greenmarket Square",
+     scene: "A smoker rolls tobacco in his PALM at Sturk's new tobacco shop on Greenmarket Square."}
+  - {year: 1793, peg: palm, confidence: high, source: "WP: Shipwrecks of Cape Town (22 May)",
+     event: "A north-west gale wrecks the Zeeland and the Sterreschans in Table Bay",
+     scene: "A gale snaps a PALM tree and wrecks the Zeeland and the Sterreschans near the Castle."}
+  - {year: 1794, peg: bear, confidence: high, source: "WP: Clifton; WP: Shipwrecks of Cape Town",
+     event: "The Portuguese slave ship Sao Jose runs aground off Clifton with about four hundred captives",
+     place: "Clifton",
+     scene: "A BEAR cannot hold the Sao Jose off the rocks at Clifton, and many captives drown in the hold."}
+  - {year: 1796, peg: peach, confidence: high, source: "WP: Mostert's Mill",
+     event: "Mostert's Mill, a private windmill, is built on the farm Welgelegen",
+     place: "Mowbray",
+     scene: "A PEACH tree shades the new windmill on Welgelegen that later takes the name Mostert's Mill."}
+  - {year: 1799, peg: pipe, confidence: high, source: "WP: HMS Sceptre (5 November)",
+     event: "HMS Sceptre and other ships are wrecked in a gale in Table Bay",
+     place: "Woodstock Beach",
+     scene: "The gale snaps HMS Sceptre's anchor cable like a clay PIPE and throws her onto Woodstock Beach."}
+  - {year: 1805, peg: seal, confidence: high, source: "WP: Shipwrecks of Cape Town (25 September)",
+     event: "The East Indiaman Brunswick is wrecked at Long Beach in Simon's Bay",
+     place: "Simon's Town",
+     scene: "A SEAL watches the Brunswick lose three anchors and drive ashore on Long Beach at Simon's Town."}
+  - {year: 1805, peg: seal, confidence: high, source: "WP: Shipwrecks of Cape Town (3 November)",
+     event: "A north-west gale wrecks the French frigate Atalante in Table Bay",
+     scene: "A SEAL barks as a north-west gale throws the French frigate Atalante onto the Table Bay shore."}
+  # society
+  - {year: 1652, peg: lion, confidence: medium, source: "WP: 1650s in South Africa (6 June)",
+     event: "Bernert Willemsz Wijlant, the first European child born at the Cape, is born",
+     scene: "A LION cub plays beside the cradle of Bernert Wijlant, the first European baby born at the Cape."}
+  - {year: 1653, peg: llama, confidence: high, source: "SAHO Cape Town timeline (19 October)",
+     event: "Autshumao kills the herdsman David Jansz and takes most of the settlers' cattle",
+     scene: "Autshumao drives a LLAMA and the settlers' cattle away after he kills the herdsman David Jansz."}
+  - {year: 1658, peg: wolf, confidence: high, source: "SAHO Cape Town timeline (6 May)",
+     event: "The Hasselt brings slaves from Popo in West Africa to Table Bay",
+     scene: "A WOLF captain sails the Hasselt into Table Bay with captives from Popo in West Africa."}
+  - {year: 1661, peg: jet, confidence: high, source: "SAHO: first formal school",
+     event: "A second school opens for twelve European children, four slaves and one Khoekhoe child",
+     scene: "A JET of chalk dust flies as the second Cape school opens for settler, slave and Khoekhoe children together."}
+  - {year: 1664, peg: cherry, confidence: high, source: "WP: Koopmans-de Wet House (8 February)",
+     event: "The baker Thomas Mulder moves into the first house on Strand Street",
+     place: "Strand Street",
+     scene: "The baker Thomas Mulder bakes a CHERRY tart in the first house on Strand Street, then called Zee Straat."}
+  - {year: 1674, peg: car, confidence: medium, source: "WP: Krotoa (29 July)",
+     event: "Krotoa dies and is buried in the church of the Castle",
+     scene: "A funeral CAR carries Krotoa, interpreter and first Khoekhoe Christian, to her grave in the Castle church."}
+  - {year: 1685, peg: waffle, confidence: high, source: "SAHO Cape Town timeline; WP: 1680s",
+     event: "A school for the children of Company slaves opens in the Slave Lodge",
+     scene: "Children of Company slaves eat a WAFFLE at their desks in the new school inside the Slave Lodge."}
+  - {year: 1736, peg: match, confidence: medium, source: "De Buys blog (Ross, Cape of Torments): 12 March",
+     event: "Runaway slaves of Leander Bugis's band set fire to Cape Town; five houses burn",
+     scene: "A runaway from Leander Bugis's band strikes a MATCH in Cape Town, and the fire burns five houses."}
+  - {year: 1747, peg: rock, confidence: low, source: "WP: 1740s in South Africa (22 February)",
+     event: "Table Valley holds a day of prayer and fasting against a plague of locusts",
+     scene: "Burghers kneel on a ROCK above Table Valley and pray for the locust swarm to leave."}
+  - {year: 1760, peg: cheese, confidence: high, source: "WP: Bo-Kaap",
+     event: "Jan de Waal buys land at the foot of Signal Hill, the start of the Bo-Kaap",
+     place: "Bo-Kaap",
+     scene: "Jan de Waal pays in CHEESE for the land between Dorp and Wale Streets below Signal Hill."}
+  - {year: 1761, peg: jet, confidence: medium, source: "WP: Timeline of Cape Town (Immelman 1970)",
+     event: "The Dessinian collection, the first public library at the Cape, is set up",
+     scene: "A JET of books flies out of Joachim von Dessin's will and becomes the Dessinian public library."}
+  - {year: 1763, peg: gem, confidence: high, source: "WP: Bo-Kaap",
+     event: "Jan de Waal builds the first small rental houses of the Bo-Kaap",
+     place: "Bo-Kaap",
+     scene: "Jan de Waal sets a GEM above the door of each small rental house he builds in the Bo-Kaap."}
+  - {year: 1767, peg: jockey, confidence: low, source: "WP: Sea Point",
+     event: "Sea Point gets its name when British sailors camp there to avoid smallpox in Cape Town",
+     place: "Sea Point",
+     scene: "A JOCKEY rides the British sailors out to camp by the sea, away from the town's smallpox: Sea Point."}
+  - {year: 1772, peg: coin, confidence: high, source: "WP: Freemasonry in South Africa",
+     event: "Abraham van der Weijden founds Lodge de Goede Hoop, the first Masonic lodge in South Africa",
+     scene: "Freemasons strike a lodge COIN as Abraham van der Weijden founds Lodge de Goede Hoop."}
+  - {year: 1786, peg: fish, confidence: medium, source: "WP: Louis Michel Thibault (August)",
+     event: "Thibault leads the new School of Cadets as professor of mathematics and military science",
+     scene: "Thibault draws angles with a FISH bone on the blackboard of the new School of Cadets."}
+  - {year: 1795, peg: bell, confidence: high, source: "WP: Robert Jacob Gordon (25 October)",
+     event: "Robert Jacob Gordon, commander of the Cape garrison, kills himself after the British take over",
+     scene: "A BELL tolls for Robert Jacob Gordon, the garrison commander who shoots himself after the British take the Cape."}
+  - {year: 1797, peg: pig, confidence: medium, source: "Heritage Portal; Bucknell blog: May or July",
+     event: "Lady Anne Barnard climbs Table Mountain by Platteklip Gorge, the first European woman on record at the top",
+     place: "Platteklip Gorge",
+     scene: "Lady Anne Barnard leads a PIG up Platteklip Gorge and stands on the top of Table Mountain."}
+  - {year: 1797, peg: pig, confidence: high, source: "WP: Green Point",
+     event: "The African Turf Club is founded; horse races start on Green Point Common",
+     place: "Green Point Common",
+     scene: "A PIG wins the first race of the African Turf Club on Green Point Common."}
+  - {year: 1800, peg: sauce, confidence: high, source: "WP: Freemasonry in South Africa",
+     event: "The Dutch form a second Masonic lodge, De Goede Trouw",
+     scene: "Freemasons pass a SAUCE bowl round to swear loyalty in De Goede Trouw, the new second lodge."}
+  - {year: 1804, peg: sewer, confidence: medium, source: "WP: Tot Nut van het Algemeen; ESAT: 1805",
+     event: "The Tot Nut van 't Algemeen school opens in Cape Town",
+     scene: "A SEWER pipe brings ink to the desks of the new Tot Nut van 't Algemeen school."}
+  - {year: 1805, peg: seal, confidence: medium, source: "WP: Tana Baru Cemetery; WP: Bo-Kaap: 1804",
+     event: "The Batavian authorities give land to Frans of Bengal for the Tana Baru, the first Muslim cemetery",
+     place: "Bo-Kaap",
+     scene: "A SEAL digs the first grave of the Tana Baru, the Muslim cemetery on land given to Frans of Bengal."}
+world_refs:
+  - {year: 1652, event: "Table Bay: Dutch East India Company sets up a supply station", cell: subsaharan_africa_economy_1500_1800}
+  - {year: 1653, event: "Abraham of Batavia, a stowaway, becomes the first slave", cell: subsaharan_africa_society_1500_1800}
+  - {year: 1655, event: "The first slave runs away", cell: subsaharan_africa_society_1500_1800}
+  - {year: 1656, event: "Van Riebeeck sets up the first hospital", cell: subsaharan_africa_science_1500_1800}
+  - {year: 1656, event: "Catharina Anthonis is the first freed slave to marry", cell: subsaharan_africa_society_1500_1800}
+  - {year: 1657, event: "Liesbeek River: first free burghers get farms", cell: subsaharan_africa_economy_1500_1800}
+  - {year: 1658, event: "The Amersfoort brings the first shipload of slaves", cell: subsaharan_africa_society_1500_1800}
+  - {year: 1658, event: "Van Riebeeck opens the first school, for slave children", cell: subsaharan_africa_society_1500_1800}
+  - {year: 1658, event: "Seven Angolan slaves run away", cell: subsaharan_africa_society_1500_1800}
+  - {year: 1659, event: "First wine pressed from Cape grapes", cell: subsaharan_africa_economy_1500_1800}
+  - {year: 1659, event: "First Khoikhoi-Dutch War: Doman raids the settlement", cell: subsaharan_africa_politics_1500_1800}
+  - {year: 1662, event: "Krotoa is baptized", cell: subsaharan_africa_religion_1500_1800}
+  - {year: 1664, event: "Krotoa marries Pieter van Meerhof", cell: subsaharan_africa_society_1500_1800}
+  - {year: 1665, event: "Joan van Arckel, first Reformed minister", cell: subsaharan_africa_religion_1500_1800}
+  - {year: 1667, event: "The first Malay slaves arrive", cell: subsaharan_africa_society_1500_1800}
+  - {year: 1669, event: "Krotoa is banished to Robben Island", cell: subsaharan_africa_society_1500_1800}
+  - {year: 1672, event: "Paul Hermann's herbarium of Cape plants", cell: subsaharan_africa_science_1500_1800}
+  - {year: 1679, event: "Foundations of the Slave Lodge", cell: subsaharan_africa_society_1500_1800}
+  - {year: 1685, event: "Constantia: Simon van der Stel gets the estate land", cell: subsaharan_africa_economy_1500_1800}
+  - {year: 1688, event: "Oldenland starts the first local herbarium", cell: subsaharan_africa_science_1500_1800}
+  - {year: 1694, event: "Sheikh Yusuf arrives in exile at Zandvliet", cell: subsaharan_africa_religion_1500_1800}
+  - {year: 1699, event: "Sheikh Yusuf dies at Zandvliet", cell: subsaharan_africa_religion_1500_1800}
+  - {year: 1699, event: "Simon van der Stel completes a large new hospital", cell: subsaharan_africa_science_1500_1800}
+  - {year: 1701, event: "Smedinga builds the first house on the Koopmans-de Wet site", cell: subsaharan_africa_arts_1500_1800}
+  - {year: 1704, event: "The Groote Kerk opens", cell: subsaharan_africa_religion_1500_1800}
+  - {year: 1705, event: "Peter Kolb arrives at the Cape", cell: subsaharan_africa_science_1500_1800}
+  - {year: 1713, event: "Smallpox epidemic from a ship", cell: subsaharan_africa_society_1500_1800}
+  - {year: 1722, event: "Table Bay gale sinks ten ships", cell: subsaharan_africa_society_1500_1800}
+  - {year: 1737, event: "Table Bay gale wrecks nine ships", cell: subsaharan_africa_society_1500_1800}
+  - {year: 1737, event: "The Moravian Georg Schmidt arrives", cell: subsaharan_africa_religion_1500_1800}
+  - {year: 1751, event: "Lacaille builds an observatory in Strand Street", cell: subsaharan_africa_science_1500_1800}
+  - {year: 1752, event: "Lacaille measures the first arc of meridian in southern Africa", cell: subsaharan_africa_science_1500_1800}
+  - {year: 1755, event: "Second smallpox epidemic", cell: subsaharan_africa_society_1500_1800}
+  - {year: 1761, event: "Mason and Dixon observe the transit of Venus", cell: subsaharan_africa_science_1500_1800}
+  - {year: 1767, event: "The worst smallpox epidemic", cell: subsaharan_africa_society_1500_1800}
+  - {year: 1772, event: "Thunberg arrives in Cape Town", cell: subsaharan_africa_science_1500_1800}
+  - {year: 1772, event: "Francis Masson lands in Table Bay for Kew", cell: subsaharan_africa_science_1500_1800}
+  - {year: 1780, event: "The Lutheran congregation of Strand Street is allowed", cell: subsaharan_africa_religion_1500_1800}
+  - {year: 1780, event: "Tuan Guru arrives on Robben Island", cell: subsaharan_africa_religion_1500_1800}
+  - {year: 1786, event: "Anreith completes the Lutheran church pulpit", cell: subsaharan_africa_arts_1500_1800}
+  - {year: 1789, event: "Anreith's Groote Kerk pulpit is inaugurated", cell: subsaharan_africa_arts_1500_1800}
+  - {year: 1791, event: "Anreith's Ganymede pediment at Groot Constantia", cell: subsaharan_africa_arts_1500_1800}
+  - {year: 1794, event: "Tuan Guru opens the Auwal Mosque in the Bo-Kaap", cell: subsaharan_africa_religion_1500_1800}
+  - {year: 1795, event: "Battle of Muizenberg: Britain takes the Cape", cell: subsaharan_africa_politics_1500_1800}
+  - {year: 1796, event: "Ritter's almanac, the oldest surviving Cape printing", cell: subsaharan_africa_science_1500_1800}
+  - {year: 1798, event: "Cape Town: the great fire", cell: subsaharan_africa_society_1500_1800}
+  - {year: 1799, event: "Van der Kemp lands for the London Missionary Society", cell: subsaharan_africa_religion_1500_1800}
+  - {year: 1801, event: "African Theatre opens in Cape Town", cell: subsaharan_africa_arts_1800_1945}
+  - {year: 1803, event: "Smallpox vaccine first reaches the Cape", cell: subsaharan_africa_science_1800_1945}
+out_refs:
+  - {year: 1662, event: "Zacharias Wagenaer succeeds van Riebeeck as commander", reason: "VOC government"}
+  - {year: 1672, event: "Commissioner van Overbeke formally buys the Cape land from the Khoekhoe", reason: "VOC land treaty"}
+  - {year: 1673, event: "Second Khoekhoe-Dutch war against the Cochoqua", reason: "frontier war"}
+  - {year: 1679, event: "Simon van der Stel becomes commander of the Cape", reason: "VOC government"}
+  - {year: 1688, event: "Huguenot refugees reach the Cape and settle at Drakenstein", reason: "colony immigration; settled outside the area"}
+  - {year: 1691, event: "The Cape becomes a governorate", reason: "VOC government"}
+  - {year: 1707, event: "The Company dismisses Governor Willem Adriaan van der Stel", reason: "VOC government"}
+  - {year: 1714, event: "De Chavonnes issues the first school ordinance", reason: "colony law"}
+  - {year: 1754, event: "Tulbagh's slave code", reason: "colony law"}
+  - {year: 1779, event: "The Cape Patriots send their petition to the Netherlands", reason: "colony political movement"}
+  - {year: 1782, event: "The first paper rix-dollars are issued", reason: "colony currency"}
+  - {year: 1786, event: "A Committee of the High Court is set up", reason: "colony court"}
+  - {year: 1791, event: "The slave trade is opened to private traders", reason: "colony law"}
+  - {year: 1797, event: "Lord Macartney arrives as the first British governor", reason: "colony government"}
+  - {year: 1804, event: "De Mist's church order gives freedom of religion", reason: "colony law"}

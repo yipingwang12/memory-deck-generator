@@ -1,0 +1,600 @@
+# City: Cape Town x 1910 to 1947 (the Union years to the eve of apartheid). DRAFT 2026-12-05.
+# Area: the City of Cape Town metro (City Bowl, District Six, Bo-Kaap, the docks and the Foreshore, the southern
+# suburbs, the False Bay coast to Simon's Town and Cape Point, Hout Bay, Robben Island, the Cape Flats, Bellville,
+# Goodwood, Durbanville, Somerset West and the Steenbras catchment). Stellenbosch and Paarl are OUT.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"). Union Parliament and
+# Cape Province acts, royal visits -> out_refs. World-grid events -> world_refs (world cell year).
+# The city council and the suburban municipalities are city government: IN.
+# Dates: memory pass + web check (45 searches; no unauthorised book copies). Main sources: wikipedia.org
+# (Timeline of Cape Town and the suburb, building, school and company articles); SAHO; KBHA bulletins;
+# Papers Past (contemporary wire reports); Eskom heritage; SANParks; UCT theses.
+# A work -> first public appearance (premiere, publication, opening); a building -> its opening.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1913, peg: tomb, confidence: high, source: "KBHA Bulletin 18; WP: Claremont",
+     event: "Cape Town, Green and Sea Point, Woodstock, Mowbray, Rondebosch, Claremont, Maitland and Kalk Bay unite as one city",
+     place: "Cape Town City Hall",
+     scene: "A TOMB in the City Hall swallows the town councils of Sea Point, Woodstock, Claremont and Kalk Bay and becomes one city council."}
+  - {year: 1914, peg: tower, confidence: medium, source: "WP: Fortifications of the Cape Peninsula",
+     event: "King George V Battery is built at Milnerton to guard Table Bay",
+     place: "Milnerton",
+     scene: "A TOWER of sandbags rises on the Milnerton dunes, and its big gun swings round to cover Table Bay."}
+  - {year: 1926, peg: nacho, confidence: medium, source: "WP: Fortifications of the Cape Peninsula",
+     event: "Fort Knokke on the Table Bay shore is given up after nearly two centuries",
+     place: "Fort Knokke, Woodstock",
+     scene: "A NACHO crumbles in the hand of the last gunner as old Fort Knokke falls to dust on the Woodstock shore."}
+  - {year: 1927, peg: ink, confidence: high, source: "WP: Wynberg, Cape Town (referendum 11 June)",
+     event: "Wynberg votes in a referendum to join the City of Cape Town",
+     place: "Wynberg",
+     scene: "INK fills the ballot papers in Wynberg until the town's own seal sinks and Wynberg joins Cape Town."}
+  - {year: 1930, peg: mouse, confidence: medium, source: "Timeline of Cape Town (WP)",
+     event: "Bellville opens a clay quarry with a jail beside it for convict labour",
+     place: "Bellville quarry",
+     scene: "A MOUSE in prison stripes digs clay out of the new Bellville quarry and carries it back to the jail."}
+  - {year: 1936, peg: match, confidence: high, source: "WP: Castle of Good Hope",
+     event: "The Castle of Good Hope becomes the first proclaimed historical monument in South Africa",
+     place: "Castle of Good Hope",
+     scene: "A MATCH burns the words 'first monument' into the gate of the Castle of Good Hope."}
+  - {year: 1938, peg: movie, confidence: high, source: "WP: Zainunnisa Gool",
+     event: "Cissie Gool wins the District Six seat on the City Council, the first black woman councillor",
+     place: "District Six",
+     scene: "A MOVIE camera follows Cissie Gool from District Six into the council chamber, where she takes the first black woman's seat."}
+  - {year: 1939, peg: map, confidence: high, source: "Papers Past (28 March); IOL: Weeder",
+     event: "Torchlight march of thousands against residential segregation fights police at the gates of Parliament",
+     place: "Parliament gates",
+     scene: "A MAP of segregated streets burns on the torches of thousands of marchers, who fight the police at the Parliament gates."}
+  - {year: 1940, peg: horse, confidence: medium, source: "WP: Fortifications of the Cape Peninsula",
+     event: "Duiker (later Apostle) Battery is built at Llandudno to guard the Atlantic coast",
+     place: "Llandudno",
+     scene: "A HORSE drags a great coast gun up the Llandudno slope to the new Duiker Battery below the Twelve Apostles."}
+  - {year: 1940, peg: horse, confidence: medium, source: "WP: Fortifications of the Cape Peninsula",
+     event: "Docks Battery is built in Table Bay harbour against sea raiders",
+     place: "Table Bay docks",
+     scene: "A HORSE stands on the harbour wall and kicks shells into the new Docks Battery's gun."}
+  - {year: 1940, peg: horse, confidence: medium, source: "Papers Past (Waikato Times, 6 August)",
+     event: "Students and soldiers fight with fists in Adderley Street",
+     place: "Adderley Street",
+     scene: "A HORSE kicks students and soldiers apart in an Adderley Street fist fight."}
+  - {year: 1940, peg: horse, confidence: medium, source: "SAHO: Old General Post Office (Grand Central)",
+     event: "General Post Office building is completed on the site of the old Opera House",
+     place: "Darling Street",
+     scene: "A HORSE delivers the first mail bag to the new General Post Office, where the old Opera House stood."}
+  - {year: 1941, peg: radio, confidence: high, source: "SA Military History Journal (Weideman)",
+     event: "First nine-inch gun of the Robben Island battery is ready to fire",
+     place: "Robben Island",
+     scene: "A RADIO crackles 'ready' as the first huge gun on Robben Island turns its barrel towards the sea raiders."}
+  - {year: 1947, peg: rock, confidence: medium, source: "UCT thesis (Botha): The Gateway of Tomorrow",
+     event: "Joint technical committee sets out the Foreshore Plan for the reclaimed land",
+     place: "Foreshore",
+     scene: "A ROCK of new land in Table Bay gets a grid of roads drawn on it by the Foreshore planners."}
+  # science
+  - {year: 1912, peg: tongue, confidence: medium, source: "KBHA Bulletin 10 (February)",
+     event: "Flying Fortnight: first aeroplane flights over Cape Town at Kenilworth racecourse",
+     place: "Kenilworth racecourse",
+     scene: "A TONGUE of canvas, a biplane's wing, lifts off Kenilworth racecourse while the crowd forgets the horses."}
+  - {year: 1915, peg: doll, confidence: high, source: "SAICE / ISSMGE: Chapman's Peak Drive",
+     event: "Convicts start to cut Chapman's Peak Drive at the Hout Bay end",
+     place: "Chapman's Peak",
+     scene: "A DOLL with a pickaxe chips the first ledge of Chapman's Peak Drive into the cliff above Hout Bay."}
+  - {year: 1916, peg: dish, confidence: medium, source: "WP: Steenbras Dam",
+     event: "Board of engineers proposes the Steenbras dam for Cape Town's water",
+     place: "Steenbras River",
+     scene: "A DISH of mountain water from the Steenbras River goes on the engineers' table as the answer to the city's thirst."}
+  - {year: 1919, peg: tuba, confidence: high, source: "SANParks: New Cape Point Lighthouse (11 March)",
+     event: "New, lower Cape Point lighthouse is first lit at Dias Point",
+     place: "Cape Point",
+     scene: "A TUBA turns into the new low lighthouse at Dias Point and shines under the fog where the old high light failed."}
+  - {year: 1919, peg: tuba, confidence: medium, source: "WP: Slangkop Lighthouse",
+     event: "Slangkop lighthouse at Kommetjie is completed",
+     place: "Kommetjie",
+     scene: "A TUBA as tall as a tower stands on the Kommetjie rocks and becomes the Slangkop lighthouse."}
+  - {year: 1920, peg: nose, confidence: medium, source: "KBHA Bulletin 10 (14 February)",
+     event: "Handley Page aerodrome at Youngsfield is opened",
+     place: "Youngsfield",
+     scene: "A NOSE of a Handley Page biplane cuts the ribbon at Youngsfield and opens the field as an aerodrome."}
+  - {year: 1921, peg: ant, confidence: medium, source: "WP: Steenbras Dam",
+     event: "Steenbras dam, tunnel and pipeline are completed and send water to Cape Town",
+     place: "Steenbras Dam",
+     scene: "An ANT army carries Steenbras water through the mountain tunnel and down the long pipe to the city."}
+  - {year: 1922, peg: nun, confidence: high, source: "SAICE / ISSMGE: Chapman's Peak Drive (6 May)",
+     event: "Chapman's Peak Drive is opened to traffic between Hout Bay and Noordhoek",
+     place: "Chapman's Peak",
+     scene: "A NUN drives the first car round the cliffs of Chapman's Peak from Hout Bay to Noordhoek."}
+  - {year: 1926, peg: nacho, confidence: high, source: "Papers Past (15 March): Cobham",
+     event: "Alan Cobham lands at Cape Town at the end of his survey flight from London",
+     place: "Cape Town",
+     scene: "A NACHO in flying goggles lands Cobham's biplane at Cape Town, the end of his survey flight from London."}
+  - {year: 1927, peg: ink, confidence: high, source: "SANParks: Peers Cave; KBHA Bulletin 8",
+     event: "Victor Peers and his son dig Peers Cave and find the Fish Hoek Man skull",
+     place: "Peers Cave, Fish Hoek",
+     scene: "A giant INK bottle tips over in Peers Cave and washes away the sand from Fish Hoek Man's skull for Victor Peers."}
+  - {year: 1927, peg: ink, confidence: medium, source: "Railway Wonders of the World; KBHA Bulletin 8",
+     event: "Sea Point railway line is the first Cape Town line to run electric trains",
+     place: "Sea Point line",
+     scene: "A bottle of INK on the overhead wire bursts into blue sparks as the first electric train runs to Sea Point."}
+  - {year: 1928, peg: knife, confidence: low, source: "KBHA Bulletin 5",
+     event: "Tafelberg Road and Signal Hill Road are built",
+     place: "Signal Hill",
+     scene: "A KNIFE carves Tafelberg Road along the face of Table Mountain and a second road up Signal Hill."}
+  - {year: 1928, peg: knife, confidence: medium, source: "KBHA Bulletin 8 (13 August); Railway Wonders",
+     event: "Electric trains run all the way from Cape Town to Simon's Town",
+     place: "Simon's Town station",
+     scene: "A KNIFE cuts the steam engine loose at Simon's Town, and an electric train hums along the False Bay line."}
+  - {year: 1928, peg: knife, confidence: medium, source: "WP: Steenbras Dam",
+     event: "Steenbras dam wall is raised and a second pipeline is laid to the city",
+     place: "Steenbras Dam",
+     scene: "A KNIFE carves a new top course for the Steenbras wall and splits off a second pipe to the city."}
+  - {year: 1929, peg: knob, confidence: medium, source: "KBHA Bulletin 5; SAHO: Boyes Drive",
+     event: "Councillor Abdurahman opens Boyes Drive, the high road above Muizenberg and Kalk Bay",
+     place: "Boyes Drive",
+     scene: "Abdurahman turns a brass KNOB on a gate above Kalk Bay and lets the first cars onto Boyes Drive."}
+  - {year: 1929, peg: knob, confidence: high, source: "WP: Table Mountain Aerial Cableway (4 October)",
+     event: "Table Mountain cableway opens",
+     place: "Table Mountain",
+     scene: "A KNOB on the cable car's door turns, and the first car swings up the face of Table Mountain."}
+  - {year: 1929, peg: knob, confidence: medium, source: "WP: Union Airways (3 September)",
+     event: "Union Airways' first passenger flight leaves Cape Town for East London",
+     place: "Cape Town",
+     scene: "A KNOB on the Union Airways cabin door turns, and the first paying passengers take off from Cape Town."}
+  - {year: 1930, peg: mouse, confidence: high, source: "WP: Trams in Cape Town (17 February)",
+     event: "Electric tram line from Cape Town to Camps Bay and Sea Point closes",
+     place: "Camps Bay",
+     scene: "A MOUSE chews through the overhead wire, and the last tram to Camps Bay stops for good."}
+  - {year: 1931, peg: moth, confidence: medium, source: "KBHA Bulletin 10 (21 December)",
+     event: "First air mail from England, the Christmas mail, lands at Wingfield",
+     place: "Wingfield",
+     scene: "A giant MOTH flies the first air mail from England, sacks of Christmas cards, down onto Wingfield."}
+  - {year: 1932, peg: moon, confidence: medium, source: "WP: Imperial Airways; Rhodesian Study Circle",
+     event: "First regular Imperial Airways air mail service from London reaches Cape Town",
+     place: "Wingfield",
+     scene: "The MOON lights the field as the first regular Imperial Airways mail plane from London lands at Cape Town."}
+  - {year: 1932, peg: moon, confidence: medium, source: "KBHA Bulletin 8 (12 April)",
+     event: "Earl of Clarendon lays the foundation stones of Groote Schuur Hospital",
+     place: "Groote Schuur Hospital",
+     scene: "Clarendon lowers the MOON onto Devil's Peak as the foundation stone of Groote Schuur Hospital."}
+  - {year: 1935, peg: mill, confidence: high, source: "WP: Trolleybuses in Cape Town (21 December)",
+     event: "Trolleybuses ('trackless trams') begin to replace the trams",
+     place: "Cape Town city centre",
+     scene: "A MILL-wheel of rubber tyres rolls a trolleybus down Adderley Street, off the old tram rails."}
+  - {year: 1935, peg: mill, confidence: medium, source: "WP: Table Mountain National Park",
+     event: "Two Himalayan tahrs escape from the Groote Schuur zoo onto Table Mountain",
+     place: "Groote Schuur zoo",
+     scene: "A MILL gate in the Groote Schuur zoo breaks, and two tahrs bolt up the slopes of Devil's Peak."}
+  - {year: 1936, peg: match, confidence: medium, source: "Eskom heritage: Salt River Power Station",
+     event: "Salt River power station is extended to ninety megawatts",
+     place: "Salt River",
+     scene: "A MATCH lights three new boilers at Salt River power station and doubles the lights of the city."}
+  - {year: 1938, peg: movie, confidence: high, source: "WP: Groote Schuur Hospital",
+     event: "Groote Schuur Hospital opens as the teaching hospital of the University of Cape Town",
+     place: "Groote Schuur Hospital",
+     scene: "A MOVIE crew films the first patients wheeled into the new Groote Schuur Hospital, the university's teaching wards."}
+  - {year: 1938, peg: movie, confidence: medium, source: "WP: Robben Island",
+     event: "Robben Island lighthouse lamp is changed to electricity",
+     place: "Minto Hill, Robben Island",
+     scene: "A MOVIE projector replaces the paraffin lamp in the Robben Island lighthouse and beams electric light out to sea."}
+  - {year: 1939, peg: map, confidence: high, source: "WP: Trams in Cape Town (28 January)",
+     event: "Last tram runs in Cape Town",
+     place: "Adderley Street",
+     scene: "A MAP of the tram routes is rolled up, and the last tram rattles down Adderley Street to the depot."}
+  - {year: 1939, peg: map, confidence: high, source: "Eskom heritage: second decade",
+     event: "Table Bay power station starts the first forty-megawatt set in South Africa",
+     place: "Table Bay Power Station",
+     scene: "A MAP of the city lights up bulb by bulb as Table Bay power station's giant turbine spins."}
+  - {year: 1939, peg: map, confidence: high, source: "WP: Wingfield Aerodrome",
+     event: "Alex Henshaw lands at Wingfield and sets the solo record from England to the Cape",
+     place: "Wingfield",
+     scene: "A MAP of Africa blurs under Henshaw's Mew Gull as he races from Gravesend to Wingfield in record time."}
+  - {year: 1942, peg: rhino, confidence: high, source: "WP: Wingfield Aerodrome (1 July)",
+     event: "Wingfield becomes Royal Naval Air Station HMS Malagas",
+     place: "Wingfield",
+     scene: "A RHINO in a Royal Navy cap charges onto Wingfield and paints HMS Malagas on the hangar door."}
+  # religion
+  - {year: 1911, peg: tattoo, confidence: low, source: "WP: Claremont, Cape Town",
+     event: "Al-Jamiah Mosque in Claremont is founded",
+     place: "Claremont",
+     scene: "A TATTOO of Arabic script on the minaret marks the founding of the Al-Jamiah Mosque in Claremont."}
+  - {year: 1925, peg: nail, confidence: medium, source: "WP: Muizenberg Shul",
+     event: "Muizenberg synagogue building is completed for the new holiday congregation",
+     place: "Muizenberg",
+     scene: "A NAIL hammered into the ark completes the Muizenberg synagogue for the summer Jewish crowds."}
+  - {year: 1930, peg: mouse, confidence: high, source: "WP: St George's Cathedral, Cape Town",
+     event: "Earl of Athlone lays the memorial stone of the north transept of St George's Cathedral",
+     place: "St George's Cathedral",
+     scene: "A MOUSE carries a silver trowel up to the Earl of Athlone, who lays the transept stone at St George's."}
+  - {year: 1934, peg: hammer, confidence: medium, source: "UCT Kaplan Centre: Green and Sea Point Hebrew Congregation",
+     event: "Green and Sea Point congregation moves into its new synagogue in Marais Road",
+     place: "Marais Road, Sea Point",
+     scene: "A HAMMER knocks in the last pew, and the Sea Point congregation leaves the town hall for its Marais Road synagogue."}
+  - {year: 1936, peg: match, confidence: high, source: "WP: St George's Cathedral, Cape Town",
+     event: "North transept of St George's Cathedral is completed",
+     place: "St George's Cathedral",
+     scene: "A MATCH lights candles in the new north transept of St George's, the last great arm of Baker's plan."}
+  # arts
+  - {year: 1911, peg: tattoo, confidence: high, source: "WP: Muizenberg",
+     event: "First wooden pavilion is built on Muizenberg beach",
+     place: "Muizenberg beach",
+     scene: "A TATTOO of striped bathing boxes covers the sand round the first wooden pavilion on Muizenberg beach."}
+  - {year: 1911, peg: tattoo, confidence: medium, source: "WP: Iziko South African Museum",
+     event: "South African Museum shows James Drury's body casts of San people",
+     place: "South African Museum",
+     scene: "A TATTOO artist paints the plaster body casts of San people that the South African Museum puts on show."}
+  - {year: 1913, peg: tomb, confidence: medium, source: "KBHA Bulletin 16; SAHO: Sea Point",
+     event: "Building of the Sea Point Pavilion begins after a storm destroys the old baths",
+     place: "Sea Point",
+     scene: "A storm drops the old Sea Point baths into a TOMB of rubble, and builders start the new pavilion on top."}
+  - {year: 1913, peg: tomb, confidence: high, source: "WP: Koopmans-de Wet House (8 April)",
+     event: "Public committee buys the Koopmans-de Wet House at auction for the South African Museum",
+     place: "Strand Street",
+     scene: "A TOMB is the auction block in Strand Street, and the committee's winning bid buys the Koopmans-de Wet House."}
+  - {year: 1913, peg: tomb, confidence: high, source: "WP: Max Michaelis; Heritage Portal",
+     event: "Max Michaelis gives his Dutch and Flemish paintings to the Union for Cape Town",
+     place: "Old Town House",
+     scene: "A TOMB of a crate opens, and Frans Hals faces spill out for the people of Cape Town."}
+  - {year: 1914, peg: tower, confidence: high, source: "WP: Koopmans-de Wet House (10 March)",
+     event: "Koopmans-de Wet House opens as a museum",
+     place: "Strand Street",
+     scene: "A TOWER of Nankin porcelain swings open the front door as the Koopmans-de Wet House opens as a museum."}
+  - {year: 1914, peg: tower, confidence: high, source: "WP: Cape Philharmonic Orchestra (28 February)",
+     event: "Cape Town Municipal Orchestra gives its first concert in the City Hall",
+     place: "Cape Town City Hall",
+     scene: "A TOWER of music stands fills the City Hall stage as the Municipal Orchestra plays its first concert."}
+  - {year: 1914, peg: tower, confidence: medium, source: "WP: Iziko South African National Gallery",
+     event: "Foundations of the national art gallery are laid in the Company's Garden",
+     place: "Company's Garden",
+     scene: "A TOWER crane drops the first stones of the national gallery into the Company's Garden."}
+  - {year: 1917, peg: dog, confidence: high, source: "SAHO: Old Town House (8 May)",
+     event: "Michaelis Collection opens in the restored Old Town House",
+     place: "Greenmarket Square",
+     scene: "A DOG hangs the Michaelis paintings on the walls of the restored Old Town House."}
+  - {year: 1924, peg: hanger, confidence: high, source: "WP: The Cenotaph, Cape Town (3 August)",
+     event: "Earl of Athlone unveils the Cenotaph war memorial in Adderley Street",
+     place: "Adderley Street",
+     scene: "A HANGER pulls the sheet off the Cenotaph in Adderley Street, and the war dead's names shine."}
+  - {year: 1925, peg: nail, confidence: high, source: "WP: Michaelis School of Fine Art",
+     event: "Michaelis School of Fine Art is founded",
+     place: "Gardens",
+     scene: "A NAIL holds the first canvas on an easel at the new Michaelis art school."}
+  - {year: 1925, peg: nail, confidence: medium, source: "WP: Cape Town City Hall",
+     event: "City Hall carillon gets twenty-two more bells for the Prince of Wales' visit",
+     place: "Cape Town City Hall",
+     scene: "A NAIL hangs twenty-two new bells in the City Hall tower, and the carillon rings out over the Grand Parade."}
+  - {year: 1929, peg: knob, confidence: high, source: "WP: Alhambra Theatre (Cape Town)",
+     event: "Alhambra 'atmospheric' cinema opens in Riebeek Street",
+     place: "Riebeek Street",
+     scene: "A KNOB on the Wurlitzer organ is pulled, and stars light up the Alhambra's painted sky in Riebeek Street."}
+  - {year: 1929, peg: knob, confidence: high, source: "WP: Muizenberg",
+     event: "Second Muizenberg pavilion opens with bathing boxes, a tearoom and a theatre",
+     place: "Muizenberg beach",
+     scene: "A KNOB on the stage door opens the new Muizenberg pavilion theatre to swimmers fresh from the waves."}
+  - {year: 1931, peg: moth, confidence: high, source: "WP: Statues of Louis Botha (2 February)",
+     event: "Romanelli's statue of Louis Botha on horseback is unveiled at Stalplein",
+     place: "Stalplein",
+     scene: "A MOTH eats the cloth off Botha's bronze horse and unveils it on Stalplein beside Parliament."}
+  - {year: 1933, peg: mummy, confidence: high, source: "Heritage Portal: South Africa's tallest building in 1933",
+     event: "Colonial Mutual Building is completed, then the tallest building in South Africa",
+     place: "Cape Town city centre",
+     scene: "A MUMMY climbs to the roof of the new Colonial Mutual Building, the tallest in South Africa."}
+  - {year: 1933, peg: mummy, confidence: high, source: "WP: Eoan Group",
+     event: "Helen Southern-Holt founds the Eoan Group in District Six",
+     place: "District Six",
+     scene: "A MUMMY unwraps itself in a District Six hall and dances in the Eoan Group's first show."}
+  - {year: 1934, peg: hammer, confidence: high, source: "WP: Cape Town City Ballet",
+     event: "Dulcie Howes founds the UCT Ballet Company",
+     place: "University of Cape Town",
+     scene: "A HAMMER taps out the beat as Dulcie Howes' first UCT ballet class rises on its toes."}
+  - {year: 1934, peg: hammer, confidence: high, source: "WP: University of Cape Town",
+     event: "Bronze statue of Cecil Rhodes is set up on UCT's upper campus",
+     place: "UCT upper campus",
+     scene: "A HAMMER bolts the bronze Rhodes into his chair on the UCT steps, staring at the rugby fields."}
+  - {year: 1935, peg: mill, confidence: high, source: "WP: Mostert's Mill",
+     event: "Mostert's Mill in Mowbray is restored with new sails",
+     place: "Mostert's Mill",
+     scene: "A MILL, Mostert's, gets four new sails, and the old Mowbray windmill turns again."}
+  - {year: 1936, peg: match, confidence: high, source: "WP: Old Town House / Cape Times",
+     event: "Newspaper House opens on Greenmarket Square for the Cape Times and the Argus",
+     place: "Greenmarket Square",
+     scene: "A MATCH lights the first press run in the new Newspaper House on Greenmarket Square."}
+  - {year: 1937, peg: mug, confidence: medium, source: "WP: Iziko South African National Gallery",
+     event: "National Gallery building in the Company's Garden is enlarged",
+     place: "Company's Garden",
+     scene: "A MUG of mortar in hand, a mason adds the new wing to the National Gallery in the Company's Garden."}
+  - {year: 1939, peg: map, confidence: high, source: "ESAT: Old Town House (24 February)",
+     event: "Old Town House is declared a national monument",
+     place: "Greenmarket Square",
+     scene: "A MAP of Cape Town marks the Old Town House on Greenmarket Square with a national monument star."}
+  - {year: 1939, peg: map, confidence: high, source: "Cape Argus; VOC FM",
+     event: "Cape Malay Choir Board is founded in the Bo-Kaap",
+     place: "Bo-Kaap",
+     scene: "A MAP of Bo-Kaap streets turns into a song sheet as the Cape Malay Choir Board is founded."}
+  - {year: 1940, peg: horse, confidence: high, source: "WP: Mutual Heights",
+     event: "Art deco Mutual Building opens in Darling Street as Old Mutual's head office",
+     place: "Darling Street",
+     scene: "A HORSE gallops along the Mutual Building's frieze as the art deco tower opens in Darling Street."}
+  - {year: 1940, peg: horse, confidence: high, source: "Cape Argus; VOC FM",
+     event: "Cape Malay Choir Board holds its first choir competition",
+     place: "Cape Town",
+     scene: "A HORSE-drawn cart full of singing choirs rolls in for the Choir Board's first competition."}
+  - {year: 1941, peg: radio, confidence: high, source: "SANParks: Peers Cave (January)",
+     event: "Peers Cave is declared a national monument",
+     place: "Peers Cave, Fish Hoek",
+     scene: "A RADIO announces 'national monument' as a brass plate goes up at the mouth of Peers Cave."}
+  - {year: 1943, peg: ram, confidence: high, source: "WP: Bo-Kaap",
+     event: "Citizens restore fifteen Bo-Kaap houses, the start of saving the quarter",
+     place: "Bo-Kaap",
+     scene: "A RAM butts the rot out of fifteen Bo-Kaap houses, and the painters follow with fresh lime."}
+  # economy
+  - {year: 1910, peg: dice, confidence: medium, source: "WP: Simon's Town Dockyard",
+     event: "Royal Navy dockyard at Simon's Town is completed with the Selborne dry dock",
+     place: "Simon's Town",
+     scene: "A DICE as big as a warship rolls into the new Selborne dry dock at Simon's Town."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "WP: SS Lusitania (1906) (18 April)",
+     event: "Portuguese liner Lusitania wrecks on Bellows Rock off Cape Point in fog",
+     place: "Bellows Rock, Cape Point",
+     scene: "A TATTOO artist steers the liner Lusitania blind through the fog onto Bellows Rock off Cape Point."}
+  - {year: 1913, peg: tomb, confidence: high, source: "WP: Kalk Bay (6 March)",
+     event: "Building of the Kalk Bay fishing harbour begins",
+     place: "Kalk Bay",
+     scene: "A stone TOMB is the first block the crane drops into Kalk Bay to start the harbour wall."}
+  - {year: 1913, peg: tomb, confidence: high, source: "RMG photo record; KBHA Bulletin 16 (21 November)",
+     event: "Pleasure pier at the foot of Adderley Street opens",
+     place: "Adderley Street pier",
+     scene: "A TOMB lid becomes the deck of the new pier at the foot of Adderley Street, and crowds stroll out over Table Bay."}
+  - {year: 1914, peg: tower, confidence: high, source: "SAHO: SS Clan Stuart (21 November)",
+     event: "Collier Clan Stuart drags her anchor in a south-easter and runs aground at Glencairn",
+     place: "Mackerel Bay, Glencairn",
+     scene: "A TOWER of coal topples in the Clan Stuart's hold as the south-easter drives her onto the Glencairn rocks."}
+  - {year: 1915, peg: doll, confidence: high, source: "WP: Naspers",
+     event: "Die Nasionale Pers is founded to publish Afrikaner newspapers",
+     place: "Cape Town",
+     scene: "A DOLL in a printer's apron sets the first type of the new Nasionale Pers."}
+  - {year: 1915, peg: doll, confidence: high, source: "WP: Die Burger (26 July)",
+     event: "First issue of De Burger (later Die Burger) appears",
+     place: "Cape Town",
+     scene: "A DOLL sells the first copy of De Burger from a bundle on a Cape Town corner."}
+  - {year: 1916, peg: dish, confidence: high, source: "WP: Huisgenoot",
+     event: "De Huisgenoot magazine is first published by Nasionale Pers",
+     place: "Cape Town",
+     scene: "A DISH serves the first Huisgenoot magazine to a farm family at the kitchen table."}
+  - {year: 1917, peg: dog, confidence: medium, source: "WP: Truworths",
+     event: "Alliance Trading Company, later Truworths, is founded in Cape Town",
+     place: "Cape Town",
+     scene: "A DOG in a smart coat opens the first Alliance Trading shop, the start of Truworths."}
+  - {year: 1917, peg: dog, confidence: high, source: "KBHA Bulletin 7 (21 June)",
+     event: "Kalk Bay harbour is declared a minor port of the Union",
+     place: "Kalk Bay",
+     scene: "A DOG hoists the flag of a Union port on the Kalk Bay breakwater."}
+  - {year: 1918, peg: dove, confidence: high, source: "WP: Santam (1 May)",
+     event: "Santam, an Afrikaner trust and insurance company, is founded",
+     place: "Cape Town",
+     scene: "A DOVE carries Santam's first insurance policy across Cape Town."}
+  - {year: 1918, peg: dove, confidence: high, source: "WP: Sanlam (8 June)",
+     event: "Sanlam life assurance company is registered as a Santam offshoot",
+     place: "Cape Town",
+     scene: "A DOVE hatches from Santam's egg and flies off as Sanlam, the life assurance company."}
+  - {year: 1919, peg: tuba, confidence: high, source: "Neame: The ICU and British imperialism",
+     event: "ICU and IWA dock strike stops food exports from Cape Town",
+     place: "Cape Town docks",
+     scene: "A TUBA blasts the strike call on the quay, and the dockers drop the food crates bound for Europe."}
+  - {year: 1919, peg: tuba, confidence: medium, source: "KBHA Bulletin 6",
+     event: "Kalk Bay harbour breakwater is completed",
+     place: "Kalk Bay",
+     scene: "A giant TUBA laid on its side becomes the finished Kalk Bay breakwater."}
+  - {year: 1926, peg: nacho, confidence: high, source: "WP: Table Mountain Aerial Cableway",
+     event: "Table Mountain Aerial Cableway Company is formed on Strømsøe's plan",
+     place: "Table Mountain",
+     scene: "Strømsøe draws a cable car on a NACHO and sells it to Hennessy, Graaff and Oppenheimer, who form the cableway company."}
+  - {year: 1931, peg: moth, confidence: high, source: "WP: Woolworths (South Africa) (30 October)",
+     event: "Max Sonnenberg opens the first Woolworths store in the Royal Hotel, Plein Street",
+     place: "Plein Street",
+     scene: "A MOTH pins the first Woolworths price tags on the tables of the Royal Hotel dining room in Plein Street."}
+  - {year: 1935, peg: mill, confidence: medium, source: "WP: Paarden Eiland",
+     event: "Paarden Eiland is declared an industrial area",
+     place: "Paarden Eiland",
+     scene: "A MILL chimney rises on Paarden Eiland as it becomes the city's industrial zone."}
+  - {year: 1937, peg: mug, confidence: high, source: "WP: Hout Bay",
+     event: "South breakwater of Hout Bay harbour is built",
+     place: "Hout Bay",
+     scene: "A MUG is the last block that the crane drops to finish Hout Bay's south breakwater."}
+  - {year: 1938, peg: movie, confidence: medium, source: "maritimesa.org; Britannica: Victoria Basin",
+     event: "Work starts on the new basin, later the Duncan Dock, on land to be reclaimed from Table Bay",
+     place: "Duncan Dock",
+     scene: "A MOVIE camera films the dredgers pumping Table Bay sand ashore for the new Duncan Dock."}
+  - {year: 1939, peg: map, confidence: high, source: "RMG photo record; KBHA Bulletin 16",
+     event: "Adderley Street pier is demolished for the foreshore reclamation",
+     place: "Adderley Street pier",
+     scene: "A MAP of the new foreshore rolls over the old Adderley Street pier and buries it under sand."}
+  - {year: 1940, peg: horse, confidence: medium, source: "SA Military History Society",
+     event: "Convoys round the Cape fill Table Bay with troopships and their soldiers crowd Adderley Street",
+     place: "Table Bay",
+     scene: "A HORSE gallops from deck to deck across the troopships that fill Table Bay for the convoys."}
+  - {year: 1945, peg: railway, confidence: high, source: "maritimesa.org; Worden",
+     event: "Duncan Dock is completed",
+     place: "Duncan Dock",
+     scene: "A RAILWAY of cranes rolls along the quay of the finished Duncan Dock."}
+  - {year: 1945, peg: railway, confidence: medium, source: "Engineering News (2019)",
+     event: "Sturrock graving dock is commissioned to repair Allied warships",
+     place: "Sturrock Dry Dock",
+     scene: "A RAILWAY flatcar rolls into the dry Sturrock graving dock under a damaged warship."}
+  - {year: 1947, peg: rock, confidence: high, source: "WP: Wingfield Aerodrome",
+     event: "Sassar township is built on part of Wingfield aerodrome for railway officials",
+     place: "Wingfield",
+     scene: "A ROCK garden of railway houses grows on the edge of Wingfield runway as Sassar township."}
+  # society
+  - {year: 1910, peg: dice, confidence: high, source: "WP: South African College of Music",
+     event: "South African College of Music opens in Strand Street with six students",
+     place: "Strand Street",
+     scene: "A DICE rolls six, and six music students sit down at the new college in Strand Street."}
+  - {year: 1910, peg: dice, confidence: medium, source: "WP: Mowbray, Cape Town",
+     event: "Mowbray golf course is laid out",
+     place: "Mowbray",
+     scene: "A DICE replaces the ball and rolls down the first fairway of the new Mowbray golf course."}
+  - {year: 1912, peg: tongue, confidence: high, source: "WP: Trafalgar High School (Cape Town)",
+     event: "Trafalgar High School, the first high school for Coloured pupils, opens in District Six",
+     place: "District Six",
+     scene: "A TONGUE of chalk writes 'Trafalgar High' on the first board in District Six for Coloured pupils."}
+  - {year: 1912, peg: tongue, confidence: medium, source: "WP: Grassy Park",
+     event: "All Saints mission school at Zeekoevlei opens, the only school on the Cape Flats",
+     place: "Grassy Park",
+     scene: "A TONGUE of a school bell rings at Zeekoevlei, the first school on the Cape Flats."}
+  - {year: 1916, peg: dish, confidence: high, source: "WP: Kirstenbosch National Botanical Garden",
+     event: "Harold Pearson dies and is buried in Kirstenbosch",
+     place: "Kirstenbosch",
+     scene: "A DISH of soil is the last spadeful on Harold Pearson's grave in the middle of his Kirstenbosch garden."}
+  - {year: 1918, peg: dove, confidence: high, source: "SAHO: influenza epidemic (13 and 18 September)",
+     event: "Troopships Jaroslav and Veronej bring the second wave of influenza into Cape Town",
+     place: "Cape Town docks",
+     scene: "A DOVE drops dead on the Jaroslav's deck as the troopship brings the killer flu into Cape Town."}
+  - {year: 1918, peg: dove, confidence: high, source: "WP: University of Cape Town",
+     event: "South African College becomes the University of Cape Town",
+     place: "Hiddingh Hall",
+     scene: "A DOVE lands on the South African College gate and changes the name to University of Cape Town."}
+  - {year: 1918, peg: dove, confidence: medium, source: "WP: Fish Hoek",
+     event: "First plots of the Fish Hoek farm are sold, the start of the town",
+     place: "Fish Hoek",
+     scene: "A DOVE carries the first title deed of a Fish Hoek plot to a family on the beach."}
+  - {year: 1919, peg: tuba, confidence: high, source: "WP: Pinelands, Cape Town",
+     event: "Garden Cities Trust is set up with Stuttaford's gift to build Pinelands",
+     place: "Pinelands",
+     scene: "Stuttaford fills a TUBA with gold coins and hands it to the Garden Cities Trust to build Pinelands."}
+  - {year: 1919, peg: tuba, confidence: medium, source: "WP: Newlands Stadium",
+     event: "First permanent concrete stands go up at Newlands rugby ground",
+     place: "Newlands",
+     scene: "A TUBA player pours the concrete for the first permanent stand at the Newlands rugby ground."}
+  - {year: 1922, peg: nun, confidence: high, source: "WP: Pinelands, Cape Town",
+     event: "First house in Pinelands, a thatched house at Mead Way, is built",
+     place: "Mead Way, Pinelands",
+     scene: "A NUN thatches the roof of the first Pinelands house in Mead Way."}
+  - {year: 1922, peg: nun, confidence: high, source: "WP: Herschel Girls' School (16 February)",
+     event: "Herschel Girls' School is founded in Claremont",
+     place: "Claremont",
+     scene: "A NUN rings the bell for the first girls at Herschel school in Claremont."}
+  - {year: 1922, peg: nun, confidence: medium, source: "WP: Durbanville",
+     event: "Durbanville racecourse is established",
+     place: "Durbanville",
+     scene: "A NUN on a racehorse wins the first race at the new Durbanville course."}
+  - {year: 1923, peg: gnome, confidence: high, source: "WP: South African College of Music",
+     event: "South African College of Music joins the University of Cape Town",
+     place: "University of Cape Town",
+     scene: "A GNOME carries the College of Music's piano into the University of Cape Town."}
+  - {year: 1925, peg: nail, confidence: high, source: "WP: Groot Constantia",
+     event: "Fire burns out the manor house of Groot Constantia",
+     place: "Groot Constantia",
+     scene: "A NAIL is all that is left in the ash after fire guts the manor house of Groot Constantia."}
+  - {year: 1926, peg: nacho, confidence: high, source: "swimhistory.co.za; Channel Swimming Assoc.",
+     event: "Peggy Duncan, fifteen, is the only finisher of the Argus swim from Robben Island",
+     place: "Robben Island",
+     scene: "A NACHO floats beside Peggy Duncan as she alone swims from Robben Island to the harbour and wins the Argus race."}
+  - {year: 1926, peg: nacho, confidence: medium, source: "Timeline of Cape Town (WP)",
+     event: "Hoërskool Jan van Riebeeck is founded",
+     place: "Gardens",
+     scene: "A NACHO rings the bell on the first day of Hoërskool Jan van Riebeeck."}
+  - {year: 1927, peg: ink, confidence: high, source: "SAHO: Langa township",
+     event: "Langa township is completed and officially opened; Ndabeni residents are moved there",
+     place: "Langa",
+     scene: "INK on a pass book stamps 'Langa' as Ndabeni families are trucked to the new township."}
+  - {year: 1927, peg: ink, confidence: medium, source: "WP: Newlands Stadium",
+     event: "New grandstand is built at Newlands and the field turns north to south",
+     place: "Newlands",
+     scene: "INK lines on the turf turn the Newlands field north to south under the new grandstand."}
+  - {year: 1928, peg: knife, confidence: high, source: "WP: University of Cape Town",
+     event: "University of Cape Town moves to the upper campus on the Groote Schuur estate",
+     place: "UCT upper campus",
+     scene: "A KNIFE cuts the ribbon on the UCT steps as the university moves up onto Groote Schuur."}
+  - {year: 1928, peg: knife, confidence: high, source: "Papers Past (1 September)",
+     event: "All Blacks beat the Springboks at Newlands and draw the series",
+     place: "Newlands",
+     scene: "An All Black with a KNIFE in his teeth slices through the Newlands mud, beats the Springboks and levels the series."}
+  - {year: 1928, peg: knife, confidence: high, source: "WP: Claremont, Cape Town",
+     event: "Arderne Gardens in Claremont become a public park",
+     place: "Claremont",
+     scene: "A KNIFE cuts the gate chain of the Arderne Gardens, and Claremont families walk under the old trees."}
+  - {year: 1931, peg: moth, confidence: high, source: "WP: Groote Schuur Zoo",
+     event: "Groote Schuur zoo opens free of charge on the Rhodes estate",
+     place: "Groote Schuur estate",
+     scene: "A MOTH swings open the gates of the new free Groote Schuur zoo for the children of Cape Town."}
+  - {year: 1935, peg: mill, confidence: high, source: "Papers Past (28 December); Pooley",
+     event: "Christmas Day fire burns Devil's Peak and the plantations above the city",
+     place: "Devil's Peak",
+     scene: "A MILL of flames turns on Devil's Peak on Christmas morning as churchgoers watch the pines burn."}
+  - {year: 1935, peg: mill, confidence: high, source: "WP: Windsor High School (Cape Town)",
+     event: "Lansdowne High School (later Windsor High) is founded",
+     place: "Lansdowne",
+     scene: "A MILL-stone with 'Lansdowne High' cut into it is set as the school opens."}
+  - {year: 1935, peg: mill, confidence: medium, source: "WP: Grassy Park",
+     event: "Grassy Park is proclaimed a local area and gets municipal services",
+     place: "Grassy Park",
+     scene: "A MILL pumps the first piped water into Grassy Park as it becomes a local area."}
+  - {year: 1936, peg: match, confidence: high, source: "Kronos; UCT thesis",
+     event: "Last buildings of Ndabeni location are razed",
+     place: "Ndabeni",
+     scene: "A giant MATCH knocks down the last Ndabeni barracks like a skittle."}
+  - {year: 1937, peg: mug, confidence: medium, source: "Timeline of Cape Town (WP)",
+     event: "Hoërskool Bellville is founded",
+     place: "Bellville",
+     scene: "A MUG rings like a bell for the first class of Hoërskool Bellville."}
+  - {year: 1938, peg: movie, confidence: high, source: "WP: Goodwood, Cape Town",
+     event: "Goodwood becomes a municipality",
+     place: "Goodwood",
+     scene: "A MOVIE director shouts 'action', and Goodwood's first town council sits as a new municipality."}
+  - {year: 1938, peg: movie, confidence: high, source: "Lions Rugby; SAHO (10 September)",
+     event: "British Lions win the third test at Newlands, their first test win in South Africa for decades",
+     place: "Newlands",
+     scene: "A MOVIE camera films the Lions storming back at Newlands to win the third test."}
+  - {year: 1939, peg: map, confidence: high, source: "WP: Just Nuisance (25 August)",
+     event: "Great Dane Just Nuisance is enlisted in the Royal Navy at Simon's Town",
+     place: "Simon's Town",
+     scene: "Just Nuisance signs his Royal Navy papers with a paw print on a MAP of Simon's Town."}
+  - {year: 1940, peg: horse, confidence: high, source: "WP: Abdullah Abdurahman",
+     event: "More than thirty thousand people bury Dr Abdurahman at Maitland Cemetery",
+     place: "Maitland Cemetery",
+     scene: "A HORSE-drawn hearse carries Dr Abdurahman through thirty thousand mourners to Maitland Cemetery."}
+  - {year: 1940, peg: horse, confidence: high, source: "WP: Bellville, South Africa",
+     event: "Bellville becomes a municipality",
+     place: "Bellville",
+     scene: "A HORSE pulls the Bellville town clerk's cart to the first council meeting."}
+  - {year: 1940, peg: horse, confidence: high, source: "WP: Fish Hoek",
+     event: "Fish Hoek becomes a municipality, a dry town with no liquor sales",
+     place: "Fish Hoek",
+     scene: "A HORSE pours the last beer into the sea as Fish Hoek becomes a dry municipality."}
+  - {year: 1942, peg: rhino, confidence: medium, source: "Timeline of Cape Town (WP)",
+     event: "UCT student newspaper Varsity begins publication",
+     place: "University of Cape Town",
+     scene: "A RHINO charges through the first issue of Varsity, the UCT student paper."}
+  - {year: 1944, peg: warrior, confidence: high, source: "WP: Just Nuisance (1 April)",
+     event: "Just Nuisance dies and is buried with naval honours on Red Hill above Simon's Town",
+     place: "Klaver Camp, Simon's Town",
+     scene: "A WARRIOR in naval uniform lowers Just Nuisance's coffin into the ground on Red Hill with full honours."}
+  - {year: 1946, peg: roach, confidence: medium, source: "WP: Athlone, Cape Town",
+     event: "Athlone is declared a Coloured area and black residents are moved out",
+     place: "Athlone",
+     scene: "A ROACH army pushes black families out of Athlone as the area is declared Coloured."}
+  - {year: 1947, peg: rock, confidence: high, source: "Papers Past (ESD 18 Feb); WP: HMS Vanguard (17 Feb)",
+     event: "King George VI and the royal family land from HMS Vanguard; huge crowds cheer them through Adderley Street",
+     place: "Adderley Street",
+     scene: "A ROCK-solid wall of cheering people lines Adderley Street as the King steps ashore from HMS Vanguard."}
+  - {year: 1947, peg: rock, confidence: medium, source: "royal.uk; RCT (Government House); Heritage Portal: place",
+     event: "Princess Elizabeth broadcasts her twenty-first birthday speech from Cape Town and gives her life to the Commonwealth",
+     place: "Government House garden",
+     scene: "Princess Elizabeth stands on a garden ROCK at Government House and vows her whole life to the Commonwealth by radio."}
+world_refs:
+  - {year: 1910, event: "Union of South Africa is formed", cell: subsaharan_africa_politics_1800_1945}
+  - {year: 1911, event: "Halm proposes a mass-luminosity relation at the Cape Observatory", cell: subsaharan_africa_science_1800_1945}
+  - {year: 1912, event: "Rhodes Memorial on Devil's Peak is completed", cell: subsaharan_africa_arts_1800_1945}
+  - {year: 1913, event: "Kirstenbosch botanical garden is founded", cell: subsaharan_africa_science_1800_1945}
+  - {year: 1918, event: "Black October influenza epidemic", cell: subsaharan_africa_society_1800_1945}
+  - {year: 1919, event: "Kadalie founds the ICU in Cape Town", cell: subsaharan_africa_society_1800_1945}
+  - {year: 1920, event: "Van Ryneveld and Brand land at Cape Town after the first flight from London", cell: subsaharan_africa_science_1800_1945}
+  - {year: 1922, event: "Irma Stern's first Cape Town exhibition", cell: subsaharan_africa_arts_1800_1945}
+  - {year: 1926, event: "National gallery buys its first South African works", cell: subsaharan_africa_arts_1800_1945}
+  - {year: 1928, event: "Salt River power station is completed", cell: subsaharan_africa_economy_1800_1945}
+  - {year: 1930, event: "South African National Gallery opens in the Company's Garden", cell: subsaharan_africa_arts_1800_1945}
+  - {year: 1931, event: "Cape Observatory observes Eros for the solar distance", cell: subsaharan_africa_science_1800_1945}
+  - {year: 1945, event: "Muslim Judicial Council is founded in Cape Town", cell: subsaharan_africa_religion_1945_present}
+out_refs:
+  - {year: 1910, event: "Groote Schuur becomes the official Cape residence of the prime minister", reason: "national government residence"}
+  - {year: 1910, event: "Union Parliament holds its first session in Cape Town", reason: "national parliament"}
+  - {year: 1925, event: "Prince of Wales visits Cape Town", reason: "royal visit"}
+  - {year: 1934, event: "Slums Act gives councils powers to clear slums", reason: "national law"}
+  - {year: 1936, event: "Parliament removes Cape African voters from the common roll", reason: "national law"}
