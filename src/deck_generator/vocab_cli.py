@@ -306,6 +306,32 @@ def _kaikki_merge(cfg: dict, config_path: Path, chunk_dir: Path) -> None:
           f"{unreviewed} clean rows unreviewed) → {curated}")
 
 
+def _word_table_extras(cfg: dict, config_path: Path, words: list[str]) -> dict[str, list]:
+    """Display-only arrays for the quiz's word table, from the config's optional keys
+    `pos` (LLM part of speech), `hsk` (level list) and `strokes` (committed counts)."""
+    base = config_path.parent
+    extras = {}
+    if cfg.get("pos"):
+        extras["pos"] = vocab.load_pos(base / cfg["pos"], words)
+    if cfg.get("hsk"):
+        extras["hsk"] = vocab.hsk_levels(base / cfg["hsk"], words)
+    if cfg.get("strokes"):
+        extras["strokes"] = vocab.load_strokes(base / cfg["strokes"], words)
+    return extras
+
+
+def _write_strokes(cfg: dict, curated_path: Path, config_path: Path) -> None:
+    """Unihan (gitignored cache) → the committed per-word stroke file the build reads."""
+    zip_path = Path(cfg.get("unihan", "cache/unihan/Unihan.zip"))
+    if not zip_path.exists():
+        raise SystemExit(f"{zip_path} missing — download "
+                         "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip there")
+    words = [r.word for r in vocab.load_curated(curated_path)]
+    out = config_path.parent / cfg["strokes"]
+    vocab.write_strokes(out, words, vocab.unihan_strokes(zip_path))
+    print(f"wrote {out} — {len(words)} words")
+
+
 def _build(cfg: dict, curated_path: Path, config_path: Path, out_dir: Path) -> None:
     rows = vocab.load_curated(curated_path)
     words = [r.word for r in rows]
@@ -314,8 +340,16 @@ def _build(cfg: dict, curated_path: Path, config_path: Path, out_dir: Path) -> N
     assert not collisions, f"in-band gloss collisions (ambiguous rounds): {collisions[:10]}"
     if unreviewed := sum(r.source == vocab_kaikki.UNREVIEWED for r in rows):
         print(f"warning: {unreviewed} clean rows never reviewed — run --review-clean")
+    # Kept out of the curated file on purpose: `config_hash` is over that file, and a
+    # display-only field must not move it.
+    cognates = kinds = None
+    if cfg.get("cognates"):
+        cognates_path = config_path.parent / cfg["cognates"]
+        cognates = vocab.load_cognates(cognates_path, words)
+        kinds = vocab.load_cognate_kinds(cognates_path, words)
     art = vocab.assemble_artifact(rows, cfg, f"manual/{config_path.name}",
-                                  config_hash(curated_path))
+                                  config_hash(curated_path), cognates=cognates,
+                                  cognate_kinds=kinds, extras=_word_table_extras(cfg, config_path, words))
     out_dir.mkdir(parents=True, exist_ok=True)
     out = out_dir / cfg.get("artifact", _DEFAULT_ARTIFACT)
     out.write_text(json.dumps(art, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -338,6 +372,8 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--batch", help="de/pl --curate: name new chunks chunk_<batch>_NN")
     p.add_argument("--review-clean", action="store_true",
                    help="de/pl: unreviewed clean rows → chunk_qa_NN.json review files")
+    p.add_argument("--strokes", action="store_true",
+                   help="zh: write the config's `strokes` file from cache/unihan/Unihan.zip")
     p.add_argument("--chunk", type=int, default=100)
     args = p.parse_args(argv)
 
@@ -347,6 +383,8 @@ def main(argv: list[str] | None = None) -> None:
         if not kaikki:
             p.error("--tag-corpus is for de/pl configs")
         _tag_corpus(cfg)
+    elif args.strokes:
+        _write_strokes(cfg, curated, config_path)
     elif args.build:
         _build(cfg, curated, config_path, args.out)
     elif args.merge and kaikki:

@@ -320,8 +320,125 @@ def band_collisions(rows: list[CuratedRow], window: int = FREQ_BAND_SIZE) -> lis
 
 
 # --- artifact assembly ----------------------------------------------------------
+COGNATE_KINDS = ("inherited", "borrowed")
+
+
+def _cognate_rows(path: Path) -> dict[str, dict]:
+    """Verdict rows by word. A row has `kind` (German: inherited / borrowed / null) or a
+    `cognate` bool (Polish, borrowings only); a cognate must name its English word."""
+    out = {}
+    for ln in path.read_text(encoding="utf-8").splitlines():
+        if not ln.strip():
+            continue
+        d = json.loads(ln)
+        if "kind" in d and d["kind"] not in (*COGNATE_KINDS, None):
+            raise ValueError(f"unknown cognate kind {d['kind']!r}: {d['word']}")
+        is_cognate = d["kind"] is not None if "kind" in d else bool(d["cognate"])
+        if is_cognate and not d.get("english"):
+            raise ValueError(f"cognate without its English word: {d['word']}")
+        out[d["word"]] = {"english": d["english"] if is_cognate else None,
+                          "kind": d.get("kind")}
+    return out
+
+
+def _aligned_rows(path: Path, words: list[str]) -> list[dict]:
+    verdicts = _cognate_rows(path)
+    missing = [w for w in words if w not in verdicts]
+    if missing:
+        raise ValueError(f"{len(missing)} deck words have no cognate verdict: {missing[:10]}")
+    return [verdicts[w] for w in words]
+
+
+def load_cognates(path: Path, words: list[str]) -> list[str | None]:
+    """English cognate per deck word (the English word, or None), in deck order.
+
+    Rows are matched by word, so the file survives the deck growing — but every deck
+    word must have a verdict, and a cognate row must name its English word.
+    Rules: `configs/vocab/<lang>_common.cognates.policy.md`.
+    """
+    return [r["english"] for r in _aligned_rows(path, words)]
+
+
+def load_cognate_kinds(path: Path, words: list[str]) -> list[str | None] | None:
+    """Cognate kind per deck word, or None for a file that does not tell kinds apart."""
+    first = next((ln for ln in path.read_text(encoding="utf-8").splitlines() if ln.strip()), "")
+    if not first or "kind" not in json.loads(first):
+        return None
+    return [r["kind"] for r in _aligned_rows(path, words)]
+
+
+POS_VALUES = ("noun", "verb", "adjective", "adverb", "measure", "other")
+
+
+def load_pos(path: Path, words: list[str]) -> list[str]:
+    """Part of speech per deck word, in deck order (`{word, pos}` rows, LLM-written per
+    `<lang>_common.annotations.policy.md`). Every deck word needs a known value."""
+    by_word = {}
+    for ln in path.read_text(encoding="utf-8").splitlines():
+        if ln.strip():
+            d = json.loads(ln)
+            if d["pos"] not in POS_VALUES:
+                raise ValueError(f"unknown part of speech {d['pos']!r}: {d['word']}")
+            by_word[d["word"]] = d["pos"]
+    missing = [w for w in words if w not in by_word]
+    if missing:
+        raise ValueError(f"{len(missing)} deck words have no part of speech: {missing[:10]}")
+    return [by_word[w] for w in words]
+
+
+def hsk_levels(path: Path, words: list[str]) -> list[int | None]:
+    """HSK 3.0 level per deck word (7 = levels 7-9), None for a word not on the list."""
+    levels = load_word_list(path)
+    return [levels.get(w) for w in words]
+
+
+def unihan_strokes(zip_path: Path) -> dict[str, int]:
+    """Character → total strokes from Unihan's `kTotalStrokes`. When it gives two values,
+    the first is the simplified (G-source) count, which is the one the deck shows."""
+    import zipfile
+    out = {}
+    text = zipfile.ZipFile(zip_path).read("Unihan_IRGSources.txt").decode("utf-8")
+    for ln in text.splitlines():
+        if "\tkTotalStrokes\t" in ln:
+            cp, _, value = ln.split("\t")
+            out[chr(int(cp[2:], 16))] = int(value.split()[0])
+    return out
+
+
+def word_strokes(word: str, table: dict[str, int]) -> int:
+    """Strokes in a word: the sum over its characters."""
+    unknown = [c for c in word if c not in table]
+    if unknown:
+        raise ValueError(f"no stroke count for {''.join(unknown)} in {word}")
+    return sum(table[c] for c in word)
+
+
+def write_strokes(path: Path, words: list[str], table: dict[str, int]) -> None:
+    """Commit per-word stroke counts, so `build` runs without the Unihan download."""
+    lines = ["# word<TAB>strokes — summed Unihan kTotalStrokes (Unicode License v3,"
+             " https://www.unicode.org/license.txt). Regenerate: deck-vocab --strokes"]
+    lines += [f"{w}\t{word_strokes(w, table)}" for w in words]
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def load_strokes(path: Path, words: list[str]) -> list[int]:
+    """Stroke count per deck word, in deck order."""
+    counts = {}
+    for ln in path.read_text(encoding="utf-8").splitlines():
+        if ln.strip() and not ln.startswith("#"):
+            w, n = ln.split("\t")
+            counts[w] = int(n)
+    missing = [w for w in words if w not in counts]
+    if missing:
+        raise ValueError(f"{len(missing)} deck words have no stroke count: {missing[:10]}")
+    return [counts[w] for w in words]
+
+
 def assemble_artifact(
     rows: list[CuratedRow], cfg: dict, config_path: str, config_hash: str,
+    cognates: list[str | None] | None = None,
+    cognate_kinds: list[str | None] | None = None,
+    extras: dict[str, list] | None = None,
 ) -> dict:
     """The exact envelope the quiz `deck_loader` reads for a vocab/matching deck.
 
@@ -357,4 +474,15 @@ def assemble_artifact(
         art["items"] = [f"{stem}|{r.word}" for r in rows]
         art["words"] = [r.word for r in rows]
         art["lang"] = lang
+    if cognates is not None:
+        # Parallel to `items`: the English word a borrowing shares, or None. Display only —
+        # the quiz word table filters on it; no card identity depends on it.
+        art["cognates"] = cognates
+    if cognate_kinds is not None:
+        # German: inherited vs borrowed, parallel to `cognates`. Polish has none (borrowings only).
+        art["cognate_kinds"] = cognate_kinds
+    for key, values in (extras or {}).items():
+        # Further display-only arrays parallel to `items` (Chinese: pos, hsk, strokes).
+        assert len(values) == len(rows), f"{key}: {len(values)} values for {len(rows)} words"
+        art[key] = values
     return art

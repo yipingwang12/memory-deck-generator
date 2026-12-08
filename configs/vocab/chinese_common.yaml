@@ -11,6 +11,11 @@ target_n: 5000              # new words beyond the frozen 267-word seed
 seed_count: 267
 curated: chinese_common.curated.jsonl   # source of truth for `build` (relative to this file)
 audit: chinese_common.audit.jsonl       # per-word adjudication provenance
+# Word-table data for the quiz's Preview / Review table (display only; never in config_hash):
+pos: chinese_common.pos.jsonl           # LLM part of speech — chinese_common.annotations.policy.md
+cognates: chinese_common.cognates.jsonl # English loanwords (咖啡 coffee) — same policy file
+hsk: hsk30.tsv                          # HSK 3.0 level per word (7 = levels 7-9)
+strokes: chinese_common.strokes.tsv     # summed Unihan kTotalStrokes — `deck-vocab --strokes`
 # Identity of the shipped artifact — `build` must keep these, or a rebuild strands the
 # quiz's session history (config_path keys its sessions table).
 artifact: vocab_chinese_common.json
