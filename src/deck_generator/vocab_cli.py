@@ -20,6 +20,9 @@ every adjudication, and the gitignored chunk outputs add to it — a newer adjud
 word replaces an older one (see :func:`_adjudications`). A clean row nobody has reviewed
 is written with source ``kaikki-unreviewed``, so ``review-clean`` still queues it after a
 merge.
+- **etymology** (``de``/``pl``): evidence for each non-cognate word → chunk files for the
+  LLM pass; ``--etymology-merge`` folds ``chunk_NN.out.jsonl`` into the committed
+  ``etymology`` file. See ``vocab_etymology``.
 - **build**: assemble the committed ``*.curated.jsonl`` into the deck artifact. Verifies
   band-scoped gloss uniqueness + no duplicate words first.
 
@@ -36,7 +39,7 @@ import yaml
 from .deck_export import DEFAULT_DECKS_DIR, config_hash
 from wordfreq import top_n_list
 
-from . import vocab, vocab_ipa, vocab_kaikki, vocab_lemmas
+from . import vocab, vocab_etymology, vocab_ipa, vocab_kaikki, vocab_lemmas
 
 _DEFAULT_ARTIFACT = "vocab_chinese_common.json"
 
@@ -324,7 +327,40 @@ def _word_table_extras(cfg: dict, config_path: Path, words: list[str]) -> dict[s
         # LLM-classified per semantic_classes.policy.md, which also names the codes.
         labels = vocab.semantic_labels(base / "semantic_classes.policy.md")
         extras["semantic"] = vocab.load_semantic(base / cfg["semantic"], words, labels)
+    if cfg.get("etymology"):
+        # Non-cognate words only: a cognate's English word already explains it.
+        cognates = vocab.load_cognates(base / cfg["cognates"], words)
+        extras["etymology"] = vocab_etymology.load_etymology(base / cfg["etymology"], words, cognates)
     return extras
+
+
+def _non_cognates(cfg: dict, curated_path: Path, config_path: Path) -> list[vocab.CuratedRow]:
+    """Curated rows whose word has no English cognate, in deck order."""
+    rows = vocab.load_curated(curated_path)
+    cognates = vocab.load_cognates(config_path.parent / cfg["cognates"], [r.word for r in rows])
+    return [r for r, c in zip(rows, cognates) if c is None]
+
+
+def _etymology_chunks(cfg: dict, curated_path: Path, config_path: Path, out: Path,
+                      chunk: int) -> None:
+    """Write LLM input chunks for non-cognate words that have no committed etymology row."""
+    rows = vocab.load_curated(curated_path)
+    deck = {r.word: r.gloss for r in rows}
+    done = {d["word"] for d in vocab_etymology.read_jsonl(config_path.parent / cfg["etymology"])}
+    todo = [r for r in _non_cognates(cfg, curated_path, config_path) if r.word not in done]
+    lex = vocab_etymology.load_entries(vocab_kaikki.LANGS[cfg["lang"]].cache_path)
+    records = vocab_etymology.evidence([(r.word, r.hint, r.gloss) for r in todo], lex, deck)
+    n = _write_chunks(out, "chunk_", records, chunk)
+    print(f"wrote {n} chunks ({len(records)} words) → {out}")
+
+
+def _etymology_merge(cfg: dict, curated_path: Path, config_path: Path, chunk_dir: Path) -> None:
+    """Committed etymology rows + chunk outputs → the committed file, in deck order."""
+    words = [r.word for r in _non_cognates(cfg, curated_path, config_path)]
+    path = config_path.parent / cfg["etymology"]
+    rows = vocab_etymology.merge_rows(path, chunk_dir, words)
+    vocab_etymology.write_rows(path, rows)
+    print(f"merged {len(rows)}/{len(words)} non-cognate words → {path}")
 
 
 def _write_strokes(cfg: dict, curated_path: Path, config_path: Path) -> None:
@@ -422,6 +458,10 @@ def main(argv: list[str] | None = None) -> None:
                    help="write the config's `ipa` file (zh: from pinyin; de/pl: Wiktionary + `ipa_llm`)")
     p.add_argument("--strokes", action="store_true",
                    help="zh: write the config's `strokes` file from cache/unihan/Unihan.zip")
+    p.add_argument("--etymology", action="store_true",
+                   help="de/pl: non-cognate words → etymology evidence chunk files")
+    p.add_argument("--etymology-merge", action="store_true",
+                   help="de/pl: etymology chunk outputs → the config's `etymology` file")
     p.add_argument("--chunk", type=int, default=100)
     args = p.parse_args(argv)
 
@@ -431,6 +471,13 @@ def main(argv: list[str] | None = None) -> None:
         if not kaikki:
             p.error("--tag-corpus is for de/pl configs")
         _tag_corpus(cfg)
+    elif (args.etymology or args.etymology_merge) and not (kaikki and cfg.get("etymology")):
+        p.error("--etymology needs a de/pl config with an `etymology` key")
+    elif args.etymology:
+        _etymology_chunks(cfg, curated, config_path, _chunk_dir(args.out, cfg) / "etymology",
+                          args.chunk)
+    elif args.etymology_merge:
+        _etymology_merge(cfg, curated, config_path, _chunk_dir(args.out, cfg) / "etymology")
     elif args.ipa:
         _write_ipa(cfg, curated, config_path)
     elif args.strokes:

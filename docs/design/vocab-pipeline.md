@@ -273,3 +273,39 @@ LLM flags: German 197 → 33, Polish 132 → 3. Polish gains *wszystko* 2741→8
 `participle_of` for the LLM: drop a plain "verb-ed" (*durchgeführt*), keep one with its
 own meaning (*ausgezeichnet*, *zmęczony*). Verbal uses (*wurde durchgeführt*) already go
 to the verb through the measured shares.
+
+## Etymology lines — non-cognate Polish words (2026-12-09)
+
+The quiz word table shows one short line under the gloss of each word that is **not** an
+English cognate: a cognate's `≈ English` line already gives the learner a hook, the other
+3,615 words had none.
+
+**What Wiktionary gives.** Of the 4,920 deck words, 4,861 have an etymology in the kaikki
+dump. About half name their parts (`af`/`surf` templates, or `:af` / `:deverbal` inside the
+`ety` template): *samochód* = samo- + chód, *nauczyciel* = nauczyć + -ciel. The rest are
+borrowings (~660) or say only "Inherited from Old Polish *dom*" (~1,540), which is useless
+to a learner. The parts also come without meanings, and Wiktionary's affix senses are
+grammar jargon.
+
+**So an LLM writes the line, from evidence.** `deck-vocab --etymology` gathers per word:
+the prose (the leading "Etymology tree" chain dropped, cut to 350 chars), the Proto- roots
+from that tree, and the parts followed two levels deep, each glossed (deck gloss first,
+else Wiktionary's first sense). Agents write one row per word per
+`configs/vocab/polish_common.etymology.policy.md`:
+
+| kind | line |
+|---|---|
+| parts | `z- ‘(perfective)’ + rozumieć ‘understand’ (roz- ‘apart’ + umieć ‘know how’)` |
+| derived | `← odpowiedzieć ‘answer’ (od- ‘back’ + powiedzieć ‘say’)` |
+| borrowed | `← Czech muset ← Middle High German müezen ‘must’` |
+| inherited | `Proto-Slavic *domъ ‘house’; akin to Latin domus (English domestic)` |
+
+The second level (in parentheses) is shown only when a part itself visibly breaks down.
+Inherited lines carry a known relative (English first, then Latin, Greek, German) only when
+it is a true cognate; disputed etymologies say "perhaps". The policy holds one affix gloss
+table so every chunk glosses *na-* or *-nik* the same way. `src` records whether the line
+is all Wiktionary or adds LLM knowledge.
+
+**Contract.** `polish_common.etymology.jsonl` has a row for every non-cognate word and none
+for a cognate; `build` refuses either break. `--etymology` queues only words with no
+committed row, so a grown deck adds chunks for its new words alone.

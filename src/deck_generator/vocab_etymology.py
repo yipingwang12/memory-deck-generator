@@ -1,0 +1,229 @@
+"""Etymology lines for the non-cognate words of a German/Polish vocab deck.
+
+Flow: the cached kaikki dump → per-word evidence (Wiktionary prose, Proto- roots, the
+parts Wiktionary names, two levels deep, each with a short gloss) → chunk files for an
+LLM pass → committed `<lang>_common.etymology.jsonl` → artifact `etymology` (display
+only, None for cognates). Rules: `configs/vocab/<lang>_common.etymology.policy.md`.
+
+Offline: reads only the kaikki dump already in `cache/kaikki_<lang>/`.
+"""
+from __future__ import annotations
+
+import gzip
+import json
+import re
+from dataclasses import dataclass
+from pathlib import Path
+
+KINDS = ("parts", "derived", "borrowed", "inherited", "none")
+SOURCES = ("wiktionary", "llm")
+MAX_LEN = 160
+GLOSS_CHARS = 70
+PROSE_CHARS = 350   # Wiktionary prose given to the LLM; the tail is mostly 'Compare …' lists
+
+# Modes inside an `ety`/`etymon` template whose arguments are the word's parts.
+_PART_MODES = {"af", "affix", "surf", "deverbal", "compound", "com", "prefix", "suffix",
+               "univerbation", "back-form", "bf"}
+# Templates whose positional arguments (after the language) are parts.
+_PART_TEMPLATES = {"af", "affix", "surf", "compound", "com", "prefix", "pre", "suffix", "suf",
+                   "confix", "univerbation", "deverbal"}
+_TREE = "Etymology tree"
+
+
+@dataclass(frozen=True)
+class Entry:
+    """Compact etymology record for one kaikki entry."""
+    pos: str
+    text: str
+    analyses: tuple[tuple[str, ...], ...]
+    gloss: str
+
+
+def prose(text: str) -> str:
+    """The sentence part of a kaikki etymology, without the leading "Etymology tree" chain."""
+    if not text.startswith(_TREE):
+        return text.strip()
+    # Tree lines are "<language> <form>", with no full stop except a `der.`-style marker.
+    last = text.strip().splitlines()[-1].strip()
+    is_sentence = last.endswith(".") and not re.search(r"(der|bor|inh)\.\??$", last)
+    return last if is_sentence else ""
+
+
+def tree_roots(text: str) -> list[str]:
+    """The Proto- language lines of an etymology tree, oldest first, without `der.` markers."""
+    if not text.startswith(_TREE):
+        return []
+    out = []
+    for ln in text.splitlines()[1:]:
+        ln = re.sub(r"(der|bor|inh)\.\??$", "", ln.strip()).strip()
+        if ln.startswith("Proto-") and ln not in out:
+            out.append(ln)
+    return out
+
+
+def _clean_part(arg: str) -> str:
+    """`sam<id:self>` → `sam`."""
+    return re.sub(r"<[^>]*>", "", arg).strip()
+
+
+def template_analyses(templates: list[dict]) -> list[list[str]]:
+    """Every part list Wiktionary's templates give, in order, without duplicates."""
+    out: list[list[str]] = []
+    for t in templates:
+        args = t.get("args", {})
+        pos = [args[k] for k in sorted((k for k in args if k.isdigit()), key=int)]
+        parts: list[str] = []
+        if t.get("name") in _PART_TEMPLATES:
+            parts = [_clean_part(a) for a in pos[1:] if a]
+        elif t.get("name") in ("ety", "etymon"):
+            mode = None
+            for a in pos[1:]:
+                if a.startswith(":"):
+                    mode = re.sub(r"<.*", "", a[1:])
+                elif mode in _PART_MODES and ":" not in a.split("<")[0]:
+                    parts.append(_clean_part(a))
+        parts = [p for p in parts if p]
+        if parts and parts not in out:
+            out.append(parts)
+    return out
+
+
+def load_entries(dump: Path) -> dict[str, list[Entry]]:
+    """Every entry of a kaikki dump, compacted, keyed by headword."""
+    out: dict[str, list[Entry]] = {}
+    with gzip.open(dump, "rt", encoding="utf-8") as f:
+        for line in f:
+            e = json.loads(line)
+            senses = e.get("senses") or [{}]
+            gloss = next((s["glosses"][0] for s in senses if s.get("glosses")), "")
+            out.setdefault(e.get("word", ""), []).append(Entry(
+                e.get("pos", ""), e.get("etymology_text") or "",
+                tuple(tuple(a) for a in template_analyses(e.get("etymology_templates", []))),
+                gloss))
+    return out
+
+
+def short_gloss(entries: list[Entry]) -> str:
+    """First sense gloss of a word's first entry that has one, cut to GLOSS_CHARS."""
+    g = next((e.gloss for e in entries if e.gloss), "")
+    return g if len(g) <= GLOSS_CHARS else g[:GLOSS_CHARS].rstrip() + "…"
+
+
+def _gloss(form: str, lex: dict[str, list[Entry]], deck: dict[str, str]) -> str:
+    return deck.get(form) or short_gloss(lex.get(form, []))
+
+
+def _analyses(form: str, lex: dict[str, list[Entry]]) -> list[tuple[str, ...]]:
+    seen: list[tuple[str, ...]] = []
+    for e in lex.get(form, []):
+        for a in e.analyses:
+            if a not in seen and form not in a:
+                seen.append(a)
+    return seen
+
+
+def _part(form: str, lex: dict[str, list[Entry]], deck: dict[str, str], depth: int) -> dict:
+    """One named part: its gloss, its prose, and (above depth 0) its own first analysis."""
+    rec = {"form": form, "gloss": _gloss(form, lex, deck)}
+    if depth > 0:
+        texts = _texts(form, lex)
+        rec["ety"] = texts[:1]
+        found = _analyses(form, lex)
+        rec["parts"] = [_part(p, lex, deck, depth - 1) for p in found[0]] if found else []
+    return rec
+
+
+def _texts(word: str, lex: dict[str, list[Entry]]) -> list[str]:
+    out: list[str] = []
+    for e in lex.get(word, []):
+        p = prose(e.text)
+        p = p if len(p) <= PROSE_CHARS else p[:PROSE_CHARS].rstrip() + "…"
+        if p and p not in out:
+            out.append(p)
+    return out
+
+
+def evidence(rows: list[tuple[str, str, str]], lex: dict[str, list[Entry]],
+             deck: dict[str, str]) -> list[dict]:
+    """LLM input per (word, hint, gloss): Wiktionary prose, Proto- roots, and parts.
+
+    Parts come from the first analysis Wiktionary gives (alternatives listed under
+    `alt`), followed one more level. `deck` maps a deck word to its deck gloss, which
+    wins over Wiktionary's first sense.
+    """
+    out = []
+    for word, hint, gloss in rows:
+        entries = lex.get(word, [])
+        roots: list[str] = []
+        for e in entries:
+            roots += [r for r in tree_roots(e.text) if r not in roots]
+        found = _analyses(word, lex)
+        rec = {"word": word, "hint": hint, "gloss": gloss, "ety": _texts(word, lex),
+               "roots": roots,
+               "parts": [_part(p, lex, deck, 1) for p in found[0]] if found else []}
+        if len(found) > 1:
+            rec["alt"] = [list(a) for a in found[1:]]
+        out.append(rec)
+    return out
+
+
+# --- committed rows ----------------------------------------------------------------
+
+def check_row(d: dict) -> None:
+    """Raise ValueError when an etymology row breaks the file's contract."""
+    w = d.get("word")
+    if d.get("kind") not in KINDS:
+        raise ValueError(f"unknown kind {d.get('kind')!r}: {w}")
+    if d["kind"] == "none":
+        if d.get("ety") is not None:
+            raise ValueError(f"kind none must have ety null: {w}")
+        return
+    if not d.get("ety"):
+        raise ValueError(f"no ety text for kind {d['kind']}: {w}")
+    if len(d["ety"]) > MAX_LEN:
+        raise ValueError(f"ety too long ({len(d['ety'])} > {MAX_LEN}): {w}")
+    if d.get("src") not in SOURCES:
+        raise ValueError(f"unknown src {d.get('src')!r}: {w}")
+
+
+def read_jsonl(path: Path) -> list[dict]:
+    if not path.exists():
+        return []
+    return [json.loads(ln) for ln in path.read_text(encoding="utf-8").splitlines() if ln.strip()]
+
+
+def merge_rows(committed: Path, chunk_dir: Path, words: list[str]) -> list[dict]:
+    """Committed rows, then chunk outputs oldest file first (newest wins per word),
+    validated and in deck order. Words no longer in the deck are dropped."""
+    by_word = {d["word"]: d for d in read_jsonl(committed)}
+    files = sorted(chunk_dir.glob("chunk_*.out.jsonl"),
+                   key=lambda p: (p.stat().st_mtime, p.name)) if chunk_dir.exists() else []
+    for f in files:
+        for d in read_jsonl(f):
+            by_word[d["word"]] = d
+    rows = [by_word[w] for w in words if w in by_word]
+    for d in rows:
+        check_row(d)
+    return rows
+
+
+def write_rows(path: Path, rows: list[dict]) -> None:
+    keys = ("word", "kind", "ety", "src")
+    path.write_text("".join(json.dumps({k: d.get(k) for k in keys}, ensure_ascii=False) + "\n"
+                            for d in rows), encoding="utf-8")
+
+
+def load_etymology(path: Path, words: list[str], cognates: list[str | None]) -> list[str | None]:
+    """Etymology line per deck word, in deck order; None for a cognate or kind `none`.
+
+    Every non-cognate word needs a row; a cognate must have none (the English word
+    already explains it)."""
+    rows = {d["word"]: d for d in read_jsonl(path)}
+    for d in rows.values():
+        check_row(d)
+    is_cog = dict(zip(words, (c is not None for c in cognates)))
+    if bad := [w for w in rows if is_cog.get(w)]:
+        raise ValueError(f"{len(bad)} etymology rows for cognate words: {bad[:10]}")
+    if missing := [w for w in words if not is_cog[w] and w not in rows]:
+        raise ValueError(f"{len(missing)} non-cognate words have no etymology row: {missing[:10]}")
+    return [None if is_cog[w] else rows[w]["ety"] for w in words]
