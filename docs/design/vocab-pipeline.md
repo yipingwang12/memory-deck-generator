@@ -274,7 +274,7 @@ LLM flags: German 197 → 33, Polish 132 → 3. Polish gains *wszystko* 2741→8
 own meaning (*ausgezeichnet*, *zmęczony*). Verbal uses (*wurde durchgeführt*) already go
 to the verb through the measured shares.
 
-## Etymology lines — non-cognate Polish words (2026-12-09)
+## Etymology lines — non-cognate Polish and German words (2026-12-09)
 
 The quiz word table shows one short line under the gloss of each word that is **not** an
 English cognate: a cognate's `≈ English` line already gives the learner a hook, the other
@@ -309,3 +309,18 @@ is all Wiktionary or adds LLM knowledge.
 **Contract.** `polish_common.etymology.jsonl` has a row for every non-cognate word and none
 for a cognate; `build` refuses either break. `--etymology` queues only words with no
 committed row, so a grown deck adds chunks for its new words alone.
+
+**German (2026-12-09).** Same code and contract; `german_common.etymology.policy.md` holds
+the German rules. Non-cognate = `kind: null` in the cognate file: 2,635 of 4,794 words.
+Wiktionary names parts for 1,547 of them and gives prose for 2,441; German prose names the
+Proto-(West-)Germanic form inline, so `roots` (from the etymology tree) is nearly always
+empty. What differs from Polish:
+
+- **English relatives are the main hook.** The cognate filter rejected inherited links whose
+  meaning drifted (`Tier` ~ deer, `Zeit` ~ tide, `Stadt` ~ stead, `bekommen` ~ become); the
+  line gives them with the old meaning stated. Archaic English words (eke, snell, yare) are
+  not used.
+- **Part glosses use the English twin** where the meaning matches (`Welt ‘world’`,
+  `-schaft ‘-ship’`, `-los ‘-less’`); linking elements (`-s-`, `-es-`, `-n-`) are left out.
+- Separable / inseparable / two-way prefix tables, and calques (`Zufall`, after Latin
+  *accidēns*).
