@@ -26,6 +26,9 @@ lemma_counts: cache/lemma_counts/deu_news_2024_1M.spacy_md.v3.tsv
 curated: german_common.curated.jsonl   # source of truth for `build` (relative to this file)
 audit: german_common.audit.jsonl       # per-word adjudication provenance
 cognates: german_common.cognates.jsonl # English cognates (inherited + borrowed) → artifact `cognates` + `cognate_kinds`; rules in german_common.cognates.policy.md
+semantic: german_common.semantic.jsonl # semantic class per noun/verb → artifact `semantic` + `semantic_labels`; rules + codes in semantic_classes.policy.md
+ipa: german_common.ipa.tsv # IPA per word → artifact `ipa` + `ipa_source`; written by `deck-vocab --ipa` (Wiktionary via cache/kaikki_*)
+ipa_llm: german_common.ipa_llm.jsonl # LLM IPA for words Wiktionary lacks (source `llm`)
 policy: configs/vocab/german_common.policy.md
 artifact: vocab_german_common.json
 config_path: manual/vocab_german_common.yaml

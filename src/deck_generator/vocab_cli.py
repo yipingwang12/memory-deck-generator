@@ -36,7 +36,7 @@ import yaml
 from .deck_export import DEFAULT_DECKS_DIR, config_hash
 from wordfreq import top_n_list
 
-from . import vocab, vocab_kaikki, vocab_lemmas
+from . import vocab, vocab_ipa, vocab_kaikki, vocab_lemmas
 
 _DEFAULT_ARTIFACT = "vocab_chinese_common.json"
 
@@ -308,7 +308,8 @@ def _kaikki_merge(cfg: dict, config_path: Path, chunk_dir: Path) -> None:
 
 def _word_table_extras(cfg: dict, config_path: Path, words: list[str]) -> dict[str, list]:
     """Display-only arrays for the quiz's word table, from the config's optional keys
-    `pos` (LLM part of speech), `hsk` (level list) and `strokes` (committed counts)."""
+    `pos` (LLM part of speech), `hsk` (level list), `strokes` (committed counts) and
+    `semantic` (LLM semantic class of each noun and verb)."""
     base = config_path.parent
     extras = {}
     if cfg.get("pos"):
@@ -317,6 +318,12 @@ def _word_table_extras(cfg: dict, config_path: Path, words: list[str]) -> dict[s
         extras["hsk"] = vocab.hsk_levels(base / cfg["hsk"], words)
     if cfg.get("strokes"):
         extras["strokes"] = vocab.load_strokes(base / cfg["strokes"], words)
+    if cfg.get("ipa"):
+        extras["ipa"], extras["ipa_source"] = vocab_ipa.load_ipa(base / cfg["ipa"], words)
+    if cfg.get("semantic"):
+        # LLM-classified per semantic_classes.policy.md, which also names the codes.
+        labels = vocab.semantic_labels(base / "semantic_classes.policy.md")
+        extras["semantic"] = vocab.load_semantic(base / cfg["semantic"], words, labels)
     return extras
 
 
@@ -330,6 +337,41 @@ def _write_strokes(cfg: dict, curated_path: Path, config_path: Path) -> None:
     out = config_path.parent / cfg["strokes"]
     vocab.write_strokes(out, words, vocab.unihan_strokes(zip_path))
     print(f"wrote {out} — {len(words)} words")
+
+
+def _write_ipa(cfg: dict, curated_path: Path, config_path: Path) -> None:
+    """Write the config's committed `ipa` file. Chinese: from each row's pinyin. Polish /
+    German: Wiktionary's IPA from the cached kaikki dump, gaps filled from the committed
+    `ipa_llm` file (`{word, ipa}` rows) with source `llm`."""
+    rows = vocab.load_curated(curated_path)
+    base = config_path.parent
+    lang = cfg.get("lang")
+    if lang is None:  # Chinese: the hint IS the pinyin
+        out = [(r.word, ipa, "pinyin" if ipa else None)
+               for r in rows for ipa in [vocab_ipa.pinyin_ipa(r.hint)]]
+    else:
+        dumps = sorted(Path(f"cache/kaikki_{lang}").glob("kaikki.org-dictionary-*.jsonl.gz"))
+        if not dumps:
+            raise SystemExit(f"no kaikki dump in cache/kaikki_{lang}/")
+        entries = vocab_ipa.kaikki_entries(dumps[0], {r.word for r in rows})
+        llm = {}
+        if cfg.get("ipa_llm") and (base / cfg["ipa_llm"]).exists():
+            for ln in (base / cfg["ipa_llm"]).read_text(encoding="utf-8").splitlines():
+                if ln.strip():
+                    d = json.loads(ln)
+                    llm[d["word"]] = d["ipa"]
+        out = []
+        for r in rows:
+            ipa = vocab_ipa.pick_ipa(entries.get(r.word, []), vocab_ipa.hint_kind(lang, r.hint), lang)
+            src = "wiktionary" if ipa else None
+            if ipa is None and llm.get(r.word):
+                ipa, src = llm[r.word], "llm"
+            out.append((r.word, ipa, src))
+    vocab_ipa.write_ipa(base / cfg["ipa"], out)
+    missing = [w for w, ipa, _ in out if not ipa]
+    print(f"wrote {base / cfg['ipa']} — {len(out) - len(missing)}/{len(out)} words have IPA")
+    if missing:
+        print(f"  no IPA: {len(missing)} (first: {', '.join(missing[:15])})")
 
 
 def _build(cfg: dict, curated_path: Path, config_path: Path, out_dir: Path) -> None:
@@ -350,6 +392,10 @@ def _build(cfg: dict, curated_path: Path, config_path: Path, out_dir: Path) -> N
     art = vocab.assemble_artifact(rows, cfg, f"manual/{config_path.name}",
                                   config_hash(curated_path), cognates=cognates,
                                   cognate_kinds=kinds, extras=_word_table_extras(cfg, config_path, words))
+    if "semantic" in art:
+        # Names for the quiz's filter options: only the classes this deck uses.
+        labels = vocab.semantic_labels(config_path.parent / "semantic_classes.policy.md")
+        art["semantic_labels"] = vocab.used_semantic_labels(art["semantic"], labels)
     out_dir.mkdir(parents=True, exist_ok=True)
     out = out_dir / cfg.get("artifact", _DEFAULT_ARTIFACT)
     out.write_text(json.dumps(art, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -372,6 +418,8 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--batch", help="de/pl --curate: name new chunks chunk_<batch>_NN")
     p.add_argument("--review-clean", action="store_true",
                    help="de/pl: unreviewed clean rows → chunk_qa_NN.json review files")
+    p.add_argument("--ipa", action="store_true",
+                   help="write the config's `ipa` file (zh: from pinyin; de/pl: Wiktionary + `ipa_llm`)")
     p.add_argument("--strokes", action="store_true",
                    help="zh: write the config's `strokes` file from cache/unihan/Unihan.zip")
     p.add_argument("--chunk", type=int, default=100)
@@ -383,6 +431,8 @@ def main(argv: list[str] | None = None) -> None:
         if not kaikki:
             p.error("--tag-corpus is for de/pl configs")
         _tag_corpus(cfg)
+    elif args.ipa:
+        _write_ipa(cfg, curated, config_path)
     elif args.strokes:
         _write_strokes(cfg, curated, config_path)
     elif args.build:

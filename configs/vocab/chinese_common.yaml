@@ -14,6 +14,8 @@ audit: chinese_common.audit.jsonl       # per-word adjudication provenance
 # Word-table data for the quiz's Preview / Review table (display only; never in config_hash):
 pos: chinese_common.pos.jsonl           # LLM part of speech — chinese_common.annotations.policy.md
 cognates: chinese_common.cognates.jsonl # English loanwords (咖啡 coffee) — same policy file
+semantic: chinese_common.semantic.jsonl # semantic class per noun/verb → artifact `semantic` + `semantic_labels`; rules + codes in semantic_classes.policy.md
+ipa: chinese_common.ipa.tsv # IPA per word → artifact `ipa` + `ipa_source`; written by `deck-vocab --ipa` (rule-based from pinyin, citation tones)
 hsk: hsk30.tsv                          # HSK 3.0 level per word (7 = levels 7-9)
 strokes: chinese_common.strokes.tsv     # summed Unihan kTotalStrokes — `deck-vocab --strokes`
 # Identity of the shipped artifact — `build` must keep these, or a rebuild strands the

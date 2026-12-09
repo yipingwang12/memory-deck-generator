@@ -434,6 +434,45 @@ def load_strokes(path: Path, words: list[str]) -> list[int]:
     return [counts[w] for w in words]
 
 
+_CLASS_HEADING = re.compile(r"^### ((?:noun|verb)\.\w+) — (.+)$")
+_SUBCLASS_LINE = re.compile(r"^- `((?:noun|verb)\.\w+\.\w+)`(?: — (.+))?$")
+
+
+def semantic_labels(policy_path: Path) -> dict[str, str]:
+    """Code → label from `semantic_classes.policy.md`: a class's heading text, a
+    subclass's example list. The policy file is the one list of allowed codes."""
+    labels = {}
+    for ln in policy_path.read_text(encoding="utf-8").splitlines():
+        if m := _CLASS_HEADING.match(ln):
+            labels[m[1]] = m[2].strip()
+        elif m := _SUBCLASS_LINE.match(ln):
+            labels[m[1]] = (m[2] or "").strip()
+    return labels
+
+
+def load_semantic(path: Path, words: list[str], labels: dict[str, str]) -> list[str | None]:
+    """Semantic class per deck word, in deck order. Only nouns and verbs have one: a word
+    the file does not list, or lists as null, is None. An unknown code raises."""
+    by_word = {}
+    for ln in path.read_text(encoding="utf-8").splitlines():
+        if ln.strip():
+            d = json.loads(ln)
+            code = d["sem"]
+            # A subclass has three parts; a bare class (`noun.body`) is a label, not a code.
+            if code is not None and (code.count(".") != 2 or code not in labels):
+                raise ValueError(f"unknown semantic class {code!r}: {d['word']}")
+            by_word[d["word"]] = code
+    return [by_word.get(w) for w in words]
+
+
+def used_semantic_labels(codes: list[str | None], labels: dict[str, str]) -> dict[str, str]:
+    """Labels of the codes a deck uses, and of their classes — what the quiz needs to
+    name its filter options, without the codes no word of this deck carries."""
+    used = {c for c in codes if c}
+    used |= {c.rsplit(".", 1)[0] for c in used}
+    return {c: labels[c] for c in sorted(used)}
+
+
 def assemble_artifact(
     rows: list[CuratedRow], cfg: dict, config_path: str, config_hash: str,
     cognates: list[str | None] | None = None,
@@ -482,7 +521,7 @@ def assemble_artifact(
         # German: inherited vs borrowed, parallel to `cognates`. Polish has none (borrowings only).
         art["cognate_kinds"] = cognate_kinds
     for key, values in (extras or {}).items():
-        # Further display-only arrays parallel to `items` (Chinese: pos, hsk, strokes).
+        # Further display-only arrays parallel to `items` (pos, hsk, strokes, semantic).
         assert len(values) == len(rows), f"{key}: {len(values)} values for {len(rows)} words"
         art[key] = values
     return art

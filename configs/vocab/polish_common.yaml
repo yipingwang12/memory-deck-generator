@@ -28,6 +28,9 @@ unmeasured: [proszę, dziękuję, przepraszam, słucham, znaczy]
 curated: polish_common.curated.jsonl   # source of truth for `build` (relative to this file)
 audit: polish_common.audit.jsonl       # per-word adjudication provenance
 cognates: polish_common.cognates.jsonl # English cognates (borrowings only) → artifact `cognates`; rules in polish_common.cognates.policy.md
+semantic: polish_common.semantic.jsonl # semantic class per noun/verb → artifact `semantic` + `semantic_labels`; rules + codes in semantic_classes.policy.md
+ipa: polish_common.ipa.tsv # IPA per word → artifact `ipa` + `ipa_source`; written by `deck-vocab --ipa` (Wiktionary via cache/kaikki_*)
+ipa_llm: polish_common.ipa_llm.jsonl # LLM IPA for words Wiktionary lacks (source `llm`)
 policy: configs/vocab/polish_common.policy.md
 artifact: vocab_polish_common.json
 config_path: manual/vocab_polish_common.yaml
