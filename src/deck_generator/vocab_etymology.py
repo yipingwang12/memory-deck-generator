@@ -66,6 +66,21 @@ def _clean_part(arg: str) -> str:
     return re.sub(r"<[^>]*>", "", arg).strip()
 
 
+def _mark_affixes(name: str, parts: list[str]) -> list[str]:
+    """Add the hyphen Wiktionary adds when it renders a bare affix.
+
+    `{{prefix|de|er|scheinen}}` stores the prefix as "er"; looked up bare, it is the
+    pronoun 'he'. prefix: the first part; suffix: the last; confix: both ends."""
+    out = list(parts)
+    if len(out) < 2:
+        return out
+    if name in ("prefix", "pre", "confix") and not out[0].endswith("-"):
+        out[0] += "-"
+    if name in ("suffix", "suf", "confix") and not out[-1].startswith("-"):
+        out[-1] = "-" + out[-1]
+    return out
+
+
 def template_analyses(templates: list[dict]) -> list[list[str]]:
     """Every part list Wiktionary's templates give, in order, without duplicates."""
     out: list[list[str]] = []
@@ -74,7 +89,7 @@ def template_analyses(templates: list[dict]) -> list[list[str]]:
         pos = [args[k] for k in sorted((k for k in args if k.isdigit()), key=int)]
         parts: list[str] = []
         if t.get("name") in _PART_TEMPLATES:
-            parts = [_clean_part(a) for a in pos[1:] if a]
+            parts = _mark_affixes(t["name"], [_clean_part(a) for a in pos[1:] if a])
         elif t.get("name") in ("ety", "etymon"):
             mode = None
             for a in pos[1:]:
