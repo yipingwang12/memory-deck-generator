@@ -278,7 +278,7 @@ to the verb through the measured shares.
 
 The quiz word table shows one short line under the gloss of each word that is **not** an
 English cognate: a cognate's `≈ English` line already gives the learner a hook, the other
-3,615 words had none.
+3,571 words had none (44 more marked cognate after the first pass, 2026-12-09).
 
 **What Wiktionary gives.** Of the 4,920 deck words, 4,861 have an etymology in the kaikki
 dump. About half name their parts (`af`/`surf` templates, or `:af` / `:deverbal` inside the
