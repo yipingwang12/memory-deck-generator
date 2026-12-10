@@ -324,3 +324,25 @@ empty. What differs from Polish:
   `-schaft ‘-ship’`, `-los ‘-less’`); linking elements (`-s-`, `-es-`, `-n-`) are left out.
 - Separable / inseparable / two-way prefix tables, and calques (`Zufall`, after Latin
   *accidēns*).
+
+## Turkish (2026-12-10)
+
+Same stages as German and Polish (`configs/vocab/turkish_common.*`), 4,815 words.
+
+- **Lemmas.** Wiktionary's Turkish form tables are thin, so the corpus decides: Stanza
+  `tr` (IMST models, `cache/stanza/tr`) tags 300,000 Leipzig `tur_news_2024_1M` sentences.
+  `lemma_headwords: true` keeps every tagger lemma in the lexicon even when no wanted surface
+  form reaches it. A verb lemma becomes its infinitive by vowel harmony (`gel` → `gelmek`,
+  `al` → `almak`); the copula `i-` alone is skipped; the first letter's dotted/dotless i is
+  taken from the token (`tr_lower`: I→ı, İ→i).
+- **Hint.** Verbs show the aorist (`v., aor. gider`), the one verb form a learner cannot
+  predict. Nouns show the accusative only when the stem changes (`noun, acc. rengi`).
+- **Policy.** `turkish_common.policy.md`: vowel-harmony variants of one clitic are one card
+  (`de` kept, `da` dropped), pronoun case forms dropped, light-verb nouns glossed with their
+  verb (`teşekkür` "thanks (teşekkür etmek: to thank)"), circumflex spellings (`hâl`).
+- **Cognates.** Borrowings with a recognisable English relative, including words English took
+  from Turkish (`yoğurt`, `köşk` → kiosk; `via` null). 805 words.
+- **Etymology.** Arabic borrowings give the three-letter root and Turkish relatives in Latin
+  transliteration; inherited words the Proto-Turkic form; language-reform coinages their parts
+  and, when known, the French word they echo (`örgüt`, 1935, organisation).
+- **IPA.** Wiktionary for 3,637 words, LLM for 1,178 (`turkish_common.ipa_llm.jsonl`).
