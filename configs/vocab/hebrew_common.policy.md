@@ -38,7 +38,7 @@ Format, one line, comma-separated:
 
 | Word kind | Hint | Example |
 |---|---|---|
-| noun | `<translit>, <gender>, pl. <plural>` | `séfer, m., pl. ספרים` |
+| noun | `<translit>, <gender>, pl. <plural translit>` | `séfer, m., pl. sfarím` |
 | noun, no plural given / mass | `<translit>, <gender>` | `avír, m.` |
 | noun, plural only | `<translit>, <gender> pl.` | `máyim, m. pl.` |
 | noun, both genders | `<translit>, m./f.` | `kól, m./f.` |
@@ -50,15 +50,25 @@ Format, one line, comma-separated:
 - **Transliteration**: Wiktionary's scheme — stress mark on the stressed vowel (`séfer`,
   `katáv`), `kh` for כ/ח, `ts` for צ, `'` for a pronounced ע/א between vowels or a vocal
   shva (`k'táv`). If you must write one, use that scheme and mark the stress.
-- **Plural**: unvocalized, in Hebrew script, as on the card (`pl. בתים`). Add one only for
-  a noun whose plural Wiktionary gives, or whose plural you are sure of; never invent an
-  irregular plural.
+- **Plural**: transliterated in the same scheme, with its stress mark (`báyit, m., pl.
+  batím`; `ishá, f., pl. nashím`; `yom, m., pl. yamím`). The proposed hint shows
+  Wiktionary's plural in Hebrew script (`pl. בתים`): **always rewrite it in Latin letters**,
+  reading it from that Hebrew plural, never from memory alone. Most plurals stress the last
+  syllable (-ím, -ót). Mark the vowel change the plural makes (séfer → sfarím, ir → arím):
+  that is why the hint carries it. Add a plural only for a noun whose plural Wiktionary
+  gives, or whose plural you are sure of; never invent an irregular plural.
 - **Gender**: `m.` / `f.` from Wiktionary. A noun in ־ה/־ת is usually feminine, but trust
   the input over the rule (לילה is m.).
 - **Binyan**: one of `pa'al`, `nif'al`, `pi'el`, `pu'al`, `hif'il`, `huf'al`, `hitpa'el`.
   Leave it out if neither the input nor certain knowledge gives it.
 
 ## Keep vs drop
+- **Keep acronyms that are ordinary words** (written with gershayim): `יו"ר` "chairman",
+  `מנכ"ל` "CEO; director general", `עו"ד` "lawyer", `נדל"ן` "real estate", `ש"ח` "shekel",
+  `ח"כ` "member of the Knesset", `בי"ח` "hospital". Hint: how it is **said**, in the same
+  scheme, with stress, then gender (`mankál, m., pl. mankalím`; `nadlán, m.`). When speakers
+  read it out as the full phrase, give the phrase (`עו"ד` → `orékh-dín, m.`). Never copy
+  Wiktionary's letter-by-letter romanization (`Yo.R.`, `O"D`, `K.M.Sh.`).
 - **Keep function words** with a short functional gloss, as in the Chinese deck:
   `של` "of; belonging to", `את` "(marks a definite direct object)", `לא` "not; no",
   `גם` "also", `כי` "because; that".
@@ -70,8 +80,9 @@ Format, one line, comma-separated:
   - the word ranks only because its forms coincide with a more common word's forms — check
     `evidence`: a low `share` of common forms whose `also` word is the real reading means
     the rank is borrowed;
-  - it is a proper noun, a place, a person, an abbreviation or acronym (`ארה"ב`, `צה"ל`),
-    a letter name, or a bound prefix or suffix;
+  - it is a proper noun, a place, a person, or an acronym of a name (`ארה"ב` USA, `צה"ל`
+    IDF), a letter name (`מ"ם`, `יו"ד`, `חי"ת`), a number written in letters (`ט"ו`,
+    `י"ט`), or a bound prefix or suffix;
   - it is an inflected form of another card that Wiktionary also files as a headword
     (a construct form, a possessed form, a conjugated verb form) and it has no meaning
     the base word does not give. Keep it when it does: `לפני` "before" (not "to the
@@ -116,7 +127,7 @@ Format, one line, comma-separated:
   when it would clash (`student`, `student (f.)`).
 
 ## Worked examples
-- `ספר` (séfer book / sapár barber / safár to count) → keep, `séfer, m., pl. ספרים` /
+- `ספר` (séfer book / sapár barber / safár to count) → keep, `séfer, m., pl. sfarím` /
   "book"; reason "séfer 'book' is the common reading; sapár, safár rarer".
 - `של` → `shel, prep.` / "of; belonging to".
 - `את` (prep et / pron at / noun et "shovel") → keep, `et, prep.` /

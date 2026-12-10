@@ -34,7 +34,7 @@ KAIKKI_LICENSE = (
     "CC-BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) — Wiktionary via kaikki.org"
 )
 # Bump when the parse changes, so a stale derived lexicon cache is not used.
-_LEXICON_VERSION = 9
+_LEXICON_VERSION = 10
 
 
 @dataclass(frozen=True)
@@ -80,6 +80,15 @@ _TR_AORIST = {"present", "singular", "third-person"}
 _TR_ACCUSATIVE = {"accusative", "definite"}
 _MAX_SENSES = 12
 _WORD = re.compile(r"[^\W\d_]+(?:-[^\W\d_]+)*")
+# Hebrew also writes acronyms with gershayim (יו"ר) and borrowed sounds with a geresh
+# (צ'יפס, ג'), both kept as ASCII by `he_norm`.
+_HE_WORD = re.compile(r"[^\W\d_]+(?:[-\"'][^\W\d_]+)*'?")
+
+
+def is_word(s: str, code: str) -> bool:
+    """True if surface `s` can be a card: letters, joined by hyphens (and in Hebrew by
+    gershayim or geresh)."""
+    return bool((_HE_WORD if code == "he" else _WORD).fullmatch(s))
 
 
 # Hebrew punctuation that wordfreq keeps apart from its ASCII look-alike: one form for joins.
@@ -130,6 +139,19 @@ def _he_refs(refs: list[dict]) -> list[dict]:
     return [{**r, "word": he_norm(r["word"])} for r in (plain or refs) if r.get("word")]
 
 
+_HE_QUOTED = re.compile(r"“([^”]+)”")
+
+
+def _he_phrase_meaning(refs: list[dict]) -> str | None:
+    """The quoted meaning of an abbreviated phrase (two or more words), else None."""
+    for r in refs:
+        word = he_norm(r.get("word") or "")
+        quoted = _HE_QUOTED.search(r.get("extra") or "")
+        if quoted and re.search(r"[\s\-\u05be]", word):
+            return quoted.group(1)
+    return None
+
+
 def _he_sense(s: dict) -> dict:
     """One Hebrew sense, rewritten for the generic parse.
 
@@ -137,10 +159,14 @@ def _he_sense(s: dict) -> dict:
     target: newspapers use the full modern spelling, so ספר is not a form of סיפר and
     הוא is not a form of היא. A form of a one-letter prefix (להם, of ל־) becomes a sense
     of its own: the prefix is no word to join. So does an alternative form of one (מן,
-    of מִ־). A "bare infinitive of …" sense is a verb form.
+    of מִ־). A "bare infinitive of …" sense is a verb form. An abbreviation of a phrase
+    (יו"ר, of יושב ראש) is a word of its own, glossed with the phrase's meaning.
     """
     s = dict(s)
     tags = set(s.get("tags") or ())
+    if "abbreviation" in tags and (meaning := _he_phrase_meaning(s.get("alt_of") or [])):
+        s["glosses"], s["alt_of"] = [meaning], []
+        tags -= {"alt-of"}
     old = tags & (_HE_OLD_SPELLING | _DROP_SENSE_TAGS)
     s["alt_of"] = [] if old else _he_refs(s.get("alt_of") or [])
     s["form_of"] = _he_refs(s.get("form_of") or [])
@@ -767,7 +793,7 @@ def _case_split_forms(
     forms: list[tuple[str, list[str], float]] = []
     uncased: dict[int, dict[str, set[str]]] = {}
     for s in surfaces:
-        if not _WORD.fullmatch(s):
+        if not is_word(s, spec.code):
             continue
         f = freq(s, spec.code)
         if s in measured:
