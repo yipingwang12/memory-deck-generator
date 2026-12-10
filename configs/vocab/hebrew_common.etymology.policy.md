@@ -34,6 +34,11 @@ script: the card already shows the script, and the line must be readable at a gl
 the deck's hint scheme (stress marks, `kh` for כ/ח, `ts` for צ). Glosses go in ‘curly single
 quotes’, 1–3 English words. Do not repeat the word or its deck gloss at the start of the line.
 
+**Spelling inside the line.** Hebrew words (relatives, parts) are written exactly as the
+deck's hints write them (`de'á`, `hoda'á`, `k` for ק as well as כ). Only a **root** uses `ʿ`
+for ע and `ʾ` for א (`y-d-ʿ`). Ignore evidence that belongs to another word with the same
+spelling (Wiktionary's "English cider" under סידר): describe the card's word only.
+
 ## The kinds, and how to write each
 
 **`inherited`** — a native Hebrew word. Hebrew builds most words from a **three-letter root**
@@ -79,6 +84,9 @@ word in Latin letters, with its meaning when it differs from the deck gloss:
 - `← Persian pardés ‘enclosed garden’`
 
 At most two steps of the chain.
+
+Never mention an unrelated root that only looks the same. A root with no meaning you know
+and no relative is no help: use `none` rather than `root k-v-r` alone.
 
 **`none`** — nothing worth showing: no evidence, and you know no reliable etymology.
 `ety: null, src: null`. Never invent a root, a relative or a coiner; write "perhaps" for a
