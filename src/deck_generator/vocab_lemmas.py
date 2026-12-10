@@ -10,7 +10,9 @@ headwords; wordfreq still gives the frequencies.
 German uses spaCy (`de_core_news_md`, with the parser, to join a separable particle
 to its verb: *fängt … an* → *anfangen*). Polish uses Stanza (`pl`, PDB models):
 spaCy's Polish lemmatiser fails on capitalised forms and cannot tell *lata* (flies)
-from *lata* (years). Both are optional dependencies, imported only to tag.
+from *lata* (years). Turkish uses Stanza (`tr`, IMST models): it gives a verb's stem
+(*gel*), which becomes the Wiktionary infinitive (*gelmek*), and surfaces are lowercased
+the Turkish way (I → ı, İ → i). Both are optional dependencies, imported only to tag.
 
 Each row also keeps the tagger's universal POS, so the mapping can tell a form that is
 its own headword (*später*, an adverb; the tagger gives *spät*) from a form of another
@@ -113,6 +115,42 @@ def _batches(texts: Iterable[str], size: int) -> Iterator[list[str]]:
         yield batch
 
 
+_TR_LOWER = str.maketrans({"I": "ı", "İ": "i"})
+_TR_FRONT = set("eiöü")
+_TR_VOWELS = set("aıoueiöü")
+
+
+def tr_lower(text: str) -> str:
+    """Lowercase Turkish text: I → ı and İ → i (Python's `lower` gives i and i̇)."""
+    return text.translate(_TR_LOWER).lower()
+
+
+def _tr_infinitive(stem: str) -> str:
+    """Verb stem → Wiktionary headword: -mek after a front last vowel, else -mak."""
+    last = next((c for c in reversed(stem) if c in _TR_VOWELS), "a")
+    return stem + ("mek" if last in _TR_FRONT else "mak")
+
+
+def tr_token_lemma(tok) -> str | None:
+    """Lemma of one Stanza Turkish token, as a Wiktionary headword.
+
+    A copula suffix (kitap + tır) gives the main word; the copula alone (idi) is skipped.
+    A verb stem gets the infinitive, as does the auxiliary *ol*. A capitalised surface
+    corrects the lemma's first i: Stanza lowercases *Işıklar* to *işık*.
+    """
+    if all(w.upos in _SKIP_UPOS for w in tok.words):
+        return None
+    w = _pl_main_word(tok)
+    lemma, first = w.lemma, tr_lower(tok.text[:1])
+    if not lemma or (w.upos == "AUX" and lemma == "i"):
+        return None
+    if lemma[:1] in ("i", "ı") and first in ("i", "ı"):
+        lemma = first + lemma[1:]
+    if w.upos == "VERB" or (w.upos == "AUX" and lemma == "ol"):
+        return _tr_infinitive(lemma)
+    return lemma
+
+
 def _pl_rows(texts: Iterable[str], model_dir: Path) -> Iterator[Row]:
     import stanza
     nlp = stanza.Pipeline("pl", processors=_STANZA_PROCESSORS, dir=str(model_dir),
@@ -121,6 +159,16 @@ def _pl_rows(texts: Iterable[str], model_dir: Path) -> Iterator[Row]:
         for sent in nlp("\n\n".join(batch)).sentences:
             for tok in sent.tokens:
                 yield tok.text, pl_token_lemma(tok), _pl_main_word(tok).upos
+
+
+def _tr_rows(texts: Iterable[str], model_dir: Path) -> Iterator[Row]:
+    import stanza
+    nlp = stanza.Pipeline("tr", processors=_STANZA_PROCESSORS, dir=str(model_dir),
+                          download_method=None, tokenize_no_ssplit=True, verbose=False)
+    for batch in _batches(texts, _BATCH):
+        for sent in nlp("\n\n".join(batch)).sentences:
+            for tok in sent.tokens:
+                yield tr_lower(tok.text), tr_token_lemma(tok), _pl_main_word(tok).upos
 
 
 def tag_corpus(
@@ -135,6 +183,10 @@ def tag_corpus(
         if model_dir is None:
             raise ValueError("Polish tagging needs the Stanza model_dir")
         return count_tokens(_pl_rows(texts, model_dir))
+    if lang == "tr":
+        if model_dir is None:
+            raise ValueError("Turkish tagging needs the Stanza model_dir")
+        return count_tokens(_tr_rows(texts, model_dir))
     raise ValueError(f"no tagger for language {lang!r}")
 
 
@@ -158,3 +210,8 @@ def read_counts(path: Path) -> dict[str, dict[tuple[str, str], int]]:
             by = out.setdefault(s, {})
             by[(lem, pos)] = by.get((lem, pos), 0) + int(n)
     return out
+
+
+def count_lemmas(counts: dict[str, dict[tuple[str, str], int]]) -> set[str]:
+    """Every lemma in `read_counts` output: the tagger's headwords for `load_lexicon`."""
+    return {lem for by in counts.values() for lem, _pos in by}

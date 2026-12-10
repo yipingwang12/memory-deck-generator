@@ -1,4 +1,4 @@
-"""Inflected-language vocab decks (German, Polish) from Wiktionary via kaikki.org.
+"""Inflected-language vocab decks (German, Polish, Turkish) from Wiktionary via kaikki.org.
 
 Pipeline (see docs/design/vocab-pipeline.md, "Inflected languages"):
   wordfreq surface forms  →  lemmas (kaikki form index)  →  summed lemma frequency
@@ -33,7 +33,7 @@ KAIKKI_LICENSE = (
     "CC-BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) — Wiktionary via kaikki.org"
 )
 # Bump when the parse changes, so a stale derived lexicon cache is not used.
-_LEXICON_VERSION = 6
+_LEXICON_VERSION = 7
 
 
 @dataclass(frozen=True)
@@ -52,7 +52,8 @@ class LangSpec:
         return _ROOT / "cache" / f"kaikki_{self.code}" / f"kaikki.org-dictionary-{self.name}.jsonl.gz"
 
 
-LANGS = {"de": LangSpec("de", "German"), "pl": LangSpec("pl", "Polish")}
+LANGS = {"de": LangSpec("de", "German"), "pl": LangSpec("pl", "Polish"),
+         "tr": LangSpec("tr", "Turkish")}
 
 KEEP_POS = {
     "noun", "verb", "adj", "adv", "pron", "det", "article", "prep", "postp", "conj",
@@ -73,6 +74,9 @@ _META_FORM_TAGS = {"table-tags", "inflection-template", "class", "auxiliary"}
 _DROP_SENSE_TAGS = {"obsolete", "archaic", "dated", "dialectal", "Middle", "Old", "historical"}
 _GENDERS = {"masculine": "m", "feminine": "f", "neuter": "n"}
 _DE_ARTICLE = {"m": "der", "f": "die", "n": "das"}
+# Turkish head forms: Wiktionary tags the aorist (gider) as present third-person singular.
+_TR_AORIST = {"present", "singular", "third-person"}
+_TR_ACCUSATIVE = {"accusative", "definite"}
 _MAX_SENSES = 12
 _WORD = re.compile(r"[^\W\d_]+(?:-[^\W\d_]+)*")
 
@@ -96,7 +100,9 @@ class Lexicon:
     """Lemma data + a surface-form index, limited to the wanted surface forms.
 
     `parts`: lemma word → one dict per part of speech
-    (`pos`, `glosses`, `gender`, `plural`, `plural_only`, `aspect`, `partner`).
+    (`pos`, `glosses`, `gender`, `plural`, `plural_only`, `aspect`, `partner`,
+    `aorist`, `accusative`; Turkish head forms, the accusative only when its stem
+    changes: renk → rengi, not göz → gözü).
     `forms`: lowercase surface form → lemma words it can be a form of.
     """
     parts: dict[str, list[dict]]
@@ -130,20 +136,26 @@ def _new_part(entry: dict, senses: list[dict]) -> dict:
     tags = set(senses[0].get("tags") or ())
     gender = next((g for t, g in _GENDERS.items() if t in tags), None)
     aspect = "impf" if "imperfective" in tags else "pf" if "perfective" in tags else None
-    plural = partner = None
+    plural = partner = aorist = accusative = None
     for f in entry.get("forms") or ():
         if "source" in f:
             continue
         ftags = set(f.get("tags") or ())
         if ftags == {"plural"} and plural is None:
             plural = f["form"]
+        if ftags == _TR_AORIST and aorist is None:
+            aorist = f["form"]
+        if (ftags == _TR_ACCUSATIVE and accusative is None
+                and not f["form"].startswith(entry["word"])):
+            accusative = f["form"]
         if aspect == "impf" and ftags == {"perfective"} and partner is None:
             partner = f["form"]
         if aspect == "pf" and ftags == {"imperfective"} and partner is None:
             partner = f["form"]
     plural_only = gender is None and "plural" in tags and "singular" not in tags
     return {"pos": entry["pos"], "glosses": [], "gender": gender, "plural": plural,
-            "plural_only": plural_only, "aspect": aspect, "partner": partner}
+            "plural_only": plural_only, "aspect": aspect, "partner": partner,
+            "aorist": aorist, "accusative": accusative}
 
 
 def _merge_part(parts: list[dict], new: dict, senses: list[dict]) -> None:
@@ -153,7 +165,7 @@ def _merge_part(parts: list[dict], new: dict, senses: list[dict]) -> None:
         parts.append(new)
         part = new
     else:
-        for k in ("gender", "plural", "plural_only", "aspect", "partner"):
+        for k in ("gender", "plural", "plural_only", "aspect", "partner", "aorist", "accusative"):
             part[k] = part[k] or new[k]
     for s in senses:
         g = " › ".join(s["glosses"])
@@ -191,8 +203,12 @@ def _iter_entries(path: Path) -> Iterable[dict]:
             yield json.loads(ln)
 
 
-def load_lexicon(path: Path, wanted: set[str]) -> Lexicon:
-    """Parse a kaikki extract. Keep forms whose lowercase is in `wanted`, and their lemmas."""
+def load_lexicon(path: Path, wanted: set[str], headwords: Iterable[str] = ()) -> Lexicon:
+    """Parse a kaikki extract. Keep forms whose lowercase is in `wanted`, and their lemmas.
+
+    `headwords` (tagger lemmas) are kept even when no wanted form reaches them: Turkish
+    tables list few of the agglutinated forms the tagger maps to a lemma.
+    """
     all_parts: dict[str, list[dict]] = {}
     forms: dict[str, set[str]] = defaultdict(set)
     for e in _iter_entries(path):
@@ -211,19 +227,27 @@ def load_lexicon(path: Path, wanted: set[str]) -> Lexicon:
         if word.lower() in wanted:
             forms[word.lower()].add(word)
     reachable = {w for ws in forms.values() for w in ws if w in all_parts}
+    reachable |= set(headwords) & all_parts.keys()
     return Lexicon(
         parts={w: all_parts[w] for w in sorted(reachable)},
         forms={f: sorted(ws & reachable) for f, ws in sorted(forms.items()) if ws & reachable},
     )
 
 
-def cached_lexicon(spec: LangSpec, wanted: set[str], surface_n: int) -> Lexicon:
-    """`load_lexicon` with a derived JSON cache beside the extract (a full parse takes minutes)."""
-    cache = spec.cache_path.parent / f"lexicon_n{surface_n}_v{_LEXICON_VERSION}.json"
+def cached_lexicon(
+    spec: LangSpec, wanted: set[str], surface_n: int, headwords: Iterable[str] = (),
+) -> Lexicon:
+    """`load_lexicon` with a derived JSON cache beside the extract (a full parse takes minutes).
+
+    With `headwords` the cache name gets `_hw<count>`, so a new count file re-parses.
+    """
+    headwords = sorted(set(headwords))
+    tag = f"_hw{len(headwords)}" if headwords else ""
+    cache = spec.cache_path.parent / f"lexicon_n{surface_n}_v{_LEXICON_VERSION}{tag}.json"
     if cache.exists():
         d = json.loads(cache.read_text(encoding="utf-8"))
         return Lexicon(d["parts"], d["forms"])
-    lex = load_lexicon(fetch_kaikki(spec), wanted)
+    lex = load_lexicon(fetch_kaikki(spec), wanted, headwords)
     cache.write_text(json.dumps({"parts": lex.parts, "forms": lex.forms}, ensure_ascii=False),
                      encoding="utf-8")
     return lex
@@ -334,7 +358,8 @@ def measured_shares(
 # --- hint -----------------------------------------------------------------------
 def make_hint(spec: LangSpec, part: dict) -> str:
     """The line shown below the word: article + plural (de noun), gender (pl noun),
-    plural-only mark, aspect + partner (pl verb), else a part-of-speech abbreviation."""
+    plural-only mark, aspect + partner (pl verb), aorist (tr verb), a changed accusative
+    stem (tr noun: renk → rengi), else a part-of-speech abbreviation."""
     pos, g = part["pos"], part.get("gender")
     if pos == "noun" and part.get("plural_only"):
         return "die (pl.)" if spec.code == "de" else "pl. only"
@@ -343,10 +368,23 @@ def make_hint(spec: LangSpec, part: dict) -> str:
         return f"{art}, pl. {part['plural']}" if part.get("plural") else art
     if pos == "noun" and g and spec.code == "pl":
         return f"{g}."
+    if spec.code == "tr":
+        return _tr_hint(part)
     if pos == "verb" and part.get("aspect"):
         a = f"{part['aspect']}."
         return f"{a} ↔ {part['partner']}" if part.get("partner") else a
     return _POS_ABBR.get(pos, pos)
+
+
+def _tr_hint(part: dict) -> str:
+    """Turkish hint: the aorist of a verb (its vowel is not predictable: gider, alır), and
+    the accusative of a noun whose stem changes in it (rengi, kalbi, şehri)."""
+    pos, abbr = part["pos"], _POS_ABBR.get(part["pos"], part["pos"])
+    if pos == "verb" and part.get("aorist"):
+        return f"{abbr}, aor. {part['aorist']}"
+    if pos == "noun" and part.get("accusative"):
+        return f"{abbr}, acc. {part['accusative']}"
+    return abbr
 
 
 # --- ranking + router -----------------------------------------------------------

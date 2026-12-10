@@ -3,24 +3,24 @@
 The deck is a **curated** artifact (``source: manual``): heavy lifting is done offline and
 committed as data, then ``build`` assembles the artifact deterministically (no network, no
 API key). The config's ``lang`` picks the source: ``zh`` (default) = wordfreq × CC-CEDICT;
-``de``/``pl`` = wordfreq × Wiktionary (kaikki.org), with inflected forms summed per lemma.
+``de``/``pl``/``tr`` = wordfreq × Wiktionary (kaikki.org), with inflected forms summed per lemma.
 
-- **tag-corpus** (``de``/``pl``): lemmatise a corpus sample → the ``lemma_counts`` file
+- **tag-corpus** (``de``/``pl``/``tr``): lemmatise a corpus sample → the ``lemma_counts`` file
   that ranking reads (surface → lemma counts in context). Needs spaCy/Stanza; run once.
 - **preview** (default): rank candidates, report the clean/needs-LLM split. No writes.
 - **curate**: write the needs-LLM chunk files for the audited adjudication pass. The pass
-  itself is external; for ``de``/``pl`` it writes ``chunk_NN.out.jsonl`` beside each chunk.
-- **review-clean** (``de``/``pl``): clean rows never reviewed → ``chunk_qa_NN.json``; the
+  itself is external; for ``de``/``pl``/``tr`` it writes ``chunk_NN.out.jsonl`` beside each chunk.
+- **review-clean** (``de``/``pl``/``tr``): clean rows never reviewed → ``chunk_qa_NN.json``; the
   reviewer writes only changed rows to ``chunk_qa_NN.out.jsonl``.
-- **merge** (``de``/``pl``): clean rows + adjudicated rows → the committed
+- **merge** (``de``/``pl``/``tr``): clean rows + adjudicated rows → the committed
   ``*.curated.jsonl`` + ``*.audit.jsonl``.
 
-Where a word's state lives (``de``/``pl``): the committed audit is the durable record of
+Where a word's state lives (``de``/``pl``/``tr``): the committed audit is the durable record of
 every adjudication, and the gitignored chunk outputs add to it — a newer adjudication of a
 word replaces an older one (see :func:`_adjudications`). A clean row nobody has reviewed
 is written with source ``kaikki-unreviewed``, so ``review-clean`` still queues it after a
 merge.
-- **etymology** (``de``/``pl``): evidence for each non-cognate word → chunk files for the
+- **etymology** (``de``/``pl``/``tr``): evidence for each non-cognate word → chunk files for the
   LLM pass; ``--etymology-merge`` folds ``chunk_NN.out.jsonl`` into the committed
   ``etymology`` file. See ``vocab_etymology``.
 - **build**: assemble the committed ``*.curated.jsonl`` into the deck artifact. Verifies
@@ -169,10 +169,15 @@ def _measured(cfg: dict, lex: vocab_kaikki.Lexicon) -> dict[str, dict[str, float
 
 
 def _kaikki_candidates(cfg: dict) -> list[vocab_kaikki.Candidate]:
-    """Lemma candidates for a ``de``/``pl`` config, ranked by summed form frequency."""
+    """Lemma candidates for a ``de``/``pl``/``tr`` config, ranked by summed form frequency.
+
+    With ``lemma_headwords`` the lexicon keeps every tagger lemma (Turkish).
+    """
     spec = vocab_kaikki.LANGS[cfg["lang"]]
     surfaces = top_n_list(spec.code, cfg["surface_n"])
-    lex = vocab_kaikki.cached_lexicon(spec, set(surfaces), cfg["surface_n"])
+    headwords = (vocab_lemmas.count_lemmas(vocab_lemmas.read_counts(Path(cfg["lemma_counts"])))
+                 if cfg.get("lemma_headwords") else ())
+    lex = vocab_kaikki.cached_lexicon(spec, set(surfaces), cfg["surface_n"], headwords)
     shares = None
     if cfg.get("case_counts"):
         non_noun = {s for s in surfaces
@@ -447,21 +452,21 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--out", type=Path, default=DEFAULT_DECKS_DIR)
     p.add_argument("--curate", action="store_true", help="prepare needs-LLM chunk files")
     p.add_argument("--merge", action="store_true",
-                   help="de/pl: clean rows + adjudicated chunk outputs → curated + audit JSONL")
+                   help="de/pl/tr: clean rows + adjudicated chunk outputs → curated + audit JSONL")
     p.add_argument("--build", action="store_true", help="assemble artifact from committed curated rows")
     p.add_argument("--tag-corpus", action="store_true",
-                   help="de/pl: lemmatise the corpus sample → lemma_counts file")
-    p.add_argument("--batch", help="de/pl --curate: name new chunks chunk_<batch>_NN")
+                   help="de/pl/tr: lemmatise the corpus sample → lemma_counts file")
+    p.add_argument("--batch", help="de/pl/tr --curate: name new chunks chunk_<batch>_NN")
     p.add_argument("--review-clean", action="store_true",
-                   help="de/pl: unreviewed clean rows → chunk_qa_NN.json review files")
+                   help="de/pl/tr: unreviewed clean rows → chunk_qa_NN.json review files")
     p.add_argument("--ipa", action="store_true",
-                   help="write the config's `ipa` file (zh: from pinyin; de/pl: Wiktionary + `ipa_llm`)")
+                   help="write the config's `ipa` file (zh: from pinyin; de/pl/tr: Wiktionary + `ipa_llm`)")
     p.add_argument("--strokes", action="store_true",
                    help="zh: write the config's `strokes` file from cache/unihan/Unihan.zip")
     p.add_argument("--etymology", action="store_true",
-                   help="de/pl: non-cognate words → etymology evidence chunk files")
+                   help="de/pl/tr: non-cognate words → etymology evidence chunk files")
     p.add_argument("--etymology-merge", action="store_true",
-                   help="de/pl: etymology chunk outputs → the config's `etymology` file")
+                   help="de/pl/tr: etymology chunk outputs → the config's `etymology` file")
     p.add_argument("--chunk", type=int, default=100)
     args = p.parse_args(argv)
 
@@ -469,10 +474,10 @@ def main(argv: list[str] | None = None) -> None:
     kaikki = cfg.get("lang", "zh") in vocab_kaikki.LANGS
     if args.tag_corpus:
         if not kaikki:
-            p.error("--tag-corpus is for de/pl configs")
+            p.error("--tag-corpus is for de/pl/tr configs")
         _tag_corpus(cfg)
     elif (args.etymology or args.etymology_merge) and not (kaikki and cfg.get("etymology")):
-        p.error("--etymology needs a de/pl config with an `etymology` key")
+        p.error("--etymology needs a de/pl/tr config with an `etymology` key")
     elif args.etymology:
         _etymology_chunks(cfg, curated, config_path, _chunk_dir(args.out, cfg) / "etymology",
                           args.chunk)
@@ -492,7 +497,7 @@ def main(argv: list[str] | None = None) -> None:
         _zh_list_merge(cfg, config_path, _chunk_dir(args.out, cfg))
     elif args.review_clean:
         if not kaikki:
-            p.error("--review-clean is for de/pl configs")
+            p.error("--review-clean is for de/pl/tr configs")
         _kaikki_review_clean(cfg, config_path, _chunk_dir(args.out, cfg), args.chunk)
     elif args.curate and kaikki:
         _kaikki_curate(cfg, config_path, _chunk_dir(args.out, cfg), args.chunk, args.batch)

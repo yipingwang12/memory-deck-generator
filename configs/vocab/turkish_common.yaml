@@ -1,0 +1,30 @@
+# Turkish — Common Words (word↔meaning matching deck)
+# Frequency-ranked lemmas: wordfreq surface forms summed per lemma via Wiktionary (kaikki.org).
+# The deck is `source: manual` (protected from the full-export clear + orchestrator sync);
+# `deck-vocab --build` assembles it deterministically from the committed curated rows.
+# See docs/design/vocab-pipeline.md, "Inflected languages" and "Turkish".
+lang: tr
+deck_name: "Turkish — Common Words"
+title: "Turkish — Common Words"
+group: "Vocabulary"
+order: 303
+target_n: 5000
+surface_n: 150000            # agglutination spreads a lemma over many surface forms
+# Lemma counts in context (gitignored cache): which lemma each form is, measured on a
+# lemmatised corpus sample (Stanza tr, IMST models, in model_dir). Wiktionary's Turkish
+# tables list few agglutinated forms, so these counts are the main form → lemma map.
+# Build with `deck-vocab --config <this> --tag-corpus`. Corpus (CC BY 4.0):
+#   curl -L https://downloads.wortschatz-leipzig.de/corpora/tur_news_2024_1M.tar.gz \
+#     | tar -xz -C cache/leipzig_tr '*-sentences.txt'
+lemma_corpus:
+  sentences: cache/leipzig_tr/tur_news_2024_1M/tur_news_2024_1M-sentences.txt
+  sample: 300000
+  model_dir: cache/stanza
+lemma_counts: cache/lemma_counts/tur_news_2024_1M.stanza_imst.v1.tsv
+lemma_headwords: true        # keep every tagger lemma Wiktionary has, even with no table form
+curated: turkish_common.curated.jsonl
+audit: turkish_common.audit.jsonl
+policy: configs/vocab/turkish_common.policy.md
+artifact: vocab_turkish_common.json
+config_path: manual/vocab_turkish_common.yaml
+license: "CC-BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) — Wiktionary via kaikki.org; ranking uses lemma counts from the Leipzig Corpora Collection (tur_news_2024_1M, CC BY 4.0; Goldhahn, Eckart & Quasthoff, LREC 2012)"
