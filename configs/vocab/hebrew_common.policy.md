@@ -57,6 +57,11 @@ Format, one line, comma-separated:
   syllable (-ím, -ót). Mark the vowel change the plural makes (séfer → sfarím, ir → arím):
   that is why the hint carries it. Add a plural only for a noun whose plural Wiktionary
   gives, or whose plural you are sure of; never invent an irregular plural.
+  - Body parts and time words that pair use the **dual** speakers say, even when
+    Wiktionary lists another plural: עין `áyin, f., pl. enáyim` (not eynót "springs"),
+    יד `yad, f., pl. yadáyim`, רגל `régel, f., pl. ragláyim`.
+  - **Leave the plural out** when speakers do not use it (אדם: people are `bney adám`,
+    never adamím) — write `adám, m.`.
 - **Gender**: `m.` / `f.` from Wiktionary. A noun in ־ה/־ת is usually feminine, but trust
   the input over the rule (לילה is m.).
 - **Binyan**: one of `pa'al`, `nif'al`, `pi'el`, `pu'al`, `hif'il`, `huf'al`, `hitpa'el`.
