@@ -1,4 +1,4 @@
-"""Inflected-language vocab decks (German, Polish, Turkish) from Wiktionary via kaikki.org.
+"""Inflected-language vocab decks (German, Polish, Turkish, Hebrew) from Wiktionary via kaikki.org.
 
 Pipeline (see docs/design/vocab-pipeline.md, "Inflected languages"):
   wordfreq surface forms  →  lemmas (kaikki form index)  →  summed lemma frequency
@@ -18,6 +18,7 @@ import gzip
 import json
 import re
 import shutil
+import unicodedata
 import urllib.request
 from collections import defaultdict
 from dataclasses import dataclass, field
@@ -33,7 +34,7 @@ KAIKKI_LICENSE = (
     "CC-BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) — Wiktionary via kaikki.org"
 )
 # Bump when the parse changes, so a stale derived lexicon cache is not used.
-_LEXICON_VERSION = 7
+_LEXICON_VERSION = 9
 
 
 @dataclass(frozen=True)
@@ -53,7 +54,7 @@ class LangSpec:
 
 
 LANGS = {"de": LangSpec("de", "German"), "pl": LangSpec("pl", "Polish"),
-         "tr": LangSpec("tr", "Turkish")}
+         "tr": LangSpec("tr", "Turkish"), "he": LangSpec("he", "Hebrew")}
 
 KEEP_POS = {
     "noun", "verb", "adj", "adv", "pron", "det", "article", "prep", "postp", "conj",
@@ -81,6 +82,145 @@ _MAX_SENSES = 12
 _WORD = re.compile(r"[^\W\d_]+(?:-[^\W\d_]+)*")
 
 
+# Hebrew punctuation that wordfreq keeps apart from its ASCII look-alike: one form for joins.
+_HE_PUNCT = str.maketrans({"\u05f4": '"', "\u05f3": "'"})
+_HE_MAQAF = "\u05be-"
+
+
+def he_norm(text: str) -> str:
+    """One Hebrew spelling for every join (wordfreq surface, kaikki form, Stanza lemma).
+
+    NFKC, then remove the marks (niqqud, dagesh, cantillation), as wordfreq does. Gershayim
+    and geresh become ASCII " and ' (wordfreq keeps both kinds). A maqaf or hyphen at
+    either end goes (kaikki writes construct forms as כְּתַב־). Final letters stay.
+    """
+    text = unicodedata.normalize("NFKC", text)
+    text = "".join(c for c in text if unicodedata.category(c) != "Mn")
+    return text.translate(_HE_PUNCT).strip(_HE_MAQAF).lower()
+
+
+_HE_BINYANIM = {"pa": "pa'al", "ni": "nif'al", "nif": "nif'al", "pi": "pi'el", "pu": "pu'al",
+                "hi": "hif'il", "hif": "hif'il", "hu": "huf'al", "huf": "huf'al",
+                "ho": "huf'al", "hof": "huf'al", "hit": "hitpa'el"}
+# A modern transliteration: Latin letters, acute stress marks, apostrophe, hyphen.
+_HE_MODERN_TR = re.compile(r"[a-záéíóú' -]+")
+# A sense that is a verb form though Wiktionary does not tag it form-of.
+_HE_FORM_GLOSS = re.compile(r"^bare infinitive\b")
+# Sense tags of a spelling that modern newspapers do not use.
+_HE_OLD_SPELLING = {"misspelling", "Biblical", "Biblical-Hebrew"}
+_HE_GENDERS = {("masculine",): "m", ("feminine",): "f", ("feminine", "masculine"): "mf"}
+
+
+def _he_has_marks(text: str) -> bool:
+    return any(unicodedata.category(c) == "Mn" for c in text)
+
+
+def _he_form(f: dict) -> str:
+    """The unpointed spelling of a kaikki Hebrew form: its link target, else the form
+    with its marks removed (the link target is Wiktionary's full spelling)."""
+    if f.get("links"):
+        return he_norm(f["links"][0][1].split("#")[0])
+    return he_norm(f["form"])
+
+
+def _he_refs(refs: list[dict]) -> list[dict]:
+    """Form-of/alt-of targets, normalised. When a sense names a target both unpointed
+    and pointed (דיבר / דִּבֵּר), the unpointed one is the page title."""
+    plain = [r for r in refs if r.get("word") and not _he_has_marks(r["word"])]
+    return [{**r, "word": he_norm(r["word"])} for r in (plain or refs) if r.get("word")]
+
+
+def _he_sense(s: dict) -> dict:
+    """One Hebrew sense, rewritten for the generic parse.
+
+    A defective spelling ("misspelling" tag) or an archaic or Biblical one loses its
+    target: newspapers use the full modern spelling, so ספר is not a form of סיפר and
+    הוא is not a form of היא. A form of a one-letter prefix (להם, of ל־) becomes a sense
+    of its own: the prefix is no word to join. So does an alternative form of one (מן,
+    of מִ־). A "bare infinitive of …" sense is a verb form.
+    """
+    s = dict(s)
+    tags = set(s.get("tags") or ())
+    old = tags & (_HE_OLD_SPELLING | _DROP_SENSE_TAGS)
+    s["alt_of"] = [] if old else _he_refs(s.get("alt_of") or [])
+    s["form_of"] = _he_refs(s.get("form_of") or [])
+    for key, tag in (("form_of", "form-of"), ("alt_of", "alt-of")):
+        if s[key] and all(len(r["word"]) == 1 for r in s[key]):
+            s[key] = []
+            tags -= {tag}
+    s["tags"] = sorted(tags)
+    if _HE_FORM_GLOSS.match((s.get("glosses") or [""])[0]):
+        s["tags"].append("form-of")
+    return s
+
+
+def _he_table_form(f: dict, pos: str) -> bool:
+    """A table form the form index can use.
+
+    A pointed form with no link is left out: without its marks it is a defective
+    spelling (יְוַתֵּר → יותר, which is "more"). The table gives the full spelling as a
+    separate unpointed row. An "error-unrecognized-form" row is kept only for a verb,
+    where it is the infinitive (לכתוב).
+    """
+    tags = set(f.get("tags") or ())
+    if "error-unrecognized-form" in tags and pos != "verb":
+        return False
+    return bool(f.get("links")) or not _he_has_marks(f["form"])
+
+
+def _he_entry(e: dict) -> dict | None:
+    """A kaikki Hebrew entry with every spelling normalised; None for a one-letter title
+    (a letter name or a prefix, never a card). Table forms keep their tags. An entry
+    that can be no card (a proper noun, a root, a letter) joins no form to a target:
+    בית is not a form of the letter name בי״ת."""
+    word = he_norm(e["word"])
+    if len(word) <= 1:
+        return None
+    forms = []
+    for f in e.get("forms") or ():
+        tags = set(f.get("tags") or ())
+        if "romanization" in tags or _META_FORM_TAGS & tags:
+            forms.append(f)
+        elif "source" not in f or _he_table_form(f, e.get("pos")):
+            forms.append({**f, "form": _he_form(f)})
+    senses = [_he_sense(s) for s in e.get("senses") or ()]
+    if e.get("pos") not in KEEP_POS:
+        senses = [{**s, "form_of": [], "alt_of": []} for s in senses]
+    return {**e, "word": word, "forms": forms, "senses": senses}
+
+
+def _he_fields(entry: dict) -> dict:
+    """Hebrew part fields from the head forms: transliteration, gender, plural, binyan."""
+    translit = canon = plural = None
+    for f in entry.get("forms") or ():
+        tags = set(f.get("tags") or ())
+        if "source" in f:
+            continue
+        if "romanization" in tags and f["form"] != "-" and (
+                translit is None or (not _HE_MODERN_TR.fullmatch(translit)
+                                     and _HE_MODERN_TR.fullmatch(f["form"]))):
+            translit = f["form"]
+        if "canonical" in tags and canon is None:
+            canon = tags
+        if "plural" in tags and "canonical" not in tags and "construct" not in tags \
+                and entry["pos"] == "noun" and plural is None:
+            plural = f["form"]
+    canon = canon or set()
+    gender = _HE_GENDERS.get(tuple(sorted(canon & {"masculine", "feminine"})))
+    args = next((h.get("args") or {} for h in entry.get("head_templates") or ()), {})
+    binyan = _he_binyan(entry, args) if entry["pos"] == "verb" else None
+    return {"translit": translit, "gender": gender, "plural": plural,
+            "plural_only": "plural" in canon, "binyan": binyan}
+
+
+def _he_binyan(entry: dict, args: dict) -> str | None:
+    """The verb's binyan: the head template code, else a "construction-…" sense tag."""
+    if args.get("1") in _HE_BINYANIM:
+        return _HE_BINYANIM[args["1"]]
+    tags = (t for s in entry.get("senses") or () for t in s.get("tags") or ())
+    return next((t.split("-", 1)[1] for t in tags if t.startswith("construction-")), None)
+
+
 def fetch_kaikki(spec: LangSpec) -> Path:
     """Download the language's kaikki extract into the cache if absent. Returns its path."""
     dest = spec.cache_path
@@ -102,7 +242,7 @@ class Lexicon:
     `parts`: lemma word → one dict per part of speech
     (`pos`, `glosses`, `gender`, `plural`, `plural_only`, `aspect`, `partner`,
     `aorist`, `accusative`; Turkish head forms, the accusative only when its stem
-    changes: renk → rengi, not göz → gözü).
+    changes: renk → rengi, not göz → gözü; Hebrew `translit` and `binyan`).
     `forms`: lowercase surface form → lemma words it can be a form of.
     """
     parts: dict[str, list[dict]]
@@ -153,20 +293,29 @@ def _new_part(entry: dict, senses: list[dict]) -> dict:
         if aspect == "pf" and ftags == {"imperfective"} and partner is None:
             partner = f["form"]
     plural_only = gender is None and "plural" in tags and "singular" not in tags
-    return {"pos": entry["pos"], "glosses": [], "gender": gender, "plural": plural,
+    part = {"pos": entry["pos"], "glosses": [], "gender": gender, "plural": plural,
             "plural_only": plural_only, "aspect": aspect, "partner": partner,
             "aorist": aorist, "accusative": accusative}
+    if entry.get("lang_code") == "he":
+        part.update(_he_fields(entry))
+    return part
 
 
 def _merge_part(parts: list[dict], new: dict, senses: list[dict]) -> None:
-    """Add `senses` to the part with the same POS, or append `new` as a fresh part."""
-    part = next((p for p in parts if p["pos"] == new["pos"]), None)
+    """Add `senses` to the part with the same POS, or append `new` as a fresh part.
+
+    A Hebrew part is one reading: the same POS with another transliteration is a
+    homograph (סֵפֶר séfer "book", סַפָּר sapár "barber") and gets its own part.
+    """
+    part = next((p for p in parts if p["pos"] == new["pos"]
+                 and p.get("translit") == new.get("translit")), None)
     if part is None:
         parts.append(new)
         part = new
     else:
-        for k in ("gender", "plural", "plural_only", "aspect", "partner", "aorist", "accusative"):
-            part[k] = part[k] or new[k]
+        for k in ("gender", "plural", "plural_only", "aspect", "partner", "aorist", "accusative",
+                  "binyan"):
+            part[k] = part.get(k) or new.get(k)
     for s in senses:
         g = " › ".join(s["glosses"])
         if g not in part["glosses"] and len(part["glosses"]) < _MAX_SENSES:
@@ -212,6 +361,8 @@ def load_lexicon(path: Path, wanted: set[str], headwords: Iterable[str] = ()) ->
     all_parts: dict[str, list[dict]] = {}
     forms: dict[str, set[str]] = defaultdict(set)
     for e in _iter_entries(path):
+        if e.get("lang_code") == "he" and (e := _he_entry(e)) is None:
+            continue
         word, pos = e.get("word"), e.get("pos")
         if not word or " " in word:
             continue
@@ -329,6 +480,7 @@ def _headword(lex: Lexicon, surface: str, lemma: str, upos: str) -> str | None:
 def measured_shares(
     counts: dict[str, dict[tuple[str, str], int]], lex: Lexicon,
     min_count: int = 20, min_matched: float = 0.5, unmeasured: Iterable[str] = (),
+    min_count_unlisted: int | None = None,
 ) -> dict[str, dict[str, float]]:
     """Surface → kaikki headword → share of its corpus uses, from tagger (lemma, POS) counts.
 
@@ -337,6 +489,10 @@ def measured_shares(
     disagrees with the lexicon: names, foreign words, lemmatiser errors), and when it is
     in `unmeasured`: a verb form used mostly as a formula (proszę "please", tagged as
     prosić "to ask"), which the tagger cannot tell from the verb.
+
+    `min_count_unlisted` lowers `min_count` for a surface the lexicon lists under no
+    lemma (a Hebrew token with a prefix clitic): without the tagger it is lost, so a
+    few uses are still the best evidence.
     """
     out: dict[str, dict[str, float]] = {}
     skip = set(unmeasured)
@@ -349,7 +505,9 @@ def measured_shares(
             if (w := _headword(lex, s, lemma, upos)) is not None:
                 matched[w] += n
         n_matched = sum(matched.values())
-        if n_matched < min_count or n_matched < min_matched * total:
+        floor = (min_count_unlisted if min_count_unlisted is not None
+                 and not lex.lemmas_for(s) else min_count)
+        if n_matched < floor or n_matched < min_matched * total:
             continue
         out[s] = {w: n / n_matched for w, n in sorted(matched.items())}
     return out
@@ -361,6 +519,8 @@ def make_hint(spec: LangSpec, part: dict) -> str:
     plural-only mark, aspect + partner (pl verb), aorist (tr verb), a changed accusative
     stem (tr noun: renk → rengi), else a part-of-speech abbreviation."""
     pos, g = part["pos"], part.get("gender")
+    if spec.code == "he":
+        return _he_hint(part)
     if pos == "noun" and part.get("plural_only"):
         return "die (pl.)" if spec.code == "de" else "pl. only"
     if pos == "noun" and g and spec.code == "de":
@@ -385,6 +545,103 @@ def _tr_hint(part: dict) -> str:
     if pos == "noun" and part.get("accusative"):
         return f"{abbr}, acc. {part['accusative']}"
     return abbr
+
+
+_HE_GENDER_HINT = {"m": "m.", "f": "f.", "mf": "m./f."}
+
+
+def _he_hint(part: dict) -> str:
+    """Hebrew hint: the transliteration (the card has no vowel marks), then the gender
+    and unpointed plural of a noun, the binyan of a verb, else the POS abbreviation:
+    `séfer, m., pl. ספרים`, `safár, v. (pa'al)`, `gadól, adj.`."""
+    pos, abbr = part["pos"], _POS_ABBR.get(part["pos"], part["pos"])
+    g = _HE_GENDER_HINT.get(part.get("gender") or "")
+    if pos == "noun" and g and part.get("plural_only"):
+        info = f"{g} pl."
+    elif pos == "noun" and g:
+        info = f"{g}, pl. {part['plural']}" if part.get("plural") else g
+    elif pos == "verb" and part.get("binyan"):
+        info = f"{abbr} ({part['binyan']})"
+    else:
+        info = abbr
+    return f"{part['translit']}, {info}" if part.get("translit") else info
+
+
+def he_surfaces(
+    surfaces: Iterable[str], freq: Callable[[str, str], float] = word_frequency,
+) -> tuple[list[str], Callable[[str, str], float]]:
+    """wordfreq Hebrew surfaces, normalised with `he_norm` and merged in rank order.
+
+    Returns the merged surfaces and a frequency function that adds the frequencies of
+    every raw spelling of a surface (צה"ל + צה״ל).
+    """
+    total: dict[str, float] = {}
+    for s in surfaces:
+        n = he_norm(s)
+        total[n] = total.get(n, 0.0) + freq(s, "he")
+    return list(total), lambda s, _lang: total.get(s, 0.0)
+
+
+def he_respell_counts(
+    counts: dict[str, dict[tuple[str, str], int]], lex: Lexicon,
+) -> dict[str, dict[tuple[str, str], int]]:
+    """Tagger lemmas in another spelling → the Wiktionary headword.
+
+    A lemma that is no headword moves to:
+    1. the one headword it is a form of (Stanza's כול → כל, an excessive spelling);
+    2. else the one headword of the surface itself that differs from it by one mater
+       lectionis (Stanza's defective יכל → יכול). Only the surface's own headwords are
+       candidates: בהן "in them" is one vav from בוהן "thumb", but no form of it.
+    Other lemmas stay as they are.
+    """
+    out: dict[str, dict[tuple[str, str], int]] = {}
+    for s, by in counts.items():
+        new: dict[tuple[str, str], int] = {}
+        for (lem, pos), n in by.items():
+            key = (_he_respelled(lem, s, lex), pos)
+            new[key] = new.get(key, 0) + n
+        out[s] = new
+    return out
+
+
+def he_drop_proper(
+    measured: dict[str, dict[str, float]], counts: dict[str, dict[tuple[str, str], int]],
+) -> dict[str, dict[str, float]]:
+    """Scale each measured surface's shares by its share of non-PROPN uses.
+
+    A proper-noun use (תל in תל אביב, בית in בית שמש) is no use of the common word, and
+    proper nouns are no cards. The scaled shares sum to less than 1, so `rank_lemmas`
+    gives the headwords only the common-word part of the frequency.
+    """
+    out = {}
+    for s, shares in measured.items():
+        by = counts.get(s, {})
+        total = sum(by.values())
+        proper = sum(n for (_lem, pos), n in by.items() if pos == "PROPN")
+        keep = 1 - proper / total if total else 1.0
+        out[s] = {w: p * keep for w, p in shares.items()}
+    return out
+
+
+def _he_respelled(lemma: str, surface: str, lex: Lexicon) -> str:
+    """The headword for tagger `lemma` of `surface` (see `he_respell_counts`)."""
+    if lemma in lex.parts:
+        return lemma
+    ws = lex.lemmas_for(lemma)
+    if len(ws) == 1:
+        return ws[0]
+    own = [w for w in lex.lemmas_for(surface) if he_mater_variant(w, lemma)]
+    return own[0] if len(own) == 1 else lemma
+
+
+def he_mater_variant(a: str, b: str) -> bool:
+    """True when `a` and `b` differ by one ו or י after the first letter: the full and
+    the defective spelling of one word (יכול / יכל, לעיתים / לעתים)."""
+    if abs(len(a) - len(b)) != 1:
+        return False
+    long, short = (a, b) if len(a) > len(b) else (b, a)
+    return any(long[i] in "וי" and long[:i] + long[i + 1:] == short
+               for i in range(1, len(long) - 1))
 
 
 # --- ranking + router -----------------------------------------------------------

@@ -37,7 +37,7 @@ from pathlib import Path
 import yaml
 
 from .deck_export import DEFAULT_DECKS_DIR, config_hash
-from wordfreq import top_n_list
+from wordfreq import top_n_list, word_frequency
 
 from . import vocab, vocab_etymology, vocab_ipa, vocab_kaikki, vocab_lemmas
 
@@ -164,17 +164,37 @@ def _measured(cfg: dict, lex: vocab_kaikki.Lexicon) -> dict[str, dict[str, float
     path = Path(cfg["lemma_counts"])
     if not path.exists():
         raise SystemExit(f"error: {path} is missing; run `deck-vocab --tag-corpus` first")
-    return vocab_kaikki.measured_shares(vocab_lemmas.read_counts(path), lex,
-                                        unmeasured=cfg.get("unmeasured", ()))
+    counts = vocab_lemmas.read_counts(path)
+    if cfg["lang"] == "he":
+        counts = vocab_kaikki.he_respell_counts(counts, lex)
+    measured = vocab_kaikki.measured_shares(
+        counts, lex, unmeasured=cfg.get("unmeasured", ()),
+        min_count_unlisted=cfg.get("measured_min_count_unlisted"))
+    if cfg["lang"] == "he":
+        measured = vocab_kaikki.he_drop_proper(measured, counts)
+    return measured
+
+
+def _surfaces(spec: vocab_kaikki.LangSpec, n: int):
+    """The top `n` wordfreq surfaces and their frequency function.
+
+    Hebrew surfaces are normalised and merged (``he_surfaces``): wordfreq keeps
+    gershayim and the ASCII double quote apart.
+    """
+    surfaces = top_n_list(spec.code, n)
+    if spec.code == "he":
+        return vocab_kaikki.he_surfaces(surfaces)
+    return surfaces, word_frequency
 
 
 def _kaikki_candidates(cfg: dict) -> list[vocab_kaikki.Candidate]:
     """Lemma candidates for a ``de``/``pl``/``tr`` config, ranked by summed form frequency.
+    Hebrew (``he``) takes this path too, with its own surface normalisation.
 
-    With ``lemma_headwords`` the lexicon keeps every tagger lemma (Turkish).
+    With ``lemma_headwords`` the lexicon keeps every tagger lemma (Turkish, Hebrew).
     """
     spec = vocab_kaikki.LANGS[cfg["lang"]]
-    surfaces = top_n_list(spec.code, cfg["surface_n"])
+    surfaces, freq = _surfaces(spec, cfg["surface_n"])
     headwords = (vocab_lemmas.count_lemmas(vocab_lemmas.read_counts(Path(cfg["lemma_counts"])))
                  if cfg.get("lemma_headwords") else ())
     lex = vocab_kaikki.cached_lexicon(spec, set(surfaces), cfg["surface_n"], headwords)
@@ -183,8 +203,8 @@ def _kaikki_candidates(cfg: dict) -> list[vocab_kaikki.Candidate]:
         non_noun = {s for s in surfaces
                     if (ls := lex.lemmas_for(s)) and not any(w[:1].isupper() for w in ls)}
         shares = vocab_kaikki.case_shares(Path(cfg["case_counts"]), non_noun)
-    return vocab_kaikki.rank_lemmas(lex, spec, surfaces, cfg["target_n"], case_shares=shares,
-                                    measured=_measured(cfg, lex))
+    return vocab_kaikki.rank_lemmas(lex, spec, surfaces, cfg["target_n"], freq=freq,
+                                    case_shares=shares, measured=_measured(cfg, lex))
 
 
 def _kaikki_preview(cfg: dict) -> None:

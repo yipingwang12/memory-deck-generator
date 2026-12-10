@@ -12,7 +12,10 @@ to its verb: *fängt … an* → *anfangen*). Polish uses Stanza (`pl`, PDB mode
 spaCy's Polish lemmatiser fails on capitalised forms and cannot tell *lata* (flies)
 from *lata* (years). Turkish uses Stanza (`tr`, IMST models): it gives a verb's stem
 (*gel*), which becomes the Wiktionary infinitive (*gelmek*), and surfaces are lowercased
-the Turkish way (I → ı, İ → i). Both are optional dependencies, imported only to tag.
+the Turkish way (I → ı, İ → i). Hebrew uses Stanza (`he`, combined models): its MWT
+processor splits the prefix clitics (ו ה ב ל מ ש כ) and the pronoun suffixes off a
+token, and the token counts for its content word (*בבית* → *בית*). Both are optional
+dependencies, imported only to tag.
 
 Each row also keeps the tagger's universal POS, so the mapping can tell a form that is
 its own headword (*später*, an adverb; the tagger gives *spät*) from a form of another
@@ -23,6 +26,8 @@ from __future__ import annotations
 from collections import Counter
 from pathlib import Path
 from typing import Iterable, Iterator
+
+from .vocab_kaikki import he_norm
 
 _SKIP_UPOS = {"PUNCT", "SYM", "NUM", "X"}
 _FORMAL_UPOS = {"PRON", "DET"}
@@ -151,6 +156,45 @@ def tr_token_lemma(tok) -> str | None:
     return lemma
 
 
+# Hebrew prefix clitics as Stanza splits them off a token.
+_HE_PREFIXES = {"ו", "ש", "ה", "ב", "ל", "מ", "כ", "כש", "מש", "לכש"}
+# A pronoun after a word of these POS is a free word, not a suffix (ואני, שהוא, הזה).
+_HE_FREE_AFTER = {"CCONJ", "SCONJ", "DET"}
+
+
+def _he_split(words: list) -> tuple[list, list, bool]:
+    """Split Stanza Hebrew MWT words into (prefix clitics, rest, has a pronoun suffix)."""
+    suffix = (len(words) > 1 and words[-1].upos == "PRON"
+              and words[-2].upos not in _HE_FREE_AFTER)
+    rest = words[:-1] if suffix else list(words)
+    prefixes = []
+    while len(rest) > 1 and rest[0].text in _HE_PREFIXES:
+        prefixes.append(rest.pop(0))
+    return prefixes, rest, suffix
+
+
+def he_token_lemma(tok) -> str | None:
+    """Lemma of one Stanza Hebrew token: the lemma of its content word, normalised.
+
+    Prefix clitics (ו ה ב ל מ ש כ) and a pronoun suffix (ביתו, שלה) are dropped. A
+    one-letter preposition with a suffix (להם, לנו, בו) has no word of its own to go to,
+    so the inflected form is the headword. A free pronoun keeps its spelling: Stanza
+    gives הוא for every personal pronoun. A bare prefix (ב in ב-2020) is skipped.
+    """
+    if all(w.upos in _SKIP_UPOS for w in tok.words):
+        return None
+    prefixes, rest, suffix = _he_split(tok.words)
+    host = rest[0]
+    if host.upos in _SKIP_UPOS:
+        return None
+    if suffix and len(host.text) == 1:
+        return he_norm(tok.text[len("".join(p.text for p in prefixes)):])
+    if host.text in _HE_PREFIXES and len(tok.words) == 1:
+        return None
+    lemma = host.text if host.upos == "PRON" else host.lemma
+    return he_norm(lemma) if lemma else None
+
+
 def _pl_rows(texts: Iterable[str], model_dir: Path) -> Iterator[Row]:
     import stanza
     nlp = stanza.Pipeline("pl", processors=_STANZA_PROCESSORS, dir=str(model_dir),
@@ -171,6 +215,17 @@ def _tr_rows(texts: Iterable[str], model_dir: Path) -> Iterator[Row]:
                 yield tr_lower(tok.text), tr_token_lemma(tok), _pl_main_word(tok).upos
 
 
+def _he_rows(texts: Iterable[str], model_dir: Path) -> Iterator[Row]:
+    import stanza
+    nlp = stanza.Pipeline("he", processors=_STANZA_PROCESSORS, dir=str(model_dir),
+                          download_method=None, tokenize_no_ssplit=True, verbose=False)
+    for batch in _batches(texts, _BATCH):
+        for sent in nlp("\n\n".join(batch)).sentences:
+            for tok in sent.tokens:
+                _pre, rest, _suf = _he_split(tok.words)
+                yield he_norm(tok.text), he_token_lemma(tok), rest[0].upos
+
+
 def tag_corpus(
     lang: str, sentences: Path, sample: int, skip_chars: str = "",
     model_dir: Path | None = None,
@@ -187,6 +242,10 @@ def tag_corpus(
         if model_dir is None:
             raise ValueError("Turkish tagging needs the Stanza model_dir")
         return count_tokens(_tr_rows(texts, model_dir))
+    if lang == "he":
+        if model_dir is None:
+            raise ValueError("Hebrew tagging needs the Stanza model_dir")
+        return count_tokens(_he_rows(texts, model_dir))
     raise ValueError(f"no tagger for language {lang!r}")
 
 

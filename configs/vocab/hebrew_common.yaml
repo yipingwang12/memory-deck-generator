@@ -1,0 +1,36 @@
+# Modern Hebrew — Common Words (word↔meaning matching deck)
+# Frequency-ranked lemmas: wordfreq surface forms summed per lemma via Wiktionary (kaikki.org).
+# The card word is the unvocalized spelling (no niqqud), as in newspapers; the hint
+# carries the transliteration. One card per spelling: the LLM pass picks the reading.
+# The deck is `source: manual` (protected from the full-export clear + orchestrator sync);
+# `deck-vocab --build` assembles it deterministically from the committed curated rows.
+# See docs/design/vocab-pipeline.md, "Inflected languages" and "Hebrew".
+lang: he
+deck_name: "Hebrew — Common Words"
+title: "Hebrew — Common Words"
+group: "Vocabulary"
+order: 305
+target_n: 5000
+surface_n: 150000            # prefix clitics (ו ה ב ל מ ש כ) spread a lemma over many tokens
+# Lemma counts in context (gitignored cache): which lemma each token is, measured on a
+# lemmatised corpus sample (Stanza he, combined models, in model_dir). Stanza splits the
+# prefix clitics off a token; Wiktionary tables list none of the prefixed tokens, so
+# these counts are the main token → lemma map.
+# Build with `deck-vocab --config <this> --tag-corpus`. Corpus (CC BY 4.0):
+#   curl -L https://downloads.wortschatz-leipzig.de/corpora/heb_news_2020_1M.tar.gz \
+#     | tar -xz -C cache/leipzig_he '*-sentences.txt'
+lemma_corpus:
+  sentences: cache/leipzig_he/heb_news_2020_1M/heb_news_2020_1M-sentences.txt
+  sample: 150000
+  model_dir: cache/stanza
+lemma_counts: cache/lemma_counts/heb_news_2020_1M.stanza_combined.v1.tsv
+lemma_headwords: true        # keep every tagger lemma Wiktionary has, even with no table form
+# A prefixed token (בספרים) is under no Wiktionary lemma; without the tagger it is lost,
+# so 3 tagged uses are enough for it (20 for a token Wiktionary lists).
+measured_min_count_unlisted: 3
+curated: hebrew_common.curated.jsonl
+audit: hebrew_common.audit.jsonl
+policy: configs/vocab/hebrew_common.policy.md
+artifact: vocab_hebrew_common.json
+config_path: manual/vocab_hebrew_common.yaml
+license: "CC-BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) — Wiktionary via kaikki.org; ranking uses lemma counts from the Leipzig Corpora Collection (heb_news_2020_1M, CC BY 4.0; Goldhahn, Eckart & Quasthoff, LREC 2012)"
