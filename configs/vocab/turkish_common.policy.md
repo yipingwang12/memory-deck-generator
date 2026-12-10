@@ -69,6 +69,15 @@ lemmatiser that read them in context (Stanza, Turkish IMST models).
   usual meaning ("according to", "as … as; until", "like", "with").
 - **Derived words are their own cards** when Wiktionary has them: `başkan` "president",
   `başkanlık` "presidency". Do not drop a derived noun because its base is also a card.
+- **Personal names are not cards.** Many Turkish given names and surnames are also words
+  (`murat` "wish", `yılmaz` "fearless", `ihsan` "kindness"). Drop such a word when its rank
+  must come from the name (news text: *Murat Kurum*, *Ahmet Yılmaz*) and the word sense is
+  rare. Keep it when the word sense is common in its own right (`deniz` "sea").
+- **Letter names are not cards** (`a`, `e`: "The name of the Latin script letter"). Keep an
+  interjection or particle with the same spelling only if it is common (`a` "oh!").
+- **Circumflex spellings.** Modern spelling often drops the circumflex: `hal` is usually
+  hâl "state, condition", not hal "covered market". Gloss the common reading of the
+  spelling as it is written; never change `word`.
 - **Words from Arabic/Persian with a near-synonym of Turkish origin** are both kept, tagged
   apart when their glosses would clash (`cevap` "answer", `yanıt` "answer (formal)").
 
