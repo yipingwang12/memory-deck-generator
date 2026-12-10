@@ -163,6 +163,37 @@ def add_he_roots(records: list[dict], roots: dict[str, str],
             for w, h, g in by_root.get(root, []) if w != rec["word"]][:MAX_ROOT_RELATIVES]
 
 
+#: One Latin key per Hebrew root letter, so no two roots read the same.
+_HE_ROOT_KEY = dict(zip("אבגדהוזחטיכךלמםנןסעפףצץקרשת", [
+    "ʾ", "v", "g", "d", "h", "w", "z", "ḥ", "ṭ", "y", "k", "k", "l", "m", "m", "n", "n",
+    "s", "ʿ", "f", "f", "ts", "ts", "q", "r", "sh", "t"]))
+#: Latin spellings the agents use for one root letter, folded to one class.
+_LOOSE = {"kh": "k", "ḵ": "k", "q": "k", "ḥ": "k", "h": "k", "ṭ": "t", "ś": "s", "sh": "s",
+          "š": "s", "b": "v", "w": "v", "p": "f", "ṣ": "ts", "'": "ʾ", "ʔ": "ʾ", "ʕ": "ʿ"}
+_ROOT_IN_LINE = re.compile(r"\broot ([^\s;,()‘]+)")
+
+
+def he_root_latin(root: str) -> str:
+    """Hebrew root letters (joined by maqaf) → the one Latin spelling, e.g. `k-t-v`."""
+    return "-".join(_HE_ROOT_KEY[c] for c in root if c in _HE_ROOT_KEY)
+
+
+def _loose(latin: str) -> list[str]:
+    return [_LOOSE.get(x, x) for x in latin.split("-")]
+
+
+def fix_he_root(line: str, root: str | None) -> tuple[str, bool]:
+    """Respell the first `root x-y-z` of an etymology line from Wiktionary's root letters.
+    Returns the line and False when the line names other letters than the root has."""
+    m = _ROOT_IN_LINE.search(line or "")
+    if not m or not root:
+        return line, True
+    latin = he_root_latin(root)
+    if _loose(m.group(1)) != _loose(latin):
+        return line, False
+    return line[:m.start(1)] + latin + line[m.end(1):], True
+
+
 def short_gloss(entries: list[Entry]) -> str:
     """First sense gloss of a word's first entry that has one, cut to GLOSS_CHARS."""
     g = next((e.gloss for e in entries if e.gloss), "")

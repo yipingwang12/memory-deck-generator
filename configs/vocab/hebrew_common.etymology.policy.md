@@ -35,8 +35,9 @@ the deck's hint scheme (stress marks, `kh` for כ/ח, `ts` for צ). Glosses go i
 quotes’, 1–3 English words. Do not repeat the word or its deck gloss at the start of the line.
 
 **Spelling inside the line.** Hebrew words (relatives, parts) are written exactly as the
-deck's hints write them (`de'á`, `hoda'á`, `k` for ק as well as כ). Only a **root** uses `ʿ`
-for ע and `ʾ` for א (`y-d-ʿ`). Ignore evidence that belongs to another word with the same
+deck's hints write them (`de'á`, `hoda'á`, `k` for ק as well as כ). A **root** is spelled by one key, so no
+two roots read the same: א ʾ, ב v, ו w, ח ḥ, ט ṭ, כ k, פ f, צ ts, ק q, ע ʿ, ש sh (`k-t-v`,
+`ḥ-z-q`, `y-d-ʿ`). `--etymology-merge` rewrites every root from Wiktionary's letters. Ignore evidence that belongs to another word with the same
 spelling (Wiktionary's "English cider" under סידר): describe the card's word only.
 
 ## The kinds, and how to write each
