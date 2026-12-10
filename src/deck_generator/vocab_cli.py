@@ -422,9 +422,9 @@ def _etymology_chunks(cfg: dict, curated_path: Path, config_path: Path, out: Pat
     todo = [r for r in _non_cognates(cfg, curated_path, config_path) if r.word not in done]
     lex = vocab_etymology.load_entries(vocab_kaikki.LANGS[cfg["lang"]].cache_path)
     records = vocab_etymology.evidence([(r.word, r.hint, r.gloss) for r in todo], lex, deck)
-    if cfg["lang"] == "he":
-        roots = vocab_etymology.load_he_roots(vocab_kaikki.LANGS["he"].cache_path)
-        vocab_etymology.add_he_roots(records, roots, [(r.word, r.hint, r.gloss) for r in rows])
+    if cfg["lang"] in _ROOT_LANGS:
+        roots = _ROOT_LANGS[cfg["lang"]][0](vocab_kaikki.LANGS[cfg["lang"]].cache_path)
+        vocab_etymology.add_roots(records, roots, [(r.word, r.hint, r.gloss) for r in rows])
     n = _write_chunks(out, "chunk_", records, chunk)
     print(f"wrote {n} chunks ({len(records)} words) → {out}")
 
@@ -434,22 +434,29 @@ def _etymology_merge(cfg: dict, curated_path: Path, config_path: Path, chunk_dir
     words = [r.word for r in _non_cognates(cfg, curated_path, config_path)]
     path = config_path.parent / cfg["etymology"]
     rows = vocab_etymology.merge_rows(path, chunk_dir, words)
-    if cfg["lang"] == "he":
-        _respell_he_roots(rows)
+    if cfg["lang"] in _ROOT_LANGS:
+        _respell_roots(rows, cfg["lang"])
     vocab_etymology.write_rows(path, rows)
     print(f"merged {len(rows)}/{len(words)} non-cognate words → {path}")
 
 
-def _respell_he_roots(rows: list[dict]) -> None:
-    """Give each Hebrew line's root the one Latin spelling of Wiktionary's root letters, a
-    sin the same in every line of its root; warn about lines whose root names other letters."""
-    roots = vocab_etymology.load_he_roots(vocab_kaikki.LANGS["he"].cache_path)
+#: Languages whose words are built on roots: (root loader, root letters → Latin).
+_ROOT_LANGS = {"he": (vocab_etymology.load_he_roots, vocab_etymology.he_root_latin),
+               "ar": (vocab_etymology.load_ar_roots, vocab_etymology.ar_root_latin)}
+
+
+def _respell_roots(rows: list[dict], lang: str) -> None:
+    """Give each line's root the one Latin spelling of Wiktionary's root letters (Hebrew: a
+    sin the same in every line of its root); warn about lines whose root names other letters."""
+    load, latin = _ROOT_LANGS[lang]
+    roots = load(vocab_kaikki.LANGS[lang].cache_path)
     other = []
     for d in rows:
-        d["ety"], ok = vocab_etymology.fix_he_root(d["ety"], roots.get(d["word"]))
+        d["ety"], ok = vocab_etymology.fix_root(d["ety"], roots.get(d["word"]), latin)
         if not ok:
             other.append(d["word"])
-    vocab_etymology.unify_sin(rows, roots)
+    if lang == "he":
+        vocab_etymology.unify_sin(rows, roots)
     if other:
         print(f"warning: {len(other)} lines name another root than Wiktionary's: "
               + ", ".join(other[:20]), file=sys.stderr)
@@ -470,7 +477,8 @@ def _write_strokes(cfg: dict, curated_path: Path, config_path: Path) -> None:
 def _write_ipa(cfg: dict, curated_path: Path, config_path: Path) -> None:
     """Write the config's committed `ipa` file. Chinese: from each row's pinyin. Polish /
     German: Wiktionary's IPA from the cached kaikki dump, gaps filled from the committed
-    `ipa_llm` file (`{word, ipa}` rows) with source `llm`."""
+    `ipa_llm` file (`{word, ipa}` rows) with source `llm`. Arabic: by rule from the hint's
+    reading (`vocab_ipa.arabic_ipa_row`), source `wiktionary` only where it agrees."""
     rows = vocab.load_curated(curated_path)
     base = config_path.parent
     lang = cfg.get("lang")
@@ -490,9 +498,12 @@ def _write_ipa(cfg: dict, curated_path: Path, config_path: Path) -> None:
                     llm[d["word"]] = d["ipa"]
         out = []
         for r in rows:
-            found = vocab_ipa.reading_entries(lang, entries.get(r.word, []), r.hint)
-            ipa = vocab_ipa.pick_ipa(found, vocab_ipa.hint_kind(lang, r.hint), lang)
-            src = "wiktionary" if ipa else None
+            if lang == "ar":
+                ipa, src = vocab_ipa.arabic_ipa_row(entries.get(r.word, []), r.hint)
+            else:
+                found = vocab_ipa.reading_entries(lang, entries.get(r.word, []), r.hint)
+                ipa = vocab_ipa.pick_ipa(found, vocab_ipa.hint_kind(lang, r.hint), lang)
+                src = "wiktionary" if ipa else None
             if ipa is None and llm.get(r.word):
                 ipa, src = llm[r.word], "llm"
             out.append((r.word, ipa, src))

@@ -15,6 +15,7 @@ import re
 from dataclasses import dataclass
 from pathlib import Path
 
+from .vocab_arabic import ar_norm
 from .vocab_kaikki import he_norm
 
 KINDS = ("parts", "derived", "borrowed", "inherited", "none")
@@ -147,7 +148,32 @@ def load_he_roots(dump: Path) -> dict[str, str]:
     return out
 
 
-def add_he_roots(records: list[dict], roots: dict[str, str],
+_AR_ROOT_CATEGORY = re.compile(r"^Arabic terms belonging to the root (.+)$")
+#: Arabic root letter → the hint scheme's Latin letter (hamza seats all ʔ).
+_AR_ROOT_KEY = dict(zip("ءأإؤئآابتثجحخدذرزسشصضطظعغفقكلمنهويى", [
+    "ʔ", "ʔ", "ʔ", "ʔ", "ʔ", "ʔ", "ʔ", "b", "t", "ṯ", "j", "ḥ", "ḵ", "d", "ḏ", "r", "z", "s",
+    "š", "ṣ", "ḍ", "ṭ", "ẓ", "ʕ", "ḡ", "f", "q", "k", "l", "m", "n", "h", "w", "y", "y"]))
+
+
+def load_ar_roots(dump: Path) -> dict[str, str]:
+    """Headword → its root (letters joined by spaces), from Wiktionary's "Arabic terms
+    belonging to the root …" category on any entry of that spelling."""
+    out: dict[str, str] = {}
+    with gzip.open(dump, "rt", encoding="utf-8") as f:
+        for line in f:
+            e = json.loads(line)
+            for name in _category_names(e):
+                if m := _AR_ROOT_CATEGORY.match(name):
+                    out.setdefault(ar_norm(e.get("word", "")), m.group(1).strip())
+    return out
+
+
+def ar_root_latin(root: str) -> str:
+    """Arabic root letters → the hint scheme, joined by hyphens: `ك ت ب` → `k-t-b`."""
+    return "-".join(_AR_ROOT_KEY[c] for c in root if c in _AR_ROOT_KEY)
+
+
+def add_roots(records: list[dict], roots: dict[str, str],
                  deck: list[tuple[str, str, str]]) -> None:
     """Give each record its `root` and up to `MAX_ROOT_RELATIVES` other deck words of the
     same root (`root_relatives`: word, hint, gloss), in deck order."""
@@ -169,7 +195,9 @@ _HE_ROOT_KEY = dict(zip("אבגדהוזחטיכךלמםנןסעפףצץקרשת"
     "s", "ʿ", "f", "f", "ts", "ts", "q", "r", "sh", "t"]))
 #: Latin spellings the agents use for one root letter, folded to one class.
 _LOOSE = {"kh": "k", "ḵ": "k", "q": "k", "ḥ": "k", "h": "k", "ṭ": "t", "ś": "s", "sh": "s",
-          "š": "s", "b": "v", "w": "v", "p": "f", "ṣ": "ts", "'": "ʾ", "ʔ": "ʾ", "ʕ": "ʿ"}
+          "š": "s", "b": "v", "w": "v", "p": "f", "ṣ": "s", "ts": "s", "'": "ʾ", "ʔ": "ʾ",
+          "ʕ": "ʿ", "ṯ": "t", "th": "t", "ḏ": "d", "dh": "d", "ḍ": "d", "ẓ": "z", "ḡ": "g",
+          "gh": "g", "x": "k"}
 _ROOT_IN_LINE = re.compile(r"\broot ([^\s;,()‘-]+(?:-[^\s;,()‘-]+)+)")
 
 
@@ -182,13 +210,14 @@ def _loose(latin: str) -> list[str]:
     return [_LOOSE.get(x, x) for x in latin.split("-")]
 
 
-def fix_he_root(line: str, root: str | None) -> tuple[str, bool]:
-    """Respell the first `root x-y-z` of an etymology line from Wiktionary's root letters.
-    Returns the line and False when the line names other letters than the root has."""
+def fix_root(line: str, root: str | None, latin=None) -> tuple[str, bool]:
+    """Respell the first `root x-y-z` of an etymology line from the root's letters, by
+    `latin` (default `he_root_latin`). Returns the line and False when the line names
+    other letters than the root has."""
     m = _ROOT_IN_LINE.search(line or "")
     if not m or not root:
         return line, True
-    latin = he_root_latin(root)
+    latin = (latin or he_root_latin)(root)
     if _loose(m.group(1)) != _loose(latin):
         return line, False
     # Wiktionary's letters lose the shin/sin dot: the line's own `s` marks a sin.

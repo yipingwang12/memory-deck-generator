@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import gzip
 import json
+import re
 import unicodedata
 from pathlib import Path
 
@@ -116,7 +117,7 @@ def kaikki_entries(dump: Path, words: set[str]) -> dict[str, list[dict]]:
 
 def write_ipa(path: Path, rows: list[tuple[str, str | None, str | None]]) -> None:
     """`word<TAB>ipa<TAB>source` per deck word; a word with no IPA has empty fields."""
-    lines = ["# word<TAB>ipa<TAB>source (wiktionary | llm | pinyin). Regenerate: deck-vocab --ipa"]
+    lines = ["# word<TAB>ipa<TAB>source (wiktionary | llm | pinyin | translit). Regenerate: deck-vocab --ipa"]
     lines += [f"{w}\t{ipa or ''}\t{src or ''}" for w, ipa, src in rows]
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
@@ -223,3 +224,84 @@ def pinyin_ipa(pinyin: str) -> str | None:
             syllables.append(s)
     parts = [_syllable(s) for s in syllables]
     return None if not parts or None in parts else " ".join(parts)
+
+
+#: Wiktionary's Arabic transliteration → IPA, one letter each way.
+_AR_CONSONANTS = {
+    "ʔ": "ʔ", "b": "b", "t": "t", "ṯ": "θ", "j": "d͡ʒ", "ḥ": "ħ", "ḵ": "x", "d": "d",
+    "ḏ": "ð", "r": "r", "z": "z", "s": "s", "š": "ʃ", "ṣ": "sˤ", "ḍ": "dˤ", "ṭ": "tˤ",
+    "ẓ": "ðˤ", "ʕ": "ʕ", "ḡ": "ɣ", "f": "f", "q": "q", "k": "k", "l": "l", "m": "m",
+    "n": "n", "h": "h", "w": "w", "y": "j", "g": "ɡ", "p": "p", "v": "v"}
+_AR_VOWELS = {"a": "a", "i": "i", "u": "u", "ā": "aː", "ī": "iː", "ū": "uː",
+              "e": "e", "o": "o", "ē": "eː", "ō": "oː"}
+_AR_TAGS = ("noun", "adj.", "v.", "adv.", "prep.", "conj.", "pron.", "part.", "num.", "interj.")
+
+
+def arabic_reading(hint: str) -> str | None:
+    """The transliteration an Arabic hint teaches: the word after its tag
+    (`noun, kitāb, pl. kutub` → kitāb; `v. kataba (I), yaktubu` → kataba)."""
+    rest = (hint or "").strip()
+    for tag in _AR_TAGS:
+        if rest.startswith(tag):
+            rest = rest[len(tag):].lstrip(" ,")
+            break
+    word = re.split(r"[,(]", rest, maxsplit=1)[0].strip().strip("-")
+    return word or None
+
+
+def _ar_syllables(units: list[tuple[str, bool]]) -> str:
+    """Join (IPA, is_vowel) units into syllables: the last consonant before a vowel opens
+    its syllable, every other consonant closes the syllable before it. A word-initial
+    cluster (a loan: ḡrām) opens the first syllable whole."""
+    sylls: list[str] = []
+    pending: list[str] = []
+    for i, (ipa, vowel) in enumerate(units):
+        if vowel:
+            if sylls:
+                *coda, onset = pending or [""]
+                sylls[-1] += "".join(coda)
+            else:
+                onset = "".join(pending)
+            sylls.append(onset + ipa)
+            pending = []
+        else:
+            pending.append(ipa)
+    if sylls:
+        sylls[-1] += "".join(pending)
+    return ".".join(sylls)
+
+
+def arabic_ipa(reading: str) -> str | None:
+    """Modern Standard Arabic IPA of one transliterated word, syllabified as Wiktionary
+    writes it (`kitāb` → /ki.taːb/). A hamza is written ʔ in the reading; a vowel at the
+    start without one (ism) stays bare, as Wiktionary has it. Hyphens are skipped."""
+    text = unicodedata.normalize("NFC", reading or "").replace("'", "ʔ").replace("-", "")
+    units: list[tuple[str, bool]] = []
+    for c in text:
+        if c in _AR_VOWELS:
+            units.append((_AR_VOWELS[c], True))
+        elif c in _AR_CONSONANTS:
+            units.append((_AR_CONSONANTS[c], False))
+        else:
+            return None
+    if not units:
+        return None
+    return "/" + _ar_syllables(units) + "/"
+
+
+def arabic_ipa_row(entries: list[dict], hint: str) -> tuple[str | None, str | None]:
+    """(IPA, source) of an Arabic deck word from its hint's reading. Source `wiktionary`
+    when an entry of that reading has the same IPA; else `translit` (generated). Wiktionary
+    is never taken alone: its IPA belongs to the page, so a noun can carry its verb's."""
+    reading = arabic_reading(hint)
+    ipa = arabic_ipa(reading) if reading else None
+    if ipa is None:
+        return None, None
+    want = unicodedata.normalize("NFC", reading)
+    confirmed = any(
+        s.get("ipa") == ipa
+        for e in entries
+        if any("romanization" in (f.get("tags") or ())
+               and unicodedata.normalize("NFC", f["form"]) == want for f in e.get("forms") or ())
+        for s in e.get("sounds") or ())
+    return ipa, "wiktionary" if confirmed else "translit"
