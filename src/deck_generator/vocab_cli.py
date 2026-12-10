@@ -395,14 +395,15 @@ def _etymology_merge(cfg: dict, curated_path: Path, config_path: Path, chunk_dir
 
 
 def _respell_he_roots(rows: list[dict]) -> None:
-    """Give each Hebrew line's root the one Latin spelling of Wiktionary's root letters;
-    warn about lines whose root names other letters."""
+    """Give each Hebrew line's root the one Latin spelling of Wiktionary's root letters, a
+    sin the same in every line of its root; warn about lines whose root names other letters."""
     roots = vocab_etymology.load_he_roots(vocab_kaikki.LANGS["he"].cache_path)
     other = []
     for d in rows:
         d["ety"], ok = vocab_etymology.fix_he_root(d["ety"], roots.get(d["word"]))
         if not ok:
             other.append(d["word"])
+    vocab_etymology.unify_sin(rows, roots)
     if other:
         print(f"warning: {len(other)} lines name another root than Wiktionary's: "
               + ", ".join(other[:20]), file=sys.stderr)

@@ -170,7 +170,7 @@ _HE_ROOT_KEY = dict(zip("אבגדהוזחטיכךלמםנןסעפףצץקרשת"
 #: Latin spellings the agents use for one root letter, folded to one class.
 _LOOSE = {"kh": "k", "ḵ": "k", "q": "k", "ḥ": "k", "h": "k", "ṭ": "t", "ś": "s", "sh": "s",
           "š": "s", "b": "v", "w": "v", "p": "f", "ṣ": "ts", "'": "ʾ", "ʔ": "ʾ", "ʕ": "ʿ"}
-_ROOT_IN_LINE = re.compile(r"\broot ([^\s;,()‘]+)")
+_ROOT_IN_LINE = re.compile(r"\broot ([^\s;,()‘-]+(?:-[^\s;,()‘-]+)+)")
 
 
 def he_root_latin(root: str) -> str:
@@ -195,6 +195,22 @@ def fix_he_root(line: str, root: str | None) -> tuple[str, bool]:
     latin = "-".join("ś" if k == "sh" and old in ("s", "ś") else k
                      for k, old in zip(latin.split("-"), m.group(1).split("-")))
     return line[:m.start(1)] + latin + line[m.end(1):], True
+
+
+def unify_sin(rows: list[dict], roots: dict[str, str]) -> None:
+    """Spell a root's ש as ś in every line once any line of that root spells it ś."""
+    sin: dict[str, set[int]] = {}
+    for d in rows:
+        if (m := _ROOT_IN_LINE.search(d.get("ety") or "")) and (root := roots.get(d["word"])):
+            sin.setdefault(root, set()).update(
+                i for i, x in enumerate(m.group(1).split("-")) if x == "ś")
+    for d in rows:
+        m = _ROOT_IN_LINE.search(d.get("ety") or "")
+        marks = sin.get(roots.get(d["word"], ""))
+        if m and marks:
+            parts = ["ś" if i in marks and x == "sh" else x
+                     for i, x in enumerate(m.group(1).split("-"))]
+            d["ety"] = d["ety"][:m.start(1)] + "-".join(parts) + d["ety"][m.end(1):]
 
 
 def short_gloss(entries: list[Entry]) -> str:
