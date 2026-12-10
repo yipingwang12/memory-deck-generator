@@ -35,6 +35,14 @@ dictionaries do. Glosses go in ‘curly single quotes’, 1–3 English words. D
 word or its deck gloss at the start of the line. Ignore evidence that belongs to another
 word with the same spelling: describe the card's word only.
 
+**When the evidence is wrong for the card.** Wiktionary's `root` belongs to the spelling,
+so it is sometimes another word's (شاق: the root š-w-q of šāq ‘longing’, not š-q-q of the
+card's ‘arduous’). Write the right root for the card's sense and mark the line `src: llm`.
+Evidence about a letter's name (ف, و, ب as letters) is not about the particle: ignore it.
+A root meaning read from a relative's deck gloss counts as evidence (`wiktionary`). A root
+with a meaning you know is fine without a relative; with neither, use `none`. Never name
+a same-spelled word in the line (for عالم ʕālam ‘world’, say nothing of ʕālim ‘scholar’).
+
 ## The kinds, and how to write each
 
 **`inherited`** — a native Arabic word. Arabic builds words from a **root** put into a
