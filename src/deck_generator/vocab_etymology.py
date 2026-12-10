@@ -191,6 +191,9 @@ def fix_he_root(line: str, root: str | None) -> tuple[str, bool]:
     latin = he_root_latin(root)
     if _loose(m.group(1)) != _loose(latin):
         return line, False
+    # Wiktionary's letters lose the shin/sin dot: the line's own `s` marks a sin.
+    latin = "-".join("ś" if k == "sh" and old in ("s", "ś") else k
+                     for k, old in zip(latin.split("-"), m.group(1).split("-")))
     return line[:m.start(1)] + latin + line[m.end(1):], True
 
 
