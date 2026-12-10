@@ -65,6 +65,17 @@ lemmatiser that read them in context (Stanza, Turkish IMST models).
   `teşekkür` "thanks (teşekkür etmek: to thank)".
 - **Nouns**: hint `noun`, or `noun, acc. rengi` when the stem changes before a vowel
   (consonant softening k → ğ, p → b, ç → c, t → d; dropped vowel şehir → şehri). Keep it.
+- **Pronoun case forms are not cards** (`beni`, `bana`, `sana`, `onu`, `bizi`): the pronoun
+  is. **Keep the possessive genitives** (`benim` "my; mine", `senin` "your; yours",
+  `bizim` "our; ours"), as possessives are kept in the other decks.
+- **Vowel-harmony spellings of one clitic are one card**: keep the most frequent spelling
+  and drop the others (`de` kept, `da` dropped; `mi` kept, `mı`/`mu`/`mü` dropped).
+- **A gloss may cover two parts of speech when both are common** (`yüz` "hundred; face",
+  `yemek` "to eat; food; meal", `neden` "why; reason"). The hint names the more frequent one.
+- **`participle_of` is not a drop reason by itself**: keep a word with a common meaning of
+  its own (`var` "there is", `iç` "inside").
+- **Demonyms are cards** (`Türk` "Turk; Turkish", `Rus` "Russian"); country and city names
+  are not.
 - **Postpositions** (`için`, `göre`, `kadar`, `gibi`, `ile`) are cards; gloss their
   usual meaning ("according to", "as … as; until", "like", "with").
 - **Derived words are their own cards** when Wiktionary has them: `başkan` "president",
