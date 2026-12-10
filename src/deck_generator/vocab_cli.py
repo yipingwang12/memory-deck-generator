@@ -423,7 +423,8 @@ def _write_ipa(cfg: dict, curated_path: Path, config_path: Path) -> None:
                     llm[d["word"]] = d["ipa"]
         out = []
         for r in rows:
-            ipa = vocab_ipa.pick_ipa(entries.get(r.word, []), vocab_ipa.hint_kind(lang, r.hint), lang)
+            found = vocab_ipa.reading_entries(lang, entries.get(r.word, []), r.hint)
+            ipa = vocab_ipa.pick_ipa(found, vocab_ipa.hint_kind(lang, r.hint), lang)
             src = "wiktionary" if ipa else None
             if ipa is None and llm.get(r.word):
                 ipa, src = llm[r.word], "llm"

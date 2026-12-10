@@ -30,6 +30,11 @@ lemma_headwords: true        # keep every tagger lemma Wiktionary has, even with
 measured_min_count_unlisted: 3
 curated: hebrew_common.curated.jsonl
 audit: hebrew_common.audit.jsonl
+cognates: hebrew_common.cognates.jsonl # English cognates (loans either way) → artifact `cognates`; rules in hebrew_common.cognates.policy.md
+semantic: hebrew_common.semantic.jsonl # semantic class per noun/verb → artifact `semantic` + `semantic_labels`; rules + codes in semantic_classes.policy.md
+ipa: hebrew_common.ipa.tsv # IPA per word → artifact `ipa` + `ipa_source`; written by `deck-vocab --ipa` (Wiktionary via cache/kaikki_he)
+ipa_llm: hebrew_common.ipa_llm.jsonl # LLM IPA for words Wiktionary lacks (source `llm`)
+etymology: hebrew_common.etymology.jsonl # brief etymology per NON-cognate word → artifact `etymology`; rules in hebrew_common.etymology.policy.md
 policy: configs/vocab/hebrew_common.policy.md
 artifact: vocab_hebrew_common.json
 config_path: manual/vocab_hebrew_common.yaml
