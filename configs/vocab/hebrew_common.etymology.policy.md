@@ -11,7 +11,12 @@ A cognate's English word already explains it.
 Input: `chunk_NN.json` (from `deck-vocab --etymology`), one record per word: `word`,
 `hint`, `gloss`, `ety` (Wiktionary prose, cut at 350 chars), `roots` (Proto- forms from
 Wiktionary's etymology tree), `parts` (the analysis Wiktionary gives, followed one level
-deeper), `alt` (other analyses).
+deeper), `alt` (other analyses). For Hebrew also `root` (Wiktionary's root, in Hebrew letters joined
+by maqaf, e.g. `י־ח־ד`, or null) and `root_relatives` (up to four OTHER deck words of that
+root, each with its hint and gloss). **Take the root from `root` and the relatives from
+`root_relatives`**: then the line is `src: wiktionary` as far as root and relatives go.
+Transliterate the root letters (`y-kh-d`). When `root` is null, give a root only if you are
+sure of it (`src: llm`), and name only relatives you are sure share it.
 
 Output: `chunk_NN.out.jsonl`, **one row per input record, same order**:
 

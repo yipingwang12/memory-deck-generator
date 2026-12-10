@@ -15,6 +15,8 @@ import re
 from dataclasses import dataclass
 from pathlib import Path
 
+from .vocab_kaikki import he_norm
+
 KINDS = ("parts", "derived", "borrowed", "inherited", "none")
 SOURCES = ("wiktionary", "llm")
 MAX_LEN = 160
@@ -116,6 +118,49 @@ def load_entries(dump: Path) -> dict[str, list[Entry]]:
                 tuple(tuple(a) for a in template_analyses(e.get("etymology_templates", []))),
                 gloss))
     return out
+
+
+_HE_ROOT_CATEGORY = re.compile(r"^Hebrew terms belonging to the root (\S+)$")
+#: Deck words named as sharing a Hebrew word's root, at most.
+MAX_ROOT_RELATIVES = 4
+
+
+def _category_names(e: dict) -> list[str]:
+    """Category names of an entry and of its senses."""
+    cats = list(e.get("categories") or ())
+    for s in e.get("senses") or ():
+        cats += s.get("categories") or ()
+    return [c if isinstance(c, str) else c.get("name", "") for c in cats]
+
+
+def load_he_roots(dump: Path) -> dict[str, str]:
+    """Headword → its root (unpointed, letters joined by maqaf), from Wiktionary's "Hebrew
+    terms belonging to the root …" category on any entry of that spelling."""
+    out: dict[str, str] = {}
+    with gzip.open(dump, "rt", encoding="utf-8") as f:
+        for line in f:
+            e = json.loads(line)
+            for name in _category_names(e):
+                if m := _HE_ROOT_CATEGORY.match(name):
+                    out.setdefault(he_norm(e.get("word", "")), "".join(
+                        c for c in m.group(1) if c.isalpha() or c == "\u05be"))
+    return out
+
+
+def add_he_roots(records: list[dict], roots: dict[str, str],
+                 deck: list[tuple[str, str, str]]) -> None:
+    """Give each record its `root` and up to `MAX_ROOT_RELATIVES` other deck words of the
+    same root (`root_relatives`: word, hint, gloss), in deck order."""
+    by_root: dict[str, list[tuple[str, str, str]]] = {}
+    for row in deck:
+        if root := roots.get(row[0]):
+            by_root.setdefault(root, []).append(row)
+    for rec in records:
+        root = roots.get(rec["word"])
+        rec["root"] = root
+        rec["root_relatives"] = [
+            {"word": w, "hint": h, "gloss": g}
+            for w, h, g in by_root.get(root, []) if w != rec["word"]][:MAX_ROOT_RELATIVES]
 
 
 def short_gloss(entries: list[Entry]) -> str:

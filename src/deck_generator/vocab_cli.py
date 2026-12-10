@@ -375,6 +375,9 @@ def _etymology_chunks(cfg: dict, curated_path: Path, config_path: Path, out: Pat
     todo = [r for r in _non_cognates(cfg, curated_path, config_path) if r.word not in done]
     lex = vocab_etymology.load_entries(vocab_kaikki.LANGS[cfg["lang"]].cache_path)
     records = vocab_etymology.evidence([(r.word, r.hint, r.gloss) for r in todo], lex, deck)
+    if cfg["lang"] == "he":
+        roots = vocab_etymology.load_he_roots(vocab_kaikki.LANGS["he"].cache_path)
+        vocab_etymology.add_he_roots(records, roots, [(r.word, r.hint, r.gloss) for r in rows])
     n = _write_chunks(out, "chunk_", records, chunk)
     print(f"wrote {n} chunks ({len(records)} words) → {out}")
 
