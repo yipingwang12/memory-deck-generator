@@ -331,6 +331,73 @@ Preview at `target_n: 5000`: **1644 clean / 3356 needs-LLM** — homographs, fun
 derived glosses and unconfirmed words. 8.4% of tagged tokens have a lemma with no
 Wiktionary page before the alias rules (mostly names and the missing nisbas).
 
+### Hebrew (2026-12-10)
+
+Config `configs/vocab/hebrew_common.yaml` (`lang: he`), policy
+`hebrew_common.policy.md`. Tagger: Stanza `he` combined models (tokenize, mwt, pos,
+lemma; `cache/stanza/he/`), 150k sentences of `heb_news_2020_1M` (Leipzig, CC BY 4.0) at
+about 110 sentences/s (~25 min). Preview at `target_n: 5000`: **3813 clean / 1187 LLM**.
+
+**The card word is the unvocalized spelling**, as in newspapers; English Wiktionary
+titles are unvocalized already. The pronunciation goes in the hint, from the
+`romanization` head form: `séfer, m., pl. ספרים`, `katáv, v. (pa'al)`, `gadól, adj.`,
+`máyim, m. pl.`, `kól, m./f.`. The plural is unvocalized Hebrew (Wiktionary gives no
+romanized plural). The binyan comes from the head template code, else from the
+`construction-…` sense tag.
+
+**One normalisation for every join** (`he_norm`): NFKC, then remove every `Mn` mark
+(niqqud, dagesh, cantillation) — what wordfreq does. wordfreq keeps the gershayim ״ and
+the ASCII " apart (צה״ל / צה"ל are two surfaces), and the geresh ׳ and ' too, so both
+become ASCII; `he_surfaces` merges the surfaces and adds their frequencies. A maqaf or
+hyphen at either end goes (kaikki writes construct forms as `כְּתַב־`, prefixes as
+`לְ־`). Final letters stay. wordfreq splits at a maqaf (בית־ספר → בית, ספר) and keeps
+the clitics on the word (והבית is one token).
+
+**Prefix clitics** (ו ה ב ל מ ש כ). Wiktionary's tables give only the definite form
+(הבית); every other prefixed token (בבית, ולבית, שהבית) is under no lemma. Stanza's MWT
+processor splits the token; `he_token_lemma` counts it for its content word: strip the
+prefix words, strip a pronoun suffix (a PRON after a preposition, noun or verb; after
+ו/ש/ה it is a free pronoun: ואני, שהוא), take the first word left. A free pronoun keeps
+its own spelling (Stanza lemmatises every personal pronoun to הוא). Inflected
+prepositions follow the preposition: שלה → של, אותו → את (Wiktionary lists them as its
+forms). A one-letter preposition with a suffix (לי, לו, להם, בו, ממנו) has no word to go
+to, so it is a card of its own; `_he_sense` also keeps Wiktionary's "Form of ל־ …" sense
+as its own sense. The bare prefix (ב in ב-2020) is skipped. Function words (של, את, על,
+לא) rank from their free tokens plus their prefixed ones (ושל, שעל).
+
+**Coverage.** The form index alone gave a lemma to 68% of wordfreq's Hebrew mass (top
+150k); the measured shares bring it to 81%. Most of the rest is proper nouns, numbers,
+single letters and compound prepositions that Wiktionary has no headword for (באמצעות,
+בעקבות, לצד). A prefixed token is under no Wiktionary lemma, so a few tagged uses are
+the only evidence: config `measured_min_count_unlisted: 3` measures such a surface from
+3 uses instead of 20 (+5% of the mass: אגודות, אולימפית, אבותיהם).
+
+**What the preview runs found (and the rule each produced):**
+
+| Symptom | Cause | Rule |
+|---|---|---|
+| יותר "more" shared with ויתר; אתה with עם | a pointed table form with no link, stripped of its marks, is a defective spelling (יְוַתֵּר → יותר) | index a table form only by its link target (Wiktionary's full spelling) or when it is unpointed; the table repeats every form unpointed |
+| ספר a form of סיפר; הוא of היא | Wiktionary's "defective spelling of" (`misspelling`) and archaic/Biblical alt-of entries | drop those targets: newspapers use ktiv male |
+| בית a form of the letter name בי"ת | a proper-noun entry's alt-of | an entry that can be no card (name, root, letter) joins no form |
+| ל (lamedh, a root letter) gains לי/לו/להם | form-of target ל־ normalises to one letter | one-letter titles are never headwords; a form of a one-letter prefix is a sense of its own |
+| מן only "manna" | מן prep is "alternative form of מִ־" | the alt-of rule above covers a prefix too |
+| חשוב, סדר, שבת get a verb reading | "bare infinitive of …" senses carry no form-of tag | such a sense is a form |
+| הגיע, נראה with no binyan | template codes `hif`, `nif`; some entries have none | full code table + the `construction-…` sense tag |
+| עלה hint ʕālā, קודם qóḏɛm | the scholarly romanization is listed first | prefer a romanization in the modern scheme (Latin, acute accents, ') |
+| יכול "can" missing 5000 uses; כל gets none of כול | Stanza lemmas in another spelling (יכל, כול) | `he_respell_counts`: a lemma that is a form of one headword moves to it; else to the surface's own headword one mater (ו/י) away. Not any mater variant: בהן "in them" is one vav from בוהן "thumb". Tagger uses on headwords: 81% → 85% |
+| תל "tell (mound)" rank ~250, בן, בית high | proper-noun uses (תל אביב, בני ברק, בית שמש) | `he_drop_proper`: a measured surface keeps only its non-PROPN share of the frequency |
+
+**Homographs.** One spelling is one card. `_merge_part` merges entries of one POS only
+when their transliteration matches too, so ספר keeps séfer "book", sapár "barber" and
+safár "to count" as three parts: the candidate is multi-POS and goes to the LLM, which
+picks the most frequent reading (policy).
+
+**Not solved.** wordfreq's acronyms with gershayim (יו"ר, עו"ד, דו"ח) never reach the
+ranker (`_WORD` refuses the quote); they are abbreviations, which the policy drops
+anyway. Wiktionary's Hebrew senses run in historical order, so a clean row's first gloss
+is sometimes old (עבודה "worship, service", סרט "ribbon"): run `--review-clean` on the
+Hebrew deck before shipping.
+
 ## Etymology lines — non-cognate Polish and German words (2026-12-09)
 
 The quiz word table shows one short line under the gloss of each word that is **not** an

@@ -32,12 +32,13 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from pathlib import Path
 
 import yaml
 
 from .deck_export import DEFAULT_DECKS_DIR, config_hash
-from wordfreq import top_n_list
+from wordfreq import top_n_list, word_frequency
 
 from . import vocab, vocab_etymology, vocab_ipa, vocab_kaikki, vocab_lemmas
 from . import vocab_arabic
@@ -171,24 +172,44 @@ def _measured(cfg: dict, lex: vocab_kaikki.Lexicon) -> dict[str, dict[str, float
     path = Path(cfg["lemma_counts"])
     if not path.exists():
         raise SystemExit(f"error: {path} is missing; run `deck-vocab --tag-corpus` first")
-    plain, clitic = vocab_arabic.split_clitic_counts(_read_counts(cfg, lex))
-    measured = vocab_kaikki.measured_shares(plain, lex, unmeasured=cfg.get("unmeasured", ()))
+    counts = _read_counts(cfg, lex)
+    if cfg["lang"] == "he":
+        counts = vocab_kaikki.he_respell_counts(counts, lex)
+    plain, clitic = vocab_arabic.split_clitic_counts(counts)
+    measured = vocab_kaikki.measured_shares(
+        plain, lex, unmeasured=cfg.get("unmeasured", ()),
+        min_count_unlisted=cfg.get("measured_min_count_unlisted"))
     if cfg.get("clitic_shares"):
         measured = vocab_arabic.add_clitic_shares(measured, plain, clitic, set(lex.parts))
     skip = set(cfg.get("skip_upos", ()))
     if skip:
         raw = vocab_lemmas.read_counts(path)
         measured = {s: {} for s in vocab_lemmas.mostly_pos(raw, skip)} | measured
+    if cfg["lang"] == "he":
+        measured = vocab_kaikki.he_drop_proper(measured, counts)
     return measured
+
+
+def _surfaces(spec: vocab_kaikki.LangSpec, n: int):
+    """The top `n` wordfreq surfaces and their frequency function.
+
+    Hebrew surfaces are normalised and merged (``he_surfaces``): wordfreq keeps
+    gershayim and the ASCII double quote apart.
+    """
+    surfaces = top_n_list(spec.code, n)
+    if spec.code == "he":
+        return vocab_kaikki.he_surfaces(surfaces)
+    return surfaces, word_frequency
 
 
 def _kaikki_candidates(cfg: dict) -> list[vocab_kaikki.Candidate]:
     """Lemma candidates for a ``de``/``pl``/``tr`` config, ranked by summed form frequency.
+    Hebrew (``he``) takes this path too, with its own surface normalisation.
 
-    With ``lemma_headwords`` the lexicon keeps every tagger lemma (Turkish).
+    With ``lemma_headwords`` the lexicon keeps every tagger lemma (Turkish, Hebrew).
     """
     spec = vocab_kaikki.LANGS[cfg["lang"]]
-    surfaces = top_n_list(spec.code, cfg["surface_n"])
+    surfaces, freq = _surfaces(spec, cfg["surface_n"])
     headwords = _tagger_headwords(cfg) if cfg.get("lemma_headwords") else ()
     lex = vocab_kaikki.cached_lexicon(spec, set(surfaces), cfg["surface_n"], headwords)
     shares = None
@@ -196,8 +217,8 @@ def _kaikki_candidates(cfg: dict) -> list[vocab_kaikki.Candidate]:
         non_noun = {s for s in surfaces
                     if (ls := lex.lemmas_for(s)) and not any(w[:1].isupper() for w in ls)}
         shares = vocab_kaikki.case_shares(Path(cfg["case_counts"]), non_noun)
-    cands = vocab_kaikki.rank_lemmas(lex, spec, surfaces, cfg["target_n"], case_shares=shares,
-                                     measured=_measured(cfg, lex))
+    cands = vocab_kaikki.rank_lemmas(lex, spec, surfaces, cfg["target_n"], freq=freq,
+                                     case_shares=shares, measured=_measured(cfg, lex))
     if cfg.get("tagger_pos"):
         _attach_tagger_pos(cands, cfg, lex)
     return cands
@@ -401,6 +422,9 @@ def _etymology_chunks(cfg: dict, curated_path: Path, config_path: Path, out: Pat
     todo = [r for r in _non_cognates(cfg, curated_path, config_path) if r.word not in done]
     lex = vocab_etymology.load_entries(vocab_kaikki.LANGS[cfg["lang"]].cache_path)
     records = vocab_etymology.evidence([(r.word, r.hint, r.gloss) for r in todo], lex, deck)
+    if cfg["lang"] == "he":
+        roots = vocab_etymology.load_he_roots(vocab_kaikki.LANGS["he"].cache_path)
+        vocab_etymology.add_he_roots(records, roots, [(r.word, r.hint, r.gloss) for r in rows])
     n = _write_chunks(out, "chunk_", records, chunk)
     print(f"wrote {n} chunks ({len(records)} words) → {out}")
 
@@ -410,8 +434,25 @@ def _etymology_merge(cfg: dict, curated_path: Path, config_path: Path, chunk_dir
     words = [r.word for r in _non_cognates(cfg, curated_path, config_path)]
     path = config_path.parent / cfg["etymology"]
     rows = vocab_etymology.merge_rows(path, chunk_dir, words)
+    if cfg["lang"] == "he":
+        _respell_he_roots(rows)
     vocab_etymology.write_rows(path, rows)
     print(f"merged {len(rows)}/{len(words)} non-cognate words → {path}")
+
+
+def _respell_he_roots(rows: list[dict]) -> None:
+    """Give each Hebrew line's root the one Latin spelling of Wiktionary's root letters, a
+    sin the same in every line of its root; warn about lines whose root names other letters."""
+    roots = vocab_etymology.load_he_roots(vocab_kaikki.LANGS["he"].cache_path)
+    other = []
+    for d in rows:
+        d["ety"], ok = vocab_etymology.fix_he_root(d["ety"], roots.get(d["word"]))
+        if not ok:
+            other.append(d["word"])
+    vocab_etymology.unify_sin(rows, roots)
+    if other:
+        print(f"warning: {len(other)} lines name another root than Wiktionary's: "
+              + ", ".join(other[:20]), file=sys.stderr)
 
 
 def _write_strokes(cfg: dict, curated_path: Path, config_path: Path) -> None:
@@ -449,7 +490,8 @@ def _write_ipa(cfg: dict, curated_path: Path, config_path: Path) -> None:
                     llm[d["word"]] = d["ipa"]
         out = []
         for r in rows:
-            ipa = vocab_ipa.pick_ipa(entries.get(r.word, []), vocab_ipa.hint_kind(lang, r.hint), lang)
+            found = vocab_ipa.reading_entries(lang, entries.get(r.word, []), r.hint)
+            ipa = vocab_ipa.pick_ipa(found, vocab_ipa.hint_kind(lang, r.hint), lang)
             src = "wiktionary" if ipa else None
             if ipa is None and llm.get(r.word):
                 ipa, src = llm[r.word], "llm"

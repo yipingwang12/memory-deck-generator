@@ -15,6 +15,8 @@ import re
 from dataclasses import dataclass
 from pathlib import Path
 
+from .vocab_kaikki import he_norm
+
 KINDS = ("parts", "derived", "borrowed", "inherited", "none")
 SOURCES = ("wiktionary", "llm")
 MAX_LEN = 160
@@ -116,6 +118,99 @@ def load_entries(dump: Path) -> dict[str, list[Entry]]:
                 tuple(tuple(a) for a in template_analyses(e.get("etymology_templates", []))),
                 gloss))
     return out
+
+
+_HE_ROOT_CATEGORY = re.compile(r"^Hebrew terms belonging to the root (\S+)$")
+#: Deck words named as sharing a Hebrew word's root, at most.
+MAX_ROOT_RELATIVES = 4
+
+
+def _category_names(e: dict) -> list[str]:
+    """Category names of an entry and of its senses."""
+    cats = list(e.get("categories") or ())
+    for s in e.get("senses") or ():
+        cats += s.get("categories") or ()
+    return [c if isinstance(c, str) else c.get("name", "") for c in cats]
+
+
+def load_he_roots(dump: Path) -> dict[str, str]:
+    """Headword → its root (unpointed, letters joined by maqaf), from Wiktionary's "Hebrew
+    terms belonging to the root …" category on any entry of that spelling."""
+    out: dict[str, str] = {}
+    with gzip.open(dump, "rt", encoding="utf-8") as f:
+        for line in f:
+            e = json.loads(line)
+            for name in _category_names(e):
+                if m := _HE_ROOT_CATEGORY.match(name):
+                    out.setdefault(he_norm(e.get("word", "")), "".join(
+                        c for c in m.group(1) if c.isalpha() or c == "\u05be"))
+    return out
+
+
+def add_he_roots(records: list[dict], roots: dict[str, str],
+                 deck: list[tuple[str, str, str]]) -> None:
+    """Give each record its `root` and up to `MAX_ROOT_RELATIVES` other deck words of the
+    same root (`root_relatives`: word, hint, gloss), in deck order."""
+    by_root: dict[str, list[tuple[str, str, str]]] = {}
+    for row in deck:
+        if root := roots.get(row[0]):
+            by_root.setdefault(root, []).append(row)
+    for rec in records:
+        root = roots.get(rec["word"])
+        rec["root"] = root
+        rec["root_relatives"] = [
+            {"word": w, "hint": h, "gloss": g}
+            for w, h, g in by_root.get(root, []) if w != rec["word"]][:MAX_ROOT_RELATIVES]
+
+
+#: One Latin key per Hebrew root letter, so no two roots read the same.
+_HE_ROOT_KEY = dict(zip("אבגדהוזחטיכךלמםנןסעפףצץקרשת", [
+    "ʾ", "v", "g", "d", "h", "w", "z", "ḥ", "ṭ", "y", "k", "k", "l", "m", "m", "n", "n",
+    "s", "ʿ", "f", "f", "ts", "ts", "q", "r", "sh", "t"]))
+#: Latin spellings the agents use for one root letter, folded to one class.
+_LOOSE = {"kh": "k", "ḵ": "k", "q": "k", "ḥ": "k", "h": "k", "ṭ": "t", "ś": "s", "sh": "s",
+          "š": "s", "b": "v", "w": "v", "p": "f", "ṣ": "ts", "'": "ʾ", "ʔ": "ʾ", "ʕ": "ʿ"}
+_ROOT_IN_LINE = re.compile(r"\broot ([^\s;,()‘-]+(?:-[^\s;,()‘-]+)+)")
+
+
+def he_root_latin(root: str) -> str:
+    """Hebrew root letters (joined by maqaf) → the one Latin spelling, e.g. `k-t-v`."""
+    return "-".join(_HE_ROOT_KEY[c] for c in root if c in _HE_ROOT_KEY)
+
+
+def _loose(latin: str) -> list[str]:
+    return [_LOOSE.get(x, x) for x in latin.split("-")]
+
+
+def fix_he_root(line: str, root: str | None) -> tuple[str, bool]:
+    """Respell the first `root x-y-z` of an etymology line from Wiktionary's root letters.
+    Returns the line and False when the line names other letters than the root has."""
+    m = _ROOT_IN_LINE.search(line or "")
+    if not m or not root:
+        return line, True
+    latin = he_root_latin(root)
+    if _loose(m.group(1)) != _loose(latin):
+        return line, False
+    # Wiktionary's letters lose the shin/sin dot: the line's own `s` marks a sin.
+    latin = "-".join("ś" if k == "sh" and old in ("s", "ś") else k
+                     for k, old in zip(latin.split("-"), m.group(1).split("-")))
+    return line[:m.start(1)] + latin + line[m.end(1):], True
+
+
+def unify_sin(rows: list[dict], roots: dict[str, str]) -> None:
+    """Spell a root's ש as ś in every line once any line of that root spells it ś."""
+    sin: dict[str, set[int]] = {}
+    for d in rows:
+        if (m := _ROOT_IN_LINE.search(d.get("ety") or "")) and (root := roots.get(d["word"])):
+            sin.setdefault(root, set()).update(
+                i for i, x in enumerate(m.group(1).split("-")) if x == "ś")
+    for d in rows:
+        m = _ROOT_IN_LINE.search(d.get("ety") or "")
+        marks = sin.get(roots.get(d["word"], ""))
+        if m and marks:
+            parts = ["ś" if i in marks and x == "sh" else x
+                     for i, x in enumerate(m.group(1).split("-"))]
+            d["ety"] = d["ety"][:m.start(1)] + "-".join(parts) + d["ety"][m.end(1):]
 
 
 def short_gloss(entries: list[Entry]) -> str:

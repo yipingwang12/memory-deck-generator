@@ -44,15 +44,20 @@ def hint_kind(lang: str, hint: str) -> str | None:
 #: Tags that mark a language's standard form. German Wiktionary tags the standard
 #: `/zaɪ̯n/` "Germany" (sein) and full forms "standard" (zu /t͡suː/), leaving the
 #: southern `/saɪ̯n/` and weak forms (`/t͡sə/`) untagged.
-_STANDARD_TAGS = {"de": {"Germany", "standard", "Standard"}}
+_STANDARD_TAGS = {"de": {"Germany", "standard", "Standard"}, "he": {"Modern-Israeli"}}
+#: Languages whose untagged transcriptions are historical readings (Hebrew: Biblical,
+#: Tiberian, Yemenite), so only the standard-tagged one is used.
+_STANDARD_ONLY = {"he"}
 
 
 def _first_ipa(entry: dict, lang: str | None = None) -> str | None:
     """An entry's best transcription: phonemic `/…/` with the language's standard tag,
     then untagged phonemic, then any phonemic, then any. Other tags mark a regional or
-    colloquial variant."""
+    colloquial variant. A `_STANDARD_ONLY` language takes the standard-tagged one or none."""
     sounds = [s for s in entry.get("sounds", []) if s.get("ipa")]
     standard = _STANDARD_TAGS.get(lang, set())
+    if lang in _STANDARD_ONLY:
+        sounds = [s for s in sounds if standard & set(s.get("tags") or ())]
     for ok in (lambda s: s["ipa"].startswith("/") and bool(standard & set(s.get("tags") or ())),
                lambda s: s["ipa"].startswith("/") and not s.get("tags"),
                lambda s: s["ipa"].startswith("/"),
@@ -61,6 +66,25 @@ def _first_ipa(entry: dict, lang: str | None = None) -> str | None:
             if ok(s):
                 return s["ipa"]
     return None
+
+
+def _plain_roman(text: str) -> str:
+    """A transliteration without stress marks, apostrophes, hyphens or the letter e, for
+    comparison: a vocal shva is written either way (m'diná, mediná)."""
+    text = unicodedata.normalize("NFD", text.lower())
+    return "".join(c for c in text if c.isalpha() and c != "e" and unicodedata.category(c) != "Mn")
+
+
+def reading_entries(lang: str, entries: list[dict], hint: str) -> list[dict]:
+    """Hebrew: only the entries whose romanization is the hint's transliteration (its first
+    token), since one unvowelled spelling is several words (ספר: séfer, sapár, safár).
+    Other languages: every entry."""
+    if lang != "he":
+        return entries
+    want = _plain_roman((hint or "").split(",", 1)[0])
+    return [e for e in entries
+            if any("romanization" in (f.get("tags") or ()) and _plain_roman(f["form"]) == want
+                   for f in e.get("forms") or ())]
 
 
 def pick_ipa(entries: list[dict], kind: str | None, lang: str | None = None) -> str | None:
@@ -75,13 +99,16 @@ def pick_ipa(entries: list[dict], kind: str | None, lang: str | None = None) -> 
 
 
 def kaikki_entries(dump: Path, words: set[str]) -> dict[str, list[dict]]:
-    """Entries (pos + sounds only) of the given headwords, from a kaikki `.jsonl.gz` dump."""
+    """Entries (pos, sounds and romanizations) of the given headwords, from a kaikki
+    `.jsonl.gz` dump."""
     out: dict[str, list[dict]] = {}
     with gzip.open(dump, "rt", encoding="utf-8") as fh:
         for ln in fh:
             d = json.loads(ln)
             if d.get("word") in words:
-                out.setdefault(d["word"], []).append({"pos": d.get("pos"), "sounds": d.get("sounds", [])})
+                roman = [f for f in d.get("forms") or () if "romanization" in (f.get("tags") or ())]
+                out.setdefault(d["word"], []).append(
+                    {"pos": d.get("pos"), "sounds": d.get("sounds", []), "forms": roman})
     return out
 
 
