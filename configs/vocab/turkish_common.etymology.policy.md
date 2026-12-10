@@ -52,6 +52,11 @@ vowel-harmony form the word shows:
 
 A verb part is the bare stem (`çalış`, `bil`), glossed without "to".
 
+**Language-reform coinages.** Many common words were coined from Turkic roots in the
+1930s language reform (öztürkçe), often to echo a French word. Write the parts as usual
+and add the model when the evidence names it: `örgüt` → `ör ‘knit’ + -güt; coined 1935 to
+echo French organisation`; `okul` → `oku ‘read’ + -l; coined to echo French école`.
+
 **Second level.** After a part, add its own breakdown in parentheses when the part is
 itself built from smaller pieces a learner can see: `öğretmen` → `öğret ‘teach’ (öğren
 ‘learn’ + -t ‘make’) + -men ‘one who’`. Use the evidence first; you may add a standard,
