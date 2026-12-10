@@ -31,6 +31,8 @@ split the prefix clitics off (*והבית* → *בית*) and the pronoun suffixe
 - Gloss **only the chosen reading**. Add a second reading only when it is nearly as
   common and short to add: `אם` "if; mother" is wrong (two words), so pick `im` "if";
   `ערב` → érev "evening" alone.
+- If the most common reading is **missing from the input** (אלה "these": the input has only
+  "goddess"), add it from your knowledge, with its hint, and say so in `reason`.
 - `reason`: name the reading you chose and the readings you passed over.
 
 ## Hint (the card shows no vowels, so the hint carries the pronunciation)
@@ -62,6 +64,8 @@ Format, one line, comma-separated:
     יד `yad, f., pl. yadáyim`, רגל `régel, f., pl. ragláyim`.
   - **Leave the plural out** when speakers do not use it (אדם: people are `bney adám`,
     never adamím) — write `adám, m.`.
+  - When the given plural belongs to **another sense** (יד → ידות "handles"), give the
+    plural of the sense the card teaches (`yad, f., pl. yadáyim`).
 - **Gender**: `m.` / `f.` from Wiktionary. A noun in ־ה/־ת is usually feminine, but trust
   the input over the rule (לילה is m.).
 - **Binyan**: one of `pa'al`, `nif'al`, `pi'el`, `pu'al`, `hif'il`, `huf'al`, `hitpa'el`.
