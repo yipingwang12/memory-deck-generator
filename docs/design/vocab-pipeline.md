@@ -274,6 +274,63 @@ LLM flags: German 197 → 33, Polish 132 → 3. Polish gains *wszystko* 2741→8
 own meaning (*ausgezeichnet*, *zmęczony*). Verbal uses (*wurde durchgeführt*) already go
 to the verb through the measured shares.
 
+### Arabic — clitics, vowel marks and homographs (2026-12-10)
+
+`configs/vocab/arabic_common.yaml` (`lang: ar`, Modern Standard Arabic). Code:
+`vocab_arabic.py` (join key, Stanza tokens, head data, hint), called from
+`vocab_kaikki`, `vocab_lemmas` and `vocab_cli`. Tagger: Stanza `ar` (PADT models) on
+150k sentences of the Leipzig `ara_news_2022_1M` corpus (≈ 39 min, 3.6M tokens).
+
+**The card word has no vowel marks.** It is the Wiktionary page title (كتاب), as a
+newspaper writes it. The pronunciation is not in the word, so the hint carries it.
+
+**One join key.** The three sources write Arabic differently. wordfreq applies NFKC and
+then removes every mark of class Mn (harakat, shadda, sukun, tanwin, dagger alef) and
+tatweel (`wordfreq/preprocess.py`, `remove_marks`). It keeps hamza letters, ta marbuta
+and alef maqsura: أن / ان, على / علي and مدرسة / مدرسه are separate surfaces. kaikki
+titles are unvocalised; head, table and form-of forms are vocalised (الْكِتَاب). Stanza
+lemmas are vocalised (قَال, ذٰلِكَ, اِسم). `ar_norm` applies wordfreq's rule to all
+three, and also maps alef wasla (ٱ, a letter, not a mark) to alef, because only
+vocalised table forms have it. The hamza-less spellings (ان, الى, فى) are not folded:
+Stanza reads them in context and gives the standard lemma (ان → أنّ, الى → إلى).
+
+**Clitics — measured, not guessed.** wordfreq keeps a whole written token: والكتاب,
+وقال, كتابه and بأن are surfaces of their own (وفي is the 66th most frequent surface).
+Wiktionary tables list no clitic forms. Stanza's MWT step splits the token into words
+(وقال → و + قال, كتابه → كتاب + ه); the article ال stays on its noun.
+
+| Finding | Rule |
+|---|---|
+| A clitic token belongs to its content word | `ar_token_lemma`: drop pronoun suffixes (ه، ها، هم … tagged PRON) from the end and prefixes (و ف ب ل ك س) from the start; the first word left gives the lemma. A preposition with only a suffix keeps the preposition (بها → ب, عليه → على). |
+| و, ب, ل, ف, س earn their frequency as prefixes: و is on 8.5% of tokens (308k), ب 130k, ل 126k, س 16k, ف 13k | each prefix gets a `CLITIC` row; `clitic_shares` adds its rate per token to the surface's measured shares, beside the content word's full share. Without it ف and س have only their rare bare tokens (surface ranks ~2,300 and ~2,100); with it the lemma ranks are ف 21, س 91, ك 364. A suffix is not counted: it is not the free pronoun هو. |
+| Defective nouns: Stanza ثاني / ماضي / تحدي, Wiktionary titles ثان / ماض / تحد; also حوالى vs حوالي, سبت vs السبت | `lemma_aliases`: a tagger lemma that is no title tries, in order, without its final ya, with ya/alef maqsura swapped, with the article. The lexicon keeps these alias titles as headwords. |
+| Wiktionary gives many verbal nouns only as "verbal noun of نَفَّذَ" (تنفيذ, تعزيز, اتخاذ, 2,307 entries), and participles only as "participle of" | such an entry stays a lemma (its derived sense keeps the gloss); the router sends a `DERIVED_GLOSS` to the LLM to write the meaning. A derived sense beside other senses stays a form-of sense, and its form-of link to the verb is removed: استخدام is a word, not a form of استخدم. |
+| Verbal nouns and participles in a verb's conjugation table (مواجهة in واجه's table, no page of its own) | a derived table form counts for its verb only when Wiktionary has no page for it. |
+| بن (in بن سلمان) gave its name uses to the noun bunn "coffee"; names (عباس, منصور, بدر) and foreign words (سي, جون) ranked as rare homographs | `skip_upos: [PROPN]` drops name rows, and a surface used mostly as a name earns nothing. A word the tagger never read as itself (fewer than 50 uses) is `unconfirmed` and goes to the LLM, which drops names, foreign words and dialect (شاف). Numerals are never tagged, so they are unconfirmed too; the LLM keeps them. |
+| Stanza lemmatises هي → هو, so the few rows with lemma هي are noise | `tagger_pos` (POS shares per lemma, shown to the LLM for noun/verb homographs) needs 50 uses. |
+
+**Homographs — one card per spelling.** كتب is kataba "to write" and kattaba "to make
+write"; عمل is the noun ʕamal and the verbs ʕamila, ʕammala. A part is now a POS **and**
+a vocalisation (`vocalized`, from the canonical head form), so each reading keeps its
+transliteration, glosses and hint (`_merge_part`). Two readings mean two parts, so the
+word goes to the LLM, which picks the most frequent reading with help from
+`tagger_pos` (عمل: NOUN 0.79). Two entries with one vocalisation (قال "to say" and
+"to nap") are one part.
+
+**Hint** (`ar_hint`): POS + Wiktionary transliteration (`ʔ` hamza, `ʕ` ʿayn); a broken
+plural for nouns and adjectives (`noun, kitāb, pl. kutub`; a sound -ūn/-īn/-āt plural is
+predictable and not shown, `is_broken_plural`); a verb's form, and for form I the
+non-past, whose vowel is not predictable (`v. kataba (I), yaktubu`, `v. ʔakkada (II)`).
+An abbreviation without a dot takes a comma (`noun, …`), so `hint_kind` still reads it.
+
+**Gaps.** Wiktionary lacks some frequent nisba adjectives (أمني "security", غذائي,
+تنفيذي, انتخابي — only no-gloss verb-form pages share the spelling), so they cannot be
+cards. A defective word's card is its title (ثان), not the newspaper's الثاني.
+
+Preview at `target_n: 5000`: **1644 clean / 3356 needs-LLM** — homographs, function words,
+derived glosses and unconfirmed words. 8.4% of tagged tokens have a lemma with no
+Wiktionary page before the alias rules (mostly names and the missing nisbas).
+
 ## Etymology lines — non-cognate Polish and German words (2026-12-09)
 
 The quiz word table shows one short line under the gloss of each word that is **not** an

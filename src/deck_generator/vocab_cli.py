@@ -40,6 +40,7 @@ from .deck_export import DEFAULT_DECKS_DIR, config_hash
 from wordfreq import top_n_list
 
 from . import vocab, vocab_etymology, vocab_ipa, vocab_kaikki, vocab_lemmas
+from . import vocab_arabic
 
 _DEFAULT_ARTIFACT = "vocab_chinese_common.json"
 
@@ -158,14 +159,27 @@ def _tag_corpus(cfg: dict) -> None:
 
 
 def _measured(cfg: dict, lex: vocab_kaikki.Lexicon) -> dict[str, dict[str, float]] | None:
-    """Measured lemma shares from the config's ``lemma_counts`` file, if it names one."""
+    """Measured lemma shares from the config's ``lemma_counts`` file, if it names one.
+
+    Prefix rows (Arabic ``CLITIC``) never enter the content split. With ``clitic_shares``
+    each prefix also earns its rate per token of the surface (وقال → و). A surface used
+    mostly with a ``skip_upos`` POS (a name) and no measured shares gets empty shares:
+    it earns no lemma anything.
+    """
     if not cfg.get("lemma_counts"):
         return None
     path = Path(cfg["lemma_counts"])
     if not path.exists():
         raise SystemExit(f"error: {path} is missing; run `deck-vocab --tag-corpus` first")
-    return vocab_kaikki.measured_shares(vocab_lemmas.read_counts(path), lex,
-                                        unmeasured=cfg.get("unmeasured", ()))
+    plain, clitic = vocab_arabic.split_clitic_counts(_read_counts(cfg, lex))
+    measured = vocab_kaikki.measured_shares(plain, lex, unmeasured=cfg.get("unmeasured", ()))
+    if cfg.get("clitic_shares"):
+        measured = vocab_arabic.add_clitic_shares(measured, plain, clitic, set(lex.parts))
+    skip = set(cfg.get("skip_upos", ()))
+    if skip:
+        raw = vocab_lemmas.read_counts(path)
+        measured = {s: {} for s in vocab_lemmas.mostly_pos(raw, skip)} | measured
+    return measured
 
 
 def _kaikki_candidates(cfg: dict) -> list[vocab_kaikki.Candidate]:
@@ -175,16 +189,48 @@ def _kaikki_candidates(cfg: dict) -> list[vocab_kaikki.Candidate]:
     """
     spec = vocab_kaikki.LANGS[cfg["lang"]]
     surfaces = top_n_list(spec.code, cfg["surface_n"])
-    headwords = (vocab_lemmas.count_lemmas(vocab_lemmas.read_counts(Path(cfg["lemma_counts"])))
-                 if cfg.get("lemma_headwords") else ())
+    headwords = _tagger_headwords(cfg) if cfg.get("lemma_headwords") else ()
     lex = vocab_kaikki.cached_lexicon(spec, set(surfaces), cfg["surface_n"], headwords)
     shares = None
     if cfg.get("case_counts"):
         non_noun = {s for s in surfaces
                     if (ls := lex.lemmas_for(s)) and not any(w[:1].isupper() for w in ls)}
         shares = vocab_kaikki.case_shares(Path(cfg["case_counts"]), non_noun)
-    return vocab_kaikki.rank_lemmas(lex, spec, surfaces, cfg["target_n"], case_shares=shares,
-                                    measured=_measured(cfg, lex))
+    cands = vocab_kaikki.rank_lemmas(lex, spec, surfaces, cfg["target_n"], case_shares=shares,
+                                     measured=_measured(cfg, lex))
+    if cfg.get("tagger_pos"):
+        _attach_tagger_pos(cands, cfg, lex)
+    return cands
+
+
+def _read_counts(cfg: dict, lex: vocab_kaikki.Lexicon | None = None):
+    """The ``lemma_counts`` file. Rows with a POS in ``skip_upos`` are dropped (Arabic
+    PROPN: بن in a name is not the noun "coffee"). With ``lemma_aliases`` and a lexicon,
+    each tagger lemma that is no headword moves to its Wiktionary title (ثاني → ثان)."""
+    counts = vocab_lemmas.read_counts(Path(cfg["lemma_counts"]))
+    skip = set(cfg.get("skip_upos", ()))
+    if skip:
+        counts = {s: kept for s, by in counts.items()
+                  if (kept := {k: n for k, n in by.items() if k[1] not in skip})}
+    if cfg.get("lemma_aliases") and lex is not None:
+        counts = vocab_arabic.resolve_lemmas(counts, set(lex.parts))
+    return counts
+
+
+def _tagger_headwords(cfg: dict) -> set[str]:
+    """Tagger lemmas for ``lemma_headwords``, with their alias titles (``lemma_aliases``)."""
+    heads = vocab_lemmas.count_lemmas(_read_counts(cfg))
+    if cfg.get("lemma_aliases"):
+        heads |= {a for h in heads for a in vocab_arabic.lemma_aliases(h)}
+    return heads
+
+
+def _attach_tagger_pos(cands: list[vocab_kaikki.Candidate], cfg: dict,
+                       lex: vocab_kaikki.Lexicon | None = None) -> None:
+    """Set each candidate's tagger POS shares from the ``lemma_counts`` file (homographs)."""
+    pos = vocab_lemmas.lemma_pos_shares(_read_counts(cfg, lex))
+    for c in cands:
+        c.tagger_pos = pos.get(c.word, {})
 
 
 def _kaikki_preview(cfg: dict) -> None:

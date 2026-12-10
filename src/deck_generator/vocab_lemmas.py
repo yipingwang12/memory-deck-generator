@@ -12,7 +12,9 @@ to its verb: *fängt … an* → *anfangen*). Polish uses Stanza (`pl`, PDB mode
 spaCy's Polish lemmatiser fails on capitalised forms and cannot tell *lata* (flies)
 from *lata* (years). Turkish uses Stanza (`tr`, IMST models): it gives a verb's stem
 (*gel*), which becomes the Wiktionary infinitive (*gelmek*), and surfaces are lowercased
-the Turkish way (I → ı, İ → i). Both are optional dependencies, imported only to tag.
+the Turkish way (I → ı, İ → i). Arabic uses Stanza (`ar`, PADT models): its MWT step
+splits prefixes and pronoun suffixes off a token, and the content word gives the lemma
+(وقال → قال); each prefix gets a `CLITIC` row too. See `vocab_arabic`. Both are optional dependencies, imported only to tag.
 
 Each row also keeps the tagger's universal POS, so the mapping can tell a form that is
 its own headword (*später*, an adverb; the tagger gives *spät*) from a form of another
@@ -23,6 +25,8 @@ from __future__ import annotations
 from collections import Counter
 from pathlib import Path
 from typing import Iterable, Iterator
+
+from .vocab_arabic import CLITIC, ar_token_rows
 
 _SKIP_UPOS = {"PUNCT", "SYM", "NUM", "X"}
 _FORMAL_UPOS = {"PRON", "DET"}
@@ -171,6 +175,16 @@ def _tr_rows(texts: Iterable[str], model_dir: Path) -> Iterator[Row]:
                 yield tr_lower(tok.text), tr_token_lemma(tok), _pl_main_word(tok).upos
 
 
+def _ar_rows(texts: Iterable[str], model_dir: Path) -> Iterator[Row]:
+    import stanza
+    nlp = stanza.Pipeline("ar", processors=_STANZA_PROCESSORS, dir=str(model_dir),
+                          download_method=None, tokenize_no_ssplit=True, verbose=False)
+    for batch in _batches(texts, _BATCH):
+        for sent in nlp("\n\n".join(batch)).sentences:
+            for tok in sent.tokens:
+                yield from ar_token_rows(tok)
+
+
 def tag_corpus(
     lang: str, sentences: Path, sample: int, skip_chars: str = "",
     model_dir: Path | None = None,
@@ -187,6 +201,10 @@ def tag_corpus(
         if model_dir is None:
             raise ValueError("Turkish tagging needs the Stanza model_dir")
         return count_tokens(_tr_rows(texts, model_dir))
+    if lang == "ar":
+        if model_dir is None:
+            raise ValueError("Arabic tagging needs the Stanza model_dir")
+        return count_tokens(_ar_rows(texts, model_dir))
     raise ValueError(f"no tagger for language {lang!r}")
 
 
@@ -209,6 +227,54 @@ def read_counts(path: Path) -> dict[str, dict[tuple[str, str], int]]:
             s, lem, pos, n = ln.rstrip("\n").split("\t")
             by = out.setdefault(s, {})
             by[(lem, pos)] = by.get((lem, pos), 0) + int(n)
+    return out
+
+
+#: A tagger POS below this share of a lemma's uses is noise, not a reading.
+_MIN_POS_SHARE = 0.05
+#: A lemma with fewer uses has no shares: its rows are tagger noise (هي read as هو).
+_MIN_POS_USES = 50
+
+
+def lemma_pos_shares(
+    counts: dict[str, dict[tuple[str, str], int]],
+) -> dict[str, dict[str, float]]:
+    """Lemma → tagger POS → share of its uses, over every surface, most frequent first.
+
+    The LLM pass reads it to choose between homograph readings of one spelling (عمل:
+    the noun ʕamal or the verb ʕamila). Prefix rows (`CLITIC`) and shares below
+    `_MIN_POS_SHARE` are left out, and lemmas with fewer than `_MIN_POS_USES` uses.
+    """
+    by: dict[str, Counter] = {}
+    for per in counts.values():
+        for (lem, pos), n in per.items():
+            if pos != CLITIC:
+                by.setdefault(lem, Counter())[pos] += n
+    out = {}
+    for lem, c in by.items():
+        total = sum(c.values())
+        if total < _MIN_POS_USES:
+            continue
+        out[lem] = {pos: round(n / total, 2) for pos, n in c.most_common()
+                    if n / total >= _MIN_POS_SHARE}
+    return out
+
+
+def mostly_pos(
+    counts: dict[str, dict[tuple[str, str], int]], pos: set[str],
+    min_count: int = 20, share: float = 0.5,
+) -> set[str]:
+    """Surfaces with at least `min_count` uses, more than `share` of them tagged `pos`.
+
+    Prefix rows (`CLITIC`) are not uses. With `pos` = {PROPN}: surfaces used mostly
+    as names (بن in بن سلمان).
+    """
+    out = set()
+    for s, by in counts.items():
+        uses = {k: n for k, n in by.items() if k[1] != CLITIC}
+        total = sum(uses.values())
+        if total >= min_count and sum(n for k, n in uses.items() if k[1] in pos) > share * total:
+            out.add(s)
     return out
 
 

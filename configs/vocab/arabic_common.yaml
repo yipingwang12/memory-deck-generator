@@ -1,0 +1,37 @@
+# Modern Standard Arabic — Common Words (word↔meaning matching deck)
+# Frequency-ranked lemmas: wordfreq surface forms summed per lemma via Wiktionary (kaikki.org).
+# The card word is the unvocalised spelling (no harakat), as in newspapers; the hint carries
+# the pronunciation (Wiktionary transliteration), a noun's broken plural and a verb's form.
+# The deck is `source: manual` (protected from the full-export clear + orchestrator sync);
+# `deck-vocab --build` assembles it deterministically from the committed curated rows.
+# See docs/design/vocab-pipeline.md, "Inflected languages" and "Arabic".
+lang: ar
+deck_name: "Arabic — Common Words"
+title: "Arabic — Common Words"
+group: "Vocabulary"
+order: 304
+target_n: 5000
+surface_n: 150000            # clitics (و، ب، ل، ال، pronoun suffixes) spread a lemma over many tokens
+# Lemma counts in context (gitignored cache): which lemma each written token is, measured on
+# a lemmatised corpus sample (Stanza ar, PADT models, in model_dir). The MWT step splits the
+# clitics off, so a token counts for its content word (وقال → قال). Wiktionary tables list no
+# clitic forms, so these counts are the main token → lemma map.
+# Build with `deck-vocab --config <this> --tag-corpus`. Corpus (CC BY 4.0):
+#   curl -L https://downloads.wortschatz-leipzig.de/corpora/ara_news_2022_1M.tar.gz \
+#     | tar -xz -C cache/leipzig_ar
+lemma_corpus:
+  sentences: cache/leipzig_ar/ara_news_2022_1M/ara_news_2022_1M-sentences.txt
+  sample: 150000
+  model_dir: cache/stanza
+lemma_counts: cache/lemma_counts/ara_news_2022_1M.stanza_padt.v1.tsv
+lemma_headwords: true        # keep every tagger lemma Wiktionary has, even with no table form
+skip_upos: [PROPN]           # a name (بن in بن سلمان) never counts for a common noun (bunn "coffee")
+lemma_aliases: true         # a tagger lemma that is no title tries ثاني → ثان, حوالى → حوالي, سبت → السبت
+tagger_pos: true            # LLM records show the tagger's POS shares (noun ʕamal vs verb ʕamila)
+clitic_shares: true         # a prefix (و ف ب ل ك س) also earns each token it is written on
+curated: arabic_common.curated.jsonl
+audit: arabic_common.audit.jsonl
+policy: configs/vocab/arabic_common.policy.md
+artifact: vocab_arabic_common.json
+config_path: manual/vocab_arabic_common.yaml
+license: "CC-BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) — Wiktionary via kaikki.org; ranking uses lemma counts from the Leipzig Corpora Collection (ara_news_2022_1M, CC BY 4.0; Goldhahn, Eckart & Quasthoff, LREC 2012)"

@@ -1,4 +1,4 @@
-"""Inflected-language vocab decks (German, Polish, Turkish) from Wiktionary via kaikki.org.
+"""Inflected-language vocab decks (German, Polish, Turkish, Arabic) from Wiktionary via kaikki.org.
 
 Pipeline (see docs/design/vocab-pipeline.md, "Inflected languages"):
   wordfreq surface forms  →  lemmas (kaikki form index)  →  summed lemma frequency
@@ -26,6 +26,7 @@ from typing import Callable, Iterable
 
 from wordfreq import word_frequency
 
+from . import vocab_arabic
 from .vocab import CuratedRow
 
 _ROOT = Path(__file__).resolve().parents[2]
@@ -33,7 +34,7 @@ KAIKKI_LICENSE = (
     "CC-BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) — Wiktionary via kaikki.org"
 )
 # Bump when the parse changes, so a stale derived lexicon cache is not used.
-_LEXICON_VERSION = 7
+_LEXICON_VERSION = 8
 
 
 @dataclass(frozen=True)
@@ -54,6 +55,7 @@ class LangSpec:
 
 LANGS = {"de": LangSpec("de", "German"), "pl": LangSpec("pl", "Polish"),
          "tr": LangSpec("tr", "Turkish")}
+LANGS["ar"] = LangSpec("ar", "Arabic")
 
 KEEP_POS = {
     "noun", "verb", "adj", "adv", "pron", "det", "article", "prep", "postp", "conj",
@@ -78,6 +80,9 @@ _DE_ARTICLE = {"m": "der", "f": "die", "n": "das"}
 _TR_AORIST = {"present", "singular", "third-person"}
 _TR_ACCUSATIVE = {"accusative", "definite"}
 _MAX_SENSES = 12
+#: A gloss that names only the word's verb (Arabic verbal nouns and participles with no
+#: sense of their own): the LLM must write the gloss.
+DERIVED_GLOSS = re.compile(r"^(?:verbal noun|(?:active |passive )?participle) of ")
 _WORD = re.compile(r"[^\W\d_]+(?:-[^\W\d_]+)*")
 
 
@@ -153,20 +158,34 @@ def _new_part(entry: dict, senses: list[dict]) -> dict:
         if aspect == "pf" and ftags == {"imperfective"} and partner is None:
             partner = f["form"]
     plural_only = gender is None and "plural" in tags and "singular" not in tags
-    return {"pos": entry["pos"], "glosses": [], "gender": gender, "plural": plural,
+    part = {"pos": entry["pos"], "glosses": [], "gender": gender, "plural": plural,
             "plural_only": plural_only, "aspect": aspect, "partner": partner,
             "aorist": aorist, "accusative": accusative}
+    if entry.get("lang_code") == "ar":
+        part.update(vocab_arabic.head_info(entry))
+    return part
+
+
+# Arabic head data (`vocab_arabic.head_info`). `vocalized` also keeps readings apart.
+_AR_KEYS = ("translit", "vocalized", "broken_plural", "verb_form", "nonpast")
 
 
 def _merge_part(parts: list[dict], new: dict, senses: list[dict]) -> None:
-    """Add `senses` to the part with the same POS, or append `new` as a fresh part."""
-    part = next((p for p in parts if p["pos"] == new["pos"]), None)
+    """Add `senses` to the part with the same POS, or append `new` as a fresh part.
+
+    An Arabic part also needs the same vocalised form: kataba and kattaba are two parts.
+    """
+    part = next((p for p in parts if p["pos"] == new["pos"]
+                 and p.get("vocalized") == new.get("vocalized")), None)
     if part is None:
         parts.append(new)
         part = new
     else:
         for k in ("gender", "plural", "plural_only", "aspect", "partner", "aorist", "accusative"):
             part[k] = part[k] or new[k]
+        for k in _AR_KEYS:
+            if k in new:
+                part[k] = part.get(k) or new[k]
     for s in senses:
         g = " › ".join(s["glosses"])
         if g not in part["glosses"] and len(part["glosses"]) < _MAX_SENSES:
@@ -208,16 +227,25 @@ def load_lexicon(path: Path, wanted: set[str], headwords: Iterable[str] = ()) ->
 
     `headwords` (tagger lemmas) are kept even when no wanted form reaches them: Turkish
     tables list few of the agglutinated forms the tagger maps to a lemma.
+    Arabic entries are first adapted by `vocab_arabic.adapt_entry` (unvocalised keys).
+    A `derived_forms` form (Arabic verbal noun, participle) counts for its verb only
+    when it has no page of its own.
     """
     all_parts: dict[str, list[dict]] = {}
     forms: dict[str, set[str]] = defaultdict(set)
+    derived: dict[str, set[str]] = defaultdict(set)
     for e in _iter_entries(path):
+        if e.get("lang_code") == "ar" and e.get("word"):
+            e = vocab_arabic.adapt_entry(e)
         word, pos = e.get("word"), e.get("pos")
         if not word or " " in word:
             continue
         for form, lemma in _form_pairs(e):
             if form.lower() in wanted:
                 forms[form.lower()].add(lemma)
+        for form in e.get("derived_forms") or ():
+            if form in wanted:
+                derived[form].add(word)
         if pos not in KEEP_POS:
             continue
         senses = _lemma_senses(e.get("senses") or [])
@@ -226,6 +254,9 @@ def load_lexicon(path: Path, wanted: set[str], headwords: Iterable[str] = ()) ->
         _merge_part(all_parts.setdefault(word, []), _new_part(e, senses), senses)
         if word.lower() in wanted:
             forms[word.lower()].add(word)
+    for form, ws in derived.items():
+        if form not in all_parts:
+            forms[form] |= ws
     reachable = {w for ws in forms.values() for w in ws if w in all_parts}
     reachable |= set(headwords) & all_parts.keys()
     return Lexicon(
@@ -359,7 +390,10 @@ def measured_shares(
 def make_hint(spec: LangSpec, part: dict) -> str:
     """The line shown below the word: article + plural (de noun), gender (pl noun),
     plural-only mark, aspect + partner (pl verb), aorist (tr verb), a changed accusative
-    stem (tr noun: renk → rengi), else a part-of-speech abbreviation."""
+    stem (tr noun: renk → rengi), transliteration + broken plural + verb form (ar),
+    else a part-of-speech abbreviation."""
+    if spec.code == "ar":
+        return vocab_arabic.ar_hint(part)
     pos, g = part["pos"], part.get("gender")
     if pos == "noun" and part.get("plural_only"):
         return "die (pl.)" if spec.code == "de" else "pl. only"
@@ -400,6 +434,8 @@ class Candidate:
     case_twin: bool = False  # another lemma differs only by capitals (Essen/essen)
     noun_collision: list[str] = field(default_factory=list)  # nouns whose forms it borrows
     participle_of: list[str] = field(default_factory=list)  # verbs it is a participle of
+    # Tagger POS → share of the lemma's corpus uses; None = no tagger data attached (ar).
+    tagger_pos: dict[str, float] | None = None
 
     @property
     def shared_evidence(self) -> bool:
@@ -427,7 +463,17 @@ class Candidate:
         # pair apart in a matching round.
         return (self.functional or self.multipos or self.multisense or self.aspect_pair
                 or self.shared_evidence or self.case_twin or bool(self.noun_collision)
-                or bool(self.participle_of))
+                or bool(self.participle_of) or self.derived_gloss or self.unconfirmed)
+
+    @property
+    def unconfirmed(self) -> bool:
+        """Tagger data is attached, but the tagger never read the word as itself: its rank
+        may come from a name or a foreign word with the same spelling."""
+        return self.tagger_pos == {}
+
+    @property
+    def derived_gloss(self) -> bool:
+        return any(DERIVED_GLOSS.match(g) for p in self.parts for g in p["glosses"])
 
 
 _SPLIT_ROUNDS = 3
@@ -618,6 +664,10 @@ def llm_record(c: Candidate) -> dict:
         rec["noun_collision"] = c.noun_collision
     if c.participle_of:
         rec["participle_of"] = c.participle_of
+    if c.tagger_pos:
+        rec["tagger_pos"] = c.tagger_pos
+    if c.unconfirmed:
+        rec["unconfirmed"] = True
     return rec
 
 
