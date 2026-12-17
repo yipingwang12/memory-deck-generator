@@ -3500,7 +3500,7 @@ Kibweni palaces; the Kidichi and Kizimbani baths and clove plantations; Mangapwa
 Dunga palace of the Mwinyi Mkuu; Unguja Ukuu; Kuumbi Cave; Kizimkazi with its mosque; Jozani forest;
 Nungwi, Mkokotoni and the east coast; Changu (Prison) Island, Chumbe and the other islets off Stone Town;
 the Abeid Amani Karume airport). Pemba is OUT; Tumbatu island (the medieval town, off the north-west coast)
-is IN only if the user agrees (unsure: list). The mainland coast held by the sultans (Bagamoyo, Dar es Salaam,
+is IN (user decision 2026-12-17). The mainland coast held by the sultans (Bagamoyo, Dar es Salaam,
 Kilwa, Mombasa) is OUT. Region: subsaharan_africa.
 
 - Dates: convert Hijri dates (the Kizimkazi mosque's Kufic inscription of 500 AH = 1107 CE, the Omani and
