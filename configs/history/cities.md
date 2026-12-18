@@ -3584,7 +3584,7 @@ subsaharan_africa.
   1994), the Likoni clashes (August 1997), the missile attack at the airport (28 November 2002), the 2012 and 2013
   riots after the Rogo and Ibrahim Omar killings, the 2014 Makaburi killing and the Masjid Musa raid.
 - International congresses and festivals held in the area are IN as city events (the Mombasa Carnival from
-  1997, the Mombasa Cultural Festival; others: unsure, list).
+  1998 (first held 3 October 1998 per Coastweek; the section first said 1997), the Mombasa Cultural Festival; others: unsure, list).
 
 | era slug | years | searches | expected cards |
 |---|---|---|---|
