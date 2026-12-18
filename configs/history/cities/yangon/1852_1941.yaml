@@ -1,0 +1,668 @@
+# City: Yangon (Rangoon) x 1852 to 1941 (the British capital: the Montgomerie and Fraser grid, the municipality,
+# the port and customs, the railway and the trams, Insein jail, the Secretariat, the High Court, the hospitals,
+# the colleges and the University, the press, the pagodas, churches, temples, mosques and synagogues, the Strand
+# and the Pansodan banks, Scott Market and City Hall, the Syriam refinery and the Dalla dockyard, the student
+# strikes and the riots, the Japanese bombing of December 1941). DRAFT 2026-12-17.
+# Area: Yangon city (Shwedagon, Sule, Botataung, the downtown grid, Kandawgyi and Inya lakes, Kamayut, Insein,
+# Mingaladon, the Yangon and Pazundaung rivers) + Thanlyin (Syriam) + Dala. Bago, Twante and the delta are OUT.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"). Acts of the province of British
+# Burma, of Burma as a province of British India and as a separate colony (laws, legislature, governors,
+# national parties) -> out_refs; their secretariat, courts, jails, port, railway, schools and hospitals are IN.
+# World-grid events -> world_refs (world cell year). Edge: the British capture (April 1852) is a world_ref here;
+# the Japanese entry (8 March 1942) starts the next era.
+# Dates: memory pass + web check (40 of 45 searches; one-at-a-time fetches of en.wikipedia.org articles; the
+# Imperial Gazetteer of India, vol. 21, "Rangoon City" (1908, public domain, archive.org text); YangonGUI
+# building pages; a chronology of the Burmese press). No unauthorised book copies.
+# A work -> first public appearance (opening, completion, first issue). A phase -> its start.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1852, peg: lion, confidence: high, source: "WP: Shwedagon Pagoda (fort from April 1852)",
+     event: "British troops fortify the Shwedagon platform and keep a garrison on it",
+     scene: "A LION in a red coat drags cannon up the Shwedagon stairs and turns the golden terrace into a British fort."}
+  - {year: 1853, peg: llama, confidence: high, source: "WP: Customs House, Yangon",
+     event: "The first customs house, a wooden building, goes up on the Strand after the war",
+     place: "Strand Road",
+     scene: "A LLAMA hauls teak planks to the Strand riverbank and nails up Rangoon's first wooden customs house."}
+  - {year: 1874, peg: car, confidence: high, source: "Imperial Gazetteer (31 July); WP: Mayor of Yangon",
+     event: "The Rangoon municipality is constituted, with R. C. Evanson as president of the committee",
+     scene: "A CAR full of new committee members pulls up beside the Sule Pagoda, and Rangoon gets its own municipality."}
+  - {year: 1879, peg: cowboy, confidence: high, source: "Imperial Gazetteer: Rangoon City",
+     event: "Rangoon city is separated from Hanthawaddy District and becomes a district of its own",
+     scene: "A COWBOY lassoes Rangoon and pulls it out of Hanthawaddy District, so the city stands as a district alone."}
+  - {year: 1887, peg: fox, confidence: high, source: "WP: Insein Prison; YangonGUI (1887)",
+     event: "Insein jail is built, with radial wings, to relieve the full Rangoon Central Gaol",
+     place: "Insein",
+     scene: "A FOX paces the radial wings of the new Insein jail, built to take the overflow of Rangoon Central Gaol."}
+  - {year: 1889, peg: fob, confidence: high, source: "WP: Ministers' Building (late 1889)",
+     event: "Work starts on the red-brick Government Secretariat to the design of Henry Hoyne-Fox",
+     place: "Theinbyu Road",
+     scene: "Henry Hoyne-Fox hangs a FOB on the first red brick, and work starts on the huge Secretariat on Theinbyu Road."}
+  - {year: 1890, peg: bees, confidence: high, source: "Imperial Gazetteer: Rangoon City",
+     event: "A special Deputy-Commissioner takes over the management of the Rangoon Town Lands",
+     scene: "BEES swarm over the Rangoon Town Lands map until a special Deputy-Commissioner takes the land rents in hand."}
+  - {year: 1893, peg: palm, confidence: medium, source: "Imperial Gazetteer (June riot); WP: Rangoon riots",
+     event: "A religious riot between Hindus and Muslims breaks out in Rangoon",
+     scene: "Hindu and Muslim crowds rip PALM fronds from the Rangoon street trees and swing them at each other in the June riot."}
+  - {year: 1899, peg: pipe, confidence: high, source: "Imperial Gazetteer (June)",
+     event: "A Commissioner of Police for Rangoon takes direct charge of the city police",
+     scene: "A new Commissioner lights his PIPE in the Rangoon police office and takes the city force from the provincial inspector-general."}
+  - {year: 1900, peg: sauce, confidence: high, source: "WP: Chief Justice of Myanmar",
+     event: "The Chief Court of Lower Burma is set up in Rangoon in place of the Judicial Commissioner",
+     scene: "The first Chief Judge stamps the opening order of the Chief Court of Lower Burma with a seal of red SAUCE."}
+  - {year: 1905, peg: seal, confidence: high, source: "WP: Ministers' Building; YangonGUI",
+     event: "The east and west wings of the Secretariat are finished",
+     place: "Theinbyu Road",
+     scene: "A SEAL balances the last cupola on its nose, sets it on the east wing, and the U-shaped Secretariat is complete."}
+  - {year: 1907, peg: ski, confidence: medium, source: "YangonGUI: Divisional Court (1900-1907)",
+     event: "The Accountant-General's Office and Currency Department building is finished at the river end of Phayre Street",
+     place: "1 Pansodan Street",
+     scene: "Clerks SKI down the marble steps of the new Currency Department building at the river end of Phayre Street."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "WP: High Court Building (Yangon); YangonGUI",
+     event: "The red-brick High Court building of James Ransome, with its clock tower, is finished",
+     place: "Phayre (Pansodan) Street",
+     scene: "James Ransome paints a red-brick TATTOO of a clock tower on Phayre Street, and the High Court building stands finished."}
+  - {year: 1912, peg: tongue, confidence: medium, source: "YangonGUI: Government Press (1906-1912)",
+     event: "The Government Press buildings of John Begg are finished",
+     place: "Theinbyu Road",
+     scene: "A printing press sticks out a paper TONGUE from John Begg's finished Government Press buildings on Theinbyu Road."}
+  - {year: 1916, peg: dish, confidence: high, source: "WP: Customs House, Yangon; YangonGUI (1912-1916)",
+     event: "John Begg's brick Custom House replaces the wooden one on the Strand",
+     place: "132 Strand Road",
+     scene: "A DISH of import duties is set on the desk of John Begg's new brick Custom House on Strand Road."}
+  - {year: 1919, peg: tuba, confidence: medium, source: "WP: Ministers' Building",
+     event: "A council chamber for the legislature is built inside the Secretariat courtyard",
+     place: "Secretariat",
+     scene: "A TUBA booms the opening note in the new council chamber built inside the Secretariat courtyard."}
+  - {year: 1920, peg: nose, confidence: high, source: "WP: Rangoon Development Trust",
+     event: "The Rangoon Development Trust Act sets up a trust for town planning in the municipality",
+     scene: "A planner's NOSE sniffs out the swamps on the Rangoon map, and the new Development Trust draws streets over them."}
+  - {year: 1921, peg: ant, confidence: medium, source: "WP: Timeline of Yangon",
+     event: "The city boundaries of Rangoon are extended",
+     scene: "A giant ANT drags the Rangoon boundary stones outward into the paddy fields, and the city grows."}
+  - {year: 1922, peg: nun, confidence: high, source: "WP: Mayor of Yangon (Act of August)",
+     event: "The City of Rangoon Municipal Act turns the municipal committee into the Rangoon Corporation",
+     scene: "A NUN rings the hall bell as the old municipal committee becomes the elected Rangoon Corporation."}
+  - {year: 1922, peg: nun, confidence: medium, source: "WP: Mayor of Yangon (21 December)",
+     event: "Peston Padamji Ginwala becomes the first president of the Rangoon Corporation",
+     scene: "A NUN places the chain of office on Peston Ginwala, the Rangoon Corporation's first president."}
+  - {year: 1922, peg: nun, confidence: high, source: "Search: WP Chief Justice of Myanmar; BL letters patent",
+     event: "A High Court of Judicature at Rangoon takes the place of the Chief Court",
+     place: "High Court building",
+     scene: "A NUN in judge's robes hangs the new High Court of Judicature sign over the Chief Court door on Phayre Street."}
+  - {year: 1924, peg: hanger, confidence: medium, source: "WP: Mayor of Yangon (8 January)",
+     event: "Ba Yin becomes president of the Rangoon Corporation",
+     scene: "Ba Yin takes the president's robe from a HANGER in the Corporation office and puts it on."}
+  - {year: 1926, peg: nacho, confidence: medium, source: "WP: Yangon City Hall (1926 start); YangonGUI 1925-1940",
+     event: "Work starts on U Tin's City Hall on the site of the Ripon Hall",
+     place: "Maha Bandula Road",
+     scene: "Builders lay a giant NACHO as the first slab where the Ripon Hall stood, and work on U Tin's City Hall begins."}
+  - {year: 1928, peg: knife, confidence: medium, source: "Pacific Wrecks (1928); FIBIS (c. 1927); Hansard 1927",
+     event: "The British Army sets up a cantonment at Mingaladon for the Rangoon garrison",
+     place: "Mingaladon",
+     scene: "A KNIFE cuts the ribbon on the barrack gate, and the Rangoon garrison moves into its Mingaladon cantonment."}
+  - {year: 1928, peg: knife, confidence: disputed, source: "YangonGUI (1926-1928); WP heritage list (1920)",
+     event: "The Port Commissioners' office with its bell tower is finished on the Strand",
+     place: "10 Pansodan Street",
+     scene: "A ship's KNIFE carves the Port Commissioners' crest on the new bell-tower office at the foot of Pansodan Street."}
+  - {year: 1929, peg: knob, confidence: high, source: "BuildMyanmar (27 November); WP: Shwedagon Pagoda",
+     event: "The last British troops leave the Shwedagon after a military occupation of seventy-seven years",
+     scene: "A soldier turns the KNOB of the Shwedagon fort gate one last time and marches the British garrison off the hill."}
+  - {year: 1930, peg: mouse, confidence: high, source: "WP: 1930 Rangoon riots (24 June)",
+     event: "A riot breaks out in Rangoon Central Jail between Burman prisoners and the mostly Indian staff",
+     place: "Rangoon Central Jail",
+     scene: "A MOUSE gnaws through the cell door, and Burman prisoners riot against the Indian warders of Rangoon Central Jail."}
+  - {year: 1931, peg: moth, confidence: medium, source: "Search: Papers Past (5 Jan); Irrawaddy",
+     event: "Anti-Chinese riots spread from Chinatown through Rangoon",
+     place: "Chinatown (Latha)",
+     scene: "A MOTH flies from a Latha noodle shop lamp, and wherever it lands Burmese mobs attack Chinese shops."}
+  - {year: 1931, peg: moth, confidence: medium, source: "YangonGUI (1927-1931)",
+     event: "The New Law Courts and the Police Commissioner's office are finished on Bank Street",
+     place: "Bank Street",
+     scene: "A MOTH lands on the gavel in the new Law Courts on Bank Street, beside the Police Commissioner's office."}
+  - {year: 1934, peg: hammer, confidence: medium, source: "WP: Mayor of Yangon (9 January)",
+     event: "The head of the Corporation takes the title Mayor; J. K. Munshi is the first Mayor of Rangoon",
+     scene: "A HAMMER strikes the new nameplate 'Mayor of Rangoon' onto J. K. Munshi's office door."}
+  - {year: 1936, peg: match, confidence: medium, source: "WP: Yangon City Hall; Timeline of Yangon",
+     event: "U Tin's City Hall, with Burmese tiered roofs, is finished",
+     place: "Maha Bandula Road",
+     scene: "A MATCH lights the first lamp under the tiered pyatthat roofs of U Tin's finished City Hall."}
+  - {year: 1938, peg: movie, confidence: high, source: "WP: Bo Aung Kyaw Day (20 December)",
+     event: "Mounted police charge students who block the Secretariat; Bo Aung Kyaw is struck and dies of his wound",
+     place: "Secretariat",
+     scene: "A MOVIE camera films mounted police batons falling on students at the Secretariat gate, and Aung Kyaw falls."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP: Bombing of Rangoon in WWII; ww2db",
+     event: "Japanese bombers make their first raid on Rangoon; many civilians die in the streets",
+     scene: "A RADIO in the Rangoon bazaar screams the siren as the first Japanese bombs fall on the crowded streets."}
+  - {year: 1941, peg: radio, confidence: medium, source: "Search: WP Yin May (25 December)",
+     event: "The Christmas Day air raid destroys the Dufferin maternity hospital",
+     place: "Dufferin Hospital",
+     scene: "A RADIO plays a Christmas carol in the Dufferin Hospital ward until a Japanese bomb brings the building down."}
+  # science
+  - {year: 1852, peg: lion, confidence: medium, source: "Search: NTU Site and Space; YangonGUI",
+     event: "Dr William Montgomerie sends his memorandum for the plan of a new Rangoon",
+     scene: "A LION holds the pen as William Montgomerie draws the first street grid of a new Rangoon on the burned riverbank."}
+  - {year: 1853, peg: llama, confidence: medium, source: "Search: Site and Space; YangonGUI (Fraser plan)",
+     event: "Lieutenant Alexander Fraser draws the street grid of the new city, with the Sule Pagoda at its centre",
+     place: "Sule Pagoda",
+     scene: "A LLAMA pulls Lieutenant Fraser's measuring chain in straight lines from the Sule Pagoda and marks out the grid."}
+  - {year: 1877, peg: cake, confidence: high, source: "WP: Yangon Central railway station",
+     event: "The first Rangoon railway station opens on Phayre Street; people call it the Fairy Station",
+     place: "Phayre Street",
+     scene: "A CAKE with a Victorian station on top sits on the lawns of Phayre Street, and the crowd calls it the Fairy Station."}
+  - {year: 1883, peg: foam, confidence: medium, source: "WP: Inya Lake (1882-1883); Timeline (1883); one: 1884",
+     event: "Victoria Lake, the new water reservoir north of the city, is finished",
+     place: "Inya Lake",
+     scene: "FOAM rises as the last dam gap closes, and Victoria Lake fills as Rangoon's new reservoir."}
+  - {year: 1884, peg: fairy, confidence: high, source: "WP: Yangon Tram (4 March)",
+     event: "The Rangoon Steam Tramway opens its first lines from the Strand to the Shwedagon",
+     place: "Strand Road",
+     scene: "A FAIRY blows the whistle, and the first steam tram puffs from the Strand up to the Shwedagon."}
+  - {year: 1889, peg: fob, confidence: high, source: "Imperial Gazetteer: Rangoon City",
+     event: "Rangoon's new sewers with ejectors start work and pump the night-soil to an outfall near Monkey Point",
+     scene: "A pump engineer winds his FOB watch as the ejectors push the city sewage out past Monkey Point."}
+  - {year: 1899, peg: pipe, confidence: medium, source: "WP: Yangon General Hospital",
+     event: "The Rangoon General Hospital is set up",
+     scene: "A PIPE organ of stethoscopes sounds as the Rangoon General Hospital takes its first patients."}
+  - {year: 1904, peg: sewer, confidence: medium, source: "Search: Myanmar state newspaper; Imperial Gazetteer",
+     event: "The earthen dam of Hlawga reservoir is finished to give Rangoon more water",
+     place: "Hlawga",
+     scene: "A SEWER pipe runs backwards, carrying fresh water from the new Hlawga dam down to thirsty Rangoon."}
+  - {year: 1906, peg: sushi, confidence: high, source: "WP: Yangon Tram; FIBIS (15 December)",
+     event: "The first electric trams run in Rangoon, powered from the Ahlone generating station",
+     place: "Ahlone",
+     scene: "A SUSHI chef at Ahlone throws the power switch, and the first electric tram glides down Rangoon's street."}
+  - {year: 1906, peg: sushi, confidence: high, source: "WP: Yangon Zoo; Irrawaddy (January)",
+     event: "The Victoria Memorial Park and Zoological Gardens open by the Royal Lake; Thibaw's white elephant is the main attraction",
+     place: "Kandawgyi",
+     scene: "Thibaw's white elephant eats SUSHI from a keeper's hand on the opening day of the zoo by the Royal Lake."}
+  - {year: 1908, peg: sofa, confidence: high, source: "WP: Yangon Tram (12 March)",
+     event: "The last route of the electric tramway opens; the network has five routes",
+     scene: "A SOFA bolted to the last new tram rides the fifth route, and the electric network is complete."}
+  - {year: 1908, peg: sofa, confidence: medium, source: "Search: Anglo-Burmese Library; FIBIS (1909 in one)",
+     event: "Burmah Oil's pipeline from Yenangyaung reaches the Syriam refinery",
+     place: "Thanlyin",
+     scene: "Crude oil gushes out of the pipeline onto a SOFA at the Syriam refinery, the end of the long line from Yenangyaung."}
+  - {year: 1911, peg: tattoo, confidence: medium, source: "WP: Yangon General Hospital; YangonGUI (1904-1911)",
+     event: "The new brick Rangoon General Hospital of Hoyne-Fox opens, with electric operating theatres",
+     place: "Commissioner Road",
+     scene: "A surgeon with a TATTOO of a scalpel switches on the electric lamp in the new General Hospital theatre."}
+  - {year: 1911, peg: tattoo, confidence: medium, source: "WP: Yangon Central railway station",
+     event: "The Rangoon railway station is pulled down and rebuilt",
+     place: "Phayre Street",
+     scene: "Workmen scrape the old Fairy Station TATTOO off the wall, knock the station down, and build a new one."}
+  - {year: 1917, peg: dog, confidence: high, source: "WP: Central Telegraph Office; YangonGUI (1913-1917)",
+     event: "John Begg's steel-framed Central Telegraph Office is finished",
+     place: "Pansodan and Maha Bandula Road",
+     scene: "A DOG taps out the first message in Morse with its paw in John Begg's new Central Telegraph Office."}
+  - {year: 1933, peg: mummy, confidence: high, source: "Papers Past (Sept); WP: Imperial Airways (23 Sept)",
+     event: "Imperial Airways extends its England to India air mail service on to Rangoon",
+     scene: "A MUMMY wrapped in air-mail stamps climbs out of the first Imperial Airways liner to land at Rangoon."}
+  # religion
+  - {year: 1854, peg: lawyer, confidence: high, source: "WP: Musmeah Yeshua Synagogue",
+     event: "Baghdadi Jews build a wooden synagogue on land the government gives them",
+     place: "26th Street",
+     scene: "A LAWYER hands the land grant to the Baghdadi Jews, and they raise a wooden synagogue on it."}
+  - {year: 1855, peg: lily, confidence: medium, source: "WP: Shwedagon Pagoda",
+     event: "Maung Htaw Lay gets compensation from Phayre and starts the repair of the Shwedagon",
+     scene: "Maung Htaw Lay plants a golden LILY on the damaged Shwedagon terrace and starts its repair with Phayre's money."}
+  - {year: 1862, peg: chain, confidence: disputed, source: "WP: Armenians in Myanmar (1862); YangonGUI (1863)",
+     event: "The Armenians build their church of St John the Baptist",
+     place: "Bo Aung Kyaw Street",
+     scene: "Armenian merchants hang a bronze CHAIN with a cross over the door of their new St John the Baptist church."}
+  - {year: 1863, peg: gem, confidence: high, source: "WP: Kheng Hock Keong",
+     event: "Hokkien clans finish the wooden Kheng Hock Keong temple to Guanyin on the Strand",
+     place: "Strand Road",
+     scene: "Hokkien clans set a GEM in Guanyin's crown as their wooden Kheng Hock Keong temple opens on the Strand."}
+  - {year: 1865, peg: jelly, confidence: medium, source: "YangonGUI: Surti Sunni Jamah Mosque (ca. 1860s)",
+     event: "Gujarati merchants build the Surti Sunni Jamah Mosque (approximate)",
+     place: "Shwebontha Road",
+     scene: "Surti merchants pour a JELLY mould shaped like a dome, and it sets as their Sunni Jamah Mosque."}
+  - {year: 1868, peg: chef, confidence: high, source: "WP: Guanyin Gumiao Temple",
+     event: "The Cantonese finish rebuilding the Guanyin Gumiao temple after the fire",
+     place: "Maha Bandula Road",
+     scene: "A Cantonese CHEF stirs mortar in a wok and finishes the rebuilt Guanyin Gumiao temple."}
+  - {year: 1871, peg: cat, confidence: high, source: "WP: Shri Kali Temple; YangonGUI",
+     event: "Tamil migrants build the Shri Kali temple",
+     place: "Konzedan Street",
+     scene: "A CAT climbs the roof of the new Shri Kali temple and sits among the carved gods the Tamils set there."}
+  - {year: 1885, peg: waffle, confidence: high, source: "WP: Immanuel Baptist Church (Yangon)",
+     event: "An American missionary builds the Immanuel Baptist Church",
+     place: "Maha Bandula Garden Street",
+     scene: "An American missionary bakes a WAFFLE with a church pattern, and the Immanuel Baptist Church rises in its shape."}
+  - {year: 1886, peg: fish, confidence: high, source: "WP: Holy Trinity Cathedral; Archiseek",
+     event: "Lord Dufferin lays the foundation stone of the Anglican Holy Trinity Cathedral",
+     place: "Bogyoke Road",
+     scene: "Lord Dufferin lowers a stone FISH into the mud as the foundation stone of Holy Trinity Cathedral."}
+  - {year: 1887, peg: fox, confidence: medium, source: "YangonGUI: Siyin Baptist Church",
+     event: "St Philip's Church is built",
+     place: "Bo Myat Tun Road",
+     scene: "A FOX with a choir collar sings the first hymn in the new St Philip's Church."}
+  - {year: 1894, peg: bear, confidence: disputed, source: "WP: Holy Trinity Cathedral (1894); Lonely Planet (1895)",
+     event: "Robert Chisholm's Indo-Saracenic Holy Trinity Cathedral is finished",
+     place: "Bogyoke Road",
+     scene: "A BEAR carries the last red brick up the scaffold, and Chisholm's Holy Trinity Cathedral is finished."}
+  - {year: 1896, peg: peach, confidence: high, source: "WP: Musmeah Yeshua Synagogue; YangonGUI",
+     event: "The stone Musmeah Yeshua Synagogue replaces the wooden one",
+     place: "26th Street",
+     scene: "A PEACH tree's wood is cut away, and the stone Musmeah Yeshua Synagogue rises where the wooden one stood."}
+  - {year: 1899, peg: pipe, confidence: high, source: "WP: St Mary's Cathedral, Yangon (19 November)",
+     event: "Bishop Cardot lays the cornerstone of St Mary's Catholic Cathedral",
+     place: "Bo Aung Kyaw Street",
+     scene: "Bishop Cardot taps a PIPE on the white marble cornerstone of St Mary's Cathedral and blesses it."}
+  - {year: 1899, peg: pipe, confidence: medium, source: "WP: Chaukhtatgyi Buddha Temple",
+     event: "Sir Po Tha pays for the building of the Chaukhtatgyi reclining Buddha",
+     place: "Shwegondaing",
+     scene: "Sir Po Tha blows a PIPE of gold coins over Shwegondaing, and the reclining Buddha begins to rise."}
+  - {year: 1902, peg: sun, confidence: high, source: "WP: U Dhammaloka; Shwedagon Pagoda",
+     event: "The Irish monk U Dhammaloka confronts a police officer who wears shoes on the Shwedagon",
+     scene: "Under a blazing SUN on the Shwedagon terrace, U Dhammaloka points at a policeman's boots and orders them off."}
+  - {year: 1903, peg: sumo, confidence: high, source: "WP: Kheng Hock Keong",
+     event: "A new brick Kheng Hock Keong temple replaces the wooden one",
+     place: "Strand Road",
+     scene: "A SUMO wrestler pushes the old wooden temple aside, and the brick Kheng Hock Keong stands on the Strand."}
+  - {year: 1907, peg: ski, confidence: high, source: "WP: U Dhammaloka",
+     event: "U Dhammaloka founds the Buddhist Tract Society in Rangoon",
+     scene: "U Dhammaloka slides on a SKI down a hill of printed tracts as his Buddhist Tract Society starts work."}
+  - {year: 1907, peg: ski, confidence: medium, source: "WP: Chaukhtatgyi (1907); YangonGUI (1907-1912)",
+     event: "The first Chaukhtatgyi reclining Buddha image is finished, with an angry-looking face",
+     place: "Shwegondaing",
+     scene: "A builder on a SKI slides along the new reclining Buddha and finds its finished face scowling."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "WP: St Mary's Cathedral, Yangon (22 February)",
+     event: "St Mary's Cathedral is dedicated to the Immaculate Conception",
+     place: "Bo Aung Kyaw Street",
+     scene: "The priests draw a TATTOO of the Virgin on the new red-brick front, and St Mary's Cathedral is dedicated."}
+  - {year: 1913, peg: tomb, confidence: medium, source: "Search: WP Holy Trinity Cathedral",
+     event: "Holy Trinity Cathedral gets its spire",
+     place: "Bogyoke Road",
+     scene: "Masons stack a TOMB-shaped stone cap at the top of the tower, and Holy Trinity gets its spire."}
+  - {year: 1914, peg: tower, confidence: medium, source: "YangonGUI: Jain Temple",
+     event: "The Jain community builds its temple",
+     place: "29th Street",
+     scene: "A white TOWER of carved marble rises on 29th Street as the Jain community builds its temple."}
+  - {year: 1918, peg: dove, confidence: medium, source: "YangonGUI: Mogul Shia Mosque (1914-1918)",
+     event: "The Mogul Shia Mosque is finished",
+     place: "30th Street",
+     scene: "A DOVE lands on the green minaret of the finished Mogul Shia Mosque on 30th Street."}
+  - {year: 1919, peg: tuba, confidence: high, source: "WP: Shwedagon Pagoda; BuildMyanmar",
+     event: "The government bans footwear on the Shwedagon, but lets officials on duty keep their shoes",
+     scene: "A TUBA blasts the new rule on the Shwedagon steps: shoes off for all, except officials on duty."}
+  - {year: 1930, peg: mouse, confidence: medium, source: "BuildMyanmar (2 March)",
+     event: "The western stairway of the Shwedagon opens to Burmese worshippers again",
+     place: "Shwedagon west stairway",
+     scene: "A MOUSE cuts the ribbon at the foot of the Shwedagon western stairway, and Burmese worshippers climb it again."}
+  - {year: 1931, peg: moth, confidence: high, source: "Papers Past (10 March, two papers); BuildMyanmar",
+     event: "A fire badly damages the wooden buildings on the Shwedagon platform",
+     scene: "A MOTH flies into a candle on the Shwedagon terrace, and fire races through the wooden shrines."}
+  - {year: 1931, peg: moth, confidence: high, source: "WP: University of Yangon (27 July)",
+     event: "Chancellor Charles Innes lays the cornerstone of Judson Church on the university campus",
+     place: "Pyay Road",
+     scene: "A MOTH lands on the cornerstone of Judson Church as Chancellor Innes taps it into place."}
+  - {year: 1932, peg: moon, confidence: high, source: "WP: Musmeah Yeshua Synagogue",
+     event: "A second synagogue, Beth El, opens for the growing Jewish community",
+     scene: "A full MOON lights the doors of Beth El, Rangoon's second synagogue, on its opening night."}
+  # arts
+  - {year: 1853, peg: llama, confidence: disputed, source: "Press chronology (5 January); WP Timeline: 1854",
+     event: "The Rangoon Chronicle, a twice-weekly paper, starts publication",
+     scene: "A LLAMA carries a bundle of the first Rangoon Chronicle through the new town."}
+  - {year: 1854, peg: lawyer, confidence: medium, source: "WP: Jubilee Hall, Rangoon",
+     event: "Assembly rooms for the colonial administration are built on the later Jubilee Hall site",
+     place: "Shwedagon Pagoda Road",
+     scene: "A LAWYER chairs the first meeting in the new wooden assembly rooms on Shwedagon Pagoda Road."}
+  - {year: 1858, peg: wolf, confidence: high, source: "WP: The Rangoon Times; press chronology (2 June)",
+     event: "The Rangoon Chronicle takes the name The Rangoon Times",
+     scene: "A WOLF tears the old masthead off the Chronicle press, and the paper comes out as The Rangoon Times."}
+  - {year: 1861, peg: jet, confidence: medium, source: "Press chronology",
+     event: "The Rangoon Gazette starts as a rival to The Rangoon Times",
+     scene: "A JET of ink sprays from the new Rangoon Gazette press straight onto the Times office window."}
+  - {year: 1868, peg: chef, confidence: high, source: "WP: Maha Bandula Park",
+     event: "Fytche Square is laid out on the swampy Tank Square",
+     place: "Maha Bandula Park",
+     scene: "A CHEF drains the swampy Tank Square like a pot of rice water and lays out green Fytche Square."}
+  - {year: 1869, peg: ship, confidence: medium, source: "Press chronology",
+     event: "The Burmah Herald, the first Burmese-language newspaper of Rangoon, appears",
+     scene: "A paper SHIP folded from the first Burmah Herald sails down the Rangoon River in Burmese script."}
+  - {year: 1871, peg: cat, confidence: medium, source: "Press chronology (8 May)",
+     event: "The Burmah Gazette, a Burmese weekly, starts",
+     scene: "A CAT sleeps on the warm first copy of the Burmah Gazette, a new Burmese weekly."}
+  - {year: 1883, peg: foam, confidence: high, source: "WP: Bernard Free Library (21 February)",
+     event: "Charles Bernard opens the Bernard Free Library with his books and Burmese manuscripts",
+     scene: "Charles Bernard washes the dust off palm-leaf manuscripts in FOAM and opens his free library to Rangoon."}
+  - {year: 1896, peg: peach, confidence: high, source: "WP: Maha Bandula Park",
+     event: "A white marble statue of Queen Victoria, a gift of an Armenian firm, is set up in Fytche Square",
+     place: "Fytche Square",
+     scene: "Queen Victoria's marble statue holds a PEACH in Fytche Square, a gift of an Armenian firm."}
+  - {year: 1897, peg: pig, confidence: high, source: "WP: Jubilee Hall, Rangoon",
+     event: "The Jubilee Hall is finished for Queen Victoria's Diamond Jubilee",
+     place: "Shwedagon Pagoda Road",
+     scene: "A PIG in a diamond collar opens the doors of the new Jubilee Hall for Victoria's Diamond Jubilee."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "WP: The Sun (Rangoon) (4 July)",
+     event: "Burmese nationalists start the newspaper Thuriya (The Sun)",
+     scene: "A rising-sun TATTOO glows on the first page of Thuriya, the nationalists' new paper."}
+  - {year: 1913, peg: tomb, confidence: disputed, source: "WP: Burma Art Club (1913, 1914 or 1918)",
+     event: "British painters start the Burma Art Club at the Rangoon Government High School",
+     scene: "British painters set their easels on an old TOMB in the High School yard and start the Burma Art Club."}
+  - {year: 1914, peg: tower, confidence: high, source: "WP: Myanma Alin",
+     event: "The magazine Myanma Alin (New Light of Burma) is founded in Rangoon",
+     scene: "A lighthouse TOWER shines the new light of Myanma Alin over Rangoon from its first page."}
+  - {year: 1915, peg: doll, confidence: high, source: "WP: Burma Art Club",
+     event: "The Rangoon Times prints a cartoon by Ba Gale, the first cartoon by a Burmese artist in a newspaper",
+     scene: "Ba Gale draws a DOLL in a sola topi, and The Rangoon Times prints the first cartoon by a Burmese artist."}
+  - {year: 1917, peg: dog, confidence: medium, source: "Search: British Council (March)",
+     event: "The first issue of Thuriya magazine prints what many call the first Burmese short story",
+     scene: "A DOG carries the first Thuriya magazine home, with what readers call the first Burmese short story."}
+  - {year: 1918, peg: dove, confidence: medium, source: "WP: Lim Chin Tsong (1915-1918); YangonGUI",
+     event: "Lim Chin Tsong finishes his palace with a Chinese pavilion tower on Golden Valley",
+     place: "Kaba Aye Pagoda Road",
+     scene: "A DOVE lands on the five-storey Chinese tower of Lim Chin Tsong's finished palace."}
+  - {year: 1920, peg: nose, confidence: medium, source: "WP: Belmond Governor's Residence; YangonGUI",
+     event: "A two-storey teak mansion, later the Governor's Residence, is built",
+     place: "Bo Myat Tun Road",
+     scene: "A carpenter planes a long teak NOSE for the gable of the new two-storey mansion on Bo Myat Tun Road."}
+  - {year: 1922, peg: nun, confidence: medium, source: "WP: Pegu Club",
+     event: "The Pegu Club builds the Prince of Wales Great Hall for the prince's visit",
+     place: "Pegu Club",
+     scene: "A NUN dusts the new Prince of Wales Great Hall at the Pegu Club before the prince arrives."}
+  # economy
+  - {year: 1854, peg: lawyer, confidence: high, source: "WP: Theingyi Market",
+     event: "Surati merchants start the bamboo Surati Bara Bazaar, later Theingyi Market",
+     place: "Maha Bandula Road",
+     scene: "A LAWYER signs the stall leases on bamboo poles as Surati merchants open the Surati Bara Bazaar."}
+  - {year: 1866, peg: judge, confidence: medium, source: "Search: Lonely Planet; YangonGUI (Rowe and Co)",
+     event: "Rowe and Company, later called the Harrods of the East, is founded in Rangoon",
+     scene: "A JUDGE in a wig buys the first parcel at Rowe and Company, the shop that becomes the Harrods of the East."}
+  - {year: 1880, peg: vase, confidence: medium, source: "WP: Port of Yangon; Port Commissioners Act",
+     event: "The Commissioners for the Port of Rangoon take over the port",
+     scene: "A tall VASE of river water is handed to the new Port Commissioners, who now run the Rangoon wharves."}
+  - {year: 1885, peg: waffle, confidence: medium, source: "Search: RMG photo albums (Momein)",
+     event: "The Irrawaddy Flotilla dockyard at Dalla puts together river steamers sent out in pieces",
+     place: "Dalla dockyard",
+     scene: "Dalla shipwrights bolt steel plates together like WAFFLE squares and launch a new Flotilla paddle steamer."}
+  - {year: 1897, peg: pig, confidence: medium, source: "Search: Anglo-Burmese Library (April start)",
+     event: "Burmah Oil finishes its refineries at Syriam and Dunneedaw",
+     place: "Thanlyin",
+     scene: "A PIG wallows in the first barrel of lamp oil from Burmah Oil's finished refinery at Syriam."}
+  - {year: 1900, peg: sauce, confidence: medium, source: "YangonGUI: British Embassy (Swales)",
+     event: "The shipping firm J and F Graham builds its Thomas Swales office on the Strand",
+     place: "80 Strand Road",
+     scene: "A ship's cook pours SAUCE on the plans of J and F Graham's new office on the Strand."}
+  - {year: 1901, peg: soda, confidence: high, source: "WP: Strand Hotel; YangonGUI",
+     event: "John Darwood's Strand Hotel opens; the Sarkies brothers later buy it",
+     place: "92 Strand Road",
+     scene: "A waiter pops SODA bottles on the Strand Hotel verandah on opening night for John Darwood's guests."}
+  - {year: 1901, peg: soda, confidence: medium, source: "YangonGUI: Myanma Foreign Trade Bank",
+     event: "The Hongkong and Shanghai Banking Corporation building is finished",
+     place: "Maha Bandula Garden Street",
+     scene: "An HSBC clerk counts silver into a SODA fountain in the bank's new Rangoon hall."}
+  - {year: 1902, peg: sun, confidence: medium, source: "YangonGUI; WP: Kyauktada Township",
+     event: "A. Scott and Company builds its office on Merchant Road",
+     place: "Merchant Road",
+     scene: "A brass SUN is set over the door of A. Scott and Company's new office on Merchant Road."}
+  - {year: 1903, peg: sumo, confidence: medium, source: "Press chronology",
+     event: "Reuters opens a news office in Rangoon",
+     scene: "A SUMO wrestler shoulders the Reuters telegraph and carries it into the first news office in Rangoon."}
+  - {year: 1905, peg: seal, confidence: high, source: "Imperial Gazetteer: Rangoon City",
+     event: "The Rangoon Port Act sets up a Port Trust for wharves, buoys and river lights",
+     scene: "A SEAL balances a river buoy on its nose as the new Port Trust takes charge of the Rangoon lights."}
+  - {year: 1905, peg: seal, confidence: medium, source: "WP: Theingyi Market",
+     event: "Building A of Theingyi Market goes up after a fire",
+     place: "Theingyi Market",
+     scene: "A SEAL barks from the roof of Theingyi Market Building A, the new brick hall of hundreds of shops."}
+  - {year: 1905, peg: seal, confidence: medium, source: "YangonGUI: Fytche Square Building",
+     event: "Thomas Swales builds the Fytche Square Building",
+     place: "Sule Pagoda Road",
+     scene: "Thomas Swales stamps his architect's SEAL on the corner of the new Fytche Square Building."}
+  - {year: 1906, peg: sushi, confidence: medium, source: "Search: YangonGUI (Sofaer's Building)",
+     event: "Isaac Sofaer's building opens with a department store for imported luxuries",
+     place: "62 Pansodan Street",
+     scene: "Sofaer's new department store on Pansodan sells imported whisky and SUSHI to colonial shoppers."}
+  - {year: 1908, peg: sofa, confidence: high, source: "WP: General Post Office, Yangon; YangonGUI",
+     event: "Bulloch Brothers, rice traders, build their office, the later General Post Office",
+     place: "Bo Aung Kyaw Street",
+     scene: "Rice merchants sit on a SOFA of rice sacks in the new Bulloch Brothers office."}
+  - {year: 1908, peg: sofa, confidence: medium, source: "YangonGUI: Burmah Oil Company building",
+     event: "Burmah Oil builds its head office on Merchant Road",
+     place: "Merchant Road",
+     scene: "A Burmah Oil manager sinks into a leather SOFA in the company's new Merchant Road head office."}
+  - {year: 1910, peg: dice, confidence: medium, source: "YangonGUI (1908-1910); Lonely Planet (1910)",
+     event: "Rowe and Company's department store building is finished",
+     place: "Maha Bandula Garden Street",
+     scene: "Shoppers roll DICE for prizes on the opening day of Rowe and Company's new store."}
+  - {year: 1914, peg: tower, confidence: medium, source: "YangonGUI; WP heritage list",
+     event: "The Bank of Bengal builds its branch at Sule Pagoda Road and the Strand",
+     place: "Sule Pagoda Road",
+     scene: "Bank of Bengal clerks stack silver rupees into a TOWER in their new branch at the corner of the Strand."}
+  - {year: 1914, peg: tower, confidence: medium, source: "YangonGUI; WP heritage list",
+     event: "The Oriental Life Assurance building is built on Merchant Road",
+     place: "Merchant Road",
+     scene: "An insurance agent climbs the corner TOWER of the new Oriental Life Assurance building on Merchant Road."}
+  - {year: 1921, peg: ant, confidence: medium, source: "YangonGUI: Myanma Economic Bank Branch 1",
+     event: "Cox and Company, army bankers, build their Pansodan Street branch",
+     place: "Pansodan Street",
+     scene: "An ANT carries an army pay chest through the door of the new Cox and Company bank on Pansodan Street."}
+  - {year: 1925, peg: nail, confidence: medium, source: "WP: Strand Hotel",
+     event: "The Sarkies brothers sell the Strand Hotel to the Rangoon restaurateur Peter Aratoon",
+     place: "Strand Road",
+     scene: "Peter Aratoon drives a NAIL into the new owner's sign at the Strand Hotel he buys from the Sarkies."}
+  - {year: 1932, peg: moon, confidence: medium, source: "YangonGUI: Rander House",
+     event: "Rander House is built on Pansodan Street",
+     place: "Pansodan Street",
+     scene: "A paper MOON hangs over the door on the opening night of Rander House on Pansodan Street."}
+  - {year: 1933, peg: mummy, confidence: medium, source: "YangonGUI; WP: Kyauktada Township",
+     event: "The Irrawaddy Flotilla Company finishes its head office on Pansodan Street",
+     place: "50 Pansodan Street",
+     scene: "A MUMMY steamer captain is carried into the new Irrawaddy Flotilla head office on Pansodan Street."}
+  - {year: 1937, peg: mug, confidence: disputed, source: "YangonGUI (1937); WP heritage list (1936)",
+     event: "The Reserve Bank of India building is finished on Sule Pagoda Road",
+     place: "Sule Pagoda Road",
+     scene: "Clerks fill a giant MUG with new banknotes in the finished Reserve Bank of India building."}
+  - {year: 1937, peg: mug, confidence: medium, source: "WP: Strand Hotel",
+     event: "The Strand Hotel has a major renovation",
+     place: "Strand Road",
+     scene: "A MUG of fresh paint is splashed across the Strand Hotel lobby in its big renovation."}
+  - {year: 1938, peg: movie, confidence: medium, source: "WP: Theingyi Market",
+     event: "Building B of Theingyi Market is built",
+     place: "Theingyi Market",
+     scene: "A MOVIE poster covers the wall of the new Theingyi Market Building B on its first trading day."}
+  - {year: 1938, peg: movie, confidence: medium, source: "WP: 1300 Revolution",
+     event: "The oil strike spreads to the Burmah Oil refinery at Syriam",
+     place: "Thanlyin",
+     scene: "Refinery workers at Syriam turn off the stills and watch a strike MOVIE on the tank wall."}
+  - {year: 1941, peg: radio, confidence: medium, source: "YangonGUI (1939-1941)",
+     event: "The Chartered Bank building of Palmer and Turner is finished on Pansodan Street",
+     place: "Pansodan Street",
+     scene: "A RADIO announces the opening of the Chartered Bank's new Pansodan Street hall."}
+  # society
+  - {year: 1855, peg: lily, confidence: high, source: "WP: Shwedagon Pagoda; V&A headdress",
+     event: "Labourers building barracks east of the Shwedagon dig up a gold headdress of Queen Shin Sawbu",
+     scene: "A labourer's spade turns up a golden LILY crown of Queen Shin Sawbu in the barrack trench east of the Shwedagon."}
+  - {year: 1855, peg: lily, confidence: medium, source: "WP: Theingyi Market; Guanyin Gumiao (December)",
+     event: "A fire burns the Surati bazaar and the Cantonese Guanyin temple",
+     scene: "A burning LILY lantern falls into the bamboo stalls, and fire runs from the Surati bazaar to the Guanyin temple."}
+  - {year: 1857, peg: log, confidence: medium, source: "WP: Theingyi Market",
+     event: "Fire breaks out again in the Surati bazaar",
+     scene: "A burning LOG rolls into the Surati bazaar, and its bamboo stalls burn again."}
+  - {year: 1860, peg: cheese, confidence: disputed, source: "WP: BEHS 6 Botataung (1860); Gazetteer (1861)",
+     event: "The De La Salle Brothers found St Paul's school in a wooden building on Barr Street",
+     place: "Barr Street",
+     scene: "A De La Salle Brother cuts a CHEESE into lessons for the first boys of St Paul's school on Barr Street."}
+  - {year: 1861, peg: jet, confidence: high, source: "Imperial Gazetteer: Rangoon City",
+     event: "St John's Convent School for girls opens",
+     scene: "A JET of holy water blesses the first girls of St John's Convent School."}
+  - {year: 1864, peg: cherry, confidence: high, source: "Imperial Gazetteer: Rangoon City",
+     event: "The Diocesan Boys' School is founded to educate Europeans",
+     scene: "A bishop hands a CHERRY to each European boy on the first day of the Diocesan Boys' School."}
+  - {year: 1864, peg: cherry, confidence: high, source: "Imperial Gazetteer: Rangoon City",
+     event: "The Society for the Propagation of the Gospel founds St John's College",
+     scene: "An SPG missionary plants a CHERRY tree in the yard of the new St John's College."}
+  - {year: 1868, peg: chef, confidence: medium, source: "WP: Theingyi Market",
+     event: "Fire breaks out in the Surati bazaar for the third time",
+     place: "Theingyi Market",
+     scene: "A CHEF's wok flares in the Surati bazaar, and the market burns for the third time."}
+  - {year: 1871, peg: cat, confidence: high, source: "WP: Pegu Club",
+     event: "British officials found the Pegu Club on Cheape Road",
+     scene: "A CAT sips the first cocktail as British officials found the Pegu Club on Cheape Road."}
+  - {year: 1872, peg: coin, confidence: high, source: "Imperial Gazetteer: Rangoon City",
+     event: "The American Baptists open their Baptist College as a secondary school",
+     scene: "A Baptist missionary drops a COIN in the bell, and the Baptist College opens as a secondary school."}
+  - {year: 1874, peg: car, confidence: medium, source: "Imperial Gazetteer (Collegiate School, 1874)",
+     event: "The Rangoon Collegiate School, root of Rangoon College, is set up",
+     scene: "A school CAR drops the first pupils at the Rangoon Collegiate School, the seed of Rangoon College."}
+  - {year: 1879, peg: cowboy, confidence: medium, source: "Scots Football Worldwide (1879); Cambridge UL (c. 1879)",
+     event: "James George Scott, a teacher at St John's College, brings football to Burma",
+     scene: "A COWBOY in football boots kicks the first ball across the St John's College field while James George Scott blows the whistle."}
+  - {year: 1878, peg: cave, confidence: high, source: "Imperial Gazetteer: Rangoon City",
+     event: "The Lutheran Mission opens a school for Tamil children",
+     scene: "Tamil children find their new Lutheran Mission classroom in a lamplit CAVE of books."}
+  - {year: 1882, peg: oven, confidence: high, source: "WP: BEHS 1 Dagon",
+     event: "The Methodist Episcopal Girls School opens on Lewis Street",
+     place: "Lewis Street",
+     scene: "Methodist teachers bake an OVEN of slates for the first girls of the school on Lewis Street."}
+  - {year: 1882, peg: oven, confidence: high, source: "WP: Pegu Club; YangonGUI",
+     event: "The Pegu Club moves into its large teak clubhouse at Prome Road and Zagawar Road",
+     place: "Zagawar Road",
+     scene: "Club servants carry the bar's OVEN from Cheape Road to the new teak Pegu Club on Prome Road."}
+  - {year: 1882, peg: oven, confidence: high, source: "WP: Yangon Zoological Gardens",
+     event: "A first collection of wild animals starts at Phayre's Museum",
+     place: "Phayre's Museum",
+     scene: "A tiger warms itself by an OVEN in the yard of Phayre's Museum, the first animal of Rangoon's collection."}
+  - {year: 1884, peg: fairy, confidence: high, source: "WP: University of Yangon",
+     event: "The government sets up an Education Syndicate to run Rangoon College",
+     scene: "A FAIRY taps the Rangoon College gate with her wand, and the new Education Syndicate takes charge."}
+  - {year: 1886, peg: fish, confidence: high, source: "WP: BEHS 6 Botataung",
+     event: "St Paul's school moves to its present site",
+     scene: "St Paul's boys carry their desks like a long FISH to the school's new site."}
+  - {year: 1887, peg: fox, confidence: medium, source: "Search: WP Kyaikkasan Race Course; YangonGUI",
+     event: "The Rangoon Turf Club is founded, with a course on the maidan",
+     scene: "A FOX races the first jockeys round the maidan as the Rangoon Turf Club starts."}
+  - {year: 1888, peg: fife, confidence: low, source: "BuildMyanmar only (9 October)",
+     event: "An earthquake throws down the finial of the Shwedagon",
+     scene: "A FIFE shrills as the earthquake shakes the Shwedagon and its golden finial falls."}
+  - {year: 1894, peg: bear, confidence: high, source: "WP: BEHS 1 Dagon",
+     event: "The Methodist girls' school moves to Lancaster Road and becomes the Methodist English Girls High School",
+     place: "Lancaster Road",
+     scene: "A BEAR pulls a cart of desks to the Methodist girls' new building on Lancaster Road."}
+  - {year: 1903, peg: sumo, confidence: high, source: "Irrawaddy; Lost Footsteps; BuildMyanmar (2 March)",
+     event: "A tigress climbs onto the Shwedagon, and soldiers of the King's Regiment shoot her",
+     scene: "A striped SUMO wrestler, really a tigress, climbs up the gilded Shwedagon until British soldiers shoot her down."}
+  - {year: 1905, peg: seal, confidence: high, source: "Imperial Gazetteer; Lost Footsteps",
+     event: "Bubonic plague becomes epidemic in Rangoon",
+     scene: "A SEAL coughs on the Rangoon wharf as plague rats leave the ships, and the epidemic starts."}
+  - {year: 1905, peg: seal, confidence: high, source: "WP: Lim Chin Tsong",
+     event: "Lim Chin Tsong and his partners found the Anglo-Chinese boys' and girls' schools",
+     scene: "Lim Chin Tsong presses a red SEAL on the deeds of the Anglo-Chinese schools for Rangoon children."}
+  - {year: 1907, peg: ski, confidence: high, source: "WP: Lim Chin Tsong",
+     event: "Lim Chin Tsong founds the Lim Chin Tsong School",
+     scene: "Lim Chin Tsong slides down a SKI ramp of ledgers into the courtyard of his new school."}
+  - {year: 1909, peg: soap, confidence: high, source: "WP: BAA Ground",
+     event: "The Burma Athletic Association ground is finished",
+     place: "Zoological Garden Road",
+     scene: "Groundsmen wash the new BAA athletic ground with SOAP until the cricket pitch shines."}
+  - {year: 1912, peg: tongue, confidence: medium, source: "Search: Papers Past (March)",
+     event: "A fire destroys eight sawmills and dozens of timber depots",
+     scene: "A TONGUE of flame licks along the riverside timber yards and burns eight sawmills."}
+  - {year: 1912, peg: tongue, confidence: medium, source: "YangonGUI: Central Fire Station",
+     event: "The Central Fire Station is built",
+     place: "Sule Pagoda Road",
+     scene: "A fire engine sticks out a brass TONGUE of a bell from the new Central Fire Station on Sule Pagoda Road."}
+  - {year: 1912, peg: tongue, confidence: high, source: "WP: Gymkhana Ground, Rangoon (December)",
+     event: "The first recorded cricket match is played on the Gymkhana Ground",
+     place: "Halpin Road",
+     scene: "A batsman sticks out his TONGUE and hits the first recorded ball on the Gymkhana Ground."}
+  - {year: 1920, peg: nose, confidence: high, source: "WP: BEHS 2 Dagon (December)",
+     event: "Myoma National High School opens, the first nationalist school",
+     scene: "A NOSE in the air, the boycotting students march into Myoma, the first national high school."}
+  - {year: 1922, peg: nun, confidence: high, source: "WP: University of Yangon (22 December)",
+     event: "The foundation stone of the university's Convocation Hall is laid",
+     scene: "A NUN taps the foundation stone of the Convocation Hall, the first building on the university campus."}
+  - {year: 1924, peg: hanger, confidence: high, source: "WP: Yangon Technological University",
+     event: "Rangoon University sets up a Department of Engineering with two lecturers and seventeen students",
+     scene: "Seventeen engineering students hang their T-squares on one HANGER in the new department."}
+  - {year: 1925, peg: nail, confidence: medium, source: "WP: Supayalat; YangonGUI (mausoleum)",
+     event: "Queen Supayalat dies in Rangoon and is buried in a tomb near the Shwedagon",
+     place: "Shwedagon Pagoda Road",
+     scene: "A golden NAIL fixes the lid of Queen Supayalat's tomb near the Shwedagon."}
+  - {year: 1926, peg: nacho, confidence: medium, source: "Search: ISEAS blog (September)",
+     event: "The first women's football match is played, to raise money for a charity",
+     scene: "Women footballers kick a NACHO-shaped ball to raise money for charity in the first women's match."}
+  - {year: 1926, peg: nacho, confidence: medium, source: "WP: Kyaikkasan Race Course; YangonGUI",
+     event: "The Rangoon Turf Club moves to its new race course at Kyaikkasan",
+     place: "Kyaikkasan",
+     scene: "A jockey eats a NACHO at the finish post of the new Kyaikkasan race course."}
+  - {year: 1927, peg: ink, confidence: high, source: "WP: Yangon Technological University; Timeline",
+     event: "The engineering department becomes the BOC College of Engineering and Mining",
+     scene: "Burmah Oil dips its pen in INK and signs its name over the new BOC College of Engineering and Mining."}
+  - {year: 1927, peg: ink, confidence: high, source: "WP: Gymkhana Ground; BAA Ground",
+     event: "The touring MCC plays first-class cricket matches against Rangoon Gymkhana and Burma",
+     scene: "The MCC captain signs an INK scorecard after the first-class match against Rangoon Gymkhana."}
+  - {year: 1927, peg: ink, confidence: high, source: "WP: University of Yangon (8 December)",
+     event: "Harcourt Butler lays the foundation stone of the University Library",
+     scene: "Harcourt Butler pours INK into the mortar and lays the University Library's foundation stone."}
+  - {year: 1927, peg: ink, confidence: medium, source: "Papers Past (24 March cable); Hansard (Ahlone fire)",
+     event: "A fire destroys some hundreds of houses, among them European bungalows",
+     scene: "A pot of burning INK spills, and fire runs through hundreds of Rangoon houses and bungalows."}
+  - {year: 1928, peg: knife, confidence: medium, source: "WP: University of Yangon",
+     event: "The university finishes five hostels named Ava, Sagaing, Pinya, Bago and Thaton",
+     scene: "A KNIFE cuts five ribbons, one for each new university hostel from Ava to Thaton."}
+  - {year: 1929, peg: knob, confidence: medium, source: "WP: BEHS 2 Dagon; YangonGUI",
+     event: "U Tin's new building for Myoma National High School goes up",
+     place: "Myoma Kyaung Street",
+     scene: "U Tin fixes a carved KNOB to the door of the new Myoma school building."}
+  - {year: 1930, peg: mouse, confidence: high, source: "WP: University of Yangon (17 November)",
+     event: "The Rangoon University Students' Union building is finished",
+     scene: "A MOUSE runs up the steps of the finished Students' Union building and takes the debating chair."}
+  - {year: 1931, peg: moth, confidence: high, source: "WP: University of Yangon (31 January)",
+     event: "The Rangoon University Students' Union is formally founded",
+     scene: "A MOTH circles the lamp as Tun Sein takes the chair of the newly founded Students' Union."}
+  - {year: 1931, peg: moth, confidence: high, source: "WP: University of Yangon (28 July)",
+     event: "The Convocation Hall opens at the eleventh convocation",
+     scene: "A MOTH flutters over the graduates as the Convocation Hall opens at the eleventh convocation."}
+  - {year: 1931, peg: moth, confidence: high, source: "WP: University of Yangon",
+     event: "The University Library opens at Chancellor Road and Sagaing Road",
+     scene: "A MOTH lands on the first book taken from the shelves of the new University Library."}
+  - {year: 1939, peg: map, confidence: high, source: "WP: University of Yangon",
+     event: "An amended University Act gives an elected chancellor; Pe Maung Tin is the first Burmese chancellor",
+     scene: "Pe Maung Tin unrolls a MAP of the campus as the first Burmese chancellor of Rangoon University."}
+world_refs:
+  - {year: 1852, event: "British capture Rangoon and annex Pegu", cell: southeast_asia_politics_1800_1945}
+  - {year: 1853, event: "Port of Rangoon set up", cell: southeast_asia_economy_1800_1945}
+  - {year: 1857, event: "Calcutta to Rangoon steamer service", cell: southeast_asia_economy_1800_1945}
+  - {year: 1858, event: "Bahadur Shah Zafar exiled to Rangoon", cell: south_asia_politics_1800_1945}
+  - {year: 1862, event: "Bahadur Shah Zafar dies in Rangoon", cell: south_asia_politics_1800_1945}
+  - {year: 1868, event: "Flotilla Rangoon to Mandalay service", cell: southeast_asia_economy_1800_1945}
+  - {year: 1870, event: "Steel Brothers start in Rangoon", cell: southeast_asia_economy_1800_1945}
+  - {year: 1871, event: "Mindon's jewelled umbrella for the Shwedagon", cell: southeast_asia_religion_1800_1945}
+  - {year: 1877, event: "Rangoon to Prome railway opens", cell: southeast_asia_science_1800_1945}
+  - {year: 1878, event: "Rangoon College opens", cell: southeast_asia_society_1800_1945}
+  - {year: 1883, event: "Twante Canal short cut to Rangoon", cell: southeast_asia_economy_1800_1945}
+  - {year: 1884, event: "Rangoon to Toungoo railway opens", cell: southeast_asia_science_1800_1945}
+  - {year: 1886, event: "Burmah Oil takes over the Rangoon Oil Company", cell: southeast_asia_economy_1800_1945}
+  - {year: 1888, event: "Income tax set up in Rangoon", cell: southeast_asia_economy_1800_1945}
+  - {year: 1905, event: "Burmah Oil fuel contract from Rangoon", cell: southeast_asia_economy_1800_1945}
+  - {year: 1906, event: "Young Men's Buddhist Association founded in Rangoon", cell: southeast_asia_religion_1800_1945}
+  - {year: 1907, event: "Medical schools at the old Rangoon General Hospital", cell: southeast_asia_science_1800_1945}
+  - {year: 1915, event: "Pasteur Institute opens in Rangoon", cell: southeast_asia_science_1800_1945}
+  - {year: 1920, event: "Myitta Ne Thuya premieres in Rangoon", cell: southeast_asia_arts_1800_1945}
+  - {year: 1920, event: "University of Rangoon Act", cell: southeast_asia_society_1800_1945}
+  - {year: 1920, event: "University of Rangoon strike", cell: southeast_asia_politics_1800_1945}
+  - {year: 1923, event: "First university medical course at Rangoon", cell: southeast_asia_science_1800_1945}
+  - {year: 1926, event: "Scott Market built", cell: southeast_asia_economy_1800_1945}
+  - {year: 1927, event: "Rangoon Medical College established", cell: southeast_asia_science_1800_1945}
+  - {year: 1927, event: "Pierce Divinity School opens", cell: southeast_asia_religion_1800_1945}
+  - {year: 1927, event: "Rangoon earthquake", cell: southeast_asia_society_1800_1945}
+  - {year: 1930, event: "Rangoon riots of Indian and Burman dockworkers", cell: southeast_asia_society_1800_1945}
+  - {year: 1930, event: "Bago earthquake damages Rangoon", cell: southeast_asia_society_1800_1945}
+  - {year: 1936, event: "Rangoon University strike", cell: southeast_asia_politics_1800_1945}
+  - {year: 1938, event: "Oil-field workers march on Rangoon", cell: southeast_asia_politics_1800_1945}
+  - {year: 1938, event: "Anti-Indian riots in Rangoon", cell: southeast_asia_society_1800_1945}
+out_refs:
+  - {year: 1852, event: "Lord Dalhousie visits the Shwedagon and orders an end to its breaching", reason: "governor-general visit"}
+  - {year: 1862, event: "Rangoon becomes the capital of the new province of British Burma", reason: "provincial government"}
+  - {year: 1886, event: "Rangoon becomes the capital of all British Burma after the annexation of Upper Burma", reason: "provincial government"}
+  - {year: 1897, event: "Burma becomes a province of British India under a Lieutenant-Governor in Rangoon", reason: "provincial government"}
+  - {year: 1922, event: "Rangoon boycotts the Prince of Wales's visit", reason: "royal visit (unsure)"}
+  - {year: 1923, event: "The dyarchy Legislative Council meets in Rangoon", reason: "provincial legislature"}
+  - {year: 1930, event: "Dobama Asiayone forms in Rangoon", reason: "national party"}
+  - {year: 1937, event: "Rangoon becomes the capital of the separate colony of Burma", reason: "colonial government"}
+  - {year: 1940, event: "Aung San leaves Rangoon by ship to seek help from Japan", reason: "national movement"}
