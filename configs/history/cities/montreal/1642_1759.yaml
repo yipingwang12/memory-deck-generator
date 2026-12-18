@@ -1,0 +1,559 @@
+# City: Montreal x 1642 to 1759 (Ville-Marie and the Iroquois wars, the Sulpician seigneury, the Old Seminary and the
+# parish churches, the fur fairs, the palisade and the stone walls, the fires of 1695, 1721 and 1734, the Grey Nuns,
+# the rural parishes and mills of the island, Laval, Longueuil and Kahnawake). DRAFT 2026-12-17.
+# Area: the Island of Montreal as decided (Old Montreal, Place d'Armes, Place Royale, Pointe-a-Calliere, Mount Royal,
+# Pointe-Saint-Charles, Verdun, Lachine, Pointe-Claire, Senneville, Sainte-Anne, Sainte-Genevieve, Saint-Laurent,
+# Sault-au-Recollet, Riviere-des-Prairies, Pointe-aux-Trembles, Longue-Pointe) plus Laval (Ile Jesus), Longueuil and
+# Kahnawake. La Prairie, Oka/Kanesatake, Chambly and the Long Sault are OUT.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"). Acts of the governor-general at
+# Quebec, of the king for the whole colony and of the bishop for the diocese -> out_refs. The Sulpician seigneurs
+# and the local governors of Montreal are city government: IN.
+# World-grid events -> world_refs (founding, Hotel-Dieu building, Bourgeoys, Bon-Secours start, Sulpicians,
+# Kahnawake 1676, Lachine massacre, Great Peace, Chateau Ramezay, the 1734 fire, the Grey Nuns ...).
+# Dates: memory pass + web check (33 of 45 searches; wikipedia.org answered: Timeline of Montreal history, History
+# of Montreal, Fort Ville-Marie, Saint-Sulpice Seminary, Governor of Montreal, 1732 Montreal earthquake, fr
+# Chronologie de l'histoire de Montreal, fr Fortifications de Montreal).
+# Main sources: Dictionary of Canadian Biography (Maisonneuve, Mance, Closse, Bourgeoys, Le Ber, Kondiaronk,
+# d'Youville), Ville de Montreal MEM encyclopedia, Parks Canada, historicplaces.ca, Ville de Laval, Ville de
+# Pointe-Claire, Erudit (parish table, Continuite), Canadian Encyclopedia.
+# Calendar: Gregorian (French usage). Edge events: Maisonneuve lands on 17 May 1642 -> world_ref here; Quebec falls
+# in 1759 (outside the area); the capitulation of Montreal (8 Sept. 1760) -> next era (1760_1849).
+# A building -> its opening or completion (start only where the source gives no end); a phase -> its start.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1642, peg: rhino, confidence: high, source: "DCB: Maisonneuve (17 May 1642, redoubt of palisades)",
+     event: "Maisonneuve's men start Fort Ville-Marie, a fort of strong palisades on the point",
+     place: "Pointe-a-Calliere",
+     scene: "A RHINO rams the first stakes into the point, and Maisonneuve's men close the palisade of Fort Ville-Marie round it."}
+  - {year: 1643, peg: ram, confidence: high, source: "DCB: Maisonneuve (9 June 1643); WP Timeline of Montreal",
+     event: "First Iroquois ambush: raiders kill or capture six Montrealers near the fort",
+     place: "Fort Ville-Marie",
+     scene: "A war RAM bursts out of the woods by Fort Ville-Marie and drags off six settlers in the first Iroquois ambush."}
+  - {year: 1644, peg: warrior, confidence: high, source: "DCB: Maisonneuve (30 March 1644)",
+     event: "Place d'Armes fight: Maisonneuve kills an Iroquois chief with his pistol and is the last to withdraw",
+     place: "Place d'Armes",
+     scene: "An Iroquois WARRIOR chief falls to Maisonneuve's pistol in the snow of Place d'Armes, and Maisonneuve walks back last."}
+  - {year: 1651, peg: wallet, confidence: medium, source: "WP: Timeline of Montreal history (26 July)",
+     event: "About two hundred Iroquois attack the Hotel-Dieu; its defenders hold the hospital",
+     place: "Hotel-Dieu, rue Saint-Paul",
+     scene: "Two hundred Iroquois hammer on the Hotel-Dieu, but its door snaps shut like a giant WALLET and holds."}
+  - {year: 1652, peg: lion, confidence: medium, source: "American Cyclopaedia: Closse (14 Oct. 1652); Desrosiers",
+     event: "Lambert Closse and a small party beat a much larger Iroquois force near the fort",
+     place: "near Fort Ville-Marie",
+     scene: "Lambert Closse roars like a LION behind an old hut near the fort and routs an Iroquois force many times larger."}
+  - {year: 1661, peg: jet, confidence: high, source: "DCB: Le Maistre, Jacques (29 Aug. 1661)",
+     event: "Iroquois kill the Sulpician bursar Jacques Le Maitre at the Saint-Gabriel farm",
+     place: "Saint-Gabriel farm, Pointe-Saint-Charles",
+     scene: "Raiders shoot a JET of arrows across the Saint-Gabriel farm and cut down Father Le Maitre over his breviary."}
+  - {year: 1662, peg: chain, confidence: high, source: "DCB: Closse, Raphael-Lambert (6 Feb. 1662)",
+     event: "Iroquois kill Major Lambert Closse as he runs to help settlers in danger",
+     place: "Ville-Marie",
+     scene: "An Iroquois CHAIN of warriors closes round Lambert Closse as he runs to save the settlers, and the major falls."}
+  - {year: 1663, peg: gem, confidence: high, source: "DCB: Maisonneuve (27 Jan. 1663, 139 settlers, 20 squads)",
+     event: "Maisonneuve forms the militia of the Holy Family: settlers in twenty squads",
+     place: "Ville-Marie",
+     scene: "Maisonneuve pins a red GEM on each of twenty squads of settlers: the militia of the Holy Family is ready."}
+  - {year: 1663, peg: gem, confidence: high, source: "DCB: Maisonneuve (deed of gift, 9 March 1663)",
+     event: "The Societe de Notre-Dame gives the seigneury of the Island of Montreal to the Sulpician seminary",
+     place: "Sulpician house, Ville-Marie",
+     scene: "The Societe de Notre-Dame hands a GEM shaped like the whole island to the Sulpicians: they are now its seigneurs."}
+  - {year: 1665, peg: jelly, confidence: high, source: "DCB: Maisonneuve (Tracy's order, autumn 1665)",
+     event: "Maisonneuve leaves Ville-Marie for France for good on Tracy's order",
+     place: "Ville-Marie shore",
+     scene: "Ordered home by Tracy, old Maisonneuve walks onto the ship, and his wobbling JELLY of a town stays behind without him."}
+  - {year: 1670, peg: goose, confidence: medium, source: "WP: Governor of Montreal (Perrot 1670-1684)",
+     event: "Francois-Marie Perrot becomes governor of Montreal",
+     place: "Ville-Marie",
+     scene: "A fat GOOSE escorts Francois-Marie Perrot into the governor's house of Montreal and honks him into office."}
+  - {year: 1680, peg: vase, confidence: medium, source: "Ville de Laval: Quelques pages d'histoire",
+     event: "The Seminary of Quebec becomes seigneur of Ile Jesus and sets up six domains there",
+     place: "Ile Jesus (Laval)",
+     scene: "The Seminary of Quebec plants six domain stakes in a VASE of Ile Jesus soil: it is the island's last seigneur."}
+  - {year: 1684, peg: fairy, confidence: medium, source: "WP: Governor of Montreal (Calliere 1684-1699)",
+     event: "Louis-Hector de Calliere becomes governor of Montreal",
+     place: "Ville-Marie",
+     scene: "A FAIRY taps Louis-Hector de Calliere with her wand and he becomes governor of Montreal."}
+  - {year: 1685, peg: waffle, confidence: medium, source: "MEM: Mission de la Montagne (1685); Parks Canada gives 1694",
+     event: "A masonry wall with a tower at each corner goes round the Mission de la Montagne: the Fort de la Montagne",
+     place: "Sherbrooke Street, slope of Mount Royal",
+     scene: "Masons stack stone like a WAFFLE grid round the Mount Royal mission and put a tower on each corner."}
+  - {year: 1687, peg: fox, confidence: high, source: "MEM: vocation militaire de Montreal (cedar palisade, 1687)",
+     event: "A palisade of cedar stakes goes round the whole town",
+     place: "edge of the old town",
+     scene: "A FOX digs along the edge of town while soldiers drive cedar stakes into its trench: Montreal gets its palisade."}
+  - {year: 1688, peg: fife, confidence: medium, source: "WP: Fort Ville-Marie (demolished 1688)",
+     event: "Fort Ville-Marie is pulled down",
+     place: "Pointe-a-Calliere",
+     scene: "A FIFE plays the last call, and workmen pull Fort Ville-Marie down to the ground at Pointe-a-Calliere."}
+  - {year: 1690, peg: bees, confidence: high, source: "Parks Canada: Battle of Coulee Grou (2 July 1690)",
+     event: "Coulee Grou fight: Colombet's men ambush Iroquois canoes on the Riviere des Prairies; Colombet and his men die",
+     place: "Coulee Grou, Pointe-aux-Trembles",
+     scene: "Colombet's men leap from the Coulee Grou like angry BEES onto the Iroquois canoes, and Colombet dies in the fight."}
+  - {year: 1690, peg: bees, confidence: high, source: "historicplaces.ca: Fort Longueuil (1685-1690)",
+     event: "Charles Le Moyne's stone fort at Longueuil, with four towers, is complete",
+     place: "Vieux-Longueuil (Saint-Antoine church)",
+     scene: "BEES fly in and out of the four towers of the finished stone fort of Charles Le Moyne at Longueuil."}
+  - {year: 1691, peg: boot, confidence: medium, source: "WP: Fort Senneville (stockade burned 1691)",
+     event: "Iroquois burn the first stockade fort at Senneville",
+     place: "Senneville",
+     scene: "An Iroquois BOOT kicks a burning log against the Senneville stockade, and the little fort goes up in flames."}
+  - {year: 1691, peg: boot, confidence: high, source: "MEM: mission de la Nouvelle-Lorette (fort de pieux, 1691)",
+     event: "Vachon de Belmont builds a stake fort at Sault-au-Recollet for the mission",
+     place: "Sault-au-Recollet",
+     scene: "Vachon de Belmont drives each stake in with his BOOT heel: the stake fort of Sault-au-Recollet is up."}
+  - {year: 1693, peg: palm, confidence: medium, source: "WP: History of Montreal (cour de la juridiction royale)",
+     event: "A royal court of justice opens for Montreal",
+     place: "Ville-Marie",
+     scene: "A PALM leaf fans the judge on the bench of Montreal's new royal court of justice."}
+  - {year: 1695, peg: bell, confidence: high, source: "WP: Nicolas Perrot (1695)",
+     event: "Nicolas Perrot brings Miami, Sauk, Menominee, Potawatomi and Meskwaki chiefs to Montreal to talk about the Iroquois war",
+     place: "Montreal",
+     scene: "Perrot rings a ship's BELL on the Montreal shore, and the canoes of five western nations land for the war council."}
+  - {year: 1699, peg: pipe, confidence: medium, source: "WP: Governor of Montreal (Vaudreuil 1699-1704)",
+     event: "Philippe de Rigaud de Vaudreuil becomes governor of Montreal",
+     place: "Ville-Marie",
+     scene: "Vaudreuil lights a long PIPE in the governor's chair of Montreal and blows out the smoke of his first order."}
+  - {year: 1700, peg: sauce, confidence: high, source: "WP: Fort Longueuil; Canadian Encyclopedia (barony 1700)",
+     event: "Louis XIV raises the seigneury of Longueuil to a barony",
+     place: "Longueuil",
+     scene: "Louis XIV pours royal SAUCE over the Longueuil seigneury, and it comes out a barony."}
+  - {year: 1702, peg: sun, confidence: high, source: "MEM: le fort de Senneville (1702)",
+     event: "A stone fort with four bastions goes up on the Le Ber fief at Senneville",
+     place: "Senneville",
+     scene: "The SUN bakes the fresh mortar of the four-bastion stone fort that the Le Ber family builds at Senneville."}
+  - {year: 1704, peg: sewer, confidence: medium, source: "WP: Governor of Montreal (Ramezay 1704-1724)",
+     event: "Claude de Ramezay becomes governor of Montreal",
+     place: "rue Notre-Dame",
+     scene: "Claude de Ramezay climbs out of a SEWER grate onto rue Notre-Dame, wearing the sash of Montreal's governor."}
+  - {year: 1713, peg: tomb, confidence: medium, source: "fr WP: Fortifications de Montreal (Begon ordinance 1713)",
+     event: "Intendant Begon orders a stone wall round Montreal",
+     place: "Montreal",
+     scene: "Intendant Begon carves an order on a TOMB stone: Montreal must have a wall of stone."}
+  - {year: 1717, peg: dog, confidence: high, source: "MEM: vocation militaire; WP Timeline of Montreal",
+     event: "Work starts on the stone walls of Montreal to Chaussegros de Lery's plan",
+     place: "edge of the old town",
+     scene: "A DOG digs the first trench of Chaussegros de Lery's stone wall, and masons follow it round the town."}
+  - {year: 1721, peg: ant, confidence: high, source: "MEM: l'incendie de 1721 (stone houses only)",
+     event: "After the fire, the intendant's rules allow only stone houses inside the town",
+     place: "rue Saint-Paul",
+     scene: "An ANT colony carries stones, not twigs: after the fire the intendant allows only stone houses in Montreal."}
+  - {year: 1724, peg: hanger, confidence: medium, source: "WP: Governor of Montreal (Longueuil 1724-1729)",
+     event: "Charles Le Moyne, baron of Longueuil, becomes governor of Montreal",
+     place: "Montreal",
+     scene: "The baron of Longueuil hangs his sword on a HANGER in the governor's house and takes over Montreal."}
+  - {year: 1725, peg: nail, confidence: high, source: "historicplaces.ca: Fort St-Louis (palisade 1725)",
+     event: "A wooden palisade, Fort Saint-Louis, goes round the Kahnawake village and mission",
+     place: "Kahnawake",
+     scene: "A giant NAIL pins each palisade stake round the Kahnawake mission: Fort Saint-Louis stands."}
+  - {year: 1729, peg: knob, confidence: medium, source: "WP: Governor of Montreal (Bouillet 1729-1733)",
+     event: "Jean Bouillet de la Chassaigne becomes governor of Montreal",
+     place: "Montreal",
+     scene: "Bouillet de la Chassaigne turns the brass KNOB of the governor's door in Montreal and walks in as governor."}
+  - {year: 1733, peg: mummy, confidence: medium, source: "WP: Governor of Montreal (Beaucours 1733-1748)",
+     event: "The engineer Josue Boisberthelot de Beaucours becomes governor of Montreal",
+     place: "Montreal",
+     scene: "The engineer Beaucours unwraps a MUMMY of old wall plans and takes them into the governor's office of Montreal."}
+  - {year: 1744, peg: warrior, confidence: disputed, source: "MEM and fr WP: done 1744; Ville de Montreal: 1717-1738",
+     event: "The stone walls of Montreal are complete, with bastions and gates",
+     place: "the walls of Old Montreal",
+     scene: "A stone WARRIOR is set into the last bastion, and the walls of Montreal close their ring."}
+  - {year: 1748, peg: reef, confidence: medium, source: "WP: Governor of Montreal (Longueuil 1748-1755)",
+     event: "Charles Le Moyne, second baron of Longueuil, becomes governor of Montreal",
+     place: "Montreal",
+     scene: "The second baron of Longueuil surfs in on a coral REEF up the river and lands as governor of Montreal."}
+  - {year: 1757, peg: log, confidence: medium, source: "WP: Governor of Montreal (Rigaud 1757-1760)",
+     event: "Francois-Pierre de Rigaud de Vaudreuil becomes governor of Montreal",
+     place: "Montreal quay",
+     scene: "Rigaud de Vaudreuil steps from a LOG canoe onto the Montreal quay as the last French governor of the town."}
+  # science
+  - {year: 1642, peg: rhino, confidence: high, source: "DCB: Mance (Hotel-Dieu founded autumn 1642)",
+     event: "Jeanne Mance starts the Hotel-Dieu: she nurses the sick inside the fort",
+     place: "Fort Ville-Marie",
+     scene: "Jeanne Mance turns a RHINO's back into a sickbed inside the fort: the Hotel-Dieu of Montreal begins."}
+  - {year: 1658, peg: wolf, confidence: medium, source: "WP: History of Montreal; Timeline (Archambault contract)",
+     event: "Jacques Archambault digs the first well of Ville-Marie for Maisonneuve",
+     place: "near the fort",
+     scene: "A WOLF howls down the shaft as Jacques Archambault strikes water in the first well of Ville-Marie."}
+  - {year: 1672, peg: coin, confidence: high, source: "MEM chronologie (12 March 1672); Notre-Dame brochure",
+     event: "Dollier de Casson draws the first street plan, with rue Notre-Dame as the main street",
+     place: "rue Notre-Dame",
+     scene: "Dollier de Casson rolls a COIN across the map and draws rue Notre-Dame along its track: Montreal's first street plan."}
+  - {year: 1672, peg: coin, confidence: medium, source: "WP: Timeline of Montreal history (Gadois)",
+     event: "Churchwarden Pierre Gadois oversees a public well on Place d'Armes",
+     place: "Place d'Armes",
+     scene: "Pierre Gadois tosses a COIN into the new public well on Place d'Armes to test its depth."}
+  - {year: 1689, peg: fob, confidence: high, source: "Parks Canada: Lachine Canal (work starts 1689)",
+     event: "Sulpicians start a canal past the Lachine Rapids; the Lachine massacre stops the work",
+     place: "Lachine",
+     scene: "Dollier de Casson swings a pocket-watch FOB to time the first diggers of the Lachine canal, until the massacre stops them."}
+  - {year: 1692, peg: piano, confidence: high, source: "DCB: Dufrost de Lajemmerais (Charon founded it 1692)",
+     event: "Francois Charon founds the General Hospital of Montreal for the poor, old and sick",
+     place: "Place d'Youville",
+     scene: "Francois Charon pushes a PIANO into an empty house outside the walls and calls it the General Hospital for the poor."}
+  - {year: 1694, peg: bear, confidence: high, source: "Histoire Quebec: letters patent of 15 April 1694",
+     event: "Louis XIV's letters patent confirm the Charon brothers' General Hospital",
+     place: "Place d'Youville",
+     scene: "A royal BEAR carries Louis XIV's letters patent to the Charon brothers' General Hospital and stamps them with its paw."}
+  - {year: 1700, peg: sauce, confidence: high, source: "DCB: Catalogne; U. Waterloo (contract 17 Oct. 1700)",
+     event: "Gedeon de Catalogne signs a contract with the Sulpicians to dig the Lachine canal",
+     place: "Lachine",
+     scene: "Gedeon de Catalogne signs the Lachine canal contract in SAUCE instead of ink."}
+  - {year: 1726, peg: nacho, confidence: medium, source: "WP: Timeline of Montreal history (dam 1726)",
+     event: "A dam links the river bank to Ile de la Visitation for the mills",
+     place: "Sault-au-Recollet",
+     scene: "Mill workers pack a NACHO wall of stone and earth from the bank to Ile de la Visitation: the dam holds the river."}
+  - {year: 1732, peg: moon, confidence: medium, source: "Ville de Laval: Quelques pages d'histoire",
+     event: "A bridge goes over the Piniere stream on Ile Jesus",
+     place: "Saint-Vincent-de-Paul, Laval",
+     scene: "The MOON lights the new wooden bridge over the Piniere stream on Ile Jesus."}
+  - {year: 1733, peg: mummy, confidence: medium, source: "Ville de Laval: Quelques pages d'histoire",
+     event: "The grand voyer lays out the first king's roads across Ile Jesus",
+     place: "Ile Jesus (Laval)",
+     scene: "A MUMMY unrolls its bandages across Ile Jesus, and the grand voyer paints the first king's roads on them."}
+  - {year: 1749, peg: rope, confidence: medium, source: "learnquebec / Erudit: Kalm at Montreal, 1 Aug. 1749",
+     event: "The Swedish naturalist Pehr Kalm visits Montreal and describes its walls and houses",
+     place: "the walls of Montreal",
+     scene: "Pehr Kalm measures the walls of Montreal with a knotted ROPE and writes that they cannot stand a long siege."}
+  # religion
+  - {year: 1643, peg: ram, confidence: high, source: "MEM chronologie (6 Jan.); DCB: Maisonneuve",
+     event: "Maisonneuve carries a wooden cross up Mount Royal and plants it on the summit",
+     place: "Mount Royal",
+     scene: "A RAM butts Maisonneuve up the snowy slope, and he plants the wooden cross on the top of Mount Royal."}
+  - {year: 1659, peg: elbow, confidence: high, source: "DCB: Mance (Hospitallers, Sept. 1659)",
+     event: "Jeanne Mance brings the Hospitallers of St Joseph from La Fleche; they take charge of the Hotel-Dieu",
+     place: "Hotel-Dieu, rue Saint-Paul",
+     scene: "Three Hospitaller nuns push the Hotel-Dieu door open with one ELBOW each and take over Jeanne Mance's wards."}
+  - {year: 1661, peg: jet, confidence: medium, source: "MEM chronologie (Sulpician residence, rue Saint-Paul)",
+     event: "The Sulpicians build their residence on rue Saint-Paul",
+     place: "rue Saint-Paul",
+     scene: "A JET plane lands on rue Saint-Paul and unloads the beams of the Sulpicians' new residence."}
+  - {year: 1672, peg: coin, confidence: high, source: "WP: Timeline of Montreal (29 June, stones next day)",
+     event: "Dollier de Casson lays the first stones of the Notre-Dame parish church",
+     place: "Place d'Armes",
+     scene: "Dollier de Casson presses a gold COIN into the mortar under the first stone of the Notre-Dame church."}
+  - {year: 1674, peg: car, confidence: high, source: "Erudit: parish table (registers 1674)",
+     event: "Pointe-aux-Trembles parish of the Holy Child Jesus opens its registers",
+     place: "Pointe-aux-Trembles",
+     scene: "A CAR full of babies stops at Pointe-aux-Trembles, and the new parish writes its first baptisms."}
+  - {year: 1676, peg: cage, confidence: high, source: "Erudit: parish table (registers 1676)",
+     event: "Lachine parish of the Holy Guardian Angels opens its registers",
+     place: "Lachine",
+     scene: "Guardian angels open a CAGE at Lachine and fly out to watch over the new parish of the Holy Angels."}
+  - {year: 1676, peg: cage, confidence: medium, source: "Parks Canada: Fort de la Montagne (c. 1676); WP",
+     event: "The Sulpicians found the Mission de la Montagne for Indigenous Christians on Mount Royal",
+     place: "slope of Mount Royal",
+     scene: "The Sulpicians open a bird CAGE on the slope of Mount Royal, and Huron families settle round their new mission."}
+  - {year: 1678, peg: cave, confidence: high, source: "Notre-Dame brochure; Erudit parish table (erection 1678)",
+     event: "Bishop Laval canonically erects the parish of Notre-Dame of Montreal",
+     place: "Place d'Armes",
+     scene: "Bishop Laval strikes his crosier on a CAVE wall under Ville-Marie, and Notre-Dame becomes a canonical parish."}
+  - {year: 1678, peg: cave, confidence: medium, source: "CND; search: stone 1675, finished 1678 (WP: 1678)",
+     event: "The stone chapel of Notre-Dame-de-Bon-Secours is finished, the first stone church on the island",
+     place: "rue Saint-Paul East",
+     scene: "Marguerite Bourgeoys's work party drags stones out of a CAVE and finishes Bon-Secours, the first stone church on the island."}
+  - {year: 1683, peg: foam, confidence: medium, source: "Erudit: Urbanisation et paroisse (built 1672-1683)",
+     event: "The first Notre-Dame church on the axis of rue Notre-Dame is finished",
+     place: "Place d'Armes",
+     scene: "Sea FOAM washes the last scaffold off the finished Notre-Dame church in the middle of rue Notre-Dame."}
+  - {year: 1687, peg: fox, confidence: high, source: "WP: Saint-Sulpice Seminary (1684-1687)",
+     event: "The Sulpicians finish their stone seminary on rue Notre-Dame, begun by Dollier de Casson",
+     place: "rue Notre-Dame, beside the church",
+     scene: "A FOX trots through the finished stone halls of the Sulpicians' seminary on rue Notre-Dame."}
+  - {year: 1687, peg: fox, confidence: medium, source: "Erudit: parish table (registers 1687; one list 1688)",
+     event: "Saint-Joseph parish of Riviere-des-Prairies opens its registers",
+     place: "Riviere-des-Prairies",
+     scene: "A FOX swims the Riviere des Prairies and carries the first register to the new Saint-Joseph parish."}
+  - {year: 1692, peg: piano, confidence: medium, source: "Hugolin: L'etablissement des Recollets a Montreal, 1692",
+     event: "The Recollet friars set up a house in Montreal",
+     place: "rue Notre-Dame",
+     scene: "Barefoot Recollets carry a PIANO up rue Notre-Dame and play the first hymn in their new Montreal house."}
+  - {year: 1695, peg: bell, confidence: high, source: "DCB: Le Ber, Jeanne (5 Aug. 1695)",
+     event: "Jeanne Le Ber takes solemn vows as a recluse in a cell behind the Congregation chapel",
+     place: "Congregation de Notre-Dame chapel",
+     scene: "A BELL rings once as Jeanne Le Ber steps into her cell behind the Congregation altar and the door closes for life."}
+  - {year: 1696, peg: peach, confidence: high, source: "MEM: Mission de la Montagne (first move 1696)",
+     event: "The first group from the Mount Royal mission moves to Nouvelle-Lorette at Sault-au-Recollet",
+     place: "Sault-au-Recollet",
+     scene: "Huron families carry a basket of PEACH seeds from Mount Royal and plant a new mission at Sault-au-Recollet."}
+  - {year: 1703, peg: sumo, confidence: medium, source: "Erudit: parish table (registers 1703)",
+     event: "Sainte-Anne-du-Bout-de-l'Ile parish opens its registers at the west tip of the island",
+     place: "Sainte-Anne-de-Bellevue",
+     scene: "A SUMO wrestler stands on the west tip of the island and holds up the first register of Sainte-Anne parish."}
+  - {year: 1703, peg: sumo, confidence: medium, source: "Montbriand: L'eglise des Recollets a Montreal (c. 1703)",
+     event: "The Recollets' church on rue Notre-Dame opens (approximate)",
+     place: "rue Notre-Dame West",
+     scene: "A SUMO wrestler pushes open the doors of the new Recollet church on rue Notre-Dame."}
+  - {year: 1708, peg: sofa, confidence: medium, source: "Notre-Dame brochure (first enlargement 1708)",
+     event: "The Notre-Dame parish church is made larger for the first time",
+     place: "Place d'Armes",
+     scene: "The Notre-Dame church stretches out like a SOFA bed to hold more people."}
+  - {year: 1713, peg: tomb, confidence: high, source: "Ville de Pointe-Claire: history (parish and church 1713)",
+     event: "Pointe-Claire becomes a parish and builds its first church",
+     place: "Pointe-Claire",
+     scene: "A TOMB stone becomes the altar step of the first church at Pointe-Claire, and the parish opens."}
+  - {year: 1716, peg: dish, confidence: high, source: "historicplaces / uelac: final move 1716",
+     event: "The Kahnawake mission moves to its present site at the Lachine Rapids",
+     place: "Kahnawake",
+     scene: "Mohawk families carry the mission on a big DISH downstream and set it down at its present site at Kahnawake."}
+  - {year: 1720, peg: nose, confidence: medium, source: "Erudit: parish table (Saint-Laurent 1720)",
+     event: "Saint-Laurent becomes a parish and opens its registers",
+     place: "Saint-Laurent",
+     scene: "A NOSE sniffs the new incense of Saint-Laurent parish church in the middle of the island."}
+  - {year: 1720, peg: nose, confidence: medium, source: "historicplaces: Kahnawake (presbytery 1716-1719, church 1720)",
+     event: "The Jesuits build the stone church of the Saint-Francois-Xavier mission at Kahnawake",
+     place: "Kahnawake",
+     scene: "A Jesuit points his NOSE to the sky as the bell goes up into the new stone mission church at Kahnawake."}
+  - {year: 1721, peg: ant, confidence: disputed, source: "Ville de Laval: founded 1721; lavalfamilies: 1702",
+     event: "Saint-Francois-de-Sales becomes the first parish of Ile Jesus",
+     place: "Saint-Francois, Laval",
+     scene: "An ANT queen founds her first colony at the east point of Ile Jesus: the parish of Saint-Francois-de-Sales."}
+  - {year: 1724, peg: hanger, confidence: medium, source: "Erudit: parish table (registers 1724; erection 1722)",
+     event: "Saint-Francois-d'Assise parish of Longue-Pointe opens its registers",
+     place: "Longue-Pointe",
+     scene: "The priest of Longue-Pointe hangs the parish's first register on a HANGER beside the altar."}
+  - {year: 1736, peg: match, confidence: medium, source: "Erudit: parish table (registers 1736)",
+     event: "La Visitation parish of Sault-au-Recollet opens its registers",
+     place: "Sault-au-Recollet",
+     scene: "A MATCH lights the first candle of the new Visitation parish at Sault-au-Recollet."}
+  - {year: 1740, peg: horse, confidence: high, source: "Ville de Laval (16 March 1740)",
+     event: "Two new parishes are allowed on Ile Jesus: Sainte-Rose-de-Lima and Saint-Vincent-de-Paul",
+     place: "Ile Jesus (Laval)",
+     scene: "A HORSE with two riders gallops across Ile Jesus: one rider founds Sainte-Rose, the other Saint-Vincent-de-Paul."}
+  - {year: 1741, peg: radio, confidence: medium, source: "Erudit: parish table (Sainte-Genevieve 1741)",
+     event: "Sainte-Genevieve parish opens its registers in the west of the island",
+     place: "Sainte-Genevieve",
+     scene: "A RADIO in the west of the island announces the first baptism of Sainte-Genevieve parish."}
+  - {year: 1743, peg: ram, confidence: high, source: "Ville de Laval: Quelques pages d'histoire",
+     event: "Saint-Vincent-de-Paul parish separates from Saint-Francois-de-Sales on Ile Jesus",
+     place: "Saint-Vincent-de-Paul, Laval",
+     scene: "A RAM butts the boundary post, and Saint-Vincent-de-Paul breaks away from Saint-Francois-de-Sales."}
+  - {year: 1747, peg: rock, confidence: high, source: "DCB: Dufrost de Lajemmerais (7 Oct. 1747)",
+     event: "Marguerite d'Youville moves into the General Hospital with her companions and takes charge of it",
+     place: "Place d'Youville",
+     scene: "Marguerite d'Youville rolls a ROCK away from the door of the run-down General Hospital and moves in with her sisters."}
+  - {year: 1751, peg: wallet, confidence: medium, source: "Continuite: inaugurated 1751 (WP: 1749-1752)",
+     event: "The church of La Visitation opens at Sault-au-Recollet; it is the oldest church still standing on the island",
+     place: "boulevard Gouin, Sault-au-Recollet",
+     scene: "The parish priest opens a fat WALLET and pays the masons: the Visitation church at Sault-au-Recollet opens."}
+  - {year: 1755, peg: lily, confidence: high, source: "DCB: Dufrost de Lajemmerais (25 Aug. 1755)",
+     event: "Eleven sisters take the habit and the name Grey Nuns at the General Hospital",
+     place: "Place d'Youville",
+     scene: "Each of eleven sisters pins a white LILY on her new grey habit at the General Hospital."}
+  # arts
+  - {year: 1695, peg: bell, confidence: medium, source: "WP: Fort Ville-Marie (Calliere residence 1695)",
+     event: "Governor Calliere builds his residence on the site of old Fort Ville-Marie",
+     place: "Pointe-a-Calliere",
+     scene: "Governor Calliere hangs a big BELL over the door of his new house on the ruins of Fort Ville-Marie."}
+  - {year: 1698, peg: beehive, confidence: medium, source: "Continuite (Erudit): rebuilt after a fire in 1698",
+     event: "The Maison Saint-Gabriel farmhouse is rebuilt in stone after a fire",
+     place: "Pointe-Saint-Charles",
+     scene: "A BEEHIVE of masons rebuilds the burned Saint-Gabriel farmhouse in fieldstone."}
+  - {year: 1701, peg: soda, confidence: medium, source: "WP: Saint-Sulpice Seminary (clock installed 1701)",
+     event: "A clock is set into the facade of the Sulpician seminary",
+     place: "rue Notre-Dame",
+     scene: "A SODA bottle swings like a pendulum inside the new clock on the facade of the Sulpician seminary."}
+  - {year: 1722, peg: nun, confidence: high, source: "Notre-Dame brochure (facade and two towers, 1722)",
+     event: "Chaussegros de Lery designs a new facade with two towers for the Notre-Dame church",
+     place: "Place d'Armes",
+     scene: "A NUN holds up Chaussegros de Lery's drawing: two towers rise on the new facade of the Notre-Dame church."}
+  - {year: 1723, peg: gnome, confidence: medium, source: "Ville de Montreal (Vieux-Montreal): facade 1723",
+     event: "Chaussegros de Lery designs a baroque facade for the Recollet church",
+     place: "rue Notre-Dame West",
+     scene: "A GNOME in a Recollet robe chisels baroque scrolls on the new facade of the Recollet church."}
+  - {year: 1726, peg: nacho, confidence: medium, source: "WP: Chateau Vaudreuil (1723-1726)",
+     event: "The Chateau de Vaudreuil, built for the governor-general by Chaussegros de Lery, is finished",
+     place: "Place Jacques-Cartier",
+     scene: "A giant NACHO forms the roof of the finished Chateau de Vaudreuil, the governor-general's mansion in Montreal."}
+  # economy
+  - {year: 1648, peg: reef, confidence: medium, source: "WP: Timeline of Montreal history (fortified windmill)",
+     event: "Maisonneuve builds a fortified windmill",
+     place: "Ville-Marie",
+     scene: "A REEF of loopholes rings the stone tower of Maisonneuve's fortified windmill, and the sails grind the first grain."}
+  - {year: 1650, peg: lasso, confidence: low, source: "WP: Timeline of Montreal (first brewery in New France)",
+     event: "Louis Prud'homme opens a commercial brewery in Ville-Marie",
+     place: "Ville-Marie",
+     scene: "Louis Prud'homme throws a LASSO round a barrel of his new beer, the first brewery of Ville-Marie."}
+  - {year: 1654, peg: lawyer, confidence: medium, source: "MEM chronologie (Outaouais, 1654)",
+     event: "Ottawa traders come to Montreal to trade furs for the first time",
+     place: "Pointe-a-Calliere",
+     scene: "An Ottawa trader brings his LAWYER to Montreal to check the first fur bargain."}
+  - {year: 1667, peg: jockey, confidence: medium, source: "WP: Timeline of Montreal; Virtual Museum of New France",
+     event: "The annual fur fair takes place in June on the common at Pointe-a-Calliere",
+     place: "Pointe-a-Calliere",
+     scene: "A JOCKEY rides a canoe-shaped horse into the fur fair on the common of Pointe-a-Calliere."}
+  - {year: 1669, peg: ship, confidence: high, source: "notarial record via search (6 July 1669)",
+     event: "La Salle sells his Lachine land to the merchants Le Ber and Le Moyne",
+     place: "Lachine",
+     scene: "La Salle sells his Lachine land to Le Ber and Le Moyne and jumps into a SHIP for the west the same day."}
+  - {year: 1671, peg: cat, confidence: high, source: "Parks Canada: LeBer-LeMoyne House (1669-1671)",
+     event: "Le Ber and Le Moyne finish their stone fur-trading house at Lachine",
+     place: "Lachine",
+     scene: "A CAT guards the bales of beaver pelts in Le Ber and Le Moyne's new stone trading house at Lachine."}
+  - {year: 1674, peg: car, confidence: high, source: "Canadian Encyclopedia: Jolliet; Virtual Museum NF",
+     event: "Jolliet's canoe overturns in the Lachine Rapids; three men drown and his Mississippi journal and map are lost",
+     place: "Lachine Rapids",
+     scene: "Jolliet's canoe flips like a CAR in a crash at the Lachine Rapids, and his Mississippi map sinks."}
+  - {year: 1676, peg: cage, confidence: high, source: "Pointe-a-Calliere museum: public square 1676",
+     event: "The Sulpicians make the market square, the Place du Marche, a public square",
+     place: "Place Royale",
+     scene: "The Sulpicians unlock a chicken CAGE in the middle of the new Place du Marche and the market starts."}
+  - {year: 1686, peg: fish, confidence: medium, source: "Veterans Affairs: Senneville plaque (windmill 1686)",
+     event: "A windmill is built at Senneville",
+     place: "Senneville",
+     scene: "A FISH flaps on the sail of the new windmill at Senneville."}
+  - {year: 1706, peg: sushi, confidence: medium, source: "Pointe-a-Calliere museum (name official 1706)",
+     event: "The name Place du Marche becomes official; the market is held twice a week",
+     place: "Place Royale",
+     scene: "Twice a week a SUSHI stall opens on the Place du Marche, now its official name."}
+  - {year: 1709, peg: soap, confidence: high, source: "Ville de Pointe-Claire: windmill (1709)",
+     event: "The Sulpicians build the Pointe-Claire windmill, now the oldest windmill on the island",
+     place: "Pointe-Claire",
+     scene: "A bar of SOAP rubs the stone tower of the new Pointe-Claire windmill white."}
+  - {year: 1716, peg: dish, confidence: high, source: "Ville de Laval: first mill on Ile des Guides, 1716",
+     event: "The first mill on Ile Jesus goes up on Ile des Guides",
+     place: "Ile des Guides, Laval",
+     scene: "A wooden DISH of flour spills from the first mill of Ile Jesus on Ile des Guides."}
+  - {year: 1719, peg: tuba, confidence: high, source: "Erudit (Continuite): erected 1719 by the Sulpicians",
+     event: "The Sulpicians build the Pointe-aux-Trembles windmill",
+     place: "rue Notre-Dame East, Pointe-aux-Trembles",
+     scene: "A TUBA blows the wind into the sails of the new Pointe-aux-Trembles windmill."}
+  - {year: 1754, peg: lawyer, confidence: low, source: "WP: Timeline of Montreal history (Auberge Le Saint-Gabriel)",
+     event: "The Auberge Le Saint-Gabriel inn opens on rue Saint-Gabriel",
+     place: "rue Saint-Gabriel",
+     scene: "A LAWYER signs the first room register of the Auberge Le Saint-Gabriel."}
+  # society
+  - {year: 1642, peg: rhino, confidence: high, source: "DCB: Maisonneuve; WP Timeline (23 Dec.)",
+     event: "A flood almost reaches Fort Ville-Marie; the water stops at the gate",
+     place: "Fort Ville-Marie",
+     scene: "A RHINO stands in the gate of Fort Ville-Marie and the Christmas flood stops at its feet."}
+  - {year: 1648, peg: reef, confidence: high, source: "DCB: Maisonneuve (4 Jan. 1648)",
+     event: "Pierre Gadois receives the first land grant in Ville-Marie",
+     place: "Ville-Marie",
+     scene: "Maisonneuve writes the first land grant on a REEF of white coral and hands it to Pierre Gadois."}
+  - {year: 1648, peg: reef, confidence: medium, source: "MEM chronologie; WP Timeline (24 Nov.)",
+     event: "Barbe Meusnier, the first child of French settlers born in Ville-Marie, is born",
+     place: "Ville-Marie",
+     scene: "Baby Barbe Meusnier is born in a cradle carved from REEF coral, the first French child of Ville-Marie."}
+  - {year: 1653, peg: llama, confidence: high, source: "DCB: Maisonneuve; WP Timeline (16 Nov.)",
+     event: "The great recruit: about a hundred soldier-settlers arrive in Ville-Marie and save the colony",
+     place: "Ville-Marie",
+     scene: "A LLAMA caravan of a hundred recruits marches into Ville-Marie and the town survives."}
+  - {year: 1658, peg: wolf, confidence: high, source: "DCB: Bourgeoys (30 April 1658)",
+     event: "Marguerite Bourgeoys opens the first school of Montreal in a stone stable",
+     place: "near the Hotel-Dieu",
+     scene: "A WOLF sits quietly in a stone stable among the children as Marguerite Bourgeoys teaches the first school of Montreal."}
+  - {year: 1668, peg: chef, confidence: medium, source: "Canadian Encyclopedia: Maison Saint-Gabriel (bought 1668)",
+     event: "Marguerite Bourgeoys buys the Saint-Gabriel farm; its house takes in the King's Daughters",
+     place: "Pointe-Saint-Charles",
+     scene: "A CHEF cooks for the King's Daughters at the Saint-Gabriel farmhouse that Marguerite Bourgeoys buys."}
+  - {year: 1671, peg: cat, confidence: medium, source: "WP: Timeline of Montreal history (Verdun 1671)",
+     event: "The fief of Verdun is founded on the shore below the Lachine Rapids",
+     place: "Verdun",
+     scene: "A CAT walks the shore below the rapids and marks out the new fief of Verdun with its tail."}
+  - {year: 1673, peg: comb, confidence: high, source: "DCB: Mance (18 June 1673)",
+     event: "Jeanne Mance dies and is buried in Montreal",
+     place: "Hotel-Dieu",
+     scene: "Her nurses lay a silver COMB in the grave as Jeanne Mance is buried in Montreal."}
+  - {year: 1676, peg: cage, confidence: high, source: "DCB: Bourgeoys (boarding school 1676)",
+     event: "Marguerite Bourgeoys opens a boarding school in Ville-Marie",
+     place: "Congregation house",
+     scene: "A parrot in a CAGE recites the alphabet in Marguerite Bourgeoys's new boarding school."}
+  - {year: 1683, peg: foam, confidence: medium, source: "DCB: Bourgeoys (night of 6-7 Dec.); WP Timeline: 1684",
+     event: "Fire destroys the mother house of the Congregation de Notre-Dame; two sisters die",
+     place: "Congregation house",
+     scene: "Firefighters' FOAM comes too late: the Congregation's mother house burns and two sisters die."}
+  - {year: 1687, peg: fox, confidence: low, source: "WP: Timeline of Montreal history (about 150 dead)",
+     event: "An epidemic of typhus kills about one hundred and fifty people in the autumn",
+     place: "Montreal",
+     scene: "A sick FOX slinks through the autumn streets and the typhus kills about one hundred and fifty people."}
+  - {year: 1694, peg: bear, confidence: high, source: "MEM: Mission de la Montagne (Sept. 1694)",
+     event: "Fire destroys the cabins, houses, church and palisade of the Mission de la Montagne",
+     place: "slope of Mount Royal",
+     scene: "A BEAR knocks over a lamp, and fire eats the cabins, church and palisade of the Mount Royal mission."}
+  - {year: 1695, peg: bell, confidence: high, source: "Quebec historical bulletin via search (24 Feb. 1695)",
+     event: "Night fire destroys every building of the Hotel-Dieu, its chapel too",
+     place: "Hotel-Dieu, rue Saint-Paul",
+     scene: "The night BELL of the Hotel-Dieu rings too late: fire burns every ward and the chapel."}
+  - {year: 1701, peg: soda, confidence: high, source: "DCB: Kondiaronk (d. 2 Aug., funeral 3 Aug. 1701)",
+     event: "The Huron chief Kondiaronk dies during the peace talks and is buried in the Notre-Dame church",
+     place: "Notre-Dame church, Place d'Armes",
+     scene: "Warriors in beaver robes pour a SODA libation on the coffin of Kondiaronk before his burial in Notre-Dame church."}
+  - {year: 1702, peg: sun, confidence: medium, source: "RHQ (Lessard): smallpox 18 Dec. 1702-6 June 1703",
+     event: "A smallpox epidemic, the worst in the colony's history, starts and reaches Montreal",
+     place: "Montreal",
+     scene: "The winter SUN cannot warm Montreal: smallpox spreads from house to house."}
+  - {year: 1709, peg: soap, confidence: high, source: "Ville de Laval (May 1709)",
+     event: "Fire destroys the manor, the church and the mill at the east point of Ile Jesus",
+     place: "Saint-Francois, Laval",
+     scene: "A bar of SOAP slides into the fire and the flames leap from the manor to the church and mill of Ile Jesus."}
+  - {year: 1721, peg: ant, confidence: high, source: "MEM: l'incendie de 1721 (19 June, 171 houses)",
+     event: "Great fire: a shot during the Corpus Christi procession sets the Hotel-Dieu alight; about one hundred and seventy houses burn",
+     place: "Hotel-Dieu, rue Saint-Paul",
+     scene: "A musket spark lands on an ANT hill on the Hotel-Dieu roof, and fire runs through one hundred and seventy houses."}
+  - {year: 1721, peg: ant, confidence: high, source: "Ville de Laval: Quelques pages d'histoire",
+     event: "The rebuilt church at Saint-Francois on Ile Jesus burns again",
+     place: "Saint-Francois, Laval",
+     scene: "A burning ANT runs up the bell rope, and the rebuilt church of Saint-Francois on Ile Jesus burns again."}
+  - {year: 1723, peg: gnome, confidence: high, source: "Ville de Laval: Quelques pages d'histoire",
+     event: "Spring ice breaks the mill and the dam on Ile Jesus",
+     place: "Ile des Guides, Laval",
+     scene: "A GNOME rides an ice floe into the Ile Jesus dam, and the mill and dam break under the ice."}
+  - {year: 1732, peg: moon, confidence: high, source: "NRCan; WP: 1732 Montreal earthquake (16 Sept.)",
+     event: "Earthquake: chimneys fall and about three hundred houses are damaged; a girl is reported killed",
+     place: "Montreal",
+     scene: "The MOON shakes in the sky as the earthquake drops chimneys onto three hundred Montreal houses."}
+  - {year: 1733, peg: mummy, confidence: medium, source: "grandquebec (Hotel-Dieu letter): over 700 dead",
+     event: "Smallpox epidemic: hundreds die in Montreal and Quebec",
+     place: "Montreal",
+     scene: "A MUMMY wrapped in sickbed sheets walks through Montreal, and the smallpox kills hundreds."}
+  - {year: 1745, peg: railway, confidence: high, source: "DCB: Dufrost de Lajemmerais (31 Jan. 1745)",
+     event: "Fire destroys the house of Marguerite d'Youville and her companions",
+     place: "Montreal",
+     scene: "A RAILWAY engine spits sparks onto the roof, and the house of the Grey sisters burns in the January night."}
+  - {year: 1749, peg: rope, confidence: high, source: "WP: La Verendrye (5 Dec., Montreal)",
+     event: "Explorer La Verendrye dies in Montreal while he plans a fifth journey west, up the Saskatchewan River",
+     place: "Montreal",
+     scene: "La Verendrye coils the ROPE for his Saskatchewan canoes, then dies in his Montreal house before he can leave."}
+  - {year: 1754, peg: lawyer, confidence: high, source: "search: chapel destroyed by fire 1754 (CND, WP)",
+     event: "Fire destroys the Notre-Dame-de-Bon-Secours chapel",
+     place: "rue Saint-Paul East",
+     scene: "A LAWYER reads the insurance claim in the ashes: fire destroys the Bon-Secours chapel."}
+  - {year: 1755, peg: lily, confidence: high, source: "DCB: Dufrost de Lajemmerais (smallpox 1755)",
+     event: "Smallpox epidemic: the Grey Nuns turn their hospice into a real hospital",
+     place: "Place d'Youville",
+     scene: "A LILY wilts at each bed as smallpox fills the Grey Nuns' hospice and turns it into a real hospital."}
+
+world_refs:
+  - {year: 1642, event: "Maisonneuve founds Ville-Marie (Montreal)", cell: north_america_politics_1500_1800}
+  - {year: 1645, event: "Jeanne Mance opens the hospital building of the Hotel-Dieu", cell: north_america_religion_1500_1800}
+  - {year: 1653, event: "Marguerite Bourgeoys arrives in Ville-Marie", cell: north_america_religion_1500_1800}
+  - {year: 1657, event: "Bourgeoys starts the Bon-Secours chapel", cell: north_america_religion_1500_1800}
+  - {year: 1657, event: "Sulpician priests arrive in Montreal", cell: north_america_religion_1500_1800}
+  - {year: 1671, event: "Letters patent recognise the Congregation of Notre-Dame", cell: north_america_religion_1500_1800}
+  - {year: 1676, event: "La Prairie mission moves to Kahnawake at the Sault Saint-Louis", cell: north_america_religion_1500_1800}
+  - {year: 1680, event: "Kateri Tekakwitha dies at Kahnawake", cell: north_america_religion_1500_1800}
+  - {year: 1689, event: "Lachine massacre", cell: north_america_politics_1500_1800}
+  - {year: 1698, event: "The Congregation of Notre-Dame becomes a canonical community", cell: north_america_religion_1500_1800}
+  - {year: 1700, event: "Marguerite Bourgeoys dies in Montreal", cell: north_america_religion_1500_1800}
+  - {year: 1701, event: "Great Peace of Montreal", cell: north_america_politics_1500_1800}
+  - {year: 1705, event: "Chateau Ramezay built for Claude de Ramezay", cell: north_america_arts_1500_1800}
+  - {year: 1718, event: "Lafitau's memoir on the ginseng he found near Kahnawake", cell: north_america_science_1500_1800}
+  - {year: 1721, event: "Sulpicians move their mission from Sault-au-Recollet to Kanesatake", cell: north_america_religion_1500_1800}
+  - {year: 1734, event: "Montreal fire; Marie-Joseph Angelique tortured and hanged", cell: north_america_society_1500_1800}
+  - {year: 1737, event: "Marguerite d'Youville and three companions found the Grey Nuns", cell: north_america_religion_1500_1800}
+  - {year: 1737, event: "Chemin du Roy between Quebec and Montreal complete", cell: north_america_economy_1500_1800}
+  - {year: 1753, event: "Louis XV gives the Grey Nuns the General Hospital of Montreal", cell: north_america_religion_1500_1800}
+
+out_refs:
+  - {year: 1653, event: "The Onondaga offer peace to New France", reason: "colonial diplomacy, not a city event (unsure)"}
+  - {year: 1660, event: "Dollard des Ormeaux's party leaves Ville-Marie and dies at the Long Sault", reason: "outside the area (Long Sault)"}
+  - {year: 1663, event: "New France becomes a royal province", reason: "colony-wide act"}
+  - {year: 1667, event: "Jesuits found the Saint-Francois-Xavier mission at La Prairie", reason: "outside the area (La Prairie)"}
+  - {year: 1669, event: "La Salle sets out from Lachine for the Ohio", reason: "exploration, not a city event"}
+  - {year: 1674, event: "Frontenac imprisons Governor Perrot at Quebec", reason: "governor-general's act at Quebec"}
+  - {year: 1709, event: "Raudot's ordinance makes slavery legal in New France", reason: "colony-wide law"}
+  - {year: 1721, event: "Procureur Collet's inquiry fixes the parish districts of the colony", reason: "colony-wide act"}
+  - {year: 1759, event: "Quebec falls after the Plains of Abraham", reason: "outside the area (Quebec)"}
+  - {year: 1759, event: "Levis is sent to defend Montreal against a British advance", reason: "national army"}
