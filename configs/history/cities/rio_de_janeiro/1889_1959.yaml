@@ -1,0 +1,897 @@
+# City: Rio de Janeiro x 1889 to 1959 (the republic to the eve of Brasilia). DRAFT 2026-12-17.
+# Area: the municipality of Rio de Janeiro (the Centro, Lapa, Santa Teresa, Gloria, Catete, Flamengo,
+# Botafogo, Urca, Copacabana, Ipanema, Leblon, the Lagoa, Tijuca, Sao Cristovao, Maracana, the Zona Norte,
+# Ilha do Governador, Paqueta, the Zona Oeste) plus Niteroi. Petropolis and the Baixada Fluminense are OUT.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"). Federal government acts,
+# presidential palaces, national laws and state-capital moves -> out_refs. World-grid events -> world_refs
+# (world cell year). The Intendencia, the Federal District prefects and the Municipal Council are city
+# government: IN. Only prefects with a notable term or act are carded.
+# Dates: memory pass + web check (45 searches; no unauthorised book copies). Main sources: wikipedia.org
+# (pt and en: the prefect list, building, club, samba school, airport, hospital and district articles);
+# Diario do Rio; Fiocruz; FAPESP; Docas do Rio; university theses and journal papers found by search.
+# A work -> first public appearance (premiere, publication, opening); a building -> its opening.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1889, peg: fob, confidence: medium, source: "WP pt: Lista de prefeitos do Rio de Janeiro",
+     event: "Pessoa de Barros heads the new republican Intendencia in place of the imperial city council",
+     place: "Paco Municipal",
+     scene: "A gold watch FOB swings from Pessoa de Barros's vest as he locks out the imperial councillors and seats the new Intendencia."}
+  - {year: 1891, peg: boot, confidence: high, source: "WP pt: Distrito Federal (1891-1960)",
+     event: "The republican constitution turns the Municipio Neutro into the Federal District",
+     place: "Rio de Janeiro",
+     scene: "A giant BOOT stamps the words Federal District over the old Municipio Neutro sign at the city gate."}
+  - {year: 1892, peg: piano, confidence: high, source: "Camara dos Deputados: Lei 85 of 20 Sept",
+     event: "Organic Law of the Federal District creates a prefect and an elected Municipal Council",
+     place: "Rio de Janeiro",
+     scene: "A PIANO with two keyboards is wheeled into the town hall: one keyboard for the new prefect, one for the elected council."}
+  - {year: 1892, peg: piano, confidence: high, source: "WP pt prefect list; UFSC paper (12 Dec)",
+     event: "Barata Ribeiro becomes the first prefect of the Federal District",
+     place: "Paco Municipal",
+     scene: "Barata Ribeiro climbs onto a PIANO lid in the Paco Municipal and takes the oath as the first prefect of the capital."}
+  - {year: 1893, peg: palm, confidence: high, source: "WP pt prefect list",
+     event: "Henrique Valadares takes office as prefect after the Senate refuses Barata Ribeiro",
+     place: "Paco Municipal",
+     scene: "A PALM leaf fans Henrique Valadares into the prefect's chair that the Senate took from Barata Ribeiro."}
+  - {year: 1895, peg: bell, confidence: high, source: "WP pt prefect list",
+     event: "Furquim Werneck becomes prefect and holds the post for almost three years",
+     place: "Paco Municipal",
+     scene: "A school BELL rings each morning for nearly three years as Furquim Werneck opens the prefect's office."}
+  - {year: 1897, peg: pig, confidence: high, source: "WP en: Attempted assassination of Prudente de Morais",
+     event: "At the War Arsenal a soldier attacks President Prudente de Morais and stabs War Minister Bittencourt to death",
+     place: "Arsenal de Guerra, Praca XV",
+     scene: "A PIG squeals at the War Arsenal quay as Marshal Bittencourt throws himself in front of the president and takes the soldier's knife."}
+  - {year: 1902, peg: sun, confidence: high, source: "WP pt: Revolta da Vacina (law of 29 Dec)",
+     event: "A new municipal statute gives the Federal District prefect wide powers",
+     place: "Rio de Janeiro",
+     scene: "The SUN beams extra power into the prefect's sceptre while the Municipal Council's own lamp goes dim."}
+  - {year: 1902, peg: sun, confidence: high, source: "WP pt prefect list (30 Dec)",
+     event: "Pereira Passos becomes prefect of the Federal District",
+     place: "Paco Municipal",
+     scene: "Engineer Pereira Passos raises a SUN-bright theodolite at the city hall door on his first day as prefect."}
+  - {year: 1903, peg: sumo, confidence: high, source: "WP pt: Ilha de Paqueta",
+     event: "Paqueta and Ilha do Governador are joined in one District of the Islands",
+     place: "Paqueta",
+     scene: "A SUMO wrestler pulls Paqueta and Ilha do Governador together across the bay into one District of the Islands."}
+  - {year: 1906, peg: sushi, confidence: high, source: "WP pt prefect list (16 Nov)",
+     event: "Souza Aguiar follows Pereira Passos as prefect",
+     place: "Paco Municipal",
+     scene: "Pereira Passos hands Souza Aguiar a SUSHI tray of half-built avenues as the new prefect walks in."}
+  - {year: 1908, peg: sofa, confidence: high, source: "WP pt: Museu Historico Nacional",
+     event: "The War Arsenal moves from the Calabouco point to Caju",
+     place: "Ponta do Calabouco",
+     scene: "Soldiers carry the War Arsenal's cannons out on a SOFA from the Calabouco point and set them down at Caju."}
+  - {year: 1910, peg: dice, confidence: high, source: "WP en: Revolt of the Lash (9 Dec)",
+     event: "The marine battalion on Ilha das Cobras revolts and the government shells the island",
+     place: "Ilha das Cobras",
+     scene: "Government guns roll giant DICE of shell fire onto Ilha das Cobras until the marines' revolt breaks."}
+  - {year: 1910, peg: dice, confidence: high, source: "WP pt prefect list (16 Nov)",
+     event: "Bento Ribeiro begins a full four-year term as prefect",
+     place: "Paco Municipal",
+     scene: "Bento Ribeiro throws four DICE on the prefect's desk and they all come up four: his full four-year term."}
+  - {year: 1914, peg: tower, confidence: high, source: "WP en: Copacabana Fort",
+     event: "Fort Copacabana is completed with armoured Krupp gun cupolas",
+     place: "Posto 6, Copacabana",
+     scene: "A steel TOWER of Krupp guns turns slowly on the Copacabana point as the army finishes the new fort."}
+  - {year: 1915, peg: doll, confidence: high, source: "WP pt: Pinheiro Machado (8 Sept)",
+     event: "Senator Pinheiro Machado is stabbed to death in the Hotel dos Estrangeiros",
+     place: "Hotel dos Estrangeiros, Flamengo",
+     scene: "A porcelain DOLL falls from the lobby shelf of the Hotel dos Estrangeiros as the knife strikes Senator Pinheiro Machado."}
+  - {year: 1918, peg: dove, confidence: high, source: "WP pt: Insurreicao anarquista de 1918 (18 Nov)",
+     event: "Anarchist workers try to seize the city and are dispersed at the Campo de Sao Cristovao",
+     place: "Campo de Sao Cristovao",
+     scene: "A black DOVE of the anarchists flies up over Sao Cristovao, and troops shoot it down before the rising can take the city."}
+  - {year: 1919, peg: tuba, confidence: high, source: "WP pt prefect list (23 Jan)",
+     event: "Paulo de Frontin becomes prefect for six months",
+     place: "Paco Municipal",
+     scene: "Paulo de Frontin marches in with a TUBA, plays six months of loud building work, and marches out again."}
+  - {year: 1920, peg: nose, confidence: high, source: "WP pt prefect list (7 June)",
+     event: "Carlos Sampaio becomes prefect",
+     place: "Paco Municipal",
+     scene: "Carlos Sampaio turns up his NOSE at the old Castelo hill on the day he takes the prefect's chair."}
+  - {year: 1922, peg: nun, confidence: high, source: "WP pt prefect list (16 Nov)",
+     event: "Alaor Prata becomes prefect",
+     place: "Paco Municipal",
+     scene: "A NUN rings the city hall bell to welcome Alaor Prata as the new prefect."}
+  - {year: 1923, peg: gnome, confidence: high, source: "WP pt: Palacio Pedro Ernesto",
+     event: "The Municipal Council moves into its own palace on the Cinelandia, the 'Golden Cage'",
+     place: "Palacio Pedro Ernesto, Cinelandia",
+     scene: "A GNOME locks the councillors into a gilded cage: the costly new council palace on the Cinelandia."}
+  - {year: 1924, peg: hanger, confidence: high, source: "WP pt: Fortaleza de Santa Cruz (4 Nov)",
+     event: "Crewmen of the battleship Sao Paulo mutiny in Guanabara Bay and force the bar under fire from Santa Cruz",
+     place: "Guanabara Bay",
+     scene: "Mutineers hang their officers' coats on a HANGER on the battleship Sao Paulo and steam out past the Santa Cruz guns."}
+  - {year: 1926, peg: nacho, confidence: high, source: "WP pt prefect list (15 Nov)",
+     event: "Antonio Prado Junior becomes prefect",
+     place: "Paco Municipal",
+     scene: "Prado Junior pins a NACHO-shaped map of a new Rio on the prefect's wall on his first day."}
+  - {year: 1930, peg: mouse, confidence: medium, source: "search: USP/UNB papers; Papers Past (24 Oct)",
+     event: "Crowds wreck and burn pro-government newspapers such as O Paiz on the day the president falls",
+     place: "Avenida Rio Branco",
+     scene: "A MOUSE flees the burning presses of O Paiz as the crowd smashes the newspaper on the day of the coup."}
+  - {year: 1930, peg: mouse, confidence: high, source: "WP pt: Plano Agache; search: USP, Redalyc",
+     event: "Agache delivers his plan to remodel, extend and beautify the city",
+     place: "Rio de Janeiro",
+     scene: "Agache unrolls his master plan, and a MOUSE runs along its new avenues from the Castelo to the port."}
+  - {year: 1931, peg: moth, confidence: high, source: "WP pt prefect list (30 Sept)",
+     event: "Pedro Ernesto becomes prefect of the Federal District",
+     place: "Paco Municipal",
+     scene: "A MOTH lands on doctor Pedro Ernesto's stethoscope as he takes the prefect's chair."}
+  - {year: 1935, peg: mill, confidence: high, source: "WP pt prefect list (7 April)",
+     event: "Pedro Ernesto returns as prefect, chosen by the Municipal Council",
+     place: "Paco Municipal",
+     scene: "The council's ballots go round a MILL wheel and come out with Pedro Ernesto's name: he is prefect again."}
+  - {year: 1936, peg: match, confidence: medium, source: "WP pt: UDF (1935); prefect list (4 April)",
+     event: "Prefect Pedro Ernesto is removed and arrested, accused of links to the Communist rising",
+     place: "Rio de Janeiro",
+     scene: "A police MATCH lights the cell where prefect Pedro Ernesto is locked up after the Communist rising."}
+  - {year: 1937, peg: mug, confidence: high, source: "WP pt prefect list (2 July)",
+     event: "Henrique Dodsworth becomes prefect and stays through the Estado Novo",
+     place: "Paco Municipal",
+     scene: "Henrique Dodsworth fills a MUG at the prefect's desk and drinks for eight years of Estado Novo rule."}
+  - {year: 1942, peg: rhino, confidence: medium, source: "search: IGHMB paper; Papers Past (Aug)",
+     event: "Crowds attack German and Italian businesses after U-boats sink Brazilian ships",
+     place: "Centro",
+     scene: "An angry RHINO charges down the Rua do Ouvidor and smashes the windows of German shops after the sinkings."}
+  - {year: 1947, peg: rock, confidence: high, source: "WP pt prefect list (16 June)",
+     event: "Angelo Mendes de Morais becomes prefect",
+     place: "Paco Municipal",
+     scene: "General Mendes de Morais sets a ROCK on the prefect's desk: the first stone of his planned stadium."}
+  - {year: 1954, peg: lawyer, confidence: high, source: "search: WP en Rua Tonelero shooting; Infoescola",
+     event: "Gunmen fire on Carlos Lacerda in the Rua Tonelero and kill Major Rubens Vaz",
+     place: "Rua Tonelero, Copacabana",
+     scene: "A LAWYER's briefcase stops no bullet on the Rua Tonelero: Major Vaz falls in front of Lacerda's door."}
+  - {year: 1954, peg: lawyer, confidence: medium, source: "search: Fundacao Perseu Abramo (24 Aug)",
+     event: "After Vargas's death crowds stone O Globo, the Tribuna da Imprensa and the US embassy",
+     place: "Centro",
+     scene: "A grieving LAWYER hurls a paving stone through the O Globo window as the crowds turn on Vargas's enemies."}
+  - {year: 1954, peg: lawyer, confidence: high, source: "WP pt prefect list (4 Sept)",
+     event: "Alim Pedro becomes prefect after Vargas's death",
+     place: "Paco Municipal",
+     scene: "A LAWYER reads the oath to Alim Pedro in a city hall still hung in mourning black."}
+  - {year: 1956, peg: leech, confidence: high, source: "WP pt prefect list (22 March)",
+     event: "Negrao de Lima becomes prefect",
+     place: "Paco Municipal",
+     scene: "A LEECH clings to the prefect's chair, and Negrao de Lima pulls it off to sit down."}
+  - {year: 1958, peg: wolf, confidence: high, source: "WP pt prefect list (8 July)",
+     event: "Sa Freire Alvim becomes the last prefect of the Federal District",
+     place: "Paco Municipal",
+     scene: "A WOLF howls the end of the Federal District as Sa Freire Alvim takes the last prefect's chair."}
+  - {year: 1959, peg: elbow, confidence: high, source: "WP pt: Revolta das Barcas; USP papers (22 May)",
+     event: "Revolta das Barcas: ferry riders burn the Cantareira station and the ferry owners' houses in Niteroi",
+     place: "Praca Arariboia, Niteroi",
+     scene: "An angry ferry rider drives his ELBOW through the Cantareira ticket window, and the crowd sets the ferry station alight."}
+  - {year: 1959, peg: elbow, confidence: high, source: "WP pt: Revolta de Aragarcas (2 December)",
+     event: "Aragarcas revolt: Air Force officers led by Veloso and Burnier steal three C-47s full of arms from the Galeao air base",
+     place: "Base Aerea do Galeao, Ilha do Governador",
+     scene: "A rebel major smashes his ELBOW through a hangar lock at Galeao and flies off in a C-47 packed with guns."}
+  # science
+  - {year: 1892, peg: piano, confidence: high, source: "WP pt: Tunel Alaor Prata (6 July)",
+     event: "The Tunel Velho opens under the Vila Rica hill and trams reach Copacabana",
+     place: "Tunel Velho, Botafogo-Copacabana",
+     scene: "A tram pushes a PIANO through the new Tunel Velho and plays the first tune on the empty sands of Copacabana."}
+  - {year: 1892, peg: piano, confidence: high, source: "Diario do Rio; WP en: Santa Teresa Tram (8 Oct)",
+     event: "The Botanical Garden company runs the first electric tram in Latin America, on the Flamengo line",
+     place: "Largo da Carioca to Flamengo",
+     scene: "Sparks fly from a PIANO wire overhead as the first electric tram glides from the Largo da Carioca to Flamengo."}
+  - {year: 1896, peg: peach, confidence: high, source: "WP pt: Bonde de Santa Teresa (1 Sept)",
+     event: "Electric trams to Santa Teresa begin to run across the Carioca Aqueduct",
+     place: "Arcos da Lapa",
+     scene: "A giant PEACH rolls along the top of the Lapa arches, pulled by the first electric tram to Santa Teresa."}
+  - {year: 1904, peg: sewer, confidence: high, source: "WP en: Avenida Rio Branco (March)",
+     event: "Demolition for the Avenida Central begins and clears hundreds of houses",
+     place: "Avenida Central",
+     scene: "Hundreds of old houses tumble down a SEWER that opens like a zip along the line of the new Avenida Central."}
+  - {year: 1904, peg: sewer, confidence: medium, source: "WP pt: Revolta da Vacina",
+     event: "Work begins to extend the Canal do Mangue",
+     place: "Canal do Mangue",
+     scene: "A SEWER worker digs the Canal do Mangue deeper and lines it with stone toward the bay."}
+  - {year: 1905, peg: seal, confidence: high, source: "WP en: Avenida Rio Branco (15 Nov)",
+     event: "The Avenida Central opens to traffic",
+     place: "Avenida Central",
+     scene: "A SEAL balances the first car on its nose and slides it down the new Avenida Central on opening day."}
+  - {year: 1906, peg: sushi, confidence: high, source: "WP pt: Tunel Novo (March)",
+     event: "The Tunel do Leme (Tunel Novo) opens a second way into Copacabana",
+     place: "Tunel Novo, Leme",
+     scene: "A SUSHI conveyor belt runs through the new Leme tunnel and delivers commuters straight onto Copacabana beach."}
+  - {year: 1906, peg: sushi, confidence: high, source: "WP pt: Avenida Atlantica",
+     event: "The Avenida Atlantica opens along Copacabana beach",
+     place: "Avenida Atlantica",
+     scene: "A chef lays SUSHI rolls end to end along the Copacabana shore, and they harden into the new Avenida Atlantica."}
+  - {year: 1906, peg: sushi, confidence: high, source: "Diario do Rio; Google Arts (12 Nov)",
+     event: "The Avenida Beira-Mar opens on landfill from the Centro to Botafogo",
+     place: "Avenida Beira-Mar",
+     scene: "Pereira Passos rides a SUSHI boat over the new landfill as the Avenida Beira-Mar opens along the bay to Botafogo."}
+  - {year: 1908, peg: sofa, confidence: high, source: "WP pt: Instituto Oswaldo Cruz",
+     event: "Manguinhos starts its two-year course in research methods",
+     place: "Manguinhos",
+     scene: "Students sit on a SOFA in the Manguinhos lab and learn to grow microbes in the new research course."}
+  - {year: 1908, peg: sofa, confidence: high, source: "WP pt: Ilha de Paqueta",
+     event: "An undersea pipe brings fresh water to Paqueta",
+     place: "Paqueta",
+     scene: "A SOFA-sized pipe crawls along the bay floor and pours the first fresh water onto Paqueta island."}
+  - {year: 1909, peg: soap, confidence: high, source: "WP en: Memorias do Instituto Oswaldo Cruz",
+     event: "The Oswaldo Cruz Institute publishes the first issue of its Memorias",
+     place: "Manguinhos",
+     scene: "A cake of SOAP presses the first page of the Memorias do Instituto Oswaldo Cruz at Manguinhos."}
+  - {year: 1912, peg: tongue, confidence: high, source: "WP en: Sugarloaf Cable Car (27 Oct)",
+     event: "The first Sugarloaf cable car runs from Praia Vermelha to Morro da Urca",
+     place: "Praia Vermelha",
+     scene: "A giant TONGUE licks the cable car up from Praia Vermelha to the top of the Morro da Urca."}
+  - {year: 1912, peg: tongue, confidence: high, source: "WP en: Avenida Rio Branco (21 Feb)",
+     event: "The Avenida Central is renamed Avenida Rio Branco",
+     place: "Avenida Rio Branco",
+     scene: "A TONGUE licks the old Avenida Central signs clean and spells Rio Branco on them after the baron's death."}
+  - {year: 1912, peg: tongue, confidence: high, source: "WP pt: Ilha de Paqueta",
+     event: "City Improvements completes one of the first sewage systems in Brazil, on Paqueta",
+     place: "Paqueta",
+     scene: "A long TONGUE of pipe carries Paqueta's waste to the new treatment works, one of the first in Brazil."}
+  - {year: 1913, peg: tomb, confidence: high, source: "WP pt: Bondinho do Pao de Acucar (18 Jan)",
+     event: "The cable car reaches the top of Sugarloaf",
+     place: "Pao de Acucar",
+     scene: "The cable car swings up from the Urca hill and lands on Sugarloaf's summit like a lid on a TOMB."}
+  - {year: 1916, peg: dish, confidence: high, source: "WP pt: Avenida Niemeyer (20 Oct)",
+     event: "The Avenida Niemeyer opens along the cliffs from Leblon to Sao Conrado",
+     place: "Avenida Niemeyer",
+     scene: "Conrado Niemeyer serves the cliff road on a DISH to prefect Azevedo Sodre, who opens it to Sao Conrado."}
+  - {year: 1918, peg: dove, confidence: high, source: "WP pt: Ilha de Paqueta",
+     event: "Rio Light brings electric street lighting to Paqueta",
+     place: "Paqueta",
+     scene: "A DOVE carries the first light bulb across the bay and screws it into a street lamp on Paqueta."}
+  - {year: 1919, peg: tuba, confidence: high, source: "WP en: Copacabana Palace",
+     event: "Paulo de Frontin widens the Avenida Atlantica",
+     place: "Avenida Atlantica",
+     scene: "Paulo de Frontin blows a TUBA and the Avenida Atlantica swells to twice its width along Copacabana."}
+  - {year: 1920, peg: nose, confidence: high, source: "WP pt: Leblon",
+     event: "Carlos Sampaio cuts the Jardim de Ala and Visconde de Albuquerque canals from the Lagoa to the sea",
+     place: "Jardim de Ala",
+     scene: "A giant NOSE sniffs out the stale Lagoa, and Carlos Sampaio digs the Jardim de Ala canal to let it breathe the sea."}
+  - {year: 1921, peg: ant, confidence: disputed, source: "search: UFF thesis 1921; ANPUH paper 1920",
+     event: "Demolition of the Morro do Castelo begins with water jets",
+     place: "Morro do Castelo",
+     scene: "An army of ANT workers washes the Morro do Castelo into the bay with hoses, grain by grain."}
+  - {year: 1922, peg: nun, confidence: high, source: "WP pt: Avenida Niemeyer",
+     event: "The Rei Alberto viaduct, the Gruta da Imprensa, straightens the Avenida Niemeyer",
+     place: "Gruta da Imprensa",
+     scene: "A NUN on a bicycle rolls safely round the new Rei Alberto viaduct above the sea cave on the Avenida Niemeyer."}
+  - {year: 1922, peg: nun, confidence: high, source: "WP pt: Ilha do Governador",
+     event: "Trams begin to run on Ilha do Governador, from Cocota to Ribeira",
+     place: "Ilha do Governador",
+     scene: "A NUN rings the bell of the first tram on Ilha do Governador as it rattles from Cocota to Ribeira."}
+  - {year: 1923, peg: gnome, confidence: high, source: "WP en/pt: Galeao airport (10 May)",
+     event: "The government takes land at Galeao on Ilha do Governador for the Naval Aviation Centre",
+     place: "Ponta do Galeao",
+     scene: "A GNOME in a naval cap plants a windsock on the Galeao point: the navy's flying school will land here."}
+  - {year: 1926, peg: nacho, confidence: high, source: "WP pt: Estacao Barao de Maua (6 Nov)",
+     event: "The Leopoldina Railway opens the Barao de Maua station",
+     place: "Estacao Leopoldina",
+     scene: "A NACHO-yellow train pulls into the new Barao de Maua station, and the Leopoldina passengers stop changing trains."}
+  - {year: 1928, peg: knife, confidence: high, source: "WP en: Santa Teresa Tram",
+     event: "The last horse-drawn trams leave the streets",
+     place: "Rio de Janeiro",
+     scene: "A KNIFE cuts the last horse free from its tram, and electric cars take every line in the city."}
+  - {year: 1929, peg: knob, confidence: high, source: "WP pt: Hospital Gaffree e Guinle",
+     event: "Gaffree and Guinle found their hospital in Tijuca",
+     place: "Tijuca",
+     scene: "Gaffree and Guinle turn the brass KNOB of a new hospital door in Tijuca and let the first patients in."}
+  - {year: 1934, peg: hammer, confidence: high, source: "WP pt: Hospital dos Servidores do Estado",
+     event: "The Hospital dos Servidores do Estado opens",
+     place: "Saude",
+     scene: "A HAMMER knocks the last nail into the ward beds of the new hospital for state workers."}
+  - {year: 1935, peg: mill, confidence: high, source: "WP pt: Ilha do Governador",
+     event: "The Paulino Werneck municipal hospital opens at Cacuia on Ilha do Governador",
+     place: "Cacuia, Ilha do Governador",
+     scene: "An old MILL wheel at Cacuia powers the lights of the new Paulino Werneck hospital on Ilha do Governador."}
+  - {year: 1936, peg: match, confidence: high, source: "WP pt: Hospital Municipal Miguel Couto (25 Oct)",
+     event: "The Miguel Couto municipal hospital opens in Gavea",
+     place: "Gavea",
+     scene: "A MATCH lights the operating lamp of the new Miguel Couto hospital in Gavea."}
+  - {year: 1936, peg: match, confidence: high, source: "WP en/pt: Santos Dumont Airport (30 Nov)",
+     event: "Santos Dumont airport opens on landfill by the bay",
+     place: "Santos Dumont airport",
+     scene: "A pilot strikes a MATCH to light the runway flares on the landfill as Santos Dumont airport opens."}
+  - {year: 1936, peg: match, confidence: high, source: "WP pt: Aeroporto Bartolomeu de Gusmao (26 Dec)",
+     event: "The Bartolomeu de Gusmao airship port opens at Santa Cruz for the Zeppelins",
+     place: "Santa Cruz",
+     scene: "A ground crew holds a MATCH far from the huge Zeppelin hangar that opens at Santa Cruz."}
+  - {year: 1937, peg: mug, confidence: high, source: "WP en: Panair do Brasil",
+     event: "Panair do Brasil opens its own seaplane terminal at Santos Dumont airport",
+     place: "Santos Dumont airport",
+     scene: "Seaplane passengers drink from a MUG of coffee in Panair's new terminal on the Santos Dumont waterfront."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP en: Galeao airport (22 May)",
+     event: "The naval air base at Galeao becomes the Galeao Air Force Base",
+     place: "Galeao",
+     scene: "A RADIO on the Galeao tower changes its call sign from navy to air force."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP pt: Praca Onze",
+     event: "Demolitions for the Avenida Presidente Vargas begin and take down hundreds of buildings and two churches",
+     place: "Praca Onze",
+     scene: "A RADIO blares the demolition orders as bulldozers flatten the Praca Onze and the church of Sao Pedro dos Clerigos."}
+  - {year: 1942, peg: rhino, confidence: high, source: "WP pt: Aeroporto Bartolomeu de Gusmao (12 Feb)",
+     event: "The Santa Cruz airship port becomes the Santa Cruz air base",
+     place: "Santa Cruz",
+     scene: "A RHINO in air force colours charges into the empty Zeppelin hangar at Santa Cruz and claims it as a base."}
+  - {year: 1943, peg: ram, confidence: high, source: "WP en: Central do Brasil",
+     event: "The Art Deco Central do Brasil station building with its clock tower opens",
+     place: "Central do Brasil",
+     scene: "A RAM butts the hands of the giant clock on the new Central do Brasil tower to start the time."}
+  - {year: 1944, peg: warrior, confidence: high, source: "WP pt: Avenida Presidente Vargas (7 Sept)",
+     event: "The Avenida Presidente Vargas opens",
+     place: "Avenida Presidente Vargas",
+     scene: "A WARRIOR leads the Independence Day parade down the brand-new Avenida Presidente Vargas."}
+  - {year: 1945, peg: railway, confidence: high, source: "WP en/pt: Santos Dumont Airport",
+     event: "The Santos Dumont passenger terminal opens after the war halt",
+     place: "Santos Dumont airport",
+     scene: "A RAILWAY of baggage carts runs into the new Santos Dumont terminal on its opening day."}
+  - {year: 1945, peg: railway, confidence: high, source: "WP pt: Aeroporto Internacional do Rio",
+     event: "Galeao becomes an international airport",
+     place: "Galeao",
+     scene: "A RAILWAY of planes from abroad lines up on the Galeao runway now that it is an international airport."}
+  - {year: 1946, peg: roach, confidence: high, source: "WP pt: Avenida Brasil (Rio de Janeiro)",
+     event: "The Avenida Brasil opens on landfill along the bay shore",
+     place: "Avenida Brasil",
+     scene: "A ROACH races trucks along the new Avenida Brasil on the bay landfill out toward Petropolis."}
+  - {year: 1949, peg: rope, confidence: high, source: "WP pt: Tunel Novo",
+     event: "The Marques Porto tunnel opens as a second bore beside the Tunel Novo",
+     place: "Leme",
+     scene: "Engineers pull a ROPE through the hill beside the Tunel Novo, and the second Leme tunnel opens."}
+  - {year: 1949, peg: rope, confidence: high, source: "WP pt: Ilha do Fundao",
+     event: "Landfill begins to join eight islands into the Ilha do Fundao for the university",
+     place: "Ilha do Fundao",
+     scene: "A ROPE of landfill ties eight small islands together into the Ilha do Fundao for the new university."}
+  - {year: 1950, peg: lasso, confidence: high, source: "WP pt: Hospital Universitario Pedro Ernesto",
+     event: "The Pedro Ernesto hospital opens in Vila Isabel",
+     place: "Vila Isabel",
+     scene: "A nurse throws a LASSO around the first ambulance at the new Pedro Ernesto hospital in Vila Isabel."}
+  - {year: 1952, peg: lion, confidence: high, source: "WP en/pt: Galeao airport (1 Feb)",
+     event: "Galeao airport opens its passenger terminal",
+     place: "Galeao",
+     scene: "A LION in a pilot's cap roars the first boarding call in the new Galeao passenger terminal."}
+  - {year: 1952, peg: lion, confidence: high, source: "WP pt: Ilha do Governador",
+     event: "The Nossa Senhora do Loreto municipal hospital opens at Galeao on Ilha do Governador",
+     place: "Galeao, Ilha do Governador",
+     scene: "A LION in a nurse's cap guards the door of the new Loreto hospital on Ilha do Governador."}
+  # religion
+  - {year: 1901, peg: soda, confidence: high, source: "WP pt: Igreja da Candelaria",
+     event: "Teixeira Lopes's bronze doors are hung on the Candelaria church",
+     place: "Igreja da Candelaria",
+     scene: "A SODA fountain sprays the new bronze doors of the Candelaria until they shine like gold."}
+  - {year: 1908, peg: sofa, confidence: high, source: "WP pt: Bangu",
+     event: "The parish of Sao Sebastiao and Santa Cecilia is created for the Bangu mill town",
+     place: "Bangu",
+     scene: "The mill workers carry a SOFA into the new Bangu parish so their first priest has somewhere to sit."}
+  - {year: 1910, peg: dice, confidence: high, source: "WP pt: Bangu (10 March)",
+     event: "The church of Sao Sebastiao and Santa Cecilia opens in Bangu",
+     place: "Bangu",
+     scene: "Mill workers throw DICE for the honour of ringing the first bell of the new Bangu church."}
+  - {year: 1911, peg: tattoo, confidence: medium, source: "WP en: Cinelandia; pt says first decade",
+     event: "The old Ajuda convent is pulled down",
+     place: "Cinelandia",
+     scene: "The last nun of the Ajuda convent shows a cross TATTOO on her arm as the wreckers pull her convent down."}
+  - {year: 1918, peg: dove, confidence: high, source: "WP pt: Copacabana",
+     event: "The old chapel of Our Lady of Copacabana is pulled down to make room for the fort",
+     place: "Ponta de Copacabana",
+     scene: "A white DOVE flies out of the little Copacabana chapel as army picks pull it down for the fort."}
+  - {year: 1921, peg: ant, confidence: high, source: "WP pt: Ipanema (12 May)",
+     event: "The first mass is said in the church of Our Lady of Peace in Ipanema",
+     place: "Praca Nossa Senhora da Paz, Ipanema",
+     scene: "A line of ANT parishioners files into the new Ipanema church of Our Lady of Peace for its first mass."}
+  - {year: 1930, peg: mouse, confidence: medium, source: "search: gcatholic; Arquidiocese do Rio",
+     event: "Sebastiao Leme becomes archbishop of Rio de Janeiro",
+     place: "Rio de Janeiro",
+     scene: "A church MOUSE carries the archbishop's ring up the cathedral steps to Sebastiao Leme."}
+  - {year: 1932, peg: moon, confidence: medium, source: "search: iloverio guide; PUC-Rio thesis",
+     event: "The Grande Templo Israelita opens, the first building in Rio made as a synagogue",
+     place: "Rua Tenente Possolo, Centro",
+     scene: "A full MOON shines through the round window of the new Grande Templo, Rio's first purpose-built synagogue."}
+  - {year: 1935, peg: mill, confidence: medium, source: "search: globalartdeco (Santa Terezinha)",
+     event: "The Art Deco church of Santa Terezinha opens by the Tunel Novo",
+     place: "Botafogo, by the Tunel Novo",
+     scene: "A MILL of roses turns on the Art Deco tower of Santa Terezinha's church beside the Tunel Novo."}
+  - {year: 1943, peg: ram, confidence: medium, source: "search: gcatholic; Arquidiocese do Rio",
+     event: "Jaime de Barros Camara becomes archbishop of Rio de Janeiro",
+     place: "Rio de Janeiro",
+     scene: "A RAM with a bishop's mitre butts open the cathedral door for the new archbishop Jaime Camara."}
+  - {year: 1955, peg: lily, confidence: high, source: "WP pt: Cruzada Sao Sebastiao (29 Oct)",
+     event: "Helder Camara opens the Cruzada Sao Sebastiao housing for favela families in Leblon",
+     place: "Leblon",
+     scene: "Helder Camara hands a white LILY and a door key to a favela family at the new Cruzada blocks in Leblon."}
+  # arts
+  - {year: 1890, peg: bees, confidence: high, source: "WP pt: Escola Nacional de Belas Artes",
+     event: "The Imperial Academy of Fine Arts becomes the National School of Fine Arts",
+     place: "Travessa das Belas Artes",
+     scene: "A swarm of BEES strips the crown from the academy's sign and leaves the words National School."}
+  - {year: 1892, peg: piano, confidence: high, source: "WP pt: Museu Nacional",
+     event: "The National Museum moves into the former imperial palace at the Quinta da Boa Vista",
+     place: "Quinta da Boa Vista",
+     scene: "Porters roll a PIANO-sized meteorite into the emperor's empty palace: the National Museum has moved in."}
+  - {year: 1896, peg: peach, confidence: high, source: "search: Diario do Rio; FUNARTE (8 July)",
+     event: "The first film show in Rio is given with the Omniographo on the Rua do Ouvidor",
+     place: "Rua do Ouvidor",
+     scene: "A PEACH flies off the screen at the audience in the first moving pictures shown on the Rua do Ouvidor."}
+  - {year: 1897, peg: pig, confidence: medium, source: "search: Diario do Rio (31 July)",
+     event: "The Salao de Novidades Paris opens as Rio's first permanent cinema",
+     place: "Rua do Ouvidor",
+     scene: "A PIG in a top hat sells tickets at the Salao de Novidades, the first cinema that stays open every day."}
+  - {year: 1905, peg: seal, confidence: high, source: "WP pt: Biblioteca Nacional (15 Aug)",
+     event: "The cornerstone of the National Library is laid on the Avenida Central",
+     place: "Avenida Central, Cinelandia",
+     scene: "A SEAL balances the National Library's cornerstone on its nose and drops it into place on the new avenue."}
+  - {year: 1906, peg: sushi, confidence: high, source: "WP pt: Palacio Monroe (23 July)",
+     event: "The Monroe Palace opens on the Avenida Central for the Third Pan-American Conference",
+     place: "Palacio Monroe, Cinelandia",
+     scene: "Delegates of the Americas eat SUSHI under the dome of the new Monroe Palace on the conference's first day."}
+  - {year: 1908, peg: sofa, confidence: high, source: "WP pt: Escola Nacional de Belas Artes",
+     event: "The National School of Fine Arts moves into its new building on the Avenida Central",
+     place: "Avenida Rio Branco",
+     scene: "Art students carry a model's SOFA into the new Fine Arts building on the Avenida Central."}
+  - {year: 1908, peg: sofa, confidence: high, source: "WP pt: Exposicao Nacional de 1908",
+     event: "The National Exhibition for the centenary of the opened ports is held at Urca",
+     place: "Praia Vermelha, Urca",
+     scene: "Visitors rest on a giant SOFA of coffee sacks among the white pavilions of the National Exhibition at Urca."}
+  - {year: 1910, peg: dice, confidence: high, source: "WP pt: Biblioteca Nacional (29 Oct)",
+     event: "The National Library opens in its new building on the Avenida Rio Branco",
+     place: "Cinelandia",
+     scene: "A reader rolls DICE to choose the first book from the shelves of the new National Library."}
+  - {year: 1910, peg: dice, confidence: high, source: "WP pt: Monumento a Floriano Peixoto",
+     event: "Eduardo de Sa's monument to Floriano Peixoto is unveiled",
+     place: "Cinelandia",
+     scene: "Floriano's bronze statue rolls a pair of DICE from his hand as the veil falls in the Cinelandia square."}
+  - {year: 1914, peg: tower, confidence: high, source: "WP pt: Palacio Laranjeiras",
+     event: "The Guinle family completes its Laranjeiras palace",
+     place: "Parque Guinle, Laranjeiras",
+     scene: "Eduardo Guinle stacks gold coins into a TOWER to finish his new palace in the Laranjeiras park."}
+  - {year: 1918, peg: dove, confidence: high, source: "WP pt: Castelo Mourisco",
+     event: "The Moorish Castle of the Oswaldo Cruz Institute is completed",
+     place: "Manguinhos",
+     scene: "A DOVE lands on the onion dome of the pink Moorish Castle as Manguinhos's laboratories move in."}
+  - {year: 1922, peg: nun, confidence: high, source: "WP pt: Exposicao do Centenario (7 Sept)",
+     event: "The International Exhibition of the Independence Centenary opens on the levelled Castelo ground",
+     place: "Avenida das Nacoes, Castelo",
+     scene: "A NUN cuts the ribbon of the Centenary Exhibition on the flat land where the Castelo hill stood."}
+  - {year: 1922, peg: nun, confidence: high, source: "WP pt: Museu Historico Nacional",
+     event: "The National History Museum opens in the old War Arsenal",
+     place: "Praca Marechal Ancora",
+     scene: "A NUN dusts the imperial carriage in the new National History Museum inside the old arsenal."}
+  - {year: 1926, peg: nacho, confidence: high, source: "WP pt: Palacio Tiradentes (6 May)",
+     event: "The Tiradentes Palace opens as the seat of the Chamber of Deputies",
+     place: "Rua Primeiro de Marco",
+     scene: "Deputies pass round a NACHO plate under the stained-glass dome of the new Tiradentes Palace."}
+  - {year: 1926, peg: nacho, confidence: high, source: "WP pt: Cine Odeon",
+     event: "The Odeon cinema opens on the Cinelandia",
+     place: "Cinelandia",
+     scene: "A cinema-goer drops a NACHO in the dark of the new Odeon picture palace on the Cinelandia."}
+  - {year: 1929, peg: knob, confidence: medium, source: "WP en: A Noite Building; pt gives opening later",
+     event: "The A Noite building rises as the tallest in Latin America",
+     place: "Praca Maua",
+     scene: "A window cleaner turns the top KNOB of the A Noite skyscraper, the tallest building in Latin America."}
+  - {year: 1929, peg: knob, confidence: high, source: "WP pt: Deixa Falar",
+     event: "Na Pavuna is the first record made with the samba schools' own percussion",
+     place: "Rio de Janeiro",
+     scene: "A sound engineer turns the KNOB up on the surdo and tambourim as Na Pavuna is recorded without an orchestra."}
+  - {year: 1931, peg: moth, confidence: high, source: "WP en: Theatro Municipal",
+     event: "The Municipal Symphony Orchestra is created at the Theatro Municipal",
+     place: "Theatro Municipal",
+     scene: "A MOTH lands on the baton as the new Municipal Symphony Orchestra tunes up in the Theatro Municipal."}
+  - {year: 1937, peg: mug, confidence: medium, source: "search: ANPUH paper",
+     event: "The equestrian monument to Deodoro is unveiled",
+     place: "Praca Paris, Gloria",
+     scene: "Deodoro's bronze horse drinks from a giant MUG as the monument is unveiled near the Gloria."}
+  - {year: 1938, peg: movie, confidence: high, source: "WP pt: Museu Nacional de Belas Artes (19 Aug)",
+     event: "The National Museum of Fine Arts opens in the old Fine Arts school building",
+     place: "Avenida Rio Branco",
+     scene: "A MOVIE crew films the first visitors walking past Pedro Americo's battle painting in the new National Museum of Fine Arts."}
+  - {year: 1938, peg: movie, confidence: high, source: "WP en: Copacabana Palace",
+     event: "Maurice Chevalier opens the Golden Room of the Copacabana Palace",
+     place: "Copacabana Palace",
+     scene: "Maurice Chevalier tips his straw hat to a MOVIE camera as he opens the Golden Room of the Copacabana Palace."}
+  - {year: 1940, peg: horse, confidence: high, source: "WP pt: Estadio Vasco da Gama (40,000 pupils)",
+     event: "Villa-Lobos leads tens of thousands of schoolchildren in song at Sao Januario",
+     place: "Estadio de Sao Januario",
+     scene: "Villa-Lobos conducts from a white HORSE as a stadium of schoolchildren sings at Sao Januario."}
+  - {year: 1945, peg: railway, confidence: disputed, source: "WP en Capanema Palace: 1943 and 1945",
+     event: "The Ministry of Education building, Le Corbusier and Costa's modernist tower, is completed",
+     place: "Rua da Imprensa, Castelo",
+     scene: "A RAILWAY runs between the stilts of the new Ministry of Education tower, open ground under a modern block."}
+  - {year: 1953, peg: llama, confidence: high, source: "search: USP Anais Museu Paulista (19 April)",
+     event: "Darcy Ribeiro opens the Indian Museum next to the Maracana",
+     place: "Rua Mata Machado, Maracana",
+     scene: "A LLAMA wears a feather crown at the door of Darcy Ribeiro's new Indian Museum beside the Maracana."}
+  # economy
+  - {year: 1889, peg: fob, confidence: high, source: "WP pt: Bangu (6 Feb)",
+     event: "The Companhia Progresso Industrial founds the Bangu textile mill on old farm land",
+     place: "Bangu",
+     scene: "A cotton-thread FOB dangles from the founder's watch as he signs the papers for the Bangu mill."}
+  - {year: 1891, peg: boot, confidence: high, source: "WP en: Jornal do Brasil",
+     event: "The Jornal do Brasil is founded",
+     place: "Rua do Ouvidor",
+     scene: "A newsboy's BOOT kicks open the door with the first Jornal do Brasil under his arm."}
+  - {year: 1893, peg: palm, confidence: high, source: "WP pt: Bangu (8 March)",
+     event: "The Bangu textile mill starts work",
+     place: "Bangu",
+     scene: "A PALM tree's shade falls across the first looms clattering in the Bangu mill."}
+  - {year: 1894, peg: bear, confidence: high, source: "WP en: Lloyd Brasileiro",
+     event: "The Lloyd Brasileiro shipping company is founded",
+     place: "Rio de Janeiro port",
+     scene: "A BEAR in a captain's cap raises the flag of the new Lloyd Brasileiro on a steamer in the port."}
+  - {year: 1894, peg: bear, confidence: high, source: "WP en: Confeitaria Colombo",
+     event: "The Confeitaria Colombo opens on the Rua Goncalves Dias",
+     place: "Rua Goncalves Dias",
+     scene: "A BEAR licks cream from the cakes in the window of the new Confeitaria Colombo."}
+  - {year: 1904, peg: sewer, confidence: high, source: "search: Monitor Mercantil (20 March)",
+     event: "Work starts on the new port quay from Gamboa to Saude",
+     place: "Gamboa",
+     scene: "A SEWER outfall is buried under stone as the first blocks of the new port quay go down at Gamboa."}
+  - {year: 1904, peg: sewer, confidence: high, source: "WP pt: Light S.A. (9 June)",
+     event: "The Rio de Janeiro Tramway, Light and Power company is founded in Toronto to run the city's power and trams",
+     place: "Rio de Janeiro",
+     scene: "A Canadian engineer lights a lamp in a SEWER tunnel: the Light company has come for Rio's trams and power."}
+  - {year: 1908, peg: sofa, confidence: high, source: "WP pt: Associacao Brasileira de Imprensa (7 Apr)",
+     event: "Journalists found the Brazilian Press Association",
+     place: "Rio de Janeiro",
+     scene: "Reporters crowd onto one SOFA to found the Brazilian Press Association."}
+  - {year: 1910, peg: dice, confidence: high, source: "search: Docas do Rio (20 July)",
+     event: "The new port of Rio de Janeiro is opened",
+     place: "Cais do Porto",
+     scene: "A crane drops giant DICE of cargo onto the new port quay on its opening day."}
+  - {year: 1922, peg: nun, confidence: high, source: "WP pt: Hotel Gloria (15 Aug)",
+     event: "The Hotel Gloria opens for the centenary visitors",
+     place: "Gloria",
+     scene: "A NUN rings for room service on the first night of the new Hotel Gloria."}
+  - {year: 1923, peg: gnome, confidence: high, source: "WP en/pt: Copacabana Palace (13 Aug)",
+     event: "The Copacabana Palace hotel opens on the beach",
+     place: "Avenida Atlantica",
+     scene: "A garden GNOME in a bathing suit greets the first guests at the white Copacabana Palace."}
+  - {year: 1925, peg: nail, confidence: high, source: "WP en: O Globo",
+     event: "Irineu Marinho founds the newspaper O Globo",
+     place: "Largo da Carioca",
+     scene: "Irineu Marinho hammers a NAIL to hang a globe sign over his new newspaper's door."}
+  - {year: 1926, peg: nacho, confidence: high, source: "WP pt: Radio Mayrink Veiga (21 Jan)",
+     event: "Radio Mayrink Veiga goes on the air",
+     place: "Centro",
+     scene: "A crunching NACHO is the first noise to go out on the air from Radio Mayrink Veiga."}
+  - {year: 1929, peg: knob, confidence: high, source: "WP en: Panair do Brasil (22 Oct)",
+     event: "NYRBA do Brasil, the later Panair, starts flying boats from Rio",
+     place: "Ponta do Calabouco",
+     scene: "A pilot turns the throttle KNOB and the first NYRBA flying boat lifts off the bay at Calabouco."}
+  - {year: 1930, peg: mouse, confidence: high, source: "WP en: Cinedia",
+     event: "Adhemar Gonzaga founds the Cinedia film studio",
+     place: "Sao Cristovao",
+     scene: "A cartoon MOUSE is the first star under the lights of Adhemar Gonzaga's new Cinedia studio."}
+  - {year: 1933, peg: mummy, confidence: high, source: "WP pt: Cassino da Urca",
+     event: "The Cassino da Urca opens",
+     place: "Urca",
+     scene: "A MUMMY in a tuxedo spins the roulette wheel on the opening night of the Cassino da Urca."}
+  - {year: 1936, peg: match, confidence: high, source: "WP pt: Radio Nacional (12 Sept)",
+     event: "Radio Nacional goes on the air from the top of the A Noite building",
+     place: "Praca Maua",
+     scene: "A singer strikes a MATCH in the studio at the top of the A Noite building as Radio Nacional goes on the air."}
+  - {year: 1941, peg: radio, confidence: high, source: "WP en: Atlantida Cinematografica (18 Sept)",
+     event: "The Atlantida film studio is founded",
+     place: "Rio de Janeiro",
+     scene: "A RADIO plays a carnival tune as the Atlantida studio shoots its first chanchada."}
+  - {year: 1949, peg: rope, confidence: high, source: "WP pt: Tribuna da Imprensa (27 Dec)",
+     event: "Carlos Lacerda founds the Tribuna da Imprensa",
+     place: "Rua do Lavradio",
+     scene: "Carlos Lacerda ties his first bundle of Tribuna da Imprensa with a ROPE and throws it onto the street."}
+  - {year: 1951, peg: wallet, confidence: high, source: "WP pt: TV Tupi Rio de Janeiro (20 Jan)",
+     event: "TV Tupi begins broadcasting in Rio",
+     place: "Urca",
+     scene: "A viewer empties his WALLET for a television set the day TV Tupi Rio goes on the air."}
+  - {year: 1951, peg: wallet, confidence: high, source: "WP pt: Ultima Hora (12 June)",
+     event: "Samuel Wainer founds the newspaper Ultima Hora",
+     place: "Rio de Janeiro",
+     scene: "Samuel Wainer pulls the money for Ultima Hora out of a fat WALLET handed over by friends of Vargas."}
+  - {year: 1959, peg: elbow, confidence: high, source: "WP en/pt: Rio-Sao Paulo air shuttle",
+     event: "The airlines' air shuttle to Sao Paulo begins at Santos Dumont",
+     place: "Santos Dumont airport",
+     scene: "Businessmen jostle ELBOW to elbow for the first shuttle seats at Santos Dumont, no booking needed."}
+  # society
+  - {year: 1889, peg: fob, confidence: high, source: "WP en: Ilha Fiscal (9 Nov)",
+     event: "The Ilha Fiscal ball, the last great ball of the Empire, is held six days before the coup",
+     place: "Ilha Fiscal",
+     scene: "A dancer's gold FOB flashes under the lanterns of the Ilha Fiscal ball, the Empire's last night of music."}
+  - {year: 1892, peg: piano, confidence: high, source: "WP pt: Jogo do bicho; search (July)",
+     event: "Baron Drummond starts the animal lottery, the jogo do bicho, to bring visitors to his Vila Isabel zoo",
+     place: "Jardim Zoologico, Vila Isabel",
+     scene: "Baron Drummond hides a tiger card inside a PIANO at the Vila Isabel zoo gate, and visitors bet on the animal."}
+  - {year: 1893, peg: palm, confidence: high, source: "search: Diario do Rio; FGV (26 Jan)",
+     event: "Prefect Barata Ribeiro has the Cabeca de Porco tenement pulled down",
+     place: "Rua Barao de Sao Felix",
+     scene: "Barata Ribeiro slaps his PALM on the Cabeca de Porco gate, and the wreckers tear down the giant tenement overnight."}
+  - {year: 1893, peg: palm, confidence: high, source: "WP pt: Bangu",
+     event: "The Bangu mill begins its workers' village",
+     place: "Rua Estevao, Bangu",
+     scene: "A row of PALM trees is planted in front of the first little houses of the Bangu workers' village."}
+  - {year: 1894, peg: bear, confidence: high, source: "WP pt: Ipanema",
+     event: "The Villa Ipanema land company lays out Ipanema",
+     place: "Ipanema",
+     scene: "A BEAR digs the first street lines into the empty dunes of the new Villa Ipanema."}
+  - {year: 1894, peg: bear, confidence: high, source: "WP en: Botafogo de Futebol e Regatas (1 July)",
+     event: "The Botafogo rowing club is founded",
+     place: "Enseada de Botafogo",
+     scene: "A BEAR pulls the oars of the first boat of the Botafogo rowing club across the cove."}
+  - {year: 1895, peg: bell, confidence: high, source: "WP en: CR Flamengo (17 Nov)",
+     event: "The Flamengo rowing club is founded",
+     place: "Praia do Flamengo",
+     scene: "A BELL on the Flamengo beach calls the young rowers who found the Flamengo club."}
+  - {year: 1898, peg: beehive, confidence: high, source: "WP en: CR Vasco da Gama (21 Aug)",
+     event: "Portuguese immigrants found the Vasco da Gama rowing club",
+     place: "Saude",
+     scene: "Portuguese rowers paint a black cross on a BEEHIVE and name their new club after Vasco da Gama."}
+  - {year: 1900, peg: sauce, confidence: medium, source: "search: Fiocruz; FAPESP",
+     event: "Bubonic plague reaches the city through the port",
+     place: "Port district",
+     scene: "Rats run through a pot of SAUCE on a dockside stall, bringing the plague from the ships."}
+  - {year: 1902, peg: sun, confidence: high, source: "WP en: Fluminense FC (21 July)",
+     event: "Oscar Cox founds the Fluminense Football Club",
+     place: "Rua Marques de Abrantes, Flamengo",
+     scene: "Oscar Cox holds a football up to the SUN on the evening he founds Fluminense."}
+  - {year: 1903, peg: sumo, confidence: high, source: "search: UFF thesis Goldmacher (11 Aug)",
+     event: "A general strike led by the textile workers stops the city's mills",
+     place: "Rio de Janeiro mills",
+     scene: "A SUMO wrestler sits across the gate of a cotton mill, and forty thousand strikers stay outside."}
+  - {year: 1904, peg: sewer, confidence: high, source: "WP pt: Bangu (17 April)",
+     event: "British and Brazilian mill hands found the Bangu Athletic Club",
+     place: "Bangu",
+     scene: "A football rolls out of a SEWER pipe onto the mill field as the Bangu workers found their club."}
+  - {year: 1904, peg: sewer, confidence: high, source: "WP en: Botafogo de Futebol e Regatas (12 Aug)",
+     event: "Schoolboys found the Botafogo Football Club",
+     place: "Largo dos Leoes, Humaita",
+     scene: "Schoolboys kick a ball off a SEWER lid in Humaita and found the Botafogo Football Club."}
+  - {year: 1906, peg: sushi, confidence: high, source: "WP pt: Campeonato Carioca",
+     event: "The first Rio football championship is played and Fluminense wins it",
+     place: "Laranjeiras",
+     scene: "Fluminense players eat SUSHI from the first Rio championship cup."}
+  - {year: 1906, peg: sushi, confidence: high, source: "search: IBGE; prefeitura census (20 Sept)",
+     event: "Pereira Passos's city census counts about eight hundred thousand people",
+     place: "Rio de Janeiro",
+     scene: "A census clerk counts the city's people one SUSHI roll at a time and stops near eight hundred thousand."}
+  - {year: 1908, peg: sofa, confidence: medium, source: "search: Fiocruz; Revista Hist. Saude",
+     event: "A smallpox epidemic kills thousands after the vaccine revolt",
+     place: "Rio de Janeiro",
+     scene: "A smallpox patient lies on a SOFA in a crowded tenement as the epidemic returns after the vaccine revolt."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "WP en: CR Flamengo (24 Dec)",
+     event: "Players who left Fluminense start Flamengo's football section",
+     place: "Flamengo",
+     scene: "A rebel player gets a red-and-black TATTOO the night he leaves Fluminense for Flamengo's new football team."}
+  - {year: 1912, peg: tongue, confidence: high, source: "WP pt: Universidade Federal Fluminense (24 Feb)",
+     event: "Doctors and pharmacists found a school of pharmacy and dentistry in Niteroi",
+     place: "Niteroi",
+     scene: "A dentist pulls on a patient's TONGUE in the first class of the new Niteroi school of pharmacy and dentistry."}
+  - {year: 1913, peg: tomb, confidence: high, source: "WP pt: Canto do Rio (14 Nov)",
+     event: "Four boys found the Canto do Rio football club in Niteroi",
+     place: "Niteroi",
+     scene: "Four boys sit on an old TOMB on the Niteroi shore and found the Canto do Rio club."}
+  - {year: 1917, peg: dog, confidence: medium, source: "search: BBC via Outras Palavras; UEM paper",
+     event: "The general strike from Sao Paulo spreads to Rio's mills",
+     place: "Rio de Janeiro mills",
+     scene: "A DOG runs off with the factory whistle as the Sao Paulo strike reaches the Rio weavers."}
+  - {year: 1918, peg: dove, confidence: high, source: "WP pt: Cordao da Bola Preta",
+     event: "The Cordao da Bola Preta carnival group is founded",
+     place: "Rua da Gloria",
+     scene: "A DOVE with black polka dots leads the first march of the Cordao da Bola Preta."}
+  - {year: 1919, peg: tuba, confidence: high, source: "WP pt: Leblon (26 July)",
+     event: "Lots in Leblon go on sale with the street plan that still stands",
+     place: "Leblon",
+     scene: "A TUBA player marches down the new Leblon streets as the first lots are sold."}
+  - {year: 1922, peg: nun, confidence: high, source: "WP en: South American Championship",
+     event: "Rio hosts the South American football championship for the centenary",
+     place: "Estadio das Laranjeiras",
+     scene: "A NUN in the stands of Laranjeiras cheers Brazil at the centenary South American championship."}
+  - {year: 1922, peg: nun, confidence: high, source: "WP pt: Urca",
+     event: "The street and lot plan of the Urca district is approved on new landfill",
+     place: "Urca",
+     scene: "A NUN draws the straight streets of the new Urca district on the fresh landfill below Sugarloaf."}
+  - {year: 1923, peg: gnome, confidence: disputed, source: "WP pt: Portela 1923; WP en: Portela 1926",
+     event: "Paulo da Portela and friends found the group that becomes the Portela samba school",
+     place: "Oswaldo Cruz",
+     scene: "A blue-and-white GNOME plays a tambourine in Oswaldo Cruz as Paulo da Portela founds his group."}
+  - {year: 1924, peg: hanger, confidence: high, source: "WP en: CR Vasco da Gama",
+     event: "Vasco's 'Historic Reply' refuses to drop its Black and working-class players",
+     place: "Rio de Janeiro",
+     scene: "Vasco's president hangs his players' shirts on a HANGER and writes that none will be dropped."}
+  - {year: 1926, peg: nacho, confidence: high, source: "WP pt: Hipodromo da Gavea (11 July)",
+     event: "The Gavea racecourse opens",
+     place: "Gavea",
+     scene: "A jockey snatches a NACHO from the crowd on the first race day at the Gavea racecourse."}
+  - {year: 1927, peg: ink, confidence: high, source: "WP pt: Estadio de Sao Januario (21 April)",
+     event: "Vasco opens the Sao Januario stadium, then the largest in Brazil",
+     place: "Sao Januario",
+     scene: "Vasco fans sign the stadium wall in INK as Sao Januario, the biggest stadium in Brazil, opens."}
+  - {year: 1928, peg: knife, confidence: high, source: "WP en: Estacao Primeira de Mangueira (28 April)",
+     event: "Cartola and friends found the Mangueira samba school",
+     place: "Morro da Mangueira",
+     scene: "Cartola cuts a green-and-pink ribbon with a KNIFE as Mangueira is founded on its hill."}
+  - {year: 1928, peg: knife, confidence: high, source: "search: FAB/Santos-Dumont bios (3 Dec)",
+     event: "A seaplane sent to greet Santos-Dumont crashes in the bay and all aboard die",
+     place: "Guanabara Bay",
+     scene: "A KNIFE-sharp wing snaps off the seaplane welcoming Santos-Dumont, and it falls into the bay."}
+  - {year: 1929, peg: knob, confidence: disputed, source: "WP en: Samba school 1928; pt sources 1929",
+     event: "Ze Espinguela holds the first samba school contest at his house",
+     place: "Engenho de Dentro",
+     scene: "Ze Espinguela turns the radio KNOB down so the judges can hear the first samba school contest in his yard."}
+  - {year: 1931, peg: moth, confidence: high, source: "WP pt: Unidos da Tijuca (31 Dec)",
+     event: "The Unidos da Tijuca samba school is founded",
+     place: "Morro do Borel, Tijuca",
+     scene: "A golden MOTH circles the lamp as Unidos da Tijuca is founded on New Year's Eve."}
+  - {year: 1933, peg: mummy, confidence: high, source: "WP en: Grande Premio Brasil (1 Aug)",
+     event: "The first Grande Premio Brasil is run at Gavea",
+     place: "Hipodromo da Gavea",
+     scene: "A MUMMY rides the winning horse of the first Grande Premio Brasil at Gavea."}
+  - {year: 1935, peg: mill, confidence: high, source: "WP pt: Desfile das escolas de samba",
+     event: "Pedro Ernesto legalises the samba schools and makes their parade official",
+     place: "Praca Onze",
+     scene: "Pedro Ernesto turns the handle of a MILL, and city money pours out to the samba schools for the first official parade."}
+  - {year: 1935, peg: mill, confidence: high, source: "WP pt: UDF (4 April)",
+     event: "Anisio Teixeira founds the University of the Federal District",
+     place: "Rio de Janeiro",
+     scene: "Anisio Teixeira grinds the city's chalk in a MILL to supply the new University of the Federal District."}
+  - {year: 1937, peg: mug, confidence: high, source: "WP pt: Universidade do Brasil",
+     event: "The University of Rio de Janeiro is reorganised as the University of Brazil",
+     place: "Praia Vermelha",
+     scene: "The rector raises a MUG to toast the new name over the old university gate: University of Brazil."}
+  - {year: 1939, peg: map, confidence: high, source: "WP pt: UDF",
+     event: "The University of the Federal District is closed and its courses go to the University of Brazil",
+     place: "Rio de Janeiro",
+     scene: "The minister rolls up the MAP of the city university and hands it to the University of Brazil."}
+  - {year: 1939, peg: map, confidence: high, source: "WP pt: Portela",
+     event: "Portela parades the first samba-enredo with costumes matched to its theme",
+     place: "Praca Onze",
+     scene: "Portela's dancers follow a MAP of their story, every costume and song matched to one theme for the first time."}
+  - {year: 1939, peg: map, confidence: high, source: "WP pt: Lagoa Rodrigo de Freitas",
+     event: "Manoel Pinto Junior settles on the Sacopa slope and starts the Quilombo Sacopa",
+     place: "Ladeira do Sacopa, Lagoa",
+     scene: "Manoel Pinto Junior pins a MAP of the Sacopa slope above the Lagoa and builds the first house of the quilombo."}
+  - {year: 1942, peg: rhino, confidence: high, source: "search: Redalyc; ANPUH (May)",
+     event: "The first proletarian park opens at Gavea to rehouse favela residents",
+     place: "Gavea",
+     scene: "A RHINO pushes favela shacks off the hill and into the wooden rows of the Gavea proletarian park."}
+  - {year: 1944, peg: warrior, confidence: high, source: "WP en: Fundacao Getulio Vargas (20 Dec)",
+     event: "The Getulio Vargas Foundation is founded",
+     place: "Botafogo",
+     scene: "A WARRIOR guards the door of the new Getulio Vargas Foundation with a slide rule for a sword."}
+  - {year: 1946, peg: roach, confidence: high, source: "WP pt: Unidos de Vila Isabel (4 April)",
+     event: "The Unidos de Vila Isabel samba school is founded",
+     place: "Vila Isabel",
+     scene: "A ROACH dances to the blue-and-white drums as Unidos de Vila Isabel is founded."}
+  - {year: 1947, peg: rock, confidence: high, source: "WP pt: Imperio Serrano (23 March)",
+     event: "The Imperio Serrano samba school is founded",
+     place: "Serrinha, Madureira",
+     scene: "A crowned ROCK rolls down the Serrinha hill to found the Imperio Serrano school."}
+  - {year: 1947, peg: rock, confidence: high, source: "WP pt: Desfile das escolas de samba",
+     event: "The samba school parade moves to the Avenida Presidente Vargas",
+     place: "Avenida Presidente Vargas",
+     scene: "The samba schools ROCK down the wide Avenida Presidente Vargas, their new parade ground."}
+  - {year: 1948, peg: reef, confidence: high, source: "WP pt: Estadio do Maracana (2 Aug)",
+     event: "The cornerstone of the Maracana stadium is laid",
+     place: "Maracana",
+     scene: "Workers drop the Maracana cornerstone like a coral REEF into the old Derby Club ground."}
+  - {year: 1948, peg: reef, confidence: high, source: "search: Redalyc; IBGE RBG",
+     event: "The city's first favela census counts some hundred and nineteen favelas",
+     place: "Rio de Janeiro",
+     scene: "A census taker climbs a favela hill like a REEF of shacks and adds it to the first count of the city's favelas."}
+  - {year: 1949, peg: rope, confidence: high, source: "WP en: South American Championship",
+     event: "Brazil hosts and wins the South American championship, with the play-off at Sao Januario",
+     place: "Sao Januario",
+     scene: "Brazil's players lift the cup over the ROPE of the packed Sao Januario stand."}
+  - {year: 1950, peg: lasso, confidence: high, source: "WP en: Rio de Janeiro State University (4 Dec)",
+     event: "The city founds its own university, the later State University of Rio de Janeiro",
+     place: "Rio de Janeiro",
+     scene: "The prefect throws a LASSO around four city colleges and pulls them into one new university."}
+  - {year: 1951, peg: wallet, confidence: high, source: "WP en: Sugarloaf Cable Car",
+     event: "A Sugarloaf cable snaps and leaves passengers hanging on one cable",
+     place: "Pao de Acucar",
+     scene: "A passenger drops his WALLET into the void as one cable snaps and the Sugarloaf car hangs on the other."}
+  - {year: 1952, peg: lion, confidence: high, source: "WP pt: Colegio Pedro II",
+     event: "The Colegio Pedro II opens its North and South sections",
+     place: "Rio de Janeiro",
+     scene: "A LION from the Pedro II school crest splits in two and guards the new North and South sections."}
+  - {year: 1953, peg: llama, confidence: high, source: "WP pt: Academicos do Salgueiro (5 March)",
+     event: "The Academicos do Salgueiro samba school is founded",
+     place: "Morro do Salgueiro, Tijuca",
+     scene: "A red-and-white LLAMA leads the drummers down the Salgueiro hill on the day the school is founded."}
+  - {year: 1954, peg: lawyer, confidence: high, source: "WP pt: Maracanazinho",
+     event: "The Maracanazinho indoor arena opens",
+     place: "Maracana",
+     scene: "A LAWYER in a referee's shirt throws up the first ball in the new Maracanazinho."}
+  - {year: 1954, peg: lawyer, confidence: high, source: "WP en: FIBA World Championship",
+     event: "Rio hosts the world basketball championship in the Maracanazinho",
+     place: "Maracanazinho",
+     scene: "A LAWYER reads out the rules to the teams at the world basketball championship in the Maracanazinho."}
+  - {year: 1955, peg: lily, confidence: high, source: "WP pt: Mocidade Independente (10 Nov)",
+     event: "The Mocidade Independente de Padre Miguel samba school is founded",
+     place: "Padre Miguel",
+     scene: "A green-and-white LILY is pinned to the first drum of Mocidade Independente in Padre Miguel."}
+  - {year: 1955, peg: lily, confidence: high, source: "WP pt: PUC-Rio (17 July)",
+     event: "The Catholic University opens its new campus in Gavea",
+     place: "Gavea",
+     scene: "A priest lays a white LILY on the steps of the Catholic University's new campus in Gavea."}
+  - {year: 1957, peg: log, confidence: high, source: "WP pt: Colegio Pedro II",
+     event: "The Colegio Pedro II opens its Tijuca section",
+     place: "Tijuca",
+     scene: "Pupils carry a LOG desk up the steps of the new Pedro II school in Tijuca."}
+  - {year: 1958, peg: wolf, confidence: high, source: "WP en: 1958 Rio de Janeiro train crash (8 May)",
+     event: "Two suburban trains collide near Mangueira and more than a hundred people die",
+     place: "Mangueira",
+     scene: "A WOLF howls over the twisted cars of the two suburban trains that collided near Mangueira."}
+world_refs:
+  - {year: 1889, event: "Military coup proclaims the Republic", cell: latin_america_politics_1800_1945}
+  - {year: 1889, event: "Imperial family is sent into exile", cell: latin_america_politics_1800_1945}
+  - {year: 1890, event: "Encilhamento: Rui Barbosa's bank reform starts a share bubble in Rio", cell: latin_america_economy_1800_1945}
+  - {year: 1890, event: "Aluisio Azevedo publishes O cortico", cell: latin_america_arts_1800_1945}
+  - {year: 1891, event: "Deodoro resigns; Floriano Peixoto takes power", cell: latin_america_politics_1800_1945}
+  - {year: 1893, event: "Second Naval Revolt in Guanabara Bay", cell: latin_america_politics_1800_1945}
+  - {year: 1897, event: "Brazilian Academy of Letters holds its first session, with Machado as president", cell: latin_america_arts_1800_1945}
+  - {year: 1897, event: "Brazilian Positivists open their Temple of Humanity", cell: latin_america_religion_1800_1945}
+  - {year: 1897, event: "Canudos veterans settle the Providencia hill, Rio's first favela", cell: latin_america_society_1800_1945}
+  - {year: 1898, event: "Affonso Segreto films Guanabara Bay from a ship", cell: latin_america_arts_1800_1945}
+  - {year: 1899, event: "Chiquinha Gonzaga writes O abre alas, the first carnival march", cell: latin_america_arts_1800_1945}
+  - {year: 1900, event: "Manguinhos: Federal Serum Therapy Institute founded to make plague serum", cell: latin_america_science_1800_1945}
+  - {year: 1903, event: "Oswaldo Cruz starts the Rio yellow fever campaign", cell: latin_america_science_1800_1945}
+  - {year: 1904, event: "Oswaldo Cruz's bill makes smallpox vaccination compulsory again", cell: latin_america_science_1800_1945}
+  - {year: 1904, event: "Rio: the Vaccine Revolt against compulsory smallpox vaccination", cell: latin_america_society_1800_1945}
+  - {year: 1905, event: "Joaquim Arcoverde becomes the first Latin American cardinal", cell: latin_america_religion_1800_1945}
+  - {year: 1907, event: "Rio de Janeiro: Geological and Mineralogical Service of Brazil founded", cell: latin_america_science_1800_1945}
+  - {year: 1908, event: "Os estranguladores becomes the first widely popular Brazilian film", cell: latin_america_arts_1800_1945}
+  - {year: 1908, event: "Zelio de Moraes founds Umbanda in Niteroi", cell: latin_america_religion_1800_1945}
+  - {year: 1909, event: "Theatro Municipal of Rio de Janeiro opens", cell: latin_america_arts_1800_1945}
+  - {year: 1910, event: "Revolt of the Lash: sailors rise against flogging", cell: latin_america_politics_1800_1945}
+  - {year: 1911, event: "Gaspar Vianna names the parasite Leishmania braziliensis", cell: latin_america_science_1800_1945}
+  - {year: 1914, event: "Brazil's first national team beats Exeter City", cell: latin_america_society_1800_1945}
+  - {year: 1916, event: "Brazilian Society of Sciences founded", cell: latin_america_science_1800_1945}
+  - {year: 1917, event: "Donga's Pelo Telefone, the first recorded samba, is released", cell: latin_america_arts_1800_1945}
+  - {year: 1918, event: "Spanish flu kills thousands in Rio", cell: latin_america_society_1800_1945}
+  - {year: 1919, event: "Brazil wins the South American football championship at home", cell: latin_america_society_1800_1945}
+  - {year: 1919, event: "Niteroi: Vital Brazil founds his own serum institute", cell: latin_america_science_1800_1945}
+  - {year: 1920, event: "University of Rio de Janeiro is created", cell: latin_america_society_1800_1945}
+  - {year: 1922, event: "Copacabana Fort revolt: the eighteen of the fort", cell: latin_america_politics_1800_1945}
+  - {year: 1922, event: "Building work begins on Christ the Redeemer on Corcovado", cell: latin_america_religion_1800_1945}
+  - {year: 1922, event: "First radio broadcast in Brazil from a transmitter on Corcovado", cell: latin_america_science_1800_1945}
+  - {year: 1922, event: "Gago Coutinho and Sacadura Cabral fly across the South Atlantic to Rio", cell: latin_america_science_1800_1945}
+  - {year: 1922, event: "Bertha Lutz founds the Brazilian Federation for Women's Progress", cell: latin_america_society_1800_1945}
+  - {year: 1923, event: "Roquette-Pinto founds the Radio Society of Rio de Janeiro", cell: latin_america_science_1800_1945}
+  - {year: 1923, event: "Vasco da Gama wins the Rio title with Black and working-class players", cell: latin_america_society_1800_1945}
+  - {year: 1925, event: "Einstein visits Rio and the Oswaldo Cruz Institute", cell: latin_america_science_1800_1945}
+  - {year: 1928, event: "Estacio: Deixa Falar, the first samba school, is founded", cell: latin_america_society_1800_1945}
+  - {year: 1929, event: "Tarsila's first solo exhibition in Brazil, at the Palace Hotel, Rio", cell: latin_america_arts_1800_1945}
+  - {year: 1930, event: "Revolution of the Liberal Alliance: Vargas takes power", cell: latin_america_politics_1800_1945}
+  - {year: 1931, event: "Christ the Redeemer statue is inaugurated on Corcovado", cell: latin_america_arts_1800_1945}
+  - {year: 1931, event: "Mario Peixoto's Limite is first screened in Rio", cell: latin_america_arts_1800_1945}
+  - {year: 1932, event: "Praca Onze: first samba school parade contest; Mangueira wins", cell: latin_america_society_1800_1945}
+  - {year: 1935, event: "Communist uprising fails", cell: latin_america_politics_1800_1945}
+  - {year: 1937, event: "Police close the Brazilian Spiritist Federation for three days", cell: latin_america_religion_1800_1945}
+  - {year: 1938, event: "Integralist putsch fails", cell: latin_america_politics_1800_1945}
+  - {year: 1939, event: "Ary Barroso's Aquarela do Brasil is first sung", cell: latin_america_arts_1800_1945}
+  - {year: 1939, event: "Zelio de Moraes forms the first Umbanda federation", cell: latin_america_religion_1800_1945}
+  - {year: 1941, event: "First Congress of Umbanda Spiritism meets in Rio", cell: latin_america_religion_1800_1945}
+  - {year: 1941, event: "Catholic University opens in Rio de Janeiro", cell: latin_america_religion_1800_1945}
+  - {year: 1943, event: "Nelson Rodrigues' play Vestido de noiva premieres", cell: latin_america_arts_1800_1945}
+  - {year: 1945, event: "Vargas is ousted and Jose Linhares becomes acting president", cell: latin_america_politics_1945_present}
+  - {year: 1948, event: "The Museum of Modern Art of Rio de Janeiro is founded", cell: latin_america_arts_1945_present}
+  - {year: 1949, event: "Rio de Janeiro: the Brazilian Centre for Physics Research (CBPF) is founded", cell: latin_america_science_1945_present}
+  - {year: 1950, event: "The Maracana stadium opens in Rio for the World Cup", cell: latin_america_society_1945_present}
+  - {year: 1950, event: "Maracanazo: Uruguay beats Brazil in the World Cup decider at the Maracana", cell: latin_america_society_1945_present}
+  - {year: 1951, event: "Sua vida me pertence, the first Brazilian telenovela, airs on TV Tupi", cell: latin_america_arts_1945_present}
+  - {year: 1952, event: "Rio de Janeiro: the Institute for Pure and Applied Mathematics (IMPA) is founded", cell: latin_america_science_1945_present}
+  - {year: 1954, event: "Vargas takes his own life", cell: latin_america_politics_1945_present}
+  - {year: 1955, event: "Affonso Reidy completes the building of the Rio Museum of Modern Art", cell: latin_america_arts_1945_present}
+  - {year: 1955, event: "International Eucharistic Congress meets in Rio de Janeiro", cell: latin_america_religion_1945_present}
+  - {year: 1955, event: "CELAM is founded at its first meeting in Rio de Janeiro", cell: latin_america_religion_1945_present}
+  - {year: 1955, event: "General Lott's preventive coup secures the succession", cell: latin_america_politics_1945_present}
+  - {year: 1956, event: "Vinicius de Moraes' play Orfeu da Conceicao premieres", cell: latin_america_arts_1945_present}
+  - {year: 1958, event: "Joao Gilberto releases the single Chega de saudade, the first bossa nova hit", cell: latin_america_arts_1945_present}
+  - {year: 1959, event: "Black Orpheus, filmed in Rio, wins the Palme d'Or", cell: latin_america_arts_1945_present}
+  - {year: 1959, event: "Ferreira Gullar's Neo-Concrete Manifesto appears in the Jornal do Brasil", cell: latin_america_arts_1945_present}
+out_refs:
+  - {year: 1891, event: "First republican constitution promulgated", reason: "national act; the card keeps only the city's change to Federal District"}
+  - {year: 1894, event: "The Rio de Janeiro state capital moves from Niteroi to Petropolis", reason: "state seat move, state-wide act"}
+  - {year: 1897, event: "Catete Palace becomes the presidential seat", reason: "presidential palace as residence"}
+  - {year: 1903, event: "The state capital returns to Niteroi", reason: "state seat move, state-wide act"}
+  - {year: 1906, event: "The Third Pan-American Conference's decisions", reason: "what a conference decided is OUT; the Monroe Palace card stays"}
+  - {year: 1925, event: "The Senate moves into the Monroe Palace", reason: "national legislature move"}
+  - {year: 1937, event: "Estado Novo coup closes Congress", reason: "national coup with no street battle in the city"}
+  - {year: 1940, event: "Radio Nacional is taken over by the federal government", reason: "national government act"}
+  - {year: 1946, event: "Dutra bans gambling and the city's casinos close", reason: "national law"}
+  - {year: 1947, event: "Laranjeiras Palace becomes a federal residence", reason: "presidential palace as residence"}
+  - {year: 1960, event: "Brasilia inauguration; the city becomes the state of Guanabara", reason: "edge event; belongs to 1960_present"}

@@ -1,0 +1,606 @@
+# City: Rio de Janeiro x 1565 to 1762 (the founding at Urca, the move to the Castelo, Niteroi, the convents and
+# monasteries, the forts of the bay, the Cachaca revolt, the French raids, the Carioca Aqueduct, the governors' house, Gomes Freire).
+# DRAFT 2026-12-17.
+# Area: the municipality of Rio de Janeiro plus Niteroi (cities.md section). Petropolis, the Baixada Fluminense
+# (Porto do Pilar, the Caminho Novo) and Sao Goncalo are OUT. Rules: cities.md, then policy.md. Grouped by theme.
+# Governors of the captaincy and the southern governorate: captaincy-wide acts -> out_refs. World-grid events -> world_refs.
+# Dates: memory pass + web check (39 of 45 searches; no unauthorised book copies). Main sources: wikipedia.org (pt: church,
+# convent, fort, aqueduct, parish and district articles; en: Battle of Rio de Janeiro, Carioca Aqueduct, Arariboia, Padre Eterno),
+# Arquivo Nacional, ANPUH, UFMG, UFRRJ and Redalyc studies found by search, Diario do Rio.
+# A work -> first public appearance (opening, first Mass). A phase -> its start. Julian dates before Oct 1582 need no year change here.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1565, peg: jelly, confidence: high, source: "WP pt: Rio de Janeiro (history)",
+     event: "Estacio de Sa's men raise a fort of earth and wood on the isthmus below Sugarloaf, the start of Fort Sao Joao",
+     place: "Urca",
+     scene: "A JELLY wall wobbles up between Cara de Cao and Sugarloaf as Estacio's men pack it with earth: Fort Sao Joao is born."}
+  - {year: 1567, peg: jockey, confidence: high, source: "WP pt: Morro do Castelo; Catraca Livre",
+     event: "Mem de Sa moves the city from Urca to the top of the Morro do Castelo",
+     place: "Morro do Castelo",
+     scene: "A JOCKEY rides the whole little city up the Morro do Castelo on horseback and leaves only a fort behind at Urca."}
+  - {year: 1567, peg: jockey, confidence: medium, source: "WP pt: Forte de Sao Tiago (MHN research)",
+     event: "Portuguese put a gun battery at the old anchorage below the Castelo, the first fort on the Santiago site",
+     place: "Calabouco point",
+     scene: "A JOCKEY drags a cannon down to the anchorage under Castelo hill and aims it at the bay: the Santiago battery begins."}
+  - {year: 1567, peg: jockey, confidence: medium, source: "UERJ article via search (16 August)",
+     event: "Mem de Sa marks out the boundaries of the city's land",
+     place: "Morro do Castelo",
+     scene: "A JOCKEY gallops round the edge of the new city's land and drops boundary stones where Mem de Sa points."}
+  - {year: 1567, peg: jockey, confidence: low, source: "armedconflicts.com record (single source)",
+     event: "Portuguese build a fort on Villegagnon island, the old site of Fort Coligny",
+     place: "Villegagnon island",
+     scene: "A JOCKEY plants the Portuguese flag on the ruins of Fort Coligny and stacks new stone walls on the island."}
+  - {year: 1584, peg: fairy, confidence: high, source: "WP pt: Fortaleza de Santa Cruz da Barra",
+     event: "Salvador Correia de Sa puts the Nossa Senhora da Guia battery at the Niteroi side of the bay entrance",
+     place: "Santa Cruz point, Niteroi",
+     scene: "A FAIRY waves her wand on the Niteroi rocks and a battery of Our Lady of Guidance appears to guard the bay mouth."}
+  - {year: 1599, peg: pipe, confidence: high, source: "WP pt: Fortaleza de Santa Cruz da Barra",
+     event: "Santa Cruz battery drives off Olivier van Noort's Dutch fleet",
+     place: "Santa Cruz point, Niteroi",
+     scene: "Gunners fire a smoking PIPE from the Santa Cruz rocks and Van Noort's Dutch ships turn back out of the bay."}
+  - {year: 1603, peg: sumo, confidence: medium, source: "WP pt: Forte de Sao Tiago (Souza 1885)",
+     event: "Martim Correia de Sa builds the Santiago battery at the foot of the Castelo to guard Santa Luzia beach",
+     place: "Santa Luzia beach",
+     scene: "A SUMO wrestler squats on Santa Luzia beach under the Castelo and becomes the Santiago battery that blocks every landing."}
+  - {year: 1612, peg: tongue, confidence: high, source: "WP pt: Fortaleza de Santa Cruz da Barra",
+     event: "The Niteroi battery, now with twenty guns, becomes the Fortress of Santa Cruz da Barra",
+     place: "Santa Cruz da Barra, Niteroi",
+     scene: "Twenty cannons stick out their TONGUE across the bay mouth, and the battery takes its new name, Santa Cruz da Barra."}
+  - {year: 1618, peg: dove, confidence: disputed, source: "Guia da Semana: 1618; Portal Sao Francisco: 1578",
+     event: "Fort Sao Joao at Urca starts official service with the Sao Diogo redoubt",
+     place: "Urca",
+     scene: "A DOVE lands on the new Sao Diogo redoubt at Urca and carries the order that starts Fort Sao Joao's service."}
+  - {year: 1624, peg: hanger, confidence: low, source: "I Love Rio (cut-off text); Marinha via search",
+     event: "First fort is built on the Ilha das Cobras after the Dutch take Salvador",
+     place: "Ilha das Cobras",
+     scene: "Soldiers hang their muskets on a HANGER of stone on the Ilha das Cobras: the island's first fort faces the Dutch threat."}
+  - {year: 1636, peg: match, confidence: low, source: "WP pt: Cadeia Velha (\"possivelmente\")",
+     event: "The council house and jail, later the Cadeia Velha, is built by the shore",
+     place: "Cadeia Velha site",
+     scene: "A giant MATCH lights the first lamp of the new council house, with the jail cells under the council room."}
+  - {year: 1640, peg: horse, confidence: low, source: "WP pt: Salvador Correia de Sa e Benevides",
+     event: "Rio crowds copy the Sao Paulo move to throw out the Jesuits over freedom for Indians",
+     place: "Jesuit college, Castelo",
+     scene: "A HORSE of angry settlers kicks at the Jesuit college gate on the Castelo, as Sao Paulo did, to throw the priests out."}
+  - {year: 1643, peg: ram, confidence: low, source: "Redalyc article on Rio in the 1640s (search)",
+     event: "Townspeople riot when the Crown orders the money minted in Rio sent to Bahia",
+     place: "Rio de Janeiro centre",
+     scene: "A RAM butts the chests of Rio coins off the ship bound for Bahia while the townspeople riot on the quay."}
+  - {year: 1661, peg: jet, confidence: high, source: "WP pt: Revolta da Cachaca",
+     event: "Salvador de Sa's men behead the rebel leader Jeronimo Barbalho and put his head on the pillory",
+     place: "Pelourinho",
+     scene: "A JET of blood sprays as the axe falls on Jeronimo Barbalho, and his head goes up on Rio's pillory."}
+  - {year: 1663, peg: gem, confidence: disputed, source: "WP pt: Bateria da Boa Viagem (Pizarro 1663; Souza c. 1695)",
+     event: "A chapel and a small redoubt rise on the Boa Viagem islet in Niteroi",
+     place: "Boa Viagem islet, Niteroi",
+     scene: "A GEM-studded chapel and a tiny gun post appear together on the Boa Viagem rock off Niteroi."}
+  - {year: 1696, peg: peach, confidence: high, source: "WP pt: Fortaleza de Santa Cruz da Barra",
+     event: "Governor Castro Caldas adds a hornwork and a low V-shaped battery to Santa Cruz da Barra",
+     place: "Santa Cruz da Barra, Niteroi",
+     scene: "A giant PEACH stone, cut into a V, becomes the new low battery under the walls of Santa Cruz."}
+  - {year: 1696, peg: peach, confidence: medium, source: "WP pt: Forte de Sao Domingos de Gragoata",
+     event: "Castro Caldas sets up a battery at Gragoata point in Niteroi",
+     place: "Gragoata, Niteroi",
+     scene: "A PEACH tree on Gragoata point turns into a gun platform when Castro Caldas hangs cannons from its branches."}
+  - {year: 1711, peg: tattoo, confidence: high, source: "en WP: Battle of Rio de Janeiro (1711)",
+     event: "Militia desert and Governor Castro Morais flees, so the French walk into an empty city",
+     place: "Rio de Janeiro centre",
+     scene: "Governor Castro Morais hides his TATTOO of the royal arms and runs out of town at night with his deserting militia."}
+  - {year: 1711, peg: tattoo, confidence: medium, source: "WP pt: Fortaleza da Conceicao",
+     event: "Duguay-Trouin's men put a gun battery on the Morro da Conceicao over the Prainha",
+     place: "Morro da Conceicao",
+     scene: "French gunners TATTOO a fleur-de-lis on the Conceicao hilltop and turn their cannons on the Prainha below."}
+  - {year: 1713, peg: tomb, confidence: high, source: "WP pt: Fortaleza da Conceicao; Arts and Culture",
+     event: "Work starts on the Fortress of Conceicao, on Jean Masse's defence plan",
+     place: "Morro da Conceicao",
+     scene: "Jean Masse digs a TOMB into the Conceicao hill and lines it with stone: the new fortress starts on his plan."}
+  - {year: 1713, peg: tomb, confidence: medium, source: "Diario do Rio: muralha (built to about the twenties)",
+     event: "Builders start Masse's low wall round the landward side of the city",
+     place: "Rua da Vala line",
+     scene: "A long TOMB of stone snakes from Conceicao to the Castelo: Masse's city wall, too low to stop anyone."}
+  - {year: 1718, peg: dove, confidence: high, source: "WP pt: Fortaleza de Nossa Senhora da Conceicao",
+     event: "The Fortress of Conceicao is finished",
+     place: "Morro da Conceicao",
+     scene: "A DOVE settles on the last stone of the Conceicao fortress and the guns face the harbour."}
+  - {year: 1738, peg: movie, confidence: medium, source: "WP pt: Fortaleza de Santa Cruz da Barra",
+     event: "Gomes Freire opens a cistern at Santa Cruz da Barra so the fortress can hold a siege",
+     place: "Santa Cruz da Barra, Niteroi",
+     scene: "A MOVIE projector shows rain filling the new cistern of Santa Cruz, and the garrison no longer fears a siege."}
+  - {year: 1738, peg: movie, confidence: high, source: "WP pt: Paco Imperial; Praca XV",
+     event: "Work begins on the governors' house on the Largo do Carmo, to a design by Pinto Alpoim",
+     place: "Largo do Carmo (Praca XV)",
+     scene: "Alpoim films a MOVIE of his own plan as the first stones of the governors' house go down on the Largo do Carmo."}
+  - {year: 1743, peg: ram, confidence: high, source: "WP pt: Paco Imperial; Arco do Teles",
+     event: "The governors' house opens, the first building in Rio with glass windows",
+     place: "Largo do Carmo (Praca XV)",
+     scene: "A RAM charges at the new governors' house and bounces off the first glass windows Rio has ever seen."}
+  - {year: 1750, peg: lasso, confidence: high, source: "WP pt: Arco do Teles",
+     event: "The council moves into rented Teles houses because its own house now holds the new appeal court",
+     place: "Arco do Teles",
+     scene: "A LASSO pulls the council's chairs out of the old hall, now the court's, and drags them into the Teles houses."}
+  - {year: 1757, peg: log, confidence: high, source: "WP pt: Arco do Teles",
+     event: "A royal decree makes the council a Senado da Camara, seated in the Teles houses",
+     place: "Arco do Teles",
+     scene: "A LOG carved with the title Senado da Camara is nailed over the door of the Teles houses."}
+  - {year: 1761, peg: jet, confidence: medium, source: "Marinha do Brasil via search",
+     event: "The forts of Ilha das Cobras are joined as the Fortress of Sao Jose",
+     place: "Ilha das Cobras",
+     scene: "A JET flies over Ilha das Cobras and paints one name, Sao Jose, across all three old forts."}
+  - {year: 1762, peg: chain, confidence: high, source: "WP pt: Forte de Sao Tiago; Gomes Freire de Andrade",
+     event: "Gomes Freire sets up the Casa do Trem to store and repair artillery at the Santiago fort",
+     place: "Calabouco point",
+     scene: "A CHAIN of gun carriages rolls into the new Casa do Trem at the Santiago fort for repair."}
+  # science
+  - {year: 1582, peg: oven, confidence: medium, source: "Diario do Rio; Santa Casa (Fiocruz: maybe older)",
+     event: "Anchieta's care for Flores Valdes's sick sailors starts the Santa Casa da Misericordia hospital",
+     place: "Santa Casa, Misericordia slope",
+     scene: "Anchieta pulls a hot loaf from an OVEN and feeds the scurvy-sick Spanish sailors in Rio's first Misericordia hospital."}
+  - {year: 1602, peg: sun, confidence: high, source: "WP pt and en: Carioca Aqueduct",
+     event: "Governor Martim Correia de Sa orders the first study to bring Carioca river water to the city",
+     place: "Carioca river",
+     scene: "The SUN dries the city's wells, so Martim de Sa sends men up the Carioca river to plan a water channel."}
+  - {year: 1624, peg: hanger, confidence: high, source: "WP pt: Aqueduto da Carioca",
+     event: "Domingos da Rocha signs a contract for the first water channel but never starts work",
+     place: "Carioca river",
+     scene: "Domingos da Rocha hangs the water contract on a HANGER and forgets it there: no channel is dug."}
+  - {year: 1679, peg: cowboy, confidence: high, source: "WP pt: Convento de Santo Antonio",
+     event: "Franciscans begin to drain and fill the Santo Antonio lagoon below their convent",
+     place: "Largo da Carioca",
+     scene: "A COWBOY ropes the smelly Santo Antonio lagoon and drags it away so the friars can fill the ground."}
+  - {year: 1706, peg: sushi, confidence: medium, source: "WP pt and en: Carioca Aqueduct",
+     event: "Governor Mascarenhas restarts work on the Carioca water channel",
+     place: "Santa Teresa slope",
+     scene: "A SUSHI chef rolls a long stone pipe and pushes the stalled Carioca water channel forward again."}
+  - {year: 1718, peg: dove, confidence: high, source: "WP pt: Aqueduto da Carioca; Largo da Carioca",
+     event: "Pipes for the Carioca water are laid along the Rua dos Barbonos",
+     place: "Rua Evaristo da Veiga",
+     scene: "A DOVE carries pipe after pipe and lays them end to end down the Rua dos Barbonos."}
+  - {year: 1720, peg: nose, confidence: medium, source: "WP pt: Largo da Carioca (Aqueduto page: other year)",
+     event: "The water pipes reach the Campo da Ajuda",
+     place: "Cinelandia",
+     scene: "A long NOSE of pipe pokes out at the Campo da Ajuda and sniffs the first water."}
+  - {year: 1723, peg: gnome, confidence: high, source: "WP pt and en: Carioca Aqueduct",
+     event: "The first Carioca aqueduct is finished and water flows to a new fountain on the Campo de Santo Antonio",
+     place: "Largo da Carioca",
+     scene: "A GNOME turns a bronze tap and Carioca water gushes from the new fountain at Santo Antonio square."}
+  - {year: 1727, peg: ink, confidence: high, source: "WP pt: Aqueduto da Carioca; Largo da Carioca",
+     event: "Water runs short and officials blame runaway slaves in the forest for broken pipes",
+     place: "Santa Teresa forest",
+     scene: "Officials write in INK that maroons in the forest broke the pipes, as the Carioca fountain runs dry."}
+  - {year: 1744, peg: warrior, confidence: high, source: "WP pt and en: Carioca Aqueduct",
+     event: "Gomes Freire orders a new, larger aqueduct of local stone",
+     place: "Lapa",
+     scene: "A WARRIOR knocks down the cracked old channel and orders a new aqueduct cut from Rio's own stone."}
+  - {year: 1747, peg: rock, confidence: high, source: "WP pt: Aqueduto da Carioca",
+     event: "A royal letter orders a brick vault over the aqueduct channel against water theft",
+     place: "Lapa",
+     scene: "A ROCK lid of brick slams down over the aqueduct channel so no thief can divert the water."}
+  - {year: 1747, peg: rock, confidence: high, source: "WP pt: Praca XV",
+     event: "A public fountain is built on the Largo do Carmo for townspeople and ships",
+     place: "Largo do Carmo (Praca XV)",
+     scene: "Sailors fill their barrels where water spills over a great ROCK basin, the new fountain of the Largo do Carmo."}
+  - {year: 1750, peg: lasso, confidence: high, source: "WP pt and en: Carioca Aqueduct",
+     event: "The Carioca Aqueduct opens, with water flowing from 16 bronze spouts below Santo Antonio",
+     place: "Lapa arches",
+     scene: "A LASSO pulls water across the double arches of Lapa, and it pours from 16 bronze spouts below Santo Antonio."}
+  - {year: 1752, peg: lion, confidence: high, source: "WP pt: Santa Cruz (bairro)",
+     event: "Jesuits build a bridge-dam on the Guandu river at Santa Cruz to control floods",
+     place: "Santa Cruz",
+     scene: "A LION stands on the new Jesuit bridge at Santa Cruz and holds back the Guandu flood with its paws."}
+  # religion
+  - {year: 1567, peg: jockey, confidence: medium, source: "WP pt: Igreja de Santo Inacio do Morro do Castelo",
+     event: "Manuel da Nobrega opens the Jesuit college on the Morro do Castelo",
+     place: "Morro do Castelo",
+     scene: "A JOCKEY rides Nobrega up the Castelo, and the Jesuit college opens its door at the finish line."}
+  - {year: 1570, peg: goose, confidence: medium, source: "WP pt: Igreja de Sao Lourenco dos Indios",
+     event: "A Jesuit letter names a church at the Sao Lourenco Indian village in Niteroi",
+     place: "Sao Lourenco, Niteroi",
+     scene: "A GOOSE flies across the bay with a Jesuit letter that tells of a new church at Sao Lourenco."}
+  - {year: 1570, peg: goose, confidence: medium, source: "WP pt: Manuel da Nobrega (d. Rio, 18 Oct)",
+     event: "Manuel da Nobrega dies at the Jesuit college",
+     place: "Morro do Castelo",
+     scene: "A GOOSE covers the dying Nobrega with its wings in his cell at the Castelo college."}
+  - {year: 1583, peg: foam, confidence: medium, source: "JB, Diario do Rio (rebuilt; tomb dated)",
+     event: "Salvador de Sa rebuilds the Sao Sebastiao church on the Castelo and sets Estacio de Sa's tombstone there",
+     place: "Morro do Castelo",
+     scene: "Estacio de Sa's bones float up the Castelo on a cloud of FOAM and come to rest under his new tombstone."}
+  - {year: 1589, peg: fob, confidence: medium, source: "WP pt: Convento do Carmo (others: about the next year)",
+     event: "Carmelite friars under Pedro Viana arrive and take the chapel of Our Lady of O",
+     place: "Rua Direita",
+     scene: "A FOB watch rings as Pedro Viana's Carmelites walk into the little chapel of Our Lady of O."}
+  - {year: 1590, peg: bees, confidence: disputed, source: "en WP, Diario do Rio: this year; WP pt: four years earlier",
+     event: "Manuel de Brito gives Benedictine monks the hill land for the Sao Bento monastery",
+     place: "Morro de Sao Bento",
+     scene: "A swarm of BEES builds a hive on Manuel de Brito's hill, and two Benedictine monks follow them up to found Sao Bento."}
+  - {year: 1592, peg: piano, confidence: high, source: "WP pt: Convento de Santo Antonio; Igreja de Santa Luzia",
+     event: "The first Franciscans arrive and set up a chapel at Santa Luzia beach",
+     place: "Santa Luzia",
+     scene: "A PIANO plays on Santa Luzia beach as the first Franciscans build their small chapel on the sand."}
+  - {year: 1602, peg: sun, confidence: high, source: "WP pt: Mosteiro de Sao Bento",
+     event: "Sao Bento monastery takes the name Our Lady of Montserrat for the governor's devotion",
+     place: "Mosteiro de Sao Bento",
+     scene: "The SUN burns a new name, Our Lady of Montserrat, over the door of the Sao Bento monastery."}
+  - {year: 1608, peg: sofa, confidence: high, source: "WP pt: Convento de Santo Antonio",
+     event: "Franciscans begin the Santo Antonio convent on its hill",
+     place: "Morro de Santo Antonio",
+     scene: "Friars carry a SOFA up the hill as the first seat of the new Santo Antonio convent."}
+  - {year: 1608, peg: sofa, confidence: low, source: "Diario do Rio; parish history (some time to the forties)",
+     event: "A first chapel of Sao Jose is built near the shore",
+     place: "Rua Sao Jose",
+     scene: "A carpenter makes a SOFA for Saint Joseph and builds the first Sao Jose chapel round it."}
+  - {year: 1609, peg: soap, confidence: medium, source: "WP pt: Igreja da Candelaria (tradition)",
+     event: "A couple saved at sea build a small chapel of Our Lady of Candelaria",
+     place: "Candelaria",
+     scene: "A shipwrecked couple wash ashore on a bar of SOAP and build the little Candelaria chapel where they land."}
+  - {year: 1611, peg: tattoo, confidence: high, source: "WP pt: Convento do Carmo",
+     event: "Carmelites receive the land beside their chapel for a convent",
+     place: "Largo do Carmo (Praca XV)",
+     scene: "The governor stamps a TATTOO on the land deed and gives the Carmelites the ground by their chapel."}
+  - {year: 1615, peg: doll, confidence: high, source: "WP pt: Convento de Santo Antonio",
+     event: "First Mass is said in the unfinished Santo Antonio church",
+     place: "Largo da Carioca",
+     scene: "A DOLL of Saint Anthony stands on the half-built altar for the first Mass in the convent church."}
+  - {year: 1617, peg: dog, confidence: high, source: "WP pt: Mosteiro de Sao Bento",
+     event: "Francisco Frias de Mesquita draws the plans for the Sao Bento church and monastery",
+     place: "Mosteiro de Sao Bento",
+     scene: "A DOG holds the ruler while Frias de Mesquita draws the plain plans of Sao Bento."}
+  - {year: 1619, peg: tuba, confidence: high, source: "WP pt: Igreja da Ordem Terceira de Sao Francisco da Penitencia",
+     event: "The Franciscan Third Order of Penance is founded at Santo Antonio",
+     place: "Largo da Carioca",
+     scene: "A TUBA sounds in the Santo Antonio church as lay brothers form the Third Order of Penance."}
+  - {year: 1619, peg: tuba, confidence: high, source: "WP pt: Convento do Carmo",
+     event: "Carmelites start to build their convent",
+     place: "Largo do Carmo (Praca XV)",
+     scene: "A TUBA blasts the first note as Carmelite friars lay the foundation of their convent."}
+  - {year: 1620, peg: nose, confidence: high, source: "WP pt: Convento de Santo Antonio",
+     event: "The Santo Antonio convent is finished",
+     place: "Morro de Santo Antonio",
+     scene: "A long NOSE pokes from the last window of the Santo Antonio convent as the friars finish it."}
+  - {year: 1620, peg: nose, confidence: medium, source: "WP pt: Convento de Santa Teresa",
+     event: "A chapel of Our Lady of the Desterro is built on the hill later called Santa Teresa",
+     place: "Santa Teresa",
+     scene: "A NOSE sniffs out the hilltop, and a small Desterro chapel rises where it stops."}
+  - {year: 1622, peg: nun, confidence: high, source: "WP pt: Largo da Carioca",
+     event: "The Third Order's chapel beside the Santo Antonio church opens",
+     place: "Largo da Carioca",
+     scene: "A NUN opens the door of the Third Order's new chapel next to Santo Antonio."}
+  - {year: 1623, peg: gnome, confidence: high, source: "WP pt: Igreja de Santa Cruz dos Militares",
+     event: "Soldiers turn a disused fort into a chapel and found the brotherhood of Santa Cruz dos Militares",
+     place: "Rua Primeiro de Marco",
+     scene: "A GNOME in uniform turns the old fort's cannon into a cross and founds the soldiers' brotherhood."}
+  - {year: 1627, peg: ink, confidence: high, source: "WP pt: Igreja de Sao Lourenco dos Indios; ANPUH",
+     event: "Jesuits rebuild the Sao Lourenco church in stone and lime",
+     place: "Sao Lourenco, Niteroi",
+     scene: "Jesuits dip a feather in INK and sign for stone and lime to rebuild the Sao Lourenco church."}
+  - {year: 1633, peg: mummy, confidence: high, source: "WP pt: Mosteiro de Sao Bento; UFMG",
+     event: "Work begins on the Sao Bento church, with the chancel first",
+     place: "Mosteiro de Sao Bento",
+     scene: "A MUMMY unwraps itself into stone blocks for the chancel of the new Sao Bento church."}
+  - {year: 1634, peg: hammer, confidence: medium, source: "UFU article; Portal Sao Francisco (18 August)",
+     event: "Candelaria becomes the city's second parish",
+     place: "Candelaria",
+     scene: "A HAMMER bangs a parish sign on the door of the Candelaria chapel, the city's second parish."}
+  - {year: 1635, peg: mill, confidence: medium, source: "Diario do Rio; Riotur (about this year)",
+     event: "Baltazar de Abreu Cardoso builds a chapel on the Penha rock after he escapes a snake",
+     place: "Penha",
+     scene: "A MILL wheel crushes the snake that attacks Baltazar on the Penha rock, and he builds a chapel there in thanks."}
+  - {year: 1640, peg: horse, confidence: high, source: "WP pt: Igreja do Rosario e Sao Benedito",
+     event: "Black and brown townspeople found the brotherhood of Our Lady of the Rosary",
+     place: "Castelo church",
+     scene: "A black HORSE carries the rosary banner as the brotherhood of the Rosary forms in the Castelo church."}
+  - {year: 1644, peg: warrior, confidence: high, source: "Archdiocese source via search; Ferreira article",
+     event: "Iraja becomes the first rural parish of the city",
+     place: "Iraja",
+     scene: "A WARRIOR plants a parish cross in the sugar fields of Iraja, the city's first rural parish."}
+  - {year: 1649, peg: rope, confidence: high, source: "WP pt: Convento de Santo Antonio",
+     event: "The wall round the Santo Antonio convent is finished",
+     place: "Morro de Santo Antonio",
+     scene: "Friars tie a ROPE round the Santo Antonio hill and build the convent wall along it."}
+  - {year: 1652, peg: lion, confidence: high, source: "WP pt: Forte de Gragoata; en WP: Arariboia",
+     event: "A chapel of Sao Domingos is built at the Niteroi shore",
+     place: "Sao Domingos, Niteroi",
+     scene: "A LION lies down on the Niteroi sand and the Sao Domingos chapel rises on its back."}
+  - {year: 1657, peg: log, confidence: disputed, source: "WP pt: this year; search: a year later; Largo page: earlier",
+     event: "The Third Order starts its own church of Sao Francisco da Penitencia",
+     place: "Largo da Carioca",
+     scene: "Lay brothers roll a LOG up Santo Antonio hill as the first beam of the Penitencia church."}
+  - {year: 1661, peg: jet, confidence: high, source: "Archdiocese source via search",
+     event: "Jacarepagua becomes a parish",
+     place: "Jacarepagua",
+     scene: "A JET lands in the Jacarepagua marshes and its pilot hangs a parish bell."}
+  - {year: 1671, peg: cat, confidence: medium, source: "WP pt: Mosteiro de Sao Bento (approximate)",
+     event: "The Sao Bento church is finished (approximate)",
+     place: "Mosteiro de Sao Bento",
+     scene: "A CAT walks the new roof ridge of Sao Bento as the monks finish their church."}
+  - {year: 1682, peg: oven, confidence: high, source: "Catholic-Hierarchy; UC Coimbra (1 June)",
+     event: "Jose de Barros Alarcao arrives, the first bishop to take up the Rio see",
+     place: "Rio de Janeiro port",
+     scene: "Bishop Alarcao steps from his ship carrying a bread OVEN as his throne: Rio's first bishop takes his see."}
+  - {year: 1696, peg: peach, confidence: medium, source: "ASBRAP study of Niteroi parish records",
+     event: "Sao Joao Batista de Icarai becomes a parish in Niteroi",
+     place: "Icarai, Niteroi",
+     scene: "A PEACH rolls into the Icarai chapel and the bishop names it the parish of Sao Joao Batista."}
+  - {year: 1697, peg: pig, confidence: high, source: "WP pt: Convento de Santo Antonio",
+     event: "Santo Antonio church gets a porch of three arches (to the start of the next century)",
+     place: "Largo da Carioca",
+     scene: "A PIG trots through each of the three new porch arches of the Santo Antonio church."}
+  - {year: 1698, peg: beehive, confidence: medium, source: "Portal Sao Francisco; ASBRAP (Diario do Rio: a year earlier)",
+     event: "The chapel of Sao Roque is built on Paqueta island",
+     place: "Paqueta",
+     scene: "A BEEHIVE on Paqueta island grows into the little chapel of Sao Roque."}
+  - {year: 1699, peg: pipe, confidence: high, source: "WP pt: Igreja da Gloria do Outeiro",
+     event: "Claudio Gurgel do Amaral gives the Gloria hill land to the Gloria brotherhood",
+     place: "Outeiro da Gloria",
+     scene: "Gurgel do Amaral smokes a PIPE on the Gloria hill and hands its deed to the brotherhood."}
+  - {year: 1701, peg: soda, confidence: high, source: "WP pt: Igreja do Rosario e Sao Benedito",
+     event: "The Rosary brotherhood starts its own church on the Rua da Vala at the city's edge",
+     place: "Rua Uruguaiana",
+     scene: "The Rosary brothers toast with SODA as they lay the first stone of their church on the Rua da Vala."}
+  - {year: 1703, peg: sumo, confidence: disputed, source: "WP pt: Santa Cruz dos Militares; archdiocese page: later",
+     event: "The cathedral leaves the Castelo and moves to Santa Cruz dos Militares",
+     place: "Rua Primeiro de Marco",
+     scene: "A SUMO wrestler carries the cathedral's altar down from the Castelo to Santa Cruz dos Militares."}
+  - {year: 1707, peg: ski, confidence: medium, source: "WP pt: Sao Francisco Xavier (bairro)",
+     event: "Jesuits build the Engenho Novo sugar mill on their Sao Cristovao land",
+     place: "Engenho Novo",
+     scene: "Jesuits ride a SKI down the hill into the cane fields and start the Engenho Novo mill."}
+  - {year: 1710, peg: dice, confidence: medium, source: "WP pt: Ilha do Governador (coat of arms)",
+     event: "Ilha do Governador becomes the parish of Nossa Senhora da Conceicao",
+     place: "Ilha do Governador",
+     scene: "A pair of DICE rolls into the island chapel and lands on the name of its new parish, Conceicao."}
+  - {year: 1710, peg: dice, confidence: medium, source: "WP pt: Igreja da Candelaria",
+     event: "The Candelaria parish church is rebuilt",
+     place: "Candelaria",
+     scene: "Builders throw DICE to choose the stones and rebuild the little Candelaria church."}
+  - {year: 1714, peg: tower, confidence: medium, source: "WP pt: Convento de Santo Antonio (approximate)",
+     event: "The Santo Antonio sacristy, with tiles and carved cupboards, is built (approximate)",
+     place: "Largo da Carioca",
+     scene: "A TOWER of tiled cupboards and jacaranda chests fills the new sacristy of Santo Antonio."}
+  - {year: 1719, peg: tuba, confidence: high, source: "WP pt: Igreja de Santa Rita",
+     event: "Manoel Nascentes Pinto lays the foundation stone of the Santa Rita church",
+     place: "Largo de Santa Rita",
+     scene: "A TUBA sounds as Nascentes Pinto drops the foundation stone of Santa Rita."}
+  - {year: 1720, peg: nose, confidence: medium, source: "WP pt: Engenho Novo",
+     event: "A chapel of Sao Miguel and Nossa Senhora da Conceicao is built at Engenho Novo",
+     place: "Engenho Novo",
+     scene: "A NOSE peeks over the cane fields of Engenho Novo, and a chapel to Saint Michael rises where it sniffs."}
+  - {year: 1721, peg: ant, confidence: high, source: "WP pt: Igreja de Santa Rita",
+     event: "The Nascentes Pinto couple give the Santa Rita chancel and sacristy to the bishop",
+     place: "Largo de Santa Rita",
+     scene: "An ANT carries the key of the Santa Rita chancel to the bishop, who accepts the gift."}
+  - {year: 1728, peg: knife, confidence: high, source: "WP pt: Igreja de Santa Rita",
+     event: "The nave of Santa Rita is finished, as the facade records",
+     place: "Largo de Santa Rita",
+     scene: "A KNIFE cuts the completion date into the stone facade of Santa Rita."}
+  - {year: 1728, peg: knife, confidence: medium, source: "Diario do Rio: Igreja da Penha",
+     event: "The new brotherhood of Our Lady of Penha takes over the Penha chapel",
+     place: "Penha",
+     scene: "The brothers cut the old chapel's ribbon with a KNIFE and take the Penha shrine as their own."}
+  - {year: 1729, peg: knob, confidence: high, source: "WP pt: Igreja de Sao Lourenco dos Indios; SESC",
+     event: "The Sao Lourenco dos Indios church is rebuilt in its present form",
+     place: "Sao Lourenco, Niteroi",
+     scene: "A KNOB of the old door is the only thing kept when Sao Lourenco church is rebuilt in Niteroi."}
+  - {year: 1733, peg: mummy, confidence: high, source: "WP pt: Igreja Sao Pedro dos Clerigos",
+     event: "The brotherhood of Sao Pedro dos Clerigos begins its round church",
+     place: "Avenida Presidente Vargas line",
+     scene: "A MUMMY rolls round and round, and the round church of Sao Pedro dos Clerigos rises in its track."}
+  - {year: 1737, peg: mug, confidence: high, source: "WP pt: Igreja do Rosario e Sao Benedito",
+     event: "The cathedral moves into the Rosary church, against the protests of its Black brotherhood",
+     place: "Rua Uruguaiana",
+     scene: "Canons carry the cathedral's MUG of holy water into the Rosary church as the brotherhood protests."}
+  - {year: 1739, peg: map, confidence: high, source: "WP pt: Igreja da Gloria do Outeiro",
+     event: "The Gloria do Outeiro church opens on its hill",
+     place: "Outeiro da Gloria",
+     scene: "A MAP of polygons unfolds on the hilltop and becomes the many-sided Gloria church."}
+  - {year: 1739, peg: map, confidence: high, source: "WP pt: Arquidiocese do Rio (5 September)",
+     event: "Bishop Antonio de Guadalupe founds the Seminary of Sao Jose, the oldest seminary in Brazil",
+     place: "Morro do Castelo",
+     scene: "Bishop Guadalupe spreads a MAP of Brazil before his first students in the new Sao Jose seminary."}
+  - {year: 1743, peg: ram, confidence: high, source: "WP pt: Inhauma (9 March)",
+     event: "Inhauma becomes a parish, split from Iraja",
+     place: "Inhauma",
+     scene: "A RAM butts the Iraja boundary post and opens a new parish at Inhauma."}
+  - {year: 1747, peg: rock, confidence: high, source: "WP pt: Antonio Isidoro da Fonseca; Bobadela",
+     event: "Bishop Antonio do Desterro makes his solemn entry into the city",
+     place: "Rua Direita",
+     scene: "Bishop Desterro rides into Rio on a ROCK carried by porters, through crowds on New Year's Day."}
+  - {year: 1747, peg: rock, confidence: high, source: "WP pt: Igreja da Lapa dos Mercadores (20 June)",
+     event: "Merchants form a brotherhood to build the church of Our Lady of Lapa dos Mercadores",
+     place: "Rua do Ouvidor",
+     scene: "Merchants stack their gold on a ROCK and swear to build the Lapa dos Mercadores church."}
+  - {year: 1748, peg: reef, confidence: high, source: "WP pt: Convento de Santo Antonio",
+     event: "The Santo Antonio convent begins a second storey",
+     place: "Morro de Santo Antonio",
+     scene: "A REEF of coral grows on the roof of Santo Antonio and becomes a second storey for more friars."}
+  - {year: 1750, peg: lasso, confidence: high, source: "WP pt: Convento de Santa Teresa",
+     event: "The foundation stone of the Santa Teresa convent is laid at the Desterro chapel",
+     place: "Santa Teresa",
+     scene: "A LASSO lowers the foundation stone of the Santa Teresa convent beside the old Desterro chapel."}
+  - {year: 1750, peg: lasso, confidence: high, source: "WP pt: Igreja da Lapa dos Mercadores (6 August)",
+     event: "The finished part of the Lapa dos Mercadores church is consecrated",
+     place: "Rua do Ouvidor",
+     scene: "A LASSO of incense smoke loops round the oval nave as the merchants' church is consecrated."}
+  - {year: 1750, peg: lasso, confidence: medium, source: "UFRJ and UFPE articles via search",
+     event: "The Convent of Nossa Senhora da Conceicao da Ajuda is founded for nuns",
+     place: "Cinelandia",
+     scene: "A LASSO pulls the first nuns into the new Ajuda convent at the edge of the Campo."}
+  - {year: 1751, peg: wallet, confidence: high, source: "WP pt: Igreja de Santa Rita",
+     event: "Santa Rita parish is split off from Candelaria",
+     place: "Largo de Santa Rita",
+     scene: "A WALLET is torn in two: half of Candelaria's parish money goes to the new Santa Rita parish."}
+  - {year: 1755, peg: lily, confidence: high, source: "WP pt: Mosteiro de Sao Bento",
+     event: "The Sao Bento monastery is finished with Alpoim's cloister",
+     place: "Mosteiro de Sao Bento",
+     scene: "A LILY blooms in the centre of Alpoim's new cloister as the Sao Bento monastery is complete."}
+  - {year: 1755, peg: lily, confidence: high, source: "WP pt: Igreja da Ordem Terceira do Carmo",
+     event: "Building starts on the Third Order of Carmo church",
+     place: "Rua Primeiro de Marco",
+     scene: "A LILY is laid on the first stone of the Third Order of Carmo church."}
+  - {year: 1757, peg: log, confidence: high, source: "WP pt: Convento de Santa Teresa",
+     event: "The first nuns move into the unfinished Santa Teresa convent",
+     place: "Santa Teresa",
+     scene: "The first Carmelite nuns climb a LOG ladder into the half-built Santa Teresa convent."}
+  - {year: 1759, peg: elbow, confidence: high, source: "WP pt: Igreja de Sao Francisco de Paula",
+     event: "The Minims' Third Order starts the church of Sao Francisco de Paula",
+     place: "Largo de Sao Francisco",
+     scene: "A brother with a long ELBOW lays the first stone of Sao Francisco de Paula."}
+  - {year: 1761, peg: jet, confidence: high, source: "WP pt: Igreja do Carmo da Antiga Se",
+     event: "The Carmelites begin a new church in place of their old chapel",
+     place: "Rua Primeiro de Marco",
+     scene: "A JET roars over the old Carmo chapel and knocks it down so the new church can begin."}
+  # arts
+  - {year: 1676, peg: cage, confidence: medium, source: "WP pt: Mosteiro de Sao Bento (to the eighties)",
+     event: "Monk Ricardo do Pilar begins his paintings of Benedictine saints for Sao Bento",
+     place: "Mosteiro de Sao Bento",
+     scene: "Frei Ricardo paints Benedictine saints on canvas while a bird in a CAGE watches over his brush."}
+  - {year: 1690, peg: bees, confidence: medium, source: "WP pt: Mosteiro de Sao Bento (approximate)",
+     event: "Ricardo do Pilar paints the Lord of the Martyrs for the Sao Bento sacristy (approximate)",
+     place: "Mosteiro de Sao Bento",
+     scene: "BEES swarm round Frei Ricardo's new painting of the Lord of the Martyrs in the sacristy."}
+  - {year: 1714, peg: tower, confidence: medium, source: "WP pt: Mosteiro de Sao Bento",
+     event: "Carvers start the gilded carving of the Sao Bento nave",
+     place: "Mosteiro de Sao Bento",
+     scene: "Carvers climb a wooden TOWER and begin to cover the Sao Bento nave in gilded vines."}
+  - {year: 1726, peg: nacho, confidence: high, source: "UFMG article via search (1 June)",
+     event: "Manuel de Brito bids for the main altarpiece of the Penitencia church",
+     place: "Largo da Carioca",
+     scene: "Manuel de Brito bids with a gold NACHO and wins the altarpiece of the Penitencia church."}
+  - {year: 1735, peg: mill, confidence: medium, source: "WP pt: Igreja da Gloria do Outeiro",
+     event: "Lisbon blue-and-white tiles for the Gloria church are made (to the forties)",
+     place: "Outeiro da Gloria",
+     scene: "A tile MILL in Lisbon grinds blue Bible scenes for the walls of the Gloria church."}
+  - {year: 1736, peg: match, confidence: high, source: "WP pt: Academia dos Felizes (6 May)",
+     event: "Gomes Freire founds the Academia dos Felizes, the first literary academy in Rio",
+     place: "Governors house",
+     scene: "A MATCH lights the candles at the first meeting of the Happy Ones' academy in the governor's house."}
+  - {year: 1736, peg: match, confidence: high, source: "WP pt: Igreja da Ordem Terceira de Sao Francisco da Penitencia",
+     event: "Caetano da Costa Coelho begins the illusion ceiling of the Penitencia church",
+     place: "Largo da Carioca",
+     scene: "Caetano strikes a MATCH and paints Saint Francis rising through a false sky on the Penitencia ceiling."}
+  - {year: 1742, peg: rhino, confidence: medium, source: "WP pt: Igreja da Penitencia",
+     event: "Caetano da Costa Coelho gilds the carving of Sao Bento",
+     place: "Mosteiro de Sao Bento",
+     scene: "A RHINO carries buckets of gold leaf while Caetano gilds every carved vine in Sao Bento."}
+  - {year: 1745, peg: railway, confidence: medium, source: "WP pt: Arco do Teles (about this year)",
+     event: "Work starts on the Teles houses and their arch beside the Largo do Carmo",
+     place: "Arco do Teles",
+     scene: "A RAILWAY of carts brings stone for the Teles houses, and their arch leaves a passage for merchants."}
+  - {year: 1745, peg: railway, confidence: medium, source: "WP pt: Convento de Santo Antonio",
+     event: "Manuel Alves Setubal carves and signs the jacaranda chest of the Santo Antonio sacristy",
+     place: "Largo da Carioca",
+     scene: "Setubal carves his name on a jacaranda chest as long as a RAILWAY carriage in the Santo Antonio sacristy."}
+  - {year: 1748, peg: reef, confidence: disputed, source: "Unicamp article (Opera Nova later); ANPUH (this year)",
+     event: "Padre Ventura's opera house plays in the city",
+     place: "Largo do Paco",
+     scene: "Padre Ventura sings an opera aria on a REEF of stage scenery by the Paco."}
+  - {year: 1752, peg: lion, confidence: high, source: "UFSC literature; WP pt: Gomes Freire",
+     event: "The Academia dos Seletos meets in Rio to praise Gomes Freire",
+     place: "Rio de Janeiro",
+     scene: "A LION recites a poem to Gomes Freire at the one meeting of the Seletos academy."}
+  - {year: 1753, peg: llama, confidence: medium, source: "WP pt: Igreja de Santa Rita",
+     event: "Santa Rita gets new rococo carving, among the first rococo in the Americas",
+     place: "Largo de Santa Rita",
+     scene: "A LLAMA spits on the old carving of Santa Rita, and rococo shells grow in its place."}
+  - {year: 1761, peg: jet, confidence: high, source: "WP pt: Igreja da Ordem Terceira do Carmo",
+     event: "The carved stone portal and statues for the Third Order of Carmo church arrive from Lisbon",
+     place: "Rua Primeiro de Marco",
+     scene: "A JET flies the carved Lisbon portal across the ocean and sets it on the Third Order of Carmo church."}
+  # economy
+  - {year: 1575, peg: eagle, confidence: low, source: "UFRRJ thesis via search (Salema mill on the lagoon)",
+     event: "Governor Antonio Salema sets up a sugar mill on the Sacopenapa lagoon",
+     place: "Lagoa Rodrigo de Freitas",
+     scene: "An EAGLE drops cane into Salema's new sugar mill on the lagoon shore."}
+  - {year: 1610, peg: dice, confidence: low, source: "UFRRJ thesis via search (about sixty mills)",
+     event: "Rio's sugar mills reach about sixty (approximate)",
+     place: "Guanabara Bay",
+     scene: "Sixty sugar mills roll DICE for the harvest round the bay."}
+  - {year: 1659, peg: elbow, confidence: high, source: "en WP: Padre Eterno; FAPESP",
+     event: "Keel of the galleon Padre Eterno is laid at the Galeao shipyard",
+     place: "Ponta do Galeao, Ilha do Governador",
+     scene: "Shipwrights bend their ELBOW to lay the keel of the huge Padre Eterno at Galeao."}
+  - {year: 1663, peg: gem, confidence: high, source: "en WP: Padre Eterno; FAPESP; WP pt Ilha do Governador",
+     event: "The galleon Padre Eterno, among the largest ships of its time, is launched at Ponta do Galeao",
+     place: "Ponta do Galeao, Ilha do Governador",
+     scene: "A giant GEM breaks on the bow as the Padre Eterno slides into the bay at Galeao."}
+  - {year: 1694, peg: bear, confidence: low, source: "UFRRJ thesis via search (number doubled)",
+     event: "Rio's sugar mills double to about one hundred and twenty",
+     place: "Guanabara Bay",
+     scene: "A BEAR carries armfuls of cane to twice as many sugar mills round the bay."}
+  - {year: 1747, peg: rock, confidence: high, source: "WP pt: Antonio Isidoro da Fonseca; Brown JCB",
+     event: "Antonio Isidoro da Fonseca prints the account of the bishop's entry, the first print shop in Brazil",
+     place: "Rio de Janeiro centre",
+     scene: "Isidoro presses his type against a flat ROCK and the first printed pages of Brazil come out."}
+  - {year: 1747, peg: rock, confidence: high, source: "WP pt: Antonio Isidoro da Fonseca (order of 10 May)",
+     event: "An order from Lisbon closes Isidoro's press and seizes all type in Brazil",
+     place: "Rio de Janeiro centre",
+     scene: "A royal officer drops a ROCK on Isidoro's press and carries off every letter of type."}
+  # society
+  - {year: 1567, peg: jockey, confidence: high, source: "WP pt: Ilha do Governador (5 September)",
+     event: "Mem de Sa gives most of Paranapua island to Salvador Correia de Sa, and it becomes Ilha do Governador",
+     place: "Ilha do Governador",
+     scene: "A JOCKEY gallops round Paranapua island and hands the reins to Salvador de Sa: it becomes the Governor's island."}
+  - {year: 1567, peg: jockey, confidence: medium, source: "Arquivo Nacional; WP pt Santa Cruz (bairro)",
+     event: "Cristovao Monteiro receives the land grant of the Santa Cruz plain",
+     place: "Santa Cruz",
+     scene: "A JOCKEY races across the Santa Cruz plain and marks it as Cristovao Monteiro's land."}
+  - {year: 1573, peg: comb, confidence: medium, source: "en WP: Arariboia; ANPUH (traditional date, 22 Nov)",
+     event: "Arariboia's Temimino people take their land across the bay and found Sao Lourenco dos Indios, the start of Niteroi",
+     place: "Sao Lourenco, Niteroi",
+     scene: "Arariboia combs the Niteroi hill with a giant COMB and plants his village of Sao Lourenco on it."}
+  - {year: 1589, peg: fob, confidence: high, source: "Arquivo Nacional; Redalyc (Santa Cruz estate)",
+     event: "Marquesa Ferreira gives half of the Santa Cruz land to the Jesuits, the origin of the Santa Cruz estate",
+     place: "Santa Cruz",
+     scene: "Marquesa Ferreira hangs a key FOB on a Jesuit's belt: half of Santa Cruz is now theirs."}
+  - {year: 1589, peg: fob, confidence: medium, source: "en WP: Arariboia",
+     event: "Arariboia, founder of Niteroi, drowns near Mocangue island",
+     place: "Mocangue, Niteroi",
+     scene: "Arariboia's FOB chain catches on the rocks of Mocangue and pulls him under the water."}
+  - {year: 1702, peg: sun, confidence: medium, source: "WP pt: Lagoa Rodrigo de Freitas",
+     event: "Rodrigo de Freitas marries the lagoon's heiress Petronilha Fagundes, and the lagoon takes his name",
+     place: "Lagoa Rodrigo de Freitas",
+     scene: "The SUN shines on a lagoon wedding, and the water takes the groom's name, Rodrigo de Freitas."}
+  - {year: 1711, peg: tattoo, confidence: high, source: "en WP: Battle of Rio de Janeiro (1710 article: 18 March)",
+     event: "Unknown killers murder the captured French raider Duclerc in his Rio prison",
+     place: "Rio de Janeiro centre",
+     scene: "Unknown killers leave a TATTOO of a dagger on Duclerc's body in his Rio prison house."}
+  - {year: 1741, peg: radio, confidence: low, source: "WP pt: Igreja de Santa Rita (\"presume-se\")",
+     event: "Santa Rita churchyard starts to bury newly landed Africans who die before sale",
+     place: "Largo de Santa Rita",
+     scene: "A RADIO crackles the names no one recorded as newly landed Africans are buried at Santa Rita."}
+  - {year: 1756, peg: leech, confidence: medium, source: "ANPUH paper (4 April; UFF article: 14 April)",
+     event: "Three days of storms flood the city streets and people move in canoes",
+     place: "Rio de Janeiro centre",
+     scene: "A giant LEECH sucks up rain for three days and then bursts over the city, so people paddle canoes in the streets."}
+  - {year: 1758, peg: wolf, confidence: high, source: "Honorato UFF thesis (acordao of 14 January, AHU)",
+     event: "The city council orders newly landed Africans out of the central streets and picks the Valongo shore for their sale",
+     place: "Valongo",
+     scene: "A WOLF herds the slave sellers out of the Rua Direita and drives their market to the Valongo shore."}
+  - {year: 1758, peg: wolf, confidence: high, source: "WP pt: Igreja de Sao Lourenco dos Indios (8 May)",
+     event: "A royal order takes the Sao Lourenco Indian village into the Crown's property",
+     place: "Sao Lourenco, Niteroi",
+     scene: "A WOLF in royal livery swallows the Sao Lourenco village deed for the Crown."}
+world_refs:
+  - {year: 1565, event: "Estacio de Sa founds Rio de Janeiro", cell: latin_america_politics_1500_1800}
+  - {year: 1567, event: "The French are driven from Rio; Estacio de Sa dies of his wounds", cell: latin_america_politics_1500_1800}
+  - {year: 1575, event: "Rio de Janeiro becomes a territorial prelature", cell: latin_america_religion_1500_1800}
+  - {year: 1587, event: "Anchieta's play for the feast of Saint Lawrence is staged in Niteroi", cell: latin_america_arts_1500_1800}
+  - {year: 1660, event: "Cachaca revolt in Rio de Janeiro against the governor", cell: latin_america_politics_1500_1800}
+  - {year: 1676, event: "Dioceses of Rio de Janeiro and Olinda are created", cell: latin_america_religion_1500_1800}
+  - {year: 1702, event: "Brazil's mint moves to Rio de Janeiro to coin Minas gold", cell: latin_america_economy_1500_1800}
+  - {year: 1710, event: "Duclerc's French raid on Rio de Janeiro fails", cell: latin_america_politics_1500_1800}
+  - {year: 1711, event: "Duguay-Trouin captures Rio de Janeiro and takes a ransom", cell: latin_america_politics_1500_1800}
+  - {year: 1730, event: "Rio de Janeiro: the Jesuit mathematicians Soares and Capassi arrive and set up an observatory to map Brazil", cell: latin_america_science_1500_1800}
+  - {year: 1759, event: "Pombal expels the Jesuits from Brazil", cell: latin_america_politics_1500_1800}
+out_refs:
+  - {year: 1573, event: "King Sebastian makes Rio the seat of a separate southern government of Brazil", reason: "southern governorate"}
+  - {year: 1608, event: "The southern government is set up again in Rio", reason: "southern governorate"}
+  - {year: 1648, event: "Salvador de Sa sails from Rio to retake Angola from the Dutch", reason: "captaincy government, war abroad"}
+  - {year: 1659, event: "Salvador de Sa returns as governor of the southern captaincies", reason: "southern governorate"}
+  - {year: 1661, event: "The regent allows cachaca to be made in Brazil", reason: "national law"}
+  - {year: 1707, event: "The Caminho Novo from Porto do Pilar to the gold mines opens", reason: "outside the area"}
+  - {year: 1733, event: "Gomes Freire de Andrade becomes governor of Rio de Janeiro", reason: "captaincy government"}
+  - {year: 1751, event: "The appeal court (Relacao) of Rio de Janeiro is created for southern Brazil", reason: "regional court"}
+  - {year: 1752, event: "Gomes Freire leaves Rio to mark the southern border", reason: "captaincy government"}
+  - {year: 1758, event: "Gomes Freire is made Count of Bobadela", reason: "royal title"}

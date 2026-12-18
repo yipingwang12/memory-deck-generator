@@ -1,0 +1,733 @@
+# City: Rio de Janeiro x 1808 to 1888 (the court's city, the Imprensa Regia, the Valongo wharf, the Municipio Neutro, gas, railway, trams, abolition). DRAFT 2026-12-17.
+# Area: the municipality of Rio de Janeiro (Centro, Lapa, Santa Teresa, Gloria, Catete, Flamengo, Botafogo, Urca, Copacabana, Lagoa, Jardim Botanico,
+# Tijuca, Sao Cristovao, the Zona Norte and Zona Oeste, Ilha do Governador, Paqueta, the bay islands) plus Niteroi. Petropolis, Mage and the
+# Baixada Fluminense are OUT. Region: latin_america.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"). The court, the United Kingdom and the Empire sit in the city:
+# national laws, accessions, coronations, royal births, marriages and funerals, treaties -> out_refs. World-grid events -> world_refs.
+# Dates: memory pass + web check (44 of 45 searches; WebFetch of wikipedia.org pages; no unauthorised book copies).
+# Main sources: pt and en wikipedia.org articles (police, press, library, theatres, trams, cemeteries, schools, palaces), von der Weid (ANPUH: urban
+# services of Rio), Moraes (Revista do Arquivo Geral da Cidade: May 1888), Camara dos Deputados decree texts, Diario do Rio history pages.
+# A building -> its completion or opening; a work -> its first public appearance; a phase (epidemic, riot) -> its start.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1808, peg: sofa, confidence: medium, source: "UNIRIO (Zulli): Intendencia created in 1808",
+     event: "Intendencia Geral de Policia da Corte is created, with Paulo Fernandes Viana as first intendant",
+     place: "Rua do Lavradio",
+     scene: "Paulo Fernandes Viana sets up the court's police office on a SOFA and signs orders to light and patrol every street."}
+  - {year: 1809, peg: soap, confidence: high, source: "Camara: decree of 13 May 1809",
+     event: "Guarda Real de Policia da Corte is created: the city's first uniformed police",
+     place: "Largo do Paco",
+     scene: "A SOAP bubbles in the barracks as two hundred men scrub new uniforms: the Royal Police Guard is born."}
+  - {year: 1819, peg: tuba, confidence: high, source: "pt WP: Niteroi (Vila Real da Praia Grande, 1819)",
+     event: "Sao Domingos da Praia Grande becomes a town: Vila Real da Praia Grande, later Niteroi",
+     place: "Praia Grande, Niteroi",
+     scene: "A TUBA blasts across the bay, and the fishing village of Praia Grande becomes Vila Real, a town with its own council."}
+  - {year: 1821, peg: ant, confidence: high, source: "pt WP: Casa Franca-Brasil; Feloniuk (21 April)",
+     event: "Praca do Comercio: troops break up the electors' assembly, and several people die",
+     place: "Praca do Comercio",
+     scene: "Soldiers swarm like an ANT army into the Praca do Comercio at night and bayonet the electors out of the hall."}
+  - {year: 1821, peg: ant, confidence: medium, source: "pt WP: Teatro Joao Caetano (balcony oath, 1821)",
+     event: "Troops gather in the Rossio; Prince Pedro swears to the constitution from the Sao Joao theatre balcony",
+     place: "Largo do Rossio",
+     scene: "An ANT hauls the constitution up the Sao Joao theatre balcony, and Prince Pedro swears to it before the troops in the Rossio."}
+  - {year: 1822, peg: nun, confidence: high, source: "WP: Avilez Rebellion; Marinha (11 Jan)",
+     event: "Avilez's Portuguese division tries to hold the Morro do Castelo, then retreats to Praia Grande",
+     place: "Morro do Castelo",
+     scene: "A NUN rings the Castelo church bell, militias pour in, and Avilez's Portuguese troops row away to Praia Grande."}
+  - {year: 1822, peg: nun, confidence: high, source: "WP: Avilez Rebellion; Marinha (15 Feb)",
+     event: "Pedro's flotilla blockades Praia Grande, and Avilez's troops sail back to Portugal",
+     place: "Ponta da Armacao, Niteroi",
+     scene: "A NUN on the frigate Uniao waves Avilez's transports out of Praia Grande cove and back to Portugal."}
+  - {year: 1828, peg: knife, confidence: high, source: "pt WP: Revolta dos Mercenarios (9 June)",
+     event: "Irish and German mercenary battalions mutiny and fight in the streets for three days",
+     place: "Sao Cristovao barracks",
+     scene: "An Irish mercenary draws a KNIFE in the Sao Cristovao barracks, and the foreign battalions mutiny for three days."}
+  - {year: 1831, peg: moth, confidence: high, source: "pt WP: Noite das Garrafadas (13-15 March)",
+     event: "Night of the Bottles: Portuguese and Brazilians fight with bottles in the city streets",
+     place: "Rua da Quitanda",
+     scene: "Bottles fly on Rua da Quitanda, and a MOTH swarm breaks out of each broken bottle as Portuguese and Brazilians fight."}
+  - {year: 1831, peg: moth, confidence: high, source: "WP pt: Abdicacao de Pedro I do Brasil (6-7 April)",
+     event: "Crowds and then the troops gather at the Campo da Aclamacao against the emperor's new cabinet, the night before he abdicates",
+     place: "Campo de Santana",
+     scene: "A crowd lifts a giant MOTH on poles at the Campo da Aclamacao, and the soldiers march over to join it."}
+  - {year: 1831, peg: moth, confidence: medium, source: "STJ study: revolt of 12 July 1831",
+     event: "The 26th infantry battalion and the police corps revolt, and most of the garrison joins them",
+     place: "Campo de Santana",
+     scene: "A MOTH cloud bursts from the police barracks as the police corps and the infantry revolt against the Regency."}
+  - {year: 1831, peg: moth, confidence: medium, source: "Camara: decree of 22 Oct 1831 (others June 1831)",
+     event: "Regency replaces the royal police guard with the Corps of Permanent Municipal Guards",
+     place: "Quartel dos Barbonos",
+     scene: "Feijo pins a MOTH badge on each new Permanent Municipal Guard, and the old royal police guard is gone."}
+  - {year: 1834, peg: hammer, confidence: high, source: "pt WP: Municipio Neutro (12 Aug 1834)",
+     event: "Additional Act makes the city the Municipio Neutro, apart from the province",
+     place: "Paco da Camara",
+     scene: "A HAMMER drives a boundary stake between court and province: Rio becomes the Municipio Neutro."}
+  - {year: 1835, peg: mill, confidence: high, source: "pt WP: Niteroi; Historia do RJ (1835)",
+     event: "Vila Real da Praia Grande becomes the city of Nictheroy and capital of the province",
+     place: "Niteroi town hall",
+     scene: "A MILL grinds a new name into the town hall stone: Praia Grande becomes Nictheroy, capital of the province."}
+  - {year: 1844, peg: warrior, confidence: medium, source: "pt WP: Niteroi (nine years after the city charter)",
+     event: "Pedro II gives Niteroi the title Imperial City",
+     place: "Niteroi",
+     scene: "A WARRIOR rides through Niteroi with the emperor's charter on his shield: the town is now an Imperial City."}
+  - {year: 1850, peg: lasso, confidence: high, source: "TJRJ: Casa de Correcao opened 6 July 1850",
+     event: "Casa de Correcao da Corte, the first penitentiary of Latin America, opens",
+     place: "Rua Frei Caneca",
+     scene: "Guards throw a LASSO over the first prisoners and pull them into the cells of the new Casa de Correcao."}
+  - {year: 1862, peg: chain, confidence: medium, source: "Encyclopedia.com: Christie affair; WP pt: Questao Christie",
+     event: "Christie affair: Admiral Warren's British squadron blockades the port of Rio and seizes five Brazilian ships",
+     place: "Guanabara Bay",
+     scene: "British warships stretch a CHAIN across the Guanabara Bay mouth and drag five Brazilian merchant ships out of the port."}
+  - {year: 1879, peg: cowboy, confidence: high, source: "pt WP: Revolta do Vintem (law of 31 Oct 1879)",
+     event: "Budget law puts a one-vintem tax on tram and train fares in the court city",
+     place: "Largo de Sao Francisco",
+     scene: "A COWBOY stands guard at the tram step and takes one vintem coin of tax from every rider."}
+  - {year: 1879, peg: cowboy, confidence: high, source: "pt WP: Revolta do Vintem (28 Dec 1879)",
+     event: "Thousands march to the Sao Cristovao palace to ask the emperor to end the vintem tax",
+     place: "Campo de Sao Cristovao",
+     scene: "A COWBOY on horseback leads five thousand marchers to the Sao Cristovao palace gate against the vintem tax."}
+  - {year: 1880, peg: vase, confidence: high, source: "pt WP: Revolta do Vintem (1-4 Jan 1880)",
+     event: "Vintem revolt: crowds overturn trams and rip up rails; troops fire and kill protesters",
+     place: "Rua Uruguaiana",
+     scene: "Rioters hurl a VASE through a tram window on Rua Uruguaiana, rip up the rails, and troops open fire."}
+  - {year: 1888, peg: fife, confidence: medium, source: "WP: Black Guard (30 Dec 1888)",
+     event: "Black Guard men attack a republican meeting at the French school, and riots spread across the city",
+     place: "Rua do Lavradio",
+     scene: "A FIFE shrills, and Black Guard men charge the republican meeting at the French school; riots spread through town."}
+
+  # science
+  - {year: 1817, peg: dog, confidence: low, source: "Portal do Transito: Fabregas lines, 1817",
+     event: "Fabregas runs the first coach lines with fixed fares, from the Largo do Paco to Sao Cristovao and Santa Cruz",
+     place: "Largo do Paco",
+     scene: "A DOG pulls Fabregas's coach on the first fixed-fare line from the Largo do Paco to Sao Cristovao."}
+  - {year: 1822, peg: nun, confidence: medium, source: "WP: Timeline of Rio (BGCI garden list)",
+     event: "Botanical Garden opens to the public",
+     place: "Jardim Botanico",
+     scene: "A NUN unlocks the royal garden gate at the Lagoa, and the public walk under the palms for the first time."}
+  - {year: 1827, peg: ink, confidence: medium, source: "WP: Timeline of Rio (statutes of the society)",
+     event: "Sociedade Auxiliadora da Industria Nacional is founded to spread new machines and methods",
+     place: "Rua do Ouvidor",
+     scene: "An INK pot signs the charter of the Sociedade Auxiliadora, which brings new machines to Brazil."}
+  - {year: 1829, peg: knob, confidence: high, source: "pt WP: Academia Nacional de Medicina (30 June)",
+     event: "Sociedade de Medicina do Rio de Janeiro is founded, later the National Academy of Medicine",
+     place: "Rua da Quitanda",
+     scene: "Five doctors turn a KNOB on a brass door and hold the first meeting of the Sociedade de Medicina."}
+  - {year: 1838, peg: movie, confidence: high, source: "pt WP: IHGB (21 Oct 1838)",
+     event: "Instituto Historico e Geografico Brasileiro is founded",
+     place: "Sociedade Auxiliadora hall",
+     scene: "Canon Januario shows a MOVIE of Brazil's past on a wall, and the Instituto Historico e Geografico is founded."}
+  - {year: 1838, peg: movie, confidence: medium, source: "Diario do Transporte; NTU (1838; one source 1837)",
+     event: "Companhia de Omnibus starts regular horse bus lines to Botafogo, Engenho Velho and Sao Cristovao",
+     place: "Largo do Paco",
+     scene: "A MOVIE poster on the omnibus side calls riders to the first regular bus lines to Botafogo and Sao Cristovao."}
+  - {year: 1840, peg: horse, confidence: high, source: "von der Weid (ANPUH): water-cart company, 1840",
+     event: "A company starts to sell water from barrels on mule carts",
+     place: "Largo da Carioca",
+     scene: "A HORSE pulls a water barrel through the streets, and the company sells water from door to door."}
+  - {year: 1841, peg: radio, confidence: high, source: "Scielo/Redalyc: Decree 82 of 18 July 1841",
+     event: "Decree founds the Hospicio de Pedro II, the first psychiatric hospital of Brazil",
+     place: "Praia da Saudade",
+     scene: "A RADIO announces the coronation-day decree: the city will build the Hospicio de Pedro II for the insane."}
+  - {year: 1847, peg: rock, confidence: high, source: "von der Weid (ANPUH): Maracana pipe, 1847",
+     event: "Iron pipes bring the Maracana river water to houses in Tijuca and Engenho Velho",
+     place: "Rio Maracana",
+     scene: "A ROCK blocks the Maracana stream, and iron pipes carry its water to houses in Tijuca and Engenho Velho."}
+  - {year: 1852, peg: lion, confidence: high, source: "Scielo ANP; Redalyc (December 1852)",
+     event: "Hospicio de Pedro II opens at Praia Vermelha",
+     place: "Praia Vermelha",
+     scene: "A LION carries the first patient through the columns of the new Hospicio de Pedro II at Praia Vermelha."}
+  - {year: 1854, peg: lawyer, confidence: high, source: "von der Weid; Diario do Rio (March 1854)",
+     event: "First gas street lamps are lit in the city centre",
+     place: "Rua Direita",
+     scene: "A LAWYER climbs a lamp post on Rua Direita and lights the first gas flame; the crowd gasps."}
+  - {year: 1854, peg: lawyer, confidence: high, source: "von der Weid (ANPUH): end of 1854",
+     event: "Passeio Publico gets gas lamps with coloured glass",
+     place: "Passeio Publico",
+     scene: "A LAWYER hangs red and green glass on the Passeio Publico's new gas lamps, and the garden glows in colour."}
+  - {year: 1857, peg: log, confidence: high, source: "von der Weid (ANPUH): electric light at a ball, 1857",
+     event: "First electric lighting test in Brazil, at a ball for Pedro II",
+     place: "Casino Fluminense",
+     scene: "A LOG burns under an electric arc lamp at a ball for Pedro II: Brazil's first electric light."}
+  - {year: 1857, peg: log, confidence: high, source: "Camara: Decree 1929 of 29 April 1857",
+     event: "Decree approves a contract for a complete sewer system for the city's houses",
+     place: "Rua do Cano",
+     scene: "A LOG floats down an open sewer ditch on Rua do Cano as the minister signs the sewer contract."}
+  - {year: 1858, peg: wolf, confidence: high, source: "pt WP: Estacao Central do Brasil (29 March 1858)",
+     event: "Dom Pedro II railway opens its first section from the Estacao do Campo",
+     place: "Campo de Santana",
+     scene: "A WOLF howls from the cab of the first Dom Pedro II train as it leaves the Estacao do Campo."}
+  - {year: 1859, peg: elbow, confidence: high, source: "von der Weid (March 1859); WP (30 Jan 1859)",
+     event: "Cochrane's horse tramway to Tijuca, the first in South America, opens",
+     place: "Rua do Conde",
+     scene: "Cochrane's ELBOW pushes the first horse tram along iron rails from the centre to Tijuca."}
+  - {year: 1861, peg: jet, confidence: high, source: "Arquivo Nacional: decision 577 and portaria, 11 Dec",
+     event: "The ministry orders the Tijuca and Paineiras forests replanted to save the city's springs",
+     place: "Tijuca",
+     scene: "The last weak JET of spring water on the bare Tijuca hills makes the ministry order the Tijuca and Paineiras forests replanted."}
+  - {year: 1862, peg: chain, confidence: medium, source: "pt WP: Parque Nacional da Tijuca (from 1862)",
+     event: "Major Archer starts to replant the Tijuca forest",
+     place: "Floresta da Tijuca",
+     scene: "Major Archer drags a CHAIN of seedlings up the Tijuca slopes, and his slaves plant the new forest."}
+  - {year: 1862, peg: chain, confidence: medium, source: "Diario do Rio: bondes (steam, 1862)",
+     event: "Tijuca tramway tries steam engines instead of horses",
+     place: "Tijuca",
+     scene: "A CHAIN of coal sacks feeds the steam engine that replaces the horses on the Tijuca tram, but not for long."}
+  - {year: 1862, peg: chain, confidence: medium, source: "von der Weid (ANPUH): contract with City Improvements, 1862",
+     event: "Government gives the sewer service to the British City Improvements company",
+     place: "Gloria",
+     scene: "A CHAIN links sewer pipe to sewer pipe as the British City Improvements company takes the contract."}
+  - {year: 1868, peg: chef, confidence: high, source: "pt WP: Ferro-Carril do Jardim Botanico (9 Oct 1868)",
+     event: "Botanical Garden Rail Road opens its first mule tram line, Rua do Ouvidor to Largo do Machado",
+     place: "Largo do Machado",
+     scene: "A CHEF drives the first mule tram from Rua do Ouvidor to the Largo do Machado."}
+  - {year: 1870, peg: goose, confidence: medium, source: "WP search: Rio de Janeiro Street Railway reopens line",
+     event: "Rio de Janeiro Street Railway, later the Sao Cristovao company, reopens the Tijuca tram line",
+     place: "Sao Cristovao",
+     scene: "A GOOSE pulls a tramcar back onto the dead Tijuca rails: the Street Railway reopens the line."}
+  - {year: 1871, peg: cat, confidence: high, source: "pt WP: Ferro-Carril do Jardim Botanico (1 Jan 1871)",
+     event: "Botanical Garden tram rails reach the Jardim Botanico",
+     place: "Jardim Botanico",
+     scene: "A CAT rides the mule tram along the Lagoa shore until the rails reach the Jardim Botanico gate."}
+  - {year: 1875, peg: eagle, confidence: medium, source: "pt WP: Vila Isabel (tram, 1875)",
+     event: "Vila Isabel tram line opens to the centre",
+     place: "Boulevard 28 de Setembro",
+     scene: "An EAGLE pulls the first Vila Isabel tram down the Boulevard 28 de Setembro toward the centre."}
+  - {year: 1877, peg: cake, confidence: high, source: "pt WP: Bonde de Santa Teresa (inclined plane, 1877)",
+     event: "Santa Teresa inclined plane opens from Rua do Riachuelo up the hill",
+     place: "Rua do Riachuelo",
+     scene: "A CAKE rides the cable car up the Santa Teresa inclined plane from Rua do Riachuelo."}
+  - {year: 1878, peg: cave, confidence: high, source: "WP pt: Estacao Santa Cruz (2 December)",
+     event: "Dom Pedro II railway opens its branch to Santa Cruz",
+     place: "Santa Cruz",
+     scene: "Navvies dig a CAVE through the hills, and the railway branch reaches the old imperial farm at Santa Cruz."}
+  - {year: 1879, peg: cowboy, confidence: high, source: "pt WP: Ferro-Carril do Jardim Botanico (1879)",
+     event: "Telephones link all the Botanical Garden tram stations",
+     place: "Botafogo depot",
+     scene: "A COWBOY rings a telephone in the Botafogo tram depot: every Botanical Garden station is now on the line."}
+  - {year: 1879, peg: cowboy, confidence: high, source: "von der Weid (ANPUH): Jablochkov lamps, 1879",
+     event: "Permanent electric light: Jablochkov lamps light the Dom Pedro II station",
+     place: "Estacao Dom Pedro II",
+     scene: "A COWBOY squints at the Jablochkov lamps on the Dom Pedro II station platform: Brazil's first permanent electric light."}
+  - {year: 1880, peg: vase, confidence: high, source: "CEDAE: Rio d'Ouro system opened by Pedro II, 1880",
+     event: "Rio d'Ouro water system opens and brings Tingua mountain water to the city",
+     place: "Pedregulho reservoir",
+     scene: "Pedro II fills a VASE from the first Rio d'Ouro pipe, and mountain water flows into the Pedregulho reservoir."}
+  - {year: 1881, peg: foot, confidence: medium, source: "FAPESP: founded Dec 1881 (opened June 1882)",
+     event: "Policlinica Geral do Rio de Janeiro is founded, with the first children's clinic in Brazil",
+     place: "Rua de Santo Antonio",
+     scene: "Moncorvo de Figueiredo measures a baby's FOOT in the new Policlinica Geral, the first children's clinic of Brazil."}
+  - {year: 1883, peg: foam, confidence: high, source: "von der Weid (ANPUH): Rio do Ouro railway, 1883",
+     event: "Estrada de Ferro Rio do Ouro opens from the Caju to the Rio d'Ouro dam",
+     place: "Caju",
+     scene: "A FOAM of steam bursts from the Rio do Ouro train as it leaves the Caju for the water works."}
+  - {year: 1884, peg: fairy, confidence: high, source: "WP: Corcovado Rack Railway (9 Oct 1884)",
+     event: "Corcovado rack railway opens from Cosme Velho to Paineiras",
+     place: "Cosme Velho",
+     scene: "A FAIRY guides Pedro II's rack train up the steep track from Cosme Velho to Paineiras."}
+  - {year: 1885, peg: waffle, confidence: medium, source: "Rio Times (18 July 1885); Diario do Rio (next year)",
+     event: "Corcovado railway reaches the summit",
+     place: "Corcovado",
+     scene: "A WAFFLE rides the rack train to the top of Corcovado and is served at the summit above the bay."}
+  - {year: 1886, peg: fish, confidence: high, source: "von der Weid (ANPUH): Northern Railway, 1886",
+     event: "Rio de Janeiro Northern Railway opens through the northern suburbs",
+     place: "Penha",
+     scene: "A FISH swims beside the new Northern Railway track past Penha, and suburbs spring up at each stop."}
+  - {year: 1887, peg: fox, confidence: high, source: "Diario do Rio (2 July 1887); von der Weid",
+     event: "First electric tram trial: battery cars run to the Largo dos Leoes",
+     place: "Largo dos Leoes",
+     scene: "A FOX sniffs the silent battery tram on its trial run to the Largo dos Leoes."}
+  - {year: 1888, peg: fife, confidence: medium, source: "Diario do Rio; Unb museology article (January 1888)",
+     event: "Baron Drummond opens the Vila Isabel zoo, the first zoo in Brazil",
+     place: "Vila Isabel",
+     scene: "A FIFE player leads a jaguar parade through the gate of Baron Drummond's new zoo in Vila Isabel."}
+
+  # religion
+  - {year: 1808, peg: sofa, confidence: medium, source: "WP pt: Igreja do Carmo da Antiga Se",
+     event: "Carmo church becomes the Royal Chapel and cathedral",
+     place: "Largo do Paco",
+     scene: "A SOFA of royal velvet is carried into the Carmo church, now the Royal Chapel and the cathedral."}
+  - {year: 1811, peg: tattoo, confidence: high, source: "en WP: Candelaria Church (1811)",
+     event: "Candelaria church is inaugurated, still unfinished",
+     place: "Candelaria",
+     scene: "A TATTOO of the Candelaria cross glows on the priest's arm as the unfinished church opens for the prince."}
+  - {year: 1827, peg: ink, confidence: high, source: "Revista Estudos Teologicos; IEA article",
+     event: "German Evangelical congregation forms: the first Protestant church founded in Brazil",
+     place: "Rua dos Invalidos",
+     scene: "German merchants dip quills in an INK pot and sign the founding of the first Protestant congregation in Brazil."}
+  - {year: 1836, peg: match, confidence: medium, source: "Bangs, MEC history: sails 22 Mar (en WP: 1835)",
+     event: "Methodist missionary Justin Spaulding starts a Methodist mission in Rio",
+     place: "Rua do Catete",
+     scene: "Justin Spaulding strikes a MATCH and lights the lamp of the first Methodist meeting in the city."}
+  - {year: 1873, peg: comb, confidence: medium, source: "Jewish Virtual Library: Uniao Israelita, 1873",
+     event: "Uniao Israelita Shel Guemilut Hassadim, the first Jewish community body, is founded",
+     place: "Rua da Alfandega",
+     scene: "Moroccan Jews pass a COMB of charity coins and found the Uniao Israelita, the city's first Jewish society."}
+  - {year: 1877, peg: cake, confidence: high, source: "en WP: Candelaria Church (dome 1877)",
+     event: "Candelaria dome is completed",
+     place: "Candelaria",
+     scene: "Masons crown the Candelaria with a dome like a CAKE with eight statues, and the church is finished."}
+  - {year: 1884, peg: fairy, confidence: high, source: "WP pt: Primeira Igreja Batista do RJ (24 Aug)",
+     event: "First Baptist church of Rio de Janeiro is founded",
+     place: "Rua Frei Caneca",
+     scene: "A FAIRY pours water in the baptism tank as the First Baptist church of Rio forms."}
+  - {year: 1888, peg: fife, confidence: medium, source: "pt WP: Historia do RJ (photo of the field mass, 1888)",
+     event: "Field mass of thanks for abolition at the Campo de Sao Cristovao, with Princess Isabel",
+     place: "Campo de Sao Cristovao",
+     scene: "A FIFE plays at an open-air altar on the Campo de Sao Cristovao, and Princess Isabel kneels at the mass for abolition."}
+
+  # arts
+  - {year: 1808, peg: sofa, confidence: high, source: "en WP: Quinta da Boa Vista (1808)",
+     event: "Merchant Elias Antonio Lopes gives his Sao Cristovao manor to the prince",
+     place: "Quinta da Boa Vista",
+     scene: "Elias Antonio Lopes carries a SOFA up the hill and gives the prince his manor at the Quinta da Boa Vista."}
+  - {year: 1808, peg: sofa, confidence: high, source: "WP pt: Paco Imperial; Igreja do Carmo",
+     event: "The viceroys' palace becomes the royal palace (Paco Real), joined to the Carmo convent",
+     place: "Paco Imperial",
+     scene: "Workers carry the royal SOFA from the viceroys' palace into the Carmo convent: together they are the Paco Real."}
+  - {year: 1810, peg: dice, confidence: high, source: "pt WP: Biblioteca Nacional (29 Oct 1810)",
+     event: "Decree founds the Royal Library from the books brought from Lisbon",
+     place: "Rua Direita",
+     scene: "A DICE rolls out of a Lisbon book crate, and the decree founds the Royal Library in the Carmo catacombs."}
+  - {year: 1813, peg: tomb, confidence: high, source: "pt WP: Teatro Joao Caetano (12 or 13 Oct 1813)",
+     event: "Real Teatro de Sao Joao opens in the Rossio",
+     place: "Praca Tiradentes",
+     scene: "A TOMB lid opens on the stage, and the Real Teatro de Sao Joao raises its first curtain in the Rossio."}
+  - {year: 1814, peg: tower, confidence: high, source: "pt WP: Biblioteca Nacional (opened to public 1814)",
+     event: "Royal Library opens to the public",
+     place: "Rua Direita",
+     scene: "A TOWER of books opens its door, and the public walk into the Royal Library for the first time."}
+  - {year: 1816, peg: dish, confidence: medium, source: "en WP: Quinta da Boa Vista (1816-1821)",
+     event: "John Johnston starts to rebuild the Sao Cristovao palace",
+     place: "Quinta da Boa Vista",
+     scene: "John Johnston serves the plans on a DISH: towers and a new gate for the Sao Cristovao palace."}
+  - {year: 1826, peg: nacho, confidence: high, source: "pt WP: Teatro Joao Caetano (1826)",
+     event: "Rebuilt theatre reopens as the Imperial Theatro Sao Pedro de Alcantara",
+     place: "Praca Tiradentes",
+     scene: "A NACHO as big as the stage sits on the curtain rail when the rebuilt theatre reopens as the Sao Pedro."}
+  - {year: 1837, peg: mug, confidence: high, source: "pt WP: Real Gabinete Portugues de Leitura (1837)",
+     event: "Portuguese exiles found the Real Gabinete Portugues de Leitura",
+     place: "Rua da Quitanda",
+     scene: "Forty-three Portuguese exiles raise a MUG of wine and found a reading room, the Real Gabinete."}
+  - {year: 1838, peg: movie, confidence: high, source: "pt WP: Arquivo Nacional (2 Jan 1838)",
+     event: "Arquivo Publico do Imperio, the National Archive, is created",
+     place: "Secretaria do Imperio",
+     scene: "Clerks film the old decrees for a MOVIE, and the Arquivo Publico do Imperio starts to keep the empire's records."}
+  - {year: 1849, peg: rope, confidence: medium, source: "pt WP: Teatro Joao Caetano (1849)",
+     event: "Ballerina Marietta Baderna starts to dance at the Sao Pedro theatre",
+     place: "Praca Tiradentes",
+     scene: "Baderna dances on a ROPE at the Sao Pedro theatre, and her rowdy fans give Portuguese the word 'baderna'."}
+  - {year: 1852, peg: lion, confidence: high, source: "en WP: Theatro Lyrico Fluminense (25 March 1852)",
+     event: "Teatro Provisorio opens with Verdi's Macbeth",
+     place: "Campo de Santana",
+     scene: "A LION roars the witches' chorus of Macbeth on the opening night of the wooden Teatro Provisorio."}
+  - {year: 1854, peg: lawyer, confidence: high, source: "en WP: Theatro Lyrico Fluminense (19 May 1854)",
+     event: "Teatro Provisorio is renamed Theatro Lyrico Fluminense",
+     place: "Campo de Santana",
+     scene: "A LAWYER files the papers, and the Teatro Provisorio takes the name Theatro Lyrico Fluminense."}
+  - {year: 1855, peg: lily, confidence: high, source: "en WP: Itamaraty Palace (1851-1855)",
+     event: "Count of Itamaraty's palace on Rua Larga is completed",
+     place: "Rua Larga",
+     scene: "A LILY grows up the pink facade of the Count of Itamaraty's new palace on Rua Larga."}
+  - {year: 1855, peg: lily, confidence: high, source: "search: Ginasio Dramatico debut 12 April 1855",
+     event: "Ginasio Dramatico opens and brings realist plays to the court",
+     place: "Rua da Ajuda",
+     scene: "A LILY on the stage of the new Ginasio Dramatico shows the audience their own manners in a realist play."}
+  - {year: 1858, peg: wolf, confidence: high, source: "pt WP: Biblioteca Nacional (Rua do Passeio, 1858)",
+     event: "National Library moves to a new building in the Largo da Lapa",
+     place: "Largo da Lapa",
+     scene: "A WOLF carries the National Library's books in its jaws to the new building in the Largo da Lapa."}
+  - {year: 1862, peg: chain, confidence: high, source: "en WP: Equestrian statue of Pedro I (30 March 1862)",
+     event: "Equestrian statue of Pedro I, the city's oldest statue, is unveiled",
+     place: "Praca Tiradentes",
+     scene: "Workers pull a CHAIN and the cloth falls from the bronze Pedro I on horseback in the Praca da Constituicao."}
+  - {year: 1862, peg: chain, confidence: high, source: "Segawa / BnF: Glaziou's reform, 1862",
+     event: "Passeio Publico reopens as a romantic garden by Glaziou",
+     place: "Passeio Publico",
+     scene: "Glaziou drags a CHAIN of rocks into the Passeio Publico and reopens it as a romantic English garden."}
+  - {year: 1865, peg: jelly, confidence: medium, source: "Diario do Rio; en WP: Guanabara Palace (move-in 1865)",
+     event: "Princess Isabel and the Count d'Eu move into the Paco Isabel, now the Guanabara Palace",
+     place: "Laranjeiras",
+     scene: "A JELLY wobbles on the wedding table as Isabel and the Count d'Eu move into the Paco Isabel in Laranjeiras."}
+  - {year: 1867, peg: jockey, confidence: medium, source: "Museu da Republica (1858-1867; one source 1866)",
+     event: "Baron of Nova Friburgo's palace on Rua do Catete is completed, later the Catete Palace",
+     place: "Rua do Catete",
+     scene: "A JOCKEY rides up the stair rail of the finished Nova Friburgo palace, with bronze eagles on its roof."}
+  - {year: 1869, peg: ship, confidence: high, source: "en WP: Gottschalk (24 Nov 1869)",
+     event: "Gottschalk collapses at the piano in the Theatro Lyrico and dies weeks later in Tijuca",
+     place: "Theatro Lyrico",
+     scene: "A SHIP of a piano sinks under Gottschalk as he collapses after playing 'Morte!' at the Theatro Lyrico."}
+  - {year: 1870, peg: goose, confidence: medium, source: "Google Arts and Culture; en WP: Il Guarany (2 Dec 1870)",
+     event: "Carlos Gomes's Il Guarany has its Brazilian premiere on the emperor's birthday",
+     place: "Theatro Lyrico",
+     scene: "A GOOSE in Guarani feathers flies onto the Theatro Lyrico stage for the Brazilian premiere of Il Guarany."}
+  - {year: 1871, peg: cat, confidence: medium, source: "en WP: Theatro D. Pedro II (1871; infobox 1875)",
+     event: "Theatro Dom Pedro II opens",
+     place: "Rua da Guarda Velha",
+     scene: "A CAT walks the red carpet into the new Theatro Dom Pedro II on Rua da Guarda Velha."}
+  - {year: 1875, peg: eagle, confidence: high, source: "en WP: Theatro Lyrico Fluminense (30 April 1875)",
+     event: "Theatro Lyrico Fluminense is demolished for a park",
+     place: "Campo de Santana",
+     scene: "An EAGLE swoops down and pulls the last boards off the Theatro Lyrico, demolished for a park."}
+  - {year: 1880, peg: vase, confidence: high, source: "Segawa (USP): Campo da Aclamacao opened 1880",
+     event: "Glaziou's park on the Campo da Aclamacao opens",
+     place: "Campo de Santana",
+     scene: "Glaziou sets a VASE on each grotto as his park opens on the Campo da Aclamacao."}
+  - {year: 1880, peg: vase, confidence: medium, source: "pt WP: Real Gabinete (first stone 10 June 1880)",
+     event: "Pedro II lays the first stone of the Real Gabinete building",
+     place: "Rua Luis de Camoes",
+     scene: "Pedro II sets a VASE on the first stone of the Real Gabinete's new building."}
+  - {year: 1882, peg: oven, confidence: high, source: "pt WP: Liceu de Artes e Oficios (exhibitions from 1882)",
+     event: "Liceu de Artes e Oficios holds its first exhibition of students' work",
+     place: "Liceu de Artes e Oficios",
+     scene: "Students pull carved panels out of an OVEN at the first exhibition of the Liceu de Artes e Oficios."}
+  - {year: 1885, peg: waffle, confidence: high, source: "IMSLP: first performance 17 Jan 1885",
+     event: "Chiquinha Gonzaga's operetta A Corte na Roca premieres: the first by a Brazilian woman",
+     place: "Teatro Principe Imperial",
+     scene: "Chiquinha Gonzaga conducts with a WAFFLE as her baton when A Corte na Roca premieres at the Principe Imperial."}
+  - {year: 1885, peg: waffle, confidence: high, source: "pt WP: Teatro Joao Caetano (25 June 1885)",
+     event: "Eleonora Duse plays at the Sao Pedro theatre",
+     place: "Praca Tiradentes",
+     scene: "Eleonora Duse plays a dying heroine, and fans throw a WAFFLE on the Sao Pedro stage."}
+  - {year: 1886, peg: fish, confidence: high, source: "pt WP: Teatro Joao Caetano (6 Jan 1886)",
+     event: "Sarah Bernhardt plays at the Sao Pedro theatre",
+     place: "Praca Tiradentes",
+     scene: "Sarah Bernhardt throws a FISH into the pit, and the Sao Pedro crowd rises for the French star."}
+  - {year: 1887, peg: fox, confidence: medium, source: "pt WP: Real Gabinete (10 Sept 1887)",
+     event: "Real Gabinete Portugues de Leitura opens its Neo-Manueline building",
+     place: "Rua Luis de Camoes",
+     scene: "A FOX slips between the carved columns of the new Real Gabinete as Princess Isabel opens it."}
+
+  # economy
+  - {year: 1808, peg: sofa, confidence: high, source: "Camara: decree of 13 May 1808",
+     event: "Impressao Regia, the first legal printing press of Brazil, starts to print",
+     place: "Rua do Passeio",
+     scene: "A SOFA rides off the first legal printing press in Brazil, the Impressao Regia, printed on the first sheet."}
+  - {year: 1808, peg: sofa, confidence: high, source: "UFRJ Interfaces; Diario do Rio (13 May 1808)",
+     event: "Royal gunpowder factory is founded at the Lagoa Rodrigo de Freitas",
+     place: "Lagoa Rodrigo de Freitas",
+     scene: "A SOFA cushion explodes with black powder by the Lagoa as the royal gunpowder factory starts to grind."}
+  - {year: 1811, peg: tattoo, confidence: high, source: "pt WP: Cais do Valongo (1811)",
+     event: "Valongo wharf is built as the landing place for enslaved Africans",
+     place: "Valongo",
+     scene: "A slave trader's TATTOO shows a chained ship landing at the new stone quay of the Valongo."}
+  - {year: 1820, peg: nose, confidence: high, source: "pt WP: Casa Franca-Brasil (13 May 1820)",
+     event: "Grandjean de Montigny's Praca do Comercio, the merchants' exchange, opens",
+     place: "Rua Direita",
+     scene: "A NOSE sniffs the coffee samples in Grandjean de Montigny's new merchants' exchange, the Praca do Comercio."}
+  - {year: 1824, peg: hanger, confidence: high, source: "pt WP: Casa Franca-Brasil (1824)",
+     event: "Praca do Comercio becomes the customs house",
+     place: "Rua Direita",
+     scene: "Customs men hang their coats on a HANGER in the old exchange, now the Alfandega."}
+  - {year: 1831, peg: moth, confidence: high, source: "pt WP: Cais do Valongo (1831)",
+     event: "Valongo wharf closes when the slave trade is banned",
+     place: "Valongo",
+     scene: "A MOTH eats the Valongo's landing book as the wharf closes; slave ships now land on secret beaches."}
+  - {year: 1835, peg: mill, confidence: high, source: "Folha do Leste; riomemorias (1835)",
+     event: "Steam ferries start between the Cais Pharoux and Niteroi",
+     place: "Cais Pharoux",
+     scene: "A steam ferry turns its paddle like a water MILL, and the first boats cross from the Cais Pharoux to Niteroi."}
+  - {year: 1838, peg: movie, confidence: high, source: "search: Banco Comercial do Rio de Janeiro, 1838",
+     event: "Banco Comercial do Rio de Janeiro is founded",
+     place: "Rua Direita",
+     scene: "Merchants on Rua Direita lock their notes in a MOVIE reel tin: the Banco Comercial opens."}
+  - {year: 1841, peg: radio, confidence: medium, source: "Diario do Rio; Unicamp (1841; one source 1842)",
+     event: "Grandjean de Montigny's Candelaria market opens by the bay",
+     place: "Praca XV",
+     scene: "A RADIO shouts fish prices from the roof of Grandjean's new market by the Candelaria quay."}
+  - {year: 1843, peg: ram, confidence: high, source: "pt WP: Cais do Valongo (1843)",
+     event: "Valongo wharf is filled over to build the Cais da Imperatriz for Teresa Cristina's landing",
+     place: "Valongo",
+     scene: "A RAM butts earth over the Valongo stones, and the new Cais da Imperatriz receives Teresa Cristina."}
+  - {year: 1846, peg: roach, confidence: high, source: "en WP: Ponta da Areia (11 Aug 1846)",
+     event: "Maua buys the Ponta da Areia foundry and shipyard in Niteroi",
+     place: "Ponta da Areia, Niteroi",
+     scene: "A ROACH carries Maua's money across the bay to Colmann, and the Ponta da Areia shipyard changes hands."}
+  - {year: 1851, peg: wallet, confidence: high, source: "von der Weid (ANPUH): gas company, 1851",
+     event: "Maua's Companhia de Iluminacao a Gas is founded; its gasworks rise on the Aterrado",
+     place: "Aterrado",
+     scene: "Maua stuffs a gas contract in his WALLET and fills the Sao Diogo mangrove for his gasworks."}
+  - {year: 1851, peg: wallet, confidence: high, source: "Senado: Banco do Brasil (1851)",
+     event: "Maua founds a private Banco do Brasil",
+     place: "Rua Direita",
+     scene: "Maua opens a WALLET as thick as a ledger and founds his private Banco do Brasil."}
+  - {year: 1853, peg: llama, confidence: high, source: "Senado: law of 5 July 1853",
+     event: "Maua's bank and the Banco Comercial merge into a new Banco do Brasil",
+     place: "Rua Direita",
+     scene: "A LLAMA swallows two banks whole and spits out one new Banco do Brasil on Rua Direita."}
+  - {year: 1857, peg: log, confidence: medium, source: "Diario do Rio: run on the Casa Souto, 1857",
+     event: "Run on the Souto banking house; it survives",
+     place: "Rua Direita",
+     scene: "Depositors climb over a LOG to the Souto cashiers' window, but the bank pays and survives the run."}
+  - {year: 1860, peg: cheese, confidence: disputed, source: "Arquivo Nacional: built 1860; memory 1868",
+     event: "New Mint building opens on the Campo de Santana",
+     place: "Campo de Santana",
+     scene: "A CHEESE melts in the furnace of the new Mint building on the Campo de Santana, next to the gold."}
+  - {year: 1861, peg: jet, confidence: high, source: "Redalyc; Unicamp: first National Exhibition, 1861",
+     event: "First National Exhibition of Industry opens",
+     place: "Escola Central",
+     scene: "A JET engine roars on show at the first National Exhibition of Industry."}
+  - {year: 1861, peg: jet, confidence: medium, source: "WP pt: Caixa Economica Federal (12 January)",
+     event: "Caixa Economica da Corte, a savings bank for small savers, is founded",
+     place: "Rua do Ouvidor",
+     scene: "A slave puts one coin in a JET-shaped money box at the new Caixa Economica."}
+  - {year: 1863, peg: gem, confidence: high, source: "von der Weid (ANPUH): service suspended, 1863",
+     event: "Tijuca tram company stops service after money troubles",
+     place: "Tijuca",
+     scene: "A GEM falls off the bankrupt Tijuca tram company's books, and the tramcars stop."}
+  - {year: 1864, peg: cherry, confidence: high, source: "Alvarenga and Mantuano; Diario do Rio (Sept 1864)",
+     event: "Souto crisis: the Souto banking house fails, and a panic closes the banks",
+     place: "Rua Direita",
+     scene: "A jewelled CHERRY turns to glass as the Souto banking house stops payment and panic shuts Rua Direita."}
+  - {year: 1865, peg: jelly, confidence: high, source: "von der Weid (ANPUH): sale to Rio de Janeiro Gas Co., 1865",
+     event: "Maua's gas company is sold to the British Rio de Janeiro Gas Company",
+     place: "Aterrado",
+     scene: "A JELLY wobbles on a British plate: Maua sells his gasworks to the Rio de Janeiro Gas Company."}
+  - {year: 1871, peg: cat, confidence: high, source: "Agencia Brasil: Docas Pedro II building, 1871",
+     event: "Andre Reboucas builds the Docas Dom Pedro II warehouse at the Saude",
+     place: "Saude",
+     scene: "Andre Reboucas lets a CAT prowl the stone halls of his new Docas Dom Pedro II warehouse at the Saude."}
+  - {year: 1873, peg: comb, confidence: medium, source: "pt WP: Vila Isabel (1873)",
+     event: "Baron Drummond forms the Companhia Arquitetonica and the Vila Isabel tram company",
+     place: "Vila Isabel",
+     scene: "Baron Drummond runs a COMB through the street plan of his Companhia Arquitetonica in Vila Isabel."}
+  - {year: 1881, peg: foot, confidence: high, source: "pt WP: Ilha Fiscal (16 Nov 1881)",
+     event: "First stone of the customs post on the Ilha Fiscal",
+     place: "Ilha Fiscal",
+     scene: "A FOOT wades out to the Ilha dos Ratos and stamps the first stone of the Gothic customs post."}
+  - {year: 1885, peg: waffle, confidence: medium, source: "pt WP: Vila Isabel (1885)",
+     event: "Confianca Industrial textile mill is founded in Vila Isabel",
+     place: "Vila Isabel",
+     scene: "A WAFFLE iron presses the first cloth of the new Confianca Industrial mill in Vila Isabel."}
+  - {year: 1887, peg: fox, confidence: high, source: "von der Weid (ANPUH): October 1887",
+     event: "Companhia de Forca e Luz starts to sell electric light to shops and theatres",
+     place: "Rua do Ouvidor",
+     scene: "A FOX plugs a cable into the Forca e Luz power plant and lights the shops on Rua do Ouvidor."}
+
+  # society
+  - {year: 1808, peg: sofa, confidence: medium, source: "WP: History of Rio de Janeiro (evictions, 1808)",
+     event: "Court nobles take over residents' houses: the PR marks on the doors",
+     place: "Rua do Ouvidor",
+     scene: "Officers chalk 'PR' on every good house door, and a noble's SOFA moves in as the owners leave."}
+  - {year: 1808, peg: sofa, confidence: high, source: "pt WP: Gazeta do Rio de Janeiro (10 Sept 1808)",
+     event: "Gazeta do Rio de Janeiro, the first newspaper printed in Brazil, appears",
+     place: "Rua Direita",
+     scene: "Readers spread the first Gazeta do Rio de Janeiro on a SOFA in the Rua Direita cafes."}
+  - {year: 1809, peg: soap, confidence: high, source: "Redalyc study: resolution 3 May, alvara 13 May",
+     event: "Lagoa parish is created for the farms around the lagoon and Botafogo",
+     place: "Botafogo",
+     scene: "The bishop washes the new Lagoa parish font with a SOAP, and Botafogo's farms get their own parish."}
+  - {year: 1811, peg: tattoo, confidence: medium, source: "en WP: British Cemetery, Gamboa (first burial 1811)",
+     event: "British cemetery at the Gamboa receives its first burial",
+     place: "Gamboa",
+     scene: "A TATTOO of a Union Jack marks the first grave of the British cemetery on the Gamboa hillside."}
+  - {year: 1812, peg: tongue, confidence: medium, source: "pt WP: Escola Politecnica (move 1812)",
+     event: "Royal Military Academy moves to the Largo de Sao Francisco",
+     place: "Largo de Sao Francisco",
+     scene: "A TONGUE of cadets licks up the slope from the Casa do Trem to the new academy on the Largo de Sao Francisco."}
+  - {year: 1824, peg: hanger, confidence: medium, source: "search: fire 25 March 1824 (one source Sept)",
+     event: "Fire destroys the Sao Joao theatre",
+     place: "Praca Tiradentes",
+     scene: "A HANGER of burning scenery falls over the Rossio as fire destroys the Sao Joao theatre."}
+  - {year: 1827, peg: ink, confidence: medium, source: "WP: Timeline of Rio (Jornal do Commercio, 1827)",
+     event: "Jornal do Commercio starts publication",
+     place: "Rua do Ouvidor",
+     scene: "The printer spills an INK over the first sheet of the Jornal do Commercio on Rua do Ouvidor."}
+  - {year: 1834, peg: hammer, confidence: high, source: "Camara: Decreto n. 12, 9 August",
+     event: "Gloria parish is created",
+     place: "Gloria",
+     scene: "A HAMMER breaks the old parish line, and the Gloria hill gets its own parish."}
+  - {year: 1840, peg: horse, confidence: medium, source: "search: 20 Jan 1840 at Hotel Italia (other years in print)",
+     event: "First masked carnival ball at the Hotel Italia",
+     place: "Largo do Rossio",
+     scene: "A HORSE in a Venetian mask waltzes into the Hotel Italia at the first carnival masked ball."}
+  - {year: 1846, peg: roach, confidence: medium, source: "musicabrasilis: Paredes, 1846 (first parade uncertain)",
+     event: "Shoemaker Jose Nogueira de Azevedo Paredes beats big drums in the street: the Ze Pereira",
+     place: "Rua de Sao Jose",
+     scene: "A ROACH scuttles from shoemaker Paredes's bass drum as the first Ze Pereira booms down Rua de Sao Jose."}
+  - {year: 1848, peg: reef, confidence: high, source: "UFRJ music school; PUC-Rio (opened 1848)",
+     event: "Conservatorio de Musica opens under Francisco Manuel da Silva",
+     place: "Campo de Santana",
+     scene: "Francisco Manuel da Silva taps a coral REEF for silence and opens the Conservatorio de Musica."}
+  - {year: 1849, peg: rope, confidence: medium, source: "Scielo/Unigranrio: first cases December 1849, peak 1850",
+     event: "Yellow fever epidemic starts and kills thousands in the first months",
+     place: "Prainha",
+     scene: "A mosquito climbs down a ship's ROPE into the port, and the first great yellow fever epidemic starts."}
+  - {year: 1851, peg: wallet, confidence: high, source: "pt WP: Cemiterio de Sao Francisco Xavier (18 Oct 1851)",
+     event: "Sao Francisco Xavier cemetery opens at the Caju; church burials end",
+     place: "Caju",
+     scene: "A WALLET of keys opens the Caju cemetery gate, and the dead leave the church floors for good."}
+  - {year: 1851, peg: wallet, confidence: medium, source: "search: fire 9 Aug 1851",
+     event: "Fire destroys the Sao Pedro de Alcantara theatre",
+     place: "Praca Tiradentes",
+     scene: "Firemen pass a water WALLET along the line, but the Sao Pedro theatre burns down."}
+  - {year: 1852, peg: lion, confidence: high, source: "pt WP: Cemiterio de Sao Joao Batista (1852)",
+     event: "Sao Joao Batista cemetery opens in Botafogo",
+     place: "Botafogo",
+     scene: "A LION guards the gate of the new Sao Joao Batista cemetery under the Botafogo hills."}
+  - {year: 1854, peg: lawyer, confidence: high, source: "pt WP: Instituto Benjamin Constant (decree Sept, open Dec 1854)",
+     event: "Imperial Institute for Blind Boys opens, the first school for the blind in Latin America",
+     place: "Gamboa",
+     scene: "A LAWYER reads raised letters with blind boys in the new Imperial Institute for Blind Boys."}
+  - {year: 1854, peg: lawyer, confidence: medium, source: "ANPUH: Santo Antonio parish arose in 1854",
+     event: "Santo Antonio parish is created in the centre",
+     place: "Largo da Carioca",
+     scene: "A LAWYER draws the line of the new Santo Antonio parish around the convent hill."}
+  - {year: 1855, peg: lily, confidence: high, source: "pt WP: Carnaval do Rio (1855)",
+     event: "Congresso das Sumidades Carnavalescas holds the first carnival society parade",
+     place: "Rua do Ouvidor",
+     scene: "A LILY of paper flowers leads the Congresso das Sumidades Carnavalescas in the first great carnival parade."}
+  - {year: 1856, peg: leech, confidence: high, source: "pt WP: Corpo de Bombeiros RJ (1856)",
+     event: "Pedro II founds the fire brigade after the theatre fires",
+     place: "Praca da Aclamacao",
+     scene: "A LEECH sucks water from a fountain as the new fire brigade fights its first blaze."}
+  - {year: 1856, peg: leech, confidence: medium, source: "search: fire 26 Jan 1856",
+     event: "Sao Pedro theatre burns again during Joao Caetano's season",
+     place: "Praca Tiradentes",
+     scene: "A LEECH of flame clings to the rebuilt Sao Pedro theatre, and it burns again during Joao Caetano's season."}
+  - {year: 1856, peg: leech, confidence: high, source: "pt WP: Liceu de Artes e Oficios (1856)",
+     event: "Bethencourt da Silva founds the Liceu de Artes e Oficios, free night classes for craftsmen",
+     place: "Antiga Se",
+     scene: "Bethencourt da Silva pulls a LEECH off a slate, and free night classes begin for the city's craftsmen."}
+  - {year: 1856, peg: leech, confidence: unverified,
+     event: "Sao Cristovao parish is created",
+     place: "Sao Cristovao",
+     scene: "A LEECH drops into the font of the new Sao Cristovao parish church."}
+  - {year: 1857, peg: log, confidence: high, source: "pt WP: INES (26 Sept 1857)",
+     event: "Ernest Huet founds the Imperial Institute for the Deaf",
+     place: "Laranjeiras",
+     scene: "Ernest Huet signs the word LOG to deaf pupils in the new Imperial Institute for the Deaf."}
+  - {year: 1857, peg: log, confidence: high, source: "pt WP: Escola Politecnica (Praia Vermelha, 1857)",
+     event: "Army school of application moves to Praia Vermelha",
+     place: "Praia Vermelha",
+     scene: "Cadets roll a LOG up the beach and set up the army school at Praia Vermelha."}
+  - {year: 1858, peg: wolf, confidence: high, source: "pt WP: Escola Politecnica (Escola Central, 1858)",
+     event: "Military school of the Largo de Sao Francisco becomes the Escola Central",
+     place: "Largo de Sao Francisco",
+     scene: "A WOLF chases the soldiers out of the Largo de Sao Francisco school, now the Escola Central of engineering."}
+  - {year: 1865, peg: jelly, confidence: unverified,
+     event: "Espirito Santo parish is created in the Cidade Nova",
+     place: "Cidade Nova",
+     scene: "A JELLY shivers on the altar of the new Espirito Santo parish in the Cidade Nova."}
+  - {year: 1868, peg: chef, confidence: high, source: "Redalyc; UFRGS Movimento (Jockey Club, 1868)",
+     event: "Jockey Club is founded and races at the Prado Fluminense",
+     place: "Prado Fluminense",
+     scene: "A CHEF cooks a feast for the members of the new Jockey Club at the Prado Fluminense track."}
+  - {year: 1870, peg: goose, confidence: medium, source: "von der Weid (ANPUH): water shortage, 1870",
+     event: "Severe water shortage: cut forests dry up the springs",
+     place: "Largo da Carioca",
+     scene: "A GOOSE pecks at the dry Carioca fountain as felled forests leave the city without water."}
+  - {year: 1872, peg: coin, confidence: high, source: "pt WP: Vila Isabel (3 Jan 1872)",
+     event: "Baron Drummond founds Vila Isabel on the old imperial farm",
+     place: "Vila Isabel",
+     scene: "Baron Drummond drops a COIN on the old Macaco farm and founds the Vila Isabel neighbourhood."}
+  - {year: 1873, peg: comb, confidence: high, source: "Ruckert (Historiae); Martins: severe epidemic 1873",
+     event: "Severe yellow fever epidemic",
+     place: "Saude",
+     scene: "Yellow fever runs a COMB through the port streets, and the dead pile up in the Saude."}
+  - {year: 1873, peg: comb, confidence: high, source: "Camara: Decreto n. 2.335, 2 August",
+     event: "Engenho Novo parish is created from parts of Engenho Velho, Sao Cristovao and Inhauma",
+     place: "Engenho Novo",
+     scene: "A giant COMB rakes strips off three old parishes and piles them into the new Engenho Novo parish."}
+  - {year: 1874, peg: car, confidence: high, source: "pt WP: Escola Politecnica (25 April 1874)",
+     event: "Escola Central becomes the civil Escola Politecnica",
+     place: "Largo de Sao Francisco",
+     scene: "A civil engineer drives a CAR out of the old military school: it is now the Escola Politecnica."}
+  - {year: 1876, peg: cage, confidence: high, source: "Ruckert (Historiae); Martins: severe epidemic 1876",
+     event: "Worst yellow fever epidemic of the empire",
+     place: "Caju",
+     scene: "Yellow fever locks the city in a CAGE, and carts carry the dead to the Caju day and night."}
+  - {year: 1880, peg: vase, confidence: high, source: "WP pt: ISERJ (decree 6 Mar, opens 5 Apr)",
+     event: "Escola Normal da Corte, a training school for teachers, opens",
+     place: "Largo do Machado",
+     scene: "A VASE of chalk stands on each desk of the new Escola Normal da Corte."}
+  - {year: 1883, peg: foam, confidence: high, source: "Holloway (EIAL): 25 Oct 1883 (one source 23 Oct)",
+     event: "Journalist Apulco de Castro is murdered outside police headquarters",
+     place: "Rua do Lavradio",
+     scene: "Armed men drag Apulco de Castro from his cab, and his blood turns the gutter FOAM red outside police headquarters."}
+  - {year: 1885, peg: waffle, confidence: high, source: "WP pt: Derby Club (first meeting 2 Aug)",
+     event: "Derby Club holds its first race meeting at the Prado Itamaraty",
+     place: "Prado Itamaraty",
+     scene: "The starter drops a giant WAFFLE as his flag, and the Derby Club's first races begin at the Prado Itamaraty."}
+  - {year: 1888, peg: fife, confidence: high, source: "Moraes (Rev. Arquivo Geral da Cidade): 13 May 1888",
+     event: "Crowds fill the Largo do Paco and the Rua do Ouvidor to cheer abolition",
+     place: "Largo do Paco",
+     scene: "A FIFE band plays on the Largo do Paco, and the crowd dances down the Rua do Ouvidor for abolition."}
+  - {year: 1888, peg: fife, confidence: medium, source: "Moraes (Rev. Arquivo Geral da Cidade): May 1888",
+     event: "The city's press holds days of abolition festivities: parades, races and literary matinees",
+     place: "Rua do Ouvidor",
+     scene: "Newspapermen play the FIFE at the head of the press parades, races and matinees for abolition."}
+  - {year: 1888, peg: fife, confidence: medium, source: "WP: Black Guard; ANPUH (9 July 1888)",
+     event: "Black Guard of freedmen forms to defend Princess Isabel",
+     place: "Rua do Ouvidor",
+     scene: "Freedmen tune a FIFE for Princess Isabel and swear to defend her: the Black Guard forms."}
+
+world_refs:
+  - {year: 1808, event: "Portuguese court lands in Rio de Janeiro", cell: latin_america_politics_1800_1945}
+  - {year: 1808, event: "First Banco do Brasil founded", cell: latin_america_economy_1800_1945}
+  - {year: 1808, event: "Botanical garden founded at the Lagoa", cell: latin_america_science_1800_1945}
+  - {year: 1808, event: "School of Anatomy, Surgery and Medicine founded", cell: latin_america_science_1800_1945}
+  - {year: 1810, event: "Royal Military Academy founded", cell: latin_america_science_1800_1945}
+  - {year: 1816, event: "French Artistic Mission arrives", cell: latin_america_arts_1800_1945}
+  - {year: 1817, event: "Spix and Martius arrive in Rio", cell: latin_america_science_1800_1945}
+  - {year: 1818, event: "Royal Museum founded, later the National Museum", cell: latin_america_science_1800_1945}
+  - {year: 1819, event: "Christ Church, the first Anglican church, is organized", cell: latin_america_religion_1800_1945}
+  - {year: 1822, event: "Day of I Stay (Dia do Fico) at the Paco", cell: latin_america_politics_1800_1945}
+  - {year: 1826, event: "Imperial Academy of Fine Arts opens", cell: latin_america_arts_1800_1945}
+  - {year: 1827, event: "Pedro I decrees the observatory, later the National Observatory", cell: latin_america_science_1800_1945}
+  - {year: 1829, event: "First Banco do Brasil closes", cell: latin_america_economy_1800_1945}
+  - {year: 1831, event: "Francisco Manuel da Silva's hymn is first played", cell: latin_america_arts_1800_1945}
+  - {year: 1837, event: "Colegio Pedro II founded", cell: latin_america_society_1800_1945}
+  - {year: 1838, event: "Martins Pena's O juiz de paz da roca premieres", cell: latin_america_arts_1800_1945}
+  - {year: 1840, event: "Abbot Compte shows the daguerreotype to Pedro II", cell: latin_america_science_1800_1945}
+  - {year: 1844, event: "Macedo's A Moreninha (set on Paqueta)", cell: latin_america_arts_1800_1945}
+  - {year: 1852, event: "Memorias de um sargento de milicias begins as a serial", cell: latin_america_arts_1800_1945}
+  - {year: 1852, event: "First electric telegraph line in Brazil", cell: latin_america_science_1800_1945}
+  - {year: 1855, event: "Cholera reaches Rio", cell: latin_america_society_1800_1945}
+  - {year: 1857, event: "Alencar's O demonio familiar is staged", cell: latin_america_arts_1800_1945}
+  - {year: 1857, event: "Submarine telegraph cable across Guanabara Bay", cell: latin_america_science_1800_1945}
+  - {year: 1858, event: "Kalley founds the Igreja Evangelica Fluminense", cell: latin_america_religion_1800_1945}
+  - {year: 1861, event: "Carlos Gomes's A noite do castelo premieres", cell: latin_america_arts_1800_1945}
+  - {year: 1862, event: "First Presbyterian church in Brazil organized in Rio", cell: latin_america_religion_1800_1945}
+  - {year: 1864, event: "Simonton starts the Imprensa Evangelica", cell: latin_america_religion_1800_1945}
+  - {year: 1871, event: "Pedro Americo shows Batalha de Campo Grande", cell: latin_america_arts_1800_1945}
+  - {year: 1872, event: "Machado de Assis publishes Ressurreicao", cell: latin_america_arts_1800_1945}
+  - {year: 1872, event: "First national census", cell: latin_america_society_1800_1945}
+  - {year: 1875, event: "Maua bank fails", cell: latin_america_economy_1800_1945}
+  - {year: 1875, event: "Alencar publishes Senhora", cell: latin_america_arts_1800_1945}
+  - {year: 1877, event: "First telephones installed in Brazil", cell: latin_america_science_1800_1945}
+  - {year: 1879, event: "Batalha do Avai shown at the Academy exhibition", cell: latin_america_arts_1800_1945}
+  - {year: 1879, event: "Batalha dos Guararapes shown at the Academy Salon", cell: latin_america_arts_1800_1945}
+  - {year: 1880, event: "Nabuco founds the Brazilian Anti-Slavery Society", cell: latin_america_society_1800_1945}
+  - {year: 1881, event: "Positivist Church of Brazil organized", cell: latin_america_religion_1800_1945}
+  - {year: 1881, event: "Machado publishes Memorias postumas de Bras Cubas", cell: latin_america_arts_1800_1945}
+  - {year: 1883, event: "Abolitionist Confederation formed", cell: latin_america_society_1800_1945}
+  - {year: 1884, event: "Brazilian Spiritist Federation founded", cell: latin_america_religion_1800_1945}
+  - {year: 1888, event: "Raul Pompeia publishes O Ateneu", cell: latin_america_arts_1800_1945}
+
+out_refs:
+  - {year: 1808, event: "Prince John opens Brazil's ports (decreed at Salvador)", reason: "national trade law"}
+  - {year: 1810, event: "Strangford treaties with Britain", reason: "treaty"}
+  - {year: 1815, event: "United Kingdom of Portugal, Brazil and the Algarves", reason: "national act"}
+  - {year: 1816, event: "Queen Maria I dies in the Carmo convent", reason: "royal death"}
+  - {year: 1817, event: "Archduchess Leopoldina lands to marry Prince Pedro", reason: "royal marriage"}
+  - {year: 1818, event: "Acclamation of John VI at the Paco", reason: "accession"}
+  - {year: 1821, event: "John VI sails back to Portugal", reason: "royal departure"}
+  - {year: 1822, event: "Pedro I is acclaimed at the Campo de Santana and crowned", reason: "accession and coronation"}
+  - {year: 1823, event: "Constituent assembly meets at the Cadeia Velha and is dissolved", reason: "national assembly"}
+  - {year: 1824, event: "Imperial constitution", reason: "national law"}
+  - {year: 1826, event: "Treaty with Britain to end the slave trade", reason: "treaty"}
+  - {year: 1831, event: "Pedro I abdicates at the Quinta da Boa Vista", reason: "abdication"}
+  - {year: 1831, event: "Feijo law bans the slave trade", reason: "national law"}
+  - {year: 1834, event: "Additional Act creates provincial assemblies", reason: "national law"}
+  - {year: 1840, event: "Pedro II is declared of age", reason: "accession"}
+  - {year: 1841, event: "Pedro II is crowned", reason: "coronation"}
+  - {year: 1843, event: "Pedro II marries Teresa Cristina", reason: "imperial marriage"}
+  - {year: 1850, event: "Eusebio de Queiros law ends the slave trade", reason: "national law"}
+  - {year: 1850, event: "Junta de Higiene Publica created", reason: "national health board"}
+  - {year: 1871, event: "Rio Branco law of the free womb", reason: "national law"}
+  - {year: 1874, event: "Bishop Vital is tried in the capital", reason: "national court case"}
+  - {year: 1879, event: "Leoncio de Carvalho decree opens higher education to women", reason: "national decree"}
+  - {year: 1885, event: "Sexagenarian law", reason: "national law"}
+  - {year: 1888, event: "Golden Law signed by Princess Isabel at the Paco", reason: "national law"}
