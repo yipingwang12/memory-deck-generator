@@ -503,7 +503,7 @@ Córdoba (the Umayyads), Patna (the Mauryas and Guptas), Guangzhou (Nanyue, Sout
 (the Western Roman court 286–402, the Visconti and Sforza dukes). The EU institutions in Brussels and
 Luxembourg: acts for the Union OUT, their buildings and summits held in the city IN.
 
-### Group D eras (PROPOSED by Claude 2026-12-03, not approved)
+### Group D eras (proposed by Claude 2026-12-03, approved by the user 2026-12-19)
 
 Budgets as before: first era 25–35 searches, later eras 45. 24 cities, 131 eras.
 
@@ -4238,3 +4238,282 @@ Phillip Island and Gippsland are OUT. Region: oceania.
 
 Expected cards are a guide, not a target. Melbourne was a colonial and state capital and, from 1901 to 1927, the
 federal seat: acts of those governments are OUT; Kulin dates before 1835 are thin and often `years_ago`.
+
+### Warsaw (2026-12-19)
+
+Area: the capital city as decided: the Old Town and the Royal Castle, the New Town, Krakowskie Przedmieście and
+the Royal Route, Praga on the right bank, Wilanów, Łazienki, Ujazdów, Żoliborz with the Citadel, Wola,
+Muranów with the ghetto, Mokotów, Ochota, Śródmieście, Bielany, Okęcie airport, the Vistula bridges. Modlin,
+Grodzisk, Pruszków camp (Dulag 121) and Treblinka are OUT (deportations from the city are IN, the camp is OUT).
+Region: eastern_europe.
+
+- Dates: early Warsaw is thin; the first mention (c. 1300/1313), the Masovian dukes' castle and town rights
+  (before 1300, by tradition) are `disputed` where sources differ. Edge events: Sigismund III's court moves from
+  Kraków (1596, the move runs to 1611: card the year the source gives); the third partition (1795) and the
+  Prussians take the city (January 1796); the Germans enter (5 August 1915); the siege and surrender (27–28
+  September 1939); the liberation (17 January 1945); the round table (February–April 1989) and the first freely
+  chosen mayor (1990).
+- The OUT rule covers each court and government seated in the city: the Masovian dukes' acts for the duchy, the
+  royal court and the Sejm of the Commonwealth (from 1596; elections at Wola are IN as city events), the Duchy of
+  Warsaw and Congress Poland governments, the Second Republic, the communist state and the Third Republic: laws
+  for the nation (the 3 May Constitution's text, land reform), wars fought elsewhere, national elections. The
+  Sejm's buildings, the royal elections held at Wola, the 3 May 1791 vote in the Castle (a scene in the city),
+  palaces, churches, bridges, the university, city laws and fires are IN. Partition rulers (Prussia 1796–1806,
+  Russia 1815–1915): their acts in the city (the Citadel, the closure of the university) are IN.
+- Main stage (IN as cards): the Swedish sieges (1655–1656), the Kościuszko Uprising in the city (April 1794) and
+  the Praga massacre (4 November 1794), the November Uprising night (29 November 1830) and the fall (September
+  1831), the 1861 shootings and the 1863 uprising in the city, the 1905 revolution and the Grzybów protest, the
+  1920 Battle of Warsaw (Radzymin, Ossów), Narutowicz's assassination at the Zachęta (16 December 1922), the May
+  Coup (1926), the 1939 siege, the ghetto (1940) and the Great Deportation (1942), the Ghetto Uprising (19 April
+  1943), the Warsaw Uprising (1 August 1944) and the Wola massacre, the planned razing, Gomułka's speech at
+  Parade Square (24 October 1956), March 1968 at the university, John Paul II's mass at Victory Square (2 June
+  1979), the round table (1989), the 2010 mourning at the Presidential Palace, Euro 2012, the 2015–2023 street
+  protests (the black protests 2016, the October 2020 strike).
+- International congresses and games held in the area are IN as city events (the Warsaw Pact signing (1955),
+  the 1955 World Youth Festival, the UN climate conference COP19 (2013), the 2016 NATO summit; Frontex seated in the city from 2005).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1596` | Bródno and Jazdów, the first mention, the Masovian dukes' castle, St John's, the town walls and the New Town (1408), the Masovian line ends and the crown takes Warsaw (1526), Anna Jagiellon, the Sejm at Warsaw from 1569, the Warsaw Confederation (1573) and the royal elections at Wola, the first bridge (1573) | 30 | ~60 |
+| `1596_1794` | the court moves, the Sigismund column (1644), the Swedish sieges, Wilanów (1677), the Saxon kings and the Saxon axis, the Załuski library (1747), the Collegium Nobilium (1740), Stanisław August's Łazienki and the Castle, the National Theatre (1765), the 3 May 1791 vote, the 1794 rising and the Praga massacre | 45 | ~140 |
+| `1795_1914` | the Prussian city, the Duchy of Warsaw (1807), Congress Poland, the university (1816), the Grand Theatre (1833), the November Uprising, the Citadel (1832–1834), the Warsaw–Vienna railway (1845), the 1861 shootings and 1863, Lindley's waterworks (1880s), the trams (1866/1908), the Poniatowski bridge, the 1905 revolution, Marie Curie's birth (1867) | 45 | ~170 |
+| `1915_1938` | the German occupation, the university reopens (1915), Greater Warsaw (1916), 11 November 1918, the 1920 battle, Narutowicz, the May Coup, Okęcie airport (1934), the Prudential building, Starzyński mayor (1934), the Polish Radio, the cross-city line (1933), Piłsudski's funeral | 45 | ~150 |
+| `1939_1945` | the siege and surrender, the occupation and the street round-ups, Palmiry, the ghetto and its deportations, the Ghetto Uprising, Pawiak, the Warsaw Uprising and its massacres, the capitulation (2 October 1944), the razing, liberation | 45 | ~140 |
+| `1946_1989` | the Bureau for Reconstruction, the MDM and the Old Town rebuilt (1953), the Palace of Culture (1955), the 1955 festival, October 1956, March 1968, the Castle rebuilt (1971–1984), the Łazienkowska route, the 1979 mass, martial law in the city (1981), Popiełuszko's murder (1984), the round table | 45 | ~150 |
+| `1990_present` | the Stock Exchange in the old party building (1991), the metro (1995), the Warsaw Uprising Museum (2004), POLIN (2013), the Copernicus Science Centre (2010), the National Stadium and Euro 2012, the 2010 mourning, the 2016 NATO summit, the black protests, the women's strike (2020), Ukrainian refugees (2022), the metro's second line, Varso Tower (2022) | 45 | ~180 |
+
+Expected cards are a guide, not a target. Warsaw is the seat of the Commonwealth's court and of every Polish
+state since: the world grid holds the partitions, the uprisings as national events, the war and 1989; the
+city cards are the streets, the buildings, the risings and the massacres.
+
+### Santiago (2026-12-19)
+
+Area: Greater Santiago as decided: the 32 communes of Santiago province (Santiago centre with the Plaza de Armas,
+La Moneda, Santa Lucía hill, San Cristóbal hill, Providencia, Las Condes, Ñuñoa, Vitacura, Maipú, Pudahuel,
+La Florida, Recoleta, Estación Central, Quinta Normal) + Puente Alto and San Bernardo; the Mapocho river, the
+airport. Valparaíso, Viña del Mar, Rancagua and the Cajón del Maipo are OUT.
+Region: latin_america.
+
+- Dates: before 1541 there is the Inca outpost (the Mapocho valley, Huelén hill, the Cerro El Plomo child
+  burial, c. 1500, `disputed`) and Picunche settlement: mark round dates `disputed` or `years_ago`. Edge events:
+  Valdivia founds the city (12 February 1541) and Michimalonco's raid (11 September 1541); the junta (18
+  September 1810); the civil war and the battles of Concón and Placilla (August 1891, OUT: Valparaíso; Santiago's
+  looting after Placilla is IN); the coup and the bombing of La Moneda (11 September 1973); Aylwin's inauguration
+  (11 March 1990, Congress sits at Valparaíso: the La Moneda arrival is the city card).
+- The OUT rule covers each government seated in the city: the Spanish governors and the Audiencia (from 1609),
+  the juntas, the republic's presidents and ministries; Congress at Santiago to 1973 and at Valparaíso from 1990:
+  national laws, constitutions, plebiscites as national acts, wars fought elsewhere (the War of the Pacific).
+  Votes held in the city are not cards unless the city is the stage (a rally, a riot). Buildings, the
+  university, the cathedral, earthquakes, fires, the canals, city works and city laws are IN.
+- Main stage (IN as cards): the 1541 raid, the earthquakes (1575, 1647, 1730, 1822, 1906, 1985, 2010), the
+  Cabildo abierto (1810), the Battle of Maipú (5 April 1818), the Cerro Santa Lucía works (1872), the Church of
+  the Company fire (8 December 1863), the 1891 looting, the 1905 Red Week, the Seguro Obrero massacre (1938),
+  the 1957 riots, the La Moneda bombing (1973), the National Stadium as a camp, the 1983–1986 protest days (the 1986 attack on Pinochet is in the Cajón del Maipo: OUT), the 1987 papal visit, the 2011 student protests, the estallido social (18 October 2019) and the Plaza Italia
+  protests, the metro station fires (2019).
+- International congresses and games held in the area are IN as city events (the 1962 World Cup final at the
+  National Stadium, CEPAL/ECLAC seated in Vitacura from 1948/1966, UNCTAD III (1972), the 2004 APEC summit, the
+  2014 South American Games, the 2023 Pan American Games, the 2015 Copa América final).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1541` | the Mapocho valley's first peoples, the Picunche, the Inca road and outpost, Huelén hill, Quilicura, the Cerro El Plomo child, Almagro's march (1536, OUT unless in the valley) | 25 | ~20 |
+| `1541_1809` | the founding and the grid, Michimalonco's raid, Inés de Suárez, the cathedral (from 1561), the 1575 and 1647 earthquakes, the Audiencia (1609), San Francisco church (1586), the Tajamares of the Mapocho (1792), the Real Universidad de San Felipe (1747), the Casa de Moneda (1805, Toesca), the Cal y Canto bridge (1782) | 45 | ~90 |
+| `1810_1890` | the junta, Rancagua and the reconquest (1814, the city occupied), Chacabuco and the entry (1817), Maipú (1818), the University of Chile (1842), the Instituto Nacional (1813), the Municipal Theatre (1857), the Company fire (1863), the railway to Valparaíso (1863), Vicuña Mackenna's Santa Lucía (1872), the Mapocho canalised (1888), the Central Station | 45 | ~140 |
+| `1891_1972` | the civil war and the looting, the electric trams (1900), the Red Week (1905), the 1906 quake, the centenary works (1910: the Fine Arts Museum, the Mapocho station), the Seguro Obrero massacre (1938), the National Stadium (1938), the 1957 riots, the 1962 World Cup, the Torre Entel (1974: next era), UNCTAD III and the Gabriela Mistral building (1972), the metro begins (1969) | 45 | ~170 |
+| `1973_1989` | the coup and La Moneda, the stadium camps and Villa Grimaldi, the metro line 1 opens (1975), the papal visit (1987), the 1985 earthquake, the protest days (1983–1986), Rodrigo Rojas burned (1986), the 1988 rally for the No | 45 | ~110 |
+| `1990_present` | Aylwin at the National Stadium, the Costanera Norte, the Transantiago (2007), the 2010 earthquake, the Gran Torre Costanera (2014), the 2011 student marches, the estallido and Plaza Italia (2019), the 2023 Pan American Games, the new airport terminal (2022), the 2024 fires (Viña: OUT) | 45 | ~160 |
+
+Expected cards are a guide, not a target. Santiago has been the seat of every Chilean government; the world grid
+holds independence, Allende, the coup and the transition as national events. The pre-1541 era is thin.
+
+### Kuala Lumpur (2026-12-19)
+
+Area: the Federal Territory of Kuala Lumpur (the confluence of the Klang and Gombak with Masjid Jamek, Merdeka
+Square and the Sultan Abdul Samad building, Petaling Street, Chow Kit, Kampung Baru, Brickfields, Bukit Bintang,
+Sentul, Bangsar, Setapak, Cheras, the KLCC with the Petronas towers, Lake Gardens, Sungai Besi airport) +
+Putrajaya + the Batu Caves. Klang, Petaling Jaya, Shah Alam, KLIA at Sepang and Genting are OUT.
+Region: southeast_asia.
+
+- Dates: before 1857 the valley is thin (Orang Asli settlement, Ampang tin before 1857 by some accounts):
+  `disputed` where sources differ. Edge events: Raja Abdullah's miners reach Ampang (1857); the FMS capital
+  (1 July 1896); Merdeka at the Stadium Merdeka (31 August 1957); the Petronas towers finished (1998, opened
+  1999) and the 1998 Reformasi protests; the Commonwealth Games (September 1998).
+- The OUT rule covers each government seated in the city: the Selangor state government (from 1880), the FMS
+  Resident-General, the Malayan Union and Federation, the Malaysian federal government and Parliament, the
+  King's palace (Istana Negara), and Putrajaya's ministries (from 1999): national laws, elections, the
+  emergency as a national act, wars fought elsewhere. Buildings, mosques, temples, floods, fires, riots, the
+  railway, city works and the federal territory's own acts (1974) are IN.
+- Main stage (IN as cards): the Selangor civil war in the valley (1867–1873) and Yap Ah Loy, the 1881 fire and
+  flood, the 1926 flood, the Japanese entry (11 January 1942) and the occupation, the Merdeka declaration at the
+  Stadium Merdeka (1957), Malaysia Day at the stadium (16 September 1963), the 13 May 1969 riots, the 1971 flood,
+  the 1975 Japanese Red Army AIA siege, the 1998 Reformasi protests, the Bersih rallies (2007, 2011, 2012, 2015,
+  2016), the 2018 night of the election, the 2020–2021 lockdowns.
+- International congresses and games held in the area are IN as city events (the 1998 Commonwealth Games, the
+  SEA Games (1965, 1971, 1977, 1989, 2001, 2017), the ASEAN summits of 1977, 1997, 2005, 2015, 2025, the 2003 OIC
+  summit at Putrajaya, the 1975 Hockey World Cup, the F1 races at Sepang are OUT).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1857` | the Orang Asli, the Batu Caves' prehistoric finds, the Gombak and Klang valleys, the Bugis and Mandailing traders, early tin at Ampang (by some accounts) | 25 | ~12 |
+| `1857_1895` | Ampang tin and the founding, Yap Ah Loy as Kapitan (1868), the civil war battles in the town (1872–1873), the Selangor capital moves from Klang (1880), Swettenham's brick rule after the 1881 fire, the railway to Klang (1886), the Sri Mahamariamman temple (1873), the Sultan Abdul Samad building (1894–1897), the Batu Caves temple (1891), Lake Gardens (1888) | 45 | ~80 |
+| `1896_1956` | the FMS capital, Masjid Jamek (1909), the railway station (1910), the Selangor Club, the 1926 flood, the Japanese occupation, the 1945 return, the Emergency in the city (the Briggs new villages at Jinjang), the Merdeka stadium's building | 45 | ~110 |
+| `1957_1997` | Merdeka, the Masjid Negara (1965), Parliament House (1963), Malaysia Day, 13 May 1969, the 1971 flood, the Federal Territory (1974), the AIA siege (1975), the Maybank tower (1988), KL Tower begins, the LRT (1996), Putrajaya begins (1995) | 45 | ~110 |
+| `1998_present` | the Petronas towers and the Commonwealth Games, Reformasi, KL Sentral (2001), the government moves to Putrajaya (1999), the monorail (2003), the Bersih rallies, the MRT (2016/17), Exchange 106 (2019), Merdeka 118 (2023), the 2025 ASEAN summit, Jalan Masjid India sinkhole (2024) | 45 | ~120 |
+
+Expected cards are a guide, not a target. Kuala Lumpur is a young city (1857); the world grid holds Merdeka,
+Malaysia and 1969 as national events; the pre-1857 era is very thin.
+
+### Dubai (2026-12-19)
+
+Area: the Dubai emirate as decided (Deira, Bur Dubai with Al Fahidi and Shindagha, the Creek, Jumeirah, Al Barsha,
+Downtown with the Burj Khalifa, Dubai Marina, the Palm Jumeirah, Jebel Ali, Al Maktoum airport, Dubai airport,
+the inland sites Saruq al-Hadid and Al Sufouh). Hatta, Sharjah, Abu Dhabi and the other emirates are OUT.
+Region: west_asia.
+
+- Dates: archaeology (Saruq al-Hadid iron working, c. 1300 BCE, Al Sufouh Umm an-Nar tomb, Jumeirah's Abbasid
+  site): `years_ago` or `disputed` per the policy. The 1095 Al-Bakri mention and Balbi's 1580 "Dibei" are
+  traditional first mentions: card with the source's year. Edge events: the Al Bu Falasah settle Bur Dubai
+  under Maktoum bin Butti (1833); the first oil export from Fateh (1969) and the oil find (1966); 2000.
+- The OUT rule covers the ruler's court and the UAE federal government acts: the 1820 General Maritime Treaty and
+  the 1853 and 1892 treaties (signed with the sheikhs, OUT unless signed in Dubai), the UAE formation (2 December
+  1971, signed at Union House in Jumeirah: card the signing as a city event), federal laws, the oil
+  concessions as legal acts. The ruler's palaces, the Creek dredging, the souks, the airport, the port, hotels,
+  free zones, city laws and Dubai-emirate laws for the city are IN (Dubai is a city-emirate: its own acts IN).
+- Main stage (IN as cards): the 1841 smallpox exodus to Deira, the 1894 Deira fire, the 1903 free-port move
+  (Lingeh traders arrive), the 1929 coup attempt, the 1938 Majlis movement, the 1940 Deira–Bur Dubai fighting,
+  the 1961 MV Dara sinking (off Dubai), hijacked airliners that landed at Dubai airport (only with a source's date),
+  the 2010 Mabhouh assassination at a hotel, the 2009 debt crisis, the 2024 floods.
+- International congresses and games held in the area are IN as city events (Expo 2020 held 2021–2022, COP28
+  (2023), the Dubai Airshow, the World Cup horse race (1996), the Dubai Desert Classic, the IMF/World Bank
+  meetings (2003), the World Government Summit).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1833` | Saruq al-Hadid, Al Sufouh, Jumeirah's Abbasid town, the first mentions, the pearling village, the Portuguese and Balbi, the Bani Yas dependency of Abu Dhabi, the 1820 treaty (OUT) | 30 | ~25 |
+| `1833_1965` | the Maktoum settle, the 1841 move to Deira, the Al Fahidi fort, Lingeh traders (1902–1904), Bastakiya, the pearling collapse (1930s), the Majlis (1938), the first school Al Ahmadiya (1912), the airstrip (1937 flying boats, airport 1960), the Creek dredging (1959), Al Maktoum bridge (1963), electricity (1961), Sheikh Rashid's rule (1958) | 45 | ~100 |
+| `1966_1999` | oil found (1966), Port Rashid (1972), the Union House signing (1971), the World Trade Centre (1979), Jebel Ali port and free zone (1979/1985), Emirates airline (1985), the Dubai Shopping Festival (1996), the Dubai World Cup (1996), Burj al-Arab (1999), the Shindagha tunnel (1975) | 45 | ~90 |
+| `2000_present` | Internet City (2000), the Palm (2001), freehold property (2002), the Mall of the Emirates, the Dubai Mall, the debt crisis (2009), the Burj Khalifa (2010), the metro (2009), Al Maktoum airport (2010), Mabhouh (2010), the Museum of the Future (2022), Expo 2020, COP28, the 2024 floods, the Blue Line | 45 | ~140 |
+
+Expected cards are a guide, not a target. Dubai is a city-emirate: the ruler's acts for Dubai are city events;
+the UAE federal acts are OUT. The early eras are thin; do not pad.
+
+### Riyadh (2026-12-19)
+
+Area: Riyadh city (the old walled town with the Masmak fort and the Hukm palace, Al-Bathaa, Murabba with the
+Murabba palace, Olaya, the Diplomatic Quarter, King Khalid airport, Wadi Hanifa) + Diriyah (at-Turaif, al-Bujairi).
+Al-Kharj, Durma and the Najd towns beyond are OUT.
+Region: west_asia.
+
+- Dates: Hajr al-Yamama (the pre-Islamic and early Islamic town on the site), the Banu Hanifa: `disputed`
+  where sources differ. Diriyah's founding by Mani al-Muraydi (1446/1447) is traditional: `disputed`. Hijri
+  dates convert per source. Edge events: the Diriyah pact of Muhammad ibn Saud and Muhammad ibn Abd al-Wahhab
+  (1744/1745); the fall of Diriyah to Ibrahim Pasha (September 1818); the Rashidi capture (1891); Ibn Saud
+  storms the Masmak (15 January 1902); the ministries move from Jeddah and Mecca (from 1953, finished 1980s).
+- The OUT rule covers each court and government seated in the area: the First and Second Saudi states' imams
+  (Diriyah, then Riyadh from 1824), the Rashidi governors, Ibn Saud's court and the Kingdom (from 1932), its
+  ministries and the Shura council: royal decrees for the realm, national wars and treaties, oil policy,
+  the Basic Law. Palaces, mosques, the walls, the Masmak, schools, the university, hospitals, city plans and
+  city works are IN. The Diriyah state's acts at Diriyah are IN (city-state rule); its wars beyond Najd OUT.
+- Main stage (IN as cards): Ibrahim Pasha's siege of Diriyah (1818), Turki ibn Abdullah takes Riyadh (1824),
+  the Masmak raid (1902),  the 1995 car bombing at the US
+  military mission, the May 2003 compound bombings, the November 2003 Muhaya bombing, the 2004 attacks, the 2017
+  Ritz-Carlton detentions (as a city event: unsure, list), the Houthi missiles on Riyadh (2017–2022).
+- International congresses and games held in the area are IN as city events (the GCC summits held in Riyadh,
+  the 2017 Arab Islamic American summit, the 2020 G20 summit (virtual: OUT), the Future Investment Initiative
+  (2017), Riyadh Season (2019), the 2034 World Cup award (OUT until played), Expo 2030 award (OUT), the 2024
+  COP16 desertification conference, the 2025 Esports World Cup).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1744` | Hajr al-Yamama, the Banu Hanifa, Musaylima and the Ridda wars (Yamama: check the place), the Ukhaidirids, the town of Riyadh named, Diriyah founded, at-Turaif | 25 | ~20 |
+| `1744_1901` | the pact, the Diriyah state at at-Turaif, the Wahhabi mosques, the siege and fall of Diriyah (1818), Riyadh as capital (1824), the Imam Turki mosque, the Masmak (c. 1865), the Rashidi capture (1891) and the Saud exile | 45 | ~60 |
+| `1902_1952` | the Masmak raid, the walls rebuilt, the Murabba palace (1937), the first cars and the telephone, the Kingdom proclaimed (1932, OUT), the Riyadh–Dammam railway (1951) | 45 | ~60 |
+| `1953_present` | the ministries move, the walls pulled down (1950s), King Saud University (1957), the Doxiadis master plan (1971), the TV tower, the Diplomatic Quarter (1975–), King Khalid airport (1983), the Kingdom Centre (2002), the Faisaliyah (2000), the 1995 and 2003 bombings, at-Turaif on the UNESCO list (2010), KAFD, the women's driving ban lifted (2018, national: OUT), the Riyadh Metro (2024–2025), Riyadh Season, the Mukaab plan | 45 | ~150 |
+
+Expected cards are a guide, not a target. Riyadh and Diriyah have been the seat of every Saudi state: the world
+grid holds the states' rise and fall; the city cards are Diriyah, the Masmak, the city's growth and the attacks.
+
+### Dhaka (2026-12-19)
+
+Area: Dhaka district (Old Dhaka with Sadarghat, Lalbagh fort, the Bara Katra and Chhota Katra, Armanitola,
+Shankhari Bazar, Ahsan Manzil, Dhakeshwari temple, Ramna and the Suhrawardy Udyan, Shahbag, the university,
+Dhanmondi, Tejgaon, Mirpur, Gulshan, Motijheel, Sher-e-Bangla Nagar with the parliament, the Buriganga) + Savar
+(the National Martyrs' Memorial, Rana Plaza) + Sonargaon (Panam Nagar, Goaldi mosque). Narayanganj city,
+Gazipur's Tongi and Ashulia's factories (unless in Savar upazila) are OUT.
+Region: south_asia.
+
+- Dates: early Dhaka is thin (the Sena, Dhakeshwari by tradition, the 1457 Binat Bibi mosque inscription).
+  Sonargaon dates (the Bengal sultans' mint town, Ibn Battuta 1346, Isa Khan) are IN as Sonargaon cards.
+  Hijri and Bengali-era dates convert per source. Edge events: Islam Khan makes Dhaka the Mughal capital
+  (Jahangirnagar, 1608/1610: card the year the source gives, `disputed` if they differ); the capital moves to
+  Murshidabad (1704/1717); the diwani (1765); the partition capital of Eastern Bengal and Assam (16 October
+  1905) and its annulment (1911/1912); Pakistan (14 August 1947); the 26 March 1971 declaration and the
+  surrender at the Racecourse (16 December 1971).
+- The OUT rule covers each court and government seated in the city: the Mughal subahdars at Dhaka (1610–1717:
+  their acts in the city IN, their wars elsewhere OUT), the Naib Nazims, the 1905–1911 provincial government,
+  East Pakistan's government (1947–1971), the Bangladesh state (from 1971): national laws, elections,
+  constitutions, wars fought elsewhere. Forts, mosques, katras, the university, the parliament building, floods,
+  fires, collapses, riots, city works and city laws are IN.
+- Main stage (IN as cards): the Mughal Lalbagh fort, the 1857 Lalbagh mutiny and the hanging at Bahadur Shah
+  Park, the 1906 Muslim League founding at Ahsan Manzil, the Language Movement shootings (21 February 1952), the
+  1969 uprising, 7 March 1971 speech at the Racecourse, Operation Searchlight (25–26 March 1971), the
+  intellectuals' killing (14 December 1971), the surrender (16 December 1971), the 15 August 1975 assassination
+  at Dhanmondi 32, the 3 November 1975 jail killings, the 1990 uprising, the 2004 grenade attack, the 2009 BDR
+  mutiny at Pilkhana, the 2010 Nimtali fire, the 2013 Shahbag protests and Rana Plaza (24 April 2013), the 2016
+  Holey Artisan attack, the 2019 Chawkbazar fire, the July 2024 uprising and Hasina's flight (5 August 2024),
+  the 2025 Milestone school plane crash.
+- International congresses and games held in the area are IN as city events (the 1985 SAARC founding summit,
+  the 2011 Cricket World Cup opening, the South Asian Games 1985, 1993, 2010; the 2014 World T20).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1608` | Wari-Bateshwar (OUT: Narsingdi), the Senas and Dhakeshwari, Sonargaon as the sultans' capital, Ibn Battuta, the Binat Bibi mosque (1457), the Goaldi mosque (1519), Isa Khan and the Baro-Bhuiyans at Sonargaon, Panam | 30 | ~40 |
+| `1608_1764` | Islam Khan and Jahangirnagar, the Bara Katra (1644), Shah Shuja, Mir Jumla, Shaista Khan and the Lalbagh fort (1678), Pari Bibi's tomb (1684), the Chhota Katra (1663), the Armenian church (1781: next era), the capital moves to Murshidabad, the Dutch, French and English factories | 45 | ~80 |
+| `1765_1904` | the diwani, the muslin trade's collapse, the Armenian church (1781), Ahsan Manzil (1872), the 1857 mutiny, Dhaka College (1841), the municipality (1864), the 1888 tornado, the 1897 earthquake, the Northbrook Hall (1880), the first waterworks (1878), the railway (1885) | 45 | ~90 |
+| `1905_1946` | the partition capital, Curzon Hall (1904), the Muslim League (1906), the annulment, the University of Dhaka (1921), the Dhaka radio (1939), the 1926 and 1941 riots, the 1946 riots | 45 | ~80 |
+| `1947_1970` | East Pakistan's capital, the Language Movement (1948, 1952), the Shaheed Minar, the 1964 riots, the 1969 uprising, the parliament complex begun (Kahn, 1961), the Agartala case, the 1970 election rallies | 45 | ~90 |
+| `1971_present` | the March 1971 events, Operation Searchlight, the surrender, the Savar memorial (1982), the 1975 killings, the 1988 and 1998 floods, the parliament finished (1982), the 2004 grenade, Pilkhana, Nimtali, Rana Plaza, Shahbag, Holey Artisan, Padma Bridge (OUT: Munshiganj), the metro (2022), the elevated expressway (2023), the July 2024 uprising | 45 | ~200 |
+
+Expected cards are a guide, not a target. Dhaka was the Mughal capital of Bengal (1610–1717), a provincial
+capital, then the capital of East Pakistan and Bangladesh: the world grid holds partition, the Language
+Movement as a national event, 1971 and 2024; the OUT rule takes the governments.
+
+### Patna (2026-12-19)
+
+Area: Patna district (Pataliputra at Kumhrar and Bulandi Bagh, Agam Kuan, Patna Sahib/Patna City, Danapur, the
+Golghar, Bankipur, Gandhi Maidan, the Ganges ghats, Phulwari Sharif, Khuda Bakhsh library) + Vaishali (the
+Ashoka pillar at Kolhua, the relic stupa, Basarh) + Nalanda (the Mahavihara at Bargaon). Rajgir, Bodh Gaya,
+Hajipur town (unless in Vaishali's Basarh site area) and Sonepur are OUT.
+Region: south_asia.
+
+- Dates: Pataliputra's founding by Ajatashatru (Pataligrama fort, c. 490 BCE) and Udayin's move of the capital
+  (c. 460 BCE), the Buddha at Vaishali, the Second Buddhist Council at Vaishali (c. 383 BCE): `disputed`.
+  Megasthenes' visit (c. 302 BCE), the Third Council at Pataliputra (c. 250 BCE) and Nalanda's founding (c. 427
+  CE, Kumaragupta) carry source years. Edge events: Pushyamitra kills Brihadratha (185 BCE); Sher Shah's
+  refounding fort (1541); the Battle of Buxar (1764, OUT: Buxar) and the diwani (1765); Bihar and Orissa
+  province (22 March 1912); independence (1947).
+- The OUT rule covers each court seated in the area: the Magadha kings at Pataliputra (the Nandas, the
+  Mauryas, the Shungas, the Guptas when there), the Mughal governors of Bihar (Azimabad), the provincial and
+  state governments of Bihar (from 1912): imperial edicts as policy, wars fought elsewhere, laws for the realm
+  or state. Palaces, stupas, the Mahavihara, gurdwaras, mosques, the Golghar, councils, massacres, floods,
+  fires, riots and city works are IN.
+- Main stage (IN as cards): the Third Buddhist Council (c. 250 BCE), the Kharavela raid on Magadha (c. 2nd
+  century BCE, `disputed`), the Yavana raid, Faxian's stay (c. 405), Xuanzang at Nalanda (637), Nalanda's
+  destruction by Bakhtiyar Khalji (c. 1193/1200), Guru Gobind Singh's birth (1666), the 1763 Patna massacre,
+  the 1857 hanging of Pir Ali, the 1942 Quit India shootings at the Secretariat (the seven martyrs, 11 August
+  1942), the 1974 JP movement and the Gandhi Maidan rally, the 1975 flood, the 2013 Gandhi Maidan bombings,
+  the 2014 Dussehra stampede.
+- International congresses and games held in the area are IN as city events (Nalanda University reopened
+  (2014) and its campus (2024); Bihar's Kabaddi World Cup 2025 at Rajgir is OUT).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre185bce` | Chirand (OUT: Saran), Pataligrama, the Buddha at Vaishali and Pataligrama, Ajatashatru's fort, the Licchavis of Vaishali, the Second Council, the capital moves, the Nandas, Chandragupta, Megasthenes' city, Kumhrar's pillared hall, Ashoka and the Third Council, the Vaishali pillar | 35 | ~45 |
+| `185bce_1540` | Pushyamitra, the Yavana raid, the Kushans, the Guptas' Pataliputra, Faxian, Nalanda's founding and growth, Xuanzang and Yijing, the Palas, Nalanda's sack, the Patna region under the Delhi sultans, the Bengal sultans' Bihar | 45 | ~60 |
+| `1541_1764` | Sher Shah's fort and the Sher Shah Suri mosque (1545), Akbar's siege of Patna (1574), Azimabad (1704), Harmandir Patna Sahib, Guru Tegh Bahadur, the Dutch and English factories, the Patna massacre (1763), the Maratha raids (1742–1748) | 45 | ~60 |
+| `1765_1911` | the diwani, the Golghar (1786), the Patna Collectorate, Patna College (1863), the Khuda Bakhsh library (1891), the 1857 events, the railway (1862), the Patna School of painting, the 1897 plague, the Bankipur growth | 45 | ~80 |
+| `1912_1946` | the provincial capital, the High Court (1916), the Patna University (1917), Patna Museum (1917), the 1934 earthquake, the Secretariat (1917), the Quit India martyrs (1942), the 1946 riots | 45 | ~70 |
+| `1947_present` | the martyrs' memorial (1956), the Mahatma Gandhi Setu (1982), the 1974 JP movement, the 1975 flood, the Gandhi Maidan bombings (2013), Nalanda on the UNESCO list (2016), the Bihar Museum (2015), the 2014 stampede, Nalanda University's new campus (2024), the Patna Metro (2025) | 45 | ~110 |
+
+Expected cards are a guide, not a target. Pataliputra was the seat of the Magadha empires; the world grid holds
+the Mauryas and Guptas: the OUT rule takes their policy, the city keeps its halls, councils and sacks.
