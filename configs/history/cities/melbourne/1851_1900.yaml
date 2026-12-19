@@ -1,0 +1,932 @@
+# City: Melbourne x 1851 to 1900 (the gold rush city, separation, the University and the Public Library, the first
+# railways, the MCG and the first football, the eight-hour day, Burke and Wills, the Melbourne Cup, the Kelly hanging,
+# the exhibitions and the Exhibition Building, the cable trams, the land boom and the bank crash, the Heidelberg School,
+# the MMBW sewerage, Parliament House and the cathedrals). DRAFT 2026-12-18.
+# Area: Greater Melbourne, all 31 LGAs (Hoddle Grid, Carlton, Fitzroy, Collingwood, Richmond, St Kilda, Williamstown,
+# Port Melbourne, Footscray, Heidelberg, Coburg with Pentridge, Sunbury, Werribee, the Dandenongs, the Mornington
+# Peninsula with Point Nepean and Portsea, Healesville with Coranderrk). Geelong, Queenscliff, Ballarat and Bendigo are OUT.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"). Colony-wide acts of the Colony of
+# Victoria -> out_refs. World-grid events -> world_refs (oceania cells, world cell year).
+# Edge: separation (1 July 1851) and the gold news are world_refs here; all of 1851 is in this era; the federal
+# parliament in the Exhibition Building (May 1901) belongs to the next era.
+# Dates: memory pass + web check (35 searches; wikipedia.org pages read as raw text one at a time; no unauthorised
+# book copies). Main sources: WP (Timeline of Melbourne history, History of Melbourne, the year pages "18xx in
+# Australia", Railways in Melbourne, Trams in Melbourne, the former LGA pages, and the single articles named in each
+# source field), MCG history timeline (mcg.org.au), SLV, ADB, RBA, PROV, Melbourne Water, APH, VHD.
+# A work -> its first public appearance (opening, premiere, unveiling). A phase -> its start.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1852, peg: lion, confidence: high, source: "SLV Ergo: Prison hulks",
+     event: "Colonial government buys the ship President and makes it a prison hulk off Williamstown",
+     place: "Hobsons Bay off Williamstown",
+     scene: "A chained LION paces the deck of the President, the first floating prison moored off Williamstown."}
+  - {year: 1853, peg: llama, confidence: high, source: "SLV Ergo: Prison hulks",
+     event: "Prison hulks Deborah, Success and Sacramento join the President off Williamstown",
+     place: "Hobsons Bay off Williamstown",
+     scene: "A LLAMA swims out towing three more ships, Deborah, Success and Sacramento, to make a floating gaol fleet."}
+  - {year: 1854, peg: lawyer, confidence: high, source: "WP: Melbourne Town Hall",
+     event: "First Melbourne Town Hall is completed at Swanston and Collins Streets",
+     scene: "A LAWYER nails the last plank on the first town hall at the corner of Swanston and Collins Streets."}
+  - {year: 1854, peg: lawyer, confidence: high, source: "WP: Old Melbourne Gaol",
+     event: "New bluestone wing of the Melbourne Gaol is completed behind its own wall",
+     place: "Russell Street",
+     scene: "A LAWYER locks the first prisoner into the new bluestone wing of the Melbourne Gaol on Russell Street."}
+  - {year: 1855, peg: lily, confidence: high, source: "WP: City of Collingwood (24 April)",
+     event: "Richmond and Collingwood split from the City of Melbourne as municipal districts",
+     scene: "A giant LILY splits in two, one flower for Richmond and one for Collingwood, and both leave the city council."}
+  - {year: 1855, peg: lily, confidence: high, source: "WP: City of Prahran (24 April)",
+     event: "Prahran becomes a municipal district",
+     scene: "Prahran ratepayers plant a LILY on Chapel Street as the badge of their new municipal district."}
+  - {year: 1855, peg: lily, confidence: high, source: "WP: City of St Kilda (24 April)",
+     event: "St Kilda becomes a municipal district",
+     scene: "A LILY floats onto St Kilda beach carrying the charter of the new St Kilda municipal district."}
+  - {year: 1855, peg: lily, confidence: high, source: "WP: City of South Melbourne (26 May)",
+     event: "Emerald Hill, later South Melbourne, becomes a borough",
+     place: "Emerald Hill",
+     scene: "An emerald-green LILY grows on top of Emerald Hill and proclaims the hill a borough."}
+  - {year: 1855, peg: lily, confidence: high, source: "WP: Eureka Rebellion (treason trials, Melbourne)",
+     event: "Eureka treason trials in the Supreme Court: juries acquit all thirteen rebels, and crowds carry them through the streets",
+     place: "Supreme Court, Melbourne",
+     scene: "Ten thousand Melburnians throw a LILY to each acquitted Eureka rebel and chair John Joseph through the streets."}
+  - {year: 1856, peg: leech, confidence: high, source: "WP: City of Williamstown (14 March)",
+     event: "Williamstown becomes a borough",
+     scene: "A LEECH clings to the Williamstown pier and sucks the port free from Melbourne's rule as a new borough."}
+  - {year: 1856, peg: leech, confidence: high, source: "WP: Parliament House, Melbourne (25 Nov)",
+     event: "First stage of Parliament House on Spring Street opens with the two chambers",
+     place: "Spring Street",
+     scene: "A LEECH the size of a bench takes the first seat in the new chambers of Parliament House on Spring Street."}
+  - {year: 1856, peg: leech, confidence: medium, source: "WP: Victoria Barracks, Melbourne",
+     event: "Soldiers of the 40th Regiment start to build Victoria Barracks on St Kilda Road",
+     scene: "Redcoat soldiers of the 40th Regiment use a LEECH as mortar to lay the first bluestone of Victoria Barracks."}
+  - {year: 1857, peg: log, confidence: high, source: "WP: City of Brunswick (29 Sept)",
+     event: "Brunswick is proclaimed a municipal district",
+     scene: "Brunswick quarrymen roll a bluestone LOG down Sydney Road to mark their new municipal district."}
+  - {year: 1858, peg: wolf, confidence: high, source: "WP: City of Fitzroy (10 Sept)",
+     event: "Fitzroy separates from the City of Melbourne and becomes a municipality",
+     scene: "A WOLF bites through the boundary rope on Victoria Parade and runs off with Fitzroy as its own municipality."}
+  - {year: 1859, peg: elbow, confidence: high, source: "WP: City of Brighton (18 Jan)",
+     event: "Brighton becomes a borough",
+     scene: "Brighton's bathers push an ELBOW into the bay and shove their seaside village out as a borough."}
+  - {year: 1859, peg: elbow, confidence: high, source: "WP: City of Footscray (10 June)",
+     event: "Footscray becomes a municipality",
+     scene: "A Footscray ferryman rows across the Maribyrnong with one ELBOW and carries the new municipal seal."}
+  - {year: 1859, peg: elbow, confidence: high, source: "WP: City of Melbourne (Hotham, 30 Sept)",
+     event: "Hotham, later North Melbourne, becomes a municipality",
+     place: "Hotham (North Melbourne)",
+     scene: "A huge ELBOW nudges Hotham hill away from the city map and it becomes its own municipality."}
+  - {year: 1860, peg: cheese, confidence: medium, source: "WP: 1859 Victorian colonial election (28 Aug)",
+     event: "Land Convention crowd fills the yard of Parliament House as members debate the Land Bill",
+     place: "Parliament House, Spring Street",
+     scene: "An angry crowd hurls hard CHEESE rounds at the windows of Parliament House while members debate the Land Bill."}
+  - {year: 1860, peg: cheese, confidence: high, source: "WP: Parliament House, Melbourne",
+     event: "Parliament House library and eastern wing are completed",
+     scene: "Librarians stack books on a giant CHEESE wheel in the newly finished library wing of Parliament House."}
+  - {year: 1860, peg: cheese, confidence: high, source: "WP: Old Melbourne Gaol",
+     event: "Melbourne Gaol gets its north wing with an entrance, central hall and chapel",
+     scene: "Prisoners carve a CHEESE into the shape of the new chapel in the north wing of the Melbourne Gaol."}
+  - {year: 1860, peg: cheese, confidence: high, source: "WP: City of Hawthorn (27 July)",
+     event: "Hawthorn becomes a municipal district",
+     scene: "A CHEESE rolls across the Yarra at Hawthorn and stamps the charter of the new municipal district."}
+  - {year: 1860, peg: cheese, confidence: high, source: "WP: City of Kew (19 Dec)",
+     event: "Kew becomes a municipal district",
+     scene: "Kew's gentlemen cut a CHEESE in their hilltop paddock to toast Kew's own municipal district."}
+  - {year: 1860, peg: cheese, confidence: high, source: "WP: Port Melbourne",
+     event: "Sandridge, later Port Melbourne, becomes a borough",
+     place: "Sandridge (Port Melbourne)",
+     scene: "Sandridge wharf labourers unload a crate of CHEESE stamped with the seal of their new borough."}
+  - {year: 1861, peg: jet, confidence: high, source: "WP: City of Essendon (27 Dec)",
+     event: "Essendon becomes a borough",
+     scene: "A JET lands on Mount Alexander Road and delivers Essendon its borough charter."}
+  - {year: 1861, peg: jet, confidence: medium, source: "WP: Fort Gellibrand",
+     event: "Battery at Point Gellibrand, Williamstown, mounts a heavy muzzle-loading gun",
+     place: "Point Gellibrand, Williamstown",
+     scene: "A heavy gun at Point Gellibrand fires a JET of smoke across the mouth of the Yarra to guard the port."}
+  - {year: 1862, peg: chain, confidence: high, source: "WP: Old Treasury Building, Melbourne",
+     event: "J. J. Clark's Treasury Building on Spring Street is completed",
+     scene: "A gold CHAIN drags the last gold bar into the vaults under J. J. Clark's new Treasury Building."}
+  - {year: 1864, peg: cherry, confidence: high, source: "WP: Old Melbourne Gaol",
+     event: "Melbourne Gaol perimeter wall is complete and dominates the skyline",
+     scene: "A guard on the new Melbourne Gaol wall spits CHERRY stones down onto Russell Street."}
+  - {year: 1865, peg: jelly, confidence: high, source: "WP: CSS Shenandoah (25 Jan to 18 Feb)",
+     event: "Confederate raider Shenandoah refits at Williamstown and recruits crew",
+     place: "Williamstown",
+     scene: "Confederate sailors trade JELLY for new recruits while the raider Shenandoah sits on the Williamstown slip."}
+  - {year: 1867, peg: jockey, confidence: medium, source: "WP: GPO Melbourne (completed 1867)",
+     event: "General Post Office at Bourke and Elizabeth Streets is completed",
+     scene: "A JOCKEY gallops the first mail bags up the steps of the new General Post Office on Bourke Street."}
+  - {year: 1867, peg: jockey, confidence: medium, source: "SLV blog: first royal visit (28 Nov)",
+     event: "Free Banquet riot: a huge crowd storms the food tables when the prince does not come",
+     place: "Richmond Paddock, Yarra Park",
+     scene: "A JOCKEY leads tens of thousands over the barriers to grab the free food and wine at Richmond Paddock."}
+  - {year: 1870, peg: goose, confidence: high, source: "WP: Melbourne Town Hall (11 Aug)",
+     event: "New Melbourne Town Hall opens with a ball",
+     scene: "A GOOSE in a ball gown waltzes across the floor at the opening ball of the new Melbourne Town Hall."}
+  - {year: 1871, peg: cat, confidence: high, source: "HMVS Cerberus page (9 April)",
+     event: "Monitor HMVS Cerberus arrives in Hobsons Bay to guard the port",
+     scene: "A black CAT rides on the gun turret of the ironclad Cerberus as it steams into Hobsons Bay."}
+  - {year: 1876, peg: cage, confidence: high, source: "WP: Government House, Melbourne",
+     event: "Government House in the Kings Domain opens",
+     scene: "The governor moves into the new Government House carrying his parrot in a gilded CAGE."}
+  - {year: 1878, peg: cave, confidence: medium, source: "WP: 1878 in Australia (20 May)",
+     event: "A thousand unemployed men march up Collins Street and demand relief work",
+     scene: "Unemployed men march out of a CAVE of poverty and up Collins Street to demand work."}
+  - {year: 1879, peg: cowboy, confidence: high, source: "WP: Parliament House, Melbourne",
+     event: "Great Hall and vestibule of Parliament House are completed",
+     scene: "A COWBOY rides his horse through the new vestibule and into the Great Hall of Parliament House."}
+  - {year: 1883, peg: foam, confidence: high, source: "WP: City of Northcote (25 May)",
+     event: "Northcote separates and becomes a borough",
+     scene: "Northcote ratepayers spray FOAM over the Merri Creek bridge to toast their new borough."}
+  - {year: 1883, peg: foam, confidence: high, source: "WP: Trams in Melbourne (10 Oct)",
+     event: "Tramway Act sets up a trust of twelve councils and gives the cable tram franchise to one company",
+     scene: "Twelve councillors shake on the cable tram deal over beer FOAM and form the Melbourne Tramway Trust."}
+  - {year: 1885, peg: waffle, confidence: high, source: "SLV Ergo: Prison hulks",
+     event: "Government orders the five prison hulks broken up",
+     scene: "Workmen break the old prison hulks into planks as thin as a WAFFLE on the Williamstown shore."}
+  - {year: 1886, peg: fish, confidence: medium, source: "WP: Fort Nepean",
+     event: "Gun batteries are installed at Fort Nepean on Point Nepean",
+     place: "Point Nepean",
+     scene: "A giant FISH is hauled out of the Rip and rammed into a new gun at Fort Nepean."}
+  - {year: 1887, peg: fox, confidence: medium, source: "WP: Melbourne Town Hall",
+     event: "Melbourne Town Hall is completed",
+     scene: "A FOX climbs the clock tower and sets the last stone on the finished Melbourne Town Hall."}
+  - {year: 1887, peg: fox, confidence: high, source: "WP: General Post Office, Melbourne",
+     event: "Peter Kerr's additions to the General Post Office are completed",
+     scene: "A FOX posts itself through the slot of the new upper floors that Peter Kerr adds to the General Post Office."}
+  - {year: 1890, peg: bees, confidence: medium, source: "ADB: Price, Thomas Caradoc",
+     event: "Colonel Tom Price tells mounted riflemen to fire low before the maritime strike rally",
+     scene: "Colonel Tom Price orders his riflemen to fire low, and a swarm of BEES knocks their rifles to the ground."}
+  - {year: 1891, peg: boot, confidence: high, source: "WP: Melbourne and Metropolitan Board of Works",
+     event: "Melbourne and Metropolitan Board of Works is set up for water and sewerage",
+     scene: "The new Board of Works kicks a muddy BOOT into the cesspit and promises Melbourne a sewer."}
+  - {year: 1891, peg: boot, confidence: medium, source: "WP: Parliament House, Melbourne (1881 to 1891)",
+     event: "West front and steps of Parliament House are completed",
+     scene: "A giant BOOT climbs the new front steps of Parliament House on Spring Street."}
+  - {year: 1898, peg: beehive, confidence: high, source: "APH: Constitutional conventions (Jan to Mar)",
+     event: "Federal Convention holds its final session at Parliament House and finishes the draft constitution",
+     scene: "Delegates seal the draft constitution in a BEEHIVE on the table of Parliament House, Spring Street."}
+  - {year: 1899, peg: pipe, confidence: medium, source: "WP: 1899 in Australia (22 Jan)",
+     event: "Premiers of the six colonies meet in Melbourne and agree changes to the federal constitution",
+     scene: "Six premiers pass one PIPE around a Melbourne table and agree the last changes to the constitution."}
+  # science
+  - {year: 1851, peg: wallet, confidence: high, source: "PROV/eMelbourne: Benevolent Asylum (27 Nov)",
+     event: "Melbourne Benevolent Asylum opens in North Melbourne for the old and destitute",
+     scene: "A widow finds an empty WALLET in her apron as she enters the new Benevolent Asylum in North Melbourne."}
+  - {year: 1852, peg: lion, confidence: medium, source: "WP: Timeline of Melbourne history",
+     event: "City's first gas works opens",
+     scene: "A LION breathes gas into the first gasholder of Melbourne's new gas works."}
+  - {year: 1852, peg: lion, confidence: high, source: "WP: Point Nepean Quarantine Station",
+     event: "Quarantine station opens at Point Nepean after the fever ship Ticonderoga arrives",
+     place: "Point Nepean",
+     scene: "A sick LION is carried off the fever ship Ticonderoga into the first quarantine tents at Point Nepean."}
+  - {year: 1853, peg: llama, confidence: high, source: "WP: Yan Yean Reservoir (20 Dec)",
+     event: "La Trobe turns the first sod of the Yan Yean reservoir",
+     place: "Yan Yean",
+     scene: "La Trobe harnesses a LLAMA to a plough and turns the first sod of the Yan Yean dam."}
+  - {year: 1856, peg: leech, confidence: high, source: "WP: Royal Women's Hospital (19 Aug)",
+     event: "Lying-in hospital for poor mothers, later the Royal Women's Hospital, opens on Eastern Hill",
+     scene: "Doctors Tracy and Maund throw away the LEECH jar as they open a lying-in hospital for poor mothers."}
+  - {year: 1857, peg: log, confidence: high, source: "WP: Railways in Melbourne (13 May)",
+     event: "Railway from the city terminus to St Kilda opens",
+     scene: "A steam engine pushes a beach LOG all the way from Flinders Street to the new St Kilda station."}
+  - {year: 1857, peg: log, confidence: high, source: "WP: Railways in Melbourne",
+     event: "Geelong and Melbourne Railway opens the first country line, through Werribee to Newport",
+     place: "Werribee and Newport",
+     scene: "A country train carries a eucalyptus LOG from Geelong across the Werribee plains to Newport."}
+  - {year: 1857, peg: log, confidence: high, source: "WP: Yan Yean Reservoir (31 Dec)",
+     event: "Yan Yean water reaches the city, then the largest artificial reservoir in the world",
+     scene: "On New Year's Eve a hollow LOG pipe gushes Yan Yean water into Melbourne's street fountains."}
+  - {year: 1857, peg: log, confidence: medium, source: "WP: Timeline of Melbourne history",
+     event: "City streets are first lit by gas lamps",
+     scene: "A lamplighter sets a burning LOG to the first gas lamp in Collins Street."}
+  - {year: 1857, peg: log, confidence: high, source: "WP: Melbourne Zoo (October)",
+     event: "Zoological Society of Victoria is formed to bring in animals and plants",
+     scene: "Founders of the Zoological Society meet on a LOG and plan to bring foreign animals to Victoria."}
+  - {year: 1858, peg: wolf, confidence: high, source: "WP: 1858 in Australia (22 May)",
+     event: "Telegraph line from Melbourne to Adelaide opens to the public",
+     scene: "A WOLF howls a message down the new telegraph wire from Melbourne to Adelaide."}
+  - {year: 1858, peg: wolf, confidence: high, source: "WP: 1858 in Australia (28 Oct)",
+     event: "Telegraph line from Melbourne to Sydney opens to the public",
+     scene: "A WOLF chews through the ribbon and the first public telegram runs north from Melbourne to Sydney."}
+  - {year: 1859, peg: elbow, confidence: high, source: "WP: Railways in Melbourne",
+     event: "Government railway opens to Williamstown, and Spencer Street station opens",
+     place: "Spencer Street station",
+     scene: "A porter jams his ELBOW into the doors of the first train out of the new Spencer Street station."}
+  - {year: 1859, peg: elbow, confidence: high, source: "MCG timeline (8 Feb); WP Railways",
+     event: "Railway from Princes Bridge station through Richmond Paddock to South Yarra and Prahran opens",
+     place: "Princes Bridge station",
+     scene: "A fireman shovels coal with his ELBOW as the first train leaves Princes Bridge station for South Yarra."}
+  - {year: 1859, peg: elbow, confidence: high, source: "WP: Railways in Melbourne",
+     event: "Railway from Footscray to Sunbury opens",
+     place: "Sunbury",
+     scene: "The first train to Sunbury rounds the curve with the driver's ELBOW out of the cab window."}
+  - {year: 1859, peg: elbow, confidence: high, source: "WP: Cape Schanck Lighthouse",
+     event: "Cape Schanck Lighthouse is built on the Mornington Peninsula",
+     place: "Cape Schanck",
+     scene: "The keeper of Cape Schanck lighthouse polishes the new lamp with his ELBOW for the first night."}
+  - {year: 1860, peg: cheese, confidence: high, source: "WP: Railways in Melbourne",
+     event: "Railway from North Melbourne to Essendon opens",
+     scene: "The first Essendon train carries a giant CHEESE out through Kensington and Moonee Ponds."}
+  - {year: 1861, peg: jet, confidence: high, source: "WP: Railways in Melbourne",
+     event: "Railway branch from Newmarket to Flemington Racecourse opens",
+     place: "Flemington Racecourse",
+     scene: "A steam JET hisses as racegoers step off the first train at Flemington Racecourse station."}
+  - {year: 1861, peg: jet, confidence: high, source: "WP: Railways in Melbourne",
+     event: "Railway from Richmond to Burnley and Hawthorn opens",
+     scene: "A JET of steam scatters the cows in Burnley as the first train runs from Richmond to Hawthorn."}
+  - {year: 1861, peg: jet, confidence: high, source: "WP: Hawthorn Bridge",
+     event: "Iron Hawthorn Bridge over the Yarra is completed",
+     scene: "A JET of floodwater shoots under the new iron Hawthorn Bridge between Bridge Road and Burwood Road."}
+  - {year: 1862, peg: chain, confidence: high, source: "WP: Melbourne Zoo (6 Oct)",
+     event: "Melbourne Zoo opens in Royal Park",
+     scene: "Keepers lead the first animals on a CHAIN through the gates of the new zoo in Royal Park."}
+  - {year: 1863, peg: gem, confidence: high, source: "WP: Royal Victorian Eye and Ear Hospital",
+     event: "Andrew Sexton Gray opens the Eye and Ear Infirmary",
+     scene: "Andrew Sexton Gray takes a sparkling GEM out of a patient's eye at his new Eye and Ear Infirmary."}
+  - {year: 1863, peg: gem, confidence: medium, source: "WP: Timeline of Melbourne history",
+     event: "Batman's Hill is cut down to make room for the railway yards",
+     place: "Batman's Hill, Spencer Street",
+     scene: "Navvies dig away Batman's Hill for the railway yards and find a GEM in the last spadeful."}
+  - {year: 1865, peg: jelly, confidence: medium, source: "WP: Flinders Street railway station",
+     event: "Railway is extended under Swanston Street to join Flinders Street and Princes Bridge",
+     scene: "Trains slide like JELLY through the new cutting under Swanston Street from Princes Bridge to Flinders Street."}
+  - {year: 1869, peg: ship, confidence: medium, source: "PROV/eMelbourne: Prince Henry's Hospital",
+     event: "Homoeopathic dispensary opens in Collins Street, later Prince Henry's Hospital",
+     scene: "A tiny SHIP in a bottle holds the diluted medicine at the new homoeopathic dispensary in Collins Street."}
+  - {year: 1870, peg: goose, confidence: high, source: "WP: Royal Children's Hospital",
+     event: "Doctors Singleton and Smith found the Children's Hospital",
+     scene: "Doctors Singleton and Smith rock a sick child to sleep on a GOOSE-feather pillow in the first Children's Hospital."}
+  - {year: 1871, peg: cat, confidence: high, source: "WP: 1871 in Australia (5 May)",
+     event: "Alfred Hospital opens beside the Yarra",
+     scene: "A ward CAT greets the first patients when the Alfred Hospital opens on Commercial Road."}
+  - {year: 1871, peg: cat, confidence: high, source: "WP: Kew Asylum",
+     event: "Kew Lunatic Asylum, later Willsmere, opens",
+     place: "Kew",
+     scene: "A black CAT watches from the twin towers as Kew Asylum receives its first patients."}
+  - {year: 1878, peg: cave, confidence: medium, source: "WP: 1878 in Australia (8 Jan)",
+     event: "Telephone is used for the first time in Australia, in Melbourne",
+     scene: "A voice booms from a CAVE through the first telephone line in Melbourne."}
+  - {year: 1879, peg: cowboy, confidence: high, source: "WP: Flinders Street railway station",
+     event: "Street-level track along Flinders Street links Spencer Street and Flinders Street stations",
+     scene: "A COWBOY drives a night goods train along Flinders Street between the two city stations."}
+  - {year: 1879, peg: cowboy, confidence: medium, source: "WP: Railways in Melbourne",
+     event: "Gippsland railway opens from South Yarra through Caulfield and Oakleigh",
+     scene: "A COWBOY herds cattle onto the first Gippsland train at Caulfield."}
+  - {year: 1879, peg: cowboy, confidence: medium, source: "WP: 1879 in Australia (14 April)",
+     event: "First parachute descent in Australia when a balloon bursts over the Agricultural Showgrounds",
+     scene: "A COWBOY lassoes the balloonist as he floats down on the first parachute over the showgrounds."}
+  - {year: 1880, peg: vase, confidence: high, source: "WP: Melbourne Telephone Exchange Co (Aug)",
+     event: "First telephone exchange in Australia opens in Collins Street",
+     scene: "An operator plugs the first subscriber's line into a VASE-shaped switchboard in Collins Street."}
+  - {year: 1880, peg: vase, confidence: high, source: "WP: Field Naturalists Club of Victoria (May)",
+     event: "Field Naturalists Club of Victoria is founded",
+     scene: "Field naturalists pin their first beetles and orchids in a VASE at the club's first meeting."}
+  - {year: 1881, peg: foot, confidence: high, source: "WP: Railways in Melbourne",
+     event: "Railway opens from Caulfield to Mordialloc",
+     scene: "A bather's FOOT steps off the first train at Mordialloc beside the bay."}
+  - {year: 1882, peg: oven, confidence: high, source: "WP: Railways in Melbourne",
+     event: "Railway reaches Frankston",
+     scene: "Frankston bakers send fresh bread from the OVEN to meet the first train at the new terminus."}
+  - {year: 1882, peg: oven, confidence: medium, source: "WP: Timeline of Melbourne history",
+     event: "Railway opens east through Camberwell to Box Hill",
+     scene: "A red-hot engine like an OVEN steams up the hill past Camberwell to Box Hill on the new line."}
+  - {year: 1882, peg: oven, confidence: high, source: "WP: Austin Hospital",
+     event: "Elizabeth Austin founds the Austin Hospital for Incurables at Heidelberg",
+     scene: "Elizabeth Austin opens the OVEN door to warm the first ward of her Hospital for Incurables at Heidelberg."}
+  - {year: 1883, peg: foam, confidence: high, source: "WP: Yarra Falls; Timeline",
+     event: "Yarra Falls are blown up to stop floods and open the river to ships",
+     place: "Queens Bridge site",
+     scene: "Dynamite blows the Yarra Falls into white FOAM and opens the river to ships."}
+  - {year: 1884, peg: fairy, confidence: high, source: "WP: Railways in Melbourne",
+     event: "Railway opens from the city to Coburg",
+     scene: "A FAIRY waves the flag for the first train from Spencer Street to Coburg."}
+  - {year: 1884, peg: fairy, confidence: high, source: "WP: Trams in Melbourne (20 Dec)",
+     event: "First horse tram runs from Fairfield station to a land estate in Thornbury",
+     scene: "A FAIRY rides the first horse tram from Fairfield station to the land sale at Thornbury."}
+  - {year: 1885, peg: waffle, confidence: high, source: "WP: Melbourne cable tramway system (11 Nov)",
+     event: "First cable tram line opens from Spencer Street to Richmond",
+     scene: "The first cable tram grips a cable that runs like a WAFFLE iron under Flinders Street to Richmond."}
+  - {year: 1885, peg: waffle, confidence: medium, source: "WP: Yan Yean Reservoir",
+     event: "Toorourrong Reservoir is finished and feeds Yan Yean by an aqueduct",
+     place: "Toorourrong",
+     scene: "Mountain water runs through a WAFFLE-shaped channel from Toorourrong into the Yan Yean."}
+  - {year: 1886, peg: fish, confidence: high, source: "WP: Coode Canal; Melbourne Harbor Trust",
+     event: "Coode Canal is cut to straighten the lower Yarra for ships",
+     place: "Coode Island",
+     scene: "A whale-sized FISH swims straight up the new Coode Canal instead of the old loop of the Yarra."}
+  - {year: 1888, peg: fife, confidence: high, source: "WP: 1888 in Australia (4 Oct)",
+     event: "New stone Princes Bridge opens over the Yarra",
+     scene: "A FIFE band marches across the new Princes Bridge on its opening day."}
+  - {year: 1888, peg: fife, confidence: high, source: "WP: Sandridge Bridge",
+     event: "Iron Sandridge railway bridge over the Yarra is completed",
+     scene: "A train driver plays a FIFE as his engine crosses the new iron Sandridge Bridge to Port Melbourne."}
+  - {year: 1888, peg: fife, confidence: high, source: "WP: MMBW (royal commission)",
+     event: "Royal commission into public health asks for a sewerage system for Melbourne",
+     scene: "Commissioners hold their noses and play a mournful FIFE over the open drains of Marvellous Smellbourne."}
+  - {year: 1889, peg: fob, confidence: high, source: "WP: Queens Bridge (Melbourne)",
+     event: "Iron Queens Bridge opens and replaces the timber bridge at the falls",
+     scene: "A gentleman drops his watch FOB through the girders of the new iron Queens Bridge."}
+  - {year: 1889, peg: fob, confidence: high, source: "WP: Trams in Melbourne",
+     event: "First electric tram in Australia runs from Box Hill to Doncaster",
+     place: "Box Hill",
+     scene: "Sparks from the overhead wire weld a passenger's FOB to the seat of the first electric tram to Doncaster."}
+  - {year: 1889, peg: fob, confidence: high, source: "Eng. journal via search; Austral Otis",
+     event: "Hydraulic Power Company starts to pump water under pressure to drive city lifts",
+     scene: "A lift rises in Collins Street as water pressure pushes it up, and a clerk checks his FOB for the time."}
+  - {year: 1889, peg: fob, confidence: medium, source: "WP: Railways in Melbourne",
+     event: "Flinders Street Viaduct joins the two city railway stations",
+     scene: "A guard swings his watch FOB as the first train crosses the new viaduct from Spencer Street to Flinders Street."}
+  - {year: 1890, peg: bees, confidence: high, source: "WP: Trams in Melbourne (18 Feb)",
+     event: "Cable tram opens from Clifton Hill to Northcote",
+     scene: "BEES swarm around the grip car of the first cable tram from Clifton Hill to Northcote."}
+  - {year: 1891, peg: boot, confidence: high, source: "Melbourne Water (Feb)",
+     event: "Watts River aqueduct, later the Maroondah system, brings mountain water to Melbourne",
+     scene: "A giant BOOT stands in the Watts River aqueduct and the water flows over it all the way to Preston."}
+  - {year: 1892, peg: piano, confidence: high, source: "WP: MMBW (Thwaites)",
+     event: "Board of Works starts to build the sewerage system under William Thwaites",
+     scene: "William Thwaites lowers a PIANO into the first sewer trench and starts the Board of Works system."}
+  - {year: 1893, peg: palm, confidence: high, source: "WP: St Vincent's Hospital, Melbourne",
+     event: "Sisters of Charity open St Vincent's Hospital in Fitzroy",
+     scene: "A Sister of Charity lays a PALM on the first bed of St Vincent's Hospital in Fitzroy."}
+  - {year: 1894, peg: bear, confidence: high, source: "WP: Spencer Street Power Station",
+     event: "City council's Spencer Street power station lights the streets with electricity",
+     scene: "A BEAR turns the big switch at Spencer Street and the city streets light up with electric lamps."}
+  - {year: 1896, peg: peach, confidence: high, source: "WP: Queen Victoria Hospital, Melbourne",
+     event: "Constance Stone and other women doctors open a hospital for women and children",
+     scene: "Constance Stone gives a PEACH to the first patient at the hospital that women doctors run for women."}
+  - {year: 1897, peg: pig, confidence: high, source: "WP: MMBW; Timeline of Melbourne history",
+     event: "First houses are connected to the new sewerage system",
+     scene: "A PIG falls silent as the first house drain flushes into the new Board of Works sewer."}
+  - {year: 1897, peg: pig, confidence: high, source: "WP: Western Treatment Plant",
+     event: "Werribee sewage farm starts to treat the city's sewage",
+     place: "Werribee",
+     scene: "A PIG rolls in the grass of the new sewage farm at Werribee as the city's waste spreads over the paddocks."}
+  - {year: 1900, peg: sauce, confidence: high, source: "WP: Puffing Billy Railway",
+     event: "Narrow-gauge railway from Upper Ferntree Gully to Gembrook opens, later Puffing Billy",
+     place: "Dandenong Ranges",
+     scene: "A little engine climbs the Dandenongs to Gembrook pulling a wagon of tomato SAUCE crates."}
+  - {year: 1900, peg: sauce, confidence: medium, source: "WP: Timeline of Melbourne history",
+     event: "Building of the new Flinders Street station starts",
+     scene: "Bricklayers mix their mortar with SAUCE as work starts on the new Flinders Street station."}
+  # religion
+  - {year: 1855, peg: lily, confidence: high, source: "WP: Melbourne Hebrew Congregation (March)",
+     event: "Foundation stone of the Bourke Street synagogue is laid",
+     scene: "David Benjamin lays a white LILY on the foundation stone of the Bourke Street synagogue."}
+  - {year: 1856, peg: leech, confidence: medium, source: "WP: See Yup temple",
+     event: "See Yup Society builds its first temple at Emerald Hill",
+     place: "Raglan Street, Emerald Hill",
+     scene: "See Yup elders burn incense to drive away a LEECH in their first wooden temple at Emerald Hill."}
+  - {year: 1858, peg: wolf, confidence: high, source: "WP: Wesley Church, Melbourne (26 Aug)",
+     event: "Wesley Church opens in Lonsdale Street",
+     scene: "A WOLF in sheep's clothing sits in the front pew as Wesley Church opens on Lonsdale Street."}
+  - {year: 1862, peg: chain, confidence: high, source: "WP: Collins Street Baptist Church",
+     event: "Collins Street Baptist Church by Reed and Barnes opens",
+     scene: "The deacons hang a CHAIN of lamps over the classical portico of the new Collins Street Baptist Church."}
+  - {year: 1863, peg: gem, confidence: high, source: "WP: Abbotsford Convent",
+     event: "Sisters of the Good Shepherd buy the Abbotsford estates for their convent",
+     scene: "Four Irish nuns trade a GEM for the two villa estates at Abbotsford and found their convent."}
+  - {year: 1866, peg: judge, confidence: high, source: "WP: See Yup temple; VHR",
+     event: "See Yup temple in South Melbourne is rebuilt as a hall for Guan Di",
+     place: "Raglan Street, South Melbourne",
+     scene: "A red-faced JUDGE, the god Guan Di, takes his seat in the rebuilt See Yup temple on Raglan Street."}
+  - {year: 1867, peg: jockey, confidence: medium, source: "WP: St Michael's Uniting Church",
+     event: "Independent Church in Collins Street, now St Michael's, is dedicated",
+     scene: "A JOCKEY rides up Collins Street to the dedication of the striped Independent Church."}
+  - {year: 1868, peg: chef, confidence: high, source: "WP: St Patrick's Cathedral (29 Nov)",
+     event: "St Patrick's Cathedral nave is finished and its bells are blessed",
+     scene: "A CHEF sprinkles holy water on the new bells as services start in the finished nave of St Patrick's."}
+  - {year: 1869, peg: ship, confidence: high, source: "WP: Wesley Church, Melbourne",
+     event: "Wesley Church sends Moy Ling to start a Chinese congregation in Little Bourke Street",
+     scene: "Moy Ling steps off a SHIP and opens a Chinese Methodist chapel in Little Bourke Street."}
+  - {year: 1872, peg: coin, confidence: high, source: "WP: St Kilda Hebrew Congregation",
+     event: "St Kilda's first synagogue is built in Charnwood Grove",
+     scene: "The St Kilda Jewish families drop a COIN each into the box for their first synagogue in Charnwood Grove."}
+  - {year: 1874, peg: car, confidence: high, source: "WP: Archdiocese of Melbourne (31 March)",
+     event: "Catholic diocese of Melbourne becomes an archdiocese",
+     scene: "Archbishop Goold rides in a gold CAR that carries the new archbishop's pallium up to St Patrick's."}
+  - {year: 1874, peg: car, confidence: high, source: "WP: Scots' Church, Melbourne",
+     event: "New Scots' Church by Reed and Barnes is completed in Collins Street",
+     scene: "A CAR of Presbyterian bluestone pulls up in Collins Street to complete the spire of the new Scots' Church."}
+  - {year: 1877, peg: cake, confidence: high, source: "WP: East Melbourne Hebrew Congregation",
+     event: "East Melbourne Synagogue is consecrated",
+     scene: "The congregation shares a honey CAKE at the consecration of the East Melbourne Synagogue."}
+  - {year: 1883, peg: foam, confidence: high, source: "WP: 1883 in Australia (12 June)",
+     event: "Salvation Army opens its first Australasian headquarters in Melbourne",
+     scene: "Salvation Army officers pour the beer FOAM into the gutter as they open their Australasian headquarters."}
+  - {year: 1884, peg: fairy, confidence: high, source: "WP: Anglican Diocese of Melbourne",
+     event: "Bishop Moorhouse makes Marion Macfarlane a deaconess, the first in Australia",
+     scene: "Bishop Moorhouse touches Marion Macfarlane with a FAIRY wand and makes her the first deaconess."}
+  - {year: 1885, peg: waffle, confidence: high, source: "WP: Australian Church",
+     event: "Charles Strong founds the liberal Australian Church after he leaves Scots' Church",
+     scene: "Charles Strong refuses to WAFFLE about his creed and founds his own Australian Church."}
+  # arts
+  - {year: 1853, peg: llama, confidence: high, source: "WP: Royal Melbourne Philharmonic",
+     event: "Melbourne Philharmonic Society is founded",
+     scene: "A LLAMA sings bass in the first choir of the Melbourne Philharmonic Society."}
+  - {year: 1854, peg: lawyer, confidence: high, source: "WP: Melbourne Museum (9 March)",
+     event: "Government Assay Office opens displays in La Trobe Street, the start of the National Museum",
+     scene: "A LAWYER weighs gold nuggets in the Assay Office showcase that starts the National Museum."}
+  - {year: 1854, peg: lawyer, confidence: high, source: "WP: Princess Theatre (11 Sept)",
+     event: "Astley's Amphitheatre, later the Princess Theatre, opens with concerts",
+     place: "Spring Street",
+     scene: "A LAWYER in a top hat rides a circus horse round the ring at the opening of Astley's Amphitheatre."}
+  - {year: 1854, peg: lawyer, confidence: high, source: "WP: Timeline; Royal Exhibition Building",
+     event: "Melbourne Exhibition opens in a glass hall in William Street before the Paris fair",
+     place: "William Street",
+     scene: "A LAWYER packs colonial gold and wool from the glass hall in William Street for the Paris fair."}
+  - {year: 1855, peg: lily, confidence: high, source: "WP: Theatre Royal, Melbourne (16 July)",
+     event: "Theatre Royal in Bourke Street opens with The School for Scandal",
+     scene: "An actress throws a LILY into the stalls on the opening night of the Theatre Royal in Bourke Street."}
+  - {year: 1855, peg: lily, confidence: medium, source: "WP: Melbourne Punch",
+     event: "Melbourne Punch, an illustrated comic weekly, starts",
+     scene: "Mr Punch hits a squatter with a LILY on the cover of the first Melbourne Punch."}
+  - {year: 1856, peg: leech, confidence: high, source: "WP: Victorian Artists' Society",
+     event: "Victorian Society of Fine Arts is founded",
+     scene: "Painters of the new Victorian Society of Fine Arts paint a LEECH as their first still life."}
+  - {year: 1859, peg: elbow, confidence: medium, source: "WP: State Library Victoria",
+     event: "Public Library opens its Queen's Reading Room",
+     scene: "Readers sit ELBOW to ELBOW under the high ceiling of the new Queen's Reading Room."}
+  - {year: 1861, peg: jet, confidence: medium, source: "WP: Timeline of Melbourne history",
+     event: "Victorian Exhibition is held before the London fair",
+     scene: "A JET of steam drives the machines in the Victorian Exhibition before they sail to London."}
+  - {year: 1865, peg: jelly, confidence: high, source: "Melbourne city collection (21 April)",
+     event: "Charles Summers' bronze Burke and Wills monument is unveiled at Collins and Russell Streets",
+     scene: "Charles Summers pours bronze like hot JELLY into the mould for the Burke and Wills statue."}
+  - {year: 1866, peg: judge, confidence: high, source: "WP: 1866 in Australia (24 Oct)",
+     event: "Intercolonial Exhibition of Australasia opens behind the Public Library",
+     scene: "A JUDGE pins prize ribbons on exhibits from every colony at the Intercolonial Exhibition."}
+  - {year: 1868, peg: chef, confidence: high, source: "WP: Rippon Lea Estate",
+     event: "Frederick Sargood buys land at Elsternwick and starts the Rippon Lea estate",
+     place: "Elsternwick",
+     scene: "A CHEF plants the kitchen garden as Frederick Sargood starts his Rippon Lea mansion at Elsternwick."}
+  - {year: 1870, peg: goose, confidence: high, source: "WP: Victorian Artists' Society",
+     event: "Victorian Academy of Arts is formed by about twenty artists",
+     scene: "Twenty artists paint a GOOSE together at the first meeting of the Victorian Academy of Arts."}
+  - {year: 1875, peg: eagle, confidence: medium, source: "WP: Timeline of Melbourne history",
+     event: "Victorian Intercolonial Exhibition is held",
+     scene: "A wedge-tailed EAGLE carries the prize medals to the Victorian Intercolonial Exhibition."}
+  - {year: 1876, peg: cage, confidence: high, source: "WP: Bijou Theatre, Melbourne (6 Nov)",
+     event: "Victorian Academy of Music, later the Bijou Theatre, opens in Bourke Street",
+     scene: "Ilma de Murska sings like a bird let out of its CAGE to open the Academy of Music."}
+  - {year: 1876, peg: cage, confidence: high, source: "WP: Rupertswood",
+     event: "Rupertswood mansion is completed for Sir William Clarke at Sunbury",
+     place: "Sunbury",
+     scene: "Sir William Clarke releases songbirds from a CAGE on the tower of his new Rupertswood mansion."}
+  - {year: 1877, peg: cake, confidence: medium, source: "WP: Werribee Park",
+     event: "Chirnside brothers complete Werribee Park mansion",
+     place: "Werribee",
+     scene: "The Chirnside brothers cut a sixty-room CAKE shaped like their new Werribee Park mansion."}
+  - {year: 1879, peg: cowboy, confidence: high, source: "WP: Melbourne Intl Exhibition (19 Feb)",
+     event: "Foundation stone of the Exhibition Building is laid in the Carlton Gardens",
+     scene: "A COWBOY ropes the foundation stone and drops it into place in the Carlton Gardens."}
+  - {year: 1884, peg: fairy, confidence: medium, source: "WP: Timeline of Melbourne history",
+     event: "Victorian International Exhibition is held",
+     scene: "A FAIRY lights the stalls of the Victorian International Exhibition with her wand."}
+  - {year: 1885, peg: waffle, confidence: medium, source: "WP: Timeline of Melbourne history",
+     event: "Victorians' Jubilee Exhibition is held for fifty years of settlement",
+     scene: "A jubilee WAFFLE with fifty candles crowns the Victorians' Jubilee Exhibition."}
+  - {year: 1886, peg: fish, confidence: high, source: "WP: Her Majesty's Theatre (1 Oct)",
+     event: "Alexandra Theatre, now Her Majesty's, opens in Exhibition Street",
+     scene: "A golden FISH leaps from the orchestra pit on the opening night of the Alexandra Theatre."}
+  - {year: 1886, peg: fish, confidence: high, source: "WP: Princess Theatre (Melbourne)",
+     event: "Princess Theatre is rebuilt to William Pitt's design",
+     scene: "William Pitt crowns his rebuilt Princess Theatre with a FISH-scale roof that slides open to the sky."}
+  - {year: 1886, peg: fish, confidence: high, source: "WP: Melbourne Athenaeum",
+     event: "Melbourne Athenaeum is rebuilt with a statue of Minerva on the parapet",
+     scene: "Minerva holds a FISH instead of her spear on top of the rebuilt Athenaeum in Collins Street."}
+  - {year: 1888, peg: fife, confidence: high, source: "WP: Victorian Artists' Society (March)",
+     event: "Victorian Artists' Society forms from two rival art bodies",
+     scene: "Two rival art groups march together behind a FIFE and form the Victorian Artists' Society."}
+  - {year: 1888, peg: fife, confidence: high, source: "SLV blog: Federici's ghost (3 March)",
+     event: "Singer Federici dies after the first night of Faust at the Princess Theatre",
+     scene: "Federici's ghostly FIFE still plays in the dress circle after he dies on the first night of Faust."}
+  - {year: 1888, peg: fife, confidence: high, source: "WP: 1888 in Australia (1 Aug)",
+     event: "Centennial International Exhibition opens in the Exhibition Building",
+     scene: "A thousand FIFE players lead the governor into the Exhibition Building for the Centennial Exhibition."}
+  - {year: 1888, peg: fife, confidence: high, source: "ADB: Cowen, Frederic Hymen",
+     event: "Frederic Cowen conducts the Centennial Exhibition orchestra in hundreds of concerts",
+     scene: "Frederic Cowen swaps his baton for a FIFE in the last of his hundreds of exhibition concerts."}
+  - {year: 1889, peg: fob, confidence: medium, source: "SLV blog: cycloramas in Melbourne",
+     event: "Cyclorama in Victoria Parade, Fitzroy, opens with the Battle of Waterloo",
+     place: "Victoria Parade, Fitzroy",
+     scene: "Napoleon checks his FOB on the round painted canvas of Waterloo in the new Fitzroy cyclorama."}
+  - {year: 1892, peg: piano, confidence: medium, source: "Cambridge: Marshall-Hall Orchestra",
+     event: "Marshall-Hall starts his orchestra for symphony concerts in Melbourne",
+     scene: "Marshall-Hall pushes a grand PIANO onto the stage for the first concert of his new orchestra."}
+  - {year: 1896, peg: peach, confidence: medium, source: "WP: 1896 in Australia (3 Nov)",
+     event: "Lumiere cameraman films the Melbourne Cup, the first horse-race film in Australia",
+     place: "Flemington Racecourse",
+     scene: "The Lumiere cameraman films Newhaven winning the Cup and a PEACH rolling across the Flemington lawn."}
+  # economy
+  - {year: 1851, peg: wallet, confidence: high, source: "WP: 1851 in Australia (2 July)",
+     event: "Melbourne Chamber of Commerce elects William Westgarth as its first chairman",
+     scene: "William Westgarth opens a fat WALLET as the merchants make him first chairman of the Chamber of Commerce."}
+  - {year: 1852, peg: lion, confidence: medium, source: "WP: Buckley & Nunn",
+     event: "Buckley and Nunn start their drapery store in Bourke Street",
+     scene: "A LION in a silk cravat sells the first bolt of cloth at Buckley and Nunn's Bourke Street store."}
+  - {year: 1853, peg: llama, confidence: high, source: "WP: Cobb & Co",
+     event: "Four Americans found Cobb and Co coaches in Melbourne",
+     scene: "A LLAMA pulls the first Cobb and Co coach out of Melbourne toward the goldfields."}
+  - {year: 1853, peg: llama, confidence: high, source: "WP: 1853 in Australia (12 Aug)",
+     event: "Gold ship Madagascar leaves Melbourne for London and disappears",
+     scene: "A LLAMA sits on two tonnes of gold as the Madagascar sails out of Port Phillip and is never seen again."}
+  - {year: 1854, peg: lawyer, confidence: high, source: "WP: The Age (17 Oct)",
+     event: "First edition of The Age newspaper is published",
+     scene: "A LAWYER reads the first edition of The Age aloud on a Collins Street corner."}
+  - {year: 1858, peg: wolf, confidence: high, source: "WP: Williamstown Dockyard",
+     event: "Government Patent Slip for ship repair opens at Williamstown",
+     scene: "A sea WOLF captain hauls his ship up the new Government Patent Slip at Williamstown."}
+  - {year: 1861, peg: jet, confidence: medium, source: "WP: Australian Securities Exchange",
+     event: "Stock exchange is formed in Melbourne, the first in Australia",
+     scene: "Brokers shout gold-mine prices and a JET of share certificates flies over the first Melbourne stock exchange."}
+  - {year: 1861, peg: jet, confidence: medium, source: "WP: Timeline of Melbourne history",
+     event: "Young and Jackson Hotel opens at Flinders and Swanston Streets",
+     scene: "A JET of beer sprays from the first barrel at the Young and Jackson Hotel opposite Flinders Street."}
+  - {year: 1864, peg: cherry, confidence: high, source: "WP: 1864 in Australia (1 Oct)",
+     event: "Weekly paper The Australasian is first published",
+     scene: "A CHERRY-red masthead tops the first issue of The Australasian on the Melbourne news stands."}
+  - {year: 1864, peg: cherry, confidence: medium, source: "VHD: Carlton and United Brewery",
+     event: "Brewery in Bouverie Street reopens as the Carlton Brewery",
+     place: "Bouverie Street, Carlton",
+     scene: "A brewer drops a CHERRY into the first vat of the Carlton Brewery in Bouverie Street."}
+  - {year: 1866, peg: judge, confidence: high, source: "WP: Commercial Bank of Australia (16 March)",
+     event: "Commercial Bank of Australia is founded in Melbourne",
+     scene: "A JUDGE signs the prospectus of the new Commercial Bank of Australia with Mars Buckley beside him."}
+  - {year: 1866, peg: judge, confidence: high, source: "WP: 1866 in Australia (10 Oct)",
+     event: "Dandenong Market opens",
+     place: "Dandenong",
+     scene: "A JUDGE in a wig weighs the first cattle at the new Dandenong Market."}
+  - {year: 1867, peg: jockey, confidence: high, source: "WP: South Melbourne Market",
+     event: "South Melbourne Market opens for the market gardeners",
+     scene: "A JOCKEY sells carrots off his saddle at the first stall of South Melbourne Market."}
+  - {year: 1867, peg: jockey, confidence: medium, source: "WP: Prahran Market",
+     event: "First Prahran Market is in operation",
+     scene: "A JOCKEY trades a horseshoe for a cabbage at the first Prahran Market."}
+  - {year: 1869, peg: ship, confidence: high, source: "WP: 1869 in Australia (9 Jan)",
+     event: "Clipper Thermopylae reaches Melbourne from London in record time",
+     scene: "The clipper SHIP Thermopylae races into Hobsons Bay after a record run from London."}
+  - {year: 1870, peg: goose, confidence: high, source: "WP: Royal Arcade, Melbourne (2 May)",
+     event: "Royal Arcade, the oldest arcade in Australia, opens off Bourke Street",
+     scene: "A GOOSE waddles first under the glass roof of the new Royal Arcade off Bourke Street."}
+  - {year: 1874, peg: car, confidence: high, source: "WP: Williamstown Dockyard (Feb)",
+     event: "Alfred Graving Dock at Williamstown is completed",
+     scene: "Shipwrights pump the water out of the Alfred Graving Dock and a ship sits dry on the CAR of blocks."}
+  - {year: 1877, peg: cake, confidence: high, source: "WP: Melbourne Harbor Trust",
+     event: "Melbourne Harbor Trust is set up to run and improve the port",
+     scene: "Fifteen harbour commissioners slice a CAKE shaped like the Yarra docks at their first meeting."}
+  - {year: 1878, peg: cave, confidence: high, source: "WP: Queen Victoria Market (March)",
+     event: "Queen Victoria Market officially opens on the old cemetery site",
+     scene: "Stallholders set up the first Queen Victoria Market stalls over the old cemetery like a CAVE of graves."}
+  - {year: 1878, peg: cave, confidence: high, source: "WP: Railways in Melbourne",
+     event: "Government takes over the Melbourne and Hobsons Bay United Railway Company",
+     scene: "The government swallows the private Hobsons Bay railway into a CAVE of state ownership."}
+  - {year: 1884, peg: fairy, confidence: high, source: "WP: Hotel Windsor, Melbourne",
+     event: "Grand Hotel, now the Windsor, opens on Spring Street",
+     scene: "A FAIRY rings the bell at the front desk of the new Grand Hotel on Spring Street."}
+  - {year: 1888, peg: fife, confidence: high, source: "WP: Federal Coffee Palace (27 July)",
+     event: "Federal Coffee Palace, a temperance hotel, opens on Collins Street",
+     scene: "A FIFE player stirs coffee, not beer, at the opening of the huge Federal Coffee Palace."}
+  - {year: 1888, peg: fife, confidence: high, source: "WP: Foster's Lager (Nov)",
+     event: "Foster brothers start to brew Foster's Lager in Collingwood",
+     scene: "The Foster brothers blow a FIFE as they ice the first vat of Foster's Lager in Collingwood."}
+  - {year: 1890, peg: bees, confidence: high, source: "WP: APA Building, Melbourne",
+     event: "APA Building, the tallest in Australia, is completed in Elizabeth Street",
+     scene: "BEES build their hive on the twelfth floor of the APA Building, the tallest in Australia."}
+  - {year: 1891, peg: boot, confidence: high, source: "WP: Rialto building group, Melbourne",
+     event: "Rialto Building and the Wool Exchange are completed in Collins Street",
+     scene: "A wool broker's BOOT stamps the first deal in the new Wool Exchange beside the Rialto."}
+  - {year: 1892, peg: piano, confidence: high, source: "ADB: Davies, Matthew Henry",
+     event: "Matthew Davies's Mercantile Bank suspends payment",
+     scene: "Bailiffs carry Matthew Davies's grand PIANO out of the closed Mercantile Bank."}
+  - {year: 1892, peg: piano, confidence: high, source: "Docklands News (22 March)",
+     event: "Victoria Dock opens on the Yarra",
+     scene: "The governor plays a PIANO on a barge as Victoria Dock opens to ships."}
+  - {year: 1893, peg: palm, confidence: high, source: "RBA research guide (5 April)",
+     event: "Commercial Bank of Australia suspends payment and the panic starts",
+     scene: "Depositors pound their PALM on the locked doors of the Commercial Bank in Collins Street."}
+  - {year: 1893, peg: palm, confidence: medium, source: "WP: Block Arcade",
+     event: "Block Arcade on Collins Street is completed",
+     scene: "Ladies 'doing the Block' rest under a potted PALM in the new mosaic-floored Block Arcade."}
+  # society
+  - {year: 1851, peg: wallet, confidence: high, source: "WP: Scotch College, Melbourne (6 Oct)",
+     event: "Scotch College opens as the Melbourne Academy in Spring Street",
+     scene: "Robert Lawson takes the fees in a leather WALLET as the Melbourne Academy opens in Spring Street."}
+  - {year: 1852, peg: lion, confidence: high, source: "WP: Nelson robbery (1 to 2 April)",
+     event: "Robbers row out and steal the gold from the ship Nelson in Hobsons Bay",
+     scene: "Masked robbers row out at night and the ship's figurehead LION roars as they carry off the gold."}
+  - {year: 1853, peg: llama, confidence: medium, source: "WP: 1853 in Australia (17 March)",
+     event: "Bushrangers hold up travellers on St Kilda Road",
+     scene: "Bushrangers tie a LLAMA across St Kilda Road and rob every traveller who stops."}
+  - {year: 1853, peg: llama, confidence: high, source: "WP: Melbourne General Cemetery (1 June)",
+     event: "Melbourne General Cemetery opens in Carlton North",
+     scene: "A LLAMA pulls the first hearse through the gates of the new Melbourne General Cemetery."}
+  - {year: 1853, peg: llama, confidence: high, source: "MCG timeline (23 Sept)",
+     event: "Melbourne Cricket Club gets the site of the MCG in the Government Paddock",
+     scene: "A LLAMA grazes the Government Paddock that La Trobe hands to the Melbourne Cricket Club."}
+  - {year: 1854, peg: lawyer, confidence: high, source: "MCG timeline (30 Sept)",
+     event: "First cricket match is played on the new MCG",
+     scene: "A LAWYER in white flannels bowls the first ball on the Melbourne Cricket Ground."}
+  - {year: 1854, peg: lawyer, confidence: high, source: "WP: Royal Park, Melbourne (5 May)",
+     event: "Royal Park is reserved for public use",
+     scene: "A LAWYER reads the deed on La Trobe's last day that reserves Royal Park for the public."}
+  - {year: 1855, peg: lily, confidence: high, source: "WP: University of Melbourne (3 Oct)",
+     event: "University of Melbourne opens its first buildings and starts classes",
+     scene: "Three Irish professors place a LILY on the lectern as the University of Melbourne starts classes."}
+  - {year: 1855, peg: lily, confidence: medium, source: "WP: Chinatown, Melbourne",
+     event: "Chinese houses and shops line most of Little Bourke Street, the start of Chinatown",
+     scene: "Chinese shopkeepers float paper LILY lanterns along Little Bourke Street, the new Chinatown."}
+  - {year: 1855, peg: lily, confidence: medium, source: "Kingston local history; eMelbourne",
+     event: "St Kilda and Brighton general cemeteries open",
+     scene: "Mourners lay a LILY on the first graves of the new St Kilda and Brighton cemeteries."}
+  - {year: 1856, peg: leech, confidence: high, source: "MCG timeline",
+     event: "First Victoria against New South Wales cricket match is played on the MCG",
+     scene: "A LEECH sticks to the New South Wales captain's bat in the first intercolonial match at the MCG."}
+  - {year: 1857, peg: log, confidence: high, source: "ADB: Price, John Giles (26 to 27 March)",
+     event: "Convicts kill Inspector-General John Price at the Williamstown quarry",
+     place: "Point Gellibrand, Williamstown",
+     scene: "Convicts swing a heavy LOG and stones at the hated John Price in the Williamstown quarry."}
+  - {year: 1858, peg: wolf, confidence: high, source: "WP: Melbourne Grammar School (7 April)",
+     event: "Melbourne Grammar School opens on St Kilda Road",
+     scene: "Headmaster Bromby chases a WOLF off the new playing field as Melbourne Grammar opens."}
+  - {year: 1858, peg: wolf, confidence: high, source: "WP: Australian rules football (10 July)",
+     event: "Tom Wills writes to Bell's Life and calls for a football club with its own rules",
+     scene: "Tom Wills writes to Bell's Life that cricketers need a WOLF-tough winter game and asks for a football club."}
+  - {year: 1859, peg: elbow, confidence: high, source: "WP: Victorian Trades Hall (May)",
+     event: "First Trades Hall opens in Carlton, built by the workers",
+     scene: "Stonemasons lift the last stone with their ELBOW and open the first Trades Hall in Carlton."}
+  - {year: 1859, peg: elbow, confidence: medium, source: "Kingston local history; VHD",
+     event: "Boroondara General Cemetery at Kew takes its first burial",
+     scene: "The sexton leans on his spade with one ELBOW at the first burial in Boroondara Cemetery, Kew."}
+  - {year: 1860, peg: cheese, confidence: high, source: "WP: Victorian College for the Deaf (12 Nov)",
+     event: "Frederick Rose opens the first school for deaf children in Windsor",
+     scene: "Frederick Rose uses a CHEESE and finger signs to teach the first deaf pupils in his Windsor house."}
+  - {year: 1862, peg: chain, confidence: high, source: "MCG timeline (1 to 4 Jan)",
+     event: "Stephenson's English team plays the first international cricket match in Australia at the MCG",
+     scene: "Stephenson's English cricketers walk out at the MCG on a CHAIN of New Year's Day spectators."}
+  - {year: 1863, peg: gem, confidence: high, source: "WP: 1863 in Australia (11 Nov)",
+     event: "Elizabeth Scott is hanged at the Melbourne Gaol, the first woman executed in Victoria",
+     scene: "The hangman takes a GEM ring from Elizabeth Scott, the first woman hanged in the Melbourne Gaol."}
+  - {year: 1863, peg: gem, confidence: high, source: "eMelbourne/CBD News: flood of Dec 1863",
+     event: "Great flood of the Yarra turns the river flats into a lake",
+     scene: "A GEM-blue lake covers the Yarra flats from Richmond to South Melbourne in the great flood."}
+  - {year: 1864, peg: cherry, confidence: high, source: "WP: 1864 in Australia",
+     event: "Carlton Football Club is founded",
+     scene: "Carlton players dye their jerseys CHERRY-dark navy at the founding of their football club."}
+  - {year: 1864, peg: cherry, confidence: high, source: "WP: Williamstown Football Club",
+     event: "Williamstown Football Club is formed",
+     scene: "Williamstown sailors kick a CHERRY-red ball along the beach and form their football club."}
+  - {year: 1864, peg: cherry, confidence: high, source: "WP: Victoria Racing Club",
+     event: "Victoria Racing Club is formed and takes over Flemington",
+     scene: "Two turf clubs merge over a CHERRY brandy and form the Victoria Racing Club at Flemington."}
+  - {year: 1865, peg: jelly, confidence: medium, source: "WP: Timeline of Melbourne history",
+     event: "Melbourne overtakes Sydney as the most populous city in Australia",
+     scene: "Melbourne's crowd tips the scales against Sydney on a giant JELLY mould and becomes the larger city."}
+  - {year: 1866, peg: judge, confidence: high, source: "WP: Wesley College, Melbourne (11 Jan)",
+     event: "Wesley College opens on St Kilda Road",
+     scene: "A JUDGE in a gown rings the bell for the first lesson at Wesley College on St Kilda Road."}
+  - {year: 1868, peg: chef, confidence: high, source: "WP: Head of the River (Victoria) (18 June)",
+     event: "First public school boat race on the Yarra, the start of the Head of the River",
+     scene: "A school CHEF coxes the winning crew in the first public school boat race on the Yarra."}
+  - {year: 1869, peg: ship, confidence: medium, source: "WP: North Melbourne Football Club",
+     event: "North Melbourne Football Club is formally founded as Hotham",
+     scene: "Hotham footballers kick the ball over a moored SHIP and found the club that becomes North Melbourne."}
+  - {year: 1869, peg: ship, confidence: high, source: "MCG timeline (10 July)",
+     event: "First bicycle races in Victoria are held at the MCG",
+     scene: "Riders on boneshaker bicycles race round the MCG while a SHIP's horn starts each heat."}
+  - {year: 1870, peg: goose, confidence: medium, source: "WP: Coburg, Victoria",
+     event: "Pentridge district takes the name Coburg to escape the prison's name",
+     scene: "A GOOSE flies over Pentridge prison wall carrying the new name Coburg for the district."}
+  - {year: 1871, peg: cat, confidence: high, source: "WP: Australian Natives' Association (April)",
+     event: "Young native-born men found the Australian Natives' Association in Elizabeth Street",
+     scene: "A tabby CAT born in Melbourne signs the roll of the new Australian Natives' Association."}
+  - {year: 1872, peg: coin, confidence: high, source: "WP: Trinity College, Melbourne",
+     event: "Trinity College at the University of Melbourne takes its first students",
+     scene: "The first Trinity student pays his fee in a gold COIN to live in the new college."}
+  - {year: 1872, peg: coin, confidence: high, source: "WP: Essendon Football Club",
+     event: "McCracken family founds the Essendon Football Club at Ascot Vale",
+     scene: "The McCrackens toss a COIN in their Ascot Vale parlour and found the Essendon Football Club."}
+  - {year: 1873, peg: comb, confidence: high, source: "WP: St Kilda Football Club",
+     event: "St Kilda Football Club is founded",
+     scene: "St Kilda players COMB the sand off their boots after the first game of their new club."}
+  - {year: 1873, peg: comb, confidence: high, source: "WP: Princes Park, Carlton (9 June)",
+     event: "Princes Park in Carlton North is proclaimed",
+     scene: "Gardeners COMB the swamp grass flat as Princes Park is proclaimed in Carlton North."}
+  - {year: 1874, peg: car, confidence: medium, source: "WP: Sydney Swans",
+     event: "South Melbourne Football Club starts to play at Lakeside Oval",
+     place: "Lakeside Oval, Albert Park",
+     scene: "South Melbourne players arrive at Lakeside Oval in a horse CAR for their first season."}
+  - {year: 1874, peg: car, confidence: high, source: "WP: Royal Humane Society (28 Sept)",
+     event: "Victorian Humane Society is formed at the Town Hall to reward life-savers",
+     scene: "George Coppin pins a medal on a life-saver who pulled a drowning man from an overturned CAR."}
+  - {year: 1875, peg: eagle, confidence: high, source: "WP: Presbyterian Ladies' College",
+     event: "Presbyterian Ladies' College opens in East Melbourne",
+     scene: "An EAGLE guards the gate as the first girls enter Presbyterian Ladies' College in East Melbourne."}
+  - {year: 1875, peg: eagle, confidence: medium, source: "WP: 1875 in Australia",
+     event: "Polo is played for the first time in Australia, at Albert Park",
+     scene: "An EAGLE swoops on the ball in the first polo match in Australia at Albert Park."}
+  - {year: 1877, peg: cake, confidence: high, source: "WP: Victorian Football League (17 May)",
+     event: "Victorian Football Association is founded",
+     scene: "Club secretaries divide a football-shaped CAKE and found the Victorian Football Association."}
+  - {year: 1877, peg: cake, confidence: medium, source: "WP: Western Bulldogs",
+     event: "Footscray Football Club is founded",
+     scene: "Footscray workers bake a CAKE with a red, white and blue icing ball to found their football club."}
+  - {year: 1878, peg: cave, confidence: high, source: "WP: Xavier College (Feb)",
+     event: "Jesuits open St Francis Xavier's College at Kew",
+     scene: "Jesuit fathers lead the first boys out of a dark CAVE of a classroom into the new Xavier College at Kew."}
+  - {year: 1878, peg: cave, confidence: medium, source: "WP: Timeline of Melbourne history",
+     event: "Charlotte Anderson founds Ruyton Girls' School at Kew",
+     scene: "Charlotte Anderson leads her first pupils out of a CAVE of ignorance into Ruyton at Kew."}
+  - {year: 1879, peg: cowboy, confidence: high, source: "WP: Caulfield Cup",
+     event: "First Caulfield Cup is run",
+     scene: "A COWBOY rides the winner of the first Caulfield Cup past the post."}
+  - {year: 1879, peg: cowboy, confidence: high, source: "MCG timeline (5 Aug)",
+     event: "Football is first played at night under electric light at the MCG",
+     scene: "A COWBOY swings a lamp like a lasso as football is played at night under electric light at the MCG."}
+  - {year: 1880, peg: vase, confidence: high, source: "WP: Ned Kelly (trial 19-29 Oct, Melbourne)",
+     event: "Ned Kelly's trial at the Central Criminal Court: Redmond Barry sentences him to hang",
+     place: "Central Criminal Court, Melbourne",
+     scene: "Judge Redmond Barry knocks a VASE off the bench as he passes the death sentence, and Ned Kelly answers that he will see him there."}
+  - {year: 1881, peg: foot, confidence: high, source: "WP: Ormond College (18 March)",
+     event: "Ormond College formally opens at the university",
+     scene: "Francis Ormond puts his FOOT on the first step of the new college that carries his name."}
+  - {year: 1881, peg: foot, confidence: medium, source: "WP: 1881 in Australia",
+     event: "Census counts more than a quarter of a million people in Greater Melbourne, well ahead of Sydney",
+     scene: "A census clerk counts every FOOT in Melbourne and finds over a quarter of a million people."}
+  - {year: 1881, peg: foot, confidence: high, source: "MCG timeline (1 July)",
+     event: "First interstate football match, Victoria against New South Wales, is played at the MCG",
+     scene: "A Victorian FOOT kicks the winning goal in the first interstate football match at the MCG."}
+  - {year: 1882, peg: oven, confidence: high, source: "WP: MLC Melbourne (14 Feb)",
+     event: "Methodist Ladies' College opens at Kew",
+     scene: "The first Methodist Ladies' College girls bake bread in the OVEN of their new Kew school."}
+  - {year: 1882, peg: oven, confidence: medium, source: "WP: Rupertswood",
+     event: "Ladies at Rupertswood give Ivo Bligh the Ashes urn",
+     place: "Rupertswood, Sunbury",
+     scene: "Ladies at Rupertswood burn a bail in the OVEN and put the ashes in an urn for Ivo Bligh."}
+  - {year: 1882, peg: oven, confidence: high, source: "Museums Victoria (15 May)",
+     event: "Land at Flemington is reserved for the National Agricultural Society's showgrounds",
+     scene: "A farmer's wife bakes a prize loaf in an OVEN on the land reserved for the new Flemington showgrounds."}
+  - {year: 1883, peg: foam, confidence: high, source: "WP: Fitzroy Football Club",
+     event: "Fitzroy Football Club is formed at the Brunswick Hotel",
+     scene: "Fitzroy men found their football club over beer FOAM at the Brunswick Hotel."}
+  - {year: 1883, peg: foam, confidence: high, source: "WP: Moonee Valley Racecourse",
+     event: "W. S. Cox opens Moonee Valley Racecourse",
+     scene: "W. S. Cox washes the FOAM off the first winner at his new Moonee Valley racecourse."}
+  - {year: 1883, peg: foam, confidence: high, source: "WP: Bella Guerin (Dec)",
+     event: "Bella Guerin becomes the first woman to graduate from an Australian university",
+     scene: "Bella Guerin blows the FOAM off a cup of tea as the first woman graduate in Australia."}
+  - {year: 1884, peg: fairy, confidence: high, source: "MCG timeline",
+     event: "Reversible grandstand at the MCG burns down",
+     scene: "A FAIRY's spark sets the wooden reversible grandstand at the MCG on fire."}
+  - {year: 1885, peg: waffle, confidence: high, source: "WP: 1885 in Australia (20 Feb)",
+     event: "Richmond Football Club is formed at the Royal Hotel",
+     scene: "Richmond men eat a yellow-and-black WAFFLE at the Royal Hotel as they form their football club."}
+  - {year: 1885, peg: waffle, confidence: high, source: "WP: Caulfield Cup (17 Oct)",
+     event: "Caulfield Cup fall: fifteen horses go down and jockey Donald Nicolson dies",
+     scene: "Fifteen horses pile up like a WAFFLE stack on the Caulfield turn and jockey Donald Nicolson dies."}
+  - {year: 1885, peg: waffle, confidence: high, source: "WP: Marvellous Melbourne",
+     event: "George Augustus Sala calls the city Marvellous Melbourne",
+     scene: "George Augustus Sala eats a WAFFLE on Collins Street and writes that the city is Marvellous Melbourne."}
+  - {year: 1887, peg: fox, confidence: high, source: "WP: RMIT (Working Men's College)",
+     event: "Francis Ormond's Working Men's College, later RMIT, opens",
+     scene: "A FOX in overalls takes the first night class at Francis Ormond's Working Men's College."}
+  - {year: 1887, peg: fox, confidence: high, source: "WP: Austral Wheel Race",
+     event: "First Austral Wheel Race is ridden at the MCG for a grand piano",
+     scene: "A FOX on a penny-farthing wins the first Austral Wheel Race at the MCG and rides home a grand piano."}
+  - {year: 1887, peg: fox, confidence: high, source: "WP: SS Cheviot (19 Oct)",
+     event: "Steamer Cheviot is wrecked near Point Nepean with thirty-five lives lost",
+     place: "Cheviot Beach, Point Nepean",
+     scene: "A FOX on the cliffs watches the steamer Cheviot break in two on the rocks of Point Nepean."}
+  - {year: 1887, peg: fox, confidence: medium, source: "WP: 1887 in Australia (26 Sept)",
+     event: "Celtic Club is formed, the oldest Irish club in Australia",
+     scene: "Irishmen toast a red FOX on a shamrock flag as they form the Celtic Club."}
+  - {year: 1888, peg: fife, confidence: high, source: "MCG timeline (16 June)",
+     event: "Carlton plays a touring British team at Australian football before a huge MCG crowd",
+     scene: "A British FIFE band leads the touring footballers out to play Carlton before thirty thousand at the MCG."}
+  - {year: 1888, peg: fife, confidence: medium, source: "Papers Past: Afghan reports (30 Apr-10 May)",
+     event: "Afghan affair: the Chinese passengers of the steamer Afghan from Hong Kong are refused landing at Melbourne",
+     place: "Port of Melbourne",
+     scene: "A customs officer blows a shrill FIFE on the Melbourne pier and waves the Afghan's Chinese passengers back up the gangway."}
+  - {year: 1889, peg: fob, confidence: medium, source: "Auckland Star 1889 via search; MW",
+     event: "Typhoid epidemic kills many in Marvellous Smellbourne",
+     scene: "A doctor checks his FOB at each sickbed as typhoid sweeps the crowded houses of Melbourne."}
+  - {year: 1889, peg: fob, confidence: high, source: "WP: Queen's College, Melbourne (16 March)",
+     event: "Methodist Queen's College opens at the university",
+     scene: "Master Edward Sugden hangs his FOB on the door as Queen's College opens with twenty-four students."}
+  - {year: 1890, peg: bees, confidence: high, source: "WP: Melbourne Cup; 1890 in Australia",
+     event: "Carbine wins the Melbourne Cup in the biggest field ever, thirty-nine horses",
+     scene: "Carbine outruns a swarm of BEES and thirty-eight rivals to win the biggest Melbourne Cup field."}
+  - {year: 1891, peg: boot, confidence: high, source: "WP: Royal Melbourne Golf Club",
+     event: "Melbourne Golf Club, later Royal Melbourne, is founded",
+     scene: "A golfer's BOOT tees up the first ball of the Melbourne Golf Club."}
+  - {year: 1891, peg: boot, confidence: high, source: "MCG timeline (11 July)",
+     event: "Yarra breaks its banks and floods much of the MCG",
+     scene: "A cricketer's BOOT floats across the MCG when the Yarra floods the ground."}
+  - {year: 1891, peg: boot, confidence: high, source: "WP: MFB Melbourne (1 May)",
+     event: "Metropolitan Fire Brigade replaces the volunteer fire brigades",
+     scene: "A fireman in a heavy BOOT kicks the volunteers' old bell aside as the Metropolitan Fire Brigade takes over."}
+  - {year: 1892, peg: piano, confidence: high, source: "WP: Collingwood FC (12 Feb)",
+     event: "Collingwood Football Club is founded",
+     scene: "Collingwood men push a black-and-white PIANO into the meeting and found their football club."}
+  - {year: 1892, peg: piano, confidence: high, source: "WP: 1892 in Australia (23 May)",
+     event: "Wife murderer Frederick Deeming is hanged at the Melbourne Gaol",
+     place: "Old Melbourne Gaol",
+     scene: "Police find Emily Mather's body under the hearthstone and Deeming hangs while a PIANO plays outside the gaol."}
+  - {year: 1893, peg: palm, confidence: high, source: "WP: Eastern Hill Fire Station (Nov)",
+     event: "Eastern Hill fire station with its watch tower opens as fire brigade headquarters",
+     scene: "A fireman shades his eyes with his PALM on the tall watch tower of the new Eastern Hill station."}
+  - {year: 1893, peg: palm, confidence: high, source: "MCG timeline (Nov)",
+     event: "First Australasian Athletic Championships are held at the MCG; Edwin Flack wins the mile",
+     scene: "Edwin Flack wins the mile with a PALM leaf in his hand at the first Australasian championships."}
+  - {year: 1894, peg: bear, confidence: high, source: "WP: Frances Knorr (15 Jan)",
+     event: "Baby farmer Frances Knorr is hanged at the Melbourne Gaol",
+     scene: "A toy BEAR sits on the gallows steps as baby farmer Frances Knorr is hanged."}
+  - {year: 1894, peg: bear, confidence: high, source: "WP: Martha Needle (22 Oct)",
+     event: "Poisoner Martha Needle is hanged at the Melbourne Gaol",
+     scene: "A BEAR sniffs the poisoned tea cups as Martha Needle goes to the gallows."}
+  - {year: 1894, peg: bear, confidence: high, source: "WP: Melbourne Savage Club",
+     event: "Melbourne Savage Club is founded",
+     scene: "Artists and writers hang a BEAR skin on the wall of the new Melbourne Savage Club."}
+  - {year: 1896, peg: peach, confidence: high, source: "WP: 1896 in Australia; VFL",
+     event: "Eight clubs leave the Association and form the Victorian Football League",
+     scene: "Eight club presidents split a PEACH eight ways and walk out to form the Victorian Football League."}
+  - {year: 1897, peg: pig, confidence: high, source: "MCG timeline (15 May); WP 1897 (4 Sept)",
+     event: "First season of the Victorian Football League starts; Essendon are the first premiers",
+     scene: "Essendon kick a PIG-skin ball through the posts to become the first premiers of the new League."}
+  - {year: 1897, peg: pig, confidence: medium, source: "SLV photo; storeyofmelbourne (21 Nov)",
+     event: "Great fire burns the block between Flinders Lane and Flinders Street",
+     place: "Flinders Lane and Elizabeth Street",
+     scene: "A PIG runs squealing from the Elizabeth Street store as the great fire guts the Flinders Lane warehouses."}
+  - {year: 1900, peg: sauce, confidence: high, source: "WP: 1900 in Australia (9 May)",
+     event: "Steamer Sierra Nevada is wrecked off Portsea with twenty-three lives lost",
+     place: "Portsea",
+     scene: "Bottles of SAUCE wash up on Portsea beach from the wreck of the Sierra Nevada."}
+world_refs:
+  - {year: 1851, event: "Victorian gold rush starts at Ballarat and Bendigo", cell: oceania_economy_1800_1945}
+  - {year: 1851, event: "Victoria separates from New South Wales", cell: oceania_politics_1800_1945}
+  - {year: 1851, event: "Black Thursday bushfires", cell: oceania_society_1800_1945}
+  - {year: 1853, event: "University of Melbourne is founded", cell: oceania_society_1800_1945}
+  - {year: 1854, event: "First regular art exhibition in Melbourne", cell: oceania_arts_1800_1945}
+  - {year: 1854, event: "First steam railway, Melbourne to Sandridge", cell: oceania_economy_1800_1945}
+  - {year: 1854, event: "Melbourne to Williamstown telegraph", cell: oceania_science_1800_1945}
+  - {year: 1854, event: "Philosophical Society of Victoria is founded", cell: oceania_science_1800_1945}
+  - {year: 1855, event: "Lola Montez's Spider Dance at the Theatre Royal", cell: oceania_arts_1800_1945}
+  - {year: 1856, event: "Melbourne Public Library opens", cell: oceania_arts_1800_1945}
+  - {year: 1856, event: "Stonemasons march for the eight-hour day", cell: oceania_society_1800_1945}
+  - {year: 1857, event: "Mueller becomes director of the Botanic Gardens", cell: oceania_science_1800_1945}
+  - {year: 1858, event: "Building of St Patrick's Cathedral starts", cell: oceania_religion_1800_1945}
+  - {year: 1858, event: "Scotch College against Melbourne Grammar football match", cell: oceania_society_1800_1945}
+  - {year: 1859, event: "Osborne's photolithography at the Crown Lands Office", cell: oceania_science_1800_1945}
+  - {year: 1859, event: "Royal Society of Victoria takes its name", cell: oceania_science_1800_1945}
+  - {year: 1859, event: "Melbourne Football Club writes the first rules", cell: oceania_society_1800_1945}
+  - {year: 1860, event: "Burke and Wills leave Royal Park", cell: oceania_economy_1800_1945}
+  - {year: 1861, event: "Museum of Art opens, start of the National Gallery of Victoria", cell: oceania_arts_1800_1945}
+  - {year: 1861, event: "First Melbourne Cup", cell: oceania_society_1800_1945}
+  - {year: 1862, event: "Melbourne Observatory is founded", cell: oceania_science_1800_1945}
+  - {year: 1863, event: "Coranderrk station is founded near Healesville", cell: oceania_society_1800_1945}
+  - {year: 1866, event: "Buvelot paints Summer Afternoon, Templestowe", cell: oceania_arts_1800_1945}
+  - {year: 1866, event: "Aboriginal cricket team plays at the MCG on Boxing Day", cell: oceania_society_1800_1945}
+  - {year: 1867, event: "National Gallery of Victoria Art School is founded", cell: oceania_arts_1800_1945}
+  - {year: 1869, event: "Great Melbourne Telescope starts to observe", cell: oceania_science_1800_1945}
+  - {year: 1872, event: "Melbourne Mint opens", cell: oceania_economy_1800_1945}
+  - {year: 1874, event: "Brennan invents the wire-guided torpedo in Melbourne", cell: oceania_science_1800_1945}
+  - {year: 1877, event: "First Test cricket match at the MCG", cell: oceania_society_1800_1945}
+  - {year: 1880, event: "Exhibition Building opens for the International Exhibition", cell: oceania_arts_1800_1945}
+  - {year: 1880, event: "Foundation stone of St Paul's Cathedral", cell: oceania_religion_1800_1945}
+  - {year: 1880, event: "Ned Kelly is hanged in Melbourne", cell: oceania_society_1800_1945}
+  - {year: 1884, event: "Victorian Women's Suffrage Society is formed", cell: oceania_society_1800_1945}
+  - {year: 1885, event: "Box Hill artists' camp", cell: oceania_arts_1800_1945}
+  - {year: 1885, event: "Broken Hill Proprietary Company is formed", cell: oceania_economy_1800_1945}
+  - {year: 1886, event: "Fergus Hume's The Mystery of a Hansom Cab", cell: oceania_arts_1800_1945}
+  - {year: 1888, event: "Conder paints A Holiday at Mentone", cell: oceania_arts_1800_1945}
+  - {year: 1888, event: "The Dawn of Art drawings are shown in Melbourne", cell: oceania_arts_1800_1945}
+  - {year: 1888, event: "Melbourne land boom ends", cell: oceania_economy_1800_1945}
+  - {year: 1889, event: "9 by 5 Impression Exhibition at Buxton's Rooms", cell: oceania_arts_1800_1945}
+  - {year: 1889, event: "Streeton paints Golden Summer, Eaglemont", cell: oceania_arts_1800_1945}
+  - {year: 1889, event: "McCubbin paints Down on His Luck", cell: oceania_arts_1800_1945}
+  - {year: 1889, event: "Arnot patents the electric drill in Melbourne", cell: oceania_science_1800_1945}
+  - {year: 1890, event: "Australasian Federation Conference in Melbourne", cell: oceania_politics_1800_1945}
+  - {year: 1890, event: "Maritime strike", cell: oceania_society_1800_1945}
+  - {year: 1891, event: "Dickinson coins the name Heidelberg School", cell: oceania_arts_1800_1945}
+  - {year: 1891, event: "St Paul's Cathedral is consecrated", cell: oceania_religion_1800_1945}
+  - {year: 1893, event: "Banking crisis: banks fail or close their doors", cell: oceania_economy_1800_1945}
+  - {year: 1893, event: "Federal Bank of Australia closes", cell: oceania_economy_1800_1945}
+  - {year: 1895, event: "University Conservatorium of Music opens", cell: oceania_arts_1800_1945}
+  - {year: 1895, event: "William Barak paints Corroboree", cell: oceania_arts_1800_1945}
+  - {year: 1896, event: "First paid film show at the Melbourne Opera House", cell: oceania_arts_1800_1945}
+  - {year: 1897, event: "St Patrick's Cathedral is consecrated", cell: oceania_religion_1800_1945}
+  - {year: 1900, event: "Soldiers of the Cross premieres at Melbourne Town Hall", cell: oceania_arts_1800_1945}
+out_refs:
+  - {year: 1852, event: "Supreme Court of Victoria sits for the first time", reason: "colonial court"}
+  - {year: 1853, event: "Victoria Police is set up by Act of Parliament", reason: "colony law"}
+  - {year: 1855, event: "Chinese Immigration Act puts a poll tax on Chinese arrivals", reason: "colony law"}
+  - {year: 1856, event: "Secret ballot law", reason: "colony law"}
+  - {year: 1856, event: "First Parliament of Victoria opens", reason: "colonial parliament"}
+  - {year: 1866, event: "Victoria passes the first protective tariff", reason: "colony law"}
+  - {year: 1867, event: "Prince Alfred makes the first royal visit", reason: "royal visit"}
+  - {year: 1878, event: "Black Wednesday: Berry government sacks senior public servants", reason: "colonial government"}
+  - {year: 1879, event: "Eight-hour day becomes a public holiday in Victoria", reason: "colony law"}
+  - {year: 1891, event: "Women's suffrage Monster Petition reaches Parliament", reason: "colonial parliament (unsure)"}
+  - {year: 1893, event: "Five-day bank holiday", reason: "colonial government"}
+  - {year: 1898, event: "Referendum on the draft federal constitution", reason: "colony-wide vote"}
+  - {year: 1899, event: "Victorian contingent sails for the Boer War", reason: "war fought elsewhere"}

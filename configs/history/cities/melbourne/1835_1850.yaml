@@ -1,0 +1,654 @@
+# City: Melbourne x 1835 to 1850 (the Port Phillip Association and Fawkner's party, the voided treaty, Lonsdale's camp,
+# Bourke's visit and the Hoddle Grid, the first land sales and banks, the first newspapers, La Trobe and the
+# protectorate, the Lettsom raid, the six public hangings of 1842, the town (1842) and the city (1847), the first
+# churches, theatres and markets, the Melbourne Hospital, the exiles and the Randolph, the first Princes Bridge and the
+# separation news of November 1850). DRAFT 2026-12-18.
+# Area: Greater Melbourne, all 31 LGAs (the Hoddle Grid, the Yarra and Maribyrnong, Williamstown, Port Melbourne
+# (Sandridge), St Kilda, Brighton, Fitzroy, Collingwood, Heidelberg, Coburg (Pentridge), Keilor, Sunbury, Dandenong and
+# Narre Warren, the Yarra Valley at Yering, the Mornington Peninsula). Geelong, the Bellarine Peninsula (Indented Head),
+# Western Port's Cape Paterson and Ballarat are OUT. Rules: cities.md, then policy.md. Grouped by theme ("Theme of each
+# subject").
+# The OUT rule covers the Port Phillip District government (Lonsdale, then La Trobe as superintendent) and the New South
+# Wales government in Sydney: district- and colony-wide acts, courts, elections and appointments -> out_refs. A government
+# building, gaol, hospital, bridge or city law in the area is IN. Public hangings, frontier raids in the area and street
+# riots are main stage -> cards.
+# World-grid events -> world_refs (world cell year): Batman's treaty and the Batman/Fawkner settlement (1835), the
+# Melbourne Cricket Club (1838), the Anglican diocese (1847). Edge events: the treaty (1835) is a world_ref, Bourke's
+# proclamation voiding it (26 August 1835) is a card here; the separation news (11 November 1850) is a card here,
+# separation itself (1 July 1851) and the gold news belong to 1851_1900.
+# Dates: memory pass + web check (31 of 45 searches; no unauthorised book copies). Main sources:
+# WP en History of Melbourne, Timeline of Melbourne history, Batman's Treaty, John Batman, John Pascoe Fawkner, Hoddle Grid,
+# Robert Hoddle, Charles La Trobe, Port Phillip District, Separation of Victoria, Native Police Corps, Lettsom raid,
+# Battle of Yering, Wurundjeri, Billibellary, Tunnerminnerwait, Maulboyheenner, List of people legally executed in
+# Victoria, Old Melbourne Gaol, St James' Old Cathedral, St Francis' Church, Scots' Church, Wesley Church, Collins Street
+# Baptist Church, Melbourne Hebrew Congregation, St Peter's Eastern Hill, Princes Bridge, Royal Melbourne Hospital, Yarra
+# Bend Asylum, Williamstown, Port Melbourne, St Kilda, Brighton, Fitzroy, Collingwood, Heidelberg, Coburg, Hawthorn, Kew,
+# Footscray, Flagstaff Gardens, Port Phillip Herald, The Argus, Melbourne Athenaeum, Queen's Theatre, Western Market,
+# Eastern Market, Bank of Australasia, Union Bank of Australia; SLV early-history timeline and blogs; ADB; RMH history;
+# RBA 1840s depression; AusStage; VRC; PROV; NSW legislation; Kildea on sectarian riots.
+# A building -> its opening (or "foundation stone" / "work starts" when named); a work -> its first public appearance;
+# a phase -> its start.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1835, peg: mill, confidence: high, source: "WP: Batman's Treaty (proclamation 26 Aug)",
+     event: "Bourke's proclamation voids Batman's treaty and makes the Port Phillip settlers trespassers on Crown land",
+     place: "Yarra settlement",
+     scene: "Governor Bourke's MILL grinds Batman's treaty paper to flour, and the Yarra squatters wake up as trespassers."}
+  - {year: 1835, peg: mill, confidence: medium, source: "WP: Derrimut; Junction Journalism",
+     event: "Derrimut warns Fawkner's settlers of a planned attack, and the settlers arm themselves",
+     place: "Fawkner's huts on the Yarra",
+     scene: "Derrimut jams a stick in the MILL wheel beside Fawkner's huts, and its sudden silence warns the settlers to arm."}
+  - {year: 1836, peg: match, confidence: high, source: "WP: History of Melbourne",
+     event: "Lonsdale arrives as police magistrate and is rowed up the Yarra to take charge of the settlement",
+     place: "Yarra landing",
+     scene: "Captain Lonsdale is rowed up the Yarra and strikes a MATCH that lights the first lamp of government at the landing."}
+  - {year: 1837, peg: mug, confidence: disputed, source: "WP: History of Melbourne (10 April; March in others)",
+     event: "Bourke visits, confirms the town site and names it Melbourne after the prime minister",
+     place: "Batman's Hill",
+     scene: "Governor Bourke lifts a MUG on Batman's Hill and christens the camp Melbourne, after Lord Melbourne."}
+  - {year: 1837, peg: mug, confidence: high, source: "WP: Native Police Corps",
+     event: "De Villiers takes command of the first Native Police troopers at Narre Narre Warren",
+     place: "Narre Narre Warren",
+     scene: "At Narre Narre Warren the first Aboriginal troopers swear in by drinking from one MUG, and De Villiers leads them out."}
+  - {year: 1838, peg: movie, confidence: high, source: "WP: Old Melbourne Gaol",
+     event: "George Wintle becomes gaoler of the first lock-up, which people call Wintle's Hotel",
+     place: "Collins Street West",
+     scene: "Gaoler Wintle shows his prisoners a MOVIE every night, so the log lock-up gets the name Wintle's Hotel."}
+  - {year: 1838, peg: movie, confidence: high, source: "WP: Native Police Corps",
+     event: "The Native Police Corps is formed again with its headquarters at Jolimont",
+     place: "Jolimont",
+     scene: "A MOVIE camera films the Native Police riding back into service, with their new headquarters tents at Jolimont."}
+  - {year: 1839, peg: map, confidence: high, source: "ADB: La Trobe; SLV timeline (30 Sep)",
+     event: "Charles La Trobe arrives as the first superintendent of the Port Phillip District",
+     place: "Liardet's Beach",
+     scene: "La Trobe wades ashore at Liardet's Beach holding a MAP of Port Phillip with his own name signed as superintendent."}
+  - {year: 1839, peg: map, confidence: high, source: "WP: Wurundjeri; Port Phillip Protectorate",
+     event: "Chief Protector Robinson and Assistant Protector William Thomas arrive to start the Aboriginal protectorate",
+     place: "Melbourne",
+     scene: "Robinson and William Thomas cut a MAP of Kulin country into protectorate districts on a Melbourne table."}
+  - {year: 1840, peg: horse, confidence: high, source: "WP: Battle of Yering (13 January)",
+     event: "Battle of Yering: Wurundjeri men fight the Border Police in the Yarra Valley",
+     place: "Yering",
+     scene: "A Border Police HORSE charges the Wurundjeri camp at Yering, and the warriors drive it back with spears."}
+  - {year: 1840, peg: horse, confidence: medium, source: "WP: Billibellary (January, Arthurs Seat)",
+     event: "At Arthurs Seat William Thomas promises the Kulin clans rations, which Robinson then refuses",
+     place: "Arthurs Seat",
+     scene: "William Thomas leads a HORSE heavy with promised rations to the Kulin clans at Arthurs Seat, and Robinson unloads it empty."}
+  - {year: 1840, peg: horse, confidence: high, source: "WP: Lettsom raid; Wurundjeri (Oct)",
+     event: "Lettsom raid: soldiers and police surround the Kulin camp and march about four hundred people into town",
+     place: "Yarra Bend",
+     scene: "Major Lettsom's HORSE herds hundreds of sleeping Kulin people from the Yarra Bend camp into a Melbourne stockyard."}
+  - {year: 1840, peg: horse, confidence: high, source: "SLV: early history timeline (5 May)",
+     event: "First public meeting in Melbourne to petition for the separation of Port Phillip from New South Wales",
+     place: "Melbourne",
+     scene: "A HORSE stands on the table at Melbourne's first separation meeting and stamps its hoof on the petition against rule from Sydney."}
+  - {year: 1841, peg: radio, confidence: high, source: "WP: Lettsom raid (14 January)",
+     event: "Nine Kulin men from the Lettsom raid are taken down the Yarra for transportation to Cockatoo Island",
+     place: "Yarra wharf",
+     scene: "A RADIO on the Yarra wharf reads out ten years of exile as nine Kulin men are rowed out to the Sydney ship."}
+  - {year: 1841, peg: radio, confidence: disputed, source: "Merri Creek station history 1841; WP Wurundjeri 1842",
+     event: "The Merri Creek Protectorate Station is set up where the Merri Creek meets the Yarra",
+     place: "Merri Creek junction",
+     scene: "William Thomas plants a RADIO mast at the Merri Creek junction, and it calls the Wurundjeri to the new protectorate station."}
+  - {year: 1841, peg: radio, confidence: high, source: "WP: Old Melbourne Gaol (1841-44)",
+     event: "Work starts on the second gaol beside the court, at Russell and La Trobe Streets",
+     place: "Russell Street",
+     scene: "Convicts stack bluestone into a RADIO tower at Russell Street, and it becomes the first wing of the new gaol."}
+  - {year: 1842, peg: rhino, confidence: high, source: "WP: Tunnerminnerwait; Maulboyheenner (20 Jan)",
+     event: "Tunnerminnerwait and Maulboyheenner are hanged in public, the first executions in Port Phillip",
+     place: "Old Melbourne Gaol site",
+     scene: "A RHINO's horn holds up the rough gallows where Tunnerminnerwait and Maulboyheenner hang before a large Melbourne crowd."}
+  - {year: 1842, peg: rhino, confidence: high, source: "WP: List of executed in Victoria (28 June)",
+     event: "The Plenty bushrangers Ellis, Fogarty and Jepps are hanged in public",
+     place: "Melbourne gaol",
+     scene: "A RHINO chases the three Plenty bushrangers out of the Plenty valley bush and onto the Melbourne gallows."}
+  - {year: 1842, peg: rhino, confidence: high, source: "WP: List of executed in Victoria (5 Sept)",
+     event: "Alkepurata, called Roger, is hanged, the last of the six public hangings in Melbourne",
+     place: "Melbourne gaol",
+     scene: "A RHINO kicks open the trapdoor for Alkepurata, called Roger, then smashes the gallows: no more public hangings in Melbourne."}
+  - {year: 1842, peg: rhino, confidence: high, source: "SLV timeline; WP History of Melbourne (12 Aug)",
+     event: "An act of the New South Wales council incorporates Melbourne as a town",
+     place: "Bourke Street",
+     scene: "A RHINO carries the Sydney act down Bourke Street and stamps the word TOWN on the settlement sign with its horn."}
+  - {year: 1842, peg: rhino, confidence: medium, source: "City of Melbourne history; WP Henry Condell",
+     event: "The first town council is elected and Henry Condell becomes the first mayor",
+     place: "Royal Hotel",
+     scene: "At the Royal Hotel the new councillors crown brewer Henry Condell first mayor with a RHINO horn helmet."}
+  - {year: 1842, peg: rhino, confidence: high, source: "WP: Native Police Corps; Wurundjeri",
+     event: "La Trobe pays to form the Native Police again under Henry Dana, with Billibellary among the troopers",
+     place: "Narre Warren",
+     scene: "Henry Dana rides a RHINO at the head of the new Native Police, with Billibellary among the first troopers behind him."}
+  - {year: 1843, peg: ram, confidence: medium, source: "residentjudge.com; WP Town of Melbourne",
+     event: "Catholic supporters of Curr riot in the streets after Condell wins the town's council seat",
+     place: "Golden Fleece Hotel, Collins Street",
+     scene: "Curr's angry supporters swing a battering RAM at the Golden Fleece doors, then stone Collins and Elizabeth Streets."}
+  - {year: 1844, peg: warrior, confidence: high, source: "SLV: early history timeline (28 Nov)",
+     event: "Public meeting in Melbourne demands separation and chooses a delegate to take its petition to England",
+     place: "Melbourne",
+     scene: "A WARRIOR in a top hat takes the separation petition from the cheering Melbourne meeting and marches off toward England."}
+  - {year: 1845, peg: railway, confidence: high, source: "WP: Old Melbourne Gaol",
+     event: "The first cell block of the new Melbourne gaol opens",
+     place: "Russell Street",
+     scene: "A RAILWAY line runs straight into the new cell block at Russell Street and unloads its first prisoners."}
+  - {year: 1846, peg: roach, confidence: medium, source: "Kildea 2024; eMelbourne: Orange Order",
+     event: "Orange riot: a Catholic crowd attacks the Pastoral Hotel, and Orangemen inside fire into the street",
+     place: "Pastoral Hotel, Elizabeth Street",
+     scene: "A ROACH army of rioters swarms up the Pastoral Hotel to tear down the Orange banner, and shots fire from the windows."}
+  - {year: 1847, peg: rock, confidence: high, source: "SLV timeline; WP History of Melbourne (25 June)",
+     event: "Letters patent of Queen Victoria make Melbourne a city",
+     place: "Melbourne",
+     scene: "The Queen's letters patent fall like a ROCK on the town sign and crack TOWN off, leaving CITY of Melbourne."}
+  - {year: 1847, peg: rock, confidence: medium, source: "WP: Batman's Hill",
+     event: "A powder magazine is built on the western slope of Batman's Hill",
+     place: "Batman's Hill",
+     scene: "Soldiers dig into the ROCK of Batman's Hill and pack the hollow with gunpowder barrels."}
+  - {year: 1849, peg: rope, confidence: high, source: "SLV blog; La Trobe letter (8 Aug arrival)",
+     event: "After protests in Melbourne, La Trobe sends the convict ship Randolph on to Sydney",
+     place: "Hobsons Bay",
+     scene: "Melbourne protesters tie a ROPE to the Randolph's bow and tow the convict ship out of Hobsons Bay toward Sydney."}
+  - {year: 1849, peg: rope, confidence: high, source: "NSW legislation: Act of 12 October",
+     event: "The Melbourne Building Act controls party walls and fire risks in city buildings",
+     place: "Melbourne",
+     scene: "A ROPE of law ties every new city house to a fireproof party wall, and timber shacks must go."}
+  - {year: 1850, peg: lasso, confidence: high, source: "WP: Flagstaff Gardens; SLV (11 November)",
+     event: "News of the separation act reaches Melbourne, and thousands of people light a bonfire on Flagstaff Hill",
+     place: "Flagstaff Hill",
+     scene: "A burning LASSO circles Flagstaff Hill as thousands of townspeople cheer the ship that brings the separation news."}
+  - {year: 1850, peg: lasso, confidence: high, source: "WP: Coburg (December)",
+     event: "Sixteen prisoners move from the crowded Melbourne gaol to a new stockade at Pentridge",
+     place: "Pentridge",
+     scene: "A warder's LASSO pulls sixteen prisoners out of the crowded Melbourne gaol and up Sydney Road to the Pentridge stockade."}
+  # science
+  - {year: 1836, peg: match, confidence: high, source: "WP: Hoddle Grid",
+     event: "Robert Russell's first survey lays down the street grid that Hoddle later adopts",
+     place: "Collins Street line",
+     scene: "Surveyor Russell drags a burning MATCH across the grass and its scorch lines become the first Melbourne streets."}
+  - {year: 1837, peg: mug, confidence: high, source: "WP: Robert Hoddle (plan dated 25 March)",
+     event: "Hoddle's plan of the town, the Hoddle Grid, is finished",
+     place: "Hoddle Grid",
+     scene: "Robert Hoddle presses a MUG base into the riverbank again and again, and each ring becomes a block of the grid."}
+  - {year: 1837, peg: mug, confidence: high, source: "WP: Melbourne GPO (13 April)",
+     event: "The first post office opens under the name Melbourne",
+     place: "Melbourne post office",
+     scene: "The first Melbourne post office opens with a MUG on the counter as its only letterbox."}
+  - {year: 1837, peg: mug, confidence: high, source: "SLV timeline (30 December)",
+     event: "The first overland mail service between Melbourne and Sydney starts",
+     place: "Sydney track",
+     scene: "A mail rider gallops north toward Sydney with the first overland letters packed into a giant MUG."}
+  - {year: 1839, peg: map, confidence: high, source: "WP: Footscray",
+     event: "A punt starts to carry traffic across the Maribyrnong at Footscray, the link to the west",
+     place: "Footscray",
+     scene: "The Footscray punt floats across the Maribyrnong on a MAP that shows the only road to Geelong and the west."}
+  - {year: 1840, peg: horse, confidence: high, source: "WP: Flagstaff Gardens",
+     event: "A flagstaff on Burial Hill starts signals between the town and ships in the bay",
+     place: "Flagstaff Hill",
+     scene: "A HORSE hauls the tall signal mast up Burial Hill, and flags start to talk to the ships in the bay."}
+  - {year: 1840, peg: horse, confidence: high, source: "WP: Williamstown",
+     event: "A wooden lighthouse with an oil beacon is put up at Point Gellibrand",
+     place: "Point Gellibrand",
+     scene: "A HORSE turns the winch that lifts the oil beacon to the top of the wooden lighthouse at Point Gellibrand."}
+  - {year: 1841, peg: radio, confidence: high, source: "WP: Heidelberg",
+     event: "The Heidelberg Road Trust forms to build the road from Melbourne to Heidelberg",
+     place: "Heidelberg Road",
+     scene: "A RADIO on the first toll gate of the Heidelberg Road Trust plays as carts roll out toward Warringal."}
+  - {year: 1841, peg: radio, confidence: high, source: "WP: Melbourne GPO",
+     event: "A permanent post office building goes up on the site of the present GPO",
+     place: "Elizabeth and Bourke Streets",
+     scene: "Clerks in the new post office at Elizabeth and Bourke Streets sort the mail by the voice of a RADIO."}
+  - {year: 1842, peg: rhino, confidence: medium, source: "WP: Hawthorn",
+     event: "James Palmer starts the first punt across the Yarra to Hawthorn",
+     place: "Bridge Road",
+     scene: "James Palmer's punt carries a RHINO across the Yarra to Hawthorn on its first trip."}
+  - {year: 1845, peg: railway, confidence: disputed, source: "WP Princes Bridge (Jun-Oct 1845); SLV 1844",
+     event: "The first bridge over the Yarra, a wooden trestle toll bridge, replaces the punts",
+     place: "Swanston Street",
+     scene: "Planks laid like a RAILWAY track become the first wooden toll bridge over the Yarra at Swanston Street."}
+  - {year: 1846, peg: roach, confidence: high, source: "WP: Princes Bridge",
+     event: "The foundation stone of a stone bridge over the Yarra is laid",
+     place: "Swanston Street",
+     scene: "A giant ROACH carries the foundation stone of the stone bridge down the bank and sets it in the Yarra mud."}
+  - {year: 1846, peg: roach, confidence: high, source: "RMH history (20 March)",
+     event: "The foundation stone of the Melbourne Hospital is laid at Lonsdale and Swanston Streets",
+     place: "Lonsdale and Swanston Streets",
+     scene: "Mayor Palmer lays the hospital foundation stone, and a ROACH bandaged like a patient crawls under it at Lonsdale Street."}
+  - {year: 1848, peg: reef, confidence: high, source: "RMH history (15 March)",
+     event: "The Melbourne Hospital opens with ten beds, the first public hospital in the district",
+     place: "Lonsdale Street",
+     scene: "The Melbourne Hospital opens its ten beds, and the first patient is a diver cut by coral on a REEF."}
+  - {year: 1848, peg: reef, confidence: high, source: "WP: Yarra Bend Asylum",
+     event: "The Yarra Bend lunatic asylum opens as a ward of the Tarban Creek asylum",
+     place: "Yarra Bend",
+     scene: "Patients float on a REEF raft down the Yarra to the new asylum at the Yarra Bend."}
+  - {year: 1849, peg: rope, confidence: high, source: "WP: Williamstown (1849-50)",
+     event: "A bluestone lighthouse starts to replace the wooden one at Point Gellibrand",
+     place: "Point Gellibrand",
+     scene: "Workers loop a ROPE around bluestone blocks and hoist the new Williamstown lighthouse beside the old wooden one."}
+  - {year: 1850, peg: lasso, confidence: high, source: "WP: Williamstown (1 March)",
+     event: "The first Williamstown post office opens",
+     place: "Williamstown",
+     scene: "The Williamstown postmaster catches the mailbags off the ships with a LASSO on the day his post office opens."}
+  - {year: 1850, peg: lasso, confidence: high, source: "WP: Princes Bridge (15 November)",
+     event: "The stone Princes Bridge opens over the Yarra during the separation celebrations",
+     place: "Swanston Street",
+     scene: "A LASSO thrown across the Yarra hardens into the single stone arch of the first Princes Bridge as the crowd cheers."}
+  # religion
+  - {year: 1835, peg: mill, confidence: medium, source: "WP: St Paul's Cathedral; Wesley Church",
+     event: "Lay preacher Henry Reed leads the first Christian service in the settlement",
+     place: "St Paul's site",
+     scene: "Henry Reed stands on a MILL stone by the Yarra and leads the first Christian service of the settlement."}
+  - {year: 1836, peg: match, confidence: high, source: "WP: Wesley Church; ADB Orton (24 April)",
+     event: "Wesleyan Joseph Orton holds the first service by an ordained minister, at Batman's house",
+     place: "Batman's Hill",
+     scene: "Joseph Orton strikes a MATCH to light the candles in Batman's house for the first service by an ordained minister."}
+  - {year: 1837, peg: mug, confidence: medium, source: "WP: Wurundjeri; Yoorrook submission",
+     event: "George Langhorne starts the government Aboriginal mission and school on the south bank of the Yarra",
+     place: "Botanic Gardens site",
+     scene: "George Langhorne ladles mission soup into a MUG for each Kulin child at the Yarra school, where the Botanic Gardens are now."}
+  - {year: 1837, peg: mug, confidence: high, source: "WP: Scots' Church (25-31 December)",
+     event: "James Clow starts Presbyterian services in the Pioneers' Church near William Street",
+     place: "William and Little Collins Streets",
+     scene: "James Clow rings a MUG like a bell to call the Presbyterians to the Pioneers' Church."}
+  - {year: 1838, peg: movie, confidence: high, source: "WP: Scots' Church (July)",
+     event: "A temporary timber Scots' Church opens on Collins Street",
+     place: "Collins Street",
+     scene: "The timber Scots' Church opens on Collins Street with a MOVIE of the Scottish Highlands as its altar window."}
+  - {year: 1838, peg: movie, confidence: medium, source: "WP: Wesley Church",
+     event: "The Wesleyans build their first small chapel",
+     place: "Collins Street",
+     scene: "Wesleyans sell MOVIE tickets at the door to pay for the last board of their small first chapel."}
+  - {year: 1838, peg: movie, confidence: high, source: "WP: Collins Street Baptist Church",
+     event: "The first Baptist service is held in a tent on a vacant block",
+     place: "Collins Street",
+     scene: "The first Baptist congregation watches its service like a MOVIE through the open flaps of a tent on Collins Street."}
+  - {year: 1839, peg: map, confidence: high, source: "ADB: Geoghegan; Ballarat diocese (19 May)",
+     event: "Father Patrick Geoghegan says the first Catholic Mass in Melbourne in the open air",
+     place: "Elizabeth and Little Collins Streets",
+     scene: "Father Geoghegan spreads a MAP of Ireland over a wooden box and says the first Mass in Melbourne on it."}
+  - {year: 1839, peg: map, confidence: high, source: "WP: Melbourne Hebrew Congregation",
+     event: "Jewish High Holiday services are held for the first time",
+     place: "Melbourne",
+     scene: "Melbourne's first Jews mark the High Holidays on a MAP pinned to the wall, with Jerusalem circled."}
+  - {year: 1839, peg: map, confidence: medium, source: "WP: St Michael's Uniting Church (1839-41)",
+     event: "Work starts on the Independent church on Collins Street, one of the first churches in the district",
+     place: "Collins and Russell Streets",
+     scene: "Congregationalists build their Collins Street chapel by following a MAP drawn on a builder's door."}
+  - {year: 1839, peg: map, confidence: high, source: "WP: St James' Old Cathedral (9 November)",
+     event: "La Trobe lays the foundation stone of St James' church",
+     place: "William and Collins Streets",
+     scene: "La Trobe lays the St James' foundation stone on a MAP of Melbourne at the corner of William and Collins Streets."}
+  - {year: 1841, peg: radio, confidence: high, source: "WP: Melbourne Hebrew Congregation",
+     event: "The Melbourne Hebrew Congregation is formed",
+     place: "Bourke Street",
+     scene: "A RADIO calls the Jews of Melbourne together, and they form the Melbourne Hebrew Congregation."}
+  - {year: 1841, peg: radio, confidence: high, source: "WP: Wesley Church (June)",
+     event: "A larger Wesleyan chapel for six hundred people opens on Collins Street",
+     place: "Collins Street",
+     scene: "A RADIO broadcasts the hymns from the big new Wesleyan chapel on Collins Street to the overflow crowd outside."}
+  - {year: 1841, peg: radio, confidence: high, source: "WP: Scots' Church (3 October)",
+     event: "The first purpose-built Scots' Church opens at Collins and Russell Streets",
+     place: "Collins and Russell Streets",
+     scene: "Bagpipes sound through a RADIO on the roof as the first brick Scots' Church opens at Collins and Russell Streets."}
+  - {year: 1841, peg: radio, confidence: high, source: "WP: St Francis' Church (4 October)",
+     event: "The foundation stone of St Francis' Church is laid on the feast of St Francis",
+     place: "Elizabeth and Lonsdale Streets",
+     scene: "Catholics bury a RADIO under the foundation stone of St Francis' Church so it can sing for its saint's day."}
+  - {year: 1842, peg: rhino, confidence: high, source: "WP: St Francis' Church (22 May)",
+     event: "The first Mass is said in the finished nave of St Francis' Church",
+     place: "Elizabeth Street",
+     scene: "A RHINO kneels in the new nave of St Francis' Church as the first Mass begins under its roof."}
+  - {year: 1842, peg: rhino, confidence: high, source: "WP: St James' Old Cathedral (2 October)",
+     event: "St James' church opens for worship before it is finished",
+     place: "William and Collins Streets",
+     scene: "A RHINO pushes open the doors of half-built St James' church, and the first Anglican congregation files in."}
+  - {year: 1842, peg: rhino, confidence: medium, source: "WP: Brighton, Victoria",
+     event: "St Andrew's Anglican church is founded at Brighton",
+     place: "Brighton",
+     scene: "Brighton settlers harness a RHINO to drag timber for their new St Andrew's church."}
+  - {year: 1843, peg: ram, confidence: high, source: "WP: Collins Street Baptist Church",
+     event: "The Collins Street Baptist Church is founded, now the oldest Baptist church in Australia",
+     place: "Collins Street",
+     scene: "A RAM is the first member baptised in the Collins Street Baptist Church, dunked in a water tank."}
+  - {year: 1845, peg: railway, confidence: high, source: "WP: Collins Street Baptist Church",
+     event: "The first Baptist chapel is built on the Collins Street site",
+     place: "Collins Street",
+     scene: "A RAILWAY wagon delivers the bricks, and the first Baptist chapel rises on its Collins Street block."}
+  - {year: 1845, peg: railway, confidence: high, source: "WP: St Francis' Church (23 October)",
+     event: "The completed St Francis' Church is blessed",
+     place: "Elizabeth Street",
+     scene: "The priest sprinkles holy water on a RAILWAY carriage parked at the door as finished St Francis' Church is blessed."}
+  - {year: 1846, peg: roach, confidence: high, source: "WP: St Peter's Eastern Hill (18 June)",
+     event: "La Trobe lays the foundation stone of St Peter's Church on Eastern Hill",
+     place: "Eastern Hill",
+     scene: "La Trobe lowers the St Peter's foundation stone on Eastern Hill and squashes a ROACH under it."}
+  - {year: 1847, peg: rock, confidence: high, source: "WP: St James' Old Cathedral",
+     event: "St James' church is finished",
+     place: "William and Collins Streets",
+     scene: "Builders set the last ROCK on the tower, and St James' church is finished at last."}
+  - {year: 1847, peg: rock, confidence: high, source: "WP: Melbourne Hebrew Congregation",
+     event: "The first synagogue is built on Bourke Street",
+     place: "Bourke Street",
+     scene: "The Hebrew Congregation carves its first Bourke Street synagogue out of a single ROCK."}
+  - {year: 1847, peg: rock, confidence: high, source: "WP: St Peter's Eastern Hill",
+     event: "St Peter's Church on Eastern Hill is first used for services",
+     place: "Eastern Hill",
+     scene: "Worshippers sit on a ROCK inside unfinished St Peter's at the first service on Eastern Hill."}
+  - {year: 1848, peg: reef, confidence: high, source: "ADB: Perry (installed 28 January)",
+     event: "Charles Perry, the first Anglican bishop of Melbourne, is installed at St James'",
+     place: "St James' church",
+     scene: "Bishop Perry steps off the clipper Stag over a REEF and walks straight to his throne in St James'."}
+  - {year: 1848, peg: reef, confidence: high, source: "ADB: Goold (installed 8 October)",
+     event: "James Goold, the first Catholic bishop of Melbourne, is installed at St Francis'",
+     place: "St Francis' Church",
+     scene: "Bishop Goold's coach crosses a dry REEF of rock on the overland road and stops at St Francis' for his installation."}
+  - {year: 1849, peg: rope, confidence: medium, source: "WP: Heidelberg",
+     event: "St John's Anglican church is built at Heidelberg",
+     place: "Heidelberg",
+     scene: "Heidelberg settlers pull the bell of new St John's church with a ROPE for the first time."}
+  # arts
+  - {year: 1836, peg: match, confidence: medium, source: "WP: Batman's Treaty",
+     event: "John Helder Wedge's first map of Melbourne is published, with the village site and the association's land",
+     place: "Yarra settlement",
+     scene: "John Wedge draws the first map of Melbourne with a burnt MATCH, splitting the land among the association men."}
+  - {year: 1838, peg: movie, confidence: high, source: "WP: Fawkner; Port Phillip Herald (1 January)",
+     event: "Fawkner's handwritten Melbourne Advertiser, the first newspaper of the district, appears",
+     place: "Fawkner's hotel",
+     scene: "Fawkner writes the Melbourne Advertiser by hand, one copy at a time, like the caption cards of a silent MOVIE."}
+  - {year: 1838, peg: movie, confidence: high, source: "Port Phillip Gazette history (27 October)",
+     event: "Arden and Strode publish the first issue of the Port Phillip Gazette",
+     place: "Queen Street",
+     scene: "Arden and Strode print the Port Phillip Gazette with a MOVIE projector instead of a press in Queen Street."}
+  - {year: 1839, peg: map, confidence: high, source: "WP: Fawkner (6 February)",
+     event: "Fawkner, now licensed, starts the Port Phillip Patriot and Melbourne Advertiser",
+     place: "Collins Street",
+     scene: "Fawkner prints his licence on a MAP of the town and folds it into the first Port Phillip Patriot."}
+  - {year: 1839, peg: map, confidence: high, source: "WP: Kings Domain",
+     event: "La Trobe's prefabricated cottage is put up at Jolimont",
+     place: "Jolimont",
+     scene: "La Trobe's servants unpack the prefabricated cottage at Jolimont by following a MAP printed on the crate."}
+  - {year: 1840, peg: horse, confidence: high, source: "WP: Port Phillip Herald (3 January)",
+     event: "The Port Phillip Herald first appears, from a weatherboard shack in Collins Street",
+     place: "Collins Street",
+     scene: "A HORSE kicks open the weatherboard shack in Collins Street and gallops off with the first Port Phillip Herald."}
+  - {year: 1841, peg: radio, confidence: high, source: "AusStage; SLV (12 April)",
+     event: "The Pavilion beside the Eagle Tavern opens with a concert, the first theatre building",
+     place: "Bourke Street",
+     scene: "A RADIO plays the opening concert in the timber Pavilion beside the Eagle Tavern on Bourke Street."}
+  - {year: 1842, peg: rhino, confidence: medium, source: "eMelbourne Feb 1842; AusStage Aug 1842",
+     event: "The Pavilion reopens as the Royal Victoria Theatre with the first plays",
+     place: "Bourke Street",
+     scene: "A RHINO in a costume takes the first bow on the stage of the Royal Victoria Theatre on Bourke Street."}
+  - {year: 1842, peg: rhino, confidence: high, source: "WP: Melbourne Athenaeum (December)",
+     event: "The Mechanics' Institution finishes its brick Hall of Arts on Collins Street",
+     place: "Collins Street",
+     scene: "A RHINO carries the last bricks up the ladder of the Mechanics' Hall of Arts on Collins Street."}
+  - {year: 1845, peg: railway, confidence: high, source: "WP: Queen's Theatre (21 April)",
+     event: "The Queen's Theatre opens with the drama Bear Hunters, or The Fatal Ravine",
+     place: "Queen Street",
+     scene: "A RAILWAY engine bursts through the backdrop of Bear Hunters on the opening night of the Queen's Theatre."}
+  - {year: 1845, peg: railway, confidence: high, source: "WP: Queen's Theatre",
+     event: "George Coppin and his wife make their Australian debut at the Queen's Theatre in The Lady of Lyons",
+     place: "Queen's Theatre",
+     scene: "George Coppin rides a RAILWAY carriage onto the stage for his first Australian part in The Lady of Lyons."}
+  - {year: 1845, peg: railway, confidence: high, source: "WP: Fawkner (15 May)",
+     event: "The Port Phillip Patriot becomes a daily paper",
+     place: "Collins Street",
+     scene: "The Port Phillip Patriot goes daily, and a RAILWAY van takes each morning's papers through the town."}
+  - {year: 1846, peg: roach, confidence: high, source: "WP: The Argus; SLV timeline (2 June)",
+     event: "The first edition of The Argus is published",
+     place: "Collins Street",
+     scene: "A ROACH with a hundred eyes, the Argus, reads every page of the first edition of the new paper."}
+  - {year: 1846, peg: roach, confidence: high, source: "WP: Heidelberg",
+     event: "Joseph Hawdon builds the Gothic Banyule Homestead above the Yarra",
+     place: "Banyule",
+     scene: "Joseph Hawdon chases a ROACH out of the pointed Gothic windows of his new Banyule Homestead."}
+  - {year: 1849, peg: rope, confidence: high, source: "WP: Port Phillip Herald (1 January)",
+     event: "The Port Phillip Herald becomes the Melbourne Morning Herald, a daily",
+     place: "Collins Street",
+     scene: "Printers pull a ROPE to hoist the new sign, Melbourne Morning Herald, over the old Port Phillip Herald office."}
+  - {year: 1849, peg: rope, confidence: high, source: "WP: Port Phillip Herald (18 June)",
+     event: "The Argus becomes a daily paper",
+     place: "Collins Street",
+     scene: "The Argus newsboys skip with a ROPE made of daily papers, now printed every morning."}
+  - {year: 1849, peg: rope, confidence: high, source: "WP: Toorak House",
+     event: "Merchant James Jackson builds the Italianate mansion Toorak House",
+     place: "Toorak",
+     scene: "James Jackson climbs a ROPE up the Italianate tower of his new Toorak House."}
+  - {year: 1850, peg: lasso, confidence: high, source: "WP: Hawthorn",
+     event: "James Palmer builds the mansion Invergowrie, first called Burwood, at Hawthorn",
+     place: "Hawthorn",
+     scene: "James Palmer throws a LASSO around his hill at Hawthorn and builds the mansion Burwood on it."}
+  # economy
+  - {year: 1836, peg: match, confidence: medium, source: "WP: Dights Falls (plaque, December)",
+     event: "Overlanders Gardiner, Hawdon and Hepburn drive the first cattle across the Yarra near the falls",
+     place: "Dights Falls",
+     scene: "The overlanders light a MATCH to show the cattle the ford, and the first herd crosses the Yarra below the falls."}
+  - {year: 1837, peg: mug, confidence: high, source: "WP: Hoddle Grid; Robert Hoddle (1 June)",
+     event: "The first sale of town land: Hoddle auctions half-acre lots around the Customs House block",
+     place: "Customs House block",
+     scene: "Hoddle the auctioneer bangs a MUG down as a gavel and sells the first half-acre lots of Melbourne."}
+  - {year: 1837, peg: mug, confidence: medium, source: "NLA plan; eMelbourne (1 November)",
+     event: "The second sale of town land is held",
+     place: "Hoddle Grid",
+     scene: "At the second land sale, buyers drop gold sovereigns into a MUG for each town lot."}
+  - {year: 1838, peg: movie, confidence: high, source: "WP: Williamstown",
+     event: "Convicts build a stone jetty at Williamstown",
+     place: "Gem Pier site, Williamstown",
+     scene: "Convicts in chains film a MOVIE of themselves as they lay the stone jetty at Williamstown."}
+  - {year: 1838, peg: movie, confidence: high, source: "WP: Bank of Australasia (28 August)",
+     event: "The Bank of Australasia opens a Melbourne branch",
+     place: "Collins Street",
+     scene: "The Bank of Australasia's Melbourne branch opens with a MOVIE showing its strongroom to the first customers."}
+  - {year: 1838, peg: movie, confidence: high, source: "WP: Union Bank of Australia (18 October)",
+     event: "The Union Bank opens a branch after it buys the business of the Derwent Bank, the first bank in town",
+     place: "Collins Street",
+     scene: "The Union Bank swallows the Derwent Bank's office in a MOVIE scene and opens its own branch in town."}
+  - {year: 1839, peg: map, confidence: low, source: "WP: Timeline of Melbourne history",
+     event: "The third sale of town land is held",
+     place: "Hoddle Grid",
+     scene: "Speculators at the third land sale bid for town lots marked in red on a MAP of the grid."}
+  - {year: 1839, peg: map, confidence: low, source: "WP: Timeline of Melbourne history",
+     event: "Bluestone quarrying starts at the Clifton Hill quarry",
+     place: "Clifton Hill",
+     scene: "Quarrymen at Clifton Hill crack open the basalt and find a MAP of bluestone streets inside."}
+  - {year: 1839, peg: map, confidence: medium, source: "WP: Port Melbourne; Wilbraham Liardet",
+     event: "Wilbraham Liardet sets up a hotel, a jetty and a mail boat at Sandridge",
+     place: "Sandridge",
+     scene: "Wilbraham Liardet rows the mail to town by a MAP drawn on his oar, from his new hotel and jetty at Sandridge."}
+  - {year: 1840, peg: horse, confidence: high, source: "WP: Princes Bridge (22 April)",
+     event: "A private company forms to build a bridge across the Yarra",
+     place: "Swanston Street",
+     scene: "The bridge company's shareholders pay in by tying their cash to a HORSE that swims the Yarra."}
+  - {year: 1840, peg: horse, confidence: disputed, source: "WP Kew (mill 1840); WP Dights Falls (1841)",
+     event: "John Dight's water-powered flour mill starts work at the falls on the Yarra",
+     place: "Dights Falls",
+     scene: "John Dight's mill wheel turns at the Yarra falls, and a HORSE carries the first flour sacks to town."}
+  - {year: 1841, peg: radio, confidence: high, source: "WP: Western Market (December)",
+     event: "The Western Market opens on the block of Market, Collins and William Streets",
+     place: "Market Street",
+     scene: "Stallholders at the new Western Market shout their prices over a RADIO on Market Street."}
+  - {year: 1841, peg: radio, confidence: high, source: "WP: Customs House, Melbourne",
+     event: "A two-storey bluestone Customs House replaces the customs tent by the river",
+     place: "Flinders Street",
+     scene: "Customs officers move from their tent into the new bluestone Customs House and tune a RADIO to the shipping news."}
+  - {year: 1842, peg: rhino, confidence: medium, source: "Museums Victoria; PROV (1 January)",
+     event: "The Savings Bank of Port Phillip opens",
+     place: "Melbourne",
+     scene: "Workers drop their shillings into a RHINO money box at the counter of the new Savings Bank of Port Phillip."}
+  - {year: 1843, peg: ram, confidence: high, source: "RBA: 1840s depression (January)",
+     event: "The Port Phillip Bank fails in the depression, after loans to its own directors",
+     place: "Melbourne",
+     scene: "A RAM butts open the empty vault of the Port Phillip Bank, and the depositors find only directors' IOUs."}
+  - {year: 1847, peg: rock, confidence: high, source: "WP: Eastern Market",
+     event: "The Eastern Market opens at Bourke and Stephen Streets",
+     place: "Bourke Street",
+     scene: "Market gardeners pile vegetables on a ROCK at the corner of Bourke Street as the Eastern Market opens."}
+  - {year: 1850, peg: lasso, confidence: high, source: "WP: History of Melbourne",
+     event: "Richard Goldsbrough holds the first regular wool auctions in Bourke Street",
+     place: "Bourke Street",
+     scene: "Richard Goldsbrough sells each wool bale by throwing a LASSO round it at his first Bourke Street auction."}
+  - {year: 1850, peg: lasso, confidence: high, source: "eoas.info; Docklands News (28 August)",
+     event: "The City of Melbourne Gas and Coke Company forms at a meeting in the Mechanics' Institute",
+     place: "Mechanics' Institute",
+     scene: "Shareholders at the Mechanics' Institute catch a cloud of gas in a LASSO and found the Melbourne gas company."}
+  # society
+  - {year: 1835, peg: mill, confidence: high, source: "WP: History of Melbourne (8 June)",
+     event: "Batman writes in his journal of the Yarra site: this will be the place for a village",
+     place: "Yarra River",
+     scene: "Batman sees a MILL turning in deep fresh water up the Yarra and writes: this will be the place for a village."}
+  - {year: 1836, peg: match, confidence: high, source: "WP: John Batman; Batman's Hill (April)",
+     event: "Batman builds his house at the foot of Batman's Hill and brings his family",
+     place: "Batman's Hill",
+     scene: "Batman lights his first hearth with a MATCH in the new house at the foot of Batman's Hill."}
+  - {year: 1836, peg: match, confidence: high, source: "WP: Sunbury",
+     event: "George Evans and William Jackson make the first settlement at Sunbury",
+     place: "Sunbury",
+     scene: "George Evans and William Jackson light a MATCH and start the first fire of Sunbury's first settlement."}
+  - {year: 1837, peg: mug, confidence: high, source: "WP: Williamstown; Robert Hoddle",
+     event: "Williamstown is named after King William and its first streets are laid out and sold",
+     place: "Williamstown",
+     scene: "King William's face on a MUG names the port at Point Gellibrand: Williamstown, with its first streets laid out."}
+  - {year: 1837, peg: mug, confidence: high, source: "WP: Prahran",
+     event: "George Langhorne names the Prahran area Pur-ra-ran",
+     place: "Prahran",
+     scene: "George Langhorne writes Pur-ra-ran on a MUG, and the swampy land between the waters gets its name, Prahran."}
+  - {year: 1837, peg: mug, confidence: medium, source: "WP: Dandenong",
+     event: "The Dandenong district becomes a pastoral run",
+     place: "Dandenong",
+     scene: "A squatter drives his sheep onto the Dandenong flats and stakes the run with a tin MUG on a post."}
+  - {year: 1838, peg: movie, confidence: medium, source: "SLV blog; WP Batman's Hill gives 1839",
+     event: "The first race meeting in Melbourne is run beside Batman's Hill",
+     place: "Batman's Hill",
+     scene: "Batman's mare wins the Town Plate below Batman's Hill as a MOVIE crowd watches from the slope."}
+  - {year: 1838, peg: movie, confidence: high, source: "WP: Heidelberg",
+     event: "Land at Heidelberg is sold at the first Crown auction of rural lots",
+     place: "Heidelberg",
+     scene: "Buyers at the Heidelberg land auction queue at a MOVIE box office for tickets to bid on the Yarra valley lots."}
+  - {year: 1838, peg: movie, confidence: high, source: "WP: Collingwood",
+     event: "The subdivision and sale of Collingwood land begins",
+     place: "Collingwood",
+     scene: "A MOVIE director marks the first Collingwood lots with chalk and sells them scene by scene."}
+  - {year: 1838, peg: movie, confidence: high, source: "WP: Melbourne Club (17 December)",
+     event: "Twenty-three gentlemen found the Melbourne Club at Fawkner's hotel",
+     place: "Collins and Market Streets",
+     scene: "Twenty-three gentlemen found the Melbourne Club in Fawkner's hotel and close the doors for a private MOVIE night."}
+  - {year: 1838, peg: movie, confidence: medium, source: "WP: Flagstaff Gardens",
+     event: "The Melbourne cemetery is marked out on the site of the later Queen Victoria Market",
+     place: "Queen Victoria Market site",
+     scene: "A MOVIE crew's ropes mark out the town cemetery on the hill where the Queen Victoria Market stands now."}
+  - {year: 1839, peg: map, confidence: high, source: "WP: Fitzroy (13 February)",
+     event: "Newtown, later Fitzroy, is cut into lots and sold, the first suburb of Melbourne",
+     place: "Fitzroy",
+     scene: "Surveyors draw Newtown on a MAP outside the town line, and Melbourne's first suburb, Fitzroy, goes on sale."}
+  - {year: 1839, peg: map, confidence: high, source: "WP: John Batman (6 May)",
+     event: "John Batman dies and is buried in the town cemetery",
+     place: "Old Melbourne Cemetery",
+     scene: "John Batman's coffin goes into the town cemetery with his MAP of Batmania folded on the lid."}
+  - {year: 1839, peg: map, confidence: high, source: "WP: Melbourne Athenaeum",
+     event: "The Melbourne Mechanics' Institution is founded, now the Athenaeum",
+     place: "Collins Street",
+     scene: "Melbourne's mechanics teach each other to read a MAP at the first class of their new Mechanics' Institution."}
+  - {year: 1839, peg: map, confidence: medium, source: "Melbourne Water; Darebin heritage",
+     event: "The first big Yarra flood puts the south bank under water at Christmas",
+     place: "Southbank",
+     scene: "On Christmas Day the Yarra floods and the south bank disappears from the town MAP under deep water."}
+  - {year: 1840, peg: horse, confidence: high, source: "VRC: 180 years at Flemington (3 March)",
+     event: "The first race meeting is held on the Saltwater Flat, now Flemington racecourse",
+     place: "Flemington",
+     scene: "Mountain Maid, a HORSE, wins the Town Plate at the first race meeting on the Saltwater Flat at Flemington."}
+  - {year: 1840, peg: horse, confidence: high, source: "SLV blog; Monument Australia (April)",
+     event: "Typhus ship Glen Huntly: its immigrants go into a quarantine camp at Little Red Bluff",
+     place: "Point Ormond, Elwood",
+     scene: "A HORSE drags the tents of the typhus camp to Little Red Bluff for the sick immigrants of the Glen Huntly."}
+  - {year: 1840, peg: horse, confidence: high, source: "WP: Hawthorn",
+     event: "Hawthorn is gazetted, named by La Trobe for its hawthorn-like bushes",
+     place: "Hawthorn",
+     scene: "La Trobe's HORSE eats flowering bushes like English hawthorn, and he names the district Hawthorn."}
+  - {year: 1840, peg: horse, confidence: high, source: "WP: Coburg",
+     event: "Surveyor Henry Foot names the village Pentridge, now Coburg",
+     place: "Coburg",
+     scene: "Henry Foot rides his HORSE along the Merri Creek and names the village Pentridge after his Dorset home."}
+  - {year: 1840, peg: horse, confidence: medium, source: "WP: Heidelberg (by 1840)",
+     event: "Warringal is surveyed as a township, the start of Heidelberg village",
+     place: "Heidelberg",
+     scene: "A surveyor's HORSE stamps the corners of Warringal township beside the Yarra at Heidelberg."}
+  - {year: 1841, peg: radio, confidence: high, source: "WP: Brighton, Victoria (5 February)",
+     event: "Henry Dendy arrives to claim his special survey, and Brighton is laid out in a crescent",
+     place: "Brighton",
+     scene: "Henry Dendy follows a RADIO signal to the land he bought unseen in England, and lays out Brighton's crescent streets."}
+  - {year: 1842, peg: rhino, confidence: high, source: "WP: St Kilda (7 December)",
+     event: "La Trobe names St Kilda after a schooner, and its first Crown land is sold",
+     place: "St Kilda",
+     scene: "A RHINO swims ashore from the schooner Lady of St Kilda, and the beach gets its name and its first land sale."}
+  - {year: 1842, peg: rhino, confidence: high, source: "WP: Collingwood",
+     event: "Collingwood gets its name from Nelson's admiral",
+     place: "Collingwood",
+     scene: "Admiral Collingwood rides a RHINO onto the Collingwood flats and gives the suburb his name."}
+  - {year: 1842, peg: rhino, confidence: medium, source: "Old Treasury Building; Darebin heritage",
+     event: "A July flood leaves the town like a string of islands",
+     place: "Yarra flats",
+     scene: "A RHINO wades through the July flood between the string of islands that was Melbourne."}
+  - {year: 1844, peg: warrior, confidence: high, source: "WP: Merri Creek (January)",
+     event: "The Wurundjeri host a great gathering of Kulin clans at the Merri Creek",
+     place: "Merri Creek",
+     scene: "A WARRIOR of every Kulin clan arrives at the Merri Creek for the great gathering the Wurundjeri host."}
+  - {year: 1844, peg: warrior, confidence: medium, source: "PROV: exiles register (16 November)",
+     event: "The Royal George lands the first exiles, the Pentonvillains, at Melbourne",
+     place: "Hobsons Bay",
+     scene: "A WARRIOR guard marches the first Pentonvillain exiles off the Royal George into Melbourne."}
+  - {year: 1844, peg: warrior, confidence: low, source: "Old Treasury Building: floods",
+     event: "A Yarra flood covers the low ground of the town",
+     place: "Yarra flats",
+     scene: "A WARRIOR fights the rising Yarra with a shield as the flood fills the low streets."}
+  - {year: 1845, peg: railway, confidence: medium, source: "austbuttonhistory; eMelbourne",
+     event: "The Melbourne Fire Prevention Society forms, the first volunteer fire brigade",
+     place: "Melbourne",
+     scene: "Volunteers race a RAILWAY handcar of water buckets to Condell's burning brewery as the first fire brigade forms."}
+  - {year: 1846, peg: roach, confidence: disputed, source: "Baptcare: opened 1 Jan 1846; WP Wurundjeri 1845",
+     event: "The Baptist Merri Creek Aboriginal School opens for Kulin children",
+     place: "Merri Creek",
+     scene: "Teacher Edward Peacock's first lesson at the Merri Creek school is to spell ROACH for twenty-seven Kulin children."}
+  - {year: 1846, peg: roach, confidence: high, source: "WP: Billibellary (10 August)",
+     event: "Billibellary, ngurungaeta of the Wurundjeri-willam, dies of a lung illness",
+     place: "Merri Creek",
+     scene: "Billibellary coughs a ROACH into the Merri Creek fire, and the great Wurundjeri leader dies of the lung illness."}
+  - {year: 1846, peg: roach, confidence: high, source: "WP: Royal Botanic Gardens Melbourne",
+     event: "La Trobe chooses the swampy south bank site for the Botanic Gardens",
+     place: "South Yarra",
+     scene: "La Trobe chases a ROACH through the south bank swamp and reserves the ground for the Botanic Gardens."}
+  - {year: 1848, peg: reef, confidence: medium, source: "Victorian Heritage Database",
+     event: "A large Crown reserve at Flemington is set aside as a public racecourse",
+     place: "Flemington",
+     scene: "Racehorses gallop round a coral REEF set out on the Flemington flats, now a public racecourse reserve."}
+  - {year: 1849, peg: rope, confidence: medium, source: "Old Treasury Building; Melbourne Water",
+     event: "A great flood makes a lake from Emerald Hill to Flemington and covers St Kilda Road",
+     place: "St Kilda Road",
+     scene: "Boatmen throw a ROPE to residents stranded on their roofs as the flood covers St Kilda Road."}
+  - {year: 1849, peg: rope, confidence: high, source: "PROV: VA1278 (October)",
+     event: "A meeting at the Mechanics' Institute forms the committee of the Victorian Benevolent Society",
+     place: "Mechanics' Institute",
+     scene: "Citizens at the Mechanics' Institute throw a ROPE of charity to Melbourne's poor and form the Benevolent Society."}
+  - {year: 1850, peg: lasso, confidence: high, source: "PROV: VA1278 (24 June)",
+     event: "La Trobe lays the foundation stone of the Benevolent Asylum in North Melbourne",
+     place: "North Melbourne",
+     scene: "La Trobe swings a LASSO to lower the foundation stone of the Benevolent Asylum into place in North Melbourne."}
+  - {year: 1850, peg: lasso, confidence: medium, source: "WP: Royal Park, Melbourne",
+     event: "La Trobe reserves a large park north of the town, now Royal Park",
+     place: "Royal Park",
+     scene: "La Trobe throws a LASSO around a huge area north of the town and keeps it as parkland, now Royal Park."}
+world_refs:
+  - {year: 1835, event: "Batman and Fawkner settle Port Phillip, the start of Melbourne", cell: oceania_politics_1800_1945}
+  - {year: 1835, event: "Batman's treaty with the Wurundjeri elders", cell: oceania_politics_1800_1945}
+  - {year: 1838, event: "Melbourne Cricket Club is founded", cell: oceania_society_1800_1945}
+  - {year: 1847, event: "Anglican diocese of Melbourne is created", cell: oceania_religion_1800_1945}
+out_refs:
+  - {year: 1836, event: "Bourke proclaims the Port Phillip settlement under a police magistrate", reason: "colony government"}
+  - {year: 1838, event: "Robinson is appointed Chief Protector of Aborigines", reason: "colony appointment"}
+  - {year: 1839, event: "Gipps defines the borders of the Port Phillip District", reason: "colony government"}
+  - {year: 1841, event: "Judge Willis takes office as resident judge of Port Phillip", reason: "colony court"}
+  - {year: 1843, event: "Port Phillip and the Town of Melbourne elect members to the Sydney council", reason: "colony election"}
+  - {year: 1843, event: "Gipps removes Judge Willis", reason: "colony court"}
+  - {year: 1848, event: "Melbourne voters elect Earl Grey in protest against rule from Sydney", reason: "colony election (unsure)"}
+  - {year: 1849, event: "The Port Phillip Protectorate is abolished", reason: "district government"}
+  - {year: 1850, event: "The Australian Constitutions Act provides for the separation of Port Phillip", reason: "imperial act"}
