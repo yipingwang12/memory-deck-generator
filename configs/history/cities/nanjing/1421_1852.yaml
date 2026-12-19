@@ -1,0 +1,476 @@
+# City: Nanjing x 1421-1852 (the Ming southern capital after the court leaves for Beijing, the Bao'en temple
+# and Porcelain Tower, the decay of the Ming palace, the Qinhuai quarter and the print trade, the Jesuits, the
+# Qing entry and Jiangning, the Manchu garrison city, the Imperial Silk Manufactory and the Cao family, Yuan Mei's
+# Sui Garden, to the British fleet of 1842 and the eve of the Taiping capture).
+# DRAFT 2026-12-18.
+# Area: Nanjing prefecture-level city, all eleven districts (Xuanwu, Qinhuai, Jianye, Gulou, Qixia, Yuhuatai,
+# Jiangning with Niushou hill, Pukou with Jiangpu, Luhe, Lishui, Gaochun). Zhenjiang, Yangzhou, Jurong and
+# Ma'anshan are OUT.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"). Court, ministry, provincial and
+# imperial-tour events -> out_refs. World-grid events -> world_refs.
+# Dates: memory pass + web check (42 of 45 searches; en/zh Wikipedia, Ming shi Wuxing zhi and Qing shi gao
+# Zaiyi zhi on zh Wikisource, Dreyer via en WP (Bao'en temple), CBDB (Yuan Mei), Water 2021 (1849 flood),
+# rujiazg (Zhongshan Academy), MDPI Religions 2023 (Ricci), The Paper (Shitao)).
+# Ming and Qing reign and lunar dates converted per source; lunar new-year gap -> Western year of the day.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1425, peg: nail, confidence: high, source: "en WP: Zheng He (24 Feb 1425)",
+     event: "Zheng He becomes grand defender of Nanjing and keeps the treasure fleet to guard the city",
+     place: "Defender's office, Nanjing",
+     scene: "Zheng He drives a ship's NAIL through the city gate key of Nanjing and hangs it on his belt as grand defender."}
+  - {year: 1441, peg: radio, confidence: medium, source: "Search: two-capital system fixed in Zhengtong 6",
+     event: "The two-capital system is fixed: Beijing is the capital and Nanjing the secondary capital with its own ministries",
+     place: "Nanjing ministries",
+     scene: "A RADIO on a Nanjing ministry desk announces that Beijing is the capital, and the clerks paint 'Nanjing' on every seal."}
+  - {year: 1555, peg: lily, confidence: high, source: "en WP: Jiajing wokou raids; chronology (1555)",
+     event: "A band of about sixty pirates marches from Zhejiang to the walls of Nanjing and the large garrison does not stop it",
+     place: "Anding Gate, south wall",
+     scene: "Sixty pirates throw a LILY over Anding Gate to mock the huge Nanjing garrison, then march on to Moling Pass."}
+  - {year: 1560, peg: cheese, confidence: high, source: "Ming shi j.18: Jiajing 39, 2nd month",
+     event: "Zhenwu battalion mutiny: unpaid soldiers kill the vice minister of revenue Huang Maoguan",
+     place: "Ministry of Revenue, Nanjing",
+     scene: "Hungry Zhenwu soldiers find no CHEESE in their pay sacks and storm the revenue office to kill Huang Maoguan."}
+  - {year: 1638, peg: movie, confidence: disputed, source: "zh WP: Gu Gao (1638); zh WP Wu Yingji gives 1639",
+     event: "Fushe students post the Proclamation against Ruan Dacheng and drive him from public life in the city",
+     place: "Imperial Academy and Qinhuai streets",
+     scene: "Fushe students project a MOVIE of Ruan Dacheng's crimes on the academy wall, and the crowd hisses him out of town."}
+  - {year: 1645, peg: railway, confidence: high, source: "zh WP: Jiangning fu (Shunzhi 2)",
+     event: "The Qing rename the city Jiangning",
+     place: "Prefecture office",
+     scene: "A RAILWAY signalman pulls a lever, and the station board flips from Yingtian to Jiangning."}
+  - {year: 1649, peg: rope, confidence: high, source: "zh WP: Ming Palace chronology (Shunzhi 6)",
+     event: "The Qing turn the old Ming imperial city into the walled Manchu garrison city",
+     place: "Ming imperial city, east Nanjing",
+     scene: "Manchu bannermen stretch a ROPE round the ruined Ming palace and claim it as their own garrison town."}
+  - {year: 1659, peg: elbow, confidence: high, source: "zh WP: Nanjing city wall (Shunzhi 16)",
+     event: "Liang Huafeng reopens the Yifeng and Shence gates for a surprise sortie; Shence Gate becomes Victory Gate",
+     place: "Shence Gate",
+     scene: "Liang Huafeng's ELBOW smashes the bricked-up Shence Gate open, his men charge out, and the gate gets the name Victory."}
+  - {year: 1745, peg: railway, confidence: high, source: "zh WP: Yuan Mei (Qianlong 10)",
+     event: "Yuan Mei becomes magistrate of Jiangning county",
+     place: "Jiangning county office",
+     scene: "Yuan Mei rides a toy RAILWAY into the Jiangning county office and stamps his first case as magistrate."}
+  - {year: 1842, peg: rhino, confidence: high, source: "zh WP: Treaty of Nanking (4 and 10 Aug 1842)",
+     event: "British warships anchor off Xiaguan and get ready to attack the city",
+     place: "Xiaguan, Yangtze waterfront",
+     scene: "A British RHINO-headed warship lowers its guns at Xiaguan, aims at the city wall, and Nanjing begs for talks."}
+  - {year: 1843, peg: ram, confidence: disputed, source: "zh WP: Nanjing city wall (Daoguang 22 or 23)",
+     event: "Dinghuai Gate is closed for good because the Qinhuai mouth silts up",
+     place: "Dinghuai Gate",
+     scene: "A RAM butts mud into Dinghuai Gate until silt fills the arch, and the gate never opens again."}
+  # science
+  - {year: 1437, peg: mug, confidence: medium, source: "Sohu / The Paper: copies of Guo Shoujing's instruments",
+     event: "Wooden models of the old armillary sphere and simplified instrument are made at the Jiming observatory for Beijing",
+     place: "Jiming hill observatory",
+     scene: "A carpenter fills a MUG with water to level his wooden armillary sphere, a copy of Jiming hill's bronze for Beijing."}
+  - {year: 1612, peg: tongue, confidence: high, source: "zh WP: Ming Palace chronology (Wanli 40)",
+     event: "A stele records the clearing of the palace drains to end floods outside the imperial city",
+     place: "Before the Ming palace, behind the clan court",
+     scene: "A giant TONGUE licks the blocked palace drains clean, and masons carve the work on a new stele."}
+  # religion
+  - {year: 1424, peg: hanger, confidence: high, source: "zh WP: Da Bao'en Temple (Yongle 22)",
+     event: "Yongle names the rebuilt temple the Great Bao'en Temple and writes its stele",
+     place: "Bao'en Temple, outside Jubao Gate",
+     scene: "Yongle hangs the name board Great Bao'en Temple on a giant golden HANGER over the gate."}
+  - {year: 1428, peg: knife, confidence: high, source: "en WP: Porcelain Tower (Dreyer, 25 Mar 1428)",
+     event: "Xuande orders Zheng He to take over the building of the Bao'en Temple",
+     place: "Bao'en Temple",
+     scene: "Xuande hands Zheng He a carving KNIFE, and the admiral starts cutting the last tiles of the Bao'en Temple."}
+  - {year: 1430, peg: mouse, confidence: high, source: "zh/en WP: Jingjue Mosque (Xuande 5)",
+     event: "Jingjue Mosque is rebuilt after a fire, at Zheng He's request and with state money",
+     place: "Jingjue Mosque, Sanshan Street",
+     scene: "A MOUSE carries state silver coin by coin to the burnt Jingjue Mosque, and Zheng He builds it again."}
+  - {year: 1431, peg: moth, confidence: disputed, source: "en WP (Dreyer): 1431; zh WP: tower done 1428",
+     event: "The Bao'en Temple and its glazed Porcelain Tower are finished",
+     place: "Bao'en Temple",
+     scene: "A white MOTH lands on the top of the nine-storey Porcelain Tower, and the last glazed tile is in place."}
+  - {year: 1470, peg: goose, confidence: high, source: "zh WP: Qixia Temple (Chenghua 6)",
+     event: "Qixia Temple monks run away from heavy taxes on temple land, and the temple almost dies",
+     place: "Qixia Temple",
+     scene: "A tax GOOSE pecks the Qixia monks off their land, and the last monk runs down the hill."}
+  - {year: 1514, peg: tower, confidence: high, source: "zh WP: Nanjing Fuzimiao (Zhengde 9)",
+     event: "The stone balustrade of the Confucius Temple is set up along the Qinhuai",
+     place: "Fuzimiao, north bank of the Qinhuai",
+     scene: "A stone TOWER falls in pieces, and masons line them up as the balustrade of the Confucius Temple on the Qinhuai."}
+  - {year: 1518, peg: dove, confidence: medium, source: "zh WP: Tianfei Palace (Zhengde 12, 12th month)",
+     event: "The first big repair of the Tianfei Palace begins",
+     place: "Tianfei Palace, Lion Hill",
+     scene: "A DOVE brings new roof tiles one by one to the Tianfei Palace below Lion Hill."}
+  - {year: 1532, peg: moon, confidence: high, source: "zh WP: Qixia Temple (Jiajing 11)",
+     event: "The monks Xingshan and Fahui bring Qixia Temple back and win its fields back",
+     place: "Qixia Temple",
+     scene: "Under a full MOON, the monks Xingshan and Fahui climb back to Qixia Temple and take its fields back from the thieves."}
+  - {year: 1566, peg: judge, confidence: low, source: "zh WP: Bao'en Temple ('late Jiajing' fire)",
+     event: "Fire destroys most halls of the Bao'en Temple; the Porcelain Tower survives",
+     place: "Bao'en Temple",
+     scene: "A JUDGE in red robes counts the burnt Bao'en halls and finds only the Porcelain Tower not guilty of burning."}
+  - {year: 1575, peg: eagle, confidence: high, source: "zh WP: Nanjing Fuzimiao (Wanli 3)",
+     event: "The great screen wall is built on the south bank opposite the Confucius Temple",
+     place: "South bank of the Qinhuai at Fuzimiao",
+     scene: "An EAGLE drops brick after brick on the south bank of the Qinhuai until the long screen wall faces the temple."}
+  - {year: 1599, peg: pipe, confidence: high, source: "en WP: Cathedral of the Immaculate Conception (Nanjing)",
+     event: "Matteo Ricci settles in Nanjing and opens the city's first Catholic church",
+     place: "Jesuit house, Nanjing",
+     scene: "Ricci plays a PIPE organ in a Nanjing house, and the house becomes the city's first church."}
+  - {year: 1599, peg: pipe, confidence: high, source: "MDPI Religions 2023: Xuelang Hong'en, 1599",
+     event: "Ricci debates the monk Xuelang Hong'en at a scholar's dinner in Nanjing",
+     place: "A scholar's house, Nanjing",
+     scene: "The monk Xuelang Hong'en blows smoke from his PIPE at Ricci, and the two argue about the mind all night."}
+  - {year: 1599, peg: pipe, confidence: high, source: "en WP: Li Zhi; MDPI Religions 2023",
+     event: "Ricci meets the philosopher Li Zhi in Nanjing",
+     place: "Nanjing",
+     scene: "Li Zhi offers Ricci his tobacco PIPE in a Nanjing courtyard, and they talk Buddha against Christ."}
+  - {year: 1618, peg: dove, confidence: medium, source: "en WP: Cathedral of the Immaculate Conception (Nanjing)",
+     event: "The Jesuit church of Nanjing is pulled down after the ban on the mission",
+     place: "Jesuit church, Nanjing",
+     scene: "Workmen pull the cross off the Nanjing church, and a white DOVE flies out as the walls fall."}
+  - {year: 1660, peg: cheese, confidence: high, source: "zh WP: Archdiocese of Nanjing",
+     event: "Rome creates the Apostolic Vicariate of Nanking",
+     place: "Nanjing",
+     scene: "A Roman cardinal cuts a wheel of CHEESE in two, and Nanking gets one half as a new vicariate."}
+  - {year: 1685, peg: waffle, confidence: high, source: "en WP: Luo Wenzao (30 June 1685)",
+     event: "Luo Wenzao, the first Chinese bishop, arrives in Nanjing as vicar apostolic",
+     place: "Nanjing",
+     scene: "Luo Wenzao steps off the boat into Nanjing with a bishop's mitre made of WAFFLE and takes his seat."}
+  - {year: 1690, peg: bees, confidence: high, source: "en WP: Luo Wenzao (10 Apr 1690)",
+     event: "The Apostolic Vicariate of Nanking becomes the Diocese of Nanjing",
+     place: "Nanjing",
+     scene: "BEES build a hive in the shape of a cathedral in Nanjing, and the vicariate rises to a diocese."}
+  - {year: 1691, peg: boot, confidence: high, source: "en WP: Luo Wenzao; zh WP diocese (27 Feb 1691)",
+     event: "Bishop Luo Wenzao dies in Nanjing",
+     place: "Nanjing",
+     scene: "Luo Wenzao takes off his travel BOOT for the last time in his Nanjing house and dies as bishop."}
+  - {year: 1691, peg: boot, confidence: high, source: "zh WP: Chaotian Palace (Kangxi 30)",
+     event: "The empress dowager gives a thousand taels of silver to repair the Chaotian Palace",
+     place: "Chaotian Palace, Yecheng hill",
+     scene: "The empress dowager fills a BOOT with silver and kicks it to the Chaotian Palace priests for their roofs."}
+  - {year: 1756, peg: leech, confidence: medium, source: "zh WP: Chaotian Palace (Qianlong 21)",
+     event: "Officials rebuild the Chaotian Palace with a straight line of gates after an imperial visit",
+     place: "Chaotian Palace",
+     scene: "A LEECH sucks the crooked gates of the Chaotian Palace into one straight line, and builders rebuild the halls."}
+  - {year: 1801, peg: soda, confidence: high, source: "en WP: Porcelain Tower",
+     event: "Lightning knocks off the top storeys of the Porcelain Tower; it is soon repaired",
+     place: "Porcelain Tower",
+     scene: "Lightning hits a SODA can on top of the Porcelain Tower, and the top storeys fizz off into the yard."}
+  # arts
+  - {year: 1466, peg: judge, confidence: high, source: "zh WP: Ming Palace chronology (Chenghua 2)",
+     event: "Order to clean the imperial city after guards turn the land under its walls into vegetable plots and dung pits",
+     place: "Chengtian Gate, Ming palace",
+     scene: "A JUDGE finds cabbages and dung pits under Chengtian Gate and orders the old palace guards to clear them."}
+  - {year: 1480, peg: vase, confidence: high, source: "zh WP: Ming Palace chronology (Chenghua 16)",
+     event: "Order: the halls of the Nanjing palace may not be repaired",
+     place: "Ming palace",
+     scene: "A cracked VASE stands in the empty Nanjing throne hall, and the order says no one may mend the palace."}
+  - {year: 1531, peg: moth, confidence: high, source: "zh WP: Xiaoling (Jiajing 10)",
+     event: "A stele with Jiajing's words 'Shenlie Mountain' is set up at the Xiaoling gateway",
+     place: "Xiamafang, Ming Xiaoling",
+     scene: "A MOTH spells Shenlie Mountain in gold dust, and masons cut the words into a stele at the Xiaoling gateway."}
+  - {year: 1534, peg: hammer, confidence: high, source: "zh WP: Jiangnan examination hall (Jiajing 13)",
+     event: "The Mingyuan Tower, the tallest building of the examination hall, is built",
+     place: "Jiangnan examination hall",
+     scene: "A HAMMER drives the last beam into the Mingyuan Tower, and the watchmen climb up to see the exam cells."}
+  - {year: 1535, peg: mill, confidence: high, source: "zh WP: Ming Palace chronology (Jiajing 14)",
+     event: "The Duan Gate and Fengtian Gate of the old palace fall down and are left in ruins",
+     place: "Ming palace",
+     scene: "A wind MILL turns its sails against the Duan and Fengtian gates until they collapse, and nobody rebuilds them."}
+  - {year: 1578, peg: cave, confidence: high, source: "zh WP: Ming Palace chronology (Wanli 6)",
+     event: "Repairs of the Fengxian and Wuying halls and the Chengtian Gate are finished",
+     place: "Ming palace",
+     scene: "Builders carry the Fengxian Hall out of a CAVE of scaffolding, new again beside Wuying Hall."}
+  - {year: 1626, peg: nacho, confidence: medium, source: "en WP: Hu Zhengyan (Wisteria Studio, 1626)",
+     event: "Wu Faxiang's Wisteria Studio Letter Paper prints embossed designs for the first time",
+     place: "Wisteria Studio",
+     scene: "Wu Faxiang presses a NACHO onto letter paper, and the first raised blank-relief print comes out."}
+  - {year: 1641, peg: radio, confidence: high, source: "zh WP: Xiaoling (Chongzhen 14)",
+     event: "A stele of bans is set up at the Xiaoling against kilns and quarries; dead tomb trees are sold in the streets",
+     place: "Xiamafang, Ming Xiaoling",
+     scene: "A RADIO at the Xiaoling gateway reads out the new stele of bans, while men sell the emperor's tomb trees."}
+  - {year: 1645, peg: railway, confidence: medium, source: "zh WP: Xiaoling (Shunzhi 2)",
+     event: "Duoduo sets up eunuchs, forty grave families and land to keep the Ming Xiaoling",
+     place: "Ming Xiaoling",
+     scene: "Duoduo lays a RAILWAY of incense sticks to the Xiaoling and posts forty families to guard the Ming tomb."}
+  - {year: 1657, peg: log, confidence: medium, source: "zh WP: Li Yu (1657)",
+     event: "The playwright Li Yu moves to Nanjing and starts his own press",
+     place: "Nanjing",
+     scene: "Li Yu floats to Nanjing on a LOG stacked with his books and opens a print shop to stop pirate copies."}
+  - {year: 1668, peg: chef, confidence: disputed, source: "zh WP: Mustard Seed Garden 1668; zh WP Li Yu 1669",
+     event: "Li Yu builds the Mustard Seed Garden, his small garden and bookshop",
+     place: "Laomendong, near Zhengyang Gate",
+     scene: "A CHEF plants a mustard seed in Li Yu's yard, and a whole garden with a bookshop grows from it."}
+  - {year: 1677, peg: cake, confidence: high, source: "zh WP: Li Yu (1676 sale, 1677 move)",
+     event: "Li Yu sells the Mustard Seed Garden and leaves Nanjing for Hangzhou",
+     place: "Mustard Seed Garden",
+     scene: "Li Yu cuts the Mustard Seed Garden like a CAKE, sells every slice for his debts, and sails to Hangzhou."}
+  - {year: 1684, peg: fairy, confidence: high, source: "zh WP: Nanjing Drum Tower",
+     event: "Wang Xinming rebuilds the top of the Drum Tower as the Stele Tower for Kangxi's words",
+     place: "Drum Tower",
+     scene: "A FAIRY lifts a new hall onto the old Ming base of the Drum Tower and puts Kangxi's stele inside."}
+  - {year: 1684, peg: fairy, confidence: medium, source: "The Paper (2022): Changgan Temple, Kangxi 23",
+     event: "The painter-monk Shitao is among the monks who greet Kangxi at the Changgan Temple",
+     place: "Changgan Temple",
+     scene: "Shitao paints a FAIRY on a fan and bows with the other monks as Kangxi enters the Changgan Temple."}
+  - {year: 1699, peg: pipe, confidence: high, source: "zh WP: Xiaoling (Kangxi 38)",
+     event: "Kangxi's stele 'Rule greater than Tang and Song' is set up at the Ming Xiaoling by Cao Yin",
+     place: "Ming Xiaoling",
+     scene: "Cao Yin blows a PIPE as the stele 'greater than Tang and Song' is raised before Hongwu's tomb."}
+  - {year: 1706, peg: sushi, confidence: medium, source: "zh WP: Sui Garden (Kangxi 45)",
+     event: "The Cao family of the Silk Manufactory makes a garden on Xiaocang hill, later the Sui Garden",
+     place: "Xiaocang hill",
+     scene: "The Cao family rolls SUSHI on Xiaocang hill and lays out ponds and pavilions between the rolls."}
+  - {year: 1729, peg: knob, confidence: high, source: "zh WP: Xiaoling (Yongzheng 7)",
+     event: "Yongzheng orders the Jiangning officials to protect the tomb of the Ming founder",
+     place: "Ming Xiaoling",
+     scene: "Yongzheng screws a brass KNOB onto the Xiaoling gate and gives the key to the Jiangning officials."}
+  - {year: 1733, peg: mummy, confidence: high, source: "zh WP: Wu Jingzi (Yongzheng 11)",
+     event: "The novelist Wu Jingzi moves to a house on the Qinhuai in Nanjing",
+     place: "Qinhuai riverside, west of Baiban bridge",
+     scene: "Wu Jingzi carries a MUMMY of his family's wealth into a Qinhuai house and starts a poor writer's life."}
+  - {year: 1748, peg: reef, confidence: high, source: "zh WP: Sui Garden (Qianlong 13)",
+     event: "Yuan Mei buys the old Sui family garden for three hundred taels and names it the Sui Garden",
+     place: "Sui Garden, Xiaocang hill",
+     scene: "Yuan Mei pulls an old garden off a REEF of weeds and names it Sui Garden for three hundred taels."}
+  - {year: 1751, peg: wallet, confidence: high, source: "zh WP: Jiangning Silk Manufactory office",
+     event: "The Silk Manufactory office becomes the Jiangning travel palace; the office moves near Huaiqing bridge",
+     place: "Da Xinggong",
+     scene: "Officials empty the silk office WALLET, move the weavers to Huaiqing bridge, and turn the hall into a palace."}
+  - {year: 1757, peg: log, confidence: unverified,
+     event: "Qianlong stays in the old Xu family garden and names it the Zhan Garden",
+     place: "Zhan Garden",
+     scene: "Qianlong sits on a LOG by the rockery of the Xu garden and writes its new name, Zhan Garden."}
+  - {year: 1792, peg: piano, confidence: high, source: "en WP: Yuan Mei (1792)",
+     event: "Yuan Mei publishes his cookbook, the Recipes from the Sui Garden",
+     place: "Sui Garden",
+     scene: "Yuan Mei plays dinner menus on a PIANO in the Sui Garden, and each key prints a recipe page."}
+  - {year: 1798, peg: beehive, confidence: high, source: "zh WP: Xiaoling (Jiaqing 3)",
+     event: "Jiaqing orders repairs at the Ming Xiaoling",
+     place: "Ming Xiaoling",
+     scene: "Workers smoke a BEEHIVE out of the Xiaoling hall and start the repairs Jiaqing ordered."}
+  - {year: 1798, peg: beehive, confidence: medium, source: "CBDB: Yuan Mei (Jiaqing 2/11/17 = 3 Jan 1798)",
+     event: "Yuan Mei dies and is buried in the Sui Garden",
+     place: "Baibu slope, Sui Garden",
+     scene: "Yuan Mei's last poem goes into a BEEHIVE at his grave on Baibu slope inside the Sui Garden."}
+  # economy
+  - {year: 1553, peg: llama, confidence: high, source: "Search: Longjiang chuanchang zhi (Jiajing 32)",
+     event: "Li Zhaoxiang finishes the Record of the Longjiang Shipyard",
+     place: "Longjiang shipyard",
+     scene: "A LLAMA carries Li Zhaoxiang's eight volumes on ship timbers through the Longjiang shipyard."}
+  - {year: 1631, peg: moth, confidence: high, source: "en WP: Hu Zhengyan (1631)",
+     event: "The Ten Bamboo Studio prints its first book, a manual of tested medical recipes",
+     place: "Ten Bamboo Studio, Jilong hill",
+     scene: "A MOTH lands on the fresh ink of the first Ten Bamboo Studio book, a medical recipe manual."}
+  - {year: 1645, peg: railway, confidence: high, source: "zh WP: Jiangning Silk Manufactory (Shunzhi 2)",
+     event: "The Qing set up the Jiangning Imperial Silk Manufactory",
+     place: "Silk Manufactory, Nanjing",
+     scene: "Silk bolts roll along a RAILWAY track into the new Jiangning Imperial Silk Manufactory."}
+  - {year: 1654, peg: lawyer, confidence: high, source: "zh WP: Jiangning Silk Manufactory (Shunzhi 11)",
+     event: "The offices and residence of the Silk Manufactory are built",
+     place: "Silk Manufactory, Changjiang Road",
+     scene: "A LAWYER marks out the walls of the Silk Manufactory office from Liji lane to today's Changjiang Road."}
+  - {year: 1663, peg: gem, confidence: disputed, source: "zh WP: Cao Xi (1663; Huang Yinong: 1664)",
+     event: "Cao Xi becomes silk commissioner at Jiangning, start of the Cao family's rule of the office",
+     place: "Silk Manufactory",
+     scene: "Cao Xi pins a GEM on the silk office door and starts the Cao family's sixty years at Jiangning."}
+  - {year: 1684, peg: fairy, confidence: high, source: "zh WP: Cao Xi (Kangxi 23)",
+     event: "Cao Xi dies at his post in the Silk Manufactory",
+     place: "Silk Manufactory",
+     scene: "A FAIRY cuts the last silk thread on Cao Xi's loom as he dies in the Silk Manufactory."}
+  - {year: 1692, peg: piano, confidence: high, source: "zh WP: Cao Xi; Cao Yin (Kangxi 31)",
+     event: "Cao Yin takes charge of the Jiangning Silk Manufactory",
+     place: "Silk Manufactory",
+     scene: "Cao Yin plays the PIANO, and each key starts a loom in the Jiangning Silk Manufactory."}
+  - {year: 1728, peg: knife, confidence: medium, source: "zh WP: Sui Garden (Yongzheng 5); Cao Xi (Yongzheng 6)",
+     event: "The Cao family's property in Jiangning is seized for debts and the family goes to Beijing",
+     place: "Silk Manufactory",
+     scene: "Yongzheng's agents cut the Cao family's silk with a KNIFE and carry the house away for unpaid debts."}
+  # society
+  - {year: 1425, peg: nail, confidence: high, source: "Ming shi, Wuxing zhi 3 (Hongxi 1)",
+     event: "Forty-two earthquakes shake Nanjing in one year",
+     place: "Nanjing",
+     scene: "Each of forty-two quakes pops a NAIL out of the Nanjing palace beams until the floor is covered."}
+  - {year: 1440, peg: horse, confidence: high, source: "Ming shi, Wuxing zhi 2 (Zhengtong 5)",
+     event: "A great storm breaks the North Gate roof and turns over boats",
+     place: "Beishang Gate and the Qinhuai",
+     scene: "A storm HORSE gallops over the Beishang Gate, kicks off its roof ridge, and flips the boats below."}
+  - {year: 1441, peg: radio, confidence: high, source: "en WP: 1441 Yangtze flood",
+     event: "The Yangtze floods in late autumn and breaks its banks again and again round Nanjing",
+     place: "Yangtze banks, Nanjing",
+     scene: "A RADIO on the Yangtze dyke shouts flood warnings as the river breaks the banks a third time."}
+  - {year: 1442, peg: rhino, confidence: high, source: "zh WP: Ming Palace chronology (Zhengtong 7)",
+     event: "Fire inside the West Gate of the imperial city burns sixty rooms with records and stores",
+     place: "Xi'an Gate, imperial city",
+     scene: "A RHINO kicks over a lamp in the West Gate store rooms, and sixty rooms of records go up in flames."}
+  - {year: 1449, peg: rope, confidence: high, source: "Ming shi, Wuxing zhi 2; zh WP Ming Palace",
+     event: "Lightning burns the three front halls of the Ming palace; they are never rebuilt",
+     place: "Fengtian, Huagai and Jinshen halls",
+     scene: "Lightning runs down a ROPE into the Jinshen Hall, and the three front halls of the palace burn to the ground."}
+  - {year: 1454, peg: lawyer, confidence: high, source: "Ming shi, Wuxing zhi 2 (Jingtai 5)",
+     event: "A spring fire burns thousands of homes in Nanjing",
+     place: "Nanjing streets",
+     scene: "A careless LAWYER drops his candle on his papers, and the spring fire jumps across thousands of Nanjing roofs."}
+  - {year: 1457, peg: log, confidence: high, source: "zh WP: Jiangnan examination hall (Tianshun 1 stele)",
+     event: "Wu Jie's stele records the new examination hall built by the Qinhuai in the Jingtai years",
+     place: "Jiangnan examination hall",
+     scene: "Wu Jie writes on a LOG cut from the old exam site, and masons copy it as the new hall's stele."}
+  - {year: 1461, peg: jet, confidence: high, source: "Ming shi, Wuxing zhi 2 (Tianshun 5)",
+     event: "Fire destroys the Chaotian Palace",
+     place: "Chaotian Palace",
+     scene: "A JET of flame shoots from the Chaotian Palace altar and burns the Daoist halls."}
+  - {year: 1463, peg: gem, confidence: high, source: "Ming shi, Wuxing zhi 2 (Tianshun 7)",
+     event: "Fire in the West Gate timber yard spreads to the imperial city wall",
+     place: "Xi'an Gate timber yard",
+     scene: "A red GEM falls into the West Gate timber yard, lights the logs, and the fire climbs the palace wall."}
+  - {year: 1466, peg: judge, confidence: high, source: "Ming shi, Wuxing zhi 2 (Chenghua 2)",
+     event: "Fire breaks out at the Nanjing Imperial Academy",
+     place: "Guozijian, Jilong hill",
+     scene: "A JUDGE in academic robes smells smoke and drags students out of the burning Imperial Academy."}
+  - {year: 1481, peg: foot, confidence: high, source: "Ming shi, Wuxing zhi 2 (Chenghua 17)",
+     event: "A great storm wrecks the halls of the Imperial Ancestral Temple and the Altar of Land and Grain",
+     place: "Imperial Ancestral Temple",
+     scene: "A giant FOOT of wind stamps on the Ancestral Temple and crushes its halls and altars."}
+  - {year: 1494, peg: bear, confidence: high, source: "Ming shi, Wuxing zhi 2 (Hongzhi 7)",
+     event: "A great storm breaks palace roofs and gate towers and uproots trees at the Xiaoling and the altars",
+     place: "Ming palace and Xiaoling",
+     scene: "A storm BEAR tears roof ornaments off the gate towers and pulls up trees round the Xiaoling."}
+  - {year: 1502, peg: sun, confidence: high, source: "Ming shi, Wuxing zhi 1 (Hongzhi 15)",
+     event: "The Yangtze overflows and lake water stands more than five feet deep in the city",
+     place: "Xuanwu Lake shore, Nanjing",
+     scene: "The SUN looks down on Nanjing streets under five feet of lake water after the Yangtze overflows."}
+  - {year: 1522, peg: nun, confidence: high, source: "Ming shi, Wuxing zhi 1 and 3 (Jiajing 1)",
+     event: "A storm and river surge damage altars, tombs, palaces and walls and uproot more than ten thousand trees",
+     place: "Nanjing and Xiaoling",
+     scene: "A NUN counts ten thousand fallen trees after the storm and river surge smash Nanjing's walls and altars."}
+  - {year: 1523, peg: gnome, confidence: high, source: "Ming shi, Wuxing zhi 1 (Jiajing 2)",
+     event: "Epidemic in Nanjing kills very many soldiers and civilians",
+     place: "Nanjing",
+     scene: "A GNOME pushes a cart of the dead through the Nanjing garrison streets in the epidemic."}
+  - {year: 1534, peg: hammer, confidence: high, source: "Ming shi, Wuxing zhi 2; zh WP Ming Palace",
+     event: "Fire destroys the Imperial Ancestral Temple of Nanjing",
+     place: "Imperial Ancestral Temple",
+     scene: "A HAMMER strikes a spark on the Ancestral Temple roof, and the front and rear halls burn."}
+  - {year: 1536, peg: match, confidence: high, source: "Ming shi, Wuxing zhi 1 (Jiajing 15)",
+     event: "Lightning strikes the West Upper Gate and kills more than ten people",
+     place: "Xishang Gate",
+     scene: "Lightning strikes like a giant MATCH on the West Upper Gate and kills more than ten people below."}
+  - {year: 1552, peg: lion, confidence: high, source: "Ming shi, Wuxing zhi 2 (Jiajing 31)",
+     event: "Fire breaks out in the examination hall",
+     place: "Jiangnan examination hall",
+     scene: "A paper LION dance lamp falls in the exam cells, and fire runs down the rows of the examination hall."}
+  - {year: 1571, peg: cat, confidence: high, source: "Ming shi, Wuxing zhi 2 (Longqing 5)",
+     event: "Fire burns the Guang and Hui state granaries",
+     place: "Guang and Hui granaries",
+     scene: "A CAT chases rats into the Guang granary, knocks over a lamp, and both granaries burn."}
+  - {year: 1617, peg: dog, confidence: high, source: "Ming shi, Wuxing zhi 2 (Wanli 45)",
+     event: "More than ten thousand rats swim across the Yangtze in a line and eat the crops",
+     place: "Yangtze at Nanjing",
+     scene: "A DOG barks on the bank as ten thousand rats swim the Yangtze nose to tail and eat Nanjing's rice."}
+  - {year: 1623, peg: gnome, confidence: high, source: "Ming shi, Wuxing zhi 2; zh WP Ming Palace",
+     event: "Fire burns a side palace of the old imperial palace",
+     place: "Ming palace",
+     scene: "A GNOME warms his hands in a side hall of the empty Ming palace, and the hall catches fire."}
+  - {year: 1626, peg: nacho, confidence: high, source: "zh WP: Ming Palace chronology (Tianqi 6)",
+     event: "Old timber buried inside the Xihua Gate catches fire by itself and burns for three days",
+     place: "Xihua Gate",
+     scene: "A buried NACHO pile starts smoking inside Xihua Gate, and the old timber burns three days under water."}
+  - {year: 1639, peg: map, confidence: high, source: "en WP: Li Xiangjun (1639)",
+     event: "The Fushe scholar Hou Fangyu meets the courtesan Li Xiangjun at the Meixiang house on the Qinhuai",
+     place: "Meixiang Lou, Qinhuai",
+     scene: "Hou Fangyu follows a MAP of the Qinhuai pleasure quarter to the Meixiang house and meets Li Xiangjun."}
+  - {year: 1640, peg: horse, confidence: high, source: "Ming shi, Wuxing zhi 3 (Chongzhen 13)",
+     event: "A dust storm darkens the sky and fine ash falls on Nanjing",
+     place: "Nanjing",
+     scene: "A grey HORSE gallops through Nanjing in a cloud of falling ash, and nobody sees five steps ahead."}
+  - {year: 1641, peg: radio, confidence: high, source: "zh WP: Ming Palace chronology (Chongzhen 14)",
+     event: "Thieves who steal copper from the old palace set fire to the West Palace to hide their crime",
+     place: "West Palace, Ming palace",
+     scene: "Copper thieves pull a RADIO apart in the West Palace, then set the hall on fire to hide the theft."}
+  - {year: 1650, peg: lasso, confidence: high, source: "zh WP: Nanjing Guozijian (Shunzhi 7)",
+     event: "The Ming Imperial Academy becomes the Jiangning prefectural school",
+     place: "Guozijian, Jilong hill",
+     scene: "A Qing official throws a LASSO over the Ming Imperial Academy gate and drags in a prefectural school sign."}
+  - {year: 1686, peg: fish, confidence: high, source: "Qing shi gao, Zaiyi zhi 2 (Kangxi 25)",
+     event: "Fire at the south gate of Luhe burns hundreds of shops",
+     place: "South gate, Luhe",
+     scene: "A frying FISH spits oil in a Luhe market stall, and fire takes hundreds of shops by the south gate."}
+  - {year: 1709, peg: soap, confidence: high, source: "Qing shi gao, Zaiyi zhi 1 (Kangxi 48)",
+     event: "Epidemic in Gaochun and Lishui",
+     place: "Gaochun and Lishui",
+     scene: "Doctors wash every Gaochun door with SOAP, but the epidemic still spreads to Lishui."}
+  - {year: 1716, peg: dish, confidence: high, source: "Qing shi gao, Zaiyi zhi 1 (Kangxi 55)",
+     event: "Snow lies more than three metres deep in Gaochun",
+     place: "Gaochun",
+     scene: "Gaochun villagers dig out a DISH from snow that lies higher than three men."}
+  - {year: 1723, peg: gnome, confidence: disputed, source: "rujiazg: Yongzheng 1; zh WP: Yongzheng 2",
+     event: "The Zhongshan Academy is founded in Jiangning at the request of the viceroy Cha Bi'na",
+     place: "Zhongshan Academy",
+     scene: "A GNOME carries Yongzheng's name board into the new Zhongshan Academy, and poor students get rice money."}
+  - {year: 1726, peg: nacho, confidence: high, source: "Qing shi gao, Zaiyi zhi 1 (Yongzheng 4)",
+     event: "Epidemic in Shangyuan county, the eastern half of the city",
+     place: "Shangyuan county",
+     scene: "A street NACHO seller in Shangyuan falls ill, and the epidemic spreads through the eastern half of the city."}
+  - {year: 1785, peg: waffle, confidence: high, source: "Qing shi gao, Zaiyi zhi 4 (Qianlong 50)",
+     event: "Great drought dries the rivers in Gaochun",
+     place: "Gaochun",
+     scene: "The sun bakes the Gaochun riverbed into a cracked WAFFLE, and the boats lie on dry mud."}
+  - {year: 1823, peg: gnome, confidence: high, source: "Qing shi gao, Zaiyi zhi 1 (Daoguang 3)",
+     event: "Great flood in Gaochun",
+     place: "Gaochun",
+     scene: "A garden GNOME floats over the drowned rice fields of Gaochun in the great flood."}
+  - {year: 1829, peg: knob, confidence: high, source: "rujiazg: Zhongshan Academy (Daoguang 9)",
+     event: "Provincial treasurer He Changling raises money to enlarge the Zhongshan Academy",
+     place: "Zhongshan Academy",
+     scene: "He Changling turns a money-box KNOB and pours silver into new halls for the Zhongshan Academy."}
+  - {year: 1832, peg: moon, confidence: high, source: "zh WP: Jinghai Temple (Daoguang 12)",
+     event: "Fire burns the Jinghai Temple; only the gate and the Heavenly Kings hall remain",
+     place: "Jinghai Temple, Lion Hill",
+     scene: "The MOON lights the burning Jinghai Temple, and by dawn only the gate and one hall stand."}
+  - {year: 1838, peg: movie, confidence: high, source: "zh WP: Jiangnan Library (Xiyin Academy)",
+     event: "The viceroy Tao Shu founds the Xiyin Academy by Wulong Pond",
+     place: "Wulong Pond, Qingliang hill",
+     scene: "Tao Shu runs a MOVIE of a burning clock in the new Xiyin Academy: students, do not waste one hour."}
+  - {year: 1841, peg: radio, confidence: medium, source: "Qing shi gao, Zaiyi zhi 1 (Daoguang 21, winter)",
+     event: "Deep snow in Gaochun kills many people and animals",
+     place: "Gaochun",
+     scene: "A RADIO in a Gaochun farmhouse reports snow five feet deep as frozen oxen lie in the fields."}
+  - {year: 1842, peg: rhino, confidence: high, source: "Qing shi gao, Zaiyi zhi 1 (Daoguang 22)",
+     event: "Great epidemic in Gaochun",
+     place: "Gaochun",
+     scene: "A sick RHINO lies in Gaochun's market as the great epidemic empties the town."}
+  - {year: 1849, peg: rope, confidence: high, source: "Water 2021: 1849 flood in Nanjing city",
+     event: "The great Yangtze flood fills Nanjing city; a plan to cut Xuanwu Lake through to the river starts a fight",
+     place: "Xuanwu Lake and the city",
+     scene: "Townsmen pull a ROPE across the flooded city to stop officials cutting Xuanwu Lake open to the Yangtze."}
+world_refs:
+  - {year: 1433, event: "The Ming treasure voyages end", cell: east_asia_politics_500_1500}
+  - {year: 1592, event: "Journey to the West: the Nanjing Shidetang edition", cell: east_asia_arts_1500_1800}
+  - {year: 1596, event: "Li Shizhen's Compendium of Materia Medica is first printed, at Nanjing", cell: east_asia_science_1500_1800}
+  - {year: 1600, event: "Ricci's revised world map is engraved at Nanjing", cell: east_asia_science_1500_1800}
+  - {year: 1603, event: "Xu Guangqi is baptised", cell: east_asia_religion_1500_1800}
+  - {year: 1616, event: "Shen Que's memorials start the Nanjing persecution", cell: east_asia_religion_1500_1800}
+  - {year: 1617, event: "Vagnoni and Semedo are deported to Macau", cell: east_asia_religion_1500_1800}
+  - {year: 1633, event: "Ten Bamboo Studio Manual of Calligraphy and Painting", cell: east_asia_arts_1500_1800}
+  - {year: 1644, event: "Ten Bamboo Studio Letter Paper Album", cell: east_asia_arts_1500_1800}
+  - {year: 1644, event: "Hongguang Emperor of the Southern Ming is crowned at Nanjing", cell: east_asia_politics_1500_1800}
+  - {year: 1645, event: "Nanjing surrenders; the Hongguang Emperor is captured", cell: east_asia_politics_1500_1800}
+  - {year: 1659, event: "Koxinga attacks Nanjing and is beaten", cell: east_asia_politics_1500_1800}
+  - {year: 1679, event: "Mustard Seed Garden Manual of Painting: first part published in Nanjing", cell: east_asia_arts_1500_1800}
+  - {year: 1684, event: "Kangxi's first southern tour", cell: east_asia_politics_1500_1800}
+  - {year: 1699, event: "Kong Shangren's Peach Blossom Fan is completed", cell: east_asia_arts_1500_1800}
+  - {year: 1707, event: "Tournon publishes the ban at Nanjing and is banished to Macau", cell: east_asia_religion_1500_1800}
+  - {year: 1842, event: "Treaty of Nanking signed on HMS Cornwallis off Xiaguan", cell: east_asia_politics_1800_1945}
+out_refs:
+  - {year: 1425, event: "Hongxi orders the capital back to Nanjing and sends his heir there; he dies the same year", reason: "court decision"}
+  - {year: 1520, event: "The Zhengde Emperor stays in Nanjing after the Prince of Ning's revolt", reason: "imperial visit"}
+  - {year: 1585, event: "Hai Rui serves as censor-in-chief of the Nanjing censorate until his death", reason: "southern capital ministry"}
+  - {year: 1657, event: "Jiangnan provincial examination scandal; examiners are later executed", reason: "examination system (unsure)"}
+  - {year: 1667, event: "Jiangnan province is split; Jiangning stays the seat of the Liangjiang viceroy", reason: "provincial government"}
+  - {year: 1689, event: "Kangxi's second southern tour stays in the Silk Manufactory office", reason: "imperial visit"}
+  - {year: 1703, event: "Kangxi's fourth southern tour visits Jiangning", reason: "imperial visit"}
+  - {year: 1705, event: "Kangxi's fifth southern tour visits Jiangning", reason: "imperial visit"}
+  - {year: 1707, event: "Kangxi's sixth southern tour visits Jiangning", reason: "imperial visit"}
+  - {year: 1751, event: "Qianlong's first southern tour; a travel palace is built for him at Qixia hill", reason: "imperial visit"}
+  - {year: 1762, event: "Qianlong's third southern tour visits Jiangning", reason: "imperial visit"}
+  - {year: 1765, event: "Qianlong's fourth southern tour visits Jiangning", reason: "imperial visit"}
+  - {year: 1780, event: "The Jiangning provincial treasurer's office is set up in the city", reason: "provincial government"}
+  - {year: 1784, event: "Qianlong's sixth southern tour visits Jiangning", reason: "imperial visit"}
