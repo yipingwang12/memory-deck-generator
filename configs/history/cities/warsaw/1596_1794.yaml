@@ -1,0 +1,617 @@
+# City: Warsaw x 1596 to 1794 (the court settles in the Castle, the Vasa churches and palaces, the
+# Swedish and Transylvanian occupations, the Saxon Axis and Saxon Garden, the Paving Commission, hospitals and
+# jurydyki, Stanislaw August's Lazienki and Castle rooms, the Lubomirski Ramparts, the Black Procession and the
+# law on towns, the 1794 insurrection, the public hangings and the siege).
+# DRAFT 2026-12-19.
+# Area: the capital city (Old and New Town, the Royal Castle, Krakowskie Przedmiescie, Praga, Wilanow,
+# Lazienki, Ujazdow, Zoliborz, Wola, Muranow, Mokotow, Bielany, the Vistula bridges); Modlin OUT (cities.md).
+# Region: eastern_europe.
+# Rules: cities.md (Warsaw section and Group C/D rules), then policy.md. Grouped by theme ("Theme of each
+# subject"). Court, Sejm and national acts -> out_refs. World-grid events -> world_refs. Royal elections at
+# Wola are city events: cards, except where a world cell already holds the election (world_refs).
+# Dates: memory pass + web check (searches within the budget of 45; no unauthorised book copies). Main
+# sources: pl.wikipedia.org (Historia Warszawy and articles on each palace, church, institution and battle),
+# en.wikipedia.org (Timeline of Warsaw), web searches (journals, museum and heritage pages).
+# Calendar: Gregorian. Only years are used.
+# A building -> its opening, consecration or completion (a start is named as a start); a work -> its first
+# public appearance; a phase -> its start.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1620, peg: nose, confidence: high, source: "Search: dzieje.pl; en WP Michal Piekarski",
+     event: "Michal Piekarski attacks King Sigismund III with an axe on the way to St John's church",
+     place: "St John's church",
+     scene: "Piekarski swings his axe at Sigismund III outside St John's, but the blade only grazes the king's NOSE and cheek."}
+  - {year: 1620, peg: nose, confidence: high, source: "Search: en WP Michal Piekarski; dzieje.pl",
+     event: "Piekarski is tortured and torn apart in public after a Sejm court sentence",
+     scene: "The crowd holds its NOSE as the executioner tears Piekarski apart in public after the Sejm court's sentence."}
+  - {year: 1621, peg: ant, confidence: high, source: "pl WP: Wal Zygmuntowski",
+     event: "Work starts on the Sigismund Rampart, an earth wall round Warsaw against a Turkish attack",
+     place: "Sigismund Rampart",
+     scene: "A giant ANT heaps up the Sigismund Rampart round Warsaw grain by grain against a Turkish attack."}
+  - {year: 1643, peg: ram, confidence: high, source: "pl WP: Arsenal w Warszawie",
+     event: "Wladyslaw IV's Arsenal on Dluga Street is complete",
+     place: "Dluga Street",
+     scene: "A RAM butts the last brick into Wladyslaw IV's new Arsenal on Dluga Street and fills it with cannon."}
+  - {year: 1652, peg: lion, confidence: high, source: "pl WP: Palac Kazanowskich w Warszawie",
+     event: "In a private feud, Radziejowski's men besiege the Kazanowski Palace that Sluszka's soldiers hold",
+     place: "Kazanowski Palace",
+     scene: "Sluszka's soldiers keep a LION at the gate of the Kazanowski Palace, and Radziejowski's men besiege it in a family feud."}
+  - {year: 1655, peg: lily, confidence: high, source: "pl WP: Oblezenie Warszawy (1656)",
+     event: "Swedish troops occupy Warsaw without a fight",
+     place: "the city gates",
+     scene: "Swedish soldiers walk through the open gates of Warsaw with a LILY in each musket and take the city without a shot."}
+  - {year: 1656, peg: leech, confidence: high, source: "pl WP: Oblezenie Warszawy (1656)",
+     event: "The Polish army besieges Warsaw for ten weeks and takes it back from Wittenberg's Swedish garrison",
+     place: "the city walls",
+     scene: "The Polish army clings like a LEECH to the walls of Warsaw for ten weeks until Wittenberg's Swedes give up the city."}
+  - {year: 1657, peg: log, confidence: medium, source: "pl WP: Zamek Krolewski; Palac Pod Blacha",
+     event: "Rakoczi's Transylvanian troops and the Swedes take Warsaw again and plunder the Castle",
+     place: "Royal Castle",
+     scene: "Rakoczi's Transylvanians batter the Castle door with a LOG and carry off the royal treasures."}
+  - {year: 1665, peg: jelly, confidence: high, source: "pl WP: Rynek Starego Miasta w Warszawie",
+     event: "Kotowski and three other leaders of the soldiers' league that killed hetman Gosiewski are beheaded before the Town Hall",
+     place: "Old Town Market Square",
+     scene: "The executioner beheads Kotowski and three other mutiny leaders before the Town Hall, on a scaffold slippery with red JELLY."}
+  - {year: 1691, peg: boot, confidence: high, source: "en WP: History of Warsaw",
+     event: "The Scottish merchant Alexander Chalmers is elected mayor of Old Warsaw",
+     place: "Old Town Hall",
+     scene: "Alexander Chalmers marches into the Old Town Hall in a tartan BOOT and becomes the first Scot to be mayor of Old Warsaw."}
+  - {year: 1704, peg: sewer, confidence: high, source: "en WP: History of Warsaw; pl WP: Zamek Krolewski",
+     event: "After five days of bombardment, Augustus II's Saxon army takes Warsaw back from the Swedish garrison for a short time",
+     place: "Royal Castle",
+     scene: "Augustus II's soldiers climb out of a SEWER under the Castle and push the small Swedish garrison out of Warsaw."}
+  - {year: 1705, peg: seal, confidence: high, source: "pl WP: Bitwa pod Warszawa (1705)",
+     event: "Battle of Warsaw: about two thousand Swedes rout a Saxon, Polish and Lithuanian army of near ten thousand",
+     place: "Rakowiec fields",
+     scene: "Two thousand Swedes ride out behind a SEAL that barks orders and rout ten thousand of Augustus II's men outside Warsaw."}
+  - {year: 1707, peg: ski, confidence: unverified,
+     event: "Russian troops enter Warsaw and occupy the city",
+     scene: "Russian grenadiers swing a SKI like a battering ram, break the Warsaw gate and occupy the city."}
+  - {year: 1732, peg: moon, confidence: high, source: "pl WP: Koszary Mirowskie",
+     event: "The Mirow Barracks are complete at the end of the Saxon Axis",
+     place: "Mirow",
+     scene: "Guardsmen march into the new Mirow Barracks under a MOON painted on the gate, the last brick of the Saxon Axis."}
+  - {year: 1733, peg: mummy, confidence: high, source: "pl WP: Palac Saski w Warszawie",
+     event: "After a failed storm, the Saxon Palace with Augustus II's ministers inside surrenders",
+     place: "Saxon Palace",
+     scene: "Each Saxon minister, wrapped like a MUMMY, hands the keys of the Saxon Palace to the besiegers after their failed storm."}
+  - {year: 1767, peg: jockey, confidence: high, source: "pl WP: Sejm repninowski",
+     event: "Repnin's soldiers seize bishops Soltyk and Zaluski in Warsaw and send them into exile in Kaluga",
+     scene: "A Russian JOCKEY gallops out of Warsaw with bishops Soltyk and Zaluski tied over his saddle, bound for exile in Kaluga."}
+  - {year: 1765, peg: jelly, confidence: high, source: "pl WP: Komisje dobrego porzadku",
+     event: "Stanislaw August sets up the first Commission of Good Order to run Old and New Warsaw",
+     place: "Old Town Hall",
+     scene: "The new Commission of Good Order scrapes JELLY and mud off the streets of Old and New Warsaw and takes over their rule."}
+  - {year: 1765, peg: jelly, confidence: high, source: "pl WP: Palac Krasinskich w Warszawie",
+     event: "The Commonwealth buys the Krasinski Palace for the Crown Treasury Commission",
+     place: "Krasinski Palace",
+     scene: "The Crown Treasury Commission pays for the Krasinski Palace with a mountain of gold JELLY and moves its clerks in."}
+  - {year: 1770, peg: goose, confidence: high, source: "pl WP: Okopy Lubomirskiego w Warszawie",
+     event: "Marshal Lubomirski has earth ramparts built round Warsaw and Praga to keep out the plague",
+     place: "Lubomirski Ramparts",
+     scene: "A GOOSE patrols the new Lubomirski Ramparts round Warsaw and Praga and hisses at every traveller who may carry plague."}
+  - {year: 1771, peg: cat, confidence: high, source: "pl WP: Palac Paca; search: dzieje.pl",
+     event: "Bar confederates seize King Stanislaw August from his carriage in Miodowa Street; he gets free the same night",
+     place: "Miodowa Street",
+     scene: "Bar confederates pounce like a CAT on the king's carriage in Miodowa Street and drag him off, but he gets free by morning."}
+  - {year: 1784, peg: fairy, confidence: high, source: "pl WP: Zamek Ujazdowski w Warszawie",
+     event: "The king gives Ujazdow Castle to the city as barracks for the Lithuanian Foot Guards",
+     place: "Ujazdow Castle",
+     scene: "The king hands the keys of Ujazdow Castle to the city, and Lithuanian Foot Guards park a FAIRY carriage in its new barracks."}
+  - {year: 1789, peg: fob, confidence: high, source: "pl WP: Czarna procesja",
+     event: "Black Procession: President Dekert leads delegates of the royal towns in black from the Old Town Hall to the Castle",
+     place: "Old Town Hall",
+     scene: "President Dekert swings a black FOB on a chain and leads the towns' delegates in black from the Old Town Hall to the Castle."}
+  - {year: 1791, peg: boot, confidence: high, source: "pl WP: Praga (Warszawa); Historia Warszawy",
+     event: "The law on towns ends the private jurydyki; Old and New Warsaw and Praga become one city with one council",
+     place: "Old Town Hall",
+     scene: "A giant BOOT kicks down the fences of the private jurydyki, and Old Warsaw, New Warsaw and Praga join under one council."}
+  - {year: 1792, peg: piano, confidence: high, source: "en WP: Ignacy Wyssogota Zakrzewski",
+     event: "Ignacy Wyssogota Zakrzewski becomes president (mayor) of the united city of Warsaw",
+     place: "Old Town Hall",
+     scene: "Ignacy Zakrzewski plays a victory march on a PIANO in the Old Town Hall as the first mayor of united Warsaw."}
+  - {year: 1794, peg: bear, confidence: high, source: "pl WP: Insurekcja warszawska",
+     event: "Warsaw Insurrection: soldiers and townspeople led by the shoemaker Kilinski drive the Russian garrison out",
+     place: "Krakowskie Przedmiescie",
+     scene: "Shoemaker Kilinski's crowd hugs the Russian garrison like a BEAR on Krakowskie Przedmiescie and squeezes it out of Warsaw in two days."}
+  - {year: 1794, peg: bear, confidence: high, source: "pl WP: Rynek Starego Miasta; search: zpe.gov.pl",
+     event: "The Criminal Court has Targowica leaders Ozarowski, Ankwicz and Zabiello hanged before the Old Town Hall",
+     place: "Old Town Market Square",
+     scene: "A dancing BEAR pulls the rope as the court hangs Ozarowski, Ankwicz and Zabiello in front of the Old Town Hall."}
+  - {year: 1794, peg: bear, confidence: high, source: "pl WP: Ratusz Starej Warszawy; search: zpe.gov.pl",
+     event: "A crowd hangs Bishop Massalski and other Targowica men without a court sentence",
+     scene: "A furious crowd led by a BEAR drags Bishop Massalski to the gallows without any court sentence."}
+  - {year: 1794, peg: bear, confidence: high, source: "pl WP: Pierwsze oblezenie Warszawy (1794)",
+     event: "Prussian and Russian armies besiege Warsaw for eight weeks and then withdraw",
+     place: "the city earthworks",
+     scene: "The Prussian king's army sits round Warsaw for eight weeks, but a BEAR guards every earthwork, and the besiegers go home."}
+  - {year: 1794, peg: bear, confidence: high, source: "pl WP: Obrona Pragi",
+     event: "After the fall of Praga, delegates of the city council surrender Warsaw, and Russian troops march in",
+     place: "Praga",
+     scene: "Three city councillors cross to Praga and hand Suvorov a BEAR cub on a chain as the sign that Warsaw surrenders."}
+  # science
+  - {year: 1603, peg: sumo, confidence: high, source: "pl WP: Most Zygmunta Augusta",
+     event: "Spring ice on the Vistula destroys the Sigismund Augustus Bridge, Warsaw's first fixed bridge",
+     place: "Vistula",
+     scene: "A SUMO wrestler made of spring ice slams into the wooden Sigismund Augustus Bridge and throws it into the Vistula."}
+  - {year: 1650, peg: lasso, confidence: medium, source: "pl WP: Kosciol sw. Jana Bozego w Warszawie",
+     event: "Boguslaw Leszczynski brings the Brothers Hospitallers to Leszno to care for the sick",
+     place: "Leszno",
+     scene: "Boguslaw Leszczynski throws a LASSO round the Brothers Hospitallers and pulls them into Leszno to nurse the sick."}
+  - {year: 1660, peg: cheese, confidence: high, source: "pl WP: Kosciol Matki Bozej Laskawej w Warszawie",
+     event: "The Jesuits open a pharmacy at their church",
+     place: "Jesuit church",
+     scene: "The Jesuit pharmacist sells pills made of mouldy CHEESE at the new pharmacy by the Jesuit church."}
+  - {year: 1685, peg: waffle, confidence: high, source: "pl WP: Komisja Brukowa",
+     event: "The Sejm sets up the Paving Commission to clean and pave Warsaw's streets",
+     scene: "The new Paving Commission presses Warsaw's muddy streets flat with a giant WAFFLE iron and leaves stone squares behind."}
+  - {year: 1707, peg: ski, confidence: high, source: "pl WP: Szpital sw. Rocha w Warszawie",
+     event: "The Brotherhood of St Roch founds St Roch's Hospital",
+     scene: "Brothers of St Roch pull the sick on a SKI sledge into their new hospital through the winter streets."}
+  - {year: 1716, peg: dish, confidence: high, source: "pl WP: Historia Warszawy",
+     event: "The first oil street lamps burn on the four corners of the Old Town Hall",
+     place: "Old Town Hall",
+     scene: "Every corner of the Old Town Hall gets a burning DISH of oil, the first street lamps of Warsaw."}
+  - {year: 1717, peg: dog, confidence: high, source: "pl WP: Kanal Piaseczynski",
+     event: "Work starts on the Piaseczynski Canal at Ujazdow for Augustus II",
+     place: "Ujazdow",
+     scene: "A DOG digs the first trench of the Piaseczynski Canal below Ujazdow while Augustus II points the way."}
+  - {year: 1732, peg: moon, confidence: high, source: "pl WP: Szpital Kliniczny Dzieciatka Jezus",
+     event: "Father Baudouin opens a home for foundlings on Krakowskie Przedmiescie",
+     place: "Krakowskie Przedmiescie",
+     scene: "Father Baudouin finds a baby in a MOON-shaped cradle at his door and opens a home for foundlings on Krakowskie Przedmiescie."}
+  - {year: 1742, peg: rhino, confidence: high, source: "pl WP: Historia Warszawy",
+     event: "Marshal Bielinski takes over the Paving Commission; it paves streets, bridges streams and drains marshes",
+     scene: "Marshal Bielinski drives a RHINO pulling a stone roller down every street, paving Warsaw and draining its marshes."}
+  - {year: 1754, peg: lawyer, confidence: high, source: "pl WP: Historia Warszawy",
+     event: "Jan Dulfus puts public street lamps into use",
+     scene: "Jan Dulfus hires a LAWYER to climb a ladder every night and light Warsaw's first public street lamps."}
+  - {year: 1758, peg: wolf, confidence: high, source: "pl WP: Szpital Kliniczny Dzieciatka Jezus",
+     event: "A decree of Augustus III makes the foundling home the General Hospital of the Infant Jesus",
+     place: "Warecki Square",
+     scene: "A WOLF mother nurses the foundlings as Augustus III's decree turns their home on Warecki Square into the Infant Jesus Hospital."}
+  - {year: 1775, peg: eagle, confidence: disputed, source: "Search: Korzon via yadda.icm.edu.pl 1775; pl WP Historia 1776",
+     event: "Prince Poninski builds a bridge of boats across the Vistula to Praga, the first crossing since the old bridge",
+     place: "Vistula",
+     scene: "Prince Poninski ties a row of boats across the Vistula, each with an EAGLE figurehead, and lays a road to Praga on them."}
+  - {year: 1777, peg: cake, confidence: medium, source: "pl WP: Lazienki Krolewskie w Warszawie",
+     event: "Merlini builds the Water Tower that feeds the fountains of Lazienki",
+     place: "Lazienki",
+     scene: "Merlini's Water Tower in Lazienki fills a giant CAKE tin on its roof and pours water to every royal fountain."}
+  - {year: 1790, peg: bees, confidence: high, source: "pl WP: Palac Mniszchow w Warszawie",
+     event: "Jan Potocki and Blanchard go up in a balloon from the garden of the Mniszech Palace",
+     place: "Mniszech Palace garden",
+     scene: "A swarm of BEES lifts the balloon basket with Jan Potocki and Blanchard out of the Mniszech Palace garden."}
+  # religion
+  - {year: 1603, peg: sumo, confidence: high, source: "pl WP: Kosciol sw. Jacka w Warszawie",
+     event: "Bishop Goslicki brings the Dominicans to the New Town",
+     place: "New Town",
+     scene: "A SUMO wrestler in a white habit carries Bishop Goslicki's invitation and opens the first Dominican house in the New Town."}
+  - {year: 1607, peg: ski, confidence: high, source: "pl WP: Kosciol Matki Bozej Laskawej w Warszawie",
+     event: "The Jesuits come to Warsaw, the seat of Sigismund III",
+     scene: "The first Jesuits glide into Warsaw on a long SKI and set up their house beside St John's."}
+  - {year: 1626, peg: nacho, confidence: high, source: "pl WP: Kosciol Matki Bozej Laskawej w Warszawie",
+     event: "The Jesuit church on Swietojanska Street is complete",
+     place: "Swietojanska Street",
+     scene: "The Jesuits top their new church on Swietojanska Street with a giant NACHO for a dome cap."}
+  - {year: 1626, peg: nacho, confidence: high, source: "pl WP: Bazylika Swietego Krzyza w Warszawie",
+     event: "The bishop of Poznan sets up the Holy Cross parish on Krakowskie Przedmiescie",
+     place: "Holy Cross Church",
+     scene: "The bishop breaks a NACHO over the font and declares Holy Cross a parish of its own on Krakowskie Przedmiescie."}
+  - {year: 1638, peg: movie, confidence: high, source: "pl WP: Kosciol sw. Jacka w Warszawie",
+     event: "The Dominicans complete the Church of St Hyacinth on Freta Street",
+     place: "Freta Street",
+     scene: "The Dominicans show a MOVIE of their builders on the new west wall of St Hyacinth's on Freta Street."}
+  - {year: 1639, peg: map, confidence: high, source: "Search: zabytek.pl Warszawa zespol klasztorny kamedulow",
+     event: "Wladyslaw IV founds the Camaldolese hermitage at Bielany as thanks for the Smolensk victory",
+     place: "Bielany",
+     scene: "Wladyslaw IV hands the Camaldolese monks a MAP of the Bielany forest and they build their hermitage there."}
+  - {year: 1642, peg: rhino, confidence: high, source: "pl WP: Katedra polowa Wojska Polskiego",
+     event: "Wladyslaw IV builds a small wooden church for the Piarists on Dluga Street",
+     place: "Dluga Street",
+     scene: "A RHINO hauls timber to Dluga Street, and Wladyslaw IV builds the Piarists their first wooden church."}
+  - {year: 1646, peg: roach, confidence: high, source: "pl WP: Kosciol sw. Franciszka w Warszawie",
+     event: "The Franciscans come to Warsaw and build a small wooden church on Zakroczymska Street",
+     place: "Zakroczymska Street",
+     scene: "A ROACH scuttles in with the first Franciscans, who build a wooden church on Zakroczymska Street."}
+  - {year: 1651, peg: wallet, confidence: high, source: "pl WP: Kosciol Matki Bozej Laskawej w Warszawie",
+     event: "The papal nuncio brings the image of Our Lady of Grace into the Jesuit church",
+     place: "Jesuit church",
+     scene: "The papal nuncio takes the image of Our Lady of Grace out of a leather WALLET and hangs it in the Jesuit church."}
+  - {year: 1653, peg: llama, confidence: high, source: "pl WP: Bazylika Swietego Krzyza w Warszawie",
+     event: "The bishop of Poznan gives the Holy Cross church and parish to the Vincentian Missionaries",
+     place: "Holy Cross Church",
+     scene: "A LLAMA carries the keys of Holy Cross Church to the Vincentian Missionaries by order of the bishop."}
+  - {year: 1654, peg: lawyer, confidence: high, source: "pl WP: Kosciol Wizytek w Warszawie",
+     event: "Queen Louise Marie brings the Visitation nuns to a small convent on Krakowskie Przedmiescie",
+     place: "Krakowskie Przedmiescie",
+     scene: "Queen Louise Marie hires a LAWYER to sign over a small convent on Krakowskie Przedmiescie to the Visitation nuns."}
+  - {year: 1663, peg: gem, confidence: high, source: "pl WP: Palac Kazanowskich w Warszawie",
+     event: "The Lubomirskis give half of the Kazanowski Palace to the Discalced Carmelite nuns for a convent",
+     place: "Kazanowski Palace",
+     scene: "The Lubomirskis cut the Kazanowski Palace in two like a GEM and give one half to the Carmelite nuns."}
+  - {year: 1673, peg: comb, confidence: high, source: "pl WP: Kosciol sw. Jana Bozego w Warszawie",
+     event: "The Brothers Hospitallers complete their church and monastery at Leszno",
+     place: "Leszno",
+     scene: "The Brothers Hospitallers comb the last straw off the roof of their new church and monastery at Leszno with a giant COMB."}
+  - {year: 1681, peg: foot, confidence: high, source: "pl WP: Kosciol Wniebowziecia NMP i sw. Jozefa w Warszawie",
+     event: "The Discalced Carmelite church on Krakowskie Przedmiescie is complete",
+     place: "Krakowskie Przedmiescie",
+     scene: "A stone FOOT steps on the last stair of the new Carmelite church on Krakowskie Przedmiescie and the doors open."}
+  - {year: 1683, peg: foam, confidence: high, source: "pl WP: Kosciol Przemienienia Panskiego w Warszawie",
+     event: "Cornerstone of the Capuchin church on Miodowa Street, Sobieski's vow before Vienna",
+     place: "Miodowa Street",
+     scene: "Sobieski lays the Capuchin cornerstone on Miodowa Street in a bed of white FOAM, a vow before he rides to Vienna."}
+  - {year: 1692, peg: piano, confidence: high, source: "pl WP: Kosciol sw. Kazimierza w Warszawie",
+     event: "Queen Marie Casimire's church of the Sacramentine nuns on the New Town Square receives its dome",
+     place: "New Town Square",
+     scene: "Queen Marie Casimire plays a PIANO in the Sacramentine church on the New Town Square as the dome closes over it."}
+  - {year: 1693, peg: palm, confidence: high, source: "pl WP: Kosciol sw. Antoniego z Padwy (Czerniakow)",
+     event: "Lubomirski's Bernardine church and friary at Czerniakow, designed by Tylman, are complete",
+     place: "Czerniakow",
+     scene: "Lubomirski plants a PALM in front of Tylman's new Bernardine church at Czerniakow and the friars move in."}
+  - {year: 1696, peg: peach, confidence: high, source: "pl WP: Bazylika Swietego Krzyza w Warszawie",
+     event: "Primate Radziejowski consecrates the new Holy Cross Church by Bellotti",
+     place: "Holy Cross Church",
+     scene: "Primate Radziejowski blesses Bellotti's new Holy Cross Church with holy water from a PEACH-shaped bowl."}
+  - {year: 1701, peg: soda, confidence: medium, source: "pl WP: Katedra polowa Wojska Polskiego",
+     event: "The Piarists start a brick church on Dluga Street in place of the burnt wooden one",
+     place: "Dluga Street",
+     scene: "The Piarists fire their new bricks with a SODA-bottle kiln and raise a brick church on Dluga Street."}
+  - {year: 1704, peg: sewer, confidence: high, source: "pl WP: Bazylika Swietego Krzyza w Warszawie",
+     event: "Holy Cross Church holds the first Bitter Lamentations (Gorzkie Zale), a Lent devotion",
+     place: "Holy Cross Church",
+     scene: "The congregation of Holy Cross sings the first Bitter Lamentations while a SEWER under the nave weeps with them."}
+  - {year: 1711, peg: tattoo, confidence: high, source: "pl WP: Kosciol sw. Ducha w Warszawie",
+     event: "The first yearly walking pilgrimage leaves the Pauline Holy Spirit church for Jasna Gora",
+     place: "Holy Spirit Church",
+     scene: "Each pilgrim gets a cross TATTOO at the Holy Spirit church and sets out on foot for Jasna Gora."}
+  - {year: 1717, peg: dog, confidence: high, source: "pl WP: Kosciol sw. Ducha w Warszawie",
+     event: "The Paulines complete the new Holy Spirit church on Freta Street",
+     place: "Freta Street",
+     scene: "A DOG carries the last roof tile up the scaffold of the new Pauline Holy Spirit church on Freta Street."}
+  - {year: 1724, peg: hanger, confidence: medium, source: "pl WP: Swiatynia Opatrznosci Bozej (1724); Aleje Ujazdowskie (1722)",
+     event: "Work starts on Augustus II's Calvary Road, with chapels from Three Crosses Square to Ujazdow",
+     place: "Ujazdow Avenue",
+     scene: "Augustus II hangs a coat HANGER on each new chapel along the Calvary Road from Three Crosses Square to Ujazdow."}
+  - {year: 1732, peg: moon, confidence: high, source: "pl WP: Kosciol Narodzenia NMP w Warszawie",
+     event: "The papal legate consecrates the Carmelite church of the Nativity at Leszno",
+     place: "Leszno",
+     scene: "The papal legate holds up a silver MOON and consecrates the Carmelite church of the Nativity at Leszno."}
+  - {year: 1737, peg: mug, confidence: high, source: "pl WP: Kosciol sw. Franciszka w Warszawie",
+     event: "Bishop Hosius consecrates the Franciscan church on Zakroczymska Street",
+     place: "Zakroczymska Street",
+     scene: "Bishop Hosius pours holy water from a MUG over the doors and consecrates the Franciscan church on Zakroczymska Street."}
+  - {year: 1744, peg: warrior, confidence: high, source: "pl WP: Kosciol sw. Marcina w Warszawie",
+     event: "Karol Bay gives St Martin's church on Piwna Street its new Baroque front",
+     place: "Piwna Street",
+     scene: "A stone WARRIOR holds up Karol Bay's new Baroque front of St Martin's church on Piwna Street."}
+  - {year: 1756, peg: leech, confidence: high, source: "pl WP: Bazylika Swietego Krzyza w Warszawie",
+     event: "Jakub Fontana's twin-tower front of Holy Cross Church is complete",
+     place: "Holy Cross Church",
+     scene: "A LEECH climbs each of the two new towers of Jakub Fontana's front of Holy Cross Church and sticks on the top."}
+  - {year: 1761, peg: jet, confidence: high, source: "pl WP: Kosciol Wizytek w Warszawie",
+     event: "The bishop of Kyiv consecrates the new Visitation church on Krakowskie Przedmiescie",
+     place: "Krakowskie Przedmiescie",
+     scene: "A JET of holy water from the bishop of Kyiv's hand consecrates the new Visitation church on Krakowskie Przedmiescie."}
+  - {year: 1781, peg: foot, confidence: high, source: "pl WP: Kosciol Swietej Trojcy w Warszawie (Srodmiescie)",
+     event: "The Lutherans open Zug's domed Holy Trinity Church",
+     place: "Holy Trinity Church",
+     scene: "A giant FOOT pushes open the door of Zug's domed Lutheran Holy Trinity Church on opening day."}
+  - {year: 1792, peg: piano, confidence: high, source: "pl WP: Swiatynia Opatrznosci Bozej w Warszawie",
+     event: "The king lays the cornerstone of the Temple of Divine Providence at Ujazdow on the first anniversary of the 3 May Constitution",
+     place: "Ujazdow",
+     scene: "The king lowers the cornerstone of the Temple of Divine Providence onto a PIANO at Ujazdow, and the Sejm sings."}
+  # arts
+  - {year: 1619, peg: tuba, confidence: high, source: "pl WP: Zamek Krolewski w Warszawie",
+     event: "Matteo Castelli finishes the Vasa rebuilding of the Royal Castle as a five-sided palace",
+     place: "Royal Castle",
+     scene: "Matteo Castelli blows a TUBA from the new clock tower as the five-sided Vasa Royal Castle is finished."}
+  - {year: 1624, peg: hanger, confidence: medium, source: "pl WP: Zamek Ujazdowski w Warszawie",
+     event: "Sigismund III starts a brick residence, Ujazdow Castle",
+     place: "Ujazdow",
+     scene: "Sigismund III hangs his cloak on a HANGER on the first brick wall of his new Ujazdow Castle."}
+  - {year: 1641, peg: radio, confidence: medium, source: "pl WP: Palac Kazimierzowski w Warszawie",
+     event: "Wladyslaw IV's summer palace, the Villa Regia, by Giovanni Trevano is complete",
+     place: "Krakowskie Przedmiescie",
+     scene: "A RADIO plays Italian songs from the loggia of Wladyslaw IV's new Villa Regia above the Vistula slope."}
+  - {year: 1642, peg: rhino, confidence: high, source: "pl WP: Palac Bruhla w Warszawie",
+     event: "Chancellor Ossolinski's palace, the later Bruhl Palace, is complete",
+     place: "Ossolinski Palace",
+     scene: "A RHINO stands in the gate of Chancellor Ossolinski's new palace as its guard."}
+  - {year: 1643, peg: ram, confidence: medium, source: "pl WP: Palac Prezydencki w Warszawie",
+     event: "Hetman Koniecpolski starts his palace on Krakowskie Przedmiescie, the later Presidential Palace",
+     place: "Krakowskie Przedmiescie",
+     scene: "Hetman Koniecpolski's RAM butts the first stone into place for his palace on Krakowskie Przedmiescie."}
+  - {year: 1643, peg: ram, confidence: high, source: "pl WP: Palac Kazanowskich; Zamek Ujazdowski",
+     event: "Adam Jarzebski's verse guide to Warsaw, the Gosciniec, is published",
+     scene: "Adam Jarzebski rides a RAM through every street of Warsaw and writes the first verse guide to the city."}
+  - {year: 1660, peg: cheese, confidence: high, source: "pl WP: Belweder w Warszawie",
+     event: "Krzysztof Pac completes a small villa at Belweder for his wife",
+     place: "Belweder",
+     scene: "Krzysztof Pac gives his wife a villa at Belweder with a round CHEESE on every gatepost."}
+  - {year: 1677, peg: cake, confidence: high, source: "pl WP: Historia Warszawy; Palac w Wilanowie",
+     event: "Jan III Sobieski buys the Milanow estate and starts his suburban residence, Villa Nova (Wilanow)",
+     place: "Wilanow",
+     scene: "Jan III Sobieski cuts a CAKE on the Milanow estate and starts his Villa Nova, the future Wilanow Palace."}
+  - {year: 1687, peg: fox, confidence: high, source: "pl WP: Palac Paca w Warszawie",
+     event: "Tylman's Baroque palace for Dominik Radziwill on Miodowa Street is complete",
+     place: "Miodowa Street",
+     scene: "A FOX in a Radziwill sash moves into Tylman's new Baroque palace on Miodowa Street."}
+  - {year: 1689, peg: fob, confidence: high, source: "pl WP: Palac Na Wyspie",
+     event: "Tylman completes the Bath pavilion for Marshal Lubomirski in the Ujazdow zoo, the core of the later Palace on the Isle",
+     place: "Lazienki",
+     scene: "Marshal Lubomirski hangs his FOB watch by the bath of Tylman's new Bath pavilion in the Ujazdow zoo."}
+  - {year: 1695, peg: bell, confidence: high, source: "pl WP: Palac Krasinskich w Warszawie",
+     event: "Tylman's Krasinski Palace is complete",
+     place: "Krasinski Palace",
+     scene: "A BELL rings in the pediment as Tylman's Krasinski Palace is finished for Jan Dobrogost Krasinski."}
+  - {year: 1696, peg: peach, confidence: high, source: "pl WP: Marymont",
+     event: "Tylman completes Marymont, a residence for Queen Marie Casimire on a hill north of the city",
+     place: "Marymont",
+     scene: "Queen Marie Casimire eats a PEACH on the terrace of Tylman's new Marymont, the hill that takes her name."}
+  - {year: 1713, peg: tomb, confidence: high, source: "pl WP: Palac Saski w Warszawie; Os Saska",
+     event: "Augustus II buys the Morsztyn Palace and starts the Saxon Palace and the Saxon Axis",
+     place: "Saxon Palace",
+     scene: "Augustus II buys the Morsztyn Palace and digs a TOMB for the old houses that clear the way for his Saxon Axis."}
+  - {year: 1715, peg: doll, confidence: high, source: "pl WP: Historia Warszawy",
+     event: "The Saxon Building Office opens in Warsaw to plan the king's buildings and streets",
+     scene: "The architects of the new Saxon Building Office move a DOLL's-house model of Warsaw to plan the king's streets."}
+  - {year: 1727, peg: ink, confidence: high, source: "pl WP: Ogrod Saski w Warszawie",
+     event: "Augustus II opens the Saxon Garden to the people of Warsaw",
+     place: "Saxon Garden",
+     scene: "Augustus II signs the order in INK, and the gates of the Saxon Garden open to the people of Warsaw."}
+  - {year: 1746, peg: roach, confidence: high, source: "pl WP: Palac Sapiehow w Warszawie",
+     event: "Deybel's Sapieha Palace on Zakroczymska Street is complete",
+     place: "Zakroczymska Street",
+     scene: "A ROACH runs over the finished stucco of Deybel's Sapieha Palace on Zakroczymska Street and leaves no trace."}
+  - {year: 1759, peg: elbow, confidence: high, source: "pl WP: Palac Bruhla w Warszawie",
+     event: "The rebuilding of the Bruhl Palace for Augustus III's minister Heinrich von Bruhl is complete",
+     place: "Bruhl Palace",
+     scene: "Minister Bruhl leans his ELBOW on the new Rococo balcony of his rebuilt palace."}
+  - {year: 1766, peg: judge, confidence: disputed, source: "pl WP: Palac Krasinskich (1766); Ogrod Krasinskich (1768)",
+     event: "The Krasinski Garden opens to the public",
+     place: "Krasinski Garden",
+     scene: "A JUDGE in a wig cuts the ribbon, and the Krasinski Garden opens to the people of Warsaw."}
+  - {year: 1771, peg: cat, confidence: high, source: "pl WP: Zamek Krolewski w Warszawie",
+     event: "Jakub Fontana completes the new Marble Room in the Royal Castle",
+     place: "Royal Castle",
+     scene: "A CAT walks over the polished floor of Jakub Fontana's new Marble Room in the Royal Castle and slips."}
+  - {year: 1774, peg: car, confidence: high, source: "pl WP: Lazienki Krolewskie w Warszawie",
+     event: "Stanislaw August starts to turn the Ujazdow zoo into Lazienki, an English landscape park with pavilions",
+     place: "Lazienki",
+     scene: "Stanislaw August drives a CAR through the old Ujazdow zoo and marks out the paths of Lazienki park."}
+  - {year: 1776, peg: cage, confidence: medium, source: "pl WP: Lazienki Krolewskie w Warszawie",
+     event: "The White House pavilion in Lazienki is complete",
+     place: "Lazienki",
+     scene: "A gold bird CAGE hangs in the hall of the new White House pavilion in Lazienki."}
+  - {year: 1779, peg: cowboy, confidence: high, source: "pl WP: Palac Myslewicki w Warszawie",
+     event: "Merlini's Myslewicki Palace in Lazienki is complete",
+     place: "Lazienki",
+     scene: "A COWBOY ropes the last column of Merlini's Myslewicki Palace in Lazienki into place."}
+  - {year: 1779, peg: cowboy, confidence: disputed, source: "en WP: National Theatre, Warsaw (1779); pl WP (1778)",
+     event: "The National Theatre moves into its own new building on Krasinski Square",
+     place: "Krasinski Square",
+     scene: "A COWBOY rides on stage to open the National Theatre's own new building on Krasinski Square."}
+  - {year: 1781, peg: foot, confidence: high, source: "pl WP: Zamek Krolewski w Warszawie",
+     event: "Merlini's Great Ballroom in the Royal Castle is complete",
+     place: "Royal Castle",
+     scene: "A dancer's FOOT taps the first waltz on the floor of Merlini's new Great Ballroom in the Royal Castle."}
+  - {year: 1781, peg: foot, confidence: medium, source: "pl WP: Ratusz Starej Warszawy",
+     event: "The Old Town Hall is rebuilt in Classical style, probably by Merlini",
+     place: "Old Town Hall",
+     scene: "Merlini sets a giant stone FOOT on the roof of the Old Town Hall to hold down its new Classical front."}
+  - {year: 1784, peg: fairy, confidence: high, source: "pl WP: Zamek Krolewski w Warszawie",
+     event: "The Royal Library building beside the Castle is complete",
+     place: "Royal Castle",
+     scene: "A FAIRY flies the king's books one by one into the new Royal Library beside the Castle."}
+  - {year: 1785, peg: waffle, confidence: high, source: "pl WP: Palac Jablonowskich w Warszawie",
+     event: "Fontana and Merlini's Jablonowski Palace on Theatre Square is complete",
+     place: "Theatre Square",
+     scene: "Antoni Jablonowski serves a WAFFLE to his guests in his newly finished palace by Fontana and Merlini."}
+  - {year: 1786, peg: fish, confidence: high, source: "pl WP: Krolikarnia",
+     event: "Merlini's Krolikarnia palace on the Mokotow slope is complete",
+     place: "Mokotow slope",
+     scene: "A FISH leaps from the fountain of Merlini's new Krolikarnia palace on the Mokotow slope."}
+  - {year: 1788, peg: fife, confidence: high, source: "pl WP: Stara Pomaranczarnia",
+     event: "The theatre in Merlini's Old Orangery in Lazienki opens",
+     place: "Old Orangery, Lazienki",
+     scene: "A FIFE plays the overture as the little theatre in the Old Orangery in Lazienki opens its doors."}
+  - {year: 1788, peg: fife, confidence: high, source: "pl WP: Pomnik Jana III Sobieskiego w Warszawie",
+     event: "Stanislaw August unveils the equestrian monument of Jan III Sobieski in Lazienki on the anniversary of Vienna",
+     place: "Agrykola bridge, Lazienki",
+     scene: "A FIFE band plays as the cover falls from the stone Sobieski riding over a Turk on the Lazienki bridge."}
+  - {year: 1790, peg: bees, confidence: high, source: "pl WP: Amfiteatr w Lazienkach Krolewskich",
+     event: "Kamsetzer rebuilds the Lazienki amphitheatre in stone",
+     place: "Lazienki amphitheatre",
+     scene: "BEES build stone seats in Kamsetzer's new amphitheatre facing the island stage in Lazienki."}
+  - {year: 1792, peg: piano, confidence: high, source: "pl WP: Palac Tyszkiewiczow w Warszawie",
+     event: "Kamsetzer completes the Tyszkiewicz Palace on Krakowskie Przedmiescie",
+     place: "Krakowskie Przedmiescie",
+     scene: "Four stone Atlases hold up a PIANO on the balcony of the finished Tyszkiewicz Palace on Krakowskie Przedmiescie."}
+  - {year: 1793, peg: palm, confidence: high, source: "pl WP: Palac Na Wyspie",
+     event: "Merlini's Classical rebuilding of the Palace on the Isle in Lazienki is complete",
+     place: "Lazienki",
+     scene: "A PALM tree grows from the roof of the rebuilt Palace on the Isle and shades its lake."}
+  # economy
+  - {year: 1659, peg: elbow, confidence: high, source: "pl WP: Zamek Krolewski w Warszawie",
+     event: "The Boratynowka, a long house full of shops, is built on Przedzamkowa Street",
+     place: "Przedzamkowa Street",
+     scene: "A shopkeeper puts his ELBOW on the counter of each new stall in the long Boratynowka on Przedzamkowa Street."}
+  - {year: 1697, peg: pig, confidence: medium, source: "en WP: Marywil (1692 to 1697)",
+     event: "Tylman's Marywil, a palace and market hall for Queen Marie Casimire, is complete",
+     place: "Marywil",
+     scene: "A PIG trots through the arcades of Tylman's new Marywil market hall and buys a ribbon for the queen."}
+  - {year: 1701, peg: soda, confidence: high, source: "pl WP: Ratusz Starej Warszawy",
+     event: "Tylman's ring of brick market stalls round the Old Town Hall is complete",
+     place: "Old Town Hall",
+     scene: "Seventy-five stalls round the Old Town Hall open, each selling SODA from Tylman's new brick arcade."}
+  - {year: 1720, peg: nose, confidence: high, source: "pl WP: Historia Warszawy",
+     event: "French merchants Malherbe and Pellison open the first trading house in Warsaw",
+     scene: "Malherbe and Pellison open Warsaw's first trading house and sell perfume by the NOSE to the court."}
+  - {year: 1768, peg: chef, confidence: high, source: "pl WP: Belweder w Warszawie",
+     event: "The Royal Faience Factory opens in a wing of the Belweder",
+     place: "Belweder",
+     scene: "A CHEF bakes the first faience plates in the kiln of the Royal Faience Factory in the Belweder."}
+  - {year: 1779, peg: cowboy, confidence: high, source: "pl WP: Belweder w Warszawie",
+     event: "Bernardi and Wolff found a faience factory at Bielino",
+     place: "Bielino",
+     scene: "A COWBOY lassos a cart of clay to Bernardi and Wolff's new faience factory at Bielino."}
+  # society
+  - {year: 1607, peg: ski, confidence: high, source: "pl WP: Rynek Starego Miasta; search: Almanach Muzealny",
+     event: "A great fire burns 22 houses on the Old Town Market Square",
+     place: "Old Town Market Square",
+     scene: "A burning SKI slides across the Old Town Market Square and sets 22 houses on fire."}
+  - {year: 1641, peg: radio, confidence: high, source: "pl WP: Praga (Warszawa)",
+     event: "Skaryszew on the right bank gets town rights",
+     place: "Skaryszew",
+     scene: "A RADIO on the right bank announces that Skaryszew is now a town with its own rights."}
+  - {year: 1648, peg: reef, confidence: high, source: "pl WP: Praga (Warszawa)",
+     event: "Praga gets town rights",
+     place: "Praga",
+     scene: "The king's messenger rows a REEF of oyster shells across the Vistula and reads Praga its town rights."}
+  - {year: 1648, peg: reef, confidence: high, source: "pl WP: Leszno (jurydyka)",
+     event: "The Leszczynskis found the private town (jurydyka) of Leszno west of the walls",
+     place: "Leszno",
+     scene: "The Leszczynskis build a coral REEF wall round Leszno and make it their own private town west of Warsaw."}
+  - {year: 1668, peg: chef, confidence: high, source: "pl WP: Kosciol Matki Bozej Laskawej w Warszawie",
+     event: "The Jesuits open a school with lectures in theology and philosophy at university level",
+     place: "Jesuit college",
+     scene: "A CHEF serves theology and philosophy on silver plates at the Jesuits' new college of higher studies."}
+  - {year: 1695, peg: bell, confidence: high, source: "pl WP: Palac Kazimierzowski w Warszawie",
+     event: "A fire badly damages the Kazimierz Palace",
+     place: "Kazimierz Palace",
+     scene: "A fire BELL rings all night as flames from the treasurer's room gut the Kazimierz Palace."}
+  - {year: 1702, peg: sun, confidence: high, source: "en WP: Bozydar-Kaleczyn",
+     event: "The jurydyka of Bozydar-Kaleczyn is founded near today's Jerusalem Avenue",
+     place: "Jerusalem Avenue",
+     scene: "The SUN shines a ray on an empty field near today's Jerusalem Avenue, and the founders mark out the jurydyka of Bozydar-Kaleczyn there."}
+  - {year: 1713, peg: tomb, confidence: high, source: "pl WP: Historia Warszawy; en WP: History of Warsaw",
+     event: "A great Vistula flood hits Warsaw",
+     place: "Vistula bank",
+     scene: "The Vistula flood washes coffins out of every TOMB on the riverbank and floats them through Warsaw's streets."}
+  - {year: 1729, peg: knob, confidence: high, source: "pl WP: Kurier Polski (1729-1760)",
+     event: "The Piarists publish the first issue of the weekly Kurier Polski in Warsaw",
+     scene: "A Piarist turns the KNOB of the press and prints the first Kurier Polski in Warsaw."}
+  - {year: 1732, peg: moon, confidence: high, source: "pl WP: Zamek Krolewski w Warszawie",
+     event: "A fire damages the west front and the Sigismund Tower of the Royal Castle",
+     place: "Royal Castle",
+     scene: "Flames climb the Sigismund Tower of the Castle and melt the gilded MOON on its weather vane."}
+  - {year: 1737, peg: mug, confidence: high, source: "pl WP: Collegium Nobilium",
+     event: "The Theatines open a Collegium Nobilium, a college for young nobles",
+     scene: "The Theatines hand each young noble a silver MUG at the opening of their new Collegium Nobilium."}
+  - {year: 1744, peg: warrior, confidence: medium, source: "Search: Ars Regia (other sources give 1729, 1738)",
+     event: "The Masonic lodge Three Brothers is set up in Mokronowski's house on Krakowskie Przedmiescie",
+     place: "Krakowskie Przedmiescie",
+     scene: "A WARRIOR in a Masonic apron guards the door of Mokronowski's house as the lodge Three Brothers meets for the first time."}
+  - {year: 1749, peg: rope, confidence: high, source: "pl WP: Ratusz Starej Warszawy",
+     event: "A fire destroys the upper floor and the tower of the Old Town Hall",
+     place: "Old Town Hall",
+     scene: "The bell ROPE in the Old Town Hall tower catches fire and the flames eat the tower and the upper floor."}
+  - {year: 1752, peg: lion, confidence: high, source: "pl WP: Collegium Nobilium",
+     event: "The Jesuits open their Collegium Nobilium for young nobles",
+     scene: "A LION in a Jesuit cap welcomes the first young nobles to the Jesuits' new Collegium Nobilium."}
+  - {year: 1757, peg: log, confidence: high, source: "pl WP: Historia Warszawy",
+     event: "Marshal Bielinski founds the jurydyka of Bielino along the new Bielinska (later Marszalkowska) Street",
+     place: "Marszalkowska Street",
+     scene: "Marshal Bielinski lays a LOG straight north-south and builds Bielino along it, the street later called Marszalkowska."}
+  - {year: 1762, peg: chain, confidence: high, source: "pl WP: Mariensztat",
+     event: "Eustachy and Maria Potocki found the jurydyka of Mariensztat below the escarpment",
+     place: "Mariensztat",
+     scene: "Eustachy and Maria Potocki fasten a CHAIN round the new jurydyka of Mariensztat below the escarpment."}
+  - {year: 1765, peg: jelly, confidence: high, source: "pl WP: Monitor (czasopismo)",
+     event: "The first issue of the journal Monitor appears",
+     scene: "The Monitor's first issue rolls off the press with a pot of JELLY to sweeten its lessons for the readers."}
+  - {year: 1767, peg: jockey, confidence: high, source: "pl WP: Zamek Krolewski w Warszawie",
+     event: "A fire damages the south wing of the Royal Castle",
+     place: "Royal Castle",
+     scene: "A JOCKEY gallops through the burning south wing of the Royal Castle to raise the alarm."}
+  - {year: 1774, peg: car, confidence: disputed, source: "Search: en WP Nowa Jerozolima (1774); dzieje.pl (1775)",
+     event: "Prince Sulkowski founds Nowa Jerozolima, a Jewish suburb outside the ramparts",
+     place: "Nowa Jerozolima",
+     scene: "Prince Sulkowski parks a CAR full of Jewish families outside the ramparts and calls the new suburb Nowa Jerozolima."}
+  - {year: 1776, peg: cage, confidence: disputed, source: "Search: en WP Nowa Jerozolima (1776); pl WP Historia (1775)",
+     event: "The authorities destroy Nowa Jerozolima and drive its Jewish people out",
+     place: "Nowa Jerozolima",
+     scene: "The authorities put the houses of Nowa Jerozolima in a CAGE, tear them down and drive the Jewish families away."}
+  - {year: 1780, peg: vase, confidence: high, source: "pl WP: Cmentarz zydowski w Warszawie (Brodno)",
+     event: "Szmul Zbytkower founds the Jewish cemetery at Brodno in Praga",
+     place: "Brodno",
+     scene: "Szmul Zbytkower places a stone VASE at the gate of the new Jewish cemetery at Brodno."}
+  - {year: 1782, peg: oven, confidence: high, source: "pl WP: Palac Krasinskich w Warszawie",
+     event: "A fire burns much of the inside of the Krasinski Palace",
+     place: "Krasinski Palace",
+     scene: "An OVEN left burning in the Krasinski Palace sets the rooms on fire and guts the inside."}
+  - {year: 1784, peg: fairy, confidence: medium, source: "pl WP: Rynek Starego Miasta w Warszawie",
+     event: "Houses get numbers for the first time; before, they had only names",
+     place: "Old Town",
+     scene: "A FAIRY flies down every street and paints a number on each house, which until now had only a name."}
+  - {year: 1790, peg: bees, confidence: high, source: "pl WP: Cmentarz Powazkowski w Warszawie",
+     event: "Powazki Cemetery is founded",
+     place: "Powazki",
+     scene: "BEES swarm over the empty field at Powazki as the new Catholic cemetery is founded."}
+  - {year: 1790, peg: bees, confidence: high, source: "Search: Cambridge, Polin vol. Jews of Warsaw (pogrom 1790)",
+     event: "An anti-Jewish riot breaks out after a rumour that Jews killed a tailor",
+     scene: "A rumour buzzes like angry BEES through Warsaw that Jews killed a tailor, and a mob attacks Jewish shops and homes."}
+  - {year: 1792, peg: piano, confidence: high, source: "pl WP: Cmentarz ewangelicko-augsburski w Warszawie",
+     event: "The Lutheran cemetery on Mlynarska Street is founded",
+     place: "Wola",
+     scene: "A PIANO plays a Lutheran hymn at the gate of the new Lutheran cemetery at Wola."}
+  - {year: 1794, peg: bear, confidence: high, source: "pl WP: Szkola Rycerska",
+     event: "The partition authorities close the Knights' School after the fall of the rising",
+     place: "Kazimierz Palace",
+     scene: "A Russian BEAR locks the door of the Knights' School in the Kazimierz Palace and sends the cadets home."}
+
+world_refs:
+  - {year: 1596, event: "Sigismund III moves the royal court from Krakow to Warsaw", cell: eastern_europe_politics_1500_1800}
+  - {year: 1628, event: "Galatea, the first opera staged in Poland, in Warsaw Castle", cell: eastern_europe_arts_1500_1800}
+  - {year: 1632, event: "Wladyslaw IV Vasa elected king at Wola", cell: eastern_europe_politics_1500_1800}
+  - {year: 1644, event: "Sigismund's Column is set up", cell: eastern_europe_arts_1500_1800}
+  - {year: 1647, event: "Valeriano Magni's vacuum experiment at the Royal Castle", cell: eastern_europe_science_1500_1800}
+  - {year: 1647, event: "Burattini's model flying machine in Warsaw", cell: eastern_europe_science_1500_1800}
+  - {year: 1648, event: "John II Casimir elected king", cell: eastern_europe_politics_1500_1800}
+  - {year: 1656, event: "Three-day Battle of Warsaw", cell: eastern_europe_politics_1500_1800}
+  - {year: 1669, event: "Michal Korybut Wisniowiecki elected king at Wola", cell: eastern_europe_politics_1500_1800}
+  - {year: 1674, event: "John III Sobieski elected king", cell: eastern_europe_politics_1500_1800}
+  - {year: 1696, event: "Locci completes Wilanow Palace", cell: eastern_europe_arts_1500_1800}
+  - {year: 1697, event: "Augustus II elected king", cell: eastern_europe_politics_1500_1800}
+  - {year: 1702, event: "Charles XII takes Warsaw", cell: eastern_europe_politics_1500_1800}
+  - {year: 1704, event: "Stanislaw Leszczynski elected king", cell: eastern_europe_politics_1500_1800}
+  - {year: 1707, event: "Plague kills about thirty thousand in Warsaw", cell: eastern_europe_society_1500_1800}
+  - {year: 1724, event: "First public opera house in Poland opens in Warsaw", cell: eastern_europe_arts_1500_1800}
+  - {year: 1733, event: "Double election: Stanislaw again, Augustus III", cell: eastern_europe_politics_1500_1800}
+  - {year: 1740, event: "Konarski founds the Collegium Nobilium", cell: eastern_europe_society_1500_1800}
+  - {year: 1747, event: "Zaluski Library opens", cell: eastern_europe_arts_1500_1800}
+  - {year: 1760, event: "Jacob Frank arrested in Warsaw", cell: eastern_europe_religion_1500_1800}
+  - {year: 1764, event: "Stanislaw August Poniatowski elected king", cell: eastern_europe_politics_1500_1800}
+  - {year: 1765, event: "National Theatre founded", cell: eastern_europe_arts_1500_1800}
+  - {year: 1765, event: "Corps of Cadets, the Knights' School, founded", cell: eastern_europe_society_1500_1800}
+  - {year: 1766, event: "Coin reform; the Warsaw mint opens", cell: eastern_europe_economy_1500_1800}
+  - {year: 1778, event: "Poverty Made Happy, the first Polish opera, premieres", cell: eastern_europe_arts_1500_1800}
+  - {year: 1784, event: "Okraszewski's hydrogen balloon in Warsaw", cell: eastern_europe_science_1500_1800}
+  - {year: 1789, event: "Blanchard's first manned balloon flight in Poland, from Warsaw", cell: eastern_europe_science_1500_1800}
+  - {year: 1791, event: "Constitution of the Third of May", cell: eastern_europe_politics_1500_1800}
+  - {year: 1791, event: "The Deputy's Return premieres", cell: eastern_europe_arts_1500_1800}
+  - {year: 1793, event: "Warsaw banks fail; Tepper's bank crashes", cell: eastern_europe_economy_1500_1800}
+  - {year: 1794, event: "Cracovians and Highlanders premieres", cell: eastern_europe_arts_1500_1800}
+  - {year: 1794, event: "Suvorov storms Praga (Praga massacre)", cell: eastern_europe_politics_1500_1800}
+
+out_refs:
+  - {year: 1611, event: "The captive Tsar Vasily Shuisky bows to Sigismund III before the Sejm in the Castle", reason: "royal ceremony"}
+  - {year: 1611, event: "Elector John Sigismund pays homage for Prussia before St Anne's church", reason: "royal ceremony"}
+  - {year: 1641, event: "Elector Frederick William pays homage for Prussia in the Castle courtyard", reason: "royal ceremony"}
+  - {year: 1652, event: "First liberum veto breaks up the Sejm", reason: "national Sejm"}
+  - {year: 1705, event: "Stanislaw Leszczynski is crowned in St John's", reason: "coronation"}
+  - {year: 1710, event: "The Warsaw General Council restores Saxon rule", reason: "national Sejm"}
+  - {year: 1732, event: "Augustus II holds a great military camp and review at Czerniakow", reason: "court"}
+  - {year: 1764, event: "Stanislaw August is crowned in St John's", reason: "coronation"}
+  - {year: 1764, event: "Russian troops enter for the election and keep a garrison in the city", reason: "national army"}
+  - {year: 1770, event: "The king's Thursday dinners for writers and artists begin", reason: "court"}
+  - {year: 1773, event: "The Partition Sejm's delegation meets in the Radziwill Palace", reason: "national Sejm"}
+  - {year: 1773, event: "Commission of National Education set up", reason: "national law"}
+  - {year: 1787, event: "The Permanent Council buys the Bruhl Palace for the Russian embassy", reason: "national government"}
+  - {year: 1788, event: "The Great (Four-Year) Sejm opens", reason: "national Sejm"}
+  - {year: 1791, event: "The Sejm passes the law on royal towns for the whole country", reason: "national law"}
+  - {year: 1794, event: "The Supreme National Council of the rising sits in Warsaw", reason: "national government"}
