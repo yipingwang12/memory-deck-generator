@@ -434,8 +434,10 @@ def load_strokes(path: Path, words: list[str]) -> list[int]:
     return [counts[w] for w in words]
 
 
-_CLASS_HEADING = re.compile(r"^### ((?:noun|verb)\.\w+) — (.+)$")
-_SUBCLASS_LINE = re.compile(r"^- `((?:noun|verb)\.\w+\.\w+)`(?: — (.+))?$")
+# The first part of a semantic code. `func` holds the function words (prepositions, pronouns …).
+_SEMANTIC_GROUP = r"(?:noun|verb|adj|adv|func)"
+_CLASS_HEADING = re.compile(rf"^### ({_SEMANTIC_GROUP}\.\w+) — (.+)$")
+_SUBCLASS_LINE = re.compile(rf"^- `({_SEMANTIC_GROUP}\.\w+\.\w+)`(?: — (.+))?$")
 
 
 def semantic_labels(policy_path: Path) -> dict[str, str]:
@@ -451,8 +453,8 @@ def semantic_labels(policy_path: Path) -> dict[str, str]:
 
 
 def load_semantic(path: Path, words: list[str], labels: dict[str, str]) -> list[str | None]:
-    """Semantic class per deck word, in deck order. Only nouns and verbs have one: a word
-    the file does not list, or lists as null, is None. An unknown code raises."""
+    """Semantic class per deck word, in deck order. A word the file does
+    not list, or lists as null, is None. An unknown code raises."""
     by_word = {}
     for ln in path.read_text(encoding="utf-8").splitlines():
         if ln.strip():

@@ -471,6 +471,24 @@ Same stages as German and Polish (`configs/vocab/turkish_common.*`), 4,815 words
   and, when known, the French word they echo (`örgüt`, 1935, organisation).
 - **IPA.** Wiktionary for 3,637 words, LLM for 1,178 (`turkish_common.ipa_llm.jsonl`).
 
+## Semantic classes (2026-12-08, all words since 2026-12-22)
+
+Every word of the six decks has one code (`<deck>_common.semantic.jsonl`); the codes and rules are in
+`configs/vocab/semantic_classes.policy.md`. Display only: the quiz word table filters on it.
+
+- **Nouns and verbs** (2026-12-08): WordNet's classes, split into ~336 subclasses.
+- **Adjectives, adverbs, function words** (2026-12-22, 7,710 words): WordNet puts nearly all adjectives in one
+  class, so these have 31 classes and 173 subclasses of our own, plus an `other` in each class.
+- **Classified by meaning, not by word**: the 7,710 words have 6,116 distinct (tag, gloss) pairs. Eight Sonnet
+  agents took them sorted by first sense, so one agent saw the same meaning in all languages together.
+- **Check**: a ninth agent coded a random 500 without seeing the others. Same subclass 94% on the 487 pairs that
+  were ready. Both sides are the same model with the same policy, so this measures how clear the policy is, not
+  how correct the codes are.
+- **Consistency pass**: 217 first senses had more than one code. Most are real differences (*old* person / thing);
+  37 codes were changed, and the choices are now rules in the policy.
+- 121 words are in an `other` subclass. Weak spots: *would rather*, *sometime*, *as far as*, *advanced*.
+- **When a deck grows**, classify the new words too: `--build` warns about words with no code.
+
 ## Status and history (from PRD §8)
 
 - Source: **wordfreq** frequency ranking ⋈ **CC-CEDICT** (CC-BY-SA 4.0) for pinyin + glosses. A curation tool for the quiz's `matching` deck, **not** a full-export deck: the deck stays `source: manual` (protected from the clear + orchestrator sync; carries live FSRS history), so — like equations' curated content — heavy lifting is done once and **committed as data**, then `build` assembles the artifact deterministically (offline, no API key).

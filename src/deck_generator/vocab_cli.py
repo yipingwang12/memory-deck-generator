@@ -381,10 +381,18 @@ def _kaikki_merge(cfg: dict, config_path: Path, chunk_dir: Path) -> None:
           f"{unreviewed} clean rows unreviewed) → {curated}")
 
 
+def warn_unclassified(words: list[str], codes: list[str | None]) -> None:
+    """Warn about words with no semantic class: the category filter cannot find them."""
+    missing = [w for w, c in zip(words, codes) if c is None]
+    if missing:
+        print(f"warning: {len(missing)} word{'s' * (len(missing) > 1)} without a semantic class: "
+              f"{', '.join(missing[:10])}")
+
+
 def _word_table_extras(cfg: dict, config_path: Path, words: list[str]) -> dict[str, list]:
     """Display-only arrays for the quiz's word table, from the config's optional keys
     `pos` (LLM part of speech), `hsk` (level list), `strokes` (committed counts) and
-    `semantic` (LLM semantic class of each noun and verb)."""
+    `semantic` (LLM semantic class of each word)."""
     base = config_path.parent
     extras = {}
     if cfg.get("pos"):
@@ -535,6 +543,7 @@ def _build(cfg: dict, curated_path: Path, config_path: Path, out_dir: Path) -> N
     if "semantic" in art:
         # Names for the quiz's filter options: only the classes this deck uses.
         labels = vocab.semantic_labels(config_path.parent / "semantic_classes.policy.md")
+        warn_unclassified(words, art["semantic"])
         art["semantic_labels"] = vocab.used_semantic_labels(art["semantic"], labels)
     out_dir.mkdir(parents=True, exist_ok=True)
     out = out_dir / cfg.get("artifact", _DEFAULT_ARTIFACT)

@@ -1,15 +1,20 @@
-# Semantic classes for nouns and verbs — classification policy
+# Semantic classes — classification policy
 
-Gives every noun and verb of the vocab decks (Polish, German, Chinese) one semantic
+Gives every word of the six vocab decks one semantic
 class, for the quiz word table's class filter. Display only: never part of an item
 string or `config_hash`.
 
 ## The code
 
 `<WordNet lexicographer class>.<subclass>`, e.g. `noun.body.limbs`, `verb.motion.walk_run`.
-The first two parts are WordNet 3.0's 26 noun and 15 verb classes, unchanged and none
+For nouns and verbs, the first two parts are WordNet 3.0's 26 noun and 15 verb classes, unchanged and none
 merged. The subclass splits each one by what a learner would group together; the
 splits were sized against the decks' 13,106 nouns and verbs (2026-12-08 count).
+
+Adjectives (`adj`), adverbs (`adv`) and function words (`func`) have classes of our own
+(2026-12-22): WordNet has no topic classes for them. The adjective part follows the approach of
+GermaNet, which sorts adjectives by meaning. The subclasses were sized against the decks' 7,710
+such words. Their extra rules are under "Rules for adjectives, adverbs and function words".
 
 ## Rules
 
@@ -22,8 +27,8 @@ splits were sized against the decks' 13,106 nouns and verbs (2026-12-08 count).
    it. Do not take a subclass from another class because its name fits better.
 3. **Exactly one code per word.** `<class>.other` only when no subclass fits; never a
    new code.
-4. **Only nouns and verbs.** Adjectives, adverbs, measure words and other words get null.
-   A word tagged noun/verb whose gloss is clearly another part of speech also gets null.
+4. **Every word gets a code.** A word tagged noun or verb whose gloss is clearly another part of speech
+   takes a code from the group its meaning belongs to.
 5. **Names**: a person's name → `noun.person.named`; a country, region or city name →
    its `noun.location` subclass; a language → `noun.communication.language`; a
    nationality (a Pole, 德国人) → `noun.person.nationality`.
@@ -36,7 +41,34 @@ splits were sized against the decks' 13,106 nouns and verbs (2026-12-08 count).
    - A quarrel or dispute → `noun.act.conflict`; a debate → `noun.communication.speech`.
    - A part of a city (district, quarter) → `noun.location.settlement`; of a country → `noun.location.country_region`.
    - Otherwise, when two classes both fit, use WordNet's class for that sense.
-8. Output one JSON row per input word, in input order: `{"word": ..., "sem": <code or null>, "note": ...}`.
+8. Output one JSON row per input word, in input order: `{"word": ..., "sem": <code>, "note": ...}`.
+
+## Rules for adjectives, adverbs and function words
+
+1. **The first sense of the gloss decides**, as for nouns and verbs. *warm* → temperature, unless the gloss says "warm-hearted".
+2. **Meaning also picks the group; the deck's tag only settles adjective or adverb.** The six decks tag the same
+   word differently (*only* is an adverb in German and a particle in Polish), so:
+   - question words (*why, how, where*) → `func.pronoun.question_relative`
+   - *yes, no, not* → `func.particle.yes_no_not`; *must, can, will* and *there is* → `func.particle`
+   - *therefore, however, moreover, otherwise* → `adv.link`; *and, but, if, because* → `func.conjunction`
+   - *only, also, perhaps, already, here* → `adv`, also when the deck says particle
+   - *all, each, many, few, much, half, several* → `func.pronoun.amount`; *any, some, certain (a certain)* →
+     `func.pronoun.indefinite`; *such* → `func.pronoun.pointing`, also when the deck says adjective
+   - *each other* → `func.pronoun.possessive_reflexive`; *as if* → `func.conjunction.that`
+   - Words tagged noun or verb that have no class yet can take a code from any group.
+3. **A field adjective means "related to X"** (medical, economic) → `adj.field`. A judgement or a property goes
+   elsewhere: *economical* → `adj.value`.
+4. **Same meaning, same subclass in every language**, whatever the word's form.
+5. **Tie-breaks**
+   - A person's lasting nature → `adj.character`; a passing state → `adj.feeling`; ability or knowledge → `adj.mind`.
+   - *strong*, *weak* → `adj.condition.strong_weak`; *strict*, *cruel* → `adj.character`.
+   - *hard* → texture if the gloss says "solid", difficulty if it says "difficult".
+   - *real*, *false*, *possible*, *necessary* → `adj.reality`, not `adj.value`.
+   - An ordinal (*third*) → `adj.quantity.ordinal`; a counting number (*three*) → `func.number`.
+   - *legal* = allowed by law → `adj.society.legal_guilty`; = of courts and lawyers → `adj.field.law_military`.
+   - *mostly* → `adv.frequency.how_often`; *mainly* → `adv.focus.especially`.
+   - *before*, *inside* and the like: with a noun after it → `func.preposition`; alone → `adv`.
+6. Use `<class>.other` only when no subclass fits.
 
 ## Noun classes
 
@@ -459,3 +491,275 @@ splits were sized against the decks' 13,106 nouns and verbs (2026-12-08 count).
 ### verb.weather — weather
 - `verb.weather.precipitate` — rain, snow, hail
 - `verb.weather.other` — shine (sun), blow (wind), thunder
+
+## Adjective classes
+
+### adj.size — size and shape
+- `adj.size.big_small` — big, small, huge, tiny, large, giant, vast, enormous, gigantic, immense, massive, mini, colossal
+- `adj.size.long_tall` — long, short, tall, high, low, shorter, higher, elongated
+- `adj.size.wide_thick` — wide, narrow, thick, thin, deep, shallow, slim, spacious, wider
+- `adj.size.weight_density` — heavy, light, dense, sparse, concentrated
+- `adj.size.shape` — round, square, flat, straight, crooked, sharp, pointed, horizontal, vertical, parallel, circular, spherical, steep, diagonal, hollow
+- `adj.size.other`
+
+### adj.colour — colour and light
+- `adj.colour.colour` — black, white, red, green, blue, yellow, brown, pink, grey, gray, purple, orange, golden, colorful, colored, blond, violet
+- `adj.colour.light_dark` — dark, bright, transparent, shiny, pale, clear, sunny, blurry
+- `adj.colour.other`
+
+### adj.sense — what the senses meet
+- `adj.sense.taste_smell` — sweet, delicious, sour, bitter, salty, spicy, tasty, fragrant, smelly, juicy
+- `adj.sense.sound` — quiet, loud, silent, noisy, hoarse, vocal, nice-sounding
+- `adj.sense.temperature_weather` — hot, cold, warm, cool, icy, frozen, humid, overcast, cloudy, snowy, rainy, lukewarm
+- `adj.sense.touch` — soft, hard, solid, smooth, coarse, sticky, slippery, crispy, tender, rigid, firm, elastic
+- `adj.sense.wet_dry` — wet, dry, damp, moist, oily, fatty, fluid
+- `adj.sense.visible_hidden` — hidden, visible, invisible, secret, noticeable, covered, exposed, conspicuous, exposed to
+- `adj.sense.other`
+
+### adj.condition — state of a thing
+- `adj.condition.clean_tidy` — clean, dirty, tidy, neat, messy, hygienic
+- `adj.condition.new_old` — new, old, fresh, brand new, used, second-hand, worn-out, rotten, stale, ripe, raw, cooked, outdated
+- `adj.condition.whole_broken` — broken, damaged, destroyed, ruined, faulty, shattered, burnt, cut, out of order
+- `adj.condition.full_empty` — full, empty, open, closed, vacant, occupied, crowded, blocked, loaded, bare
+- `adj.condition.strong_weak` — strong, weak, powerful, durable, fragile, robust, sturdy, mighty, delicate, stronger
+- `adj.condition.stable_moving` — stable, fixed, mobile, portable, moving, movable, still, loose, tight, stuck, steady, flexible, motionless
+- `adj.condition.active_working` — active, passive, automatic, manual, available, ready, operational, dynamic, spontaneous, remote-controlled
+- `adj.condition.changed_made` — artificial, natural, organized, mixed, built, printed, painted, decorated, improved, hybrid, handmade
+- `adj.condition.other`
+
+### adj.material — what it is made of
+- `adj.material.material` — wooden, iron, metallic, plastic, paper, stone, silver, steel, ceramic, bronzen, metal, made of
+- `adj.material.chemical_physical` — chemical, organic, electric, magnetic, nuclear, atomic, radioactive, toxic, thermal, flammable, optical, solar, poisonous
+- `adj.material.other`
+
+### adj.time — time and age
+- `adj.time.age` — young, elderly, adult, senior, younger, mature, aged, of age, junior
+- `adj.time.past_present_future` — current, former, past, future, present, coming, contemporary, recent, latest, previous, existing, upcoming
+- `adj.time.era_history` — ancient, modern, historical, medieval, historic, classical, primitive, traditional, ottoman, soviet, primeval
+- `adj.time.duration` — permanent, temporary, eternal, long-term, brief, short-term, chronic, provisional, lasting, endless, momentary, long-standing, immortal
+- `adj.time.frequency` — daily, annual, weekly, monthly, constant, continuous, frequent, periodic, regular, hourly, nightly, repeated, occasional
+- `adj.time.order_timing` — first, last, next, final, early, late, sudden, initial, immediate, premature, simultaneous, subsequent, punctual, successive, following, timely
+- `adj.time.speed` — fast, slow, quick, rapid, urgent, gradual, faster
+- `adj.time.season_day` — summer, winter, spring, morning, night, yesterday's, today's, sunday
+- `adj.time.other`
+
+### adj.place — place and origin
+- `adj.place.position` — left, right, upper, lower, middle, central, front, rear, side, top, inner, internal, external, underground, aerial, lateral
+- `adj.place.direction` — northern, southern, eastern, western, north, south, east, west, opposite, reverse, directional
+- `adj.place.distance` — near, far, close, distant, remote, adjacent, neighboring, nearby, farther, neighbouring, accessible, isolated
+- `adj.place.extent` — local, national, international, global, regional, worldwide, nationwide, foreign, native, domestic, universal, provincial
+- `adj.place.setting` — urban, rural, coastal, mountain, forest, desert, municipal, residential, outdoor, indoor, online, maritime, marine, sea, street
+- `adj.place.nationality_people` — american, chinese, russian, french, german, english, british, european, japanese, greek, turkish, italian, dutch, spanish, polish, syrian, israeli, korean, indian, roman, arab, jewish, african, asian, kurdish, ethnic
+- `adj.place.city_region` — of warsaw, cracovian, silesian, moscow, saxon, of jerusalem, meccan, levantine, gulf
+- `adj.place.other`
+
+### adj.quantity — number, amount and degree
+- `adj.quantity.many_few` — numerous, countless, various, multiple, scarce, abundant, diverse, rare, plenty
+- `adj.quantity.all_part` — whole, entire, complete, total, partial, comprehensive, full of, incomplete, rest of, the rest, overall
+- `adj.quantity.enough_excess` — enough, sufficient, excessive, additional, extra, lacking, missing, limited, remaining, unlimited, maximal, minimal, excess, insufficient, superfluous
+- `adj.quantity.single_multiple` — single, double, triple, only, unique, individual, sole, joint, collective, united, mutual, quadruple
+- `adj.quantity.ordinal` — second, third, fourth, fifth, sixth, seventh, eighth, ninth, tenth
+- `adj.quantity.degree` — extreme, absolute, intense, severe, moderate, slight, considerable, average, intensive, mere, more, most, less
+- `adj.quantity.exact` — exact, precise, specific, approximate, detailed, general, accurate, definite, vague
+- `adj.quantity.other`
+
+### adj.value — judgement and quality
+- `adj.value.good` — good, excellent, wonderful, great, perfect, fantastic, amazing, outstanding, awesome, brilliant, better, best, nice, splendid, ideal, magnificent
+- `adj.value.bad` — bad, terrible, awful, worse, shitty, disgusting, lousy, vile, evil, inferior, hideous, damned
+- `adj.value.beauty` — beautiful, ugly, handsome, pretty, cute, elegant, charming, attractive, gorgeous, sexy, graceful, chic, good-looking
+- `adj.value.important` — important, main, essential, vital, basic, crucial, significant, primary, fundamental, major, key, secondary, minor, trivial, unimportant, critical, decisive, leading
+- `adj.value.useful` — useful, effective, practical, suitable, helpful, efficient, convenient, useless, beneficial, valuable, appropriate, harmful, reliable, comfortable, worthwhile, successful
+- `adj.value.easy_difficult` — easy, difficult, simple, complicated, complex, tough, easier, arduous, demanding, harder
+- `adj.value.safe_dangerous` — safe, dangerous, deadly, risky, harmless, lethal, fatal, violent, destructive, protective
+- `adj.value.interesting` — interesting, boring, funny, exciting, amusing, entertaining, impressive, dramatic, romantic, annoying, ridiculous, enjoyable, pleasant, frightening, terrifying, scary, painful
+- `adj.value.usual` — normal, ordinary, typical, common, usual, standard, conventional, plain, formal, everyday, routine
+- `adj.value.unusual_special` — strange, special, unusual, extraordinary, exceptional, abnormal, mysterious, peculiar, magical, magic, exotic, enchanting, alternative
+- `adj.value.famous` — famous, popular, known, prominent, unknown, prestigious, well-known, legendary, familiar, anonymous, renowned, distinguished
+- `adj.value.other`
+
+### adj.character — lasting nature of a person
+- `adj.character.kind_cruel` — kind, friendly, cruel, gentle, generous, brutal, polite, rude, ruthless, tolerant, merciful, kind-hearted, aggressive, fierce, hostile
+- `adj.character.honest_moral` — honest, sincere, loyal, innocent, moral, noble, corrupt, faithful, hypocritical, upright, decent, immoral, selfish, frank, truthful
+- `adj.character.brave_bold` — brave, bold, cowardly, heroic, courageous, shy, confident, determined, daring, adventurous
+- `adj.character.diligent_careful` — careful, lazy, diligent, strict, responsible, meticulous, stern, obedient, patient, attentive, sensitive, modest, humble, hard-working, disciplined, vigilant
+- `adj.character.lively_calm` — lively, calm, peaceful, serious, energetic, sociable, wild, passionate, taciturn, cheerful, enthusiastic, stubborn, restless, optimistic
+- `adj.character.other`
+
+### adj.feeling — passing emotions and moods
+- `adj.feeling.happy` — happy, glad, proud, satisfied, pleased, excited, joyful, grateful, relaxed, hopeful, relieved
+- `adj.feeling.sad_hurt` — sad, lonely, miserable, disappointed, unhappy, desperate, melancholy, tragic, sorry, ashamed, embarrassed
+- `adj.feeling.angry_afraid` — angry, nervous, afraid, furious, anxious, worried, jealous, annoyed, uneasy, tense, frightened
+- `adj.feeling.love_interest` — beloved, dear, in love, interested, curious, fond, indifferent, loving, keen, bored, favorite
+- `adj.feeling.surprised_confused` — surprised, confused, astonished, perplexed, suspicious, uncertain, at a loss
+- `adj.feeling.other`
+
+### adj.mind — mind, knowledge and ability
+- `adj.mind.clever_stupid` — clever, smart, intelligent, wise, stupid, silly, foolish, crazy, insane, idiotic, mad, witty, childish, naive, genius
+- `adj.mind.skilled` — talented, experienced, capable, skilled, professional, able, creative, qualified, competent, unable, incompetent, skillful, amateur
+- `adj.mind.knowing` — aware, conscious, educated, ignorant, informed, convinced, unaware, sure, cultured
+- `adj.mind.reasoning` — logical, reasonable, objective, abstract, rational, realistic, subjective, theoretical, absurd, clear-headed, critical-minded, analytical
+- `adj.mind.mental` — mental, psychological, emotional, intellectual, cognitive, symbolic
+- `adj.mind.wanting` — willing, ambitious, reluctant, intentional, voluntary, eager, unwilling, prepared, deliberate, arbitrary
+- `adj.mind.other`
+
+### adj.body — body and life
+- `adj.body.health` — healthy, sick, ill, disabled, blind, deaf, injured, wounded, sober, drunk, paralyzed, lame, mute, dumb, sterile, contagious
+- `adj.body.alive_dead` — alive, dead, living, deceased, pregnant, born, extinct
+- `adj.body.need_state` — hungry, thirsty, tired, asleep, awake, sleepy, busy, exhausted, weary, dizzy
+- `adj.body.build_look` — fat, naked, muscular, bald, hairy, dark-skinned, athletic, bearded, fit
+- `adj.body.sex_gender` — male, female, sexual, feminine, homosexual, gay, masculine, lesbian, bisexual, virgin, erotic
+- `adj.body.bodily` — physical, oral, bodily, genetic, cardiac, cellular, human, bloody, skin
+- `adj.body.other`
+
+### adj.society — status, ownership and rules
+- `adj.society.wealth_price` — rich, poor, expensive, cheap, free of charge, luxurious, paid, needy, wealthy, luxury, exorbitant, homeless, prosperous
+- `adj.society.public_private` — public, private, personal, official, confidential, state-owned, exclusive, social, communal
+- `adj.society.free_controlled` — free, independent, dependent, sovereign, autonomous, subject to, oppressed, helpless, besieged
+- `adj.society.legal_guilty` — legal, illegal, legitimate, guilty, valid, lawful, criminal, invalid, accused, unjust, fair, arrested, forbidden, permitted, allowed
+- `adj.society.rank` — royal, honorary, senior in rank, deputy, imperial, elite, superior, presidential, chief, supreme, noble by birth, honorable
+- `adj.society.family_work` — married, unmarried, divorced, family, orphan, unemployed, retired, single (unmarried), working, familial
+- `adj.society.ideology` — democratic, conservative, liberal, communist, socialist, racist, nazi, radical, feminist, nationalist, republican, zionist, revolutionary, right-wing, leftist, left-wing, extremist
+- `adj.society.other`
+
+### adj.field — related to a field
+- `adj.field.politics_state` — political, governmental, diplomatic, parliamentary, federal, constitutional, administrative, state, legislative, electoral
+- `adj.field.law_military` — judicial, military, armed, penal, civil, security, combat, war, defensive, civilian, terrorist, strategic
+- `adj.field.economy_work` — economic, financial, commercial, industrial, agricultural, monetary, business, banking, credit, tax, budget, production, labour
+- `adj.field.religion` — religious, holy, christian, islamic, catholic, spiritual, muslim, divine, blessed, sunni, protestant, secular, church, biblical, kosher, sacred
+- `adj.field.science` — scientific, biological, mathematical, statistical, ecological, environmental, experimental, research, geographic, philosophical, climatic, astronomical
+- `adj.field.technology` — technical, electronic, digital, mechanical, virtual, technological, computer, engineering, telephone, wireless, internet, railway, car
+- `adj.field.medicine` — medical, clinical, surgical, psychiatric, health-related, health, sanitary, nutritional
+- `adj.field.education` — academic, educational, school, pedagogical, student, university
+- `adj.field.arts_media` — cultural, musical, artistic, literary, theatrical, film, cinematic, documentary, media, television, visual, audio, journalistic, architectural, poetic, radio
+- `adj.field.language` — linguistic, written, verbal, textual, literal, arabic, hebrew, latin
+- `adj.field.sport_leisure` — sports, olympic, tourist, football, touristic, recreational, festive
+- `adj.field.nature_food` — animal, vegetarian, vegan, water, aquatic, herbal, food, edible, with chocolate
+- `adj.field.other`
+
+### adj.relation — relation between things
+- `adj.relation.same_different` — same, different, similar, equal, identical, opposite in meaning, contrary, other, equivalent, comparable, analogous, distinct, uniform, unrelated to
+- `adj.relation.connected_separate` — connected, separate, related, relevant, linked, attached, divided, integrated, alone, direct, indirect, unrelated, belonging, accompanied, included
+- `adj.relation.fitting` — compatible, corresponding, proper, consistent, relative, matching, conflicting, balanced, harmonious, based on
+- `adj.relation.pointing` — given, of that time, aforementioned, own (possessive), so-called, someone else's, mentioned, respective
+- `adj.relation.other`
+
+### adj.reality — truth, possibility and need
+- `adj.reality.true_false` — real, true, false, fake, wrong, correct, authentic, imaginary, actual, genuine, factual, fictional, pure, original, mistaken
+- `adj.reality.possible_likely` — possible, impossible, probable, potential, likely, inevitable, unlikely, feasible, expected, random, unexpected, conditional, lucky, accidental
+- `adj.reality.necessary` — necessary, unnecessary, mandatory, obliged, needed, compulsory, required, must, optional, ought to
+- `adj.reality.clear_unclear` — obvious, clear-cut, explicit, evident, apparent, controversial, convincing, concrete, understandable, problematic, questionable, proven
+- `adj.reality.positive_negative` — positive, negative, neutral, favorable, unfavorable, constructive, advantageous
+- `adj.reality.other`
+
+## Adverb classes
+
+### adv.time — when
+- `adv.time.now_today` — now, today, currently, nowadays, at the moment, for now, tonight, at present, this time
+- `adv.time.past` — yesterday, recently, already, formerly, just now, long ago, in the past, at that time, originally, last night, lately, previously, ago
+- `adv.time.future` — tomorrow, soon, shortly, later, from now on, in the future, sooner or later
+- `adv.time.sequence` — then, first, finally, before, afterwards, after, first of all, at last, in the end, in advance, meanwhile, at first, earlier, simultaneously, at the same time
+- `adv.time.duration` — still, forever, for a long time, always, until now, so far, permanently, not yet, for a while, ever, yet, since then
+- `adv.time.sudden_immediate` — immediately, suddenly, at once, directly, right away, all of a sudden, in time, early, late
+- `adv.time.other`
+
+### adv.frequency — how often
+- `adv.frequency.how_often` — often, never, sometimes, usually, frequently, rarely, constantly, occasionally, repeatedly, mostly, regularly, at any time
+- `adv.frequency.again_times` — again, once, twice, once more, three times, many times, thrice, several times, for the first time, anew
+- `adv.frequency.each_period` — every day, daily, every year, every week, each month, per day, per month, in the morning, at night
+- `adv.frequency.other`
+
+### adv.place — where
+- `adv.place.here_there` — here, there, everywhere, somewhere, nowhere, elsewhere, over there, wherever, on-site
+- `adv.place.position` — inside, outside, up, down, above, below, behind, in front, near, far, back, nearby, on the left, on the right, in the middle
+- `adv.place.direction` — forward, away, straight, backward, home, to here, upward, from here, across, out, forth, aside, onward
+- `adv.place.other`
+
+### adv.manner — how
+- `adv.manner.speed_effort` — slowly, quickly, rapidly, hurriedly, gradually, hard, easily, tightly, lightly, strongly, energetically
+- `adv.manner.good_bad` — well, badly, nicely, correctly, beautifully, wonderfully, perfectly, properly, worse, stupidly
+- `adv.manner.mood_attitude` — gladly, calmly, quietly, seriously, sincerely, patiently, kindly, boldly, desperately, blindly, loudly, coldly
+- `adv.manner.intention` — deliberately, intentionally, by chance, unintentionally, on purpose, in vain, automatically, by mistake, voluntarily
+- `adv.manner.open_secret` — secretly, openly, officially, publicly, privately, stealthily, in private, formally
+- `adv.manner.together_alone` — together, alone, jointly, separately, personally, independently, by oneself, individually, mutually, collectively, in person
+- `adv.manner.way` — so, like this, differently, somehow, likewise, simply, for free, in this way, as usual, like that, this way, online, one by one
+- `adv.manner.other`
+
+### adv.degree — how much
+- `adv.degree.very` — very, extremely, too, completely, totally, absolutely, quite, highly, so much, greatly, deeply, excessively, entirely
+- `adv.degree.a_little` — a little, somewhat, slightly, barely, a bit, partly, hardly, a little bit, not very, partially
+- `adv.degree.more_most` — more, most, less, even more, rather, relatively, more and more, increasingly, comparatively, much, considerably, further
+- `adv.degree.about_enough` — almost, approximately, exactly, enough, at least, roughly, at most, sufficiently, precisely, just right, in total, circa
+- `adv.degree.other`
+
+### adv.focus — what the sentence points at
+- `adv.focus.only_even` — only, even, just, merely, also, nothing but, exclusively, not only, too (also)
+- `adv.focus.especially` — especially, mainly, generally, for example, in particular, specially, basically, specifically, largely, namely, on the whole, predominantly, overall
+- `adv.focus.other`
+
+### adv.attitude — how sure, and what the speaker thinks
+- `adv.attitude.certain` — of course, surely, really, definitely, indeed, certainly, actually, in fact, undoubtedly, truly, clearly, naturally, necessarily, inevitably, obviously
+- `adv.attitude.maybe` — perhaps, probably, possibly, maybe, apparently, presumably, supposedly, allegedly, seemingly, it seems
+- `adv.attitude.feeling` — unfortunately, fortunately, hopefully, unexpectedly, admittedly, frankly, strangely, no wonder, sorry
+- `adv.attitude.other`
+
+### adv.link — linking sentences
+- `adv.link.cause_result` — therefore, thus, that's why, for this reason, thereby, accordingly, consequently, hereby, whereby, thereupon, hence, for this, that is why
+- `adv.link.contrast` — however, nevertheless, on the contrary, otherwise, anyway, instead, after all, in any case, on the other hand, conversely, but
+- `adv.link.adding` — furthermore, besides, in addition, moreover, on the one hand, additionally, by the way, firstly, secondly, so to speak
+- `adv.link.pointing_to_it` — on it, with it, from it, in it, for that, to that, about it, next to it, after it, against it, around it, on what, with which
+- `adv.link.other`
+
+## Function-word classes
+
+### func.preposition — prepositions and postpositions
+- `func.preposition.place` — in, on, at, under, behind, between, above, in front of, near, inside, outside, opposite, next to, among, over, below, around
+- `func.preposition.direction` — to, from, into, towards, through, toward, out of, along, across, up to, via
+- `func.preposition.time` — before, after, during, since, until, within, throughout, right after, amid
+- `func.preposition.cause_purpose` — because of, for, due to, in order to, thanks to, for the sake of, as a result of, in honor of
+- `func.preposition.means_company` — with, without, by, by means of, together with, with the help of, including, based on
+- `func.preposition.topic_comparison` — about, like, as, according to, regarding, against, despite, except, than, instead of, as for, apart from, of, per, compared to
+- `func.preposition.other`
+
+### func.pronoun — pronouns and determiners
+- `func.pronoun.personal` — i, you, he, she, it, we, they, him, them, to me, us, to him
+- `func.pronoun.possessive_reflexive` — my, your, his, our, her, oneself, their, itself, self, each other, whose
+- `func.pronoun.pointing` — this, that, these, those, the, such, the same, the former, the latter, this kind of, a
+- `func.pronoun.question_relative` — who, what, which, where, when, why, how, what kind of, how much, how many, where to, from where, what for, about what
+- `func.pronoun.indefinite` — someone, something, everyone, nobody, nothing, everything, any, anything, some, everybody, other people, another person
+- `func.pronoun.amount` — all, each, every, many, several, a few, both, much, a little, either, few, quite a few, half
+- `func.pronoun.other`
+
+### func.conjunction — joining words
+- `func.conjunction.and_or` — and, or, as well as, not only, neither, nor, and then, and so on
+- `func.conjunction.but` — but, although, even if, whereas, but rather, though, rather than, and yet
+- `func.conjunction.if` — if, whether, unless, as long as, provided that, if only, if not for, in case, no matter
+- `func.conjunction.because_so` — because, so that, in order that, so
+- `func.conjunction.when` — while, as soon as, whenever, once, by the time, just as
+- `func.conjunction.that` — that (conjunction), that is, as if, namely, in other words
+- `func.conjunction.other`
+
+### func.number — numbers and measures
+- `func.number.one_to_ten` — one, two, three, four, five, six, seven, eight, nine, ten, zero
+- `func.number.eleven_up` — twenty, hundred, thousand, million, thirty, billion, fifty, twelve, forty, sixty, eighty, fifteen, ninety
+- `func.number.measure_word` — general classifier, classifier for flat objects, classifier for long thin things, item, layer, piece, slice, batch, string
+- `func.number.unit` — kilogram, square kilometer, minute, yuan, ton, millimeter, centimeter, hectare, o'clock, years old, pound
+- `func.number.other`
+
+### func.particle — grammar words
+- `func.particle.yes_no_not` — yes, no, not, will not, did not, yeah, nope, is not, don't, not at all, in no way, not necessarily, do not
+- `func.particle.question` — question particle, (yes/no question particle), isn't it?, right?, is it not, really?
+- `func.particle.tense_aspect` — will, about to, completed-action marker, ongoing-action marker, would
+- `func.particle.can_must` — must, cannot, should, need not, may not, it is possible, it is necessary, can only, let, have no choice but to
+- `func.particle.there_is` — there is, there is not, here is, there is no, having, this is
+- `func.particle.emphasis_softener` — sentence-final particle, modal particle, suggestion marker, well then, well
+- `func.particle.prefix_marker` — ordinal prefix, plural marker, object marker, 's, semi-, -er, self-, -fold
+- `func.particle.other`
+
+### func.interjection — things people say
+- `func.interjection.greeting` — hello, hi, goodbye, good night, welcome, bye, good morning, farewell, hello?
+- `func.interjection.polite` — please, sorry, thanks, thank you, excuse me, you're welcome, cheers!, congratulations, here you are
+- `func.interjection.emotion` — oh, wow, ouch, alas, aha, hmm, wow!, ah!, ha, bravo, yay, ugh, oh!
+- `func.interjection.call_command` — hey, come on, come on!, hey!, stop!, give me!, hush!, look, let's go
+- `func.interjection.curse_prayer` — fuck!, damn!, amen, damn it!, god forbid, thank god, god willing, i swear
+- `func.interjection.set_phrase` — that's all, it doesn't matter, that's right, what are you doing?, it's nothing, okay, long live!
+- `func.interjection.other`
