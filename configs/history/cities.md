@@ -496,6 +496,11 @@ Francisco with Oakland and Berkeley kept; Shenzhen kept with 3 eras.
 | Kaifeng (`kaifeng`) | the prefecture-level city (Song Bianjing, the Iron Pagoda, Daxiangguo Temple, the Dragon Pavilion, the Jewish community site); Zhengzhou OUT | east_asia |
 | Córdoba (`cordoba`) | the Spanish municipality (the Mezquita, the Alcázar, the Roman bridge, the Juderia, Medina Azahara); Seville and Córdoba, Argentina OUT | western_europe |
 | Patna (`patna`) | Patna district (Pataliputra at Kumhrar, Agam Kuan, Patna Sahib, Danapur, Golghar) + Vaishali + Nalanda (the Mahavihara); Rajgir and Bodh Gaya OUT | south_asia |
+| New Orleans (`new_orleans`) | Orleans and Jefferson Parishes + the Chalmette battlefield + the river parishes (the German Coast, the river-road plantations, Donaldsonville) + Baton Rouge (East Baton Rouge Parish); the Mississippi mouth, Lafayette and the Gulf Coast OUT | north_america |
+| Seattle (`seattle`) | King County + Everett and Mukilteo + Tacoma + Bainbridge and Blake Islands; Olympia, Bremerton and Fort Nisqually's old site at DuPont OUT | north_america |
+
+New Orleans and Seattle were added by the user 2026-12-21; the user approved the eras that day
+and widened both areas (New Orleans with the river parishes and Baton Rouge; Seattle with Everett, Tacoma and Bainbridge).
 
 Court OUT rule applies to each seat of government: Warsaw (from 1596), Luxembourg, Taipei (from 1949), Brussels,
 Riyadh, Santiago, Stockholm, Munich (Bavaria), Dublin, Dhaka (from 1947/1971), Kaifeng (Northern Song),
@@ -505,7 +510,7 @@ Luxembourg: acts for the Union OUT, their buildings and summits held in the city
 
 ### Group D eras (proposed by Claude 2026-12-03, approved by the user 2026-12-19)
 
-Budgets as before: first era 25–35 searches, later eras 45. 24 cities, 131 eras.
+Budgets as before: first era 25–35 searches, later eras 45. 26 cities, 143 eras.
 
 - **Dubai (`dubai`)**: `pre1833`, `1833_1965`, `1966_1999`, `2000_present`
 - **Milan (`milan`)**: `pre1162`, `1162_1534`, `1535_1795`, `1796_1858`, `1859_1944`, `1945_present`
@@ -531,6 +536,8 @@ Budgets as before: first era 25–35 searches, later eras 45. 24 cities, 131 era
 - **Kaifeng (`kaifeng`)**: `pre907`, `907_1126`, `1127_1641`, `1642_1948`, `1949_present`
 - **Córdoba (`cordoba`)**: `pre711`, `711_1030`, `1031_1235`, `1236_1807`, `1808_present`
 - **Patna (`patna`)**: `pre185bce`, `185bce_1540`, `1541_1764`, `1765_1911`, `1912_1946`, `1947_present`
+- **New Orleans (`new_orleans`)** (added 2026-12-21): `pre1718`, `1718_1802`, `1803_1861`, `1862_1916`, `1917_1964`, `1965_present`
+- **Seattle (`seattle`)** (added 2026-12-21): `pre1851`, `1851_1888`, `1889_1918`, `1919_1961`, `1962_1998`, `1999_present`
 
 Era breaks: Dubai — the Maktoum settle (1833), oil (1966), 2000. Milan — Barbarossa's destruction (1162), Spain
 (1535), Napoleon (1796), Magenta and Italy (1859), Piazzale Loreto (1945). Toronto — York founded (1793),
@@ -554,7 +561,9 @@ State (1923). Houston — the founding (1836), Spindletop and the ship channel (
 Mughal capital (1608/10), the Company diwani (1765), the partition capital (1905), Pakistan (1947),
 Bangladesh (1971). Kaifeng — the Later Liang (907), the Jingkang sack (1127), the 1642 flood, 1949. Córdoba —
 the Umayyads (711), the caliphate ends (1031), Castile (1236), the French sack (1808). Patna — the Mauryas end
-(185 BCE), Sher Shah's refounding (1541), Buxar (1764), the Bihar capital (1912), 1947.
+(185 BCE), Sher Shah's refounding (1541), Buxar (1764), the Bihar capital (1912), 1947. New Orleans — the founding (1718), the transfers
+(1803), the Union capture (1862), Storyville closes (1917), Betsy (1965). Seattle — Alki (1851), the Great Fire
+(1889), the general strike (1919), the world's fair (1962), the WTO protests (1999).
 
 ## Cities and eras
 
@@ -4517,3 +4526,199 @@ Region: south_asia.
 
 Expected cards are a guide, not a target. Pataliputra was the seat of the Magadha empires; the world grid holds
 the Mauryas and Guptas: the OUT rule takes their policy, the city keeps its halls, councils and sacks.
+
+### Houston (2026-12-21)
+
+Area: the City of Houston + Harris County (Downtown and Allen's Landing, Buffalo Bayou, the Fourth and Third Wards,
+the Heights, Montrose, Hermann Park and the Museum District, Rice, the Texas Medical Center, the Astrodome, the Ship
+Channel, Harrisburg, Pasadena, Deer Park, Baytown, the San Jacinto battlefield, the Johnson Space Center at Clear
+Lake, both airports) + Galveston island (the city, the Strand, the port, the seawall). Texas City, Bolivar
+Peninsula, Spindletop (Beaumont), Sugar Land and The Woodlands are OUT. Region: north_america.
+
+- Dates: Cabeza de Vaca's landing (November 1528) on Galveston or a nearby island is `disputed` for the place. Edge
+  events: Harrisburg burned (April 1836), San Jacinto (21 April 1836) and the Allen brothers' town (August 1836) are
+  in `1836_1900`; the Galveston hurricane (8 September 1900) is in `1836_1900`, the rebuilding in `1901_1945`.
+- The OUT rule covers the Republic of Texas while Houston was its capital (1837–1839) and Galveston its short seat
+  (1836): laws, elections and treaties of the Republic. The arrival and departure of the seat and the capitol
+  building are IN. Otherwise only acts for all Texas or the United States are OUT. NASA: decisions and flights are
+  OUT unless the event happens at the Houston center (its choice, building, opening, Mission Control's first use).
+- Main stage (IN as cards): Harrisburg burned (1836), the Battle of Galveston (1 January 1863), the Juneteenth order
+  (19 June 1865), the 1867 yellow fever, the 1900 hurricane, the Camp Logan mutiny and its trials (1917), the 1929
+  and 1935 floods, the 1943 Galveston hurricane, the 1960 sit-ins, the TSU police raid (1967), the Joe Campos Torres killing (1977) and
+  the Moody Park riot (1978), Tropical Storm Allison (2001), Enron's collapse (2001), Ike (2008), Harvey (2017), the
+  2021 freeze in the city, the Astroworld crowd crush (2021), the 2024 derecho and Beryl. The Texas City disaster
+  (1947) is OUT (area).
+- International congresses and games held in the area are IN (the 1928 Democratic and 1992 Republican conventions,
+  the 1990 G7 summit, the Super Bowls, the World Series wins, the 2026 World Cup matches).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1836` | Akokisa and Karankawa sites, Cabeza de Vaca (1528), the Spanish survey and naming of Galveston, Aury (1816) and Laffite (1817–1821) on Galveston, Austin's colonists on Buffalo Bayou and the San Jacinto, Harrisburg (1826), Lynch's ferry | 25 | ~20 |
+| `1836_1900` | Harrisburg burned, San Jacinto, the Allen brothers, the capital years, Galveston founded, the first steamers, the railroad at Harrisburg (1850s), cotton, slavery, the Civil War at Galveston, Juneteenth, Freedmen's Town, yellow fever, the Galveston wharves, the Strand and the Bishop's Palace, streetcars, the Heights, the 1900 hurricane | 45 | ~170 |
+| `1901_1945` | the Galveston commission, seawall and grade raising, oil companies, Rice (1912), the Ship Channel (1914), Camp Logan, Hermann Park, the Museum of Fine Arts, the 1928 convention, the airport, the floods and flood control, the San Jacinto Monument, the refineries and shipyards, the Medical Center, Galveston's gambling years | 45 | ~150 |
+| `1946_present` | the Shamrock Hotel, the Gulf Freeway, the sit-ins and school desegregation, the Astrodome, the space center, the Alley, Jones Hall and Wortham theatres, the Rothko and Menil, the medical firsts, the oil bust, the sports teams, light rail, Allison, Enron, Ike, Harvey, Astroworld, mayors | 45 | ~250 |
+
+Expected cards are a guide, not a target.
+
+### Toronto (2026-12-21)
+
+Area: the City of Toronto as amalgamated in 1998 (old Toronto with the harbour, the St Lawrence Market, Fort York,
+Queen's Park, the University, Yorkville, Kensington Market, Chinatown, Cabbagetown, the Distillery District and the
+Danforth; the Islands; York, East York, North York with Downsview, Scarborough with the Bluffs and the Rouge,
+Etobicoke; the Don and Humber rivers) + Pearson (Malton) airport. Mississauga, Markham, Vaughan and Hamilton are
+OUT. Region: north_america.
+
+- Dates: Indigenous village dates are often approximate: follow policy.md. The Toronto Purchase is 1787, redone in
+  1805: two events. Edge events: Simcoe chooses the site and names it York (summer 1793) is in `1793_1866`;
+  Confederation (1867) is OUT, but Toronto becoming Ontario's seat is a card; Metro Toronto (1 January 1954), the subway
+  (30 March 1954) and Hurricane Hazel (15 October 1954) are in `1954_1997`; amalgamation (1 January 1998) is in
+  `1998_present`.
+- The OUT rule covers each government seated in the city: Upper Canada (from the 1790s to 1841), the Province of
+  Canada in its Toronto terms (1849–1851, 1855–1859) and Ontario (from 1867): province-wide laws, elections,
+  premiers. Seat arrivals, parliament buildings, prisons, city charters, mayors, Metro and amalgamation acts are IN.
+- Main stage (IN as cards): the Battle of York and the burning of the Parliament (April 1813), the second raid (July
+  1813), the Types Riot (1826), the cholera (1832, 1834), Mackenzie's rising (1837) and the hangings of Lount and
+  Matthews (1838), the fires of 1849 and 1904, the Jubilee riots (1875), the anti-Greek riot (1918), the Christie
+  Pits riot (1933), the Noronic fire (1949), Hazel, the bathhouse raids (1981), the Yonge Street riot (1992), SARS
+  (2003), the G20 protests (2010), the Yonge Street van attack and the Danforth shooting (2018).
+- International congresses and games held in the area are IN (the CNE from 1879, the 1934 centennial, the 1976
+  Paralympics, the 1988 G7 summit, World Youth Day, the 2010 G20, the 2015 Pan American Games, the Grey Cups and
+  title wins by city teams, the 2026 World Cup matches).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1793` | the first camps and the glacial lake shore, Iroquoian villages, Teiaiagon and Ganatsekwyagon, the Carrying Place, Brûlé (`disputed`), the French posts of 1720 and 1750 (Fort Rouillé, burned 1759), the Mississaugas, the Toronto Purchase (1787) | 25 | ~30 |
+| `1793_1866` | York, Yonge Street, the seat of Upper Canada, the first market, the War of 1812, the Bank of Upper Canada, King's College, the City of Toronto (1834) and Mayor Mackenzie, the rebellion, gas and the first railway, St Lawrence Hall, St James and St Michael's cathedrals, the 1849 fire, the asylum, the Irish famine arrivals (1847), the Underground Railroad community, the horse streetcars (1861) | 45 | ~190 |
+| `1867_1953` | Eaton's and Simpson's, the CNE, the Parliament (1893) and Old City Hall (1899), annexations, the 1904 fire, the ROM, Casa Loma, Toronto General, the TTC (1921), Union Station, Sunnyside, Maple Leaf Gardens, the harbour works, Christie Pits, Malton airport, the wartime factories, the Noronic, Regent Park | 45 | ~240 |
+| `1954_1997` | Metro, the subway lines, Hazel, the expressways and the Spadina fight (1971), New City Hall, Yorkville, Caribana, the CN Tower, the Eaton Centre, the Blue Jays, the bathhouse raids, SkyDome, the Science Centre and the Zoo, York University, the 1992 riot | 45 | ~220 |
+| `1998_present` | amalgamation, mayors, SARS, the 2003 blackout, the culture buildings (ROM, AGO, the opera house), the propane explosion (2008), the G20, the UP Express, the 2018 attacks, the Raptors' title (2019), COVID-19, the Eglinton and Finch lines, the 2026 World Cup | 45 | ~180 |
+
+Expected cards are a guide, not a target. Toronto science firsts (insulin, stem cells, AlexNet) are world cards.
+
+### San Francisco (2026-12-21)
+
+Area: the City and County of San Francisco (the Presidio, Mission Dolores, Chinatown, North Beach, the Embarcadero,
+the Financial District, the Tenderloin, the Castro, Haight-Ashbury, Golden Gate Park, Hunters Point, Alcatraz,
+Treasure and Yerba Buena Islands, the Golden Gate and Bay Bridges) + Oakland + Berkeley. San Francisco airport
+(city-owned, in San Mateo County) is IN for its own building and opening. Emeryville, Richmond, Marin with Drake's
+landing, Port Chicago, Stanford and Silicon Valley are OUT. Region: north_america.
+
+- Dates: shellmound dates are calibrated or `years_ago` (West Berkeley IN, Emeryville OUT). Edge events: Anza's site
+  choice (March 1776), the presidio (17 September 1776) and the mission (first Mass 29 June, dedication October 1776)
+  are in `1776_1847`; the renaming of Yerba Buena (January 1847) is in `1776_1847`; the gold news (1848) in
+  `1848_1905`; the UN conference and the V-J Day riots (1945) in `1906_1945`.
+- The city was never a state or national capital: only acts for all Alta California, California, Mexico or the
+  United States are OUT. Treaties and conferences held in the city are IN as meetings (1945, 1951); the terms are OUT.
+  University of California discoveries: a card only for a building, founding or event on the Berkeley campus.
+- Main stage (IN as cards): the American flag at Yerba Buena (9 July 1846), the great fires of 1849–1851, the
+  Committees of Vigilance (1851, 1856), the 1868 earthquake, the 1877 sandlot riots, the plague (1900), the 1906
+  earthquake and fire, the graft trials and the 1907 streetcar strike, the Preparedness Day bombing (1916), the
+  Berkeley fire (1923), the waterfront and general strike (1934), the removal of Japanese Americans (1942), the
+  Oakland general strike (1946), the City Hall HUAC protest (1960), the Free Speech Movement (1964), Compton's
+  Cafeteria and Hunters Point (1966), the Black Panthers in Oakland (1966), the Human Be-In and Summer of Love (1967),
+  the State College strike, People's Park (1969), the Alcatraz occupation (1969–1971), the Hearst kidnapping (1974),
+  Moscone and Milk (1978), White Night (1979), Loma Prieta (1989), the Oakland hills firestorm (1991), 101
+  California Street (1993), the 2004 marriages, Oscar Grant (2009), Occupy Oakland (2011), the Ghost Ship fire (2016).
+- International congresses and games held in the area are IN (the 1894 Midwinter Fair, the 1915 and 1939 fairs, the
+  1920, 1964 and 1984 party conventions, the 2023 APEC summit, title wins by San Francisco and Oakland teams).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1776` | the Ohlone (Yelamu, Huchiun) and the shellmounds, the bay's flooding, Ortega and Portolá (1769), Fages (1772), Rivera (1774), Ayala's San Carlos in the bay (1775) | 25 | ~20 |
+| `1776_1847` | the presidio and mission, the mission epidemics and escapes, Vancouver (1792), Rezanov (1806), Kotzebue (1816), the Peralta grant (1820), secularisation, Yerba Buena and Richardson (1835), the Hudson's Bay store, the American flag, the ship Brooklyn (1846), the California Star, the first plans | 45 | ~65 |
+| `1848_1905` | the gold rush port, the fires, vigilance, Chinatown, the mint, Oakland (1852), Alcatraz, the university, the railroad at Oakland (1869), cable cars, Golden Gate Park, the Palace Hotel, the sandlot riots, the newspapers, Levi Strauss, Wells Fargo, the Ferry Building, the 1894 fair, the plague | 45 | ~260 |
+| `1906_1945` | the earthquake and rebuilding, the graft trials, City Hall (1915), the 1915 fair, the Preparedness bombing, Angel Island only for city events, the Opera House, Hetch Hetchy water, the bridges, the Alcatraz prison (1934), the 1934 strike, the 1939 fair, the wartime shipyards and migration, the UN conference | 45 | ~230 |
+| `1946_1979` | the Oakland strike, the 1951 peace conference, the Beats, the freeway revolt, the Giants and Candlestick, the protests, the music halls, the Panthers, Alcatraz, BART (1972), the Transamerica Pyramid, the Oakland Coliseum and teams, the Zodiac and Zebra murders, Jonestown's city links, Moscone and Milk | 45 | ~230 |
+| `1980_present` | AIDS and Ward 5B, Loma Prieta, the firestorm, 101 California, the Embarcadero, SFMOMA, the dot-com years, the ballpark (2000), the 2004 marriages, the new Bay Bridge span (2013), Ghost Ship, Salesforce Tower, the companies founded in the city, COVID-19, the teams leaving Oakland, the APEC summit, mayors | 45 | ~230 |
+
+Expected cards are a guide, not a target.
+
+### New Orleans (2026-12-21)
+
+Area (widened by the user 2026-12-21): Orleans Parish (the French Quarter, Tremé, the Marigny and Bywater, the CBD, the
+Garden District and Uptown, Mid-City, Bayou St John, Gentilly, Lakeview, the Lower Ninth Ward, New Orleans East, Algiers)
++ Jefferson Parish (Metairie, Kenner with the airport, Gretna, Westwego, Avondale, the Causeway's south end, the Huey P. Long Bridge)
++ the Chalmette battlefield + the river parishes: St Charles and St John the Baptist (the German Coast, Destrehan, the
+Whitney, the Bonnet Carré Spillway), St James (Oak Alley, Laura) and Ascension (Donaldsonville, Houmas House)
++ East Baton Rouge Parish (Baton Rouge with both capitols, LSU, Southern University, the refinery).
+Port Hudson, Lafayette, Thibodaux, Natchez, the Mississippi mouth and the Gulf Coast are OUT. Region: north_america.
+New Orleans stays the main subject: an event in the river parishes or Baton Rouge needs its place in the card text.
+
+- Dates: the founding is 1718 (spring); keep the year of the world card. The seat of Louisiana moves from Biloxi in
+  1722 or 1723: use the world year. Edge events: the two transfers in the Cabildo (30 November and 20 December 1803) are
+  in `1803_1861`; the Union capture (April–May 1862) is in `1862_1916`; Storyville's closing (November 1917) is in
+  `1917_1964`; Hurricane Betsy (September 1965) is in `1965_present`.
+- The OUT rule covers each government seated in the city: French and Spanish Louisiana (from the 1720s to 1803), the
+  Territory of Orleans (1804–1812) and the State of Louisiana in its New Orleans terms (to 1849, and from the Civil
+  War to 1882), and the State of Louisiana in Baton Rouge (from 1849/1850, and again from 1882) and Donaldsonville
+  (1830–1831): colony- or state-wide laws, elections, governors' acts, wars elsewhere. Seat arrivals and
+  departures, transfers held in the city, the Cabildo's city acts, levees, forts, the city charters and mayors are IN.
+- Main stage (IN as cards): the Ulloa expulsion (1768) and O'Reilly's executions (1769), the fires of 1788 and
+  1794, the battle (1815), the 1849 and 1927 floods, the yellow fever years (1853, 1878, 1905), Mumford's hanging
+  (1862), the 1866 massacre, Liberty Place (1874), the Hennessy murder and lynchings (1890–1891), the 1892 general
+  strike, Plessy's arrest (1892; the 1896 ruling is OUT), the Robert Charles riots (1900), the 1929 streetcar
+  strike, the school crisis (1960), Betsy, the Howard Johnson's sniper and the UpStairs Lounge fire (1973), Pan Am 759
+  (1982), Katrina and Danziger Bridge (2005), the monuments removed (2017), the Hard Rock collapse (2019), Ida
+  (2021), the Bourbon Street attack (1 January 2025).
+- Main stage outside New Orleans (IN as cards): the Battle of Baton Rouge (1779), the West Florida rebels take the fort
+  (1810), the German Coast uprising (1811; world card), the Battle of Baton Rouge (5 August 1862), Donaldsonville
+  shelled (1862) and attacked (1863), Huey Long shot in the Capitol (September 1935), the Baton Rouge bus boycott (1953),
+  the Southern University shootings (1972), the Luling–Destrehan ferry disaster (1976), the Alton Sterling killing,
+  the attack on police and the flood in Baton Rouge (July–August 2016). The secession convention at Baton Rouge
+  (January 1861) is IN as a meeting; its act is OUT.
+- Jazz and carnival are city subjects: krewe foundings, first parades, clubs, first recordings made in the city.
+  Records made elsewhere are OUT. International congresses, fairs and games held in the area are IN (the 1884 and
+  1984 fairs, the 1988 Republican convention, the Super Bowls, Jazz Fest).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1718` | the delta land forms, the Tchefuncte-culture sites (Big Oak and Little Oak Islands), the Bayou St John portage, La Salle (1682) and Iberville (1699) on the river at the site, the first Bayou St John land grants (1708), the LSU Campus Mounds (`years_ago`, `disputed`), the red stick of Baton Rouge (1699), the Bayagoula and Houma villages if in the area | 30 | ~20 |
+| `1718_1802` | the founding, Pauger's plan, the 1722 hurricane, the first enslaved Africans, the Ursulines, Charity Hospital, the levees, the Spanish years, the 1768 revolt, the Cabildo, the fires, St Louis cemetery, Carondelet's canal, the first theatre and newspaper; the German Coast settlers (1720s), the Acadian Coast (1760s), the Baton Rouge fort (British 1763, Spanish 1779), Destrehan and other early plantation houses | 45 | ~125 |
+| `1803_1861` | the transfers, the city charter (1805), the faubourgs, the first steamboat, the battle, Congo Square, the theatres and French Opera House, gas, the Pontchartrain Railroad, the St Charles line, the mint, the three municipalities (1836–1852), the slave market, the yellow fever, the St Charles Hotel, Tulane's start, the Custom House, Comus (1857); the 1810 rebellion and 1811 uprising, Donaldsonville's capital term, the plantation houses, Baton Rouge's barracks, capitol and capital status | 45 | ~240 |
+| `1862_1916` | the capture and Butler, the 1866 massacre, Reconstruction violence, Rex (1872), Liberty Place, the 1884 fair, the electric streetcars, the strike and Plessy, Storyville (1897), early jazz, the drainage pumps and water board, City and Audubon Parks, the 1905 fever, Zulu, the 1915 hurricane; Baton Rouge and Donaldsonville in the war, LSU and Southern University at Baton Rouge, the capital's return (1882), the Standard Oil refinery (1909) | 45 | ~215 |
+| `1917_1964` | Storyville closes, the 1918 influenza, the Industrial Canal, Le Petit Theatre, the 1927 flood, the Long–city fights, the Sugar Bowl, the Vieux Carré Commission, public housing, Higgins boats, the airport, Mayor Morrison, the Causeway, the river bridge, the sit-ins and school crisis, Preservation Hall; the Bonnet Carré Spillway (1931), the new Capitol (1932) and Long's murder, the LSU campus, the 1940 river bridge, the 1953 bus boycott, the river petrochemical plants | 45 | ~210 |
+| `1965_present` | Betsy, the Saints, Jazz Fest, the freeway fight, the Superdome, 1973, Mayor Morial, the 1984 fair, the aquarium, the National WWII Museum, Katrina and the levee works, the recovery, the Super Bowl win (2010), the monuments, Hard Rock, COVID-19, Ida, the 2025 attack; the 1972 Southern shootings, the 1976 ferry disaster, the Norco explosion (1988), the Baton Rouge events of 2016, the Whitney museum (2014), the plant fights | 45 | ~260 |
+
+Expected cards are a guide, not a target. The world grid holds many of the famous events: do not pad.
+
+### Seattle (2026-12-21)
+
+Area: King County (Seattle with Pioneer Square, Alki, the waterfront, Pike Place, Belltown and the Denny Regrade,
+the Chinatown–International District, Capitol Hill, the Central District, Ballard, Fremont, the University District,
+Georgetown, West Seattle, Fort Lawton; Bellevue, Redmond, Kirkland, Renton, Kent, Tukwila, SeaTac with the airport,
+Vashon) + Everett and Mukilteo with Paine Field + Tacoma (the city, with Commencement Bay, Point Defiance and the Narrows
+bridges) + Bainbridge and Blake Islands (widened by the user 2026-12-21). Olympia, Bremerton, the Suquamish old village, Puyallup,
+Fort Nisqually's old site at DuPont and Joint Base Lewis–McChord are OUT. Region: north_america.
+Seattle stays the main subject: an event in another town needs its place in the card text.
+
+- Dates: the Seattle Fault earthquake (c. 900–930) uses calibrated or tree-ring dates. Edge events: the Collins
+  party on the Duwamish (September 1851) and the Denny party at Alki (13 November 1851) are in `1851_1888`; the Great
+  Fire (6 June 1889) and statehood (1889, OUT) are in `1889_1918`; the general strike (February 1919) is in
+  `1919_1961`; the world's fair (21 April 1962) is in `1962_1998`; the WTO protests (1999) are in `1999_present`.
+- Seattle was never a territorial, state or national capital: only acts for all Washington or the United States are
+  OUT. City and county charters, mayors, strikes and court cases about the city are IN. Company events are IN when
+  they happen in the area (foundings, plants, first flights from Boeing Field or Renton, headquarters moves); product
+  launches elsewhere are OUT.
+- Main stage (IN as cards): the Battle of Seattle (26 January 1856), the 1882 lynchings, the anti-Chinese riot
+  (1886), the fire (1889), the gold ship Portland (17 July 1897), the Wellington avalanche (1910), the Potlatch riot
+  (1913), the 1919 strike, the removal of Japanese Americans (1942), the Boeing bomber crash (1943), the Fort Lawton
+  riot (1944), the 1949 and 1965 earthquakes' damage in the city, the Fort Lawton occupation (1970), the Wah Mee
+  massacre (1983), the WTO protests (1999), the Mardi Gras riot and Nisqually earthquake (2001), the 2020
+  protests and the Capitol Hill zone, the first COVID-19 outbreak at Kirkland (2020).
+- Main stage outside Seattle (IN as cards): Vancouver off Bainbridge (1792), the Point Elliott treaty signed at Mukilteo
+  (1855; its terms OUT), Leschi's battles only if in the area, the expulsion of the Chinese from Tacoma (1885), the
+  Everett massacre (1916), the Tacoma Narrows Bridge collapse (1940), the Bainbridge removal of Japanese Americans
+  (30 March 1942), the Puyallup River fishing-rights clash at Tacoma (1970), the 747's first flight at Everett (1969).
+- International congresses, fairs and games held in the area are IN (the 1909 and 1962 fairs, the 1990 Goodwill
+  Games, the 1993 APEC meeting's Seattle events, the 1999 WTO conference, title wins, the 2026 World Cup matches).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1851` | the glacial and lake history (`years_ago`), the Bear Creek site at Redmond, the West Point and Duwamish No. 1 sites, the Seattle Fault earthquake, the Duwamish villages, Vancouver's survey (1792), the Wilkes survey of Elliott Bay and Commencement Bay (1841), Vancouver at Restoration Point and the Everett shore (1792) | 25 | ~25 |
+| `1851_1888` | the landing at Alki, the town and Yesler's mill (1852–1853), King County, the Battle of Seattle, the university (1861), the Mercer party (1864), incorporation (1869), coal and the first railroads, gas, the 1882 lynchings, streetcars, the 1886 riot; the Point Elliott treaty, the Bainbridge mills (Port Blakely, Port Madison), Tacoma's founding, the Northern Pacific terminus (1873), the 1885 expulsion | 45 | ~120 |
+| `1889_1918` | the fire and rebuilding, the Great Northern (1893), the gold rush, the regrades, Cedar River water, City Light, annexations, the Olmsted parks, Nordstrom and Boeing, Pike Place, the 1909 fair, the Port (1911), the Smith Tower, the locks and Ship Canal, King Street Station, Wellington; Everett's founding (1890s), the 1916 massacre, Tacoma's smelter, Union Station, Stadium High School, Point Defiance Park | 45 | ~240 |
+| `1919_1961` | the general strike, Mayor Landes (1926), the Aurora and floating bridges, Boeing Field, the Art Museum, Hooverville, the Teamsters, the wartime plants, the 1942 removal, Sea-Tac, the Jackson Street jazz scene, Northgate, Seafair, the viaduct, Metro (1958); the Tacoma Narrows bridges (1940, 1950), the Weyerhaeuser kidnapping (1935), Bainbridge 1942, Paine Field | 45 | ~220 |
+| `1962_1998` | the fair, the Monorail and Space Needle, the civil rights boycotts, the freeway, the Boeing bust, Pike Place saved, the Kingdome and teams, the bus tunnel, Microsoft's moves, Starbucks, the serial murder cases, the Goodwill Games, grunge venues and labels, Amazon's start, Benaroya Hall; Boeing's Everett plant and the 747, the Tacoma Dome (1983), the Tacoma smelter's end, the Everett naval station (1994) | 45 | ~240 |
+| `1999_present` | the WTO, the Kingdome's end and the stadiums, 2001, Boeing's headquarters leaves, the Central Library, light rail (2009), the $15 wage, Amazon's campus, the viaduct's end and tunnel (2019), 2020, the Kraken, the new waterfront, the East Link, title wins, mayors, the 2026 World Cup; the Museum of Glass (2002), the second Narrows bridge (2007), the Bainbridge memorial (2011), the first US COVID-19 patient at Everett (2020), Everett's passenger flights (2019) | 45 | ~225 |
+
+Expected cards are a guide, not a target.
