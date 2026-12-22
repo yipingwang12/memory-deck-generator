@@ -201,3 +201,31 @@ corruption spottable, and does it still look like music" is a question only the 
 - Segmenting themes out of full scores (above).
 - Audio. MTD ships aligned snippets and they are licensed differently; an audio-recognition
   mode would be a separate deck type, not an extension of this one.
+
+## Traps
+
+MTD (Musical Theme Dataset) → canonical MEI + verified note corruptions → `notation-spot` deck.
+Corpus is a 2.6 GB download under `cache/mtd/` (gitignored); only `data_SCORE_XML` + `data_META`
+are read. Full design: [docs/design/themes-pipeline.md](themes-pipeline.md).
+
+What will bite you:
+
+- **Read the score, not `data_SCORE_CSV`.** The CSV merges tied notes, so it disagrees with the
+  notation on 566 of 2,067 themes (561 are exactly the tie cases). It is what is *heard*; the
+  MusicXML is what is *read*, and reading is the skill.
+- **Note ids must be renumbered `n1..nN`.** Verovio mints random ids per load, so a pool built
+  against one conversion addresses a different note in the next render.
+- **A rhythmic corruption edits an adjacent PAIR** and marks both positions. Lengthening one
+  note must shorten another or the bar stops adding up — and an unbalanced bar re-spaces
+  everything after it, leaking the answer as typography.
+- **`accid` vs `accid.ges`.** Verovio records an unprinted alteration (key signature, or a
+  MusicXML `<alter>` with no `<accidental>`) in `accid.ges`. Adding a sharp to a note already
+  sounding sharp prints a courtesy accidental and changes nothing audible. Both the generator
+  and `verify` compare on `sounding_accid`, so the class is unshippable.
+- **MTD ids can carry a suffix** (`0739-2`) — part of the identity; dropping it collides two
+  themes from one movement.
+- **No pool cache and no engine version**, unlike equations: verification is structural, so the
+  whole corpus rebuilds in ~90 s and there is nothing to invalidate.
+- **`max_per_composer` is load-bearing.** Beethoven is 27% of MTD; uncapped, the deck teaches
+  one catalogue.
+- ⚠ **Licensing unresolved** — the archive LICENSE does not name `data_SCORE_XML`. See the PRD.

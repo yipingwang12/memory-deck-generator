@@ -553,7 +553,7 @@ Fix-pass list (not done):
 - Peg overload: lasso 12 (latin_america_politics_500_1500), sofa 11 (central_asia_arts_1945_present).
 
 ## Wave 16 (2026-11-07)
-User's aim: next 20 cells, largest predicted first. Search-budget model (PRD §15): log-linear fit of entries on
+User's aim: next 20 cells, largest predicted first. Search-budget model (see "Forecast history" below): log-linear fit of entries on
 region + theme + period + log(searches per agent), plus a built-sibling term (same region and period), refit on
 218 cells (residual sd 0.38, log-search coefficient 0.36; forecast 23,567 dates in 214 unbuilt cells at 45
 searches). Ranks 4–23 (predicted 165–190; {expected} = prediction, no ×1.3) less the three north_america politics
@@ -965,3 +965,13 @@ Fix-pass list (not done):
   lasso 14 + mouse 14, latin_america_economy_500bce_500ce lasso 14, latin_america_arts_500bce_500ce nose 13,
   latin_america_society_500_1500 lasso 13, latin_america_economy_500_1500 lasso 13, south_asia_economy_pre500bce nail 12.
 - Finds for built cells: in pending_moves (wave 25 block, "cell exists").
+
+## Forecast history (from PRD §15)
+
+The grid is complete. These entries record how well each size forecast did.
+
+- **Cell-size prediction: use the search-budget model** (2026-11-07). Log-linear fit of entries per cell on region + theme + period + log(searches per agent). Backtest on waves 9–15 (each wave predicted from the cells built before it): the best ranking of cells (Spearman 0.38, against 0.32 for the plain region + theme + period fit), but still about ×1.25 too low. Doubling the searches gives a cell about 28% more entries. For each agent's expected size, add the count of sibling cells already built (same region and period): bias near zero. The sibling count stands in for time, not for first-come crowding-out.
+- **Forecast update (wave 23, 2026-11-13)**: refit on 353 cells: the 79 unbuilt cells held about 4,745 dates at 45 searches; wave 23 took the 25 largest (2,121 predicted) and got 1,879 (89%). The 54 cells left are predicted at about 2,620 dates; grid end ≈ 74,600. The fit is flat now (22–98 per cell), so the ranking matters little.
+- **Forecast update (wave 24, 2026-11-13)**: wave 24 took the 10 smallest predicted cells (280 predicted) and got 361 (129%); the fit undercounts thin pre-contact cells. Refit on 388 cells: the 44 cells left are predicted at about 2,425 dates (33–82 each); grid end ≈ 74,800.
+- **Grid complete (wave 25, 2026-11-13)**: all 44 cells left in one wave, rolling queue of 8 Opus agents at 43 searches (~9.0M subagent tokens, ~1,890 of the 2,000-search cap, no usage-limit hit). Got 1,935 dates against 2,413 predicted (80%); the last cells were the thinnest, and first-come left them few main items. Grid end 74,312, against the ≈ 74,800 forecast. Open items and fix pass: `grid.md` wave 25.
+- **Forecast**: the 214 unbuilt cells hold about **24,600 more dates (cards)**, or 23,900 without the three north_america politics pre-Columbian cells (Opus agents, 45 searches each). Grid total at the end: about 78,500. The cells left are the small tail, so this is probably a slight overestimate.

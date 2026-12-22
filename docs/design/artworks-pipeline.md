@@ -252,3 +252,54 @@ triptych types. With `--cache-only` only works whose images are already cached c
 
 A separate class stays anonymous on purpose: P170 = "unknown value" (Bosch's The Conjurer,
 Landscape with the Fall of Icarus, the Mérode Altarpiece), where the attribution is disputed.
+
+## Status and history (from PRD §6)
+
+- Source: Wikidata SPARQL — `instance of painting (Q3305213)` with creator (P170) + image (P18), ranked by `wikibase:sitelinks` (fame proxy); `min_sitelinks`/`limit` knob, plus curated-QID and collection (P195) source modes. Survey (2026-07-17): 381,330 paintings have creator+image; ~104 at ≥30 sitelinks, ~1,533 at ≥10.
+- Output: unlike the xlsx pipelines, emits **directly to the quiz artifact seam** — an expanded two-card-per-artwork deck (`data/decks/*.json`, `items` = `<QID>|title` / `<QID>|creator`) plus downsized **WebP image files** under `data/decks/assets/<deck>/`, and **baked multiple-choice distractors**. Consumed by `memory-quiz-app`'s `image-mc` mode.
+- **`sitelinks` (2026-07-26)**: the fame count the fetch already ranks by is now emitted as a parallel array, the deck's only measure of how well-known a work is. The quiz's preview creator browser sorts on it. Re-exported from cache — items byte-identical, so no FSRS key moved. Use **`--cache-only`** for a re-export that must not change the work set: it assembles from already-downloaded images alone (the config key of the same name, without editing the config, which would move `config_hash` for an unrelated reason).
+- Key stability: item strings are `<QID>|attr`, so re-fetching an image or a corrected label never strands FSRS history (contrast monarch digits). Image licensing (drop non-free) is the main open risk.
+- **Creator corrections (2026-07-25)** — a sourced `corrections:` block (same provenance contract as monarchs, shared via `corrections.py`) with `set` / `exclude` actions, applied between `fetch_artworks` and `build_choices` so distractors are built from the corrected creator. Fixes two failure modes P170 can't: a work with **several creators** (2.7% of the deck — Laocoön's three sculptors, the Ghent Altarpiece's two van Eycks, the Siegessäule's six-plus-architect; no Wikidata field picks one, so all 111 were adjudicated by hand — 64 principal, 39 credited-set, 8 unanswerable) and a **plainly wrong statement** (The Magpie credited to Picasso on a Monet painting). Joint answers draw joint distractors, since a two-name answer among one-name options is pickable on shape alone. The fallback pick is now **deterministic** (lowest QID): it used to be SPARQL row order, which WDQS doesn't guarantee, so a re-export could silently flip an answer under a stable `item_key`. `stale_corrections` reports entries upstream has caught up on **and** any new multi-creator work no correction covers.
+- **Creator labels + kept work set (2026-11-15)**: 238 works had no creator card, 21 of them Sargent's. Cause: Wikidata's `mul` label — an `en`-only label service returned bare Q-numbers, read as anonymous. The query now asks `"en,mul"` (`_META_ENGINE_VERSION` v2). The fresh fetch also DROPPED 58 shipped works that upstream had changed since July (David reclassified "statue", Iwo Jima's P170 removed, 8 images removed), so `scripts/merge_artwork_creators.py` kept the July work set and filled only empty creators from the new fetch: +58 creator cards, 0 removed, titles unchanged. ⚠ A plain `--refresh-metadata` will drop those works again, and the merge script records no reason for keeping them. **In progress (branch `feat/artworks-keep-works`, 2026-11-17)**: make P170 OPTIONAL and add the statue / marble sculpture / triptych types, then a sourced `keep_works:` config block (QID, `reason`, `source`, `checked`, optional fallback `image`; validated by `corrections.validate`) for each July work the wider sweep still misses. Kept works are fetched by QID after the `limit` cut and marked `kept`; `stale_keeps` reports an entry once the sweep returns its work again or when the QID has no title or image. Code and tests are done. Still to do, with a Wikidata window: run the wider sweep, count the works it ADDS (anonymous works, statues; the user decides whether to keep them), draft one entry per still-missing work with its upstream reason, rebuild with `--cache-only`, then delete `scripts/merge_artwork_creators.py` and the merged / `-fresh` cache entries (keep the July key `7970f5c7`). Góngora (`Q3399444`) corrected to Velázquez; Bacchus (`Q798034`) kept as Melzi (a deliberate Wikidata attribution, Louvre: workshop of Leonardo).
+- **Series hooks (2026-11-15)**: `configs/artworks/famous.mnemonics.yaml` — 31 hand-written hooks (11 sibling groups + 6 abstract Mondrians), one visible feature per title, Major System pegs for numbers. Shown after the answer by the quiz (`artwork_mnemonics.py` → `data/mnemonics/artworks_famous.json`).
+- **Near-duplicate options (2026-11-15)**: one question never offers two spellings of one name ("Last Judgment" / "The Last Judgement"); series siblings ("Composition IV" / "VI") are kept as real confusers. 37 title cards changed, `choices` only. See the design doc.
+- **Canon coverage (2026-08-03)**: measured against the index of *Art: The Definitive Visual Guide* — 1,083 indexed works absent from the deck, 665 deck creators absent from the book. See [Coverage analysis](artworks-pipeline.md#coverage-analysis--external-reference-comparison-2026-08-03).
+- See [`docs/design/artworks-pipeline.md`](artworks-pipeline.md) and the quiz's [`artwork-mc-mode.md`](../../../memory-quiz-app/docs/design/artwork-mc-mode.md).
+
+## Coverage analysis — external reference comparison (2026-08-03)
+
+Decks are built from Wikidata fame proxies; whether that matches a **curated canon** is a separate
+question. First check: the index of *Art: The Definitive Visual Guide* (DK) vs `artworks_famous`.
+
+- **Input**: 11 photos of the printed index (pages 599–609, full A–Z). Rotated upright with Pillow,
+  OCR'd `tesseract --psm 3` — `--psm 6` assumes one uniform block and produces garbage on a
+  6-column index. Photos are gitignored (~58 MB); the OCR text is committed
+  (`data/art_definitive_index/ocr/`), so the analysis is reproducible without them.
+- **`scripts/compare_art_index.py`** — both directions, on works and artists.
+- **`scripts/list_missing_works.py`** — every work of any medium absent from the deck: **1,083**
+  (954 artist-attributed, 48 culture-attributed, 81 anonymous/heuristic).
+
+**Finding**: 665 deck creators (≈17% of the deck's works) never appear in the book — concentrated in
+19th-century Russian and Polish national schools (Matejko, Levitan, Aivazovsky, Kuindzhi) that
+Wikidata sitelink fame surfaces and a Western-canon print survey omits. Conversely most book works
+the deck lacks are **non-painting** (sculpture, manuscripts, artifacts), outside the current
+`instance of painting` query.
+
+Matching is normalised + fuzzy, never literal — the two sides disagree structurally, and each
+mismatch below was a real defect found by spot-checking against the raw OCR:
+
+- **The book cites works by surname alone** (`(van Gogh)`) while the deck stores full names, so
+  artists match on surname candidates, not full strings.
+- **Particles and epithets diverge**: `Antonio da Correggio` vs `(Correggio)`,
+  `Hans Holbein the Younger` reducing to `younger`. Each name yields several candidate keys.
+- **Compound surnames** need token fallback: `Joaquín Sorolla` vs `(Sorolla y Bastida)`.
+- **Two index entries routinely OCR onto one line**, so all title/artist pairs per line are
+  extracted; taking only the last fuses two works into one.
+
+**Caveat**: the anonymous tier (81) is ~half noise and needs a human pass — nothing structurally
+separates an unattributed title from a topic, and Chinese artists are indexed without a comma
+(`Li Shan 592`). The attributed tiers are reliable. OCR damage still costs a handful of entries.
+
+### Operating note
+
+- **Canon coverage analysis** (`scripts/compare_art_index.py`, `scripts/list_missing_works.py` → `results/<script_name>/`): the index of *Art: The Definitive Visual Guide* vs `artworks_famous`. Input is committed OCR text (`data/art_definitive_index/ocr/`), not the source photos — those are gitignored at ~58 MB, and the repo has no LFS rule to catch them. Regenerate OCR with **Pillow rotate + `tesseract --psm 3`**: the photos are shot sideways, and `--psm 6` assumes one uniform block, which is garbage on a 6-column index. `sips` cannot be used under the Bash sandbox — it writes scratch files to `/var/folders/`. **Never match these two sources literally**: the book cites works by surname alone (`(van Gogh)`), disagrees on particles (`da Correggio` vs `Correggio`) and epithets (`Holbein the Younger`), uses compound surnames (`Sorolla y Bastida`), and routinely OCRs two index entries onto one line — every one of those was a wrong-answer bug before it was a rule. See PRD "Coverage analysis"
