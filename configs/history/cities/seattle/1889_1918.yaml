@@ -1,0 +1,829 @@
+# City: Seattle x 1889 to 1918 (the Great Fire and the rebuilding, the gold rush, the regrades, Cedar River water,
+# City Light, the annexations, the 1909 fair, the Port, the Ship Canal, Boeing; Everett's founding, Tacoma's
+# smelter and stations). DRAFT 2026-12-21.
+# Area: King County, Everett and Mukilteo, Tacoma, Bainbridge and Blake Islands. Olympia, Bremerton,
+# Puyallup, DuPont and Camp Lewis are OUT.
+# Rules: cities.md, then policy.md. Grouped by theme; date order inside each theme. National and state events
+# -> out_refs. World-grid events -> world_refs.
+# Main sources: HistoryLink essays (number = File id), Wikipedia (WP), Historic Everett chronology, Seattle Times
+# history timeline, UW King County Snapshots timeline, UW Pioneering Medicine exhibit.
+# A building -> opening; a work -> first public appearance; a phase -> its start.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1889, peg: fob, confidence: high, source: "WP: Seattle Fire Department; HistoryLink 21115 (17 Oct)",
+     event: "Seattle creates a paid, professional fire department", place: "Pioneer Square",
+     scene: "A fire chief checks the time on his FOB in the ashes of Pioneer Square and pays the city's first professional firemen by the hour."}
+  - {year: 1889, peg: fob, confidence: medium, source: "WP: Ballard (4 Nov); HistoryLink 983 gives next year",
+     event: "Ballard votes to become a town", place: "Ballard",
+     scene: "Ballard mill hands drop a watch FOB in the ballot box; it ticks yes, and the shingle town is incorporated."}
+  - {year: 1890, peg: bees, confidence: high, source: "WP: Seattle Police Department (October)",
+     event: "The Freeholders Charter gives Seattle a new form of city government", place: "Seattle City Hall",
+     scene: "BEES build a new honeycomb of boards and departments in City Hall, and Seattle calls it the Freeholders Charter."}
+  - {year: 1890, peg: bees, confidence: high, source: "HistoryLink 3587 (28 May)",
+     event: "Kent incorporates, the first town in King County to do so after Seattle", place: "Kent",
+     scene: "BEES from the Kent hop fields swarm into one hive on the main street and declare themselves a town."}
+  - {year: 1891, peg: boot, confidence: high, source: "HistoryLink 23290 (3 May)",
+     event: "Seattle doubles its size by annexing the districts north of the lake and Magnolia", place: "Lake Union",
+     scene: "A giant BOOT steps from downtown across Lake Union, and all the land under its sole becomes Seattle."}
+  - {year: 1891, peg: boot, confidence: high, source: "HistoryLink 675; HistoryLink 7905",
+     event: "The town of Slaughter, later Auburn, incorporates", place: "Auburn",
+     scene: "A butcher's BOOT stamps the word Slaughter on a town charter, and the shocked people of Auburn soon scrape it off."}
+  - {year: 1892, peg: piano, confidence: high, source: "HistoryLink 23288 (29 April)",
+     event: "Gilman, later Issaquah, incorporates", place: "Issaquah",
+     scene: "Coal miners push a PIANO out of the Gilman mine, and its first chord makes the camp a town: Issaquah."}
+  - {year: 1893, peg: palm, confidence: high, source: "Historic Everett chronology; WP: Everett (27 April vote)",
+     event: "Everett incorporates and elects Thomas Dwyer its first mayor", place: "Everett",
+     scene: "Voters on Hewitt Avenue lift Thomas Dwyer up a PALM tree and make him first mayor of the new city of Everett."}
+  - {year: 1893, peg: palm, confidence: medium, source: "City archives table, via search summary (2 January)",
+     event: "Columbia City incorporates in the Rainier Valley", place: "Columbia City",
+     scene: "A PALM grows out of a Rainier Valley stump, and settlers nail the new town sign of Columbia City to its trunk."}
+  - {year: 1893, peg: palm, confidence: high, source: "HistoryLink 5068",
+     event: "Tacoma opens its Italianate City Hall above the bay", place: "Pacific Avenue, Tacoma",
+     scene: "A PALM bursts through a brick tower on Pacific Avenue, and Tacoma makes the tall Italian shape its City Hall."}
+  - {year: 1894, peg: bear, confidence: high, source: "HistoryLink 2181 (7 and 25 April)",
+     event: "Jobless men form the Northwestern Industrial Army and march out of Seattle", place: "Weller Street, Seattle",
+     scene: "A hungry BEAR drills jobless men in a Weller Street shed, then leads them out of Seattle towards Washington."}
+  - {year: 1897, peg: pig, confidence: high, source: "Seattle Times: the city's mayors",
+     event: "Mayor William Wood resigns to join the gold rush trade", place: "Seattle City Hall",
+     scene: "Mayor Wood rides a PIG out of City Hall to the docks and sells tickets to the Klondike gold."}
+  - {year: 1897, peg: pig, confidence: high, source: "WP: Everett; HistoryLink 7397 (January)",
+     event: "Everett takes the county seat from Snohomish and moves the records by wagon", place: "Everett",
+     scene: "A PIG steals the county records in Snohomish and pulls them in a wagon to Everett, the new county seat."}
+  - {year: 1900, peg: sauce, confidence: high, source: "Seattle Times timeline; WP: Fort Lawton (9 February)",
+     event: "The army opens Fort Lawton on Magnolia Bluff", place: "Fort Lawton",
+     scene: "Soldiers pour SAUCE in a long line on Magnolia Bluff, and everything inside the red line becomes Fort Lawton."}
+  - {year: 1901, peg: soda, confidence: high, source: "HistoryLink 688; HistoryLink 7905",
+     event: "Renton incorporates", place: "Renton",
+     scene: "Renton miners shake a SODA bottle over the coal town, and the foam sets hard as the new city limits."}
+  - {year: 1902, peg: sun, confidence: high, source: "HistoryLink 3428; WP: West Seattle",
+     event: "West Seattle incorporates as its own city", place: "West Seattle",
+     scene: "The SUN rises over Duwamish Head and shines only on West Seattle, a separate city since this morning."}
+  - {year: 1903, peg: sumo, confidence: high, source: "HistoryLink 20792 (9 June)",
+     event: "Snoqualmie incorporates near the falls", place: "Snoqualmie",
+     scene: "A SUMO wrestler stamps his foot beside the falls, the ring forms round him, and Snoqualmie is a town."}
+  - {year: 1904, peg: sewer, confidence: high, source: "HistoryLink 2975 (8 January)",
+     event: "Georgetown incorporates to keep its saloons and brewery open", place: "Georgetown",
+     scene: "Georgetown brewers dig a SEWER of beer round their saloons as the border of a city that will never go dry."}
+  - {year: 1905, peg: seal, confidence: high, source: "HistoryLink 208; HistoryLink 7905",
+     event: "Kirkland incorporates on the east shore of Lake Washington", place: "Kirkland",
+     scene: "A SEAL lands on the Kirkland shore, balances the failed steel mill on its nose, and gets a town charter."}
+  - {year: 1906, peg: sushi, confidence: high, source: "HistoryLink 983 (6 November)",
+     event: "Ballard changes its mind and votes narrowly to join Seattle", place: "Ballard",
+     scene: "Ballard fishermen roll their city into Seattle's SUSHI; a few more hands hold the mat than pull it away."}
+  - {year: 1906, peg: sushi, confidence: high, source: "HistoryLink 21115 (19 October)",
+     event: "The smelter district beside Tacoma votes to become the town of Ruston", place: "Ruston",
+     scene: "Smelter workers wrap their smoky streets in SUSHI seaweed, away from Tacoma, and label the roll Ruston for boss William Rust."}
+  - {year: 1907, peg: ski, confidence: high, source: "HistoryLink 20749 (3 May)",
+     event: "Seattle annexes Columbia City and South Park on the same day", place: "Columbia City",
+     scene: "Seattle straps Columbia City to its left SKI and South Park to its right, and pulls both home in one day."}
+  - {year: 1907, peg: ski, confidence: high, source: "HistoryLink 983; WP: Ballard (29 May)",
+     event: "Seattle annexes Ballard", place: "Ballard City Hall",
+     scene: "A SKI lift carries Ballard's entire City Hall over Salmon Bay and sets it down inside Seattle."}
+  - {year: 1907, peg: ski, confidence: high, source: "HistoryLink 20749 (24 July)",
+     event: "Seattle annexes West Seattle", place: "Duwamish Head",
+     scene: "A long SKI drops across the Duwamish as a bridge, and West Seattle slides over it into the city."}
+  - {year: 1907, peg: ski, confidence: high, source: "WP: Everett; Everett Herald, via search (2 November)",
+     event: "A mob drives South Asian workers out of Everett", place: "Everett",
+     scene: "Several hundred white workers smash bunkhouse windows with SKI poles and drive South Asian mill hands out of Everett."}
+  - {year: 1908, peg: sofa, confidence: high, source: "HistoryLink 7905",
+     event: "Tukwila incorporates on the Interurban line", place: "Tukwila",
+     scene: "Tukwila farmers drag a SOFA onto the Interurban track and refuse to move until they are a town."}
+  - {year: 1910, peg: dice, confidence: high, source: "HistoryLink 2975 (vote 29 March)",
+     event: "Georgetown votes to join Seattle", place: "Georgetown",
+     scene: "Georgetown's saloon keepers bet their city on one throw of the DICE, and Seattle wins it."}
+  - {year: 1910, peg: dice, confidence: high, source: "HistoryLink 2755; HistoryLink 23475 (8 March)",
+     event: "Hiram Gill, the open-town candidate, is elected mayor", place: "Seattle Tenderloin",
+     scene: "Hiram Gill throws DICE on a Tenderloin table and wins the mayor's chair for the gamblers."}
+  - {year: 1910, peg: dice, confidence: high, source: "HistoryLink 5055",
+     event: "Tacoma changes to commission government", place: "Tacoma City Hall",
+     scene: "Tacoma cuts its big council into a few DICE; each face is one commissioner with one department."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "HistoryLink 2755; Seattle Times timeline (7 February)",
+     event: "Voters, with women newly on the rolls, recall Mayor Gill", place: "Seattle",
+     scene: "Thousands of women press a TATTOO on Mayor Gill's forehead at the polls, and he must leave City Hall."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "WP: Seattle Police Department",
+     event: "Police chief Wappenstein is ousted for corruption", place: "Seattle Police Headquarters",
+     scene: "Chief Wappenstein rolls up his sleeve, and a TATTOO of every bribe he took gets him thrown out."}
+  - {year: 1912, peg: tongue, confidence: high, source: "HistoryLink 23492; WP: Cotterill (5 March)",
+     event: "Reformer George Cotterill beats Gill and becomes mayor", place: "Seattle City Hall",
+     scene: "George Cotterill, a temperance man, sticks out a dry TONGUE at Hiram Gill's whisky and wins the mayor's chair."}
+  - {year: 1912, peg: tongue, confidence: high, source: "HistoryLink 1041; HistoryLink 23492 (5 March)",
+     event: "Voters reject Virgil Bogue's grand city plan", place: "Belltown",
+     scene: "Virgil Bogue rolls out a civic centre like a long marble TONGUE in Belltown, and the voters bite it off."}
+  - {year: 1913, peg: tomb, confidence: high, source: "WP: Hulet M. Wells; HistoryLink 22763 (17-18 July)",
+     event: "Potlatch riot: sailors and a mob wreck the IWW and Socialist offices", place: "Downtown Seattle",
+     scene: "Sailors drag IWW desks and Socialist books into the street and pile them into a burning TOMB at the Potlatch."}
+  - {year: 1914, peg: tower, confidence: high, source: "HistoryLink 23475 (3 March)",
+     event: "Hiram Gill wins the mayor's office again, now as a closed-town man", place: "Seattle City Hall",
+     scene: "Hiram Gill climbs back up the TOWER of City Hall, locks the brothel doors from the top, and is mayor again."}
+  - {year: 1916, peg: dish, confidence: high, source: "WP: King County Courthouse (4 May)",
+     event: "The County-City Building is dedicated for both governments", place: "Third Avenue, Seattle",
+     scene: "King County and Seattle sit down to eat from one giant DISH on Third Avenue: their shared courthouse."}
+  - {year: 1916, peg: dish, confidence: high, source: "WP: Everett; Historic Everett chronology (30 October)",
+     event: "Sheriff McRae's deputies beat IWW men at Beverly Park", place: "Beverly Park, Everett",
+     scene: "Deputies break a DISH on the head of each IWW man who runs their line at the Beverly Park crossing."}
+  - {year: 1916, peg: dish, confidence: high, source: "HistoryLink 20497 (1 January)",
+     event: "Seattle goes dry with the state, and police make the first liquor arrest within hours", place: "Seattle",
+     scene: "At midnight a policeman turns the last wine glass over on a DISH, and three hours later he arrests the first drinker."}
+  - {year: 1917, peg: dog, confidence: high, source: "HistoryLink 23432 (30 November)",
+     event: "A Seattle court convicts Louise Olivereau for mailing anti-draft letters", place: "Seattle",
+     scene: "A court DOG tears open Louise Olivereau's mail, finds letters against the draft, and barks until she is convicted."}
+  - {year: 1918, peg: dove, confidence: high, source: "Seattle Times: the city's mayors",
+     event: "Ole Hanson becomes mayor", place: "Seattle City Hall",
+     scene: "Ole Hanson paints a DOVE red, white and blue, and it carries him into the mayor's chair."}
+  # science
+  - {year: 1889, peg: fob, confidence: high, source: "HistoryLink 21192 (1 March)",
+     event: "The Front Street Cable Railway starts to run", place: "First Avenue, Seattle",
+     scene: "A gentleman hooks his watch FOB to the moving cable under Front Street, and it pulls his whole car uptown."}
+  - {year: 1889, peg: fob, confidence: high, source: "HistoryLink 20749 (31 March)",
+     event: "Frank Osgood's electric streetcars start regular service", place: "Second Avenue, Seattle",
+     scene: "Frank Osgood lets the horses go, touches his FOB chain to the wire on Second Avenue, and the streetcar jumps forward."}
+  - {year: 1889, peg: fob, confidence: high, source: "HistoryLink 2123 (8 July)",
+     event: "A month after the fire, voters approve a city-owned water system from the Cedar River", place: "Cedar River",
+     scene: "Voters open the lid of a watch FOB among the ashes, and Cedar River water shoots out for the whole city."}
+  - {year: 1890, peg: bees, confidence: high, source: "HistoryLink 23475 (10 February)",
+     event: "Tacoma's first electric trolley cars replace horses and steam", place: "Tacoma",
+     scene: "BEES buzz so hard in a Tacoma streetcar motor that the horses are sent home for good."}
+  - {year: 1890, peg: bees, confidence: high, source: "HistoryLink 3428 (September)",
+     event: "A cable railway carries house buyers up into West Seattle", place: "West Seattle",
+     scene: "BEES pull a cable car full of land buyers up the West Seattle bluff to the sweet new lots."}
+  - {year: 1891, peg: boot, confidence: high, source: "HistoryLink 23027 (1 July)",
+     event: "The Latona Bridge opens across the narrow end of Lake Union", place: "Latona",
+     scene: "A giant laced BOOT stretches over Lake Union at Latona, and wagons cross on its leather."}
+  - {year: 1891, peg: boot, confidence: high, source: "Historic Everett chronology (27 November)",
+     event: "The Seattle and Montana Railway brings the first passenger train to Everett", place: "Everett waterfront",
+     scene: "A muddy BOOT kicks the first passenger train round the bay and into Everett."}
+  - {year: 1891, peg: boot, confidence: high, source: "UW King County Snapshots timeline",
+     event: "An electric railway reaches Columbia City and opens the Rainier Valley", place: "Rainier Avenue",
+     scene: "A BOOT with electric wheels rolls down Rainier Avenue, crushes the stumps, and Columbia City rises behind it."}
+  - {year: 1892, peg: piano, confidence: high, source: "WP: Reginald H. Thomson (May)",
+     event: "R. H. Thomson becomes city engineer", place: "Seattle City Hall",
+     scene: "R. H. Thomson sits at a PIANO on Denny Hill, plays the high keys flat, and becomes the engineer who levels Seattle."}
+  - {year: 1893, peg: palm, confidence: high, source: "HistoryLink 2975; WP: Georgetown",
+     event: "King County opens a new hospital at Georgetown", place: "Georgetown",
+     scene: "A nurse lays a cool PALM on the first patient in the big county hospital by the Duwamish."}
+  - {year: 1893, peg: palm, confidence: high, source: "HistoryLink 20935 (3 July)",
+     event: "Everett's electric streetcars start to run", place: "Hewitt Avenue, Everett",
+     scene: "A conductor on Hewitt Avenue takes nickels in his PALM as Everett's first streetcar rolls to the mills."}
+  - {year: 1893, peg: palm, confidence: high, source: "WP: Tacoma (1 July)",
+     event: "Tacoma buys its water and light company", place: "Tacoma",
+     scene: "Tacoma slaps a pile of dollars into Charles Wright's PALM and takes the pipes and the lamps for the city."}
+  - {year: 1894, peg: bear, confidence: high, source: "HistoryLink 5543; WP: Murray Morgan Bridge",
+     event: "A swing bridge at Eleventh Street joins Tacoma to the tideflats", place: "Eleventh Street, Tacoma",
+     scene: "A BEAR pushes the end of the Eleventh Street bridge round like a gate, and Tacoma walks to its tideflats."}
+  - {year: 1895, peg: bell, confidence: high, source: "WP: Timeline of Seattle; WP: Swedish Medical Center",
+     event: "Seattle General Hospital is founded", place: "Seattle",
+     scene: "A nurse rings a BELL at a new door in Seattle, and the city's General Hospital takes its first patients."}
+  - {year: 1899, peg: pipe, confidence: high, source: "HistoryLink 21377 (6 January)",
+     event: "The first cut into Denny Hill, along First Avenue, is complete", place: "First Avenue, Seattle",
+     scene: "Workers push a long steel PIPE of water at Denny Hill and wash First Avenue flat."}
+  - {year: 1899, peg: pipe, confidence: high, source: "HistoryLink 22525 (31 July)",
+     event: "Snoqualmie Falls makes its first electric power, in a cave behind the falls", place: "Snoqualmie Falls",
+     scene: "Snoqualmie Falls drops down a giant PIPE into a rock cave and comes out as electric light."}
+  - {year: 1900, peg: sauce, confidence: high, source: "WP: Cedar River (Washington)",
+     event: "A dam turns Cedar Lake into Seattle's reservoir", place: "Cedar River",
+     scene: "A cook thickens the Cedar River with SAUCE until it stops behind a dam and becomes Seattle's store of water."}
+  - {year: 1900, peg: sauce, confidence: high, source: "WP: Cascade Tunnel (20 December)",
+     event: "The first Cascade Tunnel is complete, with its west mouth at Wellington", place: "Wellington",
+     scene: "Tunnel men blast through the Cascades and SAUCE pours out of the west mouth at Wellington before the first train."}
+  - {year: 1901, peg: soda, confidence: high, source: "HistoryLink 23456 (10 January)",
+     event: "Cedar River water flows into Seattle's homes for the first time", place: "Volunteer Park reservoir",
+     scene: "A mountain-sized SODA bottle tips at the Cedar River, and clean water fizzes into the Volunteer Park reservoir."}
+  - {year: 1901, peg: soda, confidence: high, source: "WP: Regrading in Seattle",
+     event: "Eugene Semple starts to cut a canal through Beacon Hill", place: "Beacon Hill",
+     scene: "Eugene Semple shakes a SODA bottle and shoots its jet at Beacon Hill to cut a ship canal."}
+  - {year: 1902, peg: sun, confidence: high, source: "Seattle Times timeline (25 September)",
+     event: "The Interurban starts to run between Seattle and Tacoma", place: "Seattle and Tacoma",
+     scene: "The SUN rides the third rail from Seattle at dawn and steps off the Interurban in Tacoma."}
+  - {year: 1902, peg: sun, confidence: high, source: "WP: Seattle City Light",
+     event: "Voters pay for a city power plant on the Cedar River", place: "Cedar Falls",
+     scene: "Voters buy their own SUN and hang it at Cedar Falls to make the city's electric light."}
+  - {year: 1903, peg: sumo, confidence: high, source: "HistoryLink 20935 (1 December)",
+     event: "An interurban line joins Everett and Snohomish", place: "Everett",
+     scene: "Two rival cities, Everett and Snohomish, are pulled face to face by one SUMO wrestler with a rail in each hand."}
+  - {year: 1904, peg: sewer, confidence: medium, source: "HistoryLink 3428 (late December); WP gives two years later",
+     event: "West Seattle starts its own city-run streetcar line", place: "West Seattle",
+     scene: "West Seattle's mayor lifts a SEWER lid, and the first streetcar owned by the town climbs out on its rails."}
+  - {year: 1904, peg: sewer, confidence: medium, source: "HistoryLink 4029, via search summary (26 October)",
+     event: "Two crews meet under downtown and join the Great Northern railway tunnel", place: "Downtown Seattle",
+     scene: "Two crews dig a SEWER for trains under downtown, break the last wall, and shake muddy hands."}
+  - {year: 1905, peg: seal, confidence: high, source: "HistoryLink 23456 (10 January)",
+     event: "The Cedar Falls plant lights Seattle's streets with city power", place: "Cedar Falls",
+     scene: "A SEAL slides down Cedar Falls, spins the wheel with its tail, and every street lamp in Seattle comes on."}
+  - {year: 1905, peg: seal, confidence: high, source: "Historic Everett chronology (1 March)",
+     event: "Providence Hospital opens in Everett's old Monte Cristo Hotel", place: "Everett",
+     scene: "Nuns wheel a sick SEAL past the reception desk of the Monte Cristo Hotel: it is now Providence Hospital."}
+  - {year: 1906, peg: sushi, confidence: high, source: "WP: King Street Station (10 May)",
+     event: "King Street Station opens", place: "King Street Station",
+     scene: "Trains roll like SUSHI on a belt under the tall clock tower of the new King Street Station."}
+  - {year: 1906, peg: sushi, confidence: high, source: "WP: Georgetown Steam Plant; HistoryLink 2975 differs",
+     event: "The Georgetown Steam Plant makes power for the streetcars", place: "Georgetown",
+     scene: "A cook steams SUSHI rice in the giant boilers at Georgetown, and the vapour pushes every streetcar in town."}
+  - {year: 1906, peg: sushi, confidence: medium, source: "HistoryLink 5705, via search summary (1 March)",
+     event: "The Mukilteo lighthouse is lit", place: "Mukilteo",
+     scene: "A keeper stacks SUSHI into a small white lighthouse at Mukilteo and lights the top roll for the ships."}
+  - {year: 1907, peg: ski, confidence: high, source: "HistoryLink 20493 (4 January)",
+     event: "Anna Clise and friends found the Children's Orthopedic Hospital", place: "Queen Anne Hill",
+     scene: "Anna Clise cuts a SKI into small splints and founds a hospital for Seattle's lame children."}
+  - {year: 1907, peg: ski, confidence: high, source: "WP: Regrading in Seattle",
+     event: "The Jackson Street regrade starts", place: "Jackson Street",
+     scene: "A SKI jump on Jackson Street is too steep for wagons, so water cannons start to wash the hill away."}
+  - {year: 1908, peg: sofa, confidence: high, source: "HistoryLink 21204; WP: Regrading in Seattle (August)",
+     event: "Water cannons start to wash away the rest of western Denny Hill", place: "Bell Street, Seattle",
+     scene: "A man on a SOFA at Third and Bell aims a water cannon and washes his own hill into the bay."}
+  - {year: 1909, peg: soap, confidence: high, source: "HistoryLink 1058",
+     event: "The Jackson Street regrade is complete, and a new Chinatown can grow there", place: "Jackson Street",
+     scene: "A wet cake of SOAP slides down Jackson Street with no bumps: the hill is gone, and Chinatown moves in."}
+  - {year: 1909, peg: soap, confidence: high, source: "UW King County Snapshots timeline",
+     event: "Harbor Island, made of dredged mud, is complete", place: "Harbor Island",
+     scene: "Dredges pile mud in Elliott Bay until a flat brown cake of SOAP floats up: Harbor Island."}
+  - {year: 1910, peg: dice, confidence: high, source: "HistoryLink 20749 (1 April); WP: Seattle City Light",
+     event: "City Light becomes a separate department", place: "Seattle",
+     scene: "A clerk throws glowing DICE out of the water office, and they roll into an office of their own: City Light."}
+  - {year: 1910, peg: dice, confidence: high, source: "HistoryLink 5369; HistoryLink 23492 (11 March)",
+     event: "Charles Hamilton makes Seattle's first airplane flight", place: "The Meadows, Georgetown",
+     scene: "Charles Hamilton flies a box kite like a DICE over the Meadows track and bets his neck that it stays up."}
+  - {year: 1910, peg: dice, confidence: high, source: "HistoryLink 20935 (2 May)",
+     event: "The Interurban starts to run between Seattle and Everett", place: "Seattle and Everett",
+     scene: "A conductor rolls square DICE wheels off the car, puts on round ones, and runs the first Interurban to Everett."}
+  - {year: 1910, peg: dice, confidence: high, source: "WP: Swedish Medical Center",
+     event: "Nils Johanson and other Swedish Americans found Swedish Hospital", place: "First Hill",
+     scene: "Dr Nils Johanson paints a yellow cross on blue DICE and wins a hospital for First Hill."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "HistoryLink 1697; WP: Union Station (Seattle) (20 May)",
+     event: "Union Station opens for the Union Pacific and Milwaukee railways", place: "Jackson Street, Seattle",
+     scene: "Two railways press one shared TATTOO on the great arched ceiling of Union Station on Jackson Street."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "WP: Union Station (Tacoma) (1 May)",
+     event: "Tacoma's domed Union Station opens", place: "Pacific Avenue, Tacoma",
+     scene: "An artist lies on his back and fills the copper dome on Pacific Avenue with a huge TATTOO of a train."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "HistoryLink 23207 (2 May)",
+     event: "Seattle's tuberculosis hospital, later named Firland, opens", place: "Richmond Highlands, Shoreline",
+     scene: "A nurse at Firland gives each coughing patient a lung TATTOO and a bed in the cold open air."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "HistoryLink 21204; HistoryLink 21377",
+     event: "The first great Denny regrade is finished, with the western half of the hill gone", place: "Belltown",
+     scene: "Belltown's last spite mounds fall, and only a TATTOO on an engineer's chest still shows Denny Hill."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "HistoryLink 983; WP: Ballard Locks (autumn)",
+     event: "Work starts on the locks at Ballard", place: "Ballard Locks",
+     scene: "A steam shovel scratches the first TATTOO into the bank of Salmon Bay: the outline of two giant locks."}
+  - {year: 1912, peg: tongue, confidence: high, source: "WP: Cedar River (Washington)",
+     event: "Engineers turn the Cedar River into Lake Washington", place: "Renton",
+     scene: "At Renton the Cedar River pulls its TONGUE out of the Black River and sticks it into Lake Washington."}
+  - {year: 1912, peg: tongue, confidence: high, source: "HistoryLink 5085",
+     event: "Tacoma's own power plant on the Nisqually River starts", place: "Tacoma",
+     scene: "Tacoma puts its TONGUE on a wire from the Nisqually River and lights up: the city's own dam works."}
+  - {year: 1913, peg: tomb, confidence: high, source: "Tacoma Water (mytpu.org): history (12 July)",
+     event: "Clean Green River water reaches Tacoma through a long pipeline", place: "Tacoma",
+     scene: "Tacoma seals its bad old wells in a TOMB and drinks from the Green River pipe."}
+  - {year: 1913, peg: tomb, confidence: high, source: "HistoryLink 5543 (15 February)",
+     event: "Tacoma's Eleventh Street lift bridge opens", place: "Eleventh Street, Tacoma",
+     scene: "Two steel towers raise a TOMB slab with cars on it, and a tall ship sails under Eleventh Street."}
+  - {year: 1913, peg: tomb, confidence: medium, source: "Search summary of WP and PCAD: Alki Point Light",
+     event: "The lighthouse at Alki Point is lit", place: "Alki Point",
+     scene: "A keeper opens a white TOMB at Alki Point, and out shines the beam that saves the ships."}
+  - {year: 1913, peg: tomb, confidence: high, source: "HistoryLink 21333 (14 October)",
+     event: "Engineers start to straighten the Duwamish River", place: "Duwamish River",
+     scene: "Dredges bury the bends of the Duwamish in a TOMB and dig one straight ditch to the bay."}
+  - {year: 1914, peg: tower, confidence: high, source: "HistoryLink 1320",
+     event: "A dam at Fremont breaks during the canal works and sweeps bridges away", place: "Fremont",
+     scene: "Lake Union pushes over a wooden TOWER at Fremont, and the flood carries off the wagon bridges."}
+  - {year: 1915, peg: doll, confidence: high, source: "HistoryLink 2755",
+     event: "Seattle's new Cedar River dam leaks and cannot hold its water", place: "Cedar Falls",
+     scene: "The new Cedar dam wets itself like a baby DOLL, and the reservoir drains away through the gravel."}
+  - {year: 1916, peg: dish, confidence: high, source: "WP: Ballard Locks (3 August)",
+     event: "The first ship passes through the Ballard locks", place: "Ballard Locks",
+     scene: "A ship floats up in the lock like soup rising in a DISH, and sails into Salmon Bay."}
+  - {year: 1916, peg: dish, confidence: high, source: "WP: Ballard Locks (25 August)",
+     event: "Workers breach the dam at Montlake, and Lake Washington drains into Lake Union", place: "Montlake Cut",
+     scene: "Workers crack the rim of a giant DISH at Montlake, and Lake Washington spills out for weeks."}
+  - {year: 1916, peg: dish, confidence: high, source: "HistoryLink 688; WP: History of Seattle",
+     event: "Lake Washington falls, and the Black River at Renton dries up", place: "Renton",
+     scene: "Someone empties the DISH of the Black River at Renton, and salmon flap on the dry bottom."}
+  - {year: 1917, peg: dog, confidence: high, source: "WP: Ballard Locks; HistoryLink 983 (4 July)",
+     event: "The Ship Canal and the locks are dedicated with a parade of boats", place: "Ballard Locks",
+     scene: "A sea DOG in an admiral's hat pulls the ship Roosevelt through the locks at the head of the parade."}
+  - {year: 1917, peg: dog, confidence: high, source: "WP: Fremont Bridge (15 June)",
+     event: "The Fremont drawbridge opens, the first over the Ship Canal", place: "Fremont Bridge",
+     scene: "A DOG at Fremont sits up and begs each time a mast comes, and the two halves of the new bridge rise with its paws."}
+  - {year: 1917, peg: dog, confidence: high, source: "WP: Ballard Bridge; WP: Ballard Locks",
+     event: "The Ballard drawbridge is completed", place: "Ballard Bridge",
+     scene: "A salty DOG holds the two halves of the new Ballard Bridge in its jaws and lets go when a fishing boat whistles."}
+  - {year: 1917, peg: dog, confidence: high, source: "HistoryLink 8744",
+     event: "Tacoma's smelter gets the giant smokestack", place: "Ruston, Tacoma",
+     scene: "A DOG at the Tacoma smelter lifts its leg on a brick chimney so high that the smoke misses its own town."}
+  - {year: 1918, peg: dove, confidence: medium, source: "UW curriculum packet, via search summary",
+     event: "J. D. Ross wins City Light the right to build dams on the Skagit", place: "Seattle City Light",
+     scene: "J. D. Ross sends a DOVE from Seattle, and it returns with a federal paper: the Skagit is yours."}
+  - {year: 1918, peg: dove, confidence: high, source: "HistoryLink 21192; UW Streetcar essay (31 December)",
+     event: "The council agrees to buy the private streetcars for the city, at a very high price", place: "Seattle City Hall",
+     scene: "The council pays fifteen million for one tired DOVE that sits on a trolley wire, and gets the streetcars with it."}
+  # religion
+  - {year: 1889, peg: fob, confidence: high, source: "HistoryLink 20635 (25 July)",
+     event: "Ohaveth Sholum, Seattle's first Jewish congregation, is founded", place: "Seattle",
+     scene: "Seattle's first Jewish congregation hangs a Star of David on one watch FOB and counts ten men for prayer."}
+  - {year: 1890, peg: bees, confidence: high, source: "HistoryLink 2048",
+     event: "Black Baptists start Mount Zion Church in their homes", place: "Seattle",
+     scene: "BEES carry a hymn from one Black family's parlour to the next until the whole swarm is Mount Zion Baptist Church."}
+  - {year: 1892, peg: piano, confidence: high, source: "HistoryLink 20635 (18 September)",
+     event: "Ohaveth Sholum opens Seattle's first synagogue", place: "Seattle",
+     scene: "Ohaveth Sholum's men carry the Torah past a loud PIANO and through the doors of Seattle's first synagogue."}
+  - {year: 1899, peg: pipe, confidence: high, source: "HistoryLink 89 (29 May)",
+     event: "Seven men found Temple De Hirsch, a Reform congregation", place: "Seattle",
+     scene: "Seven men in Morris Hall share one peace PIPE and blow a smoke ring that becomes Temple De Hirsch."}
+  - {year: 1901, peg: soda, confidence: medium, source: "Buddhist church histories, via search summary (Nov.)",
+     event: "Japanese immigrants found the Seattle Buddhist Church", place: "Seattle",
+     scene: "Japanese workers place a SODA bottle before a small Buddha instead of flowers, and their first Seattle temple starts."}
+  - {year: 1902, peg: sun, confidence: high, source: "WP: Mark A. Matthews",
+     event: "Mark Matthews becomes pastor of First Presbyterian", place: "Seattle",
+     scene: "Tall Mark Matthews steps into First Presbyterian's pulpit like the SUN and burns the sins of the saloons below."}
+  - {year: 1903, peg: sumo, confidence: high, source: "WP: St. James Cathedral",
+     event: "Bishop O'Dea moves his Catholic see from Vancouver to Seattle", place: "First Hill",
+     scene: "Bishop O'Dea, in a SUMO belt, lifts his whole throne in Vancouver and sets it down on Seattle's First Hill."}
+  - {year: 1903, peg: sumo, confidence: high, source: "WP: St. James Cathedral",
+     event: "Mother Cabrini starts her work among Seattle's poor", place: "Beacon Hill",
+     scene: "Tiny Mother Cabrini throws a SUMO wrestler off a Seattle hill to make room for orphans."}
+  - {year: 1903, peg: sumo, confidence: high, source: "Olympic College: Yama Project",
+     event: "The Buddhist temple of Yama is dedicated", place: "Port Blakely, Bainbridge Island",
+     scene: "A SUMO wrestler bows, claps, and stamps the ground flat for the Buddhist temple of the mill village Yama."}
+  - {year: 1907, peg: ski, confidence: high, source: "WP: St. James Cathedral (22 December)",
+     event: "St James Cathedral is dedicated", place: "First Hill",
+     scene: "The bishop crosses two SKI blades on top of the twin towers and dedicates St James Cathedral."}
+  - {year: 1908, peg: sofa, confidence: high, source: "UW King County Snapshots timeline",
+     event: "The first Buddhist temple building opens on Main Street", place: "Main Street, Seattle",
+     scene: "A golden Buddha crosses his legs on a SOFA at Main Street, and the city's first temple opens round him."}
+  - {year: 1910, peg: dice, confidence: high, source: "HistoryLink 7905",
+     event: "Sephardic Jews found their own Bikur Holim congregation", place: "Seattle",
+     scene: "Sephardic men from Turkey roll DICE with Hebrew letters in Seattle, and the letters spell their own Bikur Holim."}
+  - {year: 1915, peg: doll, confidence: high, source: "HistoryLink 299",
+     event: "Bikur Cholim dedicates its domed synagogue on Yesler Way", place: "Yesler Way",
+     scene: "Children place a DOLL dressed as Queen Esther under the new dome on Yesler Way, and Bikur Cholim dedicates it."}
+  - {year: 1916, peg: dish, confidence: high, source: "WP: St. James Cathedral; HistoryLink 23464 (2 February)",
+     event: "Heavy snow breaks the dome of St James Cathedral", place: "First Hill",
+     scene: "Snow fills the dome of St James like an upturned DISH until it cracks and crashes onto the empty altar."}
+  - {year: 1918, peg: dove, confidence: high, source: "WP: Timeline of Seattle",
+     event: "Bessaroth Synagogue is dedicated", place: "Central District",
+     scene: "Noah's DOVE lands on the door of Bessaroth Synagogue with an olive twig, and the ark inside is opened."}
+  # arts
+  - {year: 1890, peg: bees, confidence: high, source: "HistoryLink 22445 (January)",
+     event: "The grand Tacoma Theatre opens", place: "Broadway, Tacoma",
+     scene: "BEES in evening dress fill every velvet seat for the first night of the Tacoma Theatre."}
+  - {year: 1892, peg: piano, confidence: high, source: "WP: Pioneer Building",
+     event: "Elmer Fisher's Pioneer Building is complete on Yesler's old corner", place: "Pioneer Square",
+     scene: "Elmer Fisher stacks stone PIANO keys on Yesler's corner until they are the Pioneer Building."}
+  - {year: 1899, peg: pipe, confidence: high, source: "WP: Pioneer Square totem pole (18 October)",
+     event: "Seattle unveils a totem pole that its leading citizens stole from the Tlingit", place: "Pioneer Square",
+     scene: "Seattle's bankers smoke a PIPE as long as a tree, and it is a stolen Tlingit totem pole in Pioneer Square."}
+  - {year: 1900, peg: sauce, confidence: high, source: "Seattle Theatre History: 1890-1905",
+     event: "John Cort opens the Grand Opera House", place: "Cherry Street, Seattle",
+     scene: "John Cort pours hot SAUCE on Cherry Street's vaudeville and serves it as grand opera."}
+  - {year: 1901, peg: soda, confidence: high, source: "Historic Everett chronology (4 November); WP: Everett",
+     event: "The Everett Theatre opens", place: "Colby Avenue, Everett",
+     scene: "The first actor at the Everett Theatre pops a SODA cork, and it flies to the last row on Colby Avenue."}
+  - {year: 1902, peg: sun, confidence: high, source: "Seattle Theatre History: 1890-1905",
+     event: "Alexander Pantages opens the Crystal Theatre with money from the Klondike", place: "Seattle",
+     scene: "Alexander Pantages focuses the SUN through a crystal onto a small Seattle stage, and vaudeville catches fire."}
+  - {year: 1903, peg: sumo, confidence: high, source: "WP: Seattle Symphony; Seattle Times timeline (29 December)",
+     event: "The Seattle Symphony gives its first concert", place: "Seattle",
+     scene: "Harry West raises his baton, and a SUMO wrestler hits the drum for the first bar of the Seattle Symphony."}
+  - {year: 1905, peg: seal, confidence: high, source: "HistoryLink 20661 (13 November)",
+     event: "A monument to the founding settlers is dedicated at Alki Point", place: "Alki",
+     scene: "A SEAL drags a stone spike up Alki beach and plants it where the Denny party landed."}
+  - {year: 1907, peg: ski, confidence: high, source: "HistoryLink 20497 (28 December)",
+     event: "The Moore Theatre opens", place: "Second Avenue, Seattle",
+     scene: "James Moore jumps a SKI ramp from the top balcony to the stage to open his Moore Theatre."}
+  - {year: 1909, peg: soap, confidence: high, source: "HistoryLink 20145 (23 September); WP: Pioneer Building",
+     event: "An iron pergola and a luxury underground toilet open at Pioneer Place", place: "Pioneer Square",
+     scene: "Under the iron pergola of Pioneer Place, marble stairs lead down to free SOAP in the finest public toilet of all."}
+  - {year: 1909, peg: soap, confidence: high, source: "WP: History of the Japanese in Seattle",
+     event: "The Nippon Kan, a Japanese theatre, is built", place: "Chinatown-International District",
+     scene: "A kabuki actor washes off his white face with SOAP on the first stage of the Nippon Kan."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "Seattle Theatre History: 1890-1905",
+     event: "The Metropolitan Theatre opens on the old university land", place: "University Street, Seattle",
+     scene: "An actor shows a TATTOO of a doge's palace on his back, the same as the front of the new Metropolitan Theatre."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "WP: Hoge Building",
+     event: "The Hoge Building becomes Seattle's tallest", place: "Second and Cherry, Seattle",
+     scene: "A steel worker writes his boss's name as a TATTOO on the sky above Second and Cherry, higher than all other roofs."}
+  - {year: 1912, peg: tongue, confidence: high, source: "WP: Volunteer Park",
+     event: "The glass conservatory opens in Volunteer Park", place: "Volunteer Park",
+     scene: "An orchid with a long pink TONGUE licks the new glass roof of the Volunteer Park Conservatory."}
+  - {year: 1912, peg: tongue, confidence: high, source: "WP: Statue of Chief Seattle (13 November)",
+     event: "James Wehn's statue of Chief Seattle is unveiled at Tilikum Place", place: "Tilikum Place",
+     scene: "The flag drops at Tilikum Place, and a bronze chief with a frozen TONGUE lifts his hand to greet the city."}
+  - {year: 1914, peg: tower, confidence: high, source: "WP: Smith Tower; HistoryLink 7934 (4 July)",
+     event: "The Smith Tower opens, the tallest building in the West", place: "Smith Tower",
+     scene: "A typewriter king types so many floors that his white TOWER at Yesler Way is the tallest in the West."}
+  - {year: 1914, peg: tower, confidence: high, source: "WP: Cornish College of the Arts",
+     event: "Nellie Cornish founds her music school", place: "Capitol Hill",
+     scene: "Nellie Cornish stacks pianos on Capitol Hill into a TOWER, and a pupil practises on each floor."}
+  - {year: 1915, peg: doll, confidence: medium, source: "HistoryLink 20493; a search summary gives next year",
+     event: "A larger Pantages Theatre opens in Seattle", place: "Third and University, Seattle",
+     scene: "Pantages throws away his small DOLL house and opens a giant one full of live acrobats at Third and University."}
+  - {year: 1916, peg: dish, confidence: high, source: "HistoryLink 23456 (8 January)",
+     event: "The Coliseum, a palace built only for films, opens", place: "Fifth and Pike, Seattle",
+     scene: "A film reel spins like a silver DISH at Fifth and Pike, and Seattle's first movie palace goes dark."}
+  - {year: 1918, peg: dove, confidence: high, source: "HistoryLink 20493 (7 January)",
+     event: "The Pantages Theatre opens in Tacoma", place: "Broadway, Tacoma",
+     scene: "A magician at Tacoma's new Pantages pulls a DOVE from his hat, and it circles the painted glass ceiling."}
+  # economy
+  - {year: 1889, peg: fob, confidence: high, source: "Seattle Times timeline (21 September)",
+     event: "Business men found a savings association to rebuild the city, later Washington Mutual", place: "Seattle",
+     scene: "A banker pawns his gold FOB after the fire and lends the coins to Seattle's home builders: Washington Mutual is born."}
+  - {year: 1889, peg: fob, confidence: high, source: "WP: Seattle Construction and Drydock Company (19 December)",
+     event: "The Moran brothers incorporate the shipyard that rises from their burnt shop", place: "Yesler's Wharf",
+     scene: "Robert Moran digs his watch FOB out of the ashes at Yesler's Wharf and signs the papers of a shipyard with it."}
+  - {year: 1890, peg: bees, confidence: high, source: "WP: The Bon Marché; Seattle Times timeline differs",
+     event: "Edward and Josephine Nordhoff open the Bon Marché", place: "First and Cedar, Seattle",
+     scene: "Josephine Nordhoff sells honey from her own BEES at First and Cedar, and the shop grows into the Bon Marché."}
+  - {year: 1890, peg: bees, confidence: high, source: "Seattle Times timeline",
+     event: "Frederick & Nelson opens for business", place: "Seattle",
+     scene: "Two furniture men, Frederick and Nelson, sell a chair stuffed with BEES, and the buyers come back for more."}
+  - {year: 1890, peg: bees, confidence: high, source: "Seattle Times timeline",
+     event: "George Bartell buys his first drugstore", place: "Jackson Street, Seattle",
+     scene: "George Bartell puts BEES in a jar on the counter as his first medicine, and a drugstore chain starts."}
+  - {year: 1890, peg: bees, confidence: high, source: "Historic Everett chronology; WP: Everett (19 November)",
+     event: "Henry Hewitt and Charles Colby form the Everett Land Company", place: "Port Gardner Bay",
+     scene: "Hewitt and Colby release BEES on empty Port Gardner Bay to mark out the lots of the Everett Land Company."}
+  - {year: 1890, peg: bees, confidence: medium, source: "HistoryLink 8744; search summary of smelter history",
+     event: "William Rust takes over Tacoma's smelter and starts it up", place: "Ruston, Tacoma",
+     scene: "William Rust smokes BEES out of an idle works beside Commencement Bay and pours the first lead."}
+  - {year: 1891, peg: boot, confidence: high, source: "UW King County Snapshots timeline",
+     event: "Coal companies bring Black miners from Missouri to break strikes at Franklin and Newcastle", place: "Franklin and Newcastle",
+     scene: "Mine owners kick strikers out with one BOOT and march Black miners from Missouri in behind the other."}
+  - {year: 1892, peg: piano, confidence: high, source: "Historic Everett chronology (29 June)",
+     event: "The Lowell mill makes Everett's first paper", place: "Lowell, Everett",
+     scene: "The Lowell mill rolls a PIANO flat between its cylinders, and the first sheet of paper comes out."}
+  - {year: 1892, peg: piano, confidence: high, source: "WP: History of the Japanese in Seattle (December)",
+     event: "Masajiro Furuya opens his shop, later a Japanese business empire", place: "Seattle",
+     scene: "Masajiro Furuya uses a PIANO as his shop counter: rice on the black keys, new suits on the white."}
+  - {year: 1893, peg: palm, confidence: medium, source: "HistoryLink 2975; WP: Georgetown gives a year earlier",
+     event: "Georgetown's brewers merge as the Seattle Brewing and Malting Company, maker of Rainier Beer", place: "Georgetown",
+     scene: "Rival Georgetown brewers spit on their hands, press PALM to PALM, and pour one beer together: Rainier."}
+  - {year: 1893, peg: palm, confidence: high, source: "HistoryLink 20874 (9 December)",
+     event: "The Panic closes its first Seattle bank", place: "Seattle",
+     scene: "A saver holds out an empty PALM at the locked door of Seattle's Security Savings Bank."}
+  - {year: 1894, peg: bear, confidence: high, source: "HistoryLink 7397; Historic Everett chronology (24 October)",
+     event: "The whaleback steamer City of Everett is launched", place: "Everett",
+     scene: "A BEAR pushes a round steel ship into Port Gardner Bay with its shoulder: the City of Everett floats."}
+  - {year: 1896, peg: peach, confidence: high, source: "UW King County Snapshots; Seattle Magazine (31 August)",
+     event: "The Miike Maru opens a regular steamship line from Japan to Seattle", place: "Schwabacher's Wharf",
+     scene: "A Japanese steamer throws a PEACH to the crowd at Schwabacher's Wharf, and trade with Yokohama starts."}
+  - {year: 1896, peg: peach, confidence: high, source: "Seattle Times timeline (10 August)",
+     event: "Alden Blethen buys The Seattle Times", place: "Seattle",
+     scene: "Colonel Blethen squeezes a PEACH over a dying newspaper, prints with the juice, and calls it his Times."}
+  - {year: 1897, peg: pig, confidence: high, source: "HistoryLink 23578; WP: History of Seattle (17 July)",
+     event: "The Portland docks with a ton of gold and starts Seattle's Klondike boom", place: "Schwabacher's Wharf",
+     scene: "A golden PIG that weighs a ton walks down the Portland's gangplank, and all Seattle runs after it to the Klondike."}
+  - {year: 1898, peg: beehive, confidence: high, source: "WP: Timeline of Seattle; UW King County Snapshots",
+     event: "A federal assay office opens to weigh the miners' gold", place: "First Hill",
+     scene: "Miners pour gold dust on a First Hill scale, and it buzzes like a BEEHIVE while the government counts the honey."}
+  - {year: 1899, peg: pipe, confidence: high, source: "HistoryLink 3587 (6 September)",
+     event: "The first cans of Carnation milk are filled at Kent", place: "Kent",
+     scene: "Milk runs down a steel PIPE from the Kent cows and drips thick and sweet into the first Carnation can."}
+  - {year: 1900, peg: sauce, confidence: high, source: "HistoryLink 20531; HistoryLink 20749 (January to March)",
+     event: "Stone and Webster's Seattle Electric Company takes over the city's streetcar lines", place: "Seattle",
+     scene: "Stone and Webster cover every small streetcar line with the same SAUCE and eat them as one company."}
+  - {year: 1900, peg: sauce, confidence: high, source: "WP: Weyerhaeuser",
+     event: "Frederick Weyerhaeuser and partners found their timber company in Tacoma", place: "Tacoma",
+     scene: "Frederick Weyerhaeuser pours SAUCE over a forest as big as a state and serves it from a Tacoma office."}
+  - {year: 1901, peg: soda, confidence: high, source: "WP: Nordstrom; Seattle Times timeline",
+     event: "John Nordstrom and Carl Wallin open a shoe shop", place: "Pike Street, Seattle",
+     scene: "John Nordstrom spends his Klondike gold, fills a shoe with SODA, and sells the first pair to a dry customer."}
+  - {year: 1901, peg: soda, confidence: high, source: "Historic Everett chronology; WP: Everett (11 February)",
+     event: "The Everett Herald becomes the city's daily paper", place: "Everett",
+     scene: "A newsboy shakes a SODA bottle on Hewitt Avenue, and black ink sprays out the first daily Everett Herald."}
+  - {year: 1902, peg: sun, confidence: medium, source: "HistoryLink 8274; WP: Port Blakely gives next year",
+     event: "The Hall Brothers move their shipyard to Eagle Harbor, and the town becomes Winslow", place: "Winslow, Bainbridge Island",
+     scene: "The Hall Brothers tow their yard to Eagle Harbor by the light of a low SUN and name the place Winslow."}
+  - {year: 1903, peg: sumo, confidence: medium, source: "HistoryLink 21225 (8 April); 11265 and WP: 1902",
+     event: "Weyerhaeuser opens its first Washington sawmill, at Everett",
+     place: "Port Gardner Bay, Everett",
+     scene: "A SUMO wrestler in a Weyerhaeuser belt stamps on the Everett shore, and the company's first big saw starts to turn."}
+  - {year: 1903, peg: sumo, confidence: high, source: "HistoryLink 23081; Olympic College: Yama Project",
+     event: "Skinner and Eddy buy the great Port Blakely mill", place: "Port Blakely, Bainbridge Island",
+     scene: "Skinner and Eddy, two SUMO wrestlers of business, push the Campbells out of the Port Blakely mill."}
+  - {year: 1903, peg: sumo, confidence: high, source: "Dorpat: The Denny Hotel; Archives West summary (May)",
+     event: "The long-empty Denny Hotel opens as the Washington, with Roosevelt as first guest", place: "Denny Hill",
+     scene: "Theodore Roosevelt bows like a SUMO wrestler on top of Denny Hill and pushes open a hotel that stood empty for years."}
+  - {year: 1904, peg: sewer, confidence: high, source: "UW King County Snapshots timeline (7 October)",
+     event: "The Moran yard launches the battleship Nebraska", place: "Moran shipyard, Seattle",
+     scene: "The battleship Nebraska slides out of Moran's yard like a rat from a SEWER, and Elliott Bay jumps."}
+  - {year: 1904, peg: sewer, confidence: high, source: "WP: Alaska Building",
+     event: "The Alaska Building, Seattle's first skyscraper, is complete", place: "Second and Cherry, Seattle",
+     scene: "A steel frame grows out of a SEWER at Second and Cherry, floor on floor, until it is Seattle's first skyscraper."}
+  - {year: 1904, peg: sewer, confidence: high, source: "WP: History of the Japanese in Seattle",
+     event: "The Maneki restaurant opens in a building like a Japanese castle", place: "Chinatown-International District",
+     scene: "A lucky cat waves from a SEWER in Japantown, and guests follow it into the paper castle of Maneki."}
+  - {year: 1905, peg: seal, confidence: high, source: "HistoryLink 8744",
+     event: "The Guggenheims' ASARCO buys the Tacoma smelter", place: "Ruston, Tacoma",
+     scene: "A SEAL with a copper coat dives into Tacoma's lead furnace and comes out with ASARCO stamped on its chest."}
+  - {year: 1905, peg: seal, confidence: high, source: "Seattle Times timeline (11 February)",
+     event: "William Pigott founds Seattle Car Manufacturing, later PACCAR", place: "West Seattle",
+     scene: "William Pigott trains a SEAL to balance a log on its nose, then builds railway cars to do it."}
+  - {year: 1907, peg: ski, confidence: high, source: "HistoryLink 22784; WP: Pike Place Market (17 August)",
+     event: "Pike Place Market opens for farmers to sell from their wagons", place: "Pike Place Market",
+     scene: "A farmer slides down Pike Place on a SKI with a load of cheap onions, and the market opens in the rush."}
+  - {year: 1907, peg: ski, confidence: high, source: "WP: Pike Place Market (30 November)",
+     event: "The Main Arcade gives the market its first roof", place: "Pike Place Market",
+     scene: "Wet farmers lay one long SKI across two posts, hang a roof on it, and the Main Arcade opens."}
+  - {year: 1907, peg: ski, confidence: high, source: "HistoryLink 22784; Seattle Times timeline (28 August)",
+     event: "Jim Casey starts a messenger service, later UPS, in a saloon basement", place: "Pioneer Square",
+     scene: "Young Jim Casey straps on one SKI under a Pioneer Square saloon and delivers his first parcel: UPS."}
+  - {year: 1907, peg: ski, confidence: high, source: "WP: Tacoma (May)",
+     event: "IWW smelter workers strike in Tacoma and lose", place: "Ruston, Tacoma",
+     scene: "Smelter men in Tacoma cross two SKI poles over the gate and strike for more pay, all summer, for nothing."}
+  - {year: 1908, peg: sofa, confidence: high, source: "HistoryLink 7905; HistoryLink 688",
+     event: "William Pigott moves his railway car works to Renton", place: "Renton",
+     scene: "William Pigott puts a SOFA on railway wheels, rides it to Renton, and builds his car factory where it stops."}
+  - {year: 1908, peg: sofa, confidence: high, source: "HistoryLink 1041",
+     event: "A company starts to build a business district on the old university land", place: "Metropolitan Tract, Seattle",
+     scene: "A developer pulls a SOFA under the old university columns downtown, sits on the land, and covers it with offices."}
+  - {year: 1909, peg: soap, confidence: high, source: "HistoryLink 22488 (30 May)",
+     event: "The Sorrento Hotel opens on First Hill", place: "First Hill",
+     scene: "A bellboy lays one small Italian SOAP on each pillow, and the Sorrento Hotel opens on First Hill."}
+  - {year: 1909, peg: soap, confidence: high, source: "HistoryLink 23579 (19 February)",
+     event: "The Teamsters' Seattle local receives its charter", place: "Seattle",
+     scene: "Hundreds of wagon drivers wash horse dirt off with one SOAP and shake clean hands on Local 174."}
+  - {year: 1909, peg: soap, confidence: high, source: "HistoryLink 8965 (1 June)",
+     event: "The Alaska-Yukon-Pacific Exposition opens on the university campus", place: "University of Washington",
+     scene: "President Taft presses a key far away, and the Geyser Basin blows SOAP bubbles over the first crowd at the fair."}
+  - {year: 1909, peg: soap, confidence: high, source: "HistoryLink 23027 (July)",
+     event: "The national woman suffrage convention meets in Seattle", place: "Seattle",
+     scene: "Suffragists at the Seattle convention stand on a SOAP box and wash the word men off the ballot."}
+  - {year: 1909, peg: soap, confidence: high, source: "HistoryLink 21105 (30 September)",
+     event: "President Taft visits the fair", place: "University of Washington",
+     scene: "Big President Taft slips on a SOAP at the fair and needs half the Arctic Brotherhood to lift him."}
+  - {year: 1910, peg: dice, confidence: high, source: "WP: Port of Seattle",
+     event: "Tacoma starts to build the state's first city-owned dock", place: "Municipal Dock, Tacoma",
+     scene: "Tacoma's mayor throws DICE against the railway for a strip of waterfront and wins the city its own dock."}
+  - {year: 1910, peg: dice, confidence: high, source: "WP: History of the Japanese in Seattle",
+     event: "The Panama Hotel is built with a Japanese bathhouse in its basement", place: "Main Street, Seattle",
+     scene: "Wooden DICE float in the hot bath under the new Panama Hotel, and a tired Japanese labourer reads his luck in them."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "WP: Port of Seattle (5 September)",
+     event: "County voters create the public Port of Seattle", place: "Seattle waterfront",
+     scene: "Voters roll up the harbour's sleeve and ink an anchor TATTOO: this waterfront belongs to the public."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "HistoryLink 3927 (1 June)",
+     event: "Fisher Flouring Mills opens on Harbor Island", place: "Harbor Island",
+     scene: "A miller on new Harbor Island presses a wheat-ear TATTOO in white flour onto every sack: Fisher's."}
+  - {year: 1912, peg: tongue, confidence: high, source: "HistoryLink 23288 (25 April)",
+     event: "The steamship Alameda rams Colman Dock", place: "Colman Dock",
+     scene: "The steamer Alameda sticks its iron TONGUE right through Colman Dock and licks a sternwheeler to the bottom."}
+  - {year: 1913, peg: tomb, confidence: high, source: "WP: Port of Seattle; Seattle Times timeline (27 December)",
+     event: "The auto ferry Leschi starts to cross Lake Washington", place: "Leschi",
+     scene: "A floating TOMB swallows cars at Leschi and, by a miracle, lets them out alive on the Bellevue shore."}
+  - {year: 1913, peg: tomb, confidence: high, source: "WP: Port of Seattle (28 October)",
+     event: "The Port loads the first cargo at Bell Street", place: "Bell Street Pier, Seattle",
+     scene: "Dockers at Bell Street load a pharaoh's TOMB as the Port's first cargo, with the walls still wet."}
+  - {year: 1913, peg: tomb, confidence: high, source: "HistoryLink 23579 (14 June)",
+     event: "The Teamsters strike against the city's team owners", place: "Seattle",
+     scene: "Teamsters roll a stone over the door of Globe Transfer like a TOMB and sit down in front of it."}
+  - {year: 1914, peg: tower, confidence: high, source: "WP: Port of Seattle",
+     event: "Fishermen's Terminal is complete on Salmon Bay", place: "Salmon Bay",
+     scene: "Salmon boats tie up round a TOWER of wet nets on Salmon Bay: the fleet has a home."}
+  - {year: 1915, peg: doll, confidence: medium, source: "WP: Everett; Historic Everett chronology differs",
+     event: "Weyerhaeuser's giant Mill B opens on the Snohomish River", place: "Everett",
+     scene: "Mill B cuts logs so fast that one tree in at the river end comes out as a wooden DOLL."}
+  - {year: 1916, peg: dish, confidence: high, source: "HistoryLink 23081 (17 January)",
+     event: "Skinner and Eddy start to build their shipyard on the waterfront", place: "Seattle waterfront",
+     scene: "Skinner and Eddy drop a steel DISH in the mud of the Seattle waterfront, and it floats: their first hull."}
+  - {year: 1916, peg: dish, confidence: high, source: "HistoryLink 5369 (15 June)",
+     event: "William Boeing flies his first airplane from Lake Union", place: "Lake Union",
+     scene: "William Boeing lifts off Lake Union in a seaplane with a DISH for each float."}
+  - {year: 1916, peg: dish, confidence: high, source: "HistoryLink 22763 (15 July)",
+     event: "William Boeing incorporates Pacific Aero Products", place: "Lake Union",
+     scene: "William Boeing serves his partners an airplane on a silver DISH and signs Pacific Aero Products beside it."}
+  - {year: 1916, peg: dish, confidence: high, source: "Seattle Times timeline; UW longshore history (June)",
+     event: "Longshoremen strike all summer on the waterfront and lose", place: "Seattle waterfront",
+     scene: "Longshoremen smash every DISH of cargo on Seattle's piers, but strikebreakers sweep up and work on."}
+  - {year: 1916, peg: dish, confidence: high, source: "WP: Everett (May)",
+     event: "Shingle weavers strike at Everett's mills", place: "Everett",
+     scene: "Shingle weavers with missing fingers hold out an empty DISH at the Everett mill gate and refuse to saw."}
+  - {year: 1916, peg: dish, confidence: high, source: "WP: Seattle Construction and Drydock Company (July)",
+     event: "William Todd of New York buys the old Moran shipyard", place: "Seattle waterfront",
+     scene: "William Todd of New York lifts the lid off a silver DISH and eats the old Moran shipyard whole."}
+  - {year: 1917, peg: dog, confidence: high, source: "HistoryLink 5369; Seattle Times timeline (9 May)",
+     event: "Pacific Aero Products becomes the Boeing Airplane Company", place: "Duwamish River",
+     scene: "A DOG in goggles chews the old name off the hangar door and barks the new one: Boeing."}
+  - {year: 1917, peg: dog, confidence: high, source: "UW Streetcar essay (summer)",
+     event: "Streetcar men strike for sixteen days and win a union and shorter hours", place: "Seattle",
+     scene: "A DOG lies on the rails for sixteen days and no Seattle streetcar moves until the men get their union."}
+  - {year: 1917, peg: dog, confidence: high, source: "HistoryLink 20493 (21 December)",
+     event: "The Russian freighter Shilka arrives with a Bolshevik crew and starts a scare", place: "Elliott Bay",
+     scene: "A big red DOG jumps off the Shilka in Elliott Bay, and Seattle locks its doors against revolution."}
+  - {year: 1918, peg: dove, confidence: high, source: "WP: Everett (13 July)",
+     event: "Voters create the Port of Everett", place: "Everett",
+     scene: "A DOVE drops a ballot on Everett's waterfront, and the docks pass from the mill men to the public."}
+  - {year: 1918, peg: dove, confidence: high, source: "HistoryLink 20323 (5 November)",
+     event: "Voters create the Port of Tacoma", place: "Commencement Bay, Tacoma",
+     scene: "A DOVE lands on the Tacoma mudflats with a twig, and voters say: dry land, build a port here."}
+  - {year: 1918, peg: dove, confidence: high, source: "WP: Tacoma (17 June)",
+     event: "Two rival papers merge as The News Tribune", place: "Tacoma",
+     scene: "A DOVE makes peace between the Tacoma News and the Tacoma Tribune and folds them into one paper."}
+  - {year: 1918, peg: dove, confidence: high, source: "WP: Frederick & Nelson (3 September)",
+     event: "Frederick & Nelson opens its great store at Fifth and Pine", place: "Fifth and Pine, Seattle",
+     scene: "A doorman at Fifth and Pine frees a DOVE, and it flies up all the floors of the new Frederick & Nelson."}
+  # society
+  - {year: 1890, peg: bees, confidence: high, source: "HistoryLink 20531 (24 May)",
+     event: "Seattle's first professional baseball game", place: "Madison Park",
+     scene: "A pitcher at Madison Park throws a hive of BEES by mistake, and the first professional batter runs all the bases."}
+  - {year: 1890, peg: bees, confidence: high, source: "UW King County Snapshots timeline",
+     event: "Settlement on William Grose's land in East Madison starts Seattle's Black Central District", place: "East Madison, Seattle",
+     scene: "William Grose divides his East Madison farm like honeycomb, and Black families move in like BEES to new cells."}
+  - {year: 1890, peg: bees, confidence: high, source: "UW Pioneering Medicine exhibit",
+     event: "A typhoid epidemic strikes Seattle", place: "Seattle",
+     scene: "BEES drink from Seattle's dirty wells, and each house they visit goes down with typhoid."}
+  - {year: 1891, peg: boot, confidence: high, source: "WP: Seattle Public Library (8 April)",
+     event: "The Seattle Public Library opens a reading room", place: "Pioneer Square",
+     scene: "A logger leaves his muddy BOOT at the door, tiptoes in, and becomes the first reader of Seattle's library."}
+  - {year: 1891, peg: boot, confidence: high, source: "WP: Seattle Pacific University; HistoryLink 3414",
+     event: "Free Methodists found Seattle Seminary, now Seattle Pacific University", place: "Queen Anne Hill",
+     scene: "A Methodist farmer drops seed from his BOOT below Queen Anne Hill, and a seminary for missionaries grows."}
+  - {year: 1891, peg: boot, confidence: high, source: "Historic Everett chronology (9 September)",
+     event: "The Swalwells sell riverside lots, and a land rush starts the town of Everett", place: "Hewitt Avenue, Everett",
+     scene: "Buyers mark their Everett lots with one BOOT in the mud, and William Swalwell sells the ground under it."}
+  - {year: 1891, peg: boot, confidence: high, source: "WP: Washington State Historical Society",
+     event: "The Washington State Historical Society is founded in Tacoma", place: "Tacoma",
+     scene: "A pioneer in Tacoma puts his old trail BOOT in a glass case, and the State Historical Society has its first relic."}
+  - {year: 1893, peg: palm, confidence: high, source: "WP: West Seattle (7 March)",
+     event: "An arsonist burns the Duwamish village of Herring's House", place: "West Seattle",
+     scene: "A white man lights the cedar houses of Herring's House, and a burnt PALM print stays on the last door."}
+  - {year: 1894, peg: bear, confidence: high, source: "HistoryLink 22784 (24 August)",
+     event: "Fire in the Franklin mine kills thirty-seven, the county's worst coal disaster", place: "Franklin",
+     scene: "Smoke rolls down the Franklin mine like a black BEAR and smothers thirty-seven miners in the tunnel."}
+  - {year: 1895, peg: bell, confidence: high, source: "Seattle Times timeline (4 September); HistoryLink 1041",
+     event: "The University of Washington moves from downtown to its present campus", place: "Denny Hall, University of Washington",
+     scene: "Students carry the old university BELL out of downtown and hang it in Denny Hall for the first class."}
+  - {year: 1896, peg: peach, confidence: high, source: "HistoryLink 2493 (31 May)",
+     event: "Princess Angeline, daughter of Chief Seattle, dies in her shack", place: "Western Avenue, Seattle",
+     scene: "Old Princess Angeline leaves her last PEACH on the step of her Western Avenue shack and sails away in a canoe coffin."}
+  - {year: 1898, peg: beehive, confidence: high, source: "WP: Stadium High School (11 October)",
+     event: "Fire guts Tacoma's unfinished castle hotel", place: "Stadium District, Tacoma",
+     scene: "A BEEHIVE in the empty tower smokes, flames follow, and Tacoma's castle hotel burns before its first guest."}
+  - {year: 1898, peg: beehive, confidence: high, source: "WP: Seattle University; Seattle Times timeline",
+     event: "The Jesuit school takes the name Seattle College", place: "Broadway and Madison, Seattle",
+     scene: "A Jesuit puts a BEEHIVE in a black cap and gown at Broadway and Madison and names it Seattle College."}
+  - {year: 1899, peg: pipe, confidence: high, source: "WP: Woodland Park Zoo; Seattle Times timeline (28 December)",
+     event: "The city buys Woodland Park and its small zoo from the Phinney family", place: "Woodland Park",
+     scene: "Seattle trades a PIPE of tobacco for Guy Phinney's estate, and his bears and deer come with it."}
+  - {year: 1899, peg: pipe, confidence: high, source: "HistoryLink 20189; HistoryLink 22535 (25 November)",
+     event: "Wyatt Earp comes to Seattle to open a gambling house", place: "Pioneer Square",
+     scene: "Wyatt Earp taps his PIPE out on a green table in Pioneer Square and deals the first card."}
+  - {year: 1900, peg: sauce, confidence: high, source: "HistoryLink 23030; WP: Tacoma (4 July)",
+     event: "A crowded streetcar falls into a Tacoma ravine and kills forty-three", place: "Delin Street, Tacoma",
+     scene: "The rails at Tacoma are slick as SAUCE, and the holiday streetcar slides off the trestle into the gulch."}
+  - {year: 1900, peg: sauce, confidence: high, source: "HistoryLink 3188 (10 July)",
+     event: "James Moore buys the land that he sells as Capitol Hill", place: "Capitol Hill",
+     scene: "James Moore pours a ring of SAUCE round a stump field, buys all inside it, and sells it as Capitol Hill."}
+  - {year: 1901, peg: soda, confidence: high, source: "HistoryLink 161; HistoryLink 23429 (25 June)",
+     event: "John Considine kills the former police chief William Meredith in a drugstore gunfight", place: "G. O. Guy drugstore, Pioneer Square",
+     scene: "John Considine and Chief Meredith fight at Guy's SODA fountain, and Meredith falls dead in the broken glass."}
+  - {year: 1901, peg: soda, confidence: high, source: "WP: Seattle Public Library (1 January)",
+     event: "Fire destroys the library in the Yesler mansion", place: "Yesler mansion, Seattle",
+     scene: "Readers throw SODA at the flames in the Yesler mansion, but almost every library book burns."}
+  - {year: 1901, peg: soda, confidence: high, source: "UW Pioneering Medicine exhibit",
+     event: "A smallpox epidemic starts in Seattle", place: "Seattle",
+     scene: "SODA bubbles rise on the skin of one sailor in Seattle, and by winter the whole city has smallpox."}
+  - {year: 1902, peg: sun, confidence: high, source: "WP: Broadway High School; HistoryLink 3188",
+     event: "Seattle opens its first real high school, later Broadway High", place: "Broadway, Capitol Hill",
+     scene: "The SUN sits in the front row on Broadway for the first lesson in Seattle's first high school building."}
+  - {year: 1902, peg: sun, confidence: high, source: "HistoryLink 22784 (1 October)",
+     event: "An explosion at the Lawson mine kills eleven", place: "Black Diamond",
+     scene: "A SUN explodes under the ground at the Lawson mine, and eleven miners never see the real one again."}
+  - {year: 1902, peg: sun, confidence: high, source: "WP: History of the Japanese in Seattle (July)",
+     event: "The Seattle Japanese Language School opens", place: "Seattle",
+     scene: "A teacher paints the SUN as one word on the board, and Seattle's Japanese Language School reads it aloud."}
+  - {year: 1903, peg: sumo, confidence: high, source: "HistoryLink 1124 (16 November)",
+     event: "The city adopts John Olmsted's plan for parks joined by boulevards", place: "Seattle",
+     scene: "John Olmsted ties a green belt round a SUMO wrestler's waist, and the city adopts it as parks and boulevards."}
+  - {year: 1903, peg: sumo, confidence: high, source: "HistoryLink 23429; HistoryLink 23475 (20 November)",
+     event: "Chief Joseph watches a university football game and speaks in Seattle", place: "Seattle",
+     scene: "Chief Joseph sees grown men push each other like SUMO wrestlers and asks Seattle to give him back his valley."}
+  - {year: 1905, peg: seal, confidence: high, source: "WP: Point Defiance Park",
+     event: "Roosevelt signs the act that gives Tacoma full title to Point Defiance", place: "Point Defiance Park, Tacoma",
+     scene: "A SEAL swims off Point Defiance with the deed from President Roosevelt in its mouth: the park is Tacoma's."}
+  - {year: 1905, peg: seal, confidence: disputed, source: "WP zoo page: 1905; HistoryLink 23005: animals 1891",
+     event: "Point Defiance Zoo opens in Tacoma", place: "Point Defiance Zoo, Tacoma",
+     scene: "A SEAL waddles into a pen at Point Defiance, claps for fish, and Tacoma has a zoo."}
+  - {year: 1905, peg: seal, confidence: high, source: "Historic Everett chronology (1 July)",
+     event: "Everett's Carnegie Library opens", place: "Oakes Avenue, Everett",
+     scene: "A SEAL stamps the first library card with its wet nose at Everett's new Carnegie Library."}
+  - {year: 1906, peg: sushi, confidence: high, source: "WP: Stadium High School (10 September)",
+     event: "The burnt castle opens as Tacoma High School", place: "Stadium District, Tacoma",
+     scene: "Pupils unroll SUSHI for lunch in the burnt castle at Tacoma: the hotel is now their high school."}
+  - {year: 1906, peg: sushi, confidence: high, source: "WP: Seattle Public Library (19 December)",
+     event: "The Carnegie-funded Central Library opens", place: "Fourth Avenue, Seattle",
+     scene: "Andrew Carnegie lays books like SUSHI on marble shelves at Fourth Avenue, one of every kind for everyone."}
+  - {year: 1906, peg: sushi, confidence: high, source: "HistoryLink 23114 (14 November)",
+     event: "A flood throws the White River into a new bed, away from Auburn", place: "Auburn",
+     scene: "The White River wraps logs and barns like SUSHI at Auburn, rolls over, and wakes in another bed."}
+  - {year: 1906, peg: sushi, confidence: high, source: "HistoryLink 23114 (18 November)",
+     event: "The steamer Dix sinks off Alki and drowns about forty people", place: "Alki Point",
+     scene: "The schooner Jeanie slices the little steamer Dix like SUSHI off Alki, and it sinks in minutes."}
+  - {year: 1906, peg: sushi, confidence: high, source: "UW King County Snapshots timeline",
+     event: "The Mountaineers club is founded in Seattle", place: "Seattle",
+     scene: "Climbers rope themselves together and eat SUSHI on a Seattle roof to start The Mountaineers."}
+  - {year: 1906, peg: sushi, confidence: medium, source: "1906 newspapers, via search summary (7 May)",
+     event: "George Mitchell shoots the sect leader Creffield on First Avenue", place: "First Avenue, Seattle",
+     scene: "Creffield, prophet of the Holy Rollers, looks at SUSHI in a First Avenue window, and Mitchell shoots him from behind."}
+  - {year: 1907, peg: ski, confidence: high, source: "WP: Luna Park; Log House Museum summary (27 June)",
+     event: "Luna Park opens on piles over the water at Duwamish Head", place: "Duwamish Head",
+     scene: "The roller coaster at Luna Park is one long SKI that shoots riders out over Elliott Bay."}
+  - {year: 1907, peg: ski, confidence: high, source: "WP: Tacoma",
+     event: "Tacoma's parks get a government of their own", place: "Tacoma",
+     scene: "A park keeper with one SKI slides away from Tacoma City Hall with all the parks on his back."}
+  - {year: 1907, peg: ski, confidence: high, source: "Olympic College: Yama Project (April)",
+     event: "The Port Blakely mill burns down", place: "Port Blakely, Bainbridge Island",
+     scene: "Mill hands at Port Blakely escape down a sawdust hill on a SKI while the giant mill burns."}
+  - {year: 1907, peg: ski, confidence: high, source: "UW Pioneering Medicine exhibit (October)",
+     event: "Bubonic plague appears in Seattle, and the city hunts rats", place: "Seattle waterfront",
+     scene: "A plague rat rides a SKI down a ship's rope to the Seattle docks, and the rat hunters wait below."}
+  - {year: 1908, peg: sofa, confidence: high, source: "WP: Timeline of Seattle; Historic Everett chronology (May)",
+     event: "The Great White Fleet visits Seattle", place: "Elliott Bay",
+     scene: "Families drag a SOFA onto every Seattle hill to watch the Great White Fleet steam into Elliott Bay."}
+  - {year: 1908, peg: sofa, confidence: high, source: "UW King County Snapshots timeline",
+     event: "Artists found the village of Beaux Arts on Lake Washington", place: "Beaux Arts Village",
+     scene: "A painter puts a carved SOFA under the firs beside Lake Washington and calls the clearing Beaux Arts Village."}
+  - {year: 1909, peg: soap, confidence: high, source: "UW Pioneering Medicine exhibit",
+     event: "Typhoid from bad water sickens hundreds of visitors to the fair", place: "University of Washington",
+     scene: "Fairgoers drink from a tap with no SOAP near it, and hundreds fall sick with typhoid."}
+  - {year: 1909, peg: soap, confidence: high, source: "WP: Fort Lawton (5 October)",
+     event: "The Black soldiers of the 25th Infantry arrive at Fort Lawton", place: "Fort Lawton",
+     scene: "Black soldiers from the Philippines rub Fort Lawton's brass with SOAP until all Magnolia shines."}
+  - {year: 1909, peg: soap, confidence: high, source: "HistoryLink 3414",
+     event: "Queen Anne High School opens on top of the hill", place: "Queen Anne Hill",
+     scene: "A pupil drops his SOAP at Queen Anne High School, and it slides all the way down the hill to downtown."}
+  - {year: 1909, peg: soap, confidence: high, source: "WP: Everett; Historic Everett chronology (2 August)",
+     event: "A fire burns Everett's courthouse and a dozen business buildings", place: "Everett",
+     scene: "Everett's firemen find only SOAP suds in the hose, and the courthouse burns to the walls."}
+  - {year: 1910, peg: dice, confidence: high, source: "HistoryLink 5127 (1 March)",
+     event: "The Wellington avalanche sweeps two trains away and kills ninety-six", place: "Wellington",
+     scene: "A mountain throws two trains like DICE into the gorge at Wellington, and ninety-six people die in the snow."}
+  - {year: 1910, peg: dice, confidence: high, source: "HistoryLink 22784 (6 November)",
+     event: "An explosion at the Lawson mine kills sixteen men", place: "Black Diamond",
+     scene: "Sixteen miners throw DICE with death at the Lawson mine, and the blast blows the table out of the shaft."}
+  - {year: 1910, peg: dice, confidence: high, source: "HistoryLink 5070 (10 July)",
+     event: "Tacoma's Stadium Bowl opens in Old Woman's Gulch", place: "Stadium District, Tacoma",
+     scene: "A giant cuts the seats of Stadium Bowl like the steps of a square DICE cup and fills it with cheering Tacoma."}
+  - {year: 1910, peg: dice, confidence: high, source: "WP: Seattle Public Library (summer)",
+     event: "Carnegie branches open at Green Lake, West Seattle and the University District", place: "Green Lake",
+     scene: "Andrew Carnegie throws three DICE, and a brick library lands at Green Lake, West Seattle and the university."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "HistoryLink 22763 (17 July)",
+     event: "Seattle holds its first Golden Potlatch festival", place: "Seattle",
+     scene: "A clown with a Klondike nugget TATTOO lands from the gold ship and opens the first Golden Potlatch."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "HistoryLink 23114; HistoryLink 688 (19 November)",
+     event: "A dam fails on the Cedar River and floods Renton", place: "Renton",
+     scene: "Renton people climb the hill with the flood line inked on their legs like a TATTOO as the Cedar River takes the town."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "WP: Green Lake",
+     event: "The city lowers Green Lake to make parkland, and Ravenna Creek dries up", place: "Green Lake",
+     scene: "Green Lake shrinks away from its TATTOO of old shoreline, and children play on the new grass."}
+  - {year: 1912, peg: tongue, confidence: high, source: "WP: Franklin High School (September)",
+     event: "Franklin High School opens above the Rainier Valley", place: "Mount Baker, Seattle",
+     scene: "A pupil touches Benjamin Franklin's key with his TONGUE, gets a shock, and Franklin High School opens."}
+  - {year: 1913, peg: tomb, confidence: high, source: "UW King County Snapshots timeline",
+     event: "Black citizens found the Seattle branch of the NAACP", place: "Seattle",
+     scene: "Black citizens push the lid off a TOMB marked Rights and found Seattle's NAACP."}
+  - {year: 1913, peg: tomb, confidence: high, source: "UW King County Snapshots; WP: Dugdale Field",
+     event: "Dugdale Field opens for baseball in the Rainier Valley", place: "Rainier Avenue",
+     scene: "Fat Daniel Dugdale digs a double-deck TOMB for visiting teams and calls it a ballpark."}
+  - {year: 1914, peg: tower, confidence: high, source: "WP: Ballard, Seattle",
+     event: "The canal builders remove Salmon Bay Charlie, the last man of the Shilshole village", place: "Salmon Bay",
+     scene: "A lock TOWER rises on Salmon Bay, and its shadow pushes old Hwelchteed out of the last Shilshole house."}
+  - {year: 1914, peg: tower, confidence: high, source: "HistoryLink 3475 (30 July)",
+     event: "The giant Grand Trunk Pacific Dock burns on the waterfront", place: "Grand Trunk Dock, Seattle",
+     scene: "The tall TOWER of the Grand Trunk Dock burns like a match and falls into Elliott Bay."}
+  - {year: 1914, peg: tower, confidence: high, source: "WP: Lincoln High School (Tacoma) (31 August)",
+     event: "Lincoln High School opens in Tacoma", place: "Lincoln High School, Tacoma",
+     scene: "So many pupils climb the brick TOWER of Tacoma's Lincoln High that the principal opens the doors early."}
+  - {year: 1915, peg: doll, confidence: high, source: "HistoryLink 22784 (16 November)",
+     event: "A mine explosion kills thirty-one men and ruins the town of Ravensdale", place: "Ravensdale",
+     scene: "A child's DOLL waits at the pit head in Ravensdale, but thirty-one fathers do not come up."}
+  - {year: 1915, peg: doll, confidence: high, source: "HistoryLink 23030 (30 May)",
+     event: "A powder barge blows up in Elliott Bay, and a German saboteur is sought", place: "Elliott Bay",
+     scene: "A German agent hides a fuse in a DOLL on a barge, and the blast breaks windows all over downtown Seattle."}
+  - {year: 1916, peg: dish, confidence: high, source: "HistoryLink 3681 (31 January to 2 February)",
+     event: "The Big Snow buries Seattle and Everett", place: "Seattle",
+     scene: "The Big Snow fills Seattle's streets level like white rice in a DISH, and people tunnel out of their doors."}
+  - {year: 1917, peg: dog, confidence: high, source: "UW King County Snapshots timeline",
+     event: "Black women open the Phyllis Wheatley YWCA", place: "Central District",
+     scene: "A guide DOG leads young Black women, shut out of white rooms, to their own YWCA in the Central District."}
+  - {year: 1918, peg: dove, confidence: high, source: "HistoryLink 20300; UW Pioneering Medicine exhibit (October)",
+     event: "Influenza hits Seattle, and the city bans public gatherings", place: "Seattle",
+     scene: "A sick DOVE coughs over the naval camp, falls on Seattle, and theatres, schools and churches shut."}
+  - {year: 1918, peg: dove, confidence: high, source: "HistoryLink 2054; HistoryLink 23419 (11 November)",
+     event: "Crowds ignore the flu mask law and fill Seattle's streets for the Armistice", place: "Seattle",
+     scene: "A DOVE rips the gauze mask off its beak and screams peace over Seattle's dancing streets."}
+  - {year: 1918, peg: dove, confidence: high, source: "HistoryLink 20497; WP: Cedar River (23 December)",
+     event: "The Boxley Burst: the leaking Cedar reservoir bursts a hillside and destroys Edgewick", place: "Edgewick",
+     scene: "A DOVE warns Edgewick two days before Christmas; the hill bursts, the town floats off, and nobody dies."}
+world_refs:
+  - {year: 1889, event: "Great Seattle Fire", cell: north_america_society_1800_1945}
+  - {year: 1893, event: "Great Northern Railway reaches Seattle", cell: north_america_economy_1800_1945}
+  - {year: 1916, event: "Everett massacre", cell: north_america_society_1800_1945}
+  - {year: 1917, event: "Seattle Metropolitans win the Stanley Cup", cell: north_america_society_1800_1945}
+out_refs:
+  - {year: 1889, event: "Washington becomes a state", reason: "state event"}
+  - {year: 1894, event: "Great Northern strike stops trains in the Northwest", reason: "national railway strike"}
+  - {year: 1904, event: "Steamer Clallam sinks after leaving Seattle and Tacoma", reason: "outside the area (Strait of Juan de Fuca)"}
+  - {year: 1910, event: "Washington women win the vote", reason: "state law"}
+  - {year: 1911, event: "Port District Act", reason: "state law; the vote that made the Port is a card"}
+  - {year: 1912, event: "Mark Matthews becomes national moderator of the Presbyterians", reason: "national church office"}
+  - {year: 1917, event: "Army builds Camp Lewis on land that Tacoma voters bought", reason: "outside the area"}
+  - {year: 1918, event: "Influenza at Camp Lewis", reason: "outside the area"}
