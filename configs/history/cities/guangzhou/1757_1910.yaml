@@ -1,0 +1,946 @@
+# City: Guangzhou x 1757 to 1910 (the one-port trade, the hong merchants and the Thirteen Factories, the great fires,
+# the first missions and hospitals, the two Opium Wars in the city, the Red Turban siege, Shamian, the cathedral, the
+# Chen Clan Academy, the academies and new schools, the mint, the Bund, the railways, the waterworks, the risings).
+# DRAFT 2026-12-22.
+# Area: all eleven districts of the modern city (Yuexiu, Liwan with Xiguan, the factories and Shamian, Haizhu/Honam,
+# Tianhe, Baiyun, Huangpu with Whampoa and Changzhou, Panyu, Nansha, Huadu, Conghua, Zengcheng). Foshan, Macau,
+# Hong Kong, Lintin and the Humen (Dongguan) forts are OUT.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject").
+# Acts of the Liangguang viceroys for the province are OUT; their buildings and works in the city are IN.
+# World-grid events -> world_refs. Dates: memory pass + web check (42 searches; no unauthorised book copies).
+# Main sources: wikipedia.org (single articles, zh: 廣州歷史), archive.org public-domain books (Morse, Hunter, Gray,
+# Dennys, Wylie, Noyes, Century of Protestant Missions, Customs Decennial Report, Directory and Chronicle).
+# Edges: the one-port order (1757) is a world_ref; the New Army rising (1910) is here; Huanghuagang is in 1911_1948.
+# A building or line -> its opening; a phase -> its start.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1759, peg: elbow, confidence: high, source: "Morse, Chronicles V (1759)",
+     event: "The Chinese scribe who wrote James Flint's petition is beheaded at the Viceroy's palace",
+     place: "Viceroy's palace, New City",
+     scene: "The executioner's ELBOW drives the sword down at the Viceroy's palace and beheads the scribe who wrote Flint's petition."}
+  - {year: 1760, peg: cheese, confidence: high, source: "Morse, Chronicles V, App. AK; WP: Thirteen Factories",
+     event: "The Viceroy's new rules bind the foreign traders at Canton to security merchants and to the trading season",
+     place: "Thirteen Factories, Liwan",
+     scene: "The Viceroy's CHEESE rolls across the factory doors with rules cut in its rind, and it locks each trader in with a security merchant."}
+  - {year: 1765, peg: jelly, confidence: medium, source: "Morse, Chronicles V (1765-7)",
+     event: "HMS Argo refuses the customs measurement at Whampoa, trade stops, and her captain gives way",
+     place: "Whampoa anchorage, Huangpu",
+     scene: "A wobbling JELLY measures HMS Argo from mast to mast at Whampoa, after her captain's long refusal has stopped the whole trade."}
+  - {year: 1780, peg: vase, confidence: high, source: "Morse, Chronicles II (14 Dec 1780)",
+     event: "A French sailor is strangled for the murder of a Portuguese, the first European executed here for killing a European",
+     place: "Canton execution ground, Yuexiu",
+     scene: "A VASE with a narrow neck closes round the French sailor's throat and strangles him for the dead Portuguese."}
+  - {year: 1784, peg: fairy, confidence: high, source: "Morse, Chronicles II; WP: Lady Hughes Affair",
+     event: "A salute from the Lady Hughes kills two boatmen, and Canton stops all trade until the gunner is given up and strangled",
+     place: "Whampoa and the factories",
+     scene: "A FAIRY lights the Lady Hughes's salute gun, two boatmen fall, and she drags the gunner to Canton's strangler."}
+  - {year: 1785, peg: waffle, confidence: medium, source: "Morse, Chronicles II (season 1785)",
+     event: "A sailor of the Earl of Chesterfield is beaten to death in a fight on Dane's Island at Whampoa",
+     place: "Dane's Island (Changzhou), Huangpu",
+     scene: "A red-hot WAFFLE iron beats an English sailor to death in the Sunday brawl on Dane's Island."}
+  - {year: 1793, peg: palm, confidence: high, source: "Anderson, British Embassy to China 1795, ch. 25",
+     event: "Lord Macartney's embassy stays on the river bank opposite the city and keeps Christmas at the English factory",
+     place: "Honam bank and the English factory",
+     scene: "Lord Macartney hangs Christmas candles on a PALM at the English factory, his embassy's comfort after the long road from Beijing."}
+  - {year: 1807, peg: ski, confidence: high, source: "Morse, Chronicles III (1807)",
+     event: "Chinese judges try the sailors of the Neptune in the English factory for the death of a townsman",
+     place: "English factory, Liwan",
+     scene: "One SKI points down a row of Neptune sailors in the English factory hall until the seven judges stop it at the guilty man."}
+  - {year: 1817, peg: dog, confidence: high, source: "Morse, Chronicles III (Jan 1817)",
+     event: "Lord Amherst's embassy, turned away at Beijing, lodges in the Honam Temple and gets the Emperor's letter",
+     place: "Honam (Haizhuang) Temple, Haizhu",
+     scene: "A DOG carries the Emperor's letter into the Honam Temple and drops it on Lord Amherst's camp bed."}
+  - {year: 1821, peg: ant, confidence: high, source: "Morse, Chronicles IV, ch. 78 and App. X",
+     event: "Francis Terranova, a sailor of the American ship Emily, is strangled for the death of a boat woman",
+     place: "Canton execution ground, Yuexiu",
+     scene: "A giant ANT locks its jaws on sailor Terranova's neck at the execution ground, because a boat woman fell dead beside the Emily."}
+  - {year: 1830, peg: mouse, confidence: high, source: "Hunter, Fan Kwae (Apr 1830); Morse IV",
+     event: "Mrs Baynes, wife of the English chief, breaks the ban on foreign women and lives in the factory",
+     place: "English factory, Liwan",
+     scene: "A MOUSE in a London bonnet slips past the guards, and Mrs Baynes's forbidden home in the English factory begins."}
+  - {year: 1831, peg: moth, confidence: medium, source: "Morse, Chronicles IV (May 1831)",
+     event: "The Governor breaks into the English factory, uproots its garden and demolishes its new quay",
+     place: "English factory garden, Liwan",
+     scene: "A MOTH as big as a sail chews up the English factory's garden and quay on the Governor's order."}
+  - {year: 1833, peg: mummy, confidence: high, source: "Morse, Chronicles IV (1833)",
+     event: "James Innes sets the customs house on fire with rockets to get a coolie punished",
+     place: "Customs house by the factories, Liwan",
+     scene: "James Innes wraps a MUMMY in rockets and hurls it through the customs house window, and the building burns."}
+  - {year: 1834, peg: hammer, confidence: high, source: "WP: William Napier, 9th Lord Napier; Hunter",
+     event: "Soldiers surround the English factory and its servants leave, until sick Lord Napier gives up Canton",
+     place: "English factory, Liwan",
+     scene: "A HAMMER nails up the English factory's doors while soldiers ring it, until feverish Lord Napier crawls out and leaves."}
+  - {year: 1838, peg: movie, confidence: medium, source: "Hunter, Fan Kwae (Dec 1838)",
+     event: "A plan to execute an opium dealer in front of the factories starts a riot in the Square",
+     place: "Factory Square, Liwan",
+     scene: "A MOVIE crew sets up a gallows for an opium dealer in Factory Square, and foreigners smash it and start a riot."}
+  - {year: 1839, peg: map, confidence: high, source: "Hunter, Fan Kwae (26 Feb 1839); Lockhart",
+     event: "An opium dealer is strangled in front of the American factory, and the consuls take down their flags",
+     place: "Factory Square, Liwan",
+     scene: "A rolled MAP is twisted round an opium dealer's neck before the American factory, and the consuls haul down their flags."}
+  - {year: 1839, peg: map, confidence: high, source: "Hunter, Fan Kwae (Mar-May 1839)",
+     event: "Commissioner Lin shuts the foreigners in the factories for six weeks, until they promise all their opium",
+     place: "Thirteen Factories, Liwan",
+     scene: "Commissioner Lin folds a huge MAP over the factories like a tent, and no foreigner gets out before the opium is promised."}
+  - {year: 1841, peg: radio, confidence: high, source: "WP: Second Battle of Chuenpi",
+     event: "British troops storm the Dajiao fort on the west bank of the river mouth",
+     place: "Dajiao fort, Nansha",
+     scene: "A RADIO blares the attack order from a British boat, and marines storm through the walls of Dajiao fort."}
+  - {year: 1841, peg: radio, confidence: high, source: "WP: Battle of the Bogue",
+     event: "British ships take the forts on the Hengdang (Wangtong) islands and open the river to Canton",
+     place: "Shangxiahengdang islands, Nansha",
+     scene: "British sailors tune a RADIO to the Hengdang guns, turn the knob down to zero, and the island forts fall silent."}
+  - {year: 1841, peg: radio, confidence: high, source: "WP: Battle of First Bar",
+     event: "British steamers destroy the battery and the camp at First Bar below Whampoa",
+     place: "First Bar, Huangpu",
+     scene: "The steamer at First Bar catapults a burning RADIO into the Chinese battery, and the whole camp blows up."}
+  - {year: 1841, peg: radio, confidence: high, source: "WP: Battle of Whampoa",
+     event: "British sailors capture the hidden battery at the north-east end of Whampoa Island",
+     place: "Pazhou, Haizhu",
+     scene: "Static from a RADIO in the branches gives away the hidden guns on Whampoa Island, and sailors jump on them."}
+  - {year: 1841, peg: radio, confidence: high, source: "WP: Battle of Canton (March 1841)",
+     event: "The British take the river front of Canton, raise their flag on the factory and trade starts again",
+     place: "English factory, Liwan",
+     scene: "Sailors run a RADIO up the English factory's flagpole with the Union Jack, and it plays the reopening of trade."}
+  - {year: 1841, peg: radio, confidence: high, source: "WP: Battle of Canton (May 1841)",
+     event: "Gough's troops storm the four forts on the heights north of the city",
+     place: "Heights north of the city wall, Yuexiu",
+     scene: "General Gough uses the aerial of his RADIO as a ladder and climbs with his troops into the four hill forts."}
+  - {year: 1841, peg: radio, confidence: high, source: "WP: Sanyuanli incident; Sinica",
+     event: "The city pays six million dollars of ransom to be spared an assault",
+     place: "City wall, Yuexiu",
+     scene: "Hong merchants stuff six million silver dollars into a RADIO on the city wall, and it buys off the British assault."}
+  - {year: 1841, peg: radio, confidence: high, source: "WP: Sanyuanli incident",
+     event: "Villagers with spears and hoes surround British and Indian troops in the rain at Sanyuanli",
+     place: "Sanyuanli, Baiyun",
+     scene: "A soaked RADIO calls a hundred villages to Sanyuanli, and their hoes and spears close round the British troops."}
+  - {year: 1847, peg: rock, confidence: high, source: "WP: Expedition to Canton",
+     event: "A British force from Hong Kong seizes the river forts and lands at the factories",
+     place: "River front, Liwan",
+     scene: "A ROCK skips up the river from Hong Kong, knocks out fort after fort, and lands at Canton's factories."}
+  - {year: 1849, peg: rope, confidence: high, source: "London Gazette 21956; JAS False Edict (Dennys: 1848)",
+     event: "China refuses the British entry to the walled city, and triumphal arches rise to mark their exclusion",
+     place: "Great South Gate, Yuexiu",
+     scene: "A ROPE knots the Great South Gate shut against the British, and proud Canton builds triumphal arches over the knot."}
+  - {year: 1854, peg: lawyer, confidence: high, source: "WP zh: 廣州歷史; WP: Red Turban Rebellion",
+     event: "The Red Turban army of the Heaven and Earth Society starts its siege of the city",
+     place: "City walls, Yuexiu",
+     scene: "A LAWYER ties on a red turban, reads the charge against the Qing, and leads a hundred thousand rebels round Canton's walls."}
+  - {year: 1855, peg: lily, confidence: medium, source: "Gray, Walks in Canton",
+     event: "Viceroy Ye Mingchen executes Red Turban prisoners by the thousand on the city's execution ground",
+     place: "Execution ground by the river, Yuexiu",
+     scene: "A white LILY on the execution ground drinks the blood of thousands of Red Turbans and turns red to its tip."}
+  - {year: 1856, peg: leech, confidence: high, source: "WP: Battle of Canton (1856); Dennys",
+     event: "Seymour's ships bombard the Viceroy's yamen and break through the city wall",
+     place: "South city wall, Yuexiu",
+     scene: "A LEECH bites Canton's south wall for Admiral Seymour and swells until the stones burst and sailors run in."}
+  - {year: 1856, peg: leech, confidence: high, source: "WP: Battle of the Barrier Forts",
+     event: "American marines storm four forts on the river below the city",
+     place: "Barrier Forts, Pearl River",
+     scene: "American marines slap a LEECH on every gun of the Barrier Forts, and four garrisons are sucked out one by one."}
+  - {year: 1856, peg: leech, confidence: high, source: "WP: Thirteen Factories; Dennys",
+     event: "Fire destroys the Thirteen Factories for the last time",
+     place: "Thirteen Factories, Liwan",
+     scene: "A LEECH full of lamp oil crawls through the Thirteen Factories, catches fire, and leaves only ash where the traders lived."}
+  - {year: 1858, peg: wolf, confidence: high, source: "WP: Battle of Canton (1857)",
+     event: "British sailors catch Viceroy Ye Mingchen in the captured city and ship him to Calcutta",
+     place: "Old City, Yuexiu",
+     scene: "A WOLF sniffs out Viceroy Ye behind a yamen, grips him by the pigtail, and drags him to the ship for Calcutta."}
+  - {year: 1858, peg: wolf, confidence: medium, source: "WP: Battle of Canton (1857); WP zh: 廣州歷史",
+     event: "An Allied commission rules the occupied city through its governor, Bogui",
+     place: "Governor's yamen, Yuexiu",
+     scene: "A WOLF in a British cap sits on Governor Bogui's lap and stamps every order for the occupied city."}
+  - {year: 1858, peg: wolf, confidence: high, source: "WP zh: 廣州歷史",
+     event: "Guangdong militia attack the occupied city, and British guns drive them back",
+     place: "City walls, Yuexiu",
+     scene: "A howling militia WOLF leaps at Canton's wall by night, and British cannon on top blow it back to the hills."}
+  - {year: 1859, peg: elbow, confidence: high, source: "Gray, Walks in Canton; Dennys",
+     event: "The Tartar General's yamen, in use as the British hospital, burns down on Christmas Day",
+     place: "Tartar General's yamen, Yuexiu",
+     scene: "A soldier's ELBOW knocks a Christmas candle over, and the Tartar General's yamen burns with its British hospital."}
+  - {year: 1861, peg: jet, confidence: high, source: "Dennys, Treaty Ports; Directory 1915",
+     event: "The British and French troops leave the city after nearly four years",
+     place: "City walls, Yuexiu",
+     scene: "The last JET lifts off Canton's wall with the red and blue coats aboard, and the city is Chinese again."}
+  - {year: 1862, peg: chain, confidence: high, source: "Dennys, Treaty Ports",
+     event: "British officers start to drill the Tartar troops of the garrison",
+     place: "Garrison parade ground, Yuexiu",
+     scene: "A British officer jerks a long CHAIN tied to forty Tartar ankles, and the whole garrison learns to march in step."}
+  - {year: 1865, peg: jelly, confidence: medium, source: "Dennys, Treaty Ports",
+     event: "The British consulate moves into its new buildings on Shamian",
+     place: "Shamian, Liwan",
+     scene: "A tall JELLY in the shape of a consulate slides off its plate on to Shamian, and the British consul moves in."}
+  - {year: 1873, peg: comb, confidence: high, source: "WP: Shamian",
+     event: "The United States opens its consulate on Shamian",
+     place: "Shamian, Liwan",
+     scene: "A COMB with stars and stripes parts Shamian's trees, and the American consulate stands in the clean parting."}
+  - {year: 1883, peg: foam, confidence: high, source: "FRUS 1883; Papers Past; Directory 1915",
+     event: "A crowd burns sixteen foreign houses on Shamian after two killings of Chinese by foreigners",
+     place: "Shamian, Liwan",
+     scene: "Angry FOAM pours over the Shamian bridge, bursts into flame, and eats sixteen foreign houses after the killing of a Chinese."}
+  - {year: 1895, peg: bell, confidence: high, source: "WP: 1911 Revolution",
+     event: "The First Guangzhou Uprising is betrayed before it starts, and Lu Haodong dies for it",
+     place: "City centre, Yuexiu",
+     scene: "A BELL rings one day too early, the Qing police run to it, and Lu Haodong is dragged from under it to his death."}
+  - {year: 1900, peg: sauce, confidence: high, source: "WP: Shi Jianru",
+     event: "Shi Jianru sets off a mine behind the Governor's yamen, misses his man and is executed",
+     place: "Governor's yamen, Yuexiu",
+     scene: "Shi Jianru's tunnel of hot SAUCE explodes under the Governor's yamen, but only throws the Governor out of bed."}
+  - {year: 1903, peg: sumo, confidence: high, source: "WP: Heavenly Kingdom of the Great Mingshun",
+     event: "Hong Quanfu's plan to seize the city at New Year is found out and his secret offices are raided",
+     place: "City centre, Yuexiu",
+     scene: "A SUMO wrestler falls through the ceiling of Hong Quanfu's secret office at New Year, and lands on hidden rebel guns."}
+  - {year: 1908, peg: sofa, confidence: high, source: "Noyes, Light in the Land of Sinim; HKUST schina 49",
+     event: "Ten thousand women meet in the rain to protest over the Tatsu Maru, as the city boycotts Japan",
+     place: "Meeting hall, Canton",
+     scene: "Ten thousand women carry one long SOFA through Canton's rain, sit down on it, and swear off Japanese goods."}
+  - {year: 1909, peg: soap, confidence: high, source: "WP zh: 廣東諮議局",
+     event: "The Guangdong Provincial Assembly opens in a new domed hall outside the Great East Gate",
+     place: "Provincial Assembly hall, Yuexiu",
+     scene: "A bar of SOAP blows one big bubble outside the East Gate, and it hardens into the Provincial Assembly's dome."}
+  - {year: 1910, peg: dice, confidence: high, source: "WP zh: 庚戌新軍起義; WP: 1911 Revolution",
+     event: "The New Army rises at Yantang under Ni Yingdian, who is shot after a parley",
+     place: "Yantang barracks, Tianhe",
+     scene: "Ni Yingdian rolls the DICE at Yantang barracks, the New Army rises with him, and the last throw is his death."}
+  # science
+  - {year: 1838, peg: movie, confidence: high, source: "Century of Prot. Missions; Wylie",
+     event: "The Medical Missionary Society in China is founded at a public meeting in Canton",
+     place: "Thirteen Factories, Liwan",
+     scene: "A MOVIE of cured eyes plays to the merchants in the factories, and before the end they found the Medical Missionary Society."}
+  - {year: 1842, peg: rhino, confidence: high, source: "Wylie, Memorials",
+     event: "Peter Parker opens his eye hospital again after the war",
+     place: "Hog Lane, Liwan",
+     scene: "Peter Parker cuts a cataract from a RHINO's eye in Hog Lane, and the post-war queue forms behind it."}
+  - {year: 1848, peg: reef, confidence: high, source: "Report of Kum-le-fau hospital 1848-49; Lockhart",
+     event: "Benjamin Hobson opens a hospital and dispensary at Jinlibu in the western suburb",
+     place: "Jinlibu (Kum-le-fau), Liwan",
+     scene: "Doctor Hobson moors a coral REEF at Jinlibu, and each hole in it is a bed for a patient of his new hospital."}
+  - {year: 1855, peg: lily, confidence: medium, source: "WP Sun Yat-sen Mem. Hosp.; BDCC, search: 1855",
+     event: "John Kerr takes charge of the Canton Hospital, which he runs until the end of the century",
+     place: "Canton Hospital, Yuexiu",
+     scene: "John Kerr picks a LILY from Parker's desk, pins it on his own coat, and is head of the Canton Hospital."}
+  - {year: 1866, peg: judge, confidence: high, source: "Gray, Walks in Canton; WP Sun Yat-sen Mem. Hosp.",
+     event: "The Canton Hospital opens again at Yanzi Street on the river, with the first Western medical school",
+     place: "Yanzi Street, Yuexiu",
+     scene: "A JUDGE bangs his gavel on Yanzi Street, and the Canton Hospital rises there with a class of medical students."}
+  - {year: 1871, peg: cat, confidence: high, source: "Gray, Walks in Canton",
+     event: "Chinese merchants open the Aiyu charity dispensary in the western suburb",
+     place: "Seventeenth ward, Liwan",
+     scene: "A lucky CAT waves its paw over the counter of the Aiyu dispensary, and free medicine drops out for the poor of Xiguan."}
+  - {year: 1874, peg: car, confidence: medium, source: "Cambridge MAS: Chang Chih-tung in Canton",
+     event: "The Canton Arsenal starts to make guns and powder",
+     place: "Outside the south wall, Yuexiu",
+     scene: "The first CAR off the line at the Canton Arsenal has cannon for wheels and runs on gunpowder."}
+  - {year: 1876, peg: cage, confidence: medium, source: "Cambridge MAS: Chang Chih-tung in Canton",
+     event: "The Canton Arsenal takes over the British docks at Whampoa",
+     place: "Changzhou Island, Huangpu",
+     scene: "A CAGE drops over the British docks at Whampoa, and the Canton Arsenal turns the key and owns them."}
+  - {year: 1879, peg: cowboy, confidence: high, source: "Noyes, Light in the Land of Sinim",
+     event: "Two women of the True Light Seminary join the hospital's medical class",
+     place: "Canton Hospital, Yuexiu",
+     scene: "A COWBOY lassoes the all-male medical class open, and two women from True Light ride in to study."}
+  - {year: 1883, peg: foam, confidence: high, source: "Directory and Chronicle 1915",
+     event: "An overland telegraph line joins Canton to Kowloon",
+     place: "Canton telegraph office",
+     scene: "Canton's first telegraph wire to Kowloon froths with FOAM, and each bubble pops as a dot or a dash."}
+  - {year: 1884, peg: fairy, confidence: high, source: "Directory and Chronicle 1915",
+     event: "A second telegraph line joins Canton to Longzhou on the Tonkin frontier",
+     place: "Canton telegraph office",
+     scene: "A FAIRY runs along a wire from Canton to the Tonkin frontier in one night and knots it at Longzhou."}
+  - {year: 1886, peg: fish, confidence: high, source: "WP: Sun Yat-sen Memorial Hospital",
+     event: "Sun Yat-sen enters the medical school of the Canton Hospital",
+     place: "Canton Hospital, Yuexiu",
+     scene: "Student Sun Yat-sen slits open a FISH on his first day at the Canton Hospital, and a small republic flag falls out."}
+  - {year: 1888, peg: fife, confidence: medium, source: "Sohu 133124671 (electric light in Canton)",
+     event: "Electric lamps light the Viceroy's yamen, the first in the city",
+     place: "Viceroy's yamen, Yuexiu",
+     scene: "Viceroy Zhang Zhidong blows a FIFE wired to a dynamo, and each note lights a lamp in his yamen."}
+  - {year: 1889, peg: fob, confidence: medium, source: "Huxiu: history of the Changdi",
+     event: "The first part of the stone Bund is finished at Tianzi Wharf",
+     place: "Tianzi Wharf, Yuexiu",
+     scene: "Zhang Zhidong drops his watch FOB on the mud at Tianzi Wharf, and it unfolds as the Bund's first stone bank."}
+  - {year: 1898, peg: beehive, confidence: high, source: "WP: John G. Kerr Refuge for the Insane",
+     event: "Kerr's Refuge for the Insane admits its first patient, the first mental hospital in China",
+     place: "Fangcun (Fong Tsuen), Liwan",
+     scene: "Doctor Kerr leads a chained man out of a buzzing BEEHIVE at Fangcun into China's first quiet ward for the insane."}
+  - {year: 1901, peg: soda, confidence: medium, source: "hkintexts search: China Light and Power",
+     event: "A new company takes on a power plant to sell electric light in the city",
+     place: "Power plant, Canton",
+     scene: "Canton's new power company fills its boiler with SODA, shakes it, and the fizz lights the shop signs outside the wall."}
+  - {year: 1902, peg: sun, confidence: high, source: "WP: Lingnan University (Guangzhou)",
+     event: "Mary Fulton's medical college for women, the later Hackett College, is dedicated",
+     place: "Xiguan, Liwan",
+     scene: "Doctor Mary Fulton hangs the SUN in a Xiguan lecture room, and China's first women's medical college opens in its light."}
+  - {year: 1903, peg: sumo, confidence: high, source: "Directory and Chronicle 1915",
+     event: "The first railway runs from the river opposite the city to Foshan",
+     place: "Shiweitang station, Liwan",
+     scene: "A SUMO wrestler pushes the first train out of Shiweitang with his belly, and it rolls all the way to Foshan."}
+  - {year: 1904, peg: sewer, confidence: high, source: "Directory and Chronicle 1915; Sinica",
+     event: "The railway from Canton reaches Sanshui on the West River",
+     place: "Shiweitang station, Liwan",
+     scene: "A train plunges through a SEWER from Shiweitang and pops up at Sanshui, so Canton meets the West River."}
+  - {year: 1904, peg: sewer, confidence: medium, source: "Search: 珠江长堤 1904 南堤",
+     event: "Work starts on the south Bund, the first long part of the river road",
+     place: "South Bund (Nandi), Yuexiu",
+     scene: "Workers lay a SEWER pipe along the river, press it flat with rollers, and the south Bund road lies on top."}
+  - {year: 1905, peg: seal, confidence: high, source: "WP zh: 廣州市自來水公司",
+     event: "A company is founded to give the city its first piped water",
+     place: "Canton",
+     scene: "A SEAL balances a dripping tap on its nose before the merchants, and they found the city's first water company."}
+  - {year: 1907, peg: ski, confidence: high, source: "Directory and Chronicle 1915",
+     event: "The first section of the Canton-Hankow railway opens, from Huangsha to Jiangcun",
+     place: "Huangsha station, Liwan",
+     scene: "A steam engine on one SKI slides out of Huangsha, and the Hankow railway has its first miles to Jiangcun."}
+  - {year: 1907, peg: ski, confidence: high, source: "WP: Lingnan University (Guangzhou)",
+     event: "The Christian College's medical department becomes the University Medical School under Josiah McCracken",
+     place: "Canton",
+     scene: "Josiah McCracken straps a broken SKI to a skeleton as a splint, and his University Medical School has its first lesson."}
+  - {year: 1908, peg: sofa, confidence: high, source: "Encyclopaedia Sinica 1917",
+     event: "The waterworks start to supply the city from Zengbu",
+     place: "Zengbu, Liwan",
+     scene: "A man in Xiguan squeezes his SOFA like a sponge, and clear piped water from Zengbu fills the bath."}
+  - {year: 1910, peg: dice, confidence: high, source: "WP zh: 廣九鐵路",
+     event: "The first Chinese section of the Kowloon railway opens, from Dashatou to Xiancun",
+     place: "Dashatou station, Yuexiu",
+     scene: "A pair of DICE for wheels rattles the first train out of Dashatou on the Kowloon line, and it stops at Xiancun."}
+  # religion
+  - {year: 1777, peg: cake, confidence: medium, source: "Gray, Walks in Canton (41st year of Qianlong)",
+     event: "The Guangxiao Monastery is repaired",
+     place: "Guangxiao Temple, Yuexiu",
+     scene: "Monks plaster the cracks of Guangxiao Monastery with CAKE and icing, and the old halls stand smooth again."}
+  - {year: 1777, peg: cake, confidence: medium, source: "Gray, Walks in Canton (41st year of Qianlong)",
+     event: "An envoy of the Qianlong Emperor prays for him at the temple of Wenchang, god of learning",
+     place: "Wenchang temple, Yuexiu",
+     scene: "Qianlong's envoy sets a CAKE before Wenchang's pen and scroll, bows, and makes the Emperor's prayer for him."}
+  - {year: 1830, peg: mouse, confidence: high, source: "Century of Protestant Missions",
+     event: "Elijah Bridgman, the first American missionary in China, lands at Canton",
+     place: "American factory, Liwan",
+     scene: "A MOUSE with a Bible under its arm scurries off the ship behind Bridgman, and America's mission to China starts."}
+  - {year: 1834, peg: hammer, confidence: high, source: "Century of Protestant Missions",
+     event: "Robert Morrison, the first Protestant missionary in China, dies at Canton",
+     place: "Danish hong, Liwan",
+     scene: "A HAMMER taps the last nail into Robert Morrison's coffin in the factories, on top of his Chinese Bible."}
+  - {year: 1835, peg: mill, confidence: high, source: "Century of Protestant Missions",
+     event: "Lockwood and Hanson start the mission of the American Episcopal Church in Canton",
+     place: "Thirteen Factories, Liwan",
+     scene: "Lockwood and Hanson set up a prayer MILL in the factories, and it grinds out the first Episcopal sermons in China."}
+  - {year: 1844, peg: warrior, confidence: high, source: "Wylie, Memorials (15 May 1844)",
+     event: "Issachar Roberts puts on Chinese clothes and opens a Chinese chapel in the city",
+     place: "Southern suburb, Yuexiu",
+     scene: "A WARRIOR swaps his armour for a Chinese gown, kicks open a shop door, and it is Issachar Roberts's chapel."}
+  - {year: 1846, peg: roach, confidence: disputed, source: "Dennys: 1846; Gray: 1847; zh WP: 1849-51",
+     event: "The hong merchants pay for a Hall of Five Hundred Arhats at the Hualin Temple",
+     place: "Hualin Temple, Liwan",
+     scene: "A ROACH scuttles through Hualin Temple's new hall and counts five hundred gilt arhats, each paid for by a hong merchant."}
+  - {year: 1848, peg: reef, confidence: medium, source: "WP: Timeline of Guangzhou",
+     event: "Canton becomes the seat of a Catholic apostolic vicariate",
+     place: "Canton",
+     scene: "A mitre washes up on a REEF in the Pearl River, and Canton is raised to a Catholic vicariate."}
+  - {year: 1856, peg: leech, confidence: high, source: "WP zh: 六榕寺; Gray",
+     event: "A typhoon throws down the finial of the Flower Pagoda",
+     place: "Liurong Temple, Yuexiu",
+     scene: "A LEECH sucks at the tip of the Flower Pagoda in the typhoon until the metal finial comes off and crashes down."}
+  - {year: 1861, peg: jet, confidence: high, source: "WP: Sacred Heart Cathedral (Guangzhou)",
+     event: "The French mission breaks ground for a cathedral on the site of the Viceroy's yamen",
+     place: "Yide Road, Yuexiu",
+     scene: "A JET crashes nose first into the ruined Viceroy's yamen, and French priests use the crater for their cathedral."}
+  - {year: 1862, peg: chain, confidence: high, source: "Amer. Presb. Mission Report 1890; Sinica",
+     event: "The First Presbyterian Church of Canton is organized with a dozen members",
+     place: "Canton",
+     scene: "Twelve Chinese Christians join hands in a CHAIN across a rented room, and it is Canton's First Presbyterian Church."}
+  - {year: 1863, peg: gem, confidence: high, source: "WP: Sacred Heart Cathedral (Guangzhou)",
+     event: "The foundation stones of the Sacred Heart Cathedral are laid",
+     place: "Yide Road, Yuexiu",
+     scene: "A priest lowers a GEM from Rome and a GEM from Jerusalem into the trench, and granite walls grow on them."}
+  - {year: 1864, peg: cherry, confidence: high, source: "Gray, Walks in Canton",
+     event: "Fire destroys the main hall of the Temple of the Five Immortals",
+     place: "Temple of the Five Immortals, Yuexiu",
+     scene: "A CHERRY of fire drops from an incense stick, and the hall of the Five Immortals burns round its five rams."}
+  - {year: 1865, peg: jelly, confidence: high, source: "WP: Shamian",
+     event: "Christ Church opens on Shamian for the British residents",
+     place: "Shamian, Liwan",
+     scene: "A vicar turns a JELLY mould over on Shamian's west end, lifts it, and Christ Church stands there, still shaking."}
+  - {year: 1869, peg: ship, confidence: high, source: "Amer. Presb. Mission Report 1890",
+     event: "A chapel opens at the Canton Hospital for the patients",
+     place: "Canton Hospital, Yuexiu",
+     scene: "A SHIP full of the sick docks in the hospital hall, its mast becomes a cross, and the patients have a chapel."}
+  - {year: 1870, peg: goose, confidence: high, source: "Gray, Walks in Canton",
+     event: "Scholars and gentry build a temple to the inventors of letters and of printing",
+     place: "Xiajiufu, Liwan",
+     scene: "A GOOSE pulls out its own quill and lays it on the new altar of the inventors of letters and printing."}
+  - {year: 1872, peg: coin, confidence: high, source: "Amer. Presb. Mission Report 1890",
+     event: "The Second Presbyterian Church, the hospital's own congregation, is organized",
+     place: "Canton Hospital, Yuexiu",
+     scene: "Twelve patients drop one COIN each into a bedpan, and the hospital's Second Presbyterian Church is founded."}
+  - {year: 1875, peg: eagle, confidence: high, source: "WP zh: 六榕寺",
+     event: "The repair of the Flower Pagoda is finished, with a new finial",
+     place: "Liurong Temple, Yuexiu",
+     scene: "An EAGLE sets a new finial on the Flower Pagoda with its claws, and the long repair is over."}
+  - {year: 1888, peg: fife, confidence: high, source: "WP: Sacred Heart Cathedral (Guangzhou)",
+     event: "The Sacred Heart Cathedral, all in granite with twin spires, is finished",
+     place: "Yide Road, Yuexiu",
+     scene: "A stonemason plays a FIFE to the two granite spires, and on the last note the Sacred Heart Cathedral is complete."}
+  - {year: 1892, peg: piano, confidence: high, source: "WP: Shamian",
+     event: "The French open the chapel of Our Lady of Lourdes on Shamian",
+     place: "Shamian, Liwan",
+     scene: "A PIANO rolls through the French gate of Shamian, its lid opens, and it holds the chapel of Our Lady of Lourdes."}
+  - {year: 1899, peg: pipe, confidence: high, source: "Century of Protestant Missions",
+     event: "The China Baptist Publication Society is organized and starts to print in a small room",
+     place: "Old City, Yuexiu",
+     scene: "A PIPE in a small city room puffs out printed tracts, not smoke, and it is the new Baptist press."}
+  - {year: 1900, peg: sauce, confidence: high, source: "WP zh: 六榕寺",
+     event: "The monk Tiechan of the Liurong Temple becomes head of the province's Buddhist clergy",
+     place: "Liurong Temple, Yuexiu",
+     scene: "A court envoy pours soy SAUCE over Tiechan's shaved head at Liurong Temple, and it dries as the clergy chief's cap."}
+  # arts
+  - {year: 1785, peg: waffle, confidence: medium, source: "MIT Visualizing Cultures: Canton Trade",
+     event: "Thomas and William Daniell sketch the factories for their later prints of the river front",
+     place: "Thirteen Factories, Liwan",
+     scene: "Thomas Daniell presses a WAFFLE iron on his paper, and the squares hold a sketch of each factory front."}
+  - {year: 1805, peg: seal, confidence: medium, source: "WP: Thirteen Factories (glass painting)",
+     event: "An export artist paints the factories and their flags on the back of a sheet of glass (approximate)",
+     place: "Thirteen Factories, Liwan",
+     scene: "A SEAL dips its whiskers in paint and draws the factory flags backwards on glass for a foreign buyer."}
+  - {year: 1829, peg: knob, confidence: high, source: "Elman, Xuehaitang paper",
+     event: "The Xuehaitang academy prints the Huang Qing Jingjie, a giant set of Qing classical studies",
+     place: "Yuexiu Hill, Yuexiu",
+     scene: "A scholar turns the brass KNOB of a press on Yuexiu Hill, and the Huang Qing Jingjie rolls out, book after book."}
+  - {year: 1830, peg: mouse, confidence: medium, source: "WP zh: 海山仙館",
+     event: "Pan Shicheng buys the old Lychee Garden, later his Haishan Xianguan villa (approximate)",
+     place: "Lychee Bay, Liwan",
+     scene: "A MOUSE trades one gold coin for the Lychee Garden, and Pan Shicheng fills its hole with lakes and pavilions."}
+  - {year: 1836, peg: match, confidence: high, source: "WP: Lam Qua",
+     event: "Lam Qua starts his portraits of Peter Parker's tumour patients",
+     place: "New China Street, Liwan",
+     scene: "Lam Qua strikes a MATCH to see the tumour better, and paints the first of Doctor Parker's patients by its light."}
+  - {year: 1844, peg: warrior, confidence: high, source: "WP zh: 錦綸會館",
+     event: "The Jinlun Guild Hall of the silk weavers is rebuilt",
+     place: "Jinlun Guild Hall, Liwan",
+     scene: "A WARRIOR of woven silk lifts the roof of the Jinlun Guild Hall, and the weavers rebuild the walls under it."}
+  - {year: 1855, peg: lily, confidence: medium, source: "CityU HK; Search: opera ban 1855-1871",
+     event: "Cantonese opera is banned, because Li Wenmao's actors fought as Red Turban rebels",
+     place: "Canton",
+     scene: "A singer in rebel costume opens his mouth on a Canton stage, and an official stuffs a LILY in it for the ban."}
+  - {year: 1871, peg: cat, confidence: high, source: "WP zh: 余蔭山房",
+     event: "The Yuyin Shanfang garden is finished at Nancun",
+     place: "Nancun, Panyu",
+     scene: "A CAT curls its tail round a tiny lake and a bridge at Nancun, and Yuyin Shanfang garden is complete."}
+  - {year: 1888, peg: fife, confidence: high, source: "WP zh: 陳家祠",
+     event: "The Chen clans of the province start to build their great ancestral hall",
+     place: "Chen Clan Academy, Liwan",
+     scene: "The Chen clans blow one FIFE in an empty field in Xiguan, and the first pillars of the Chen Clan Academy rise."}
+  - {year: 1889, peg: fob, confidence: medium, source: "Search: ifeng and ourchinastory on 八和會館",
+     event: "Cantonese opera actors open the Eight Harmony guild hall at Huangsha",
+     place: "Huangsha, Liwan",
+     scene: "Eight actors hook their costumes on one FOB at Huangsha, and it is the door key of the Eight Harmony guild hall."}
+  - {year: 1894, peg: bear, confidence: high, source: "WP zh: 陳家祠",
+     event: "The Chen Clan Academy is finished, thick with wood, stone and pottery carving",
+     place: "Chen Clan Academy, Liwan",
+     scene: "A BEAR carves the last roof figure of the Chen Clan Academy with its claws, and the great hall is finished."}
+  - {year: 1905, peg: seal, confidence: high, source: "HK Memory; WP: Journal of Current Pictorial",
+     event: "Pan Dawei and friends launch the Current Affairs Pictorial, the city's first picture magazine",
+     place: "Canton",
+     scene: "A SEAL slaps its inky flippers on paper, and out comes the first Current Affairs Pictorial, a cartoon against the Qing."}
+  # economy
+  - {year: 1760, peg: cheese, confidence: high, source: "Morse, Chronicles V (1760)",
+     event: "The export of raw and woven silk from Canton is forbidden for the year, because of its high price",
+     place: "Thirteen Factories, Liwan",
+     scene: "A wheel of CHEESE blocks the hatch of an Indiaman, and not one bale of silk gets out of Canton this year."}
+  - {year: 1761, peg: jet, confidence: high, source: "Morse, Chronicles V (1761)",
+     event: "Nicholas Skottowe brings a mission to the Viceroy to ask for better terms of trade",
+     place: "Viceroy's palace, New City",
+     scene: "A JET marked Royal George lands at the Viceroy's gate, and Captain Skottowe steps out to plead for better trade."}
+  - {year: 1771, peg: cat, confidence: high, source: "Morse, Chronicles V (1770-71); WP zh: 廣州十三行",
+     event: "The Viceroy dissolves the Cohong",
+     place: "Consoo House, Liwan",
+     scene: "The Viceroy's CAT claws the Cohong's contract to ribbons in the Consoo House, and each merchant trades alone again."}
+  - {year: 1774, peg: car, confidence: high, source: "Morse, Chronicles II",
+     event: "The hong merchant Seunqua fails, deep in debt to foreigners",
+     place: "Hong merchants' quarter, Liwan",
+     scene: "Seunqua's CAR runs out of silver outside his own hong, and foreign creditors strip off its wheels."}
+  - {year: 1776, peg: cage, confidence: high, source: "Cambridge: Empire of Impartiality",
+     event: "The bankrupt hong merchant Ni Hongwen is sentenced to exile in Xinjiang for his foreign debts",
+     place: "Hong merchants' quarter, Liwan",
+     scene: "A CAGE on wheels rolls away from Ni Hongwen's hong with him inside, bound for Xinjiang for his foreign debts."}
+  - {year: 1779, peg: cowboy, confidence: medium, source: "Morse II: 1779; morethannelson.com, search: Sept 1779",
+     event: "HMS Sea Horse brings Captain Panton to demand payment of the hong merchants' debts",
+     place: "Governor's yamen, Yuexiu",
+     scene: "Captain Panton jumps off HMS Sea Horse like a COWBOY and swings his rope for the hong merchants' unpaid debts."}
+  - {year: 1780, peg: vase, confidence: high, source: "Morse, Chronicles II",
+     event: "The hong merchants Yngshaw and Kewshaw are exiled to Ili, and the state sells their hongs",
+     place: "Hong merchants' quarter, Liwan",
+     scene: "Yngshaw and Kewshaw are packed in one tall VASE and posted to Ili, while clerks sell their hongs behind them."}
+  - {year: 1786, peg: fish, confidence: high, source: "Morse, Chronicles II",
+     event: "Samuel Shaw becomes the first American consul at Canton",
+     place: "American factory, Liwan",
+     scene: "Samuel Shaw nails a flying FISH over a factory door, and it is the sign of America's first consul in China."}
+  - {year: 1787, peg: fox, confidence: high, source: "Morse, Chronicles II",
+     event: "Daniel Beale, a Briton, stays in Canton to trade under the cover of Prussian consul",
+     place: "Thirteen Factories, Liwan",
+     scene: "Daniel Beale pulls a FOX skin marked Prussia over his British coat, and the Company cannot expel him from Canton."}
+  - {year: 1788, peg: fife, confidence: high, source: "Morse, Chronicles II (10 Jan 1788)",
+     event: "Puankhequa, the head of the hong merchants, dies",
+     place: "Honam, Haizhu",
+     scene: "Old Puankhequa plays one last note on his FIFE at Honam, and the whole Consoo loses its leader."}
+  - {year: 1789, peg: fob, confidence: high, source: "Morse, Chronicles III",
+     event: "The hong merchant Howqua of the Lin family runs away bankrupt",
+     place: "Hong merchants' quarter, Liwan",
+     scene: "The first Howqua drops his gold FOB on an empty counting table and runs off into the night, bankrupt."}
+  - {year: 1790, peg: bees, confidence: high, source: "Morse, Chronicles II",
+     event: "The hong merchant Eequa fails and is arrested for his debts to Parsi cotton traders",
+     place: "Hong merchants' quarter, Liwan",
+     scene: "BEES pour out of Eequa's unpaid cotton bales, chase him through the hongs, and drive him into the police cell."}
+  - {year: 1791, peg: boot, confidence: high, source: "Morse, Chronicles II (18 Oct 1791)",
+     event: "The French factory raises the new flag of the Revolution",
+     place: "French factory, Liwan",
+     scene: "A sans-culotte's BOOT kicks the white royal flag off the French factory's pole, and the tricolour goes up."}
+  - {year: 1793, peg: palm, confidence: high, source: "Morse, Chronicles III",
+     event: "Puiqua of the Wu family, the later great Howqua, becomes a security merchant",
+     place: "Hong merchants' quarter, Liwan",
+     scene: "Young Puiqua reads a fortune in his own PALM, signs his first ship's bond, and is on his way to be the great Howqua."}
+  - {year: 1793, peg: palm, confidence: high, source: "Morse, Chronicles II (18 July 1793)",
+     event: "Lightning burns the country ship King George on her way to Whampoa",
+     place: "Pearl River below Whampoa",
+     scene: "Lightning splits a PALM on the deck of the King George, and the ship burns to the water before Whampoa."}
+  - {year: 1796, peg: peach, confidence: high, source: "Morse, Chronicles II (27 Feb 1796)",
+     event: "The bankrupt hong merchant Shy Kinqua dies in prison after beatings",
+     place: "Canton prison, Yuexiu",
+     scene: "A jailer beats Shy Kinqua with a PEACH branch until his teeth fall out, and the bankrupt merchant dies in his cell."}
+  - {year: 1796, peg: peach, confidence: high, source: "Morse, Chronicles II (10 Apr 1796)",
+     event: "Munqua, the senior hong merchant, kills himself over his debts",
+     place: "Hong merchants' quarter, Liwan",
+     scene: "Munqua bites into a poisoned PEACH at his desk, and the senior hong merchant escapes his creditors for ever."}
+  - {year: 1801, peg: soda, confidence: medium, source: "WP zh: 廣州歷史",
+     event: "Foreign merchants form a first association to insure ships' cargoes in Canton",
+     place: "Thirteen Factories, Liwan",
+     scene: "Traders tie corked SODA bottles round a cargo in the factories, and their first insurance club promises it will float."}
+  - {year: 1805, peg: seal, confidence: medium, source: "WP zh: 廣州歷史",
+     event: "British merchants found the Canton Insurance Society, the first foreign insurance company in China",
+     place: "Thirteen Factories, Liwan",
+     scene: "A SEAL dives for a sunken cargo, slaps the bill on a factory desk, and the Canton Insurance Society pays."}
+  - {year: 1805, peg: seal, confidence: high, source: "Morse, Chronicles III (2 Dec 1805)",
+     event: "Krusenstern's Nadezhda, the first Russian ship here, comes to sell furs",
+     place: "Whampoa anchorage, Huangpu",
+     scene: "A SEAL from Kamchatka leaps off the Nadezhda at Whampoa, and Krusenstern sells its fur to the hong merchants."}
+  - {year: 1808, peg: sofa, confidence: medium, source: "Morse, Chronicles III (season 1807)",
+     event: "Puankhequa the second pays a huge sum for leave to retire from the hong trade",
+     place: "Honam, Haizhu",
+     scene: "Puankhequa stacks a hundred thousand taels on the Viceroy's desk, sinks into a SOFA, and never sells tea again."}
+  - {year: 1810, peg: dice, confidence: medium, source: "Morse, Chronicles III (Dec 1809-Jan 1810)",
+     event: "The hong merchants Gnewqua and Ponqua fail in the same winter",
+     place: "Hong merchants' quarter, Liwan",
+     scene: "Gnewqua and Ponqua throw DICE for their last chest of tea, and both hongs go bankrupt on snake eyes."}
+  - {year: 1812, peg: tongue, confidence: high, source: "Morse, Chronicles III (20 Dec 1812)",
+     event: "Mowqua, one of the two strongest hong merchants, dies",
+     place: "Hong merchants' quarter, Liwan",
+     scene: "Mowqua's TONGUE tastes one last cup of tea, goes cold, and Howqua is the only strong merchant left."}
+  - {year: 1815, peg: doll, confidence: medium, source: "Morse, Chronicles III (season 1814)",
+     event: "The officials call Puankhequa back from retirement to lead the hong merchants",
+     place: "Consoo House, Liwan",
+     scene: "Officials wind up a DOLL of old Puankhequa, push it back into the Consoo chair, and the hongs have a head again."}
+  - {year: 1818, peg: dove, confidence: high, source: "Hunter, Fan Kwae (26 Dec 1818)",
+     event: "Samuel Russell and Company, later the largest American house in China, is formed",
+     place: "American factory, Liwan",
+     scene: "A DOVE lands on Samuel Russell's new brass plate in the factories, with a sample of tea in its beak."}
+  - {year: 1820, peg: nose, confidence: high, source: "Morse, Chronicles III",
+     event: "Puankhequa the second, for years head of the hong merchants, dies",
+     place: "Honam, Haizhu",
+     scene: "Puankhequa's NOSE, which could price any tea by its smell, breathes in at Honam for the last time."}
+  - {year: 1823, peg: gnome, confidence: medium, source: "Morse, Chronicles IV",
+     event: "Conseequa, once a rich creditor of Americans, dies bankrupt",
+     place: "Hong merchants' quarter, Liwan",
+     scene: "A garden GNOME is the last thing in Conseequa's empty hong, and it sits on his coffin when he dies ruined."}
+  - {year: 1824, peg: hanger, confidence: high, source: "Hunter, Fan Kwae",
+     event: "Russell and Company starts under its lasting name",
+     place: "Swedish hong, Liwan",
+     scene: "Samuel Russell takes his old company's coat off its HANGER and puts up a new one marked Russell and Company."}
+  - {year: 1827, peg: ink, confidence: high, source: "WP: The Canton Register; Hunter",
+     event: "The Canton Register, one of the first English newspapers in China, comes out",
+     place: "Thirteen Factories, Liwan",
+     scene: "INK floods the Mathesons' office in the factories, and the first Canton Register is peeled off the wet floor."}
+  - {year: 1828, peg: knife, confidence: high, source: "Morse, Chronicles IV (10 May 1828)",
+     event: "The hong merchant Manhop is declared bankrupt",
+     place: "Hong merchants' quarter, Liwan",
+     scene: "A KNIFE slices Manhop's hong sign in two and shares the halves among his creditors."}
+  - {year: 1828, peg: knife, confidence: medium, source: "WP zh: 王老吉涼茶",
+     event: "Wang Zebang starts the Wong Lo Kat herbal tea (approximate)",
+     place: "Canton",
+     scene: "Wang Zebang chops bitter herbs with a kitchen KNIFE into one pot, and the first Wong Lo Kat tea cools fever."}
+  - {year: 1829, peg: knob, confidence: high, source: "Morse, Chronicles IV (1829)",
+     event: "The Company holds its ships outside the river to force a reform of fees and more hong merchants",
+     place: "River mouth, Nansha",
+     scene: "The Company turns a brass KNOB on the river mouth to shut, and no tea ship passes until Canton cuts its fees."}
+  - {year: 1831, peg: moth, confidence: high, source: "Morse, Chronicles IV (May 1831)",
+     event: "The hong merchant Wooyay dies in prison for his dealings with the English",
+     place: "Canton prison, Yuexiu",
+     scene: "A MOTH eats the last thread of merchant Wooyay's coat in his cell, and he dies there for the English trade."}
+  - {year: 1832, peg: moon, confidence: high, source: "Hunter, Fan Kwae; Morse IV",
+     event: "Jardine, Matheson and Company is founded in Canton",
+     place: "Creek factory, Liwan",
+     scene: "William Jardine and James Matheson shake hands across the MOON on the river, and their new firm owns the night's opium boats."}
+  - {year: 1832, peg: moon, confidence: high, source: "Hunter, Fan Kwae (13 Dec 1832)",
+     event: "The French flag flies in front of the factories again after thirty years",
+     place: "French factory, Liwan",
+     scene: "The MOON pulls the French flag up its pole in Factory Square like a tide, after thirty years of low water."}
+  - {year: 1834, peg: hammer, confidence: high, source: "Hunter, Fan Kwae (22 Mar 1834)",
+     event: "The Sarah leaves Whampoa for London with the first free-trade tea",
+     place: "Whampoa anchorage, Huangpu",
+     scene: "A HAMMER smashes the East India Company's padlock at Whampoa, and the Sarah sails for London with free-trade tea."}
+  - {year: 1835, peg: mill, confidence: high, source: "WP: Timeline of Guangzhou; Wylie",
+     event: "A second English newspaper, the Canton Press, starts",
+     place: "Thirteen Factories, Liwan",
+     scene: "A MILL in the factories grinds the rival Register's old news to pulp and turns out the first Canton Press."}
+  - {year: 1836, peg: match, confidence: medium, source: "WP zh: 廣州歷史 (c. 1836)",
+     event: "A Dane opens a coffee house by the factories, the first in the city (approximate)",
+     place: "Thirteen Factories, Liwan",
+     scene: "A Dane strikes a MATCH under a copper pot by the factories, and Canton smells its first coffee."}
+  - {year: 1840, peg: horse, confidence: high, source: "WP: Timeline of Guangzhou",
+     event: "The American trading house Augustine Heard and Company is formed",
+     place: "Thirteen Factories, Liwan",
+     scene: "Augustine Heard rides a HORSE into the factories, ties it to an empty desk, and his own trading house is open."}
+  - {year: 1843, peg: ram, confidence: high, source: "Hunter, Fan Kwae; WP: Howqua",
+     event: "Howqua, the richest of the hong merchants, dies at Honam",
+     place: "Honam, Haizhu",
+     scene: "A RAM of solid silver kneels at Honam, and Howqua, the richest merchant in the world, breathes his last on its back."}
+  - {year: 1843, peg: ram, confidence: medium, source: "WP zh: 廣州十三行 (27 July 1843)",
+     event: "British traders may deal with any Chinese merchant, and the hong monopoly ends",
+     place: "Consoo House, Liwan",
+     scene: "A RAM butts down the Consoo House door, and British traders run past it to buy from any shop in Canton."}
+  - {year: 1845, peg: railway, confidence: high, source: "Gwulo: Hongkong & Whampoa Dock Company",
+     event: "John Couper opens a granite dry dock at Whampoa for foreign ships",
+     place: "Changzhou Island, Huangpu",
+     scene: "John Couper lays a RAILWAY down into a granite pit at Whampoa, and tea ships roll in dry for repair."}
+  - {year: 1853, peg: llama, confidence: medium, source: "WP zh: 王老吉涼茶",
+     event: "Wang Zebang opens the Wong Lo Kat herbal tea shop on Jingyuan Street",
+     place: "Jingyuan Street, Liwan",
+     scene: "A spitting LLAMA drinks one bowl at Wong Lo Kat's new shop on Jingyuan Street, and its fever and temper cool."}
+  - {year: 1855, peg: lily, confidence: medium, source: "WP zh: 廣州歷史",
+     event: "Canton shipowners buy their first three American steamers and sail them under the American flag",
+     place: "Pearl River, Canton",
+     scene: "A Canton shipowner sticks a LILY and an American flag in a steamer's funnel, and the river has its first Chinese-owned steamboats."}
+  - {year: 1856, peg: leech, confidence: high, source: "Gwulo: Hongkong & Whampoa Dock Company",
+     event: "Couper's dock is wrecked in the war, and Couper is kidnapped for ever",
+     place: "Changzhou Island, Huangpu",
+     scene: "A LEECH drains Couper's dock at Whampoa, tips its granite in the river, and carries Couper off for ever."}
+  - {year: 1861, peg: jet, confidence: high, source: "Gwulo: Hongkong & Whampoa Dock Company",
+     event: "The Couper dock works again, paid for with Chinese compensation",
+     place: "Changzhou Island, Huangpu",
+     scene: "A JET of water shoots out of Couper's drowned dock at Whampoa, and the first ship slides into the repaired basin."}
+  - {year: 1861, peg: jet, confidence: high, source: "Dennys, Treaty Ports (3 Sept 1861)",
+     event: "The British lots on Shamian are sold at auction for very high prices",
+     place: "Shamian, Liwan",
+     scene: "A JET skywrites lot numbers over Shamian, and the merchants below shout record prices for every plot."}
+  - {year: 1880, peg: vase, confidence: high, source: "WP zh: 陶陶居",
+     event: "The Taotaoju teahouse opens in Xiguan",
+     place: "Shifu Road, Liwan",
+     scene: "A waiter at the new Taotaoju pours tea for all Xiguan from one VASE as tall as the stairs."}
+  - {year: 1889, peg: fob, confidence: high, source: "WP: Canton Mint; Directory 1915",
+     event: "The Canton Mint, the first modern mint in China, starts to strike coins",
+     place: "Outside the East Gate, Yuexiu",
+     scene: "Zhang Zhidong feeds his watch FOB into the Canton Mint's new steam press, and it drops out as shiny coins."}
+  - {year: 1889, peg: fob, confidence: high, source: "WP zh: 蓮香樓",
+     event: "A pastry shop in Xiguan takes the name Lianxianglou and sells lotus-paste cakes",
+     place: "Xiguan, Liwan",
+     scene: "A baker presses his watch FOB into lotus paste, and Lianxianglou's customers bite into the first round, stamped cakes."}
+  - {year: 1889, peg: fob, confidence: high, source: "Directory and Chronicle 1915",
+     event: "The empty lots of the French part of Shamian are sold at last",
+     place: "Shamian, Liwan",
+     scene: "A French consul swings his watch FOB as an auction hammer, and the weed-grown French lots on Shamian are sold."}
+  - {year: 1890, peg: bees, confidence: medium, source: "Search: Artron on Kwangtung dragon coins",
+     event: "The Canton Mint puts its silver dragon coins into use",
+     place: "Canton Mint, Yuexiu",
+     scene: "BEES carry silver honeycomb to the Canton Mint, and each cell falls out as a dragon coin."}
+  - {year: 1897, peg: pig, confidence: high, source: "Customs Decennial Report 1892-1901",
+     event: "The Imperial Post Office opens at the Canton customs house",
+     place: "Customs house, Yanjiang Road",
+     scene: "A PIG with a mail sack trots out of the Canton customs house, and the Imperial Post has begun."}
+  - {year: 1898, peg: beehive, confidence: high, source: "Customs Decennial Report 1892-1901",
+     event: "Steam launches may now run inland from Canton under any flag",
+     place: "Pearl River, Canton",
+     scene: "A BEEHIVE falls into Canton harbour, and hundreds of buzzing steam launches swarm up every inland creek."}
+  - {year: 1899, peg: pipe, confidence: high, source: "Customs Decennial Report 1892-1901",
+     event: "Canton's raw silk export reaches the largest figure ever known",
+     place: "Canton customs house",
+     scene: "One long silk thread runs through a PIPE at the Canton customs house without a stop, a record year of export."}
+  - {year: 1901, peg: soda, confidence: high, source: "Customs Decennial Report 1892-1901",
+     event: "The harbour limits move out to give the crowded shipping room",
+     place: "Canton harbour",
+     scene: "A shaken SODA bottle blows its cork across the river, and the harbour limit of Canton moves out to where it lands."}
+  - {year: 1904, peg: sewer, confidence: medium, source: "WP zh: 粵漢鐵路 (14 Oct 1904)",
+     event: "Gentry and merchants meet in the city to take the Hankow railway back from the Americans",
+     place: "Canton",
+     scene: "Merchants pour the American railway contract down a SEWER in Canton, and swear to build the Hankow line themselves."}
+  - {year: 1906, peg: sushi, confidence: high, source: "WP zh: 粵漢鐵路",
+     event: "Merchants and charity halls sell shares to the poor and found their own Canton-Hankow railway company",
+     place: "Chamber of Commerce, Canton",
+     scene: "Each poor buyer gets one piece of SUSHI with a share, and the Canton merchants found their own railway company."}
+  - {year: 1908, peg: sofa, confidence: medium, source: "WP zh: 廣州歷史",
+     event: "The first towed passenger barge, the Huaweidu, runs from Canton to Wuzhou",
+     place: "Pearl River, Canton",
+     scene: "A steam launch pulls a painted SOFA full of passengers up the river to Wuzhou, the first Huaweidu barge."}
+  - {year: 1909, peg: soap, confidence: high, source: "WP zh: 孫中山大元帥府紀念館",
+     event: "The Guangdong cement works opens on Honam with German machines",
+     place: "Fangzhi Road, Haizhu",
+     scene: "A German machine on Honam coughs up a grey bar of SOAP that sets hard, and the cement works is open."}
+  - {year: 1910, peg: dice, confidence: high, source: "WP zh: 蓮香樓",
+     event: "A scholar renames Lianxianglou after the lotus, and new shareholders refit it as a teahouse",
+     place: "Dishifu Road, Liwan",
+     scene: "A scholar carves a lotus on two ivory DICE, rolls them into Lianxianglou, and the teahouse has its new name."}
+  # society
+  - {year: 1757, peg: log, confidence: medium, source: "newton.com.tw (Yuehua Academy, Qianlong 22)",
+     event: "Salt commissioner Fan Shiji and the merchants found Yuehua Academy for the sons of traders from other provinces",
+     place: "Yuehua Academy, Yuexiu",
+     scene: "Salt merchants roll a LOG up to an old mansion, saw it into desks, and seat their sons in Yuehua Academy."}
+  - {year: 1773, peg: comb, confidence: high, source: "Morse, Chronicles V (7 Feb 1773)",
+     event: "A fire burns hundreds of houses in the suburb and reaches the factories",
+     place: "Thirteen Factories, Liwan",
+     scene: "A red-hot COMB drags through the western suburb, burns out four hundred houses, and singes the factories."}
+  - {year: 1814, peg: tower, confidence: high, source: "WP: Hong Xiuquan",
+     event: "Hong Xiuquan, the later Taiping king, is born in a Hakka village north of the city",
+     place: "Fuyuanshui village, Huadu",
+     scene: "A TOWER of straw topples in Huadu, and a Hakka baby who will be Taiping king cries in the ruins."}
+  - {year: 1820, peg: nose, confidence: high, source: "Elman, Xuehaitang paper; ifeng",
+     event: "Ruan Yuan founds the Xuehaitang academy for evidential learning",
+     place: "Canton",
+     scene: "Governor-general Ruan Yuan pokes his long NOSE into a rare book, sneezes, and the Xuehaitang academy is his answer."}
+  - {year: 1820, peg: nose, confidence: medium, source: "HKUST schina news 33 (Xie Lansheng), search summary",
+     event: "Prefect Luo Hanzhang founds the Yangcheng Academy and invites Xie Lansheng to lead it",
+     place: "Yangcheng Academy, Yuexiu",
+     scene: "Prefect Luo Hanzhang follows his NOSE to the smell of good ink, finds Xie Lansheng, and gives him Yangcheng Academy."}
+  - {year: 1822, peg: nun, confidence: high, source: "Hunter, Fan Kwae; Morse IV; WP zh: 廣州十三行",
+     event: "The Great Fire of Canton burns the factories and twelve thousand houses",
+     place: "Western suburb, Liwan",
+     scene: "A NUN drops a cake shop's oven coals in the western suburb, and the factories and twelve thousand houses burn."}
+  - {year: 1824, peg: hanger, confidence: high, source: "Elman, Xuehaitang paper",
+     event: "The Xuehaitang academy moves into its own hall on Yuexiu Hill",
+     place: "Yuexiu Hill, Yuexiu",
+     scene: "Ruan Yuan hooks the whole Xuehaitang academy on a HANGER and hangs it among the trees of Yuexiu Hill."}
+  - {year: 1827, peg: ink, confidence: medium, source: "Morse, Chronicles IV (15 Nov 1827)",
+     event: "A fire breaks out near the factories, and the crowd rushes in",
+     place: "Near the factories, Liwan",
+     scene: "A pot of INK boils over in a shop by the factories, catches fire, and the whole black street burns."}
+  - {year: 1832, peg: moon, confidence: high, source: "Wylie, Memorials; Century of Prot. Missions",
+     event: "Bridgman starts the Chinese Repository, a monthly on China printed at the factories",
+     place: "American factory, Liwan",
+     scene: "Each full MOON Bridgman's press in the factories prints a new Chinese Repository, by its light."}
+  - {year: 1833, peg: mummy, confidence: high, source: "Wylie, Memorials (1 Aug 1833)",
+     event: "Gutzlaff prints the first Chinese-language magazine on Chinese soil",
+     place: "Thirteen Factories, Liwan",
+     scene: "Karl Gutzlaff unwinds a MUMMY in Canton, and its bandages are the printed pages of China's first Chinese magazine."}
+  - {year: 1834, peg: hammer, confidence: medium, source: "Chinese Repository (SDUK report, Oct 1835)",
+     event: "Merchants and missionaries found a Society for the Diffusion of Useful Knowledge in China",
+     place: "Thirteen Factories, Liwan",
+     scene: "Members in the factories use a HAMMER to crack a globe like a nut, and hand out the useful knowledge inside."}
+  - {year: 1837, peg: mug, confidence: high, source: "Hunter, Fan Kwae",
+     event: "Foreign merchants found the Canton Regatta Club to race on the river",
+     place: "Pearl River off the factories",
+     scene: "Eight oarsmen race a giant beer MUG past the factories, and the Canton Regatta Club has its first cup."}
+  - {year: 1845, peg: railway, confidence: high, source: "Sohu: fires of late-Qing Canton",
+     event: "Fire at a temporary theatre at Jiuyaofang kills more than a thousand people",
+     place: "Jiuyaofang, Yuexiu",
+     scene: "A toy RAILWAY of sparks runs round the straw theatre at Jiuyaofang, the gate jams, and over a thousand people die."}
+  - {year: 1847, peg: rock, confidence: medium, source: "Lockhart, Medical Missionary",
+     event: "Villagers at Huangzhuqi kill six Englishmen who are out for a walk",
+     place: "Huangzhuqi village, Liwan",
+     scene: "A ROCK flies at six English walkers in Huangzhuqi, a crowd follows it, and none of the six comes back."}
+  - {year: 1850, peg: lasso, confidence: high, source: "Gray, Walks in Canton",
+     event: "Eight people die in the crush at the spring procession",
+     place: "East Gate, Yuexiu",
+     scene: "A LASSO tightens round the crowd at the spring procession by the East Gate, and eight people are crushed."}
+  - {year: 1854, peg: lawyer, confidence: high, source: "Dyer Ball, Things Chinese",
+     event: "An earthquake shakes Canton",
+     place: "Canton",
+     scene: "A LAWYER thumps his desk in Canton, and the earthquake throws his whole library on top of him."}
+  - {year: 1857, peg: log, confidence: high, source: "Sohu: fires of late-Qing Canton",
+     event: "British sailors burn thousands of houses in the western suburb",
+     place: "Western suburb, Liwan",
+     scene: "British sailors roll a burning LOG through the western suburb, and thousands of Chinese houses catch from it."}
+  - {year: 1859, peg: elbow, confidence: high, source: "Dennys, Treaty Ports; WP: Shamian",
+     event: "Workers start to turn the Shamian mud bank into an island for the foreigners",
+     place: "Shamian, Liwan",
+     scene: "A giant ELBOW digs a canal behind the Shamian mud bank, and the bank becomes the foreigners' own island."}
+  - {year: 1861, peg: jet, confidence: medium, source: "WP: Shamian",
+     event: "The English Bridge joins Shamian to the city",
+     place: "English Bridge, Shamian",
+     scene: "A JET lands with one wing on Shamian and one on the city bank, and the wings stay as the English Bridge."}
+  - {year: 1862, peg: chain, confidence: high, source: "Gray, Walks in Canton",
+     event: "A typhoon drowns tens of thousands in the river and wrecks the boats of the city",
+     place: "Pearl River, Canton",
+     scene: "The typhoon snaps every anchor CHAIN on Canton's river, and tens of thousands of boat people drown."}
+  - {year: 1864, peg: cherry, confidence: medium, source: "Search summary: HKU/CUHK press samples (1864)",
+     event: "The Canton Tongwen Guan opens to teach English to young bannermen",
+     place: "Chaotian Road, Yuexiu",
+     scene: "A Manchu boy spits a CHERRY stone at each new English word, at the first lesson of the Tongwen Guan."}
+  - {year: 1867, peg: jockey, confidence: high, source: "en WP: Guangzhou No.2 High School",
+     event: "Jiang Yili and Fang Junyi found the Jupo Jingshe academy, with Chen Li as its head",
+     place: "Yuexiu Hill",
+     scene: "A JOCKEY gallops up Yuexiu Hill with the scholar Chen Li behind him, and Jupo Jingshe opens its gate to them."}
+  - {year: 1868, peg: chef, confidence: high, source: "Noyes, Light in the Land of Sinim",
+     event: "Harriet Noyes arrives and gives her life to the schooling of Canton girls",
+     place: "Canton",
+     scene: "Harriet Noyes comes ashore as a CHEF, ladles out the alphabet, and hungry Canton girls queue for a school."}
+  - {year: 1869, peg: ship, confidence: high, source: "zh WP: Yingyuan Academy",
+     event: "Wang Kaitai opens the Yingyuan Academy for provincial graduates who aim at the capital examinations",
+     place: "Foot of Yuexiu Hill",
+     scene: "Wang Kaitai launches the Yingyuan Academy like a SHIP from Yuexiu Hill, with graduates aboard for the Beijing examinations."}
+  - {year: 1870, peg: goose, confidence: high, source: "Gray, Walks in Canton",
+     event: "A crowd in a panic about poison powder kills a man who looks into a temple well",
+     place: "Xiajiufu, Liwan",
+     scene: "A GOOSE honks that a stranger has poisoned the temple well, and the frightened street beats him to death."}
+  - {year: 1872, peg: coin, confidence: high, source: "Noyes, Light in the Land of Sinim",
+     event: "The True Light Seminary, the first school for girls and women in the city, opens",
+     place: "Renji Street, Yuexiu",
+     scene: "Harriet Noyes flips a COIN with no tails, only a girl's head, and the True Light Seminary opens its door."}
+  - {year: 1872, peg: coin, confidence: high, source: "Gray, Walks in Canton",
+     event: "Robbers raid a bank in the city",
+     place: "Canton",
+     scene: "Robbers roll one giant COIN out of the bank and flatten the guards who run after it."}
+  - {year: 1874, peg: car, confidence: high, source: "Gray, Walks in Canton",
+     event: "Children in costume are allowed again in the spring procession",
+     place: "East Gate, Yuexiu",
+     scene: "The first CAR in years rolls out with costumed children on its roof, and the spring procession is gay again."}
+  - {year: 1875, peg: eagle, confidence: high, source: "Noyes, Light in the Land of Sinim",
+     event: "An arsonist burns the True Light Seminary, and American marines help to save what is left",
+     place: "Renji Street, Yuexiu",
+     scene: "An EAGLE with a burning twig lands on the empty True Light Seminary, and marines arrive to blackened walls."}
+  - {year: 1878, peg: cave, confidence: medium, source: "Papers Past search: Canton tornado Apr 1878",
+     event: "A tornado cuts through Shamian and the western suburb and wrecks fifteen hundred houses",
+     place: "Shamian and western suburb, Liwan",
+     scene: "A tornado drills a CAVE straight through the western suburb, and fifteen hundred houses and a thousand boats vanish in it."}
+  - {year: 1879, peg: cowboy, confidence: high, source: "Pui Ying school page; hkintexts",
+     event: "Henry Noyes founds the boys' school that becomes Pui Ying",
+     place: "Shakee, Liwan",
+     scene: "Henry Noyes swaps a COWBOY's hat for a scholar's cap on the first boy, and Pui Ying school begins."}
+  - {year: 1880, peg: vase, confidence: high, source: "Noyes, Light in the Land of Sinim",
+     event: "The True Light Seminary gets a larger house with room for eighty girls",
+     place: "Renji Street, Yuexiu",
+     scene: "Eighty girls step out of one cracked VASE into the new house of the True Light Seminary."}
+  - {year: 1885, peg: waffle, confidence: high, source: "Papers Past 1885; disasterhistory.org",
+     event: "The great summer flood breaks the river banks round the city",
+     place: "Pearl River, Canton",
+     scene: "The flood presses the fields round Canton into a WAFFLE, and every square hole is full of brown water."}
+  - {year: 1888, peg: fife, confidence: high, source: "WP zh: 廣東廣雅中學",
+     event: "Zhang Zhidong opens the Guangya Academy for the best students of two provinces",
+     place: "Xiwan Road, Liwan",
+     scene: "Zhang Zhidong plays a FIFE at Yuantou, and his chosen students march over the moat into the new Guangya Academy."}
+  - {year: 1888, peg: fife, confidence: high, source: "WP: Lingnan University (Guangzhou)",
+     event: "Andrew Happer opens the Canton Christian College, the later Lingnan University",
+     place: "Shakee, Liwan",
+     scene: "Andrew Happer teaches the first class to play one hymn on one FIFE, and it is the Canton Christian College."}
+  - {year: 1888, peg: fife, confidence: high, source: "WP: Pooi To Middle School",
+     event: "Emma Young opens the Pooi To girls' school with five pupils",
+     place: "Canton",
+     scene: "Emma Young drills five holes in a FIFE, one for each girl, and the Pooi To school plays its first tune."}
+  - {year: 1889, peg: fob, confidence: high, source: "WP: Pui Ching Middle School",
+     event: "Chinese Baptists found the Pui Ching school with their own money",
+     place: "Canton",
+     scene: "Chinese Baptists hang one gold FOB on the plan, and with no foreign dollar in it they open Pui Ching school."}
+  - {year: 1891, peg: boot, confidence: high, source: "ICM Macau RC; IU WMI catalogue",
+     event: "The Mingxin school, the first in China for blind girls, opens",
+     place: "Renji Street, Yuexiu",
+     scene: "A blind girl reads the stitches of a BOOT with her fingertips, and the Mingxin school has its first lesson."}
+  - {year: 1891, peg: boot, confidence: high, source: "ifeng: 万木草堂",
+     event: "Kang Youwei starts his reform school at the Qiu study hall on Changxing Lane",
+     place: "Changxing Lane, Yuexiu",
+     scene: "Kang Youwei puts his muddy BOOT on the old classics at Changxing Lane, and Liang Qichao signs up as a pupil."}
+  - {year: 1893, peg: palm, confidence: high, source: "ifeng: 万木草堂",
+     event: "Kang Youwei's school moves to the Confucian temple and is named the Thatched Hall among Ten Thousand Trees",
+     place: "Guangfu Confucian Temple, Yuexiu",
+     scene: "Kang Youwei plants one PALM at the Confucian temple, calls it ten thousand trees, and the school has its new name."}
+  - {year: 1893, peg: palm, confidence: high, source: "WP zh: 1893 cold wave; Customs Decennial Report",
+     event: "Frost and snow fall on Canton",
+     place: "Canton",
+     scene: "A PALM on the Canton river front bends under snow, and children lick the first ice of their lives."}
+  - {year: 1894, peg: bear, confidence: high, source: "Customs Decennial Report 1892-1901",
+     event: "Fire sweeps the flower-boats, and many people die",
+     place: "Pearl River, Canton",
+     scene: "A dancing BEAR kicks over a lantern on a flower-boat, and the chained row of boats burns with its guests."}
+  - {year: 1897, peg: pig, confidence: high, source: "Customs Decennial Report 1892-1901",
+     event: "The Tongwen Guan adds departments of Russian and of Japanese",
+     place: "Chaotian Road, Yuexiu",
+     scene: "A PIG in the Tongwen Guan learns to grunt in Russian and in Japanese, in two brand-new classrooms."}
+  - {year: 1898, peg: beehive, confidence: high, source: "ifeng: 万木草堂",
+     event: "The court closes Kang Youwei's school after the reform fails",
+     place: "Guangfu Confucian Temple, Yuexiu",
+     scene: "Soldiers smoke out Kang Youwei's school like a BEEHIVE, and its pupils fly from the Confucian temple."}
+  - {year: 1900, peg: sauce, confidence: high, source: "WP: Lingnan University (Guangzhou); Sinica",
+     event: "The Canton Christian College flees to Macau in the Boxer year",
+     place: "Canton",
+     scene: "The Christian College is bottled like SAUCE, corked, and shipped down the river to Macau until the Boxers are gone."}
+  - {year: 1902, peg: sun, confidence: high, source: "WP zh: 廣東廣雅中學",
+     event: "The Guangya Academy becomes the Liangguang university college",
+     place: "Xiwan Road, Liwan",
+     scene: "The SUN dries the last eight-legged essay on Guangya's roof, and the academy wakes up as a university college."}
+  - {year: 1904, peg: sewer, confidence: high, source: "WP: Lingnan University (Guangzhou)",
+     event: "The Canton Christian College comes back from Macau to the Honam side",
+     place: "Honam, Haizhu",
+     scene: "The Christian College crawls home from Macau through a SEWER, and climbs out on the Honam bank."}
+  - {year: 1906, peg: sushi, confidence: medium, source: "Encyclopaedia Sinica 1917",
+     event: "The Canton Christian College admits its first girls",
+     place: "Honam, Haizhu",
+     scene: "The Christian College serves SUSHI at one long table, and the first girls sit down among the boys."}
+  - {year: 1907, peg: ski, confidence: medium, source: "WP: Pooi To Middle School",
+     event: "The Pooi To girls' school moves to the new Baptist quarter at Dongshan",
+     place: "Dongshan, Yuexiu",
+     scene: "Pooi To girls stand on one long SKI, and it slides the whole school out to Dongshan."}
+  - {year: 1908, peg: sofa, confidence: high, source: "Noyes, Light in the Land of Sinim",
+     event: "The True Light Seminary opens a normal department for women teachers",
+     place: "Renji Street, Yuexiu",
+     scene: "Women sit on a SOFA at True Light as pupils, stand up as teachers, and the normal department has begun."}
+  - {year: 1908, peg: sofa, confidence: medium, source: "Papers Past: typhoon of July 1908",
+     event: "A typhoon sinks hundreds of boats at Canton and destroys four hundred houses",
+     place: "Canton harbour",
+     scene: "A typhoon hurls a SOFA through Canton harbour, and it sinks eight hundred boats and flattens four hundred houses."}
+  - {year: 1909, peg: soap, confidence: high, source: "Sohu: fires of late-Qing Canton",
+     event: "Fire on the flower-boats at Dashatou kills hundreds of people",
+     place: "Dashatou, Yuexiu",
+     scene: "A slippery SOAP deck throws the fleeing guests back into the burning flower-boats at Dashatou, and hundreds die."}
+  - {year: 1910, peg: dice, confidence: high, source: "Noyes, Light in the Land of Sinim",
+     event: "The True Light Seminary gives its first diplomas, to nineteen graduates",
+     place: "Renji Street, Yuexiu",
+     scene: "Nineteen women each win a diploma with one throw of the DICE, the first ever given at True Light."}
+world_refs:
+  - {year: 1757, event: "Qianlong limits European trade to Canton", cell: east_asia_politics_1500_1800}
+  - {year: 1759, event: "Flint complains about the Canton trade and is jailed at Macau", cell: east_asia_economy_1500_1800}
+  - {year: 1760, event: "An imperial order makes the Cohong the monopoly", cell: east_asia_economy_1500_1800}
+  - {year: 1769, event: "The Canton factory quarter grows to give room to foreign traders", cell: east_asia_economy_1500_1800}
+  - {year: 1781, event: "The Consoo Fund pays the debts of failed hong merchants", cell: east_asia_economy_1500_1800}
+  - {year: 1784, event: "Empress of China reaches Canton, the first American trade ship", cell: east_asia_economy_1500_1800}
+  - {year: 1786, event: "Grand Turk reaches Canton, the first New England ship", cell: north_america_economy_1500_1800}
+  - {year: 1788, event: "Spain rents a permanent factory at Canton", cell: east_asia_economy_1500_1800}
+  - {year: 1805, event: "Pearson brings cowpox vaccination to Canton and Macao", cell: east_asia_science_1800_1945}
+  - {year: 1807, event: "Morrison reaches Macau and Canton", cell: east_asia_religion_1800_1945}
+  - {year: 1817, event: "Qiu Xi publishes Yindou Lue on vaccination", cell: east_asia_science_1800_1945}
+  - {year: 1832, event: "Liang Fa publishes Good Words to Admonish the Age in Guangzhou", cell: east_asia_religion_1800_1945}
+  - {year: 1834, event: "The East India Company loses its China monopoly", cell: east_asia_economy_1800_1945}
+  - {year: 1834, event: "Lord Napier is sent to Canton and is refused", cell: east_asia_politics_1800_1945}
+  - {year: 1835, event: "Peter Parker opens the Ophthalmic Hospital in Canton", cell: east_asia_science_1800_1945}
+  - {year: 1836, event: "Hong Xiuquan receives Liang Fa's tracts in Guangzhou", cell: east_asia_religion_1800_1945}
+  - {year: 1837, event: "Hong Xiuquan has his visions in his village (Huadu)", cell: east_asia_religion_1800_1945}
+  - {year: 1839, event: "Lin Zexu destroys the opium at Humen", cell: east_asia_politics_1800_1945}
+  - {year: 1843, event: "Hong Xiuquan decides that he is the brother of Jesus (Huadu)", cell: east_asia_religion_1800_1945}
+  - {year: 1844, event: "The Treaty of Whampoa is signed", cell: east_asia_religion_1800_1945}
+  - {year: 1847, event: "Hong Xiuquan studies with Issachar Roberts in Guangzhou", cell: east_asia_religion_1800_1945}
+  - {year: 1847, event: "Parker uses ether in Canton", cell: east_asia_science_1800_1945}
+  - {year: 1854, event: "The Red Turban revolt starts in Guangdong", cell: east_asia_politics_1800_1945}
+  - {year: 1856, event: "The Arrow incident at Canton starts a new war", cell: east_asia_politics_1800_1945}
+  - {year: 1857, event: "British and French forces take Canton", cell: east_asia_politics_1800_1945}
+  - {year: 1863, event: "Hongkong and Whampoa Dock Company is formed and takes the Whampoa docks", cell: east_asia_economy_1800_1945}
+  - {year: 1883, event: "Kang Youwei founds an anti-footbinding society near Canton", cell: east_asia_society_1800_1945}
+  - {year: 1891, event: "Kang Youwei publishes A Study of the Forged Classics", cell: east_asia_religion_1800_1945}
+  - {year: 1894, event: "Plague kills tens of thousands in Canton", cell: east_asia_society_1800_1945}
+  - {year: 1905, event: "Chinese merchants boycott American goods", cell: east_asia_economy_1800_1945}
+out_refs:
+  - {year: 1799, event: "Jiaqing bans opium", reason: "national order; world cell"}
+  - {year: 1838, event: "Lin Zexu is named commissioner", reason: "national act; world cell"}
+  - {year: 1840, event: "A British fleet blockades the Pearl River", reason: "at the river mouth, war at national scale; the fights in the city are cards"}
+  - {year: 1842, event: "The Treaty of Nanking opens five ports", reason: "national treaty, signed at Nanjing; world cell"}
+  - {year: 1865, event: "The Taiping remnants are crushed in east Guangdong", reason: "outside the area"}
+  - {year: 1899, event: "Gangyi comes to Canton to raise money for the court", reason: "national finance mission"}
+  - {year: 1899, event: "Prince Henry of Prussia visits Canton", reason: "a short state visit with no lasting effect; unsure"}
+  - {year: 1905, event: "The Canton-Hankow railway rights are bought back from the Americans", reason: "contract signed abroad for three provinces; the city meeting is the 1904 card"}
+  - {year: 1908, event: "The Tatsu Maru is seized near Macau", reason: "outside the area; the women's rally in the city is a card"}
+  - {year: 1908, event: "The steamer Ying King from Canton sinks in the typhoon", reason: "Hong Kong waters"}
+  - {year: 1910, event: "The British section of the Kowloon-Canton Railway opens", reason: "Hong Kong; in hong_kong/1841_1940"}

@@ -1,0 +1,623 @@
+# City: Guangzhou x 971-1756 CE (Song, Yuan, Ming and early Qing: the three walled cities and the joined Ming wall,
+# sieges, moats, temples and mosques, the Nanhai God Temple, pagodas, schools, sea trade offices, the first
+# Europeans, the Canton Customs and the Thirteen Hongs before the one-port order). DRAFT 2026-12-22.
+# Area: Guangzhou prefecture-level city, all eleven districts (Yuexiu, Liwan, Haizhu, Tianhe, Baiyun, Huangpu,
+# Panyu, Nansha, Huadu, Conghua, Zengcheng). Foshan, Shunde, Macau, Hong Kong and Humen (Dongguan) are OUT.
+# Edges: the Song capture of the city (971) is a world card -> world_refs. The one-port order (1757) belongs to the
+# next era -> out_refs.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"). Acts of the provincial or national
+# government seated here are OUT; their buildings, walls and city works are IN.
+# Main sources: Guangdong Tongzhi of 1731 (zh Wikisource: j.6-7 annals, j.14 walls and moats, j.16 schools, j.17
+# offices, j.54 shrines, j.58 foreign trade); newton.com.tw site articles; en/zh Wikipedia; Religions 2024
+# 15(3):261 and 295; CUHK Journal of Chinese Studies 77; Morse, East India Company Chronicles, vol. V; Cortesao
+# (ed.), Suma Oriental.
+# "search summary" in a source = the page itself was not read; only its search summary was (medium at most).
+# Lunar dates -> the Western year of the day; a reign era without a year -> its start or midpoint, "(approximate)".
+# Peg: last two digits of the year; an approximate year ending 00 -> first two digits.
+# confidence: high | medium | low | disputed (both years in the source field) | unverified (no source found)
+dates:
+  # politics
+  - {year: 971, peg: cat, confidence: medium, source: "Shiguo chunqiu j.60 (Dabao 13, 12th month = Jan 971)",
+     event: "Workers dig the east moat of the Southern Han capital as the Song army comes",
+     place: "East wall, Yuexiu",
+     scene: "A CAT scratches a deep trench along the east wall, and the diggers behind it race the coming Song army."}
+  - {year: 1044, peg: warrior, confidence: high, source: "Guangdong Tongzhi 1731, j.14",
+     event: "Wei Guan builds the brick inner city, five li round, with a copy of an old brick prophecy as his sign",
+     place: "Inner City (Zicheng), Yuexiu",
+     scene: "An armoured WARRIOR lays the brick ring of Guangzhou's inner city for Wei Guan, and finds his name-riddle on an old brick."}
+  - {year: 1052, peg: lion, confidence: high, source: "Guangdong Tongzhi 1731, j.6; WP: Nong Zhigao rebellions",
+     event: "Nong Zhigao besieges Guangzhou for almost two months, cuts its water and fails at the new walls",
+     place: "Inner City walls, Yuexiu",
+     scene: "Nong Zhigao's war LION bites through the city's water supply and claws Guangzhou's new wall for two months, then limps away."}
+  - {year: 1067, peg: jockey, confidence: high, source: "Guangdong Tongzhi 1731, j.6",
+     event: "Lü Jujian faces the city wall with brick after a false alarm of an attack from Annam",
+     place: "Inner City walls, Yuexiu",
+     scene: "A JOCKEY gallops along Guangzhou's earth wall and slaps a skin of bricks on it before the rumoured raiders from Annam can come."}
+  - {year: 1068, peg: chef, confidence: high, source: "GD Tongzhi j.14, j.16 (Xining 1); newton.com.tw",
+     event: "The eastern wall gives the unwalled east side of Guangzhou its own city, joined to the inner city",
+     place: "Eastern City (Dongcheng), Yuexiu",
+     scene: "A CHEF rolls out dough walls round the open east side of Guangzhou and sticks them to the inner city."}
+  - {year: 1071, peg: cat, confidence: medium, source: "GD Tongzhi j.14: 1071; its j.6: 1073",
+     event: "Cheng Shimeng builds the western wall, thirteen li round with seven gates, round the merchant quarter",
+     place: "Western City (Xicheng), Yuexiu",
+     scene: "A giant CAT curls round the merchant quarter for Cheng Shimeng, and its body becomes the western wall with seven gates."}
+  - {year: 1133, peg: mummy, confidence: medium, source: "GD Tongzhi 1731, j.6 (12th lunar month)",
+     event: "The sea bandit Li Sheng attacks Guangzhou and sets fire to it",
+     place: "Pearl River front, Yuexiu",
+     scene: "Sea bandit Li Sheng sets a MUMMY alight and rolls it against Guangzhou, and its burning bandages spread the fire."}
+  - {year: 1210, peg: dice, confidence: high, source: "Guangdong Tongzhi 1731, j.14",
+     event: "Chen Xian builds the two Wild-Goose Wing walls, which run from the city down to the river",
+     place: "South gate riverfront, Yuexiu",
+     scene: "Chen Xian throws two DICE from the south gate, and they tumble to the river and stack up as the Wild-Goose Wing walls."}
+  - {year: 1235, peg: mill, confidence: high, source: "Bull. IHP, Cuifeng Army abstract (Duanping 2); newton",
+     event: "Mutinous Cuifeng troops attack Guangzhou; Cui Yuzhi talks to them from the wall and they withdraw",
+     place: "City wall, Yuexiu",
+     scene: "Mutineers push a siege MILL at Guangzhou's wall, but Cui Yuzhi's words from above jam its wheel and they go home."}
+  - {year: 1259, peg: elbow, confidence: high, source: "Guangdong Tongzhi 1731, j.14",
+     event: "Xie Ziqiang adds a low sheep-and-horse wall outside the city wall against the Mongols",
+     place: "Outside the city wall, Yuexiu",
+     scene: "A huge stone ELBOW bends round Guangzhou at knee height and becomes the outer sheep-and-horse wall against the Mongols."}
+  - {year: 1276, peg: cage, confidence: high, source: "Guangdong Tongzhi 1731, j.6",
+     event: "Yuan troops enter Guangzhou for the first time; the Song officer Huang Jun dies in the fight",
+     place: "Guangzhou city, Yuexiu",
+     scene: "A Mongol CAGE on wheels drops over Guangzhou, and Huang Jun dies as he hacks at its bars."}
+  - {year: 1276, peg: cage, confidence: high, source: "Guangdong Tongzhi 1731, j.6",
+     event: "Xiong Fei of Dongguan and Zeng Fenglong win Guangzhou back for the Song in the autumn",
+     place: "Guangzhou city, Yuexiu",
+     scene: "Xiong Fei kicks the CAGE door of captive Guangzhou open from outside, and Song flags fly out of it."}
+  - {year: 1277, peg: cake, confidence: high, source: "Guangdong Tongzhi 1731, j.6",
+     event: "Zhang Zhensun, once first in the palace examination, takes Guangzhou back with village troops",
+     place: "Guangzhou city, Yuexiu",
+     scene: "Scholar Zhang Zhensun hides his village troops in a giant CAKE, and they burst out of it to take Guangzhou back."}
+  - {year: 1277, peg: cake, confidence: medium, source: "GD Tongzhi j.6 (10th month); newton: Jan 1278",
+     event: "Zhang Zhensun loses the river battle at Haizhu Temple and the Yuan army takes Guangzhou for good",
+     place: "Haizhu islet, Yuexiu",
+     scene: "The Yuan army slices a battleship-shaped CAKE in half at Haizhu Temple, and Zhang Zhensun sinks with the crumbs."}
+  - {year: 1278, peg: cave, confidence: high, source: "Guangdong Tongzhi 1731, j.6; zh WP",
+     event: "The last Song court renames Guangzhou the Xianglong (Soaring Dragon) prefecture",
+     place: "Guangzhou city, Yuexiu",
+     scene: "A dragon flies out of a CAVE under Guangzhou and scratches the new city name Xianglong over the gate."}
+  - {year: 1278, peg: cave, confidence: high, source: "Guangdong Tongzhi 1731, j.14",
+     event: "The Yuan order Guangzhou's walls to be pulled down and its moats filled",
+     place: "Three Cities walls, Yuexiu",
+     scene: "A CAVE opens its mouth under Guangzhou, and by Yuan order it swallows the walls and the moats."}
+  - {year: 1293, peg: palm, confidence: high, source: "Guangdong Tongzhi 1731, j.14",
+     event: "The Yuan repair the walls that they threw down fifteen years before",
+     place: "Three Cities walls, Yuexiu",
+     scene: "A big flat PALM lifts Guangzhou's fallen stones and pats them back into a city wall for the Yuan."}
+  - {year: 1361, peg: jet, confidence: high, source: "Guangdong Tongzhi 1731, j.6 (from Yuan History)",
+     event: "A Yuan inspector who will not give up his post kills his replacements and seizes Guangzhou",
+     place: "Inspection office, Yuexiu",
+     scene: "The angry inspector flies a JET through his office, kills his replacements and lands as master of Guangzhou."}
+  - {year: 1362, peg: chain, confidence: high, source: "Guangdong Tongzhi 1731, j.6",
+     event: "Pirate chief Shao Zongyu storms and burns Guangzhou; He Zhen drives him out",
+     place: "Guangzhou city, Yuexiu",
+     scene: "Shao Zongyu drags burning Guangzhou away on a CHAIN, and He Zhen cuts the links and pulls the city back."}
+  - {year: 1365, peg: jelly, confidence: high, source: "Guangdong Tongzhi 1731, j.6",
+     event: "Shao Zongyu besieges Guangzhou; people eat banana roots and boiled boots, and he takes it once He Zhen leaves",
+     place: "Guangzhou city, Yuexiu",
+     scene: "Hungry defenders of Guangzhou boil their boots into JELLY and hold on, until He Zhen leaves and Shao Zongyu walks in."}
+  - {year: 1367, peg: jockey, confidence: high, source: "Guangdong Tongzhi 1731, j.6",
+     event: "He Zhen wins Guangzhou back from Shao Zongyu with the help of its people",
+     place: "Guangzhou city, Yuexiu",
+     scene: "He Zhen comes as a JOCKEY, and the people of Guangzhou lift him over the wall to chase Shao Zongyu out."}
+  - {year: 1368, peg: chef, confidence: high, source: "Guangdong Tongzhi 1731, j.6; zh WP",
+     event: "He Zhen hands Guangzhou to the Ming fleet of Liao Yongzhong without a fight",
+     place: "Pearl River front, Yuexiu",
+     scene: "A CHEF serves Guangzhou on a silver plate from He Zhen to Liao Yongzhong's Ming fleet, and no blade is drawn."}
+  - {year: 1380, peg: vase, confidence: high, source: "Guangdong Tongzhi 1731, j.14",
+     event: "Zhu Liangzu joins the three walled cities into one and pushes the wall north over Yuexiu Hill",
+     place: "Ming city wall, Yuexiu Hill",
+     scene: "Zhu Liangzu melts the three cities into one big VASE, and its rim climbs over Yuexiu Hill as the new wall."}
+  - {year: 1449, peg: rope, confidence: high, source: "Guangdong Tongzhi 1731, j.6; newton.com.tw",
+     event: "Huang Xiaoyang breaks out of the Guangzhou jail and besieges the city with a hundred thousand rebels",
+     place: "City jail and walls, Yuexiu",
+     scene: "Huang Xiaoyang climbs out of the Guangzhou jail on a ROPE, then ties it round the whole city with his rebels."}
+  - {year: 1450, peg: lasso, confidence: high, source: "Guangdong Tongzhi 1731, j.6",
+     event: "Huang Xiaoyang, self-made king in the Five Rams post station, is hit by an arrow and his siege ends",
+     place: "Five Rams post station, Yuexiu",
+     scene: "A LASSO yanks King Huang Xiaoyang off his throne in the Five Rams post station, and his siege of Guangzhou falls apart."}
+  - {year: 1466, peg: judge, confidence: high, source: "Guangdong Tongzhi 1731, j.14; ifeng.com",
+     event: "Han Yong adds crescent outer walls to the south gate and the Guide gate",
+     place: "Guide Gate (Guidemen), Yuexiu",
+     scene: "Han Yong's JUDGE bangs a gavel at the Guide Gate, and at each knock a crescent wall grows round a south gate."}
+  - {year: 1563, peg: gem, confidence: disputed, source: "GD Tongzhi j.14: 1563; ifeng.com: 1564",
+     event: "Wu Guifang builds the New City wall to protect the rich suburb between the old wall and the river",
+     place: "New City (Xincheng), Yuexiu",
+     scene: "Wu Guifang sets the rich river suburb like a GEM in a new ring of wall, safe from pirates."}
+  - {year: 1564, peg: cherry, confidence: high, source: "Guangdong Tongzhi 1731, j.6",
+     event: "Mutinous sailors of the Zhelin garrison sail up the river and attack Guangzhou",
+     place: "Pearl River front, Yuexiu",
+     scene: "Unpaid Zhelin sailors fire a CHERRY from every cannon at Guangzhou, and the riverfront drips red."}
+  - {year: 1567, peg: jockey, confidence: high, source: "Guangdong Tongzhi 1731, j.6",
+     event: "The sea bandit Zeng Yiben attacks Guangzhou",
+     place: "Pearl River front, Yuexiu",
+     scene: "Sea bandit Zeng Yiben rides a pirate junk like a JOCKEY and whips it up the Pearl River against Guangzhou."}
+  - {year: 1599, peg: pipe, confidence: disputed, source: "GD Tongzhi j.14: 1599; newton.com.tw: 1600",
+     event: "The Wenming (Civil Light) Gate is cut through the south wall in front of the prefectural school",
+     place: "Wenming Gate, Yuexiu",
+     scene: "A giant PIPE drills through the south wall in front of the prefectural school and leaves the round Wenming Gate."}
+  - {year: 1647, peg: rock, confidence: high, source: "Guangdong Tongzhi 1731, j.14; newton.com.tw",
+     event: "Tong Yangjia builds the two Chicken Wing walls from the New City down to the river",
+     place: "Chicken Wing walls, Yuexiu",
+     scene: "Tong Yangjia's ROCK sprouts two stone chicken wings that stretch from the New City to the river."}
+  - {year: 1647, peg: rock, confidence: high, source: "Guangdong Tongzhi 1731, j.7",
+     event: "The Qing turn the island temple of Haizhu into a gun fort",
+     place: "Haizhu islet, Yuexiu",
+     scene: "The islet ROCK of Haizhu Temple grows cannons where its monks prayed, and fires over the Pearl River for the Qing."}
+  - {year: 1647, peg: rock, confidence: medium, source: "newton.com.tw (Chen Zizhuang)",
+     event: "Chen Zizhuang, leader of a failed attack on Guangzhou, is sawn in two for refusing the Qing",
+     place: "Guangzhou execution ground, Yuexiu",
+     scene: "The Qing saw slips on Chen Zizhuang as on a ROCK, until he shouts that they need a plank."}
+  - {year: 1663, peg: gem, confidence: high, source: "Guangdong Tongzhi 1731, j.7",
+     event: "Boat people under Zhou Yu and Li Rong, ruined by the coastal clearance, rise and break into the city waters",
+     place: "City riverfront, Yuexiu",
+     scene: "Zhou Yu's boat people carve a GEM into a ram and smash into the city waters to win their fishing back."}
+  - {year: 1664, peg: cherry, confidence: medium, source: "newton.com.tw (Eight Sights of Guangzhou)",
+     event: "The Qing build Lotus Hill fort to guard the river road to Guangzhou against Zheng raiders",
+     place: "Lianhuashan, Panyu",
+     scene: "A CHERRY tree on Lotus Hill turns its stones to cannonballs as the Qing build the fort round it against the Zheng fleet."}
+  - {year: 1676, peg: cage, confidence: high, source: "Guangdong Tongzhi 1731, j.7; en WP",
+     event: "Shang Kexi, conqueror and prince of Guangzhou, dies as his son's rebels hold him in his palace",
+     place: "Pingnan princely palace, Yuexiu",
+     scene: "Old Prince Shang Kexi dies in a gilded CAGE in his own palace, locked by his rebel son."}
+  - {year: 1680, peg: vase, confidence: high, source: "Guangdong Tongzhi 1731, j.7; newton.com.tw",
+     event: "The Kangxi Emperor orders the rebel prince Shang Zhixin to kill himself in Guangzhou",
+     place: "Pingnan princely palace, Yuexiu",
+     scene: "The emperor's order arrives in a VASE, and Shang Zhixin finds the cord for his own neck in it."}
+  - {year: 1681, peg: foot, confidence: high, source: "Guangdong Tongzhi 1731, j.7, j.17",
+     event: "A banner general takes over a prince's palace, and Guangzhou becomes a permanent Manchu garrison city",
+     place: "General's yamen, Yuexiu",
+     scene: "A giant FOOT in a Manchu boot stamps into a prince's old palace in Guangzhou and stays as the garrison."}
+  - {year: 1683, peg: foam, confidence: high, source: "Guangdong Tongzhi 1731, j.7, j.17",
+     event: "Civil offices return to the inner city: officials get the east side, the banner garrison the west",
+     place: "Inner City, Yuexiu",
+     scene: "A line of FOAM splits the inner city from north to south: officials pour in on the east, bannermen on the west."}
+  # science
+  - {year: 1004, peg: sewer, confidence: medium, source: "GD Tongzhi j.14 (Jingde era, 1004-07)",
+     event: "Gao Shen opens the South Moat, which takes the city's drain water to the river (approximate)",
+     place: "South Moat (Nanhao), Yuexiu",
+     scene: "Gao Shen digs one great SEWER, the South Moat, and all the drains of Guangzhou run through it to the river."}
+  - {year: 1012, peg: tongue, confidence: medium, source: "GD Tongzhi j.14 (1008-16, midpoint)",
+     event: "Shao Ye cuts the city moat, a safe harbour for boats in storms (approximate)",
+     place: "City moat, Yuexiu",
+     scene: "Shao Ye's giant TONGUE licks a deep moat beside Guangzhou, and storm-beaten boats slide in to safety."}
+  - {year: 1096, peg: peach, confidence: low, source: "CNA 2017 (visit 1094, letter later); year approx.",
+     event: "On Su Shi's plan, bamboo pipes bring spring water from Baiyun Mountain to the plague-struck city (approximate)",
+     place: "Pujian spring, Baiyun Mountain",
+     scene: "A PEACH on Baiyun Mountain squirts its juice through Su Shi's bamboo pipes, and sick Guangzhou drinks clean water."}
+  - {year: 1210, peg: dice, confidence: high, source: "Guangdong Tongzhi 1731, j.14",
+     event: "Chen Xian dredges the whole moat, adds sluices and lets boats reach the market again",
+     place: "City moat, Yuexiu",
+     scene: "Chen Xian's DICE drop into the silted moat as sluice gates, and boats float up to the market again."}
+  - {year: 1316, peg: dish, confidence: medium, source: "newton.com.tw (Bronze clepsydra)",
+     event: "Guangzhou smiths cast the four-pot bronze water clock, now the most complete old one in China",
+     place: "Gongbei Tower, Yuexiu",
+     scene: "A bronze DISH drips into three more below it on Gongbei Tower and tells Guangzhou the hour."}
+  - {year: 1467, peg: jockey, confidence: high, source: "Guangdong Tongzhi 1731, j.14 (Chenghua 3)",
+     event: "Han Yong dredges the East Moat, but a eunuch stops his plan to cut through the northern hill",
+     place: "East Moat (Donghao), Yuexiu",
+     scene: "A JOCKEY ploughs the East Moat deep for Han Yong, until eunuch Chen Xuan grabs the reins at the northern hill."}
+  - {year: 1526, peg: nacho, confidence: high, source: "Guangdong Tongzhi 1731, j.14 (Jiajing 5)",
+     event: "Tu Xiang gives the West Moat a new course to the river, with the Daguan Bridge over it",
+     place: "Daguan Bridge, Liwan",
+     scene: "A NACHO scoops a new bed for the West Moat, then arches its back over the water as Daguan Bridge."}
+  - {year: 1751, peg: wallet, confidence: medium, source: "IK Foundation (Osbeck), search summary",
+     event: "Pehr Osbeck, pupil of Linnaeus, collects plants round Canton between the ship's trading days",
+     place: "Canton suburbs, Liwan",
+     scene: "Pehr Osbeck stuffs his WALLET with the plants of the Canton suburbs instead of coins, all for Linnaeus."}
+  # religion
+  - {year: 973, peg: comb, confidence: medium, source: "newton.com.tw (Nanhai God Temple)",
+     event: "The Song repair the Nanhai God Temple and set up its great stele, two years after they take the city",
+     place: "Nanhai God Temple, Huangpu",
+     scene: "A COMB untangles the sea god's beard at Nanhai God Temple, then scratches the Song repair record on a stele."}
+  - {year: 989, peg: fob, confidence: medium, source: "newton.com.tw (Liurong); GD Tongzhi j.54: 988-89",
+     event: "The burnt Baozhuangyan Temple is rebuilt as Jinghui Temple with a bronze statue of Huineng",
+     place: "Liurong Temple, Yuexiu",
+     scene: "Monks hang a gold watch FOB on their new bronze Huineng, and it swings the burnt temple back up as Jinghui Temple."}
+  - {year: 1009, peg: soap, confidence: high, source: "newton.com.tw: 1009; GD Tongzhi j.54 (1008-16)",
+     event: "The Buddhist Kaiyuan Temple becomes the Daoist Tianqing Temple by a Song order",
+     place: "Tianqing Temple, Yuexiu",
+     scene: "A bar of SOAP washes the Buddhas off the walls of Kaiyuan Temple, and Daoist gods appear below: Tianqing Temple."}
+  - {year: 1052, peg: lion, confidence: medium, source: "newton.com.tw (Renwei Temple)",
+     event: "Renwei Temple is founded for the Northern Emperor in the lotus village of Pantang",
+     place: "Renwei Temple, Pantang, Liwan",
+     scene: "A LION rises from the lotus ponds of Pantang and carries the Northern Emperor to his new Renwei Temple."}
+  - {year: 1079, peg: cowboy, confidence: medium, source: "newton.com.tw (Tianqing Temple)",
+     event: "A stele tells how the ruler and merchants of Srivijaya in Sumatra paid to rebuild Tianqing Temple",
+     place: "Tianqing Temple, Yuexiu",
+     scene: "A COWBOY from Sumatra lassos the fallen Tianqing Temple upright and carves on a stele that Srivijaya paid."}
+  - {year: 1097, peg: pig, confidence: medium, source: "newton.com.tw: 1097; GD Tongzhi j.54: 1086-93",
+     event: "The Thousand-Buddha Pagoda, now the Flower Pagoda, is finished on an old relic pit",
+     place: "Flower Pagoda, Liurong Temple",
+     scene: "A PIG digs up holy relics at Liurong Temple, and the Flower Pagoda shoots up from the hole."}
+  - {year: 1100, peg: sauce, confidence: medium, source: "ycwb, search: freed from Hainan 1100; newton: 1099-1100",
+     event: "The exile Su Shi has a well dug at Tianqing Temple, and a turtle-shaped stone comes up",
+     place: "Su Well, Tianqing Temple, Yuexiu",
+     scene: "Su Shi drills at Tianqing Temple for soy SAUCE, but clear well water and a stone turtle shoot out."}
+  - {year: 1150, peg: lasso, confidence: medium, source: "GD Tongzhi j.54, zh WP: 1150; newton.com.tw: 1151",
+     event: "The oldest temple of the city gets a new name, Bao'en Guangxiao",
+     place: "Guangxiao Temple, Yuexiu",
+     scene: "A LASSO pulls the old name board off the city's first temple and hangs up a new one: Bao'en Guangxiao."}
+  - {year: 1343, peg: ram, confidence: high, source: "newton.com.tw; zh WP (Huaisheng Mosque)",
+     event: "Fire destroys Huaisheng Mosque and leaves the great hall an empty space",
+     place: "Huaisheng Mosque, Yuexiu",
+     scene: "A burning RAM charges through Huaisheng Mosque, and only the stone minaret still stands in the ash."}
+  - {year: 1350, peg: lasso, confidence: high, source: "Acta Asiatica Varsoviensia 2024; newton.com.tw",
+     event: "Huaisheng Mosque is rebuilt, and a stele in Arabic and Chinese records it",
+     place: "Huaisheng Mosque, Yuexiu",
+     scene: "A LASSO pulls the new roof onto Huaisheng Mosque, then loops itself into Arabic letters on the stele."}
+  - {year: 1370, peg: goose, confidence: high, source: "Guangdong Tongzhi 1731, j.54; newton.com.tw",
+     event: "The City God gets his own temple in Guangzhou after a Ming order for every city",
+     place: "City God Temple, Yuexiu",
+     scene: "A GOOSE lays a golden egg in Guangzhou by Ming order, and the City God hatches into his own temple."}
+  - {year: 1377, peg: cake, confidence: high, source: "GD Tongzhi j.54 (Hongwu 10); zh WP; newton.com.tw",
+     event: "The Five Immortals Temple moves to Po Hill when its old site becomes a granary",
+     place: "Five Immortals Temple, Po Hill, Yuexiu",
+     scene: "Five immortals ride their rams up Po Hill, and a layer CAKE opens there as their new temple."}
+  - {year: 1391, peg: boot, confidence: high, source: "Guangdong Tongzhi 1731, j.6",
+     event: "Guangzhou destroys most of its temples; each district may keep one Buddhist and one Daoist house",
+     place: "Guangzhou city, Yuexiu",
+     scene: "A giant BOOT kicks down temple after temple in Guangzhou and spares one Buddhist and one Daoist house."}
+  - {year: 1411, peg: tattoo, confidence: high, source: "newton.com.tw (Liurong Temple); GD Tongzhi j.54",
+     event: "Monks hang a board with Su Shi's words Six Banyans, and Jinghui becomes Liurong Temple",
+     place: "Liurong Temple, Yuexiu",
+     scene: "Monks copy Su Shi's words Six Banyans as a TATTOO on the temple's wooden brow, and Liurong gets its name."}
+  - {year: 1465, peg: jelly, confidence: medium, source: "newton.com.tw (Xiaodongying Mosque); Chenghua era",
+     event: "Muslim soldiers from Nanjing settle in Guangzhou and soon build three new mosques (approximate)",
+     place: "Xiaodongying Mosque, Yuexiu",
+     scene: "Muslim soldiers from Nanjing press a JELLY mould on the ground three times, and three mosques set firm in Guangzhou."}
+  - {year: 1521, peg: ant, confidence: medium, source: "zh WP (History of Guangzhou)",
+     event: "School inspector Wei Xiao shuts unlicensed temples and pulls down the shrines of the birth goddess Jinhua",
+     place: "Guangzhou city, Yuexiu",
+     scene: "Wei Xiao sends an ANT army through Guangzhou, and it carries off the shrines of the goddess Jinhua."}
+  - {year: 1579, peg: cowboy, confidence: medium, source: "Religions 2024, 15(3):261",
+     event: "Pedro de Alfaro's Franciscans reach Guangzhou, the first of their order to try a mission in Ming China",
+     place: "Pearl River front, Yuexiu",
+     scene: "Friar Alfaro rides into Guangzhou like a COWBOY without a permit, and the Ming judges run him out."}
+  - {year: 1580, peg: vase, confidence: medium, source: "WP: Michele Ruggieri, search summary",
+     event: "The Jesuit Michele Ruggieri begins his visits to Canton with the Portuguese traders",
+     place: "Canton riverfront",
+     scene: "Michele Ruggieri steps out of a big porcelain VASE on the Canton quay, among the Portuguese traders who brought him."}
+  - {year: 1643, peg: ram, confidence: disputed, source: "newton.com.tw: 1643; zh WP: renamed 1573-1620",
+     event: "The Yuegang shrine is rebuilt and becomes Sanyuan Palace, home of the Three Officials",
+     place: "Sanyuan Palace, Yuexiu Hill",
+     scene: "A RAM butts the old Yuegang shrine on Yuexiu Hill, and three horns of light become the Three Officials of Sanyuan Palace."}
+  - {year: 1655, peg: lily, confidence: high, source: "newton.com.tw; zh WP (Hualin); GD Tongzhi: 1654",
+     event: "Zongfu builds a great hall where Bodhidharma is said to have landed, and names it Hualin Temple",
+     place: "Hualin Temple, Liwan",
+     scene: "Zongfu plants a LILY where Bodhidharma came ashore, and Hualin Temple's great hall opens from its petals."}
+  - {year: 1663, peg: gem, confidence: high, source: "zh WP (Dafo Temple: 1663-64); newton.com.tw",
+     event: "Shang Kexi, who sacked the city, starts to build the Great Buddha Temple",
+     place: "Dafo Temple, Yuexiu",
+     scene: "Shang Kexi pays for his massacre with a GEM that swells into three giant Buddhas at Dafo Temple."}
+  - {year: 1666, peg: judge, confidence: high, source: "Religions 2024, 15(3):295",
+     event: "Twenty-five banished missionaries from all China arrive in Canton under guard",
+     place: "Jesuit house, Canton",
+     scene: "A stern JUDGE marches twenty-five missionaries through the Canton gate and locks them all in one house."}
+  - {year: 1666, peg: judge, confidence: high, source: "zh WP (Haichuang Temple); newton.com.tw",
+     event: "Haichuang Temple starts its great expansion and becomes the largest monastery south of the river",
+     place: "Haichuang Temple, Haizhu",
+     scene: "A JUDGE raps his gavel in the old garden of Henan, and a new hall of Haichuang Temple rises at each blow."}
+  - {year: 1667, peg: jockey, confidence: medium, source: "Religions 2024 15(3):295 + search summary",
+     event: "The detained missionaries open the Canton Conference and argue forty days over Chinese rites",
+     place: "Jesuit house, Canton",
+     scene: "Jesuit and friar both pull the reins of one JOCKEY, and for forty days the Canton Conference goes in circles."}
+  - {year: 1669, peg: ship, confidence: medium, source: "Religions 2024, 15(3):295",
+     event: "Antonio de Santa Maria Caballero, head of the Franciscan mission, dies in detention in Canton",
+     place: "Jesuit house, Canton",
+     scene: "A black SHIP breaks Caballero's detention in Canton and carries the old Franciscan's soul away."}
+  - {year: 1671, peg: cat, confidence: high, source: "Religions 2024, 15(3):295",
+     event: "The Kangxi Emperor lets the Canton exiles go back to their churches after five years",
+     place: "Jesuit house, Canton",
+     scene: "The Kangxi Emperor's CAT scratches the Canton door open, and the exiled missionaries run back to their churches."}
+  - {year: 1672, peg: coin, confidence: high, source: "Religions 2024, 15(3):261",
+     event: "Buenaventura Ibáñez and new Franciscans slip into Guangzhou, and the prince's son welcomes them",
+     place: "Guangzhou city, Yuexiu",
+     scene: "Friar Ibáñez hides behind a COIN to slip into Guangzhou, and Shang Zhixin buys him Chinese clothes with it."}
+  - {year: 1685, peg: waffle, confidence: high, source: "IRFA (Paris Foreign Missions) timeline",
+     event: "The Paris Foreign Missions open their China procure (supply house) in Canton",
+     place: "Canton suburbs",
+     scene: "French priests stack a WAFFLE grid with letters, silver and wine: it is their new supply house in Canton."}
+  - {year: 1695, peg: bell, confidence: high, source: "newton.com.tw; zh WP (Huaisheng Mosque)",
+     event: "Huaisheng Mosque is rebuilt in the form that still stands",
+     place: "Huaisheng Mosque, Yuexiu",
+     scene: "A giant BELL comes down over the worn halls of Huaisheng Mosque, and its curve becomes the new roof."}
+  - {year: 1700, peg: sauce, confidence: medium, source: "newton.com.tw (Sanyuan Palace)",
+     event: "Du Yangdong takes over Sanyuan Palace and makes it a Longmen Daoist monastery",
+     place: "Sanyuan Palace, Yuexiu Hill",
+     scene: "Du Yangdong ladles SAUCE over Sanyuan Palace, and it feeds a whole Longmen monastery of wandering Daoists."}
+  - {year: 1703, peg: sumo, confidence: high, source: "newton.com.tw (Nanhai God Temple); zh WP",
+     event: "The Kangxi Emperor gives the sea god his own writing, Clear Waves for Ten Thousand Li",
+     place: "Nanhai God Temple, Huangpu",
+     scene: "A SUMO wrestler carries the Kangxi Emperor's huge wave tablet to the sea god and stamps the ocean flat."}
+  - {year: 1732, peg: moon, confidence: high, source: "IRFA (Paris Foreign Missions) timeline",
+     event: "The last missionaries in Canton are expelled to Macau, and the French supply house goes too",
+     place: "Canton suburbs",
+     scene: "The MOON pulls the tide out from Canton and drags the last missionaries and their supply house away to Macau."}
+  # arts
+  - {year: 1100, peg: sauce, confidence: high, source: "newton.com.tw (Liurong Temple); zh WP",
+     event: "Su Shi, on his way home from exile, writes Six Banyans for the monks of Jinghui Temple",
+     place: "Liurong Temple, Yuexiu",
+     scene: "Su Shi dips his brush in soy SAUCE and writes Six Banyans for the monks under their trees."}
+  - {year: 1275, peg: eagle, confidence: disputed, source: "newton.com.tw: 1275; zh WP (Liugeng Hall): 1335",
+     event: "The He clan starts Liugeng Hall, its great ancestral hall at Shawan",
+     place: "Liugeng Hall, Shawan, Panyu",
+     scene: "An EAGLE drops the first beam at Shawan, and the He clan starts Liugeng Hall below its nest."}
+  - {year: 1374, peg: car, confidence: medium, source: "newton.com.tw (Lingnan First Tower)",
+     event: "Wang Guangyang starts the Forbidden Bell Tower, the First Tower of Lingnan",
+     place: "Lingnan First Tower, Po Hill, Yuexiu",
+     scene: "A CAR drives up Po Hill loaded with red stone and piles it into the First Tower of Lingnan."}
+  - {year: 1378, peg: cave, confidence: medium, source: "newton.com.tw (Lingnan First Tower)",
+     event: "The five-ton Forbidden Bell is cast for the First Tower, the largest old bell in Guangdong",
+     place: "Lingnan First Tower, Po Hill, Yuexiu",
+     scene: "Smiths pour bronze into a CAVE in Po Hill and break the rock off: the five-ton Forbidden Bell hangs free."}
+  - {year: 1380, peg: vase, confidence: high, source: "zh WP (Zhenhai Tower); Guangdong Tongzhi 1731, j.14",
+     event: "Zhu Liangzu builds the five-storey Zhenhai (Sea-Guarding) Tower on the new north wall",
+     place: "Zhenhai Tower, Yuexiu Hill",
+     scene: "Zhu Liangzu stacks five storeys from a single red VASE on Yuexiu Hill, and Zhenhai Tower guards the sea."}
+  - {year: 1547, peg: rock, confidence: medium, source: "zh WP (Zhenhai Tower)",
+     event: "Zhenhai Tower is rebuilt after a fire",
+     place: "Zhenhai Tower, Yuexiu Hill",
+     scene: "A red ROCK rolls up Yuexiu Hill and grows five new storeys on the ashes of Zhenhai Tower."}
+  - {year: 1600, peg: sauce, confidence: high, source: "newton.com.tw (Pazhou Pagoda); en WP timeline",
+     event: "Pazhou Pagoda, on foreign-faced stone giants, is finished as a guide mark for ships",
+     place: "Pazhou Pagoda, Haizhu",
+     scene: "Stone giants with foreign faces pour SAUCE over Pazhou hill, and a golden turtle holds up the finished pagoda."}
+  - {year: 1612, peg: tongue, confidence: medium, source: "newton.com.tw (Lotus Pagoda)",
+     event: "Li Weifeng and other Panyu men build the Lotus Hill Pagoda, the first tower that ships see",
+     place: "Lotus Hill Pagoda, Panyu",
+     scene: "A stone TONGUE sticks out of Lotus Hill and tells every ship on the river that Guangzhou is near."}
+  - {year: 1619, peg: tuba, confidence: high, source: "newton.com.tw (Chigang Pagoda); en WP timeline",
+     event: "Chigang Pagoda is started on its red hill, but the money stops halfway",
+     place: "Chigang Pagoda, Haizhu",
+     scene: "A stone TUBA rises on the red hill of Chigang, then coughs out its last coin at half height."}
+  - {year: 1637, peg: mug, confidence: medium, source: "newton.com.tw (Chen Zizhuang)",
+     event: "The dismissed minister Chen Zizhuang builds the Yuncong garden school on Baiyun Mountain",
+     place: "Yuncong, Baiyun Mountain",
+     scene: "Chen Zizhuang tips his MUG on Baiyun Mountain, and a stream, a garden and Yuncong school flow out of it."}
+  - {year: 1713, peg: tomb, confidence: medium, source: "Guangdong Tongzhi 1731, j.7",
+     event: "Guangzhou builds the Longevity Palace for the birthday rites of the Kangxi Emperor",
+     place: "Longevity Palace, Yuexiu",
+     scene: "Officials wish the emperor long life with a palace shaped like a TOMB, and nobody dares to tell him."}
+  # economy
+  - {year: 991, peg: boot, confidence: high, source: "Guangdong Tongzhi 1731, j.58 (Chunhua 2)",
+     event: "The Song set the first fixed duty on foreign cargo at Guangzhou: two parts in ten",
+     place: "Guangzhou trade office",
+     scene: "A BOOT at the Guangzhou trade office kicks two of every ten ivory tusks into the emperor's pile."}
+  - {year: 1006, peg: sushi, confidence: medium, source: "newton.com.tw (Huaiyuan Post)",
+     event: "The Song open the Huaiyuan Post, a guest house for foreign envoys and merchants",
+     place: "Huaiyuan Post, Yuexiu",
+     scene: "The Huaiyuan Post opens and serves SUSHI to every envoy who steps off a ship at Guangzhou."}
+  - {year: 1080, peg: vase, confidence: high, source: "Guangdong Tongzhi 1731, j.58 (Yuanfeng 3)",
+     event: "Guangzhou's sea trade code is revised, and a senior official is put in charge of it",
+     place: "Guangzhou trade office",
+     scene: "A VASE at the trade office pours out rolled rules, one for each foreign ship at Guangzhou."}
+  - {year: 1293, peg: palm, confidence: high, source: "Guangdong Tongzhi 1731, j.6 (Zhiyuan 30)",
+     event: "The Yuan set up a separate Guangdong maritime trade office at Guangzhou",
+     place: "Guangzhou trade office",
+     scene: "An open PALM stops each foreign ship at Guangzhou and takes its toll for the new Yuan trade office."}
+  - {year: 1322, peg: nun, confidence: medium, source: "Guangdong Tongzhi 1731, j.58 (Zhizhi era 1321-23)",
+     event: "The Yuan reopen the closed trade office, and merchants may sail abroad again for a tax (approximate)",
+     place: "Guangzhou trade office",
+     scene: "A NUN unlocks the shut trade office of Guangzhou and blesses each merchant ship as it pays its tax."}
+  - {year: 1406, peg: sushi, confidence: high, source: "Guangdong Tongzhi 1731, j.58; newton.com.tw",
+     event: "The Ming build a new Huaiyuan Post with a hundred and twenty rooms for tribute envoys",
+     place: "Xianzibu, Liwan",
+     scene: "Rice rolls of SUSHI line up at Xianzibu and become the rooms of the Huaiyuan Post for tribute envoys."}
+  - {year: 1516, peg: dish, confidence: medium, source: "en WP (Guangzhou; Timeline of Guangzhou)",
+     event: "Rafael Perestrello brings an early Portuguese cargo to Guangzhou, a year before the first royal fleet",
+     place: "Pearl River front, Yuexiu",
+     scene: "Rafael Perestrello carries his pepper up to Guangzhou in a DISH and trades it over the rim, a year before the royal fleet."}
+  - {year: 1530, peg: mouse, confidence: medium, source: "ANU Press, The Spanish Lake; GD Tongzhi j.58",
+     event: "After Lin Fu's plea the court reopens Guangzhou to foreign ships, but not to the Portuguese",
+     place: "Guangzhou port",
+     scene: "Lin Fu's MOUSE gnaws through the rope across the port, and all foreign ships but the Portuguese sail in."}
+  - {year: 1556, peg: leech, confidence: medium, source: "newton.com.tw (Guangzhou embroidery)",
+     event: "The Portuguese friar Gaspar da Cruz visits Canton and later describes it in a book on China",
+     place: "Canton streets, Yuexiu",
+     scene: "Friar Gaspar da Cruz sticks to Canton like a LEECH and sucks up every detail of its streets for his book."}
+  - {year: 1578, peg: cave, confidence: medium, source: "zh WP (History of Guangzhou)",
+     event: "Portuguese merchants may come up from Macau to the Canton trade fair",
+     place: "Canton riverfront",
+     scene: "Portuguese merchants crawl out of their CAVE at Macau and blink in the bright market light of the Canton fair."}
+  - {year: 1640, peg: horse, confidence: medium, source: "newton.com.tw (Tong Yangjia)",
+     event: "The Ming ban the Macau Portuguese from trade in Canton after many quarrels",
+     place: "Canton riverfront",
+     scene: "A HORSE at the Canton gate kicks the Portuguese traders and their silver all the way back to Macau."}
+  - {year: 1653, peg: llama, confidence: medium, source: "search summary (VOC missions to Canton)",
+     event: "Frederick Schedel brings the first Dutch trade mission to the princes of Canton",
+     place: "Pearl River front, Yuexiu",
+     scene: "Frederick Schedel leads a LLAMA off the Dutch ship as his gift, and it spits at the princes of Canton."}
+  - {year: 1655, peg: lily, confidence: medium, source: "RMG (Nieuhof print, Kanton 1655), search summary",
+     event: "The Dutch envoys Goyer and Keyser land at Canton, and Nieuhof draws the city for Europe",
+     place: "Pearl River front, Yuexiu",
+     scene: "Nieuhof draws all Canton on one LILY petal while envoys Goyer and Keyser wait for the road to Beijing."}
+  - {year: 1685, peg: waffle, confidence: high, source: "Guangdong Tongzhi 1731, j.7; newton.com.tw",
+     event: "The Guangdong Customs opens in Guangzhou under a superintendent whom Europeans call the Hoppo",
+     place: "Guangdong Customs, Yuexiu",
+     scene: "The first Hoppo presses a hot WAFFLE on each cargo at Guangzhou, and its grid is the customs stamp."}
+  - {year: 1685, peg: waffle, confidence: high, source: "Guangdong Tongzhi 1731, j.7",
+     event: "Viceroy Wu Xingzuo opens a mint in Guangzhou to cure the shortage of coins",
+     place: "Guangzhou mint",
+     scene: "A WAFFLE iron in the new Guangzhou mint stamps out round copper coins with square holes."}
+  - {year: 1698, peg: beehive, confidence: high, source: "CUHK Journal of Chinese Studies 77",
+     event: "The Amphitrite, the first French ship to China, anchors at Whampoa",
+     place: "Whampoa anchorage, Huangpu",
+     scene: "The Amphitrite buzzes up to Whampoa like a BEEHIVE, and French merchants swarm out to Canton."}
+  - {year: 1716, peg: dish, confidence: medium, source: "newton.com.tw (Thirteen Hongs)",
+     event: "Guangzhou enamel painter Pan Chun and three others are sent to the palace workshop in Beijing",
+     place: "Thirteen Hongs quarter, Liwan",
+     scene: "Pan Chun packs a glowing enamel DISH in Guangzhou and carries it to the emperor's workshop in Beijing."}
+  - {year: 1723, peg: gnome, confidence: high, source: "zh WP (Jinlun Guild Hall); newton.com.tw",
+     event: "The silk weavers build Jinlun Guild Hall, the only guild hall of old Guangzhou that still stands",
+     place: "Jinlun Guild Hall, Liwan",
+     scene: "A GNOME at a silk loom weaves the walls of Jinlun Guild Hall, where the weaving bosses fix their prices."}
+  - {year: 1728, peg: knife, confidence: medium, source: "newton.com.tw (Canton porcelain)",
+     event: "The French open a trading house at Canton",
+     place: "Thirteen Hongs quarter, Liwan",
+     scene: "A French KNIFE slices off a piece of the Canton waterfront and serves it as France's trading house."}
+  - {year: 1729, peg: knob, confidence: high, source: "newton.com.tw; Nationaal Archief 1.04.20 (Coxhorn)",
+     event: "The Coxhorn arrives direct from Amsterdam, and the Dutch open their Canton factory",
+     place: "Thirteen Hongs quarter, Liwan",
+     scene: "The Coxhorn's crew twist a brass KNOB on the Canton waterfront, and the door of the Dutch factory swings open."}
+  - {year: 1731, peg: moth, confidence: high, source: "en WP (Cron Printz Christian); newton.com.tw",
+     event: "Cron Printz Christian, the first Danish ship to China, loads tea and porcelain at Whampoa",
+     place: "Whampoa anchorage, Huangpu",
+     scene: "A Danish MOTH flies to the lamps of Whampoa and goes home heavy with tea and porcelain."}
+  - {year: 1743, peg: ram, confidence: high, source: "en WP (Anson's voyage); Morse V",
+     event: "Anson brings the British warship Centurion up the river to Canton and refuses to pay port duties",
+     place: "Canton river, Huangpu",
+     scene: "Anson's Centurion pushes up to Canton like a RAM, horns first, and will not pay the customs duty."}
+  - {year: 1745, peg: railway, confidence: medium, source: "en WP (Canton System)",
+     event: "Each foreign ship must have one hong merchant as its guarantor for duties and behaviour",
+     place: "Thirteen Hongs quarter, Liwan",
+     scene: "A RAILWAY couples each foreign ship at Canton to one hong merchant, who pays if it goes off the track."}
+  - {year: 1753, peg: llama, confidence: medium, source: "newton.com.tw (Thirteen Hongs)",
+     event: "The hong merchants split in two: one group for foreign ships, one for coastal and Hainan trade",
+     place: "Thirteen Hongs quarter, Liwan",
+     scene: "A two-headed LLAMA splits at Canton: one half carries the foreign trade, the other the coastal and Hainan trade."}
+  - {year: 1755, peg: lily, confidence: medium, source: "Morse, East India Company Chronicles, vol. V",
+     event: "New rules let foreigners deal only with the security merchants and shut out the small shopkeepers",
+     place: "Thirteen Hongs quarter, Liwan",
+     scene: "A LILY closes its petals round the foreign traders of Canton, and only the security merchants keep a key."}
+  # society
+  - {year: 1050, peg: lasso, confidence: high, source: "Guangdong Tongzhi 1731, j.16 (Huangyou 2)",
+     event: "Tian Yu moves the prefectural school from the foreign market to the south-east of the city",
+     place: "Prefectural School, Yuexiu",
+     scene: "Tian Yu throws a LASSO round the school in the noisy foreign market and drags it across Guangzhou."}
+  - {year: 1096, peg: peach, confidence: high, source: "Guangdong Tongzhi 1731, j.16 (Shaosheng 3)",
+     event: "Zhang Jie moves the prefectural school to the foot of Pan Hill, its site for good",
+     place: "Pan Hill (Panshan), Yuexiu",
+     scene: "A PEACH rolls to the foot of Pan Hill, and the prefectural school grows from its stone and never moves again."}
+  - {year: 1163, peg: gem, confidence: disputed, source: "newton.com.tw: 1163; zh WP: Zhong Qichu, 1219",
+     event: "Zhong Suihe founds the hill school at Luogang that becomes Yuyan Academy",
+     place: "Yuyan Academy, Luogang, Huangpu",
+     scene: "Zhong Suihe digs a GEM out of the Luogang hillside, and by its light his sons read in Yuyan Academy."}
+  - {year: 1210, peg: dice, confidence: high, source: "Guangdong Tongzhi 1731, j.16 (Jiading 3)",
+     event: "Song Jun builds Nanhai county its own school",
+     place: "Nanhai County School, Yuexiu",
+     scene: "Song Jun rolls the DICE and wins a plot east of the county office, where Nanhai's own school goes up."}
+  - {year: 1233, peg: mummy, confidence: disputed, source: "newton.com.tw: 1233; zh WP (Liugeng Hall): 1246",
+     event: "He Renjian buys the tidal flats of Shawan and settles the He clan there",
+     place: "Shawan, Panyu",
+     scene: "A MUMMY unrolls its bandages over the mud flats of Shawan, and He Renjian's clan walks out on dry land."}
+  - {year: 1241, peg: radio, confidence: high, source: "Guangdong Tongzhi 1731, j.16 (Chunyou 1)",
+     event: "Zhuge Jue builds Panyu county its own school on the river, south-east of the city",
+     place: "Panyu County School",
+     scene: "A RADIO calls the pupils of Panyu out of their borrowed room to Zhuge Jue's new school by the river."}
+  - {year: 1244, peg: warrior, confidence: high, source: "Guangdong Tongzhi 1731, j.16 (Chunyou 4)",
+     event: "Fang Dacong opens Panshan Academy at the prefectural school",
+     place: "Pan Hill (Panshan), Yuexiu",
+     scene: "An old WARRIOR drops his spear on Pan Hill and sits down to read, the first pupil of Fang Dacong's academy."}
+  - {year: 1250, peg: lasso, confidence: high, source: "Guangdong Tongzhi 1731, j.17 (Chunyou 10)",
+     event: "Guangzhou builds its first examination hall, in the north-east of the city",
+     place: "Examination hall, Yuexiu",
+     scene: "A LASSO ropes the candidates of Guangzhou into the cells of the new examination hall until they finish their essays."}
+  - {year: 1304, peg: sewer, confidence: medium, source: "newton.com.tw (Dade Nanhai Zhi)",
+     event: "Chen Dazhen publishes the Nanhai Zhi, the oldest gazetteer of Guangzhou that survives in part",
+     place: "Guangzhou city, Yuexiu",
+     scene: "Chen Dazhen fishes tax lists, crops and ship cargoes out of the city SEWER and prints them all in the Nanhai Zhi."}
+  - {year: 1367, peg: jockey, confidence: medium, source: "newton.com.tw (Langtou village)",
+     event: "The Huang clan founds Langtou village",
+     place: "Langtou, Tanbu, Huadu",
+     scene: "A JOCKEY jumps off his tired horse in the fields of Tanbu, and Langtou village grows where he stops."}
+  - {year: 1370, peg: goose, confidence: high, source: "GD Tongzhi 1731, j.16; newton.com.tw",
+     event: "Panyu County School is founded again by the Ming; it is later the Peasant Movement Institute",
+     place: "Panyu County School, Yuexiu",
+     scene: "A GOOSE pulls the burnt Panyu school out of the mud by its roof and sets it down in the east of the city."}
+  - {year: 1489, peg: fob, confidence: disputed, source: "newton.com.tw: 1489; GD Tongzhi j.6: 1490",
+     event: "Conghua county is cut from Panyu after a rebellion in the hills",
+     place: "Conghua",
+     scene: "A watch FOB hooks the rebel hills and pulls them out of Panyu, and they hang from its chain as Conghua county."}
+  - {year: 1494, peg: bear, confidence: medium, source: "GD Tongzhi j.14, zh WP: 1494; GD Tongzhi j.6: 1496",
+     event: "The seat of Conghua moves to Machangtian, where the town still stands",
+     place: "Jiekou, Conghua",
+     scene: "A BEAR picks up the county office of Conghua and sets it down in the horse fields of Machangtian for good."}
+  - {year: 1499, peg: pipe, confidence: high, source: "Guangdong Tongzhi 1731, j.6 (Hongzhi 12)",
+     event: "A great famine hits Panyu and Nanhai; the state asks the rich to give grain",
+     place: "Panyu",
+     scene: "Hungry people of Panyu suck on an empty PIPE until the rich open their rice stores."}
+  - {year: 1523, peg: gnome, confidence: high, source: "Cortesao (ed.), Suma Oriental, intro (Vieira letter)",
+     event: "Twenty-three Portuguese prisoners are put to death in the streets of Canton as sea robbers",
+     place: "Canton suburbs",
+     scene: "A GNOME painted on each death board points at the next prisoner, and the Portuguese die one by one in Canton."}
+  - {year: 1524, peg: hanger, confidence: disputed, source: "Vieira letter: May 1524; other accounts: about 1540",
+     event: "Tomé Pires, Portugal's first envoy to China, dies of illness in a Canton prison",
+     place: "Prefectural prison, Canton",
+     scene: "Envoy Tomé Pires reaches for his robe on a prison HANGER in Canton, and it holds only his empty clothes."}
+  - {year: 1572, peg: coin, confidence: high, source: "Guangdong Tongzhi 1731, j.6 (Longqing 6)",
+     event: "Famine in spring and a great flood in autumn strike Guangzhou in one year",
+     place: "Guangzhou city",
+     scene: "One COIN buys no rice in hungry Guangzhou in spring, and in autumn the flood washes it away."}
+  - {year: 1593, peg: palm, confidence: high, source: "Guangdong Tongzhi 1731, j.6 (Wanli 21)",
+     event: "Fujian merchants buy up the rice, prices jump, and an angry crowd makes the censor send their ships away",
+     place: "Guangzhou port",
+     scene: "The Guangzhou crowd slaps a giant PALM on the Fujian rice ships and shoves them out of the port."}
+  - {year: 1650, peg: lasso, confidence: medium, source: "zh WP (History of Guangzhou); newton.com.tw",
+     event: "The monk Zhenxiu gathers the dead of the massacre, burns them and buries the ash in one mound",
+     place: "Wulonggang, east of the city",
+     scene: "Monk Zhenxiu pulls the massacre's dead together with a LASSO and lays all their ash in one mound at Wulonggang."}
+  - {year: 1684, peg: fairy, confidence: high, source: "Guangdong Tongzhi 1731, j.7",
+     event: "Li Shizheng gives the provincial examinations a new hall after years in borrowed temples",
+     place: "Examination hall, Yuexiu",
+     scene: "A FAIRY waves her wand in the south-east of the old city, and rows of examination cells spring up."}
+  - {year: 1685, peg: waffle, confidence: high, source: "Guangdong Tongzhi 1731, j.7; newton.com.tw",
+     event: "Huaxian county, today's Huadu, is set up in hills full of bandits",
+     place: "Huadu",
+     scene: "A hot WAFFLE iron presses a neat county grid on the bandit hills, and Huaxian is on the map."}
+  - {year: 1697, peg: pig, confidence: high, source: "Guangdong Tongzhi 1731, j.7",
+     event: "Guangzhou opens a foundling hospital west of the city",
+     place: "Foundling hospital, west suburb, Liwan",
+     scene: "A mother PIG lies down in the west suburb and feeds Guangzhou's abandoned babies in the new foundling hospital."}
+  - {year: 1710, peg: dice, confidence: high, source: "zh WP (Yuexiu Academy); newton.com.tw",
+     event: "Zhao Honglan's officials pay for Yuexiu Academy, the leading school of Guangdong",
+     place: "Yuexiu Academy, Yuexiu",
+     scene: "Officials of Guangzhou gamble away their silver on one DICE throw, and Yuexiu Academy wins it all."}
+  - {year: 1722, peg: nun, confidence: medium, source: "Indian Antiquary, search summary",
+     event: "A gunner's mate of the King George shoots a boy near Whampoa by mistake, and the ship has to pay",
+     place: "Whampoa, Huangpu",
+     scene: "The gunner of the King George aims at a bird, and a NUN carries a dead village boy to the ship's side."}
+  - {year: 1724, peg: hanger, confidence: high, source: "Guangdong Tongzhi 1731, j.7, j.17",
+     event: "The Puji poorhouse opens outside the east gate for the old and the sick",
+     place: "Puji Hall, east suburb, Yuexiu",
+     scene: "A HANGER outside the east gate lifts the old and the sick off the street and into dry Puji Hall."}
+  - {year: 1743, peg: ram, confidence: high, source: "en WP (Anson's voyage)",
+     event: "Anson's sailors help to put out a great fire in Canton, and the viceroy at last receives him",
+     place: "Canton suburbs",
+     scene: "Anson's sailors swing a RAM at the burning houses of Canton and break a gap that stops the fire."}
+  - {year: 1754, peg: lawyer, confidence: high, source: "Morse, East India Company Chronicles, vol. V",
+     event: "A Frenchman shoots an English sailor at Whampoa; each nation then gets its own island for shore leave",
+     place: "Danes Island, Whampoa, Huangpu",
+     scene: "A LAWYER steps between the French and English sailors at Whampoa and gives each nation an island of its own."}
+world_refs:
+  - {year: 971, event: "Song conquers Southern Han", cell: east_asia_politics_500_1500}
+  - {year: 971, event: "Song sets up its first maritime trade office at Guangzhou", cell: east_asia_economy_500_1500}
+  - {year: 1279, event: "Guo Shoujing: latitude survey across the Yuan empire", cell: east_asia_science_500_1500}
+  - {year: 1374, event: "Ming closes the three maritime trade offices at Quanzhou, Ningbo and Guangzhou", cell: east_asia_economy_500_1500}
+  - {year: 1403, event: "Yongle reopens the maritime trade offices at Ningbo, Quanzhou and Guangzhou", cell: east_asia_economy_500_1500}
+  - {year: 1517, event: "Fernao Peres de Andrade's fleet reaches Canton and starts Portuguese trade", cell: east_asia_economy_1500_1800}
+  - {year: 1554, event: "Leonel de Sousa's agreement with Canton officials makes Portuguese trade legal", cell: east_asia_economy_1500_1800}
+  - {year: 1599, event: "Maritime trade offices open again at Canton and Ningbo", cell: east_asia_economy_1500_1800}
+  - {year: 1637, event: "Weddell's Courteen fleet fights at the Bogue to force English trade at Canton", cell: east_asia_economy_1500_1800}
+  - {year: 1647, event: "Qing take Guangzhou; the Shaowu Emperor kills himself", cell: east_asia_politics_1500_1800}
+  - {year: 1648, event: "Li Chengdong turns Guangdong back to the Ming", cell: east_asia_politics_1500_1800}
+  - {year: 1650, event: "Qing retake Guangzhou after a long siege and kill many", cell: east_asia_politics_1500_1800}
+  - {year: 1676, event: "Shang Zhixin joins the revolt in Guangdong", cell: east_asia_politics_1500_1800}
+  - {year: 1684, event: "Kangxi lifts the sea ban and opens customs offices", cell: east_asia_politics_1500_1800}
+  - {year: 1685, event: "Luo Wenzao is consecrated in Canton, the first Chinese bishop", cell: east_asia_religion_1500_1800}
+  - {year: 1686, event: "Qing set up the Ocean Trading House at Canton for foreign trade", cell: east_asia_economy_1500_1800}
+  - {year: 1699, event: "Macclesfield is the first English ship to trade peacefully at Canton", cell: east_asia_economy_1500_1800}
+  - {year: 1704, event: "Security-merchant system licenses Canton traders who collect foreign duties", cell: east_asia_economy_1500_1800}
+  - {year: 1715, event: "East India Company sets up a permanent factory at Canton", cell: east_asia_economy_1500_1800}
+  - {year: 1720, event: "Canton hong merchants form the Cohong guild", cell: east_asia_economy_1500_1800}
+  - {year: 1732, event: "Swedish East India Company's first ship trades at Canton", cell: east_asia_economy_1500_1800}
+out_refs:
+  - {year: 1197, event: "Lantau salt makers revolt; Guangzhou troops crush them", reason: "outside the area; in the Hong Kong pre-1841 file"}
+  - {year: 1521, event: "Battle of Tunmen: the Ming navy drives the Portuguese out", reason: "outside the area (Hong Kong/Shenzhen coast); world cell"}
+  - {year: 1564, event: "The joint viceroy-governor seat moves to Zhaoqing", reason: "provincial act, not in Guangzhou"}
+  - {year: 1646, event: "The Shaowu Emperor is enthroned at Guangzhou", reason: "accession of a national court; his end is the 1647 world card"}
+  - {year: 1649, event: "Li Chengdong drowns on campaign in Jiangxi", reason: "outside the area"}
+  - {year: 1661, event: "The coastal clearance starts in Guangdong", reason: "national order; world cell"}
+  - {year: 1723, event: "The Yongzheng Emperor bans Christianity in the provinces", reason: "national order; its Canton effect is the 1732 card"}
+  - {year: 1757, event: "Qianlong limits European trade to Canton", reason: "world card; belongs to era 1757-1910"}
