@@ -4722,3 +4722,167 @@ Seattle stays the main subject: an event in another town needs its place in the 
 | `1999_present` | the WTO, the Kingdome's end and the stadiums, 2001, Boeing's headquarters leaves, the Central Library, light rail (2009), the $15 wage, Amazon's campus, the viaduct's end and tunnel (2019), 2020, the Kraken, the new waterfront, the East Link, title wins, mayors, the 2026 World Cup; the Museum of Glass (2002), the second Narrows bridge (2007), the Bainbridge memorial (2011), the first US COVID-19 patient at Everett (2020), Everett's passenger flights (2019) | 45 | ~225 |
 
 Expected cards are a guide, not a target.
+
+### Shenzhen (2026-12-22)
+
+Area: Shenzhen prefecture-level city (Luohu with Dongmen old market and the Luohu crossing, Futian, Nanshan with Nantou
+old town, Shekou, Chiwan and Qianhai, Bao'an with the airport, Longhua, Longgang, Guangming, Pingshan, Yantian with the
+port and Sanzhoutian, Dapeng with Dapeng fortress, Xiantouling and Daya Bay nuclear plant). Hong Kong, Dongguan with Humen,
+Huizhou with Huiyang, and the Neilingding fleet battles outside the city's waters are OUT. Region: east_asia.
+
+- Dates: convert Chinese lunisolar and regnal dates per policy.md before 1912. Neolithic and Bronze Age sites use calibrated
+  dates. Disputed: the tomb of the last Song emperor at Chiwan (1279), the founding year of the Chiwan Tianhou temple, the
+  site of the 1521 battle of Tunmen (world card). Edge events: Bao'an county becomes Shenzhen city (January–March 1979) and
+  the Shekou industrial zone (1979) are in `1979_1999`; the last mass flights to Hong Kong run to 1980: card each wave
+  in the era of its year.
+- The OUT rule covers the county, commandery and province: Dongguan commandery (331) and Bao'an, Xin'an county acts for
+  the whole county are OUT, but the founding of a seat at Nantou, its walls, and the garrisons at Nantou and Dapeng are
+  IN. National reform laws and Guangdong acts are OUT unless Shenzhen is the subject. The special zone's own laws and
+  its city government are IN. Deng Xiaoping's visits (1984, 1992) are IN: the city is their stage.
+- Hong Kong neighbour: `cities/hong_kong/` holds some border events (the Great Clearance, the reservoir water, the bay
+  bridge, the rail link). Card one here only for its Shenzhen side, and say so in the card text.
+- Main stage (IN as cards): the Sanzhoutian uprising (October 1900), the Japanese occupation of Nantou and Shenzhen
+  town (1938), the rescue of the Hong Kong writers through Baishilong (1942), the East River Column at Tuyang (1943),
+  the communist takeover (October 1949), the mass flights to Hong Kong (1957, 1962, 1972, 1979), the 1992 share riot (10
+  August), the Qingshuihe explosions (5 August 1993), the Zhili fire (1993; world card), the Wuwang dance hall fire
+  (2008), the Foxconn suicides (2010), the 2012 anti-Japanese riot, the Guangming landslide (20 December 2015), the
+  Baishizhou evictions (2019), the Evergrande protest (2021), the 2022 lockdown, the killing of a Japanese schoolboy (2024).
+- International congresses and games held in the area are IN (the 2011 Universiade, the 2017 botanical congress, the 2025
+  National Games events in the city, the 2026 APEC meeting if held: two outlets).
+- Company foundings in the city are IN; a product launch or a national case about a company is OUT.
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1979` | Xiantouling (about 5000 BCE), the Bronze Age hill sites (Wubeiling), the Nantou Han tombs, Bao'an county and the Dongguan commandery seat (331), the Tang garrison at Nantou, the Song salt fields, the Chiwan temple and tomb, the Dongguan and Dapeng forts (1394), Xin'an county (1573), the Clearance and the Hakka return, Dapeng and Lai Enjue, the 1898 border, Sanzhoutian (1900), the railway (1911), the occupation and the East River Column, 1949, the county seat moves to Shenzhen town (1953), the reservoir (1960), the flights to Hong Kong | 45 | ~70 |
+| `1979_1999` | Shenzhen city (1979), Shekou, the zone (1980), the engineer troops, the Guomao tower (1985), Shenzhen University (1983), Huawei, Vanke, Ping An, China Merchants Bank, the 1987 land auction, the stock exchange, the first McDonald's (1990), the airport (1991), Deng's visits, the 1992 riot, 1993, the theme parks, Diwang Tower (1996), Yantian port, Daya Bay plant (1994), Tencent (1998), the Hi-Tech Fair (1999) | 45 | ~160 |
+| `2000_present` | the Metro (2004), the zone border opened, the Civic Centre, the OCT art district, the design biennale (2005), the 2008 fire, Foxconn, the Universiade, SUSTech, Qianhai, BGI and the gene bank, the 2015 landslide, Ping An Finance Centre (2017), the electric buses, the Jasic dispute (2018), He Jiankui's laboratory, the SEG tower shaking (2021), COVID-19, the Shenzhen–Zhongshan link (2024), the opera house and new museums, football clubs, mayors and party secretaries tried for corruption | 45 | ~200 |
+
+Expected cards are a guide, not a target.
+
+### Taipei (2026-12-22)
+
+Area: Taipei City, all twelve districts (Wanhua with Bangka and Longshan Temple, Datong with Dadaocheng and Dalongdong,
+Zhongzheng with the walled city and the Presidential Office, Zhongshan, Da'an, Xinyi, Songshan with the airport, Shilin with
+Zhishanyan and the National Palace Museum, Beitou, Neihu, Nangang, Wenshan with Muzha) + Tamsui (Fort San Domingo, Hobe
+fort, Oxford College) + Banqiao (the Lin family garden). Keelung, Bali (Shisanhang, Dabenkeng), Xindian with the
+Jingmei military prison, Taoyuan airport and the rest of New Taipei are OUT. Region: east_asia.
+
+- Dates: convert Chinese lunisolar and regnal dates before 1895 per policy.md; Japanese and Minguo dates are Gregorian. Prehistoric
+  sites use calibrated dates. Disputed: the Kangxi-era Taipei lake after the 1694 earthquake, temple founding years by
+  tradition (Guandu 1661 or 1712). Edge events: the Chen Laizhang licence (1709; world card) is in `1709_1874`; Taipei
+  prefecture (1875) is in `1875_1944`; the American air raid of 31 May 1945 and the handover ceremony of 25 October 1945 are
+  in `1945_1986`; the end of martial law (July 1987; world card) is in `1987_present`.
+- The OUT rule covers each government seated in the city: Taiwan province (from 1885/1894), the Republic of Formosa (May–June
+  1895), the Japanese Government-General (1895–1945), the provincial government (to 1956) and the national government of
+  the Republic of China (from December 1949): laws for the island, elections, cabinets, cross-strait policy, treaties,
+  presidents' deaths. The arrival of a seat of government, its buildings, the city government and its mayors are IN.
+- Taipei is the capital of political protest: a march, sit-in, riot or killing in the city's streets is IN; the law or
+  election behind it is OUT.
+- Main stage (IN as cards; a world_ref when the world grid holds the event): the Spanish and Dutch forts at Tamsui (1628,
+  1642–1644), the 1636 attack on the Spanish fort, the Ding–Xia Jiao fight in Bangka (1853), the Bangka incident (1868), the
+  battle of Tamsui (8 October 1884), the Japanese entry (June 1895), the attack at Zhishanyan (1 January 1896), the
+  1935 Taiwan Exposition, the 1945 air raid, the 28 February 1947 shooting, the 6 April 1949 student arrests, the
+  Machangding executions, the riot at the American embassy (24 May 1957), the Lin family murders (28 February
+  1980), Chen Wen-chen's death (1981), the 20 May 1988 farmers' protest, Cheng Nan-jung's self-immolation (7 April 1989), the
+  Wild Lily sit-in (1990), the Dongxing building collapse (21 September 1999), typhoon Nari (2001), the Hoping Hospital
+  closure (2003), the 2004 election protests, the Red Shirts (2006), the Sunflower occupation (2014), the Metro stabbing (21 May
+  2014), TransAsia 235 (2015), the Bluebird protests (2024), the December 2025 Taipei station attack (two outlets).
+- International congresses and games held in the area are IN (the 2009 Deaflympics, the 2010 Flora Expo, the 2017 Universiade,
+  the 2025 World Masters Games).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1709` | the Zhishanyan and Yuanshan sites, the Botanical Garden culture, the Ketagalan villages, Fort Santo Domingo (1628), the 1636 attack, the Dutch fort (1644) and village counts, Zheng garrisons, the 1694 earthquake, Yu Yonghe's sulphur journey to Beitou (1697), the 1699 revolt near Beitou | 30 | ~25 |
+| `1709_1874` | the Han settlement of the basin, the Guandu temple, Longshan Temple (1738), Bangka's harbour, the Liugong canal, Qingshui and Bao'an temples, the clan fights, Dadaocheng (1850s), the treaty port at Tamsui, the British consulate in the fort (1867), Dodd's tea, Mackay (1872) | 45 | ~65 |
+| `1875_1944` | the prefecture and the walls (1884), Oxford College, the battle of Tamsui, Liu Mingchuan's city (electric light, railway), 1895, the walls removed, the Taiwan Shrine (1901), the museum, the Government-General building (1919), Taihoku City (1920), the prince's visit (1923), the university (1928), water and sewers, Beitou hot springs, Dadaocheng's writers, painters and the Cultural Association, the airfield (1936), the 1935 fair | 45 | ~200 |
+| `1945_1986` | the air raid, the handover, 1947, 1949 and the refugees, the White Terror in the city, the 1957 riot, the National Palace Museum (1965), the special municipality (1967), the Grand Hotel, the memorial halls (1972, 1980), Zhongshan Freeway city section, the veterans' villages, Zhongxiao East Road and Xinyi, the Cloud Gate dancers (1973), the zoo's move (1986) | 45 | ~180 |
+| `1987_present` | the protests, the Metro (1996), the elected mayors (1994), the parks, Eslite (1989), 1999, 2001, 2003, Taipei 101 (2004), the Pride march (2003), the high-speed rail station (2007), 2009, 2010, 2014, 2015, 2017, the first same-sex marriages (2019), COVID-19 in Wanhua (2021), the Performing Arts Center (2022), the Taipei Dome (2023), New Taipei city hall at Banqiao, Tamsui light rail and the Danjiang Bridge | 45 | ~230 |
+
+Expected cards are a guide, not a target.
+
+### Kaifeng (2026-12-22)
+
+Area: Kaifeng prefecture-level city (Gulou, Longting, Shunhe, Yuwangtai and Xiangfu districts; Lankao, Qi, Tongxu and Weishi
+counties): Wei Daliang, Tang Bianzhou, Song Bianjing (Dongjing) with the palace, the Imperial Way, the Bian canal,
+Jinming Pool and Genyue, the Iron Pagoda, the Po Pagoda, Daxiangguo Temple, Yanqing Temple, the Dragon Pavilion, the
+Jewish quarter, Zhuxian town, the Yellow River at Liuyuankou and at Tongwaxiang (Lankao), Jiao Yulu's Lankao. Zhengzhou with
+Huayuankou, Zhongmu, Luoyang, Xuchang, Shangqiu and Chanyuan (Puyang) are OUT. Region: east_asia.
+
+- Dates: convert Chinese lunisolar and regnal dates per policy.md; many Song events fall in the 11th or 12th lunar month, so
+  check the CE year. Disputed: the move of the Wei capital to Daliang (364, 361 or 340 BCE), the battle of Zhuxianzhen
+  (1140), the arrival of the Jews. Edge events: the Later Liang capital (907) is in `907_1126`; the first Jin siege (early 1126)
+  is in `907_1126`; the outer wall falls on 9 January 1127 and the emperors are carried off in spring 1127 (world card
+  1127), all in `1127_1641`; Li Zicheng's first siege (1641) is in `1127_1641`, the second begins at the turn of 1641/1642
+  and the third siege and the flood (1642; world cards) are in `1642_1948`; the two communist captures (June and October
+  1948) are in `1642_1948`.
+- The OUT rule covers each court and government seated in the city: Wei at Daliang (4th century–225 BCE), Later Liang, Later
+  Jin, Later Han and Later Zhou (907–960), the Northern Song (960–1127), Zhang Bangchang's Chu and Liu Yu's Qi (1127–1137),
+  the Jin southern capital (1214–1233), Han Lin'er's Song (1358–1359), the Ming prince of Zhou, and Henan province (to 1954):
+  accessions, coups inside the palace, laws, New Policies, examinations as a state system, wars elsewhere, treaties, court
+  compilations. IN: palaces, walls, canals, temples, observatories and clocks built in the city, markets and their rules, the
+  Kaifeng prefecture and its prefects (Bao Zheng, 1057), city fires, floods, riots and executions, painters' and
+  printers' works about the city, foundings of schools seated in it. The arrival and the departure of a seat are cards.
+- Main stage (IN as cards; a world_ref when the world grid holds the event): the Qin flooding of Daliang (225 BCE), the Bianzhou
+  mutinies (799 and others), Li Xilie's capture (783/784), the Khitan occupation (947), Chen Dong's student protest (1126),
+  the Jin sieges, the Mongol siege, the epidemic and Cui Li's coup (1232–1233), the 1234 Song entry, Liu Futong's capture
+  (1358), the Ming capture (1368), the sieges of Li Zicheng, the 1642 and 1841 floods, the 1855 breach at Tongwaxiang, the
+  Japanese capture (June 1938), the 1948 battle, Liu Shaoqi's death in the city (12 November 1969), the Lankao
+  orphanage fire (2013), the night cyclists from Zhengzhou (November 2024).
+- `Dongjing Meng Hua Lu` and `Along the River During the Qingming Festival` describe the city: a dated opening, market rule or
+  festival in the first is a card; the date of the painting is `disputed`.
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre907` | the Neolithic sites, Qi state, Qifeng (Spring and Autumn), Daliang and the Hong Canal, the 225 BCE flood, Han Chenliu, Cai Yong and Cai Yan of Yu, Bianzhou (578), Jianguo Temple (555) and Daxiangguo Temple (711–712), the Bian canal (605), Li Mian's wall (781), the Xuanwu army and its mutinies, Zhu Wen (883) | 35 | ~50 |
+| `907_1126` | the Five Dynasties capital, the outer wall (955), the Song palace, Fan Tower, the Po Pagoda (974), the Kaibao wooden pagoda (989) and its fire (1044), the Iron Pagoda, Jinming Pool, the end of the ward curfews, the Bian canal works, the observatories, Su Song's clock (1088–1094), the academies, the painting academy, city fires and floods, epidemics, Yuqing Zhaoying Palace (1015, burned 1029), Genyue, Fang La's execution, the 1126 siege | 45 | ~120 |
+| `1127_1641` | the fall, Zong Ze's defence, the Qi and Jin city, the synagogue (1163), the Jin southern capital, the Mongol siege, Yuan Bianliang, Yanqing Temple, Yellow River floods (1387, 1461 and others), the Ming wall (1368), the Zhou prince's palace, the Jewish steles (1489, 1512), Zhuxian town, the 1641 siege | 45 | ~90 |
+| `1642_1948` | the flood and the rebuilt city (1662), the new synagogue (1663) and its steles, the Dragon Pavilion, the examination halls, the 1841 flood, the last synagogue (about 1860), the 1902 and 1903–1904 national examinations held in the city, the railway (1907–1909), Henan University (1912), missions and hospitals, the 1911 rising, Feng Yuxiang's city works (1922, 1927), the provincial museum (1927), the occupation, the 1948 battle | 45 | ~120 |
+| `1949_present` | the capital moves to Zhengzhou (1954), the chemical and valve works, Mao's Yellow River visit (1952), Jiao Yulu (1962–1964), Liu Shaoqi's death, the palace and wall excavations (1981), Song Street (1988), Millennium City Park (1998), Xiangfu district (2014), the chrysanthemum fair, the Yellow River bridge (1989), the Zhengzhou–Kaifeng road and railway (2006, 2014), the 2013 fire, the free-trade area (2017), Zhouqiao bridge excavations (2018–2022), the 2021 floods, the 2024 night cyclists, the Iron Pagoda and wall repairs | 45 | ~90 |
+
+Expected cards are a guide, not a target. The Northern Song court is mostly OUT or already in the world grid. A thin era is
+correct; do not pad.
+
+### Guangzhou (2026-12-22)
+
+Area: Guangzhou prefecture-level city, all eleven districts (Yuexiu with the old walled city, Beijing Road and Yuexiu Hill, Liwan with
+Xiguan, the Thirteen Factories site and Shamian, Haizhu with Honam, Tianhe, Baiyun with Baiyun Mountain and Sanyuanli, Huangpu
+with Whampoa, Changzhou Island and the Nanhai God Temple, Panyu, Nansha, Huadu with Hong Xiuquan's village, Conghua,
+Zengcheng). Foshan (also when it was in Nanhai county), Macau, Hong Kong, and Humen with the Bogue forts (Dongguan) are
+OUT. The Nansha side of the Bogue (Shangxiahengdang, Dajiao forts) is IN. Region: east_asia.
+
+- Dates: convert Chinese lunisolar and regnal dates per policy.md before 1912. Legendary: the Five Rams and the Chu fort (Chuting) are
+  left out. Disputed: Ren Xiao's founding of Panyu (214 BCE), the Qin–Han shipyard site, Bodhidharma's landing (526 or
+  527), the Huaisheng Mosque (627 by tradition), the date of Huineng's flag debate (676). Edge events: the Qin conquest (214 BCE)
+  is in `214bce_970`; the Song capture (971; world card) is in `971_1756`; the one-port order (1757; world card) is in
+  `1757_1910`; the New Army uprising (February 1910) is in `1757_1910`; Huanghuagang (April 1911; world card) is in `1911_1948`;
+  the PLA entry (14 October 1949) is in `1949_present`.
+- The OUT rule covers each court and government seated in the city: Nanyue (204–111 BCE), Southern Han (917–971), the
+  Shaowu court (1646–1647), the Tang Lingnan governors, the Qing Liangguang viceroys and Guangdong province (to today), Sun
+  Yat-sen's governments (1917–1926), the Nationalist government (1925–1926), its return in 1949: accessions, wars elsewhere, provincial and national
+  laws, party decisions. Their palaces, tombs, walls and city works are IN; so is the arrival of a seat of
+  government. The Canton trade is a city subject: the hongs, the factories, first ships and trade rules for the port are IN.
+- Opium War: events at the factories and in the city are IN; the destruction of the opium at Humen (1839) and the battles
+  of the Bogue on the Dongguan side are OUT.
+- Main stage (IN as cards; a world_ref when the world grid holds the event): the pirates' raid (758), Huang Chao's sack (879), the
+  Song–Yuan fights (1276–1278), Huang Xiaoyang's siege (1449–1450), the Qing captures (1647, 1650), the Lady Hughes affair
+  (1784), the factories' fire (1822), Napier (1834), the siege of the factories (March 1839), the battle and ransom of the city and
+  Sanyuanli (May 1841), the Red Turban siege and executions (1854–1855), the Arrow (1856), the factories burned (December
+  1856), the capture and occupation (1857–1861), the 1895 rising, the 1910 and 1911 risings, the Merchant Corps (1924),
+  Chen Jiongming's attack (1922), the Shakee massacre (23 June 1925), Liao Zhongkai's murder (1925), the Zhongshan warship (1926),
+  the Canton Uprising (December 1927), the Japanese bombing and capture (1937–1938), the Haizhu Bridge blown up (1949), the
+  1967 fighting, the Li Yizhe poster (1974), the 1989 protests, the airport collision (2 October 1990), Sun Zhigang (2003), SARS
+  in the city, the 2022 Haizhu lockdown protests.
+- International congresses, fairs and games held in the area are IN (the Canton Fair from 1957, the 1987 and 2001 National Games, the
+  2010 Asian Games, the 2025 National Games opening).
+- Labour congresses and Communist Party congresses held in the city (1922, 1923, 1925) are IN as meetings; their decisions are OUT.
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre214bce` | the Neolithic and Bronze Age sites inside the area (Jinlansi, the Huangpu and Zengcheng hill sites), the first settlement of the delta | 25 | ~8 |
+| `214bce_970` | Panyu, the Nanyue palace and its water garden, the wooden water gate, Zhao Mo's tomb, the Han conquest and fire (111 BCE), Bu Zhi's rebuilt city (217), Guangzhou named (226), the Guangxiao Temple and its translators, Liurong Temple (537), Bodhidharma, the Nanhai God Temple (594), Huineng (676), the Tang foreign quarter, Yijing, the pirates (758), Huang Chao, Xing Wangfu and the Southern Han iron pagodas (963, 967) and gardens | 45 | ~90 |
+| `971_1756` | the trade office, the three Song city walls, the Flower Pagoda (1097), the foreign quarter, Yuan and Ming city, Zhenhai Tower (1380), the walls joined, Huang Xiaoyang, the Portuguese (1517), the Jesuits, the academies, the Qing sieges, Shang Kexi, the banner quarter, the Cohong, the first English, French and other ships, the Whampoa anchorage and pagodas | 45 | ~120 |
+| `1757_1910` | the Canton System, the hong merchants, the first ships of each nation, the fires, export art, cowpox, Morrison, the Canton hospital, the Chinese Repository, the Opium Wars in the city, Shamian (1859–1861), the Sacred Heart Cathedral (1863–1888), the Chen clan academy (1894), Guangya Academy, the mint (1889), the plague (1894), the reformers' school (1891), the waterworks, electric light, the Kowloon and Hankow railways, the risings | 45 | ~210 |
+| `1911_1948` | the 1911 change, the walls pulled down (1918–1921), the city government (1921), Sun Fo's roads, arcades and parks, Sun Yat-sen University (1924), Whampoa, the strikes, 1925–1927, the Sun Yat-sen Memorial Hall (1931), the Haizhu Bridge (1933), Aiqun Hotel (1937), Lingnan painters and Cantonese opera, the bombing, the occupation, the 1945 surrender, the post-war riots (Shamian 1948) | 45 | ~190 |
+| `1949_present` | the PLA entry, the Canton Fair (1957), the Cultural Revolution, the Nanyue tomb discovery (1983), White Swan Hotel (1983), Tianhe, the Metro (1997), the new airport (2004), University Town (2004), the 2003 cases, the Asian Games, Canton Tower, the Opera House (2010), the African traders of Xiaobei, the football club titles, the urban villages (Xian), the 2010 Cantonese-language protest, COVID-19, the 2022 protests, the 2025 National Games | 45 | ~230 |
+
+Expected cards are a guide, not a target.
