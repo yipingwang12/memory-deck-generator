@@ -1,0 +1,590 @@
+# City: New Orleans x 1718 to 1802 (the French town, Pauger's streets, levees, the German Coast, slavery, the Ursulines,
+# the Spanish years, the revolt against Ulloa, the Cabildo, the Acadian Coast, Baton Rouge, two fires, Carondelet).
+# DRAFT 2026-12-21.
+# Area: Orleans + Jefferson Parishes, Chalmette, the river parishes St Charles, St John the Baptist, St James and
+# Ascension, East Baton Rouge. Pointe Coupee, Iberville, Natchez, the Balize and the Gulf Coast are OUT.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"). Levees and canals are science.
+# World-grid events -> world_refs. Acts for all Louisiana, treaties and wars elsewhere -> out_refs.
+# Dates: memory pass + web check (25 of 45 searches). Main sources: Villiers du Terrage, Foundation of New Orleans
+# (1920); Martin, History of Louisiana (1882 ed.); Gayarre, History of Louisiana I-III; Fortier, History of Louisiana
+# I-II (1904); Kendall, History of New Orleans (1922); Roth, Louisiana Hurricane History (NWS); 64 Parishes; Wikipedia (WP).
+# Edge events: the founding (1718) and the seat move (1722) are world_refs; the closing of the deposit (October 1802)
+# is a card here; the two transfers of 1803 belong to 1803_1861.
+# Peg: last two digits of the year; approximate year ending 00 -> first two digits.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1721, peg: ant, confidence: disputed, source: "WP: Baton Rouge (its history page also gives 1719)",
+     event: "The French set up a military and trading post at Baton Rouge",
+     place: "Baton Rouge",
+     scene: "A giant ANT drags logs up the Baton Rouge bluff and stacks them into a French trading post."}
+  - {year: 1722, peg: nun, confidence: high, source: "Villiers 1920 (6 September)",
+     event: "The engineer Pauger tears down Traverse's house because it breaks the street line, and jails him",
+     place: "French Quarter",
+     scene: "A NUN kicks down Traverse's crooked house for Pauger, because it blocks the new French Quarter street."}
+  - {year: 1725, peg: nail, confidence: high, source: "AAIHS: Louis Congo (21 November)",
+     event: "The slave Louis Congo is freed and becomes the public executioner",
+     place: "New Orleans",
+     scene: "Louis Congo picks the lock of his slave chain with a NAIL, then hammers the same NAIL into the New Orleans gallows."}
+  - {year: 1729, peg: knob, confidence: high, source: "Kendall 1922; Gayarre I (December)",
+     event: "Governor Périer digs a moat and sets a palisade round the city after the Natchez revolt",
+     place: "New Orleans ramparts",
+     scene: "Frightened settlers grab a huge brass KNOB and pull the new palisade gate of New Orleans shut above the moat."}
+  - {year: 1729, peg: knob, confidence: high, source: "Gayarre I: Périer's dispatch (December)",
+     event: "Armed slaves destroy the Chouacha village near the city on Governor Périer's order",
+     place: "Chouacha village, by New Orleans",
+     scene: "On Périer's order, armed slaves tear the KNOB off the Chouacha village door and burn the houses near New Orleans."}
+  - {year: 1731, peg: moth, confidence: medium, source: "WP: Samba rebellion; AAIHS: Louis Congo",
+     event: "Eight Bambara slaves are broken on the wheel and a woman is hanged for an alleged plot",
+     place: "Place d'Armes",
+     scene: "A MOTH circles the executioner's torch, falls on the turning wheel at the Place d'Armes and is crushed with eight Bambara men."}
+  - {year: 1734, peg: hammer, confidence: high, source: "Gayarre I (order of 12 July)",
+     event: "Bienville and Salmon order barracks on both sides of the Place d'Armes",
+     place: "Place d'Armes",
+     scene: "Bienville bangs a HAMMER on the left side of the Place d'Armes, then on the right, and barracks jump up at each blow."}
+  - {year: 1750, peg: lasso, confidence: high, source: "Gayarre II",
+     event: "A slave named Joseph is whipped and branded for counterfeiting paper money",
+     place: "New Orleans",
+     scene: "A LASSO snatches the forger Joseph off a New Orleans street, his false notes flying, and ties him to the whipping post."}
+  - {year: 1758, peg: wolf, confidence: disputed, source: "Fortier I (after 1757); Gayarre II gives 1754",
+     event: "Soldiers who killed their cruel commander on Cat Island are put to death in the city",
+     place: "New Orleans",
+     scene: "Soldiers who shot their commander as a WOLF on Cat Island are broken on a New Orleans wheel under his WOLF skin."}
+  - {year: 1758, peg: wolf, confidence: disputed, source: "Kendall 1922; Martin puts it a year later",
+     event: "Governor Kerlerec begins new barracks in the lower town for troops from Fort Duquesne",
+     place: "Lower French Quarter",
+     scene: "A WOLF pack in torn uniforms arrives from Fort Duquesne, and Kerlerec builds it a barracks den in the lower French Quarter."}
+  - {year: 1760, peg: cheese, confidence: high, source: "Gayarre II (2 January)",
+     event: "A council of officers orders a ditch and a palisade round the city against the English",
+     place: "New Orleans ramparts",
+     scene: "Officers cut a ditch round New Orleans as if they slice a wheel of CHEESE, and stand the rind up as a palisade."}
+  - {year: 1763, peg: gem, confidence: high, source: "WP: Timeline of Baton Rouge",
+     event: "British rule begins at Baton Rouge",
+     place: "Baton Rouge",
+     scene: "A British officer pries the GEM out of the French crown at Baton Rouge and screws it into his own."}
+  - {year: 1765, peg: jelly, confidence: high, source: "Fortier I; Kendall 1922 (February)",
+     event: "The French director D'Abbadie dies in the city",
+     place: "New Orleans",
+     scene: "D'Abbadie collapses face down into a bowl of JELLY at his New Orleans desk and dies before Spain takes over."}
+  - {year: 1765, peg: jelly, confidence: high, source: "Martin; Kendall 1922",
+     event: "Planters meet in the city and send Jean Milhet to beg the king of France to keep Louisiana",
+     place: "New Orleans",
+     scene: "Planters in New Orleans shape a trembling JELLY king of France and send Jean Milhet to beg on his knees before it."}
+  - {year: 1766, peg: judge, confidence: high, source: "WP; Fortier I (5 March)",
+     event: "Antonio de Ulloa, the first Spanish governor, lands in a storm",
+     place: "New Orleans levee",
+     scene: "The storm throws a soaked JUDGE in a Spanish wig, Ulloa, onto the levee, where the silent crowd turns away."}
+  - {year: 1766, peg: judge, confidence: medium, source: "WP: Fort Bute (engineer sent 1765, built 1766)",
+     event: "The British build Fort Bute at Bayou Manchac, below Baton Rouge",
+     place: "Bayou Manchac",
+     scene: "A British JUDGE bangs his gavel on the Bayou Manchac mud, and each blow drives in one more post of Fort Bute."}
+  - {year: 1768, peg: chef, confidence: high, source: "Gayarre II; Fortier I (night of 27 October)",
+     event: "Rebels spike the cannon at the Tchoupitoulas gate before the revolt",
+     place: "Tchoupitoulas gate",
+     scene: "By night a CHEF rams his iron skewers into the cannon at the Tchoupitoulas gate, so no gun can fire on the rebels."}
+  - {year: 1769, peg: ship, confidence: high, source: "Martin; Kendall 1922 (18 August)",
+     event: "Alejandro O'Reilly lands troops and raises the flag of Spain in the square",
+     place: "Place d'Armes",
+     scene: "O'Reilly's SHIP rams through the levee into the Place d'Armes, and its mast becomes the pole for the Spanish flag."}
+  - {year: 1769, peg: ship, confidence: high, source: "Fortier I (20 October)",
+     event: "The Spanish burn the rebels' printed Memorial in the public square",
+     place: "Place d'Armes",
+     scene: "The clerk folds the rebels' Memorial into a paper SHIP and burns it to ashes in the Place d'Armes."}
+  - {year: 1769, peg: ship, confidence: high, source: "Martin",
+     event: "The rebel leader Joseph Villeré dies as a prisoner on a Spanish frigate",
+     place: "Port of New Orleans",
+     scene: "A Spanish SHIP at the levee swallows Villeré alive, slams its hatch, and spits out his bloody shirt."}
+  - {year: 1769, peg: ship, confidence: high, source: "Martin; Kendall 1922 (1 December)",
+     event: "The Cabildo, the Spanish town council, meets for the first time",
+     place: "New Orleans",
+     scene: "New councillors of New Orleans climb into a SHIP, take the oars and call their crew the Cabildo."}
+  - {year: 1769, peg: ship, confidence: medium, source: "search: WP Monsanto family; Jewish Virtual Library",
+     event: "O'Reilly expels the Jewish merchant Isaac Monsanto and his family",
+     place: "New Orleans",
+     scene: "O'Reilly packs the Monsanto family and their trunks into a SHIP at New Orleans and kicks it out into the river."}
+  - {year: 1770, peg: goose, confidence: high, source: "Martin (22 February)",
+     event: "The city gets its first income: taxes on taverns and butchers, and a levee fee on ships",
+     place: "New Orleans",
+     scene: "A tax GOOSE marches through the taverns of New Orleans, bites each keeper and lays a coin in the city chest."}
+  - {year: 1778, peg: cave, confidence: medium, source: "Kendall 1922",
+     event: "Governor Gálvez makes the English speakers of the city swear an oath",
+     place: "New Orleans",
+     scene: "Gálvez herds the English speakers of New Orleans into a CAVE, and lets out only those who swear the oath."}
+  - {year: 1779, peg: cowboy, confidence: high, source: "Fortier II (27 August)",
+     event: "Gálvez marches from the city against the British with regulars, settlers and free Black militia",
+     place: "New Orleans",
+     scene: "Gálvez, a COWBOY in a Spanish coat, drives soldiers, settlers and free Black militiamen out of New Orleans toward the British forts."}
+  - {year: 1779, peg: cowboy, confidence: high, source: "WP: Fort New Richmond",
+     event: "The British build Fort New Richmond at Baton Rouge",
+     place: "Baton Rouge",
+     scene: "A British COWBOY digs his spurs along the Baton Rouge bluff until the furrow becomes the ditch of Fort New Richmond."}
+  - {year: 1779, peg: cowboy, confidence: high, source: "WP: Battle of Lake Pontchartrain (7 September)",
+     event: "Gálvez captures Fort Bute at Bayou Manchac",
+     place: "Fort Bute, Bayou Manchac",
+     scene: "A Spanish COWBOY ropes the blockhouse of Fort Bute at Bayou Manchac and pulls it down on its tiny garrison."}
+  - {year: 1779, peg: cowboy, confidence: high, source: "WP: Battle of Lake Pontchartrain (10 September)",
+     event: "The American schooner Morris captures the British sloop West Florida on Lake Pontchartrain",
+     place: "Lake Pontchartrain",
+     scene: "An American COWBOY leaps from the Morris across Lake Pontchartrain and rides the captured sloop West Florida like a bull."}
+  - {year: 1784, peg: fairy, confidence: high, source: "WP: Juan San Malo (19 June)",
+     event: "Juan San Malo, the leader of the runaway slaves of the swamps, is hanged before the church",
+     place: "Plaza de Armas",
+     scene: "A swamp FAIRY tugs at the rope before the church on the Plaza de Armas, but San Malo hangs."}
+  - {year: 1786, peg: fish, confidence: high, source: "WP: Tignon law (2 June)",
+     event: "Governor Miró's good-order edict makes free women of colour wear a headscarf",
+     place: "New Orleans",
+     scene: "Miró slaps a wet FISH over the jewelled hair of each free woman of colour in New Orleans, and they tie it as a scarf."}
+  - {year: 1792, peg: piano, confidence: high, source: "Kendall 1922 (22 January)",
+     event: "Governor Carondelet divides the city into four wards, each with a commissary",
+     place: "New Orleans",
+     scene: "Carondelet saws a PIANO shaped like New Orleans into four wards and gives each commissary one piece."}
+  - {year: 1792, peg: piano, confidence: high, source: "Fortier II (March)",
+     event: "The adventurer William Augustus Bowles is held as a prisoner in the city",
+     place: "New Orleans",
+     scene: "Spanish guards invite Bowles to play a PIANO in New Orleans, then slam the lid on his hands and lock him up."}
+  - {year: 1792, peg: piano, confidence: disputed, source: "WP: New Orleans Mint; Martin and Fortier give 1793",
+     event: "Carondelet rings the city with new forts, among them San Carlos",
+     place: "Fort San Carlos, Esplanade Avenue",
+     scene: "Carondelet stands a black PIANO at each corner of New Orleans, and guns slide out between the keys of Fort San Carlos."}
+  - {year: 1793, peg: palm, confidence: high, source: "Martin; Fortier II",
+     event: "Carondelet bans martial dances to French revolutionary tunes at the theatre and arrests six men",
+     place: "Theatre, St Peter Street",
+     scene: "At the St Peter Street theatre, Carondelet's PALM slaps the dancers off the stage and squeezes six republicans in its fist."}
+  - {year: 1794, peg: bear, confidence: medium, source: "WP: New Orleans fire of 1794 (December)",
+     event: "A schooner on the river becomes the jail after the fire",
+     place: "Port of New Orleans",
+     scene: "With the jail in ashes, a BEAR carries the prisoners down the levee and locks them in a schooner."}
+  - {year: 1796, peg: peach, confidence: high, source: "Fortier II (November)",
+     event: "Carondelet arrests the visiting French general Collot as a spy",
+     place: "New Orleans",
+     scene: "Guards in New Orleans split a PEACH, find General Collot's secret river maps round the stone, and arrest him."}
+  - {year: 1799, peg: pipe, confidence: high, source: "WP; Fortier II (18 July)",
+     event: "Governor Gayoso de Lemos dies in office",
+     place: "New Orleans",
+     scene: "Governor Gayoso's PIPE drops from his mouth in New Orleans, breaks on the floor, and he falls dead beside it."}
+  - {year: 1799, peg: pipe, confidence: high, source: "WP: The Cabildo",
+     event: "The new Cabildo building beside the church is finished",
+     place: "The Cabildo",
+     scene: "The builder sets a stone PIPE as the last chimney on the Cabildo, and it puffs smoke over the square."}
+  # science
+  - {year: 1720, peg: nose, confidence: high, source: "Villiers 1920 (August)",
+     event: "Enslaved Africans work on the first levee",
+     place: "New Orleans levee",
+     scene: "A muddy giant NOSE lies along the river, and enslaved Africans pack earth onto it until it is a levee."}
+  - {year: 1721, peg: ant, confidence: high, source: "Villiers 1920; Fortier I (29 March)",
+     event: "The engineer Adrien de Pauger arrives and lays out the straight streets of the town",
+     place: "French Quarter",
+     scene: "Pauger dips an ANT in ink, and it marches in straight lines that become the streets of the French Quarter."}
+  - {year: 1724, peg: hanger, confidence: high, source: "Villiers 1920 (January)",
+     event: "The engineer Chaville reports that the big levee before the town is complete",
+     place: "New Orleans levee",
+     scene: "Chaville bends a HANGER as long as the town, hooks it to the riverbank, and it holds back the river as a levee."}
+  - {year: 1727, peg: ink, confidence: medium, source: "Kendall 1922; WP (years 1727 to 1729)",
+     event: "Governor Périer finishes a levee along the whole front of the town",
+     place: "New Orleans levee",
+     scene: "The river rises as black INK, but Périer's finished levee stops the INK before one drop stains the town."}
+  - {year: 1728, peg: knife, confidence: medium, source: "Martin (undated, under 1727 to 1728)",
+     event: "A wide drainage ditch is dug in Bourbon Street (approximate)",
+     place: "Bourbon Street",
+     scene: "A giant KNIFE slices Bourbon Street open from end to end, and the swamp water drains down the cut."}
+  - {year: 1740, peg: horse, confidence: high, source: "Fortier I",
+     event: "The planter Dubreuil digs a canal near the city at his own cost",
+     place: "Near New Orleans",
+     scene: "Dubreuil's own HORSE drags a plough so deep beside New Orleans that river water runs in behind it as a canal."}
+  - {year: 1743, peg: ram, confidence: medium, source: "WP: Charity Hospital",
+     event: "The second Charity Hospital opens on Basin Street",
+     place: "Basin Street",
+     scene: "A RAM butts the beds of the poor out of the old Charity Hospital and through the door of the new one on Basin Street."}
+  - {year: 1783, peg: foam, confidence: disputed, source: "search: 1783; other pages give 1788 or 1790",
+     event: "The enslaved doctor James Derham gains his freedom and opens a practice in the city",
+     place: "New Orleans",
+     scene: "James Derham washes off his slave brand with soap FOAM, then lathers his first free patient's throat in New Orleans."}
+  - {year: 1785, peg: waffle, confidence: high, source: "Martin; Gayarre III",
+     event: "Governor Miró builds a hospital for lepers behind the city",
+     place: "Lepers' Land, by Bayou St John",
+     scene: "Miró presses a giant WAFFLE into the ridge by Bayou St John and puts one leper safely in each square room."}
+  - {year: 1785, peg: waffle, confidence: medium, source: "WP: Charity Hospital",
+     event: "The third Charity Hospital is built, later named San Carlos",
+     place: "Charity Hospital",
+     scene: "Masons build the third Charity Hospital with WAFFLE bricks and pour syrup between them for mortar."}
+  - {year: 1794, peg: bear, confidence: high, source: "WP: Carondelet Canal; Martin (June)",
+     event: "Convicts and slaves begin to dig Carondelet's canal to Bayou St John",
+     place: "Carondelet Canal",
+     scene: "A chained BEAR claws the swamp behind the city, and its trench to Bayou St John becomes Carondelet's canal."}
+  - {year: 1796, peg: peach, confidence: high, source: "Martin; WP: Carondelet Canal",
+     event: "Schooners reach the basin behind the city, and the Cabildo names the Canal Carondelet",
+     place: "Carondelet Canal basin",
+     scene: "The first schooner sails up the Canal Carondelet and dumps a PEACH cargo that fills the basin to the brim."}
+  - {year: 1796, peg: peach, confidence: high, source: "Gayarre III; Fortier II",
+     event: "Eighty oil lamps light the streets, and thirteen night watchmen begin their rounds",
+     place: "French Quarter",
+     scene: "A watchman lights a glowing PEACH on each street corner of the French Quarter, and robbers run from the light."}
+  - {year: 1801, peg: soda, confidence: medium, source: "search: WP James Derham",
+     event: "The city limits the Black doctor James Derham to throat cures because he has no degree",
+     place: "New Orleans",
+     scene: "Spanish officials in New Orleans pour out all Derham's medicines and leave him one bottle of SODA for sore throats."}
+  # religion
+  - {year: 1723, peg: gnome, confidence: high, source: "WP: St Charles Parish",
+     event: "German settlers found the chapel of St John at Karlstein, St Charles Parish",
+     place: "Karlstein, St Charles Parish",
+     scene: "A German GNOME baptises himself in a rain barrel at Karlstein, then nails a cross on it, the settlers' first chapel."}
+  - {year: 1726, peg: nacho, confidence: high, source: "WP: Adrien de Pauger (9 June)",
+     event: "The engineer Pauger dies and is buried in the unfinished parish church",
+     place: "Parish church of St Louis",
+     scene: "Mourners bury Pauger in his roofless church under a NACHO, stood on its point as a gravestone."}
+  - {year: 1727, peg: ink, confidence: high, source: "Kendall 1922; Martin",
+     event: "The Jesuits settle on a plantation just above the city",
+     place: "Common Street, Central Business District",
+     scene: "A Jesuit spills his INK along Common Street, and the black stain marks the edge of the order's new plantation."}
+  - {year: 1734, peg: hammer, confidence: high, source: "64 Parishes: Ursuline Convent; Fortier I",
+     event: "The Ursulines move into their first convent",
+     place: "Ursuline Convent, Chartres Street",
+     scene: "The Ursulines smash the lock of their rented house with a HAMMER and march it to the new Chartres Street convent."}
+  - {year: 1740, peg: horse, confidence: high, source: "WP: St Charles Parish",
+     event: "A log church, later called the Little Red Church, opens at Destrehan, St Charles Parish",
+     place: "St Charles Borromeo, Destrehan",
+     scene: "A red HORSE hauls the logs to Destrehan, and rubs against the finished church until its walls turn red."}
+  - {year: 1763, peg: gem, confidence: high, source: "Martin; Kendall 1922 (July)",
+     event: "The Jesuits are expelled, their land is sold at auction and their chapel is razed",
+     place: "Jesuit plantation, New Orleans",
+     scene: "An auctioneer pries the GEM from the Jesuits' altar in New Orleans, sells it, and the chapel falls down."}
+  - {year: 1770, peg: goose, confidence: medium, source: "search: LSU AgCenter, St James Parish",
+     event: "The Acadians at Cabannocé, St James Parish, get the church parish of St James",
+     place: "St James Parish",
+     scene: "A GOOSE rings the first bell of St James church with its beak, and the Acadian families run in from the river."}
+  - {year: 1772, peg: coin, confidence: high, source: "WP: St John the Baptist Parish",
+     event: "The church of St John the Baptist is built at Edgard, on the German Coast",
+     place: "Edgard, St John the Baptist Parish",
+     scene: "Each German settler at Edgard drops a COIN on the pile, and the pile rises into the church of St John the Baptist."}
+  - {year: 1772, peg: coin, confidence: high, source: "WP: Donaldsonville (15 August)",
+     event: "Ascension church is founded at the future Donaldsonville",
+     place: "Ascension Catholic Church, Donaldsonville",
+     scene: "A COIN stamped with Christ floats up into the sky at Donaldsonville, and Acadians build Ascension church under it."}
+  - {year: 1772, peg: coin, confidence: high, source: "Gayarre III (19 July)",
+     event: "Father Cirilo and the Spanish Capuchins enter the city in procession",
+     place: "New Orleans",
+     scene: "Father Cirilo rolls a huge Spanish COIN before the procession into New Orleans, and it flattens a French Capuchin's hat."}
+  - {year: 1774, peg: car, confidence: disputed, source: "WP: Antonio de Sedella; Fortier II gives 1779",
+     event: "The Spanish Capuchin Antonio de Sedella, later the loved Père Antoine, arrives",
+     place: "New Orleans",
+     scene: "A CAR skids off the ship's ramp onto the New Orleans levee, and barefoot Père Antoine climbs out from behind the wheel."}
+  - {year: 1781, peg: foot, confidence: high, source: "Fortier II",
+     event: "Father Cirilo becomes auxiliary bishop for Louisiana, with his home in the city",
+     place: "New Orleans",
+     scene: "A bishop's mitre drops from the sky onto Father Cirilo's bare FOOT in New Orleans, so he wears it there."}
+  - {year: 1786, peg: fish, confidence: high, source: "64 Parishes: Ursuline Convent",
+     event: "Almonester builds a chapel for the Ursulines",
+     place: "Ursulines Avenue",
+     scene: "Almonester splits a giant FISH on Ursulines Avenue, and its rib cage becomes the roof beams of the nuns' new chapel."}
+  - {year: 1789, peg: fob, confidence: disputed, source: "Fortier II: Miró's June dispatch; it prints 1788",
+     event: "Governor Miró ships Father Sedella to Spain to keep the Inquisition out",
+     place: "New Orleans",
+     scene: "Soldiers wake Father Sedella at midnight by his ticking FOB, seize it, and haul him by its chain to a Spain-bound ship."}
+  - {year: 1792, peg: piano, confidence: medium, source: "search: AP 2017; WP: St Joseph Cathedral",
+     event: "The Catholic parish of Our Lady of Sorrows, later St Joseph, begins at Baton Rouge",
+     place: "St Joseph Cathedral, Baton Rouge",
+     scene: "Father Burke uses an upturned PIANO as the first altar of Our Lady of Sorrows at Baton Rouge, and its strings moan."}
+  - {year: 1793, peg: palm, confidence: medium, source: "search: HNOC, Masonic lodges",
+     event: "The Masonic lodge Parfaite Union opens, the first in the city",
+     place: "New Orleans",
+     scene: "Masons in New Orleans press PALM to PALM in a secret grip, and the first lodge door swings open."}
+  - {year: 1795, peg: bell, confidence: high, source: "WP: Peñalver y Cárdenas (17 July)",
+     event: "Luis Peñalver, the first bishop of Louisiana, enters the city",
+     place: "St Louis Cathedral",
+     scene: "The cathedral BELL rings so hard that it flies off, lands over Bishop Peñalver at the door, and slides him inside."}
+  # arts
+  - {year: 1775, peg: eagle, confidence: medium, source: "WP: Houmas House",
+     event: "Latil builds his house on Houma land in Ascension Parish (approximate)",
+     place: "Houmas House, Ascension Parish",
+     scene: "An EAGLE builds its nest on Houma land in Ascension Parish, and Latil steals the nest for the roof of his house."}
+  - {year: 1779, peg: cowboy, confidence: high, source: "Fortier II; Martin",
+     event: "Julien Poydras prints a French poem on the capture of Baton Rouge by Gálvez",
+     place: "New Orleans",
+     scene: "Poydras, a COWBOY poet on a New Orleans barrel, sings in French how Gálvez took Baton Rouge, and printers catch each verse."}
+  - {year: 1788, peg: fife, confidence: high, source: "WP: Madame John's Legacy",
+     event: "The house called Madame John's Legacy is rebuilt after the fire in the old French style",
+     place: "Madame John's Legacy, Dumaine Street",
+     scene: "A builder plays an old French tune on his FIFE, and burnt timbers hop back into Madame John's Legacy on Dumaine Street."}
+  - {year: 1789, peg: fob, confidence: medium, source: "WP: Ormond Plantation House (shortly before 1789)",
+     event: "Pierre Trépagnier builds Ormond Plantation House at Destrehan (approximate)", place: "Destrehan, St Charles Parish",
+     scene: "Pierre Trépagnier swings a watch FOB from the gallery of Ormond at Destrehan to check that his new walls hang straight."}
+  - {year: 1790, peg: bees, confidence: high, source: "WP: Destrehan Plantation",
+     event: "Charles Paquet, a free man of colour, completes Destrehan house in St Charles Parish",
+     place: "Destrehan Plantation, St Charles Parish",
+     scene: "Charles Paquet smokes the BEES out of the last roof beam of Destrehan house and seals it with their wax."}
+  - {year: 1790, peg: bees, confidence: medium, source: "WP: Whitney Plantation",
+     event: "The Haydel family builds the main house of Whitney Plantation (approximate)",
+     place: "Whitney Plantation, St John the Baptist Parish",
+     scene: "BEES carry painted flowers to the Whitney Plantation house and stick them on the ceilings with honey."}
+  - {year: 1791, peg: boot, confidence: high, source: "WP: The Presbytere",
+     event: "Gilberto Guillemard designs the Presbytère beside the church",
+     place: "The Presbytère",
+     scene: "Guillemard inks the sole of his BOOT and stamps the plan of the Presbytère on the ground beside the church."}
+  - {year: 1791, peg: boot, confidence: high, source: "WP: Magnolia Mound Plantation House",
+     event: "The plantation house at Magnolia Mound, Baton Rouge, is built",
+     place: "Magnolia Mound, Baton Rouge",
+     scene: "A builder fills his BOOT with mud and moss and slaps it into the walls of Magnolia Mound at Baton Rouge."}
+  - {year: 1793, peg: palm, confidence: medium, source: "WP: Theatre de la Rue Saint Pierre",
+     event: "The theatre director Madame Durosier hires actresses of colour",
+     place: "Theatre, St Peter Street",
+     scene: "Madame Durosier parts a painted PALM on the St Peter Street stage, and her new actresses of colour step out to applause."}
+  - {year: 1799, peg: pipe, confidence: high, source: "WP: Pitot House",
+     event: "Bartolomé Bosque builds the Pitot House on Bayou St John",
+     place: "Pitot House, Bayou St John",
+     scene: "Bosque plants his clay PIPE upright in the bank of Bayou St John as the first column of the Pitot House."}
+  - {year: 1800, peg: sauce, confidence: high, source: "WP: Theatre de la Rue Saint Pierre",
+     event: "A quarrel over reserved seats closes the St Peter Street theatre",
+     place: "Theatre, St Peter Street",
+     scene: "Two officials fight for one box at the St Peter Street theatre, throw hot SAUCE, and the doors are shut."}
+  # economy
+  - {year: 1723, peg: gnome, confidence: high, source: "Villiers 1920",
+     event: "The Company of the Indies finishes its big store in the town",
+     place: "New Orleans riverfront",
+     scene: "A GNOME with a Company badge stacks barrels on the riverfront to the rafters, then nails on the roof of the big store."}
+  - {year: 1751, peg: wallet, confidence: high, source: "Martin; Fortier II",
+     event: "The Jesuits plant sugar cane on their land above the city",
+     place: "Jesuit plantation, New Orleans",
+     scene: "A Jesuit buries his empty WALLET in a field above New Orleans, and sweet sugar cane sprouts from it."}
+  - {year: 1758, peg: wolf, confidence: high, source: "Fortier II; Martin",
+     event: "Dubreuil builds the first sugar mill of Louisiana just below the city",
+     place: "Faubourg Marigny",
+     scene: "Dubreuil harnesses a WOLF to the first sugar mill, in Marigny, and it runs in circles until the cane juice flows."}
+  - {year: 1764, peg: cherry, confidence: medium, source: "Martin (undated, under 1764)",
+     event: "British ships moor above the city as floating shops and trade against the law",
+     place: "Mississippi River, above New Orleans",
+     scene: "A British ship moored above New Orleans dangles a CHERRY on a string, and planters paddle out to buy smuggled goods."}
+  - {year: 1764, peg: cherry, confidence: high, source: "Rightor 1900",
+     event: "Governor d'Abbadie gives Denis Braud the sole right to print in New Orleans", place: "New Orleans",
+     scene: "Denis Braud squashes a CHERRY in his press, and the red page is Governor d'Abbadie's permit to print in New Orleans."}
+  - {year: 1769, peg: ship, confidence: medium, source: "Kendall 1922; WP: Oliver Pollock",
+     event: "The Irish trader Oliver Pollock sells a cargo of flour cheaply to the hungry city",
+     place: "Port of New Orleans",
+     scene: "Pollock's SHIP splits open at the levee and snows cheap flour over the hungry people of New Orleans."}
+  - {year: 1776, peg: cage, confidence: high, source: "WP: Luis de Unzaga (summer)",
+     event: "Gunpowder for the American rebels leaves the city secretly for Fort Pitt",
+     place: "New Orleans riverfront",
+     scene: "Boatmen hide gunpowder under parrots in a CAGE and row it from New Orleans to the American rebels."}
+  - {year: 1777, peg: cake, confidence: high, source: "WP: Oliver Pollock",
+     event: "Oliver Pollock becomes the American Congress's trade agent in the city",
+     place: "New Orleans",
+     scene: "Pollock cuts a CAKE iced with the American flag in his New Orleans shop, and muskets for Congress fall out."}
+  - {year: 1778, peg: cave, confidence: high, source: "WP: James Willing; Fortier II",
+     event: "The American raider James Willing sells plunder from British plantations in the city",
+     place: "New Orleans",
+     scene: "Willing opens a robber's CAVE on the New Orleans levee and auctions the silver that he stole from British planters."}
+  - {year: 1782, peg: oven, confidence: disputed, source: "French Market site; SAH Archipedia: 1779 ordinance",
+     event: "The Spanish build the first covered market of the city (approximate)",
+     place: "Chartres and Dumaine Streets",
+     scene: "Butchers at Chartres and Dumaine crowd under one huge brick OVEN, the first roof over the city market."}
+  - {year: 1787, peg: fox, confidence: high, source: "Fortier II; Gayarre III (June)",
+     event: "James Wilkinson lands with a cargo from Kentucky and makes a secret deal with Miró",
+     place: "Port of New Orleans",
+     scene: "A FOX named Wilkinson trots off a Kentucky flatboat at New Orleans, sells its tobacco, and whispers into Miró's ear."}
+  - {year: 1791, peg: boot, confidence: high, source: "WP: French Market; search: HMDB marker",
+     event: "The market moves to the levee, the site of the French Market",
+     place: "French Market",
+     scene: "A giant BOOT kicks the meat stalls out of the town, and they land on the levee as the French Market."}
+  - {year: 1794, peg: bear, confidence: high, source: "WP: Le Moniteur (3 March); Fortier II",
+     event: "Louis Duclot prints Le Moniteur de la Louisiane, the city's first newspaper",
+     place: "New Orleans",
+     scene: "Duclot inks a BEAR paw and stamps it on paper after paper, the first issue of Le Moniteur in New Orleans."}
+  - {year: 1802, peg: sun, confidence: high, source: "Fortier II (16 October)",
+     event: "The intendant Morales closes the port's deposit to American goods",
+     place: "Port of New Orleans",
+     scene: "Morales pulls the SUN down like a shutter over the New Orleans warehouse, and American boatmen curse in the dark."}
+  # society
+  - {year: 1718, peg: dove, confidence: high, source: "Villiers 1920 (28 November)",
+     event: "The Company grants the first town lots",
+     place: "New Orleans",
+     scene: "A DOVE drops deeds on the New Orleans mud, and the settler under each paper owns the lot where it lands."}
+  - {year: 1719, peg: tuba, confidence: high, source: "Campanella 2019; Villiers 1920",
+     event: "The river floods the new town for the first time",
+     place: "New Orleans",
+     scene: "The Mississippi pours out of a TUBA in the middle of New Orleans and covers the first huts in muddy water."}
+  - {year: 1719, peg: tuba, confidence: medium, source: "WP: Algiers",
+     event: "The Company sets up its plantation across the river, at the future Algiers",
+     place: "Algiers Point",
+     scene: "A Company overseer blows a TUBA at Algiers Point, and the blast flattens the forest into plantation fields."}
+  - {year: 1722, peg: nun, confidence: high, source: "Martin; Villiers 1920 (January)",
+     event: "Father Charlevoix visits and finds about a hundred huts and a storehouse used as a chapel",
+     place: "New Orleans",
+     scene: "Charlevoix expects a city, but a NUN lifts a branch and shows him a hundred wet huts in the New Orleans reeds."}
+  - {year: 1722, peg: nun, confidence: medium, source: "WP: German Coast (winter 1721 to 1722)",
+     event: "Germans led by Karl D'Arensbourg settle upriver in St Charles Parish, the German Coast",
+     place: "German Coast, St Charles Parish",
+     scene: "A German NUN swings an axe on the river in St Charles Parish and clears the first farm for D'Arensbourg's settlers."}
+  - {year: 1722, peg: nun, confidence: high, source: "Roth, NWS; Villiers 1920 (September)",
+     event: "A hurricane destroys the first huts, the church and the hospital",
+     place: "New Orleans",
+     scene: "The hurricane blows a NUN through the New Orleans church wall, and huts and hospital fly after her."}
+  - {year: 1723, peg: gnome, confidence: high, source: "64 Parishes: Ignominious Anniversary",
+     event: "The Expédition lands Africans from Senegambia at Algiers, the first slave ship to reach the city",
+     place: "Algiers Point",
+     scene: "A cruel GNOME drags a chain down the ramp of the Expédition, and captive Africans stumble after it onto Algiers Point."}
+  - {year: 1723, peg: gnome, confidence: high, source: "Villiers 1920 (April)",
+     event: "The streets of the town get their first names",
+     place: "French Quarter",
+     scene: "A garden GNOME runs through the French Quarter and paints a royal name on every street corner."}
+  - {year: 1723, peg: gnome, confidence: high, source: "Villiers 1920 (September)",
+     event: "An epidemic kills eight or nine people a day",
+     place: "New Orleans",
+     scene: "A fever GNOME hops from bed to bed in New Orleans, pinches eight noses shut, and fills eight graves a day."}
+  - {year: 1725, peg: nail, confidence: medium, source: "Villiers 1920 (Father Raphael)",
+     event: "The Capuchin Father Raphael opens the first school for boys",
+     place: "New Orleans",
+     scene: "Father Raphael scratches the first alphabet into a New Orleans wall with a NAIL, and boys copy each letter."}
+  - {year: 1725, peg: nail, confidence: high, source: "64 Parishes: St Peter Street Cemetery",
+     event: "The St Peter Street cemetery appears on a town map",
+     place: "St Peter Street",
+     scene: "The mapmaker nails a coffin lid to St Peter Street with one long NAIL and draws a cross round it."}
+  - {year: 1728, peg: knife, confidence: high, source: "Kendall 1922 (winter)",
+     event: "Casket girls from France come under the care of the Ursulines until they marry",
+     place: "Ursuline house, New Orleans",
+     scene: "Settlers claw at the Ursulines' door, but a casket girl opens her small chest and drives them back with a KNIFE."}
+  - {year: 1730, peg: mouse, confidence: high, source: "WP: Mardi Gras in New Orleans",
+     event: "The clerk Marc-Antoine Caillot celebrates Mardi Gras with music, masks and men in women's clothes",
+     place: "New Orleans",
+     scene: "A MOUSE runs up a man's borrowed skirt at Caillot's New Orleans Mardi Gras dance, and every mask flies off."}
+  - {year: 1734, peg: hammer, confidence: medium, source: "WP: Mississippi floods (December to June)",
+     event: "A river flood begins that covers the city for half a year",
+     place: "New Orleans",
+     scene: "The rising river swings a HAMMER, smashes the New Orleans levee, and floods the city until summer."}
+  - {year: 1752, peg: lion, confidence: high, source: "WP: Whitney Plantation",
+     event: "Ambroise Heidel founds Habitation Haydel, later Whitney, on the German Coast",
+     place: "Whitney Plantation, St John the Baptist Parish",
+     scene: "Ambroise Heidel tames a LION and rides it round the bounds of his new land, the future Whitney Plantation."}
+  - {year: 1764, peg: cherry, confidence: high, source: "Fortier I; WP: St James Parish",
+     event: "The first four Acadian families arrive and settle at Cabannocé, St James Parish",
+     place: "St James Parish",
+     scene: "Four Acadian families plant one CHERRY stone in the river mud of St James Parish, and it grows into a village."}
+  - {year: 1765, peg: jelly, confidence: high, source: "Fortier I (February)",
+     event: "Broussard, called Beausoleil, lands with nearly two hundred Acadians",
+     place: "Port of New Orleans",
+     scene: "Beausoleil and his Acadians wobble off the ship on JELLY legs and fall in a heap on the New Orleans levee."}
+  - {year: 1768, peg: chef, confidence: high, source: "Fortier I (January)",
+     event: "Great cold freezes the edges of the river at the city",
+     place: "New Orleans riverfront",
+     scene: "A CHEF dips his pot in the river at New Orleans, and the water freezes round his arm and holds him."}
+  - {year: 1771, peg: cat, confidence: high, source: "64 Parishes: Free People of Color",
+     event: "The cooper Noel Carrière buys his own freedom under Spanish law",
+     place: "New Orleans",
+     scene: "The cooper Noel Carrière sells a CAT in a barrel to his New Orleans master, and the price is his own freedom."}
+  - {year: 1772, peg: coin, confidence: high, source: "Fortier II",
+     event: "A Spanish school opens under Andrés López de Armesto",
+     place: "New Orleans",
+     scene: "Armesto pays each French child in New Orleans one COIN for every Spanish word, but his school stays half empty."}
+  - {year: 1778, peg: cave, confidence: high, source: "WP: Galveztown (November)",
+     event: "Canary Islanders found Galveztown in Ascension Parish",
+     place: "Galveztown, Ascension Parish",
+     scene: "Canary Islanders carry a piece of their island CAVE to Ascension Parish and move into it as Galveztown."}
+  - {year: 1778, peg: cave, confidence: high, source: "Roth, NWS (October)",
+     event: "A storm surge wipes out the settlement at the mouth of Bayou St John",
+     place: "Bayou St John",
+     scene: "The lake rises into a CAVE of water over Bayou St John, then the roof falls and crushes every house."}
+  - {year: 1779, peg: cowboy, confidence: high, source: "Roth, NWS; Gayarre III (18 August)",
+     event: "A hurricane sinks the fleet that Gálvez prepared against the British",
+     place: "New Orleans riverfront",
+     scene: "A hurricane throws Gálvez, a COWBOY without a hat, off his bucking flagship as the whole fleet sinks at New Orleans."}
+  - {year: 1779, peg: cowboy, confidence: high, source: "Jefferson Historical Society: Barataria",
+     event: "Canary Islanders found the Barataria settlement at Crown Point, Jefferson Parish",
+     place: "Crown Point, Jefferson Parish",
+     scene: "A Canary Islander turns COWBOY at Crown Point, Jefferson Parish, and ropes an alligator to clear land for Barataria."}
+  - {year: 1780, peg: vase, confidence: high, source: "Roth, NWS (24 August)",
+     event: "Another hurricane strikes the city and its crops",
+     place: "New Orleans",
+     scene: "The hurricane lifts New Orleans like a VASE, shakes out the crops and boats, and smashes it on the bank."}
+  - {year: 1782, peg: oven, confidence: high, source: "Jefferson Historical Society: Barataria",
+     event: "River floods drive most Canary Islanders out of Barataria, Jefferson Parish",
+     place: "Barataria, Jefferson Parish",
+     scene: "The flood floats a clay OVEN out of Barataria, and the Canary Islanders climb in and row it away for good."}
+  - {year: 1784, peg: fairy, confidence: high, source: "Gayarre III: Villars's letter; Kendall (February)",
+     event: "Ice floes drift down the river past the city for five days",
+     place: "New Orleans riverfront",
+     scene: "An ice FAIRY skates down the Mississippi past New Orleans, and floes crack loose behind her for five days."}
+  - {year: 1785, peg: waffle, confidence: high, source: "WP: French ship Bon Papa (29 July)",
+     event: "The Bon Papa lands the first of seven shiploads of Acadians from France",
+     place: "Port of New Orleans",
+     scene: "The Bon Papa ploughs into the New Orleans levee like a hot WAFFLE iron, and Acadians pop out of every square."}
+  - {year: 1787, peg: fox, confidence: high, source: "Gayarre III",
+     event: "Smallpox spreads again, and doctors inoculate those who dare",
+     place: "New Orleans",
+     scene: "A spotted FOX bites sleeve after sleeve in New Orleans; the bitten live, and those who run from it catch smallpox."}
+  - {year: 1788, peg: fife, confidence: high, source: "WP; Fortier II; Gayarre III (21 March)",
+     event: "The Good Friday fire starts in Vicente Núñez's house and burns more than eight hundred buildings",
+     place: "Chartres Street",
+     scene: "Núñez blows his FIFE at a Good Friday altar candle on Chartres Street, and the flame leaps over the whole town."}
+  - {year: 1788, peg: fife, confidence: medium, source: "search: PRC, Faubourg Ste Marie (April)",
+     event: "Trudeau lays out the Faubourg Ste Marie for Gravier, the first suburb",
+     place: "Central Business District",
+     scene: "Trudeau pokes street lines into Gravier's plantation with a FIFE, and the first suburb rises between its finger holes."}
+  - {year: 1788, peg: fife, confidence: high, source: "Gayarre III",
+     event: "The levee breaks at Bonnet Carré and floods the German Coast",
+     place: "Bonnet Carré, St John the Baptist Parish",
+     scene: "A FIFE pokes a hole in the levee at Bonnet Carré, whistles, and the river bursts out over the German Coast."}
+  - {year: 1789, peg: fob, confidence: high, source: "WP: Saint Louis Cemetery",
+     event: "St Louis Cemetery Number One opens beyond the ramparts",
+     place: "St Louis Cemetery No. 1",
+     scene: "A gravedigger drops a dead man's ticking FOB into the first tomb of St Louis Cemetery, and it stops."}
+  - {year: 1793, peg: palm, confidence: high, source: "Roth, NWS (18 August)",
+     event: "A hurricane hits the city and the lower river",
+     place: "New Orleans",
+     scene: "A hurricane tears up a PALM and swings it like a broom until New Orleans is swept bare."}
+  - {year: 1794, peg: bear, confidence: high, source: "Roth, NWS (31 August)",
+     event: "A hurricane strikes the city in the last days of August",
+     place: "New Orleans",
+     scene: "The hurricane roars into New Orleans as a wet BEAR and claws the roofs from the houses."}
+  - {year: 1794, peg: bear, confidence: high, source: "WP; Fortier II (8 December)",
+     event: "The second great fire, begun by boys at play in Royal Street, burns over two hundred buildings",
+     place: "Royal Street",
+     scene: "Boys on Royal Street set fire to a straw BEAR, and it runs burning through the French Quarter from roof to roof."}
+  - {year: 1796, peg: peach, confidence: high, source: "Dowler 1854; Fortier II",
+     event: "The first recorded yellow fever epidemic hits the city",
+     place: "New Orleans",
+     scene: "Whoever bites the yellow PEACH in New Orleans turns the same colour, vomits black, and dies of the first yellow fever."}
+  - {year: 1798, peg: beehive, confidence: high, source: "WP: Andrés Almonaster (26 April)",
+     event: "Andrés Almonester, who paid for the city's church and hospital, dies",
+     place: "New Orleans",
+     scene: "Almonester's golden BEEHIVE in New Orleans, which dripped honey on church and hospital, falls silent as he dies."}
+  - {year: 1798, peg: beehive, confidence: high, source: "Rightor 1900; WP: Louis Philippe I",
+     event: "The exiled prince Louis-Philippe of Orléans, a future king, visits with his brothers", place: "New Orleans",
+     scene: "Prince Louis-Philippe lifts a BEEHIVE off the Marigny dinner table, and the bees settle on his head as a crown."}
+  - {year: 1799, peg: pipe, confidence: high, source: "Dowler 1854",
+     event: "Yellow fever returns and drives people out to the country",
+     place: "New Orleans",
+     scene: "A PIPE in New Orleans pumps out yellow fever smoke, and families run from it to the country."}
+  - {year: 1801, peg: soda, confidence: high, source: "64 Parishes: St Peter Street Cemetery",
+     event: "The old St Peter Street cemetery is cut into lots and sold at auction",
+     place: "St Peter Street",
+     scene: "An auctioneer on St Peter Street sprays SODA over the graves, washes off the crosses, and sells the block in lots."}
+world_refs:
+  - {year: 1731, event: "Périer's Natchez captives pass through New Orleans", cell: north_america_politics_1500_1800}
+  - {year: 1718, event: "Bienville founds New Orleans", cell: north_america_politics_1500_1800}
+  - {year: 1722, event: "New Orleans becomes the capital of Louisiana", cell: north_america_politics_1500_1800}
+  - {year: 1768, event: "Creoles and Germans force Governor Ulloa out", cell: north_america_politics_1500_1800}
+  - {year: 1769, event: "O'Reilly crushes the rebellion and shoots its leaders", cell: north_america_politics_1500_1800}
+  - {year: 1779, event: "Gálvez captures Baton Rouge", cell: north_america_politics_1500_1800}
+  - {year: 1722, event: "Capuchins take charge of the church", cell: north_america_religion_1500_1800}
+  - {year: 1727, event: "First parish church of St Louis built", cell: north_america_religion_1500_1800}
+  - {year: 1752, event: "Old Ursuline Convent completed", cell: north_america_religion_1500_1800}
+  - {year: 1789, event: "Work begins on the new St Louis church", cell: north_america_religion_1500_1800}
+  - {year: 1793, event: "Diocese of Louisiana and the Floridas created", cell: north_america_religion_1500_1800}
+  - {year: 1794, event: "New St Louis church completed", cell: north_america_religion_1500_1800}
+  - {year: 1722, event: "Royal Hospital opens", cell: north_america_science_1500_1800}
+  - {year: 1736, event: "Charity Hospital founded", cell: north_america_science_1500_1800}
+  - {year: 1724, event: "Louisiana Code Noir", cell: north_america_society_1500_1800}
+  - {year: 1727, event: "Ursulines arrive and open a school", cell: north_america_society_1500_1800}
+  - {year: 1792, event: "First theatre opens in St Peter Street", cell: north_america_arts_1500_1800}
+  - {year: 1795, event: "The Cabildo building is begun", cell: north_america_arts_1500_1800}
+  - {year: 1796, event: "Grétry's Sylvain, first documented opera", cell: north_america_arts_1500_1800}
+  - {year: 1795, event: "Étienne de Boré granulates sugar", cell: north_america_economy_1500_1800}
+out_refs:
+  - {year: 1719, event: "Aurore lands enslaved Africans at Dauphin Island", reason: "outside the area"}
+  - {year: 1731, event: "Company of the Indies gives Louisiana back to the king", reason: "act for the colony"}
+  - {year: 1743, event: "Ordinance makes all planters build levees", reason: "act for the colony; a source ties it to rural planters"}
+  - {year: 1762, event: "Treaty of Fontainebleau gives Louisiana to Spain", reason: "treaty signed elsewhere"}
+  - {year: 1780, event: "Gálvez captures Mobile", reason: "war outside the area"}
+  - {year: 1781, event: "Gálvez captures Pensacola", reason: "war outside the area"}
+  - {year: 1784, event: "Spain closes the lower Mississippi to Americans", reason: "royal act for the river (unsure)"}
+  - {year: 1795, event: "Slave conspiracy at Pointe Coupée", reason: "outside the area (Pointe Coupee Parish)"}
+  - {year: 1795, event: "Pinckney's treaty grants the right of deposit", reason: "treaty signed elsewhere (unsure)"}
+  - {year: 1800, event: "Treaty of San Ildefonso returns Louisiana to France", reason: "treaty signed elsewhere"}
