@@ -108,7 +108,7 @@ Collection config: top-level `collection_title` + `poems` list, each with `poem_
 - **Glosses are unique per frequency band**, not deck-wide: a round shows words of one band only.
 - **Identity**: `<deck stem>|<word>` (the bare word made German and Polish *ich* one card). `build` takes `config_path` and `license` from the config.
 - Word-table data (cognates, IPA, semantic class, etymology line) is display only and never moves `config_hash`.
-- Sizes: Chinese 7,711; Polish 4,920; Hebrew 4,861; Turkish 4,815; Indonesian 4,802; German 4,794; Swahili 4,736; Arabic 4,522. Swahili and Indonesian (2026-12-22) have no cognates, IPA, semantic classes or etymology lines yet.
+- Sizes: Chinese 7,711; Polish 4,920; Hebrew 4,861; Turkish 4,815; Indonesian 4,802; German 4,794; Swahili 4,736; Arabic 4,522.
 - See [`docs/design/vocab-pipeline.md`](docs/design/vocab-pipeline.md) and the quiz's [`matching-mode.md`](../memory-quiz-app/docs/design/matching-mode.md).
 
 ### 9. Musical Themes (`deck-themes`) — *built* (899 cards over 6 decks)

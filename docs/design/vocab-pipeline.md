@@ -506,12 +506,26 @@ but no tagger: affix rules map a surface form to its headword. Code: `vocab_swah
 - **Audit** (2026-12-22): a fresh agent read 200 random cards of each deck: no wrong gloss, 12 hint faults, 11 weak
   cards. The faults it named were fixed, and the pattern behind most of them (extra nouns with no class) in the whole
   Swahili deck. The auditor is the same model as the writers, so this does not replace a native speaker.
-- Sizes: Swahili 4,736, Indonesian 4,802. No cognates, IPA, semantic classes or etymology lines yet.
+- Sizes: Swahili 4,736, Indonesian 4,802.
+
+**Word-table data** (2026-12-23)
+- **Cognates**: Swahili 605, Indonesian 1,231. A cognate must help an English reader; rules in `*.cognates.policy.md`.
+- **IPA** (`vocab_ipa_rules.py`): Wiktionary has 367 Swahili and 3,952 Indonesian words. Then a hand entry
+  (`indonesian_common.ipa_llm.jsonl`), then the spelling rule (source `translit`, `*` in the quiz). Against Wiktionary the
+  rules are exact for 95.1% of the Swahili and 91.2% of the Indonesian words. Indonesian spelling does not show /ə/ and
+  /e/: the rule takes the vowel from the longest known root. A root of three letters or fewer with an `e` is not used,
+  because it matches by chance.
+- **Etymology evidence**: `add_infinitives` puts a Swahili stem page under its infinitive; `add_bases` adds the
+  Indonesian root (`base`). Both can name a homonym, and the policy tells the writers to reject it.
+- **Etymology lines**: Swahili: 3,787 of 4,131 non-cognate words have a line; Indonesian: 3,272 of 3,571 non-cognate words have a line. The rest are `none`.
+  Two pilot chunks were read in full and gave the policies their final rules. The session then compared the sources
+  and affix glosses across the chunks and read a random 230–260 lines per deck. No writer had a dictionary other than
+  the Wiktionary evidence, so an `llm` line is model knowledge, and "perhaps" in a line marks real doubt.
 - The Leipzig corpus site did not answer on 2026-12-22, so neither deck uses it.
 
 ## Semantic classes (2026-12-08, all words since 2026-12-22)
 
-Every word of the six decks has one code (`<deck>_common.semantic.jsonl`); the codes and rules are in
+Every word of the eight decks has one code (`<deck>_common.semantic.jsonl`); the codes and rules are in
 `configs/vocab/semantic_classes.policy.md`. Display only: the quiz word table filters on it.
 
 - **Nouns and verbs** (2026-12-08): WordNet's classes, split into ~336 subclasses.

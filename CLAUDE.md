@@ -22,7 +22,7 @@ Generates Excel acronym tables and per-deck JSON artifacts (`deck-export` → `d
 | `deck-artworks` | `image-mc` deck + WebP | `artworks`, `artwork_images`, `artwork_mnemonics`, `distractors` | [artworks](docs/design/artworks-pipeline.md) |
 | `deck-equations` | `error-spot` deck | `equations`, `corruptions`, `normalise` | [equations](docs/design/equations-pipeline.md) |
 | `deck-themes` | `notation-spot` deck | `themes`, `theme_corruptions` | [themes](docs/design/themes-pipeline.md) |
-| `deck-vocab` | `matching` decks, 8 languages | `vocab`, `vocab_kaikki`, `vocab_lemmas`, `vocab_arabic`, `vocab_swahili`, `vocab_indonesian`, `vocab_ipa`, `vocab_etymology`, `vocab_families` | [vocab](docs/design/vocab-pipeline.md) |
+| `deck-vocab` | `matching` decks, 8 languages | `vocab`, `vocab_kaikki`, `vocab_lemmas`, `vocab_arabic`, `vocab_swahili`, `vocab_indonesian`, `vocab_ipa`, `vocab_ipa_rules`, `vocab_etymology`, `vocab_families` | [vocab](docs/design/vocab-pipeline.md) |
 | `deck-papers` | Paper MCQs | `papers` (shared MCQ checks) | [papers](docs/design/papers-pipeline.md) |
 | `deck-companies` | Company and person MCQs, scenes | `companies`, `company_mnemonics`, `company_snapshot`, `person_mnemonics`, `scene_images` | [companies](docs/design/companies-pipeline.md), [scene-images](docs/design/scene-images.md) |
 | `deck-code-mcq` | Source-file MCQs | `code_mcq` | [code-mcq](docs/design/code-mcq-pipeline.md) |
