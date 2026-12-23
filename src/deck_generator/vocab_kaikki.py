@@ -69,6 +69,10 @@ KEEP_POS = {
 # no inflection table (or, for numerals, a citation form far more frequent than any
 # noun homograph — "vier" vs the noun "Vier").
 CLAIM_POS = {"prep", "postp", "conj", "particle", "adv", "intj", "num"}
+# Languages where every citation form claims its own surface: most nouns have one or two
+# forms, so without the claim a rare verb with many forms takes them (Swahili simba "lion"
+# / kusimba, Indonesian pohon "tree" / memohon).
+_CITATION_CLAIMS = {"sw", "id"}
 FUNCTION_POS = {"pron", "det", "article", "prep", "postp", "conj", "particle", "intj", "contraction"}
 _POS_ABBR = {
     "noun": "noun", "verb": "v.", "adj": "adj.", "adv": "adv.", "pron": "pron.", "det": "det.",
@@ -501,6 +505,7 @@ def add_extra_words(lex: Lexicon, rows: Iterable[dict], wanted: Iterable[str], c
             raise ValueError(f"extra word {w!r} is already in Wiktionary: delete its row")
         part = _new_part({"word": w, "pos": r["pos"]}, [{}])
         part["glosses"] = [r["gloss"]]
+        part["curated"] = True
         if code == "sw" and r["pos"] == "verb":
             part["sw_stem"] = w[2:]
             stems[w[2:]] = w
@@ -945,7 +950,8 @@ def rank_lemmas(
     """
     forms, uncased = _case_split_forms(lex, spec, surfaces, freq, case_shares or {},
                                        measured or {})
-    claims = [[w.lower() == s and any(p["pos"] in CLAIM_POS for p in lex.parts[w])
+    claims = [[w.lower() == s and (spec.code in _CITATION_CLAIMS
+                                   or any(p["pos"] in CLAIM_POS for p in lex.parts[w]))
                for w in ls] for s, ls, _f in forms]
     shares = _split_frequencies([(ls, f) for _s, ls, f in forms], claims)
     score: dict[str, float] = defaultdict(float)
@@ -973,7 +979,7 @@ def rank_lemmas(
     out = []
     for rank, w in enumerate(ranked[:target_n]):
         parts = [{"pos": p["pos"], "hint": make_hint(spec, p), "glosses": p["glosses"]}
-                 for p in lex.parts[w]]
+                 | ({"curated": True} if p.get("curated") else {}) for p in lex.parts[w]]
         top = [e for _x, e in sorted(evidence[w], key=lambda t: -t[0])[:_MAX_EVIDENCE]]
         nc = sorted(partners[w]) if collided[w] / score[w] > _SHARED_LIMIT else []
         out.append(Candidate(w, rank, round(score[w], 12), parts,
@@ -985,6 +991,8 @@ def rank_lemmas(
 def clean_row(c: Candidate) -> CuratedRow:
     """First-sense row for a clean candidate (one POS, ≤3 senses). Not for needs_llm."""
     p = c.parts[0]
+    if p.get("curated"):  # an extra word: its gloss is already written for the card
+        return CuratedRow(c.word, p["hint"], p["glosses"][0], "extra")
     first = p["glosses"][0].split(" › ")[0]
     first = re.sub(r"\s*\[[^\]]*\]", "", first)
     gloss = re.sub(r"\s*\([^)]*\)", "", first).split(";")[0].strip().rstrip(":").strip()
