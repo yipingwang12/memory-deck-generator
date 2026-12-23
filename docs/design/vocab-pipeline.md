@@ -471,6 +471,40 @@ Same stages as German and Polish (`configs/vocab/turkish_common.*`), 4,815 words
   and, when known, the French word they echo (`örgüt`, 1935, organisation).
 - **IPA.** Wiktionary for 3,637 words, LLM for 1,178 (`turkish_common.ipa_llm.jsonl`).
 
+## Swahili and Indonesian (2026-12-22)
+
+Same curate, merge and build stages as the other Wiktionary decks (`configs/vocab/{swahili,indonesian}_common.*`),
+but no tagger: affix rules map a surface form to its headword. Code: `vocab_swahili.py`, `vocab_indonesian.py`.
+
+**Indonesian**
+- wordfreq has a small list (31,108 words). It is enough for 5,000 lemmas.
+- **One card for the voices of a verb.** Wiktionary files `membaca` as "active of baca" and `dibaca` as "passive of
+  baca"; `adapt_entry` makes these forms. A base in `-kan` is only an imperative, so its active form is the card
+  (`keluarkan` → `mengeluarkan`).
+- `analyse` maps an unlisted surface: remove `-lah/-kah/-pun`, then `-nya/-ku/-mu`, then read a bare `-kan/-i` base or a
+  `di-/ku-/kau-` passive as its meN- verb.
+- After adjudication, check base / active pairs across chunks: agents see one half each and can drop both.
+
+**Swahili**
+- wordfreq has no Swahili and Stanza has no model. `--count-corpus` counts open corpora into `frequencies`: news, web
+  (CC-100, every 6th line) and talk (Global Voices, TED). The three groups have equal weight. It needs `pyarrow`
+  for the news file, which is not a project dependency.
+- Uses with a capital do not count for a lowercase word: *Simba* is a football club, `simba` is a lion.
+- **A verb card is the infinitive** (`kusoma`, hint `v. -soma`); Wiktionary's title is the stem, which can also be a noun.
+- `analyse_verb` splits subject, tense, relative and object prefixes and takes the longest known stem. It runs only on a
+  surface that Wiktionary lists nowhere, so `watoto` stays a noun.
+- A form with a meaning after the colon is a word ("Passive form of -zaa: to be born" → `kuzaliwa`). A passive with no
+  meaning counts for its active verb.
+- `-pa` and `-ita` have no infinitive on their head line. Without the rule in `_is_stem_entry`, `kupa` and `kuita` are lost.
+
+**Both**
+- **Citation claim** (`_CITATION_CLAIMS`): a headword claims its own spelling in the frequency split. Without it `simba`
+  lost to the rare verb `kusimba`, `mke` "wife" ranked 4,354 and `surah` took the uses of `surat`.
+- **Extra words** (`extra: *.extra.jsonl`): Wiktionary has no page for many common words (`berbagai`, `membutuhkan`,
+  `hakuna`, `kitaalamu`). An LLM pass over the unmapped surfaces wrote them, with gloss. A row `{form, word}` links a
+  spelling to a word that has a page. The loader refuses an extra word that Wiktionary has.
+- The Leipzig corpus site did not answer on 2026-12-22, so neither deck uses it.
+
 ## Semantic classes (2026-12-08, all words since 2026-12-22)
 
 Every word of the six decks has one code (`<deck>_common.semantic.jsonl`); the codes and rules are in
