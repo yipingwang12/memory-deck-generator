@@ -1,6 +1,6 @@
 # Semantic classes — classification policy
 
-Gives every word of the six vocab decks one semantic
+Gives every word of the vocab decks one semantic
 class, for the quiz word table's class filter. Display only: never part of an item
 string or `config_hash`.
 

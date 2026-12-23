@@ -113,6 +113,17 @@ def kaikki_entries(dump: Path, words: set[str]) -> dict[str, list[dict]]:
     return out
 
 
+def all_ipa(dump: Path, lang: str) -> dict[str, str]:
+    """Every word of a kaikki dump that has a transcription → its first one."""
+    out: dict[str, str] = {}
+    with gzip.open(dump, "rt", encoding="utf-8") as fh:
+        for ln in fh:
+            d = json.loads(ln)
+            if d.get("pos") not in _NOT_WORDS and d.get("word") not in out and (ipa := _first_ipa(d, lang)):
+                out[d["word"]] = ipa
+    return out
+
+
 # --- Committed file -----------------------------------------------------------------------------
 
 def write_ipa(path: Path, rows: list[tuple[str, str | None, str | None]]) -> None:

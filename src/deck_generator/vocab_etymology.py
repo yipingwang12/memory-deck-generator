@@ -12,7 +12,8 @@ from __future__ import annotations
 import gzip
 import json
 import re
-from dataclasses import dataclass
+from collections.abc import Callable
+from dataclasses import dataclass, replace
 from pathlib import Path
 
 from .vocab_arabic import ar_norm
@@ -304,6 +305,31 @@ def evidence(rows: list[tuple[str, str, str]], lex: dict[str, list[Entry]],
             rec["alt"] = [list(a) for a in found[1:]]
         out.append(rec)
     return out
+
+
+def add_infinitives(lex: dict[str, list[Entry]], rows: list[tuple[str, str, str]]) -> None:
+    """Index the verb entries of a Swahili stem under the infinitive that the deck teaches
+    (`v. -soma`: kusoma). An entry with no etymology gets its gloss when that names the base
+    ("Causative form of -ongoa: to lead")."""
+    for word, hint, _ in rows:
+        if m := re.match(r"v\. -([\w']+)", hint or ""):
+            verbs = [e for e in lex.get(m[1], []) if e.pos == "verb"]
+            if verbs:
+                lex[word] = [e if e.text or " form of " not in e.gloss else replace(e, text=e.gloss)
+                             for e in verbs]
+
+
+def add_bases(records: list[dict], lex: dict[str, list[Entry]], deck: dict[str, str],
+              roots: Callable[[str], list[str]]) -> None:
+    """Give each record with no evidence the longest known word it can be built on, as `base`.
+    `roots`: word → the words left when its affixes are removed."""
+    for rec in records:
+        if rec["ety"] or rec["parts"]:
+            continue
+        found = [r for r in roots(rec["word"]) if r != rec["word"] and (r in deck or r in lex)]
+        if found:
+            base = max(found, key=len)
+            rec["base"] = {"form": base, "gloss": _gloss(base, lex, deck)}
 
 
 # --- committed rows ----------------------------------------------------------------

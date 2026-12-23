@@ -33,6 +33,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+from collections.abc import Callable
 from pathlib import Path
 
 import yaml
@@ -40,7 +41,7 @@ import yaml
 from .deck_export import DEFAULT_DECKS_DIR, config_hash
 from wordfreq import top_n_list, word_frequency
 
-from . import vocab, vocab_etymology, vocab_families, vocab_ipa, vocab_kaikki, vocab_lemmas
+from . import vocab, vocab_etymology, vocab_families, vocab_ipa, vocab_ipa_rules, vocab_kaikki, vocab_lemmas
 from . import vocab_arabic, vocab_swahili
 
 _DEFAULT_ARTIFACT = "vocab_chinese_common.json"
@@ -452,10 +453,14 @@ def _etymology_chunks(cfg: dict, curated_path: Path, config_path: Path, out: Pat
     done = {d["word"] for d in vocab_etymology.read_jsonl(config_path.parent / cfg["etymology"])}
     todo = [r for r in _non_cognates(cfg, curated_path, config_path) if r.word not in done]
     lex = vocab_etymology.load_entries(vocab_kaikki.LANGS[cfg["lang"]].cache_path)
+    if cfg["lang"] == "sw":
+        vocab_etymology.add_infinitives(lex, [(r.word, r.hint, r.gloss) for r in rows])
     records = vocab_etymology.evidence([(r.word, r.hint, r.gloss) for r in todo], lex, deck)
     if cfg["lang"] in _ROOT_LANGS:
         roots = _ROOT_LANGS[cfg["lang"]][0](vocab_kaikki.LANGS[cfg["lang"]].cache_path)
         vocab_etymology.add_roots(records, roots, [(r.word, r.hint, r.gloss) for r in rows])
+    if cfg["lang"] == "id":
+        vocab_etymology.add_bases(records, lex, deck, vocab_ipa_rules.indonesian_roots)
     n = _write_chunks(out, "chunk_", records, chunk)
     print(f"wrote {n} chunks ({len(records)} words) → {out}")
 
@@ -505,11 +510,23 @@ def _write_strokes(cfg: dict, curated_path: Path, config_path: Path) -> None:
     print(f"wrote {out} — {len(words)} words")
 
 
+def _ipa_rule(lang: str, dump: Path, deck: dict[str, str]) -> Callable[[str, str], str | None]:
+    """(word, hint) → IPA by spelling rule, for a language that has rules; else always None.
+    `deck`: the Wiktionary IPA of the deck's words, which wins over a homograph's."""
+    if lang == "sw":
+        return vocab_ipa_rules.swahili_ipa
+    if lang == "id":
+        known = vocab_ipa.all_ipa(dump, lang) | deck
+        return lambda word, _hint: vocab_ipa_rules.indonesian_ipa(word, known)
+    return lambda _word, _hint: None
+
+
 def _write_ipa(cfg: dict, curated_path: Path, config_path: Path) -> None:
     """Write the config's committed `ipa` file. Chinese: from each row's pinyin. Polish /
     German: Wiktionary's IPA from the cached kaikki dump, gaps filled from the committed
     `ipa_llm` file (`{word, ipa}` rows) with source `llm`. Arabic: by rule from the hint's
-    reading (`vocab_ipa.arabic_ipa_row`), source `wiktionary` only where it agrees."""
+    reading (`vocab_ipa.arabic_ipa_row`), source `wiktionary` only where it agrees.
+    Swahili / Indonesian: Wiktionary, then the LLM file, then the spelling rules (`translit`)."""
     rows = vocab.load_curated(curated_path)
     base = config_path.parent
     lang = cfg.get("lang")
@@ -527,6 +544,9 @@ def _write_ipa(cfg: dict, curated_path: Path, config_path: Path) -> None:
                 if ln.strip():
                     d = json.loads(ln)
                     llm[d["word"]] = d["ipa"]
+        by_rule = _ipa_rule(lang, dumps[0], {
+            r.word: ipa for r in rows
+            if (ipa := vocab_ipa.pick_ipa(entries.get(r.word, []), vocab_ipa.hint_kind(lang, r.hint), lang))})
         out = []
         for r in rows:
             if lang == "ar":
@@ -537,6 +557,8 @@ def _write_ipa(cfg: dict, curated_path: Path, config_path: Path) -> None:
                 src = "wiktionary" if ipa else None
             if ipa is None and llm.get(r.word):
                 ipa, src = llm[r.word], "llm"
+            if ipa is None and (ipa := by_rule(r.word, r.hint)):
+                src = "translit"
             out.append((r.word, ipa, src))
     vocab_ipa.write_ipa(base / cfg["ipa"], out)
     missing = [w for w, ipa, _ in out if not ipa]
