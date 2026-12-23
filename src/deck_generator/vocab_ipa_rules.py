@@ -141,8 +141,9 @@ def _id_e_sounds(word: str, known: dict[str, str]) -> list[str] | None:
     total = word.count("e")
     if not total:
         return []
-    # The longest root is the likeliest: menempati is tempat "place", not empat "four".
-    for root in sorted((w for w in indonesian_roots(word) if w in known and len(w) > 3),
+    # The longest root is the likeliest: menempatkan is tempat "place", not empat "four".
+    # A short root with an e (er) is more often chance.
+    for root in sorted((w for w in indonesian_roots(word) if w in known and (len(w) > 3 or "e" not in w)),
                        key=len, reverse=True):
         sounds = _ROOT_E.findall(known[root])
         if len(sounds) == root.count("e") <= total:
