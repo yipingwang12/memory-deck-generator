@@ -41,7 +41,7 @@ from .deck_export import DEFAULT_DECKS_DIR, config_hash
 from wordfreq import top_n_list, word_frequency
 
 from . import vocab, vocab_etymology, vocab_families, vocab_ipa, vocab_kaikki, vocab_lemmas
-from . import vocab_arabic
+from . import vocab_arabic, vocab_swahili
 
 _DEFAULT_ARTIFACT = "vocab_chinese_common.json"
 
@@ -150,6 +150,13 @@ def _zh_list_merge(cfg: dict, config_path: Path, chunk_dir: Path) -> None:
           f"{dropped} dropped) → {curated} ({len(rows)} rows)")
 
 
+def _count_corpus(cfg: dict) -> None:
+    """Count the config's corpora into its ``frequencies`` file (Swahili: no wordfreq list)."""
+    freqs = vocab_swahili.count_corpora(cfg["corpora"])
+    vocab_swahili.write_frequencies(Path(cfg["frequencies"]), freqs, cfg["surface_n"])
+    print(f"wrote {cfg['frequencies']} ({min(len(freqs), cfg['surface_n']):,} of {len(freqs):,} words)")
+
+
 def _tag_corpus(cfg: dict) -> None:
     """Lemmatise the config's corpus sample and write its ``lemma_counts`` file."""
     lc = cfg["lemma_corpus"]
@@ -209,9 +216,18 @@ def _kaikki_candidates(cfg: dict) -> list[vocab_kaikki.Candidate]:
     With ``lemma_headwords`` the lexicon keeps every tagger lemma (Turkish, Hebrew).
     """
     spec = vocab_kaikki.LANGS[cfg["lang"]]
-    surfaces, freq = _surfaces(spec, cfg["surface_n"])
+    if cfg.get("frequencies"):
+        own = vocab_swahili.read_frequencies(Path(cfg["frequencies"]))
+        surfaces, freq = list(own), None
+    else:
+        surfaces, freq = _surfaces(spec, cfg["surface_n"])
     headwords = _tagger_headwords(cfg) if cfg.get("lemma_headwords") else ()
     lex = vocab_kaikki.cached_lexicon(spec, set(surfaces), cfg["surface_n"], headwords)
+    if cfg.get("extra") and Path(cfg["extra"]).exists():
+        vocab_kaikki.add_extra_words(lex, vocab_kaikki.read_jsonl(Path(cfg["extra"])), surfaces,
+                                     cfg["lang"])
+    if freq is None:
+        freq = vocab_swahili.surface_frequency(own, lex)
     shares = None
     if cfg.get("case_counts"):
         non_noun = {s for s in surfaces
@@ -569,6 +585,8 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--build", action="store_true", help="assemble artifact from committed curated rows")
     p.add_argument("--tag-corpus", action="store_true",
                    help="de/pl/tr: lemmatise the corpus sample → lemma_counts file")
+    p.add_argument("--count-corpus", action="store_true",
+                   help="sw: count the config's `corpora` → its `frequencies` file")
     p.add_argument("--batch", help="de/pl/tr --curate: name new chunks chunk_<batch>_NN")
     p.add_argument("--review-clean", action="store_true",
                    help="de/pl/tr: unreviewed clean rows → chunk_qa_NN.json review files")
@@ -585,7 +603,11 @@ def main(argv: list[str] | None = None) -> None:
 
     cfg, curated, config_path = _load_cfg(args.config)
     kaikki = cfg.get("lang", "zh") in vocab_kaikki.LANGS
-    if args.tag_corpus:
+    if args.count_corpus:
+        if "corpora" not in cfg:
+            p.error("--count-corpus needs a config with `corpora`")
+        _count_corpus(cfg)
+    elif args.tag_corpus:
         if not kaikki:
             p.error("--tag-corpus is for de/pl/tr configs")
         _tag_corpus(cfg)

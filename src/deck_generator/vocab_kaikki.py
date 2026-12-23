@@ -1,4 +1,5 @@
-"""Inflected-language vocab decks (German, Polish, Turkish, Hebrew, Arabic) from Wiktionary via kaikki.org.
+"""Inflected-language vocab decks (German, Polish, Turkish, Hebrew, Arabic, Swahili,
+Indonesian) from Wiktionary via kaikki.org.
 
 Pipeline (see docs/design/vocab-pipeline.md, "Inflected languages"):
   wordfreq surface forms  →  lemmas (kaikki form index)  →  summed lemma frequency
@@ -27,7 +28,7 @@ from typing import Callable, Iterable
 
 from wordfreq import word_frequency
 
-from . import vocab_arabic
+from . import vocab_arabic, vocab_indonesian, vocab_swahili
 from .vocab import CuratedRow
 
 _ROOT = Path(__file__).resolve().parents[2]
@@ -57,6 +58,8 @@ class LangSpec:
 LANGS = {"de": LangSpec("de", "German"), "pl": LangSpec("pl", "Polish"),
          "tr": LangSpec("tr", "Turkish"), "he": LangSpec("he", "Hebrew")}
 LANGS["ar"] = LangSpec("ar", "Arabic")
+LANGS["sw"] = LangSpec("sw", "Swahili")
+LANGS["id"] = LangSpec("id", "Indonesian")
 
 KEEP_POS = {
     "noun", "verb", "adj", "adv", "pron", "det", "article", "prep", "postp", "conj",
@@ -83,7 +86,9 @@ _TR_ACCUSATIVE = {"accusative", "definite"}
 _MAX_SENSES = 12
 #: A gloss that names only the word's verb (Arabic verbal nouns and participles with no
 #: sense of their own): the LLM must write the gloss.
-DERIVED_GLOSS = re.compile(r"^(?:verbal noun|(?:active |passive )?participle) of ")
+DERIVED_GLOSS = re.compile(r"^(?:(?:verbal noun|(?:active |passive )?participle) of |"
+    r"(?:Causative|Applicative|Stative|Reciprocal|Conversive) form of |"
+    r"(?:plural|singular|alternative form|alternative spelling) of )")
 _WORD = re.compile(r"[^\W\d_]+(?:-[^\W\d_]+)*")
 # Hebrew also writes acronyms with gershayim (יו"ר) and borrowed sounds with a geresh
 # (צ'יפס, ג'), both kept as ASCII by `he_norm`.
@@ -92,8 +97,9 @@ _HE_WORD = re.compile(r"[^\W\d_]+(?:[-\"'][^\W\d_]+)*'?")
 
 def is_word(s: str, code: str) -> bool:
     """True if surface `s` can be a card: letters, joined by hyphens (and in Hebrew by
-    gershayim or geresh)."""
-    return bool((_HE_WORD if code == "he" else _WORD).fullmatch(s))
+    gershayim or geresh, in Swahili also by the apostrophe of ng')."""
+    pattern = {"he": _HE_WORD, "sw": vocab_swahili.WORD}.get(code, _WORD)
+    return bool(pattern.fullmatch(s))
 
 
 # Hebrew punctuation that wordfreq keeps apart from its ASCII look-alike: one form for joins.
@@ -331,6 +337,10 @@ def _new_part(entry: dict, senses: list[dict]) -> dict:
         part.update(vocab_arabic.head_info(entry))
     if entry.get("lang_code") == "he":
         part.update(_he_fields(entry))
+    if entry.get("lang_code") == "sw":
+        part.update(entry["sw_head"])
+    if entry.get("lang_code") == "id":
+        part["id_active"] = entry["id_active"]
     return part
 
 
@@ -353,7 +363,7 @@ def _merge_part(parts: list[dict], new: dict, senses: list[dict]) -> None:
         part = new
     else:
         for k in ("gender", "plural", "plural_only", "aspect", "partner", "aorist", "accusative",
-                  "binyan"):
+                  "binyan", "sw_stem", "sw_classes", "id_active"):
             part[k] = part.get(k) or new.get(k)
         for k in _AR_KEYS:
             if k in new:
@@ -394,6 +404,17 @@ def _iter_entries(path: Path) -> Iterable[dict]:
             yield json.loads(ln)
 
 
+def _adapted_entries(path: Path) -> tuple[list[dict] | Iterable[dict], dict[str, str]]:
+    """The extract's entries, adapted to the generic parse where the language needs it, and
+    the Swahili verb stems (stem → headword; empty for the other languages)."""
+    entries = _iter_entries(path)
+    if path.name == LANGS["sw"].cache_path.name:
+        return vocab_swahili.adapt_entries(entries)
+    if path.name == LANGS["id"].cache_path.name:
+        return (vocab_indonesian.adapt_entry(e) for e in entries), {}
+    return entries, {}
+
+
 def load_lexicon(path: Path, wanted: set[str], headwords: Iterable[str] = ()) -> Lexicon:
     """Parse a kaikki extract. Keep forms whose lowercase is in `wanted`, and their lemmas.
 
@@ -406,7 +427,8 @@ def load_lexicon(path: Path, wanted: set[str], headwords: Iterable[str] = ()) ->
     all_parts: dict[str, list[dict]] = {}
     forms: dict[str, set[str]] = defaultdict(set)
     derived: dict[str, set[str]] = defaultdict(set)
-    for e in _iter_entries(path):
+    entries, sw_stems = _adapted_entries(path)
+    for e in entries:
         if e.get("lang_code") == "ar" and e.get("word"):
             e = vocab_arabic.adapt_entry(e)
         if e.get("lang_code") == "he" and (e := _he_entry(e)) is None:
@@ -431,6 +453,10 @@ def load_lexicon(path: Path, wanted: set[str], headwords: Iterable[str] = ()) ->
     for form, ws in derived.items():
         if form not in all_parts:
             forms[form] |= ws
+    if sw_stems:
+        vocab_swahili.add_analysed_forms(forms, wanted, sw_stems, all_parts.keys())
+    if path.name == LANGS["id"].cache_path.name:
+        vocab_indonesian.add_analysed_forms(forms, wanted, all_parts.keys())
     reachable = {w for ws in forms.values() for w in ws if w in all_parts}
     reachable |= set(headwords) & all_parts.keys()
     return Lexicon(
@@ -456,6 +482,30 @@ def cached_lexicon(
     cache.write_text(json.dumps({"parts": lex.parts, "forms": lex.forms}, ensure_ascii=False),
                      encoding="utf-8")
     return lex
+
+
+def add_extra_words(lex: Lexicon, rows: Iterable[dict], wanted: Iterable[str], code: str) -> None:
+    """Add committed words that Wiktionary lacks (`word`, `pos`, `gloss`, optional `forms`),
+    then map the wanted surfaces that are forms of them. Changes `lex`."""
+    forms = defaultdict(set, {s: set(ws) for s, ws in lex.forms.items()})
+    stems = {}
+    for r in rows:
+        w = r["word"]
+        if w in lex.parts:
+            raise ValueError(f"extra word {w!r} is already in Wiktionary: delete its row")
+        part = _new_part({"word": w, "pos": r["pos"]}, [{}])
+        part["glosses"] = [r["gloss"]]
+        if code == "sw" and r["pos"] == "verb":
+            part["sw_stem"] = w[2:]
+            stems[w[2:]] = w
+        lex.parts[w] = [part]
+        for s in (w.lower(), *r.get("forms", ())):
+            forms[s].add(w)
+    if code == "sw":
+        vocab_swahili.add_analysed_forms(forms, wanted, stems, lex.parts.keys())
+    if code == "id":
+        vocab_indonesian.add_analysed_forms(forms, wanted, lex.parts.keys())
+    lex.forms = {s: sorted(ws) for s, ws in forms.items()}
 
 
 # --- capitalisation -------------------------------------------------------------
@@ -587,6 +637,10 @@ def make_hint(spec: LangSpec, part: dict) -> str:
         return f"{g}."
     if spec.code == "tr":
         return _tr_hint(part)
+    if spec.code == "sw":
+        return vocab_swahili.sw_hint(part, _POS_ABBR.get(pos, pos))
+    if spec.code == "id":
+        return vocab_indonesian.id_hint(part, _POS_ABBR.get(pos, pos))
     if pos == "verb" and part.get("aspect"):
         a = f"{part['aspect']}."
         return f"{a} ↔ {part['partner']}" if part.get("partner") else a

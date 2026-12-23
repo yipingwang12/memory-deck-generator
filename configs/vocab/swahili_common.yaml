@@ -1,0 +1,28 @@
+# Swahili — Common Words (word↔meaning matching deck)
+# Frequency-ranked lemmas: corpus word counts summed per lemma via Wiktionary (kaikki.org)
+# and the verb analyser in vocab_swahili.py. The deck is `source: manual` (protected from
+# the full-export clear + orchestrator sync); `deck-vocab --build` assembles it from the
+# committed curated rows. See docs/design/vocab-pipeline.md, "Swahili and Indonesian".
+lang: sw
+deck_name: "Swahili — Common Words"
+title: "Swahili — Common Words"
+group: "Vocabulary"
+order: 306
+target_n: 5000
+surface_n: 300000            # prefixes spread a verb over many surface forms
+# wordfreq has no Swahili. `--count-corpus` counts these (gitignored) files; each group has
+# the same weight. Sources: community-datasets/swahili_news (Hugging Face, CC BY 4.0),
+# CC-100 sw (data.statmt.org/cc-100), OPUS GlobalVoices v2018q4 and TED2020 v1.
+corpora:
+  - files: [cache/corpora_sw/news_train.parquet]
+  - files: [cache/corpora_sw/cc100.txt.xz]
+    stride: 6                # every 6th line is enough for word counts
+  - files: [cache/corpora_sw/globalvoices.txt.gz, cache/corpora_sw/ted2020.txt.gz]
+frequencies: cache/corpora_sw/frequencies.tsv
+extra: configs/vocab/swahili_common.extra.jsonl # common words that Wiktionary lacks (word, pos, gloss, forms)
+curated: swahili_common.curated.jsonl
+audit: swahili_common.audit.jsonl
+policy: configs/vocab/swahili_common.policy.md
+artifact: vocab_swahili_common.json
+config_path: manual/vocab_swahili_common.yaml
+license: "CC-BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) — Wiktionary via kaikki.org; ranking uses word counts from the Swahili News Classification Dataset (CC BY 4.0), CC-100, and OPUS GlobalVoices and TED2020"

@@ -1,0 +1,19 @@
+# Indonesian — Common Words (word↔meaning matching deck)
+# Frequency-ranked lemmas: wordfreq surface forms summed per lemma via Wiktionary (kaikki.org)
+# and the affix rules in vocab_indonesian.py. The deck is `source: manual` (protected from
+# the full-export clear + orchestrator sync); `deck-vocab --build` assembles it from the
+# committed curated rows. See docs/design/vocab-pipeline.md, "Swahili and Indonesian".
+lang: id
+deck_name: "Indonesian — Common Words"
+title: "Indonesian — Common Words"
+group: "Vocabulary"
+order: 307
+target_n: 5000
+surface_n: 40000             # the whole wordfreq list (31,108 words)
+extra: configs/vocab/indonesian_common.extra.jsonl # common words that Wiktionary lacks (word, pos, gloss, forms)
+curated: indonesian_common.curated.jsonl
+audit: indonesian_common.audit.jsonl
+policy: configs/vocab/indonesian_common.policy.md
+artifact: vocab_indonesian_common.json
+config_path: manual/vocab_indonesian_common.yaml
+license: "CC-BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) — Wiktionary via kaikki.org"
