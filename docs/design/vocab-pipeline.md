@@ -503,6 +503,10 @@ but no tagger: affix rules map a surface form to its headword. Code: `vocab_swah
 - **Extra words** (`extra: *.extra.jsonl`): Wiktionary has no page for many common words (`berbagai`, `membutuhkan`,
   `hakuna`, `kitaalamu`). An LLM pass over the unmapped surfaces wrote them, with gloss. A row `{form, word}` links a
   spelling to a word that has a page. The loader refuses an extra word that Wiktionary has.
+- **Audit** (2026-12-22): a fresh agent read 200 random cards of each deck: no wrong gloss, 12 hint faults, 11 weak
+  cards. The faults it named were fixed, and the pattern behind most of them (extra nouns with no class) in the whole
+  Swahili deck. The auditor is the same model as the writers, so this does not replace a native speaker.
+- Sizes: Swahili 4,736, Indonesian 4,802. No cognates, IPA, semantic classes or etymology lines yet.
 - The Leipzig corpus site did not answer on 2026-12-22, so neither deck uses it.
 
 ## Semantic classes (2026-12-08, all words since 2026-12-22)

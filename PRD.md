@@ -101,14 +101,14 @@ Collection config: top-level `collection_title` + `poems` list, each with `poem_
 - Split: one config → **two decks** (2-error / 1-error) by supportable error count (`classify`), disambiguated by `poem_title`. Key stability: item = canonical LaTeX, so retuning the engine, retiring a type, or an equation moving between decks never strands FSRS history.
 - See [`docs/design/equations-pipeline.md`](docs/design/equations-pipeline.md).
 
-### 8. Vocab — eight languages (`deck-vocab`) — *built* (41,162 words)
+### 8. Vocab — eight languages (`deck-vocab`) — *built* (41,161 words)
 - Source: **wordfreq** ranking joined to **CC-CEDICT** (Chinese, CC-BY-SA 4.0) or **Wiktionary** via kaikki.org (the other seven). wordfreq has no Swahili, so that deck counts open corpora. Chinese also takes the HSK 3.0 lists.
 - Output: the quiz's `matching` decks. `source: manual`; committed data, assembled offline and deterministically.
 - Pipeline: rank → route each word to *clean* or *needs-LLM* → audited LLM adjudication → `--merge` → `build`. The committed audit is the durable record of every adjudication.
 - **Glosses are unique per frequency band**, not deck-wide: a round shows words of one band only.
 - **Identity**: `<deck stem>|<word>` (the bare word made German and Polish *ich* one card). `build` takes `config_path` and `license` from the config.
 - Word-table data (cognates, IPA, semantic class, etymology line) is display only and never moves `config_hash`.
-- Sizes: Chinese 7,711; Polish 4,920; Hebrew 4,861; Turkish 4,815; Indonesian 4,803; German 4,794; Swahili 4,736; Arabic 4,522. Swahili and Indonesian (2026-12-22) have no cognates, IPA, semantic classes or etymology lines yet.
+- Sizes: Chinese 7,711; Polish 4,920; Hebrew 4,861; Turkish 4,815; Indonesian 4,802; German 4,794; Swahili 4,736; Arabic 4,522. Swahili and Indonesian (2026-12-22) have no cognates, IPA, semantic classes or etymology lines yet.
 - See [`docs/design/vocab-pipeline.md`](docs/design/vocab-pipeline.md) and the quiz's [`matching-mode.md`](../memory-quiz-app/docs/design/matching-mode.md).
 
 ### 9. Musical Themes (`deck-themes`) — *built* (899 cards over 6 decks)
