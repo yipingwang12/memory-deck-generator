@@ -485,12 +485,18 @@ def cached_lexicon(
 
 
 def add_extra_words(lex: Lexicon, rows: Iterable[dict], wanted: Iterable[str], code: str) -> None:
-    """Add committed words that Wiktionary lacks (`word`, `pos`, `gloss`, optional `forms`),
-    then map the wanted surfaces that are forms of them. Changes `lex`."""
+    """Add committed words that Wiktionary lacks (`word`, `pos`, `gloss`, optional `forms`)
+    and spellings of words it has (`form`, `word`), then map the wanted surfaces that are
+    forms of them. Changes `lex`."""
     forms = defaultdict(set, {s: set(ws) for s, ws in lex.forms.items()})
     stems = {}
     for r in rows:
         w = r["word"]
+        if "form" in r:
+            if w not in lex.parts:
+                raise ValueError(f"extra spelling {r['form']!r} names no known word: {w!r}")
+            forms[r["form"]].add(w)
+            continue
         if w in lex.parts:
             raise ValueError(f"extra word {w!r} is already in Wiktionary: delete its row")
         part = _new_part({"word": w, "pos": r["pos"]}, [{}])
