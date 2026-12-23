@@ -339,8 +339,14 @@ def _curated_reviewed(curated: Path) -> set[str]:
 
 
 def _write_chunks(out_dir: Path, stem: str, records: list[dict], chunk: int) -> int:
-    """Write `records` as `<stem>NN.json` files of `chunk` records; return the file count."""
+    """Write `records` as `<stem>NN.json` files of `chunk` records; return the file count.
+
+    An input file whose output exists is the record of what a reviewer read, so it is never
+    overwritten: name the new files with `--batch`."""
     out_dir.mkdir(parents=True, exist_ok=True)
+    names = [f"{stem}{i // chunk:02d}" for i in range(0, len(records), chunk)]
+    if done := [n for n in names if (out_dir / f"{n}.out.jsonl").exists()]:
+        raise SystemExit(f"error: {done[0]}.json is already answered; use --batch <name>")
     for i in range(0, len(records), chunk):
         (out_dir / f"{stem}{i//chunk:02d}.json").write_text(
             json.dumps(records[i:i + chunk], ensure_ascii=False, indent=1), encoding="utf-8")
@@ -360,7 +366,8 @@ def _kaikki_curate(cfg: dict, config_path: Path, out_dir: Path, chunk: int,
     print("  then `deck-vocab --merge` and `deck-vocab --build`.")
 
 
-def _kaikki_review_clean(cfg: dict, config_path: Path, out_dir: Path, chunk: int) -> None:
+def _kaikki_review_clean(cfg: dict, config_path: Path, out_dir: Path, chunk: int,
+                         batch_name: str | None = None) -> None:
     """Clean rows never reviewed (no reviewed curated row, not adjudicated) → `chunk_qa_NN`.
 
     The reviewer writes an adjudicated row to `chunk_qa_NN.out.jsonl` only for a row it
@@ -375,7 +382,7 @@ def _kaikki_review_clean(cfg: dict, config_path: Path, out_dir: Path, chunk: int
         r = vocab_kaikki.clean_row(c)
         rows.append({"word": r.word, "freq_rank": c.freq_rank, "hint": r.hint,
                      "gloss": r.gloss, "glosses": c.parts[0]["glosses"]})
-    n = _write_chunks(out_dir, "chunk_qa_", rows, chunk)
+    n = _write_chunks(out_dir, f"chunk_qa_{batch_name}_" if batch_name else "chunk_qa_", rows, chunk)
     print(f"wrote {n} review files ({len(rows)} clean rows) to {out_dir}")
 
 
@@ -587,7 +594,7 @@ def main(argv: list[str] | None = None) -> None:
                    help="de/pl/tr: lemmatise the corpus sample → lemma_counts file")
     p.add_argument("--count-corpus", action="store_true",
                    help="sw: count the config's `corpora` → its `frequencies` file")
-    p.add_argument("--batch", help="de/pl/tr --curate: name new chunks chunk_<batch>_NN")
+    p.add_argument("--batch", help="--curate, --review-clean: name new chunks chunk_[qa_]<batch>_NN")
     p.add_argument("--review-clean", action="store_true",
                    help="de/pl/tr: unreviewed clean rows → chunk_qa_NN.json review files")
     p.add_argument("--ipa", action="store_true",
@@ -633,7 +640,7 @@ def main(argv: list[str] | None = None) -> None:
     elif args.review_clean:
         if not kaikki:
             p.error("--review-clean is for de/pl/tr configs")
-        _kaikki_review_clean(cfg, config_path, _chunk_dir(args.out, cfg), args.chunk)
+        _kaikki_review_clean(cfg, config_path, _chunk_dir(args.out, cfg), args.chunk, args.batch)
     elif args.curate and kaikki:
         _kaikki_curate(cfg, config_path, _chunk_dir(args.out, cfg), args.chunk, args.batch)
     elif args.curate and "include" in cfg:
