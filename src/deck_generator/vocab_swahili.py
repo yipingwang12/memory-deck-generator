@@ -112,9 +112,15 @@ def _infinitive(entry: dict) -> str:
 
 
 def _is_stem_entry(entry: dict) -> bool:
-    """A verb page for a stem (soma), not for an infinitive or one inflected form."""
-    return entry.get("pos") == "verb" and any(
-        _INFINITIVE.search(h.get("expansion") or "") for h in entry.get("head_templates") or ())
+    """A verb page for a stem (soma), not for an infinitive or one inflected form. Some
+    basic verbs (-pa, -ita) have no infinitive on the head line, only the stem."""
+    if entry.get("pos") != "verb":
+        return False
+    heads = [h.get("expansion") or "" for h in entry.get("head_templates") or ()]
+    if any(_INFINITIVE.search(h) for h in heads):
+        return True
+    meaning = any((s.get("glosses") or [""])[0].startswith("to ") for s in entry.get("senses") or ())
+    return meaning and any(h.startswith(f"-{entry['word']}") for h in heads)
 
 
 def _sense(sense: dict) -> dict:
