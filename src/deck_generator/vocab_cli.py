@@ -40,7 +40,7 @@ import yaml
 from .deck_export import DEFAULT_DECKS_DIR, config_hash
 from wordfreq import top_n_list, word_frequency
 
-from . import vocab, vocab_etymology, vocab_ipa, vocab_kaikki, vocab_lemmas
+from . import vocab, vocab_etymology, vocab_families, vocab_ipa, vocab_kaikki, vocab_lemmas
 from . import vocab_arabic
 
 _DEFAULT_ARTIFACT = "vocab_chinese_common.json"
@@ -545,6 +545,11 @@ def _build(cfg: dict, curated_path: Path, config_path: Path, out_dir: Path) -> N
         labels = vocab.semantic_labels(config_path.parent / "semantic_classes.policy.md")
         warn_unclassified(words, art["semantic"])
         art["semantic_labels"] = vocab.used_semantic_labels(art["semantic"], labels)
+    if cfg.get("verb_families"):
+        base = config_path.parent
+        names = vocab_families.load_names(base / cfg["verb_families"]["names"])
+        entries = vocab_families.load_families(base / cfg["verb_families"]["rows"], names, words)
+        art |= {"verb_family": entries, **vocab_families.used_names(entries, names)}
     out_dir.mkdir(parents=True, exist_ok=True)
     out = out_dir / cfg.get("artifact", _DEFAULT_ARTIFACT)
     out.write_text(json.dumps(art, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

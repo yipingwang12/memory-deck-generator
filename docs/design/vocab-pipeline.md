@@ -489,6 +489,22 @@ Every word of the six decks has one code (`<deck>_common.semantic.jsonl`); the c
 - 121 words are in an `other` subclass. Weak spots: *would rather*, *sometime*, *as far as*, *advanced*.
 - **When a deck grows**, classify the new words too: `--build` warns about words with no code.
 
+## Verb families (Polish, 2026-12-22)
+
+Each of the 1,138 Polish verbs has its prefixes, its base verb and the role of the outermost prefix (`aspect` or
+`meaning`). Rows: `polish_common.verb_families.jsonl`; names: `polish_common.verb_families.yaml`; rules:
+`polish_common.verb_families.policy.md`. Code: `vocab_families.py`. Display only.
+
+- 819 verbs have a prefix. 220 families have two or more verbs and cover 925; 63 have five or more and cover 537.
+- **Two bases, one family** when their prefixed verbs are aspect partners: `iść / chodzić`, `dać / dawać`.
+- **Draft by script, judged by agents**: the etymology lines gave a draft; four Sonnet agents judged every verb.
+  Verbs were sorted by draft family, so one agent saw a whole family.
+- **Check**: a fifth agent (Opus) analysed 160 random verbs without the draft. Same base 154, same prefixes 157,
+  same role 157. After it, 34 rows were changed so that one stem has one label.
+- 109 rows are `clear: false`: the link to the base is only historical (`przestać` / `stać`).
+- **When the deck grows**, add a row per new verb. The build fails on a stale word, an unknown prefix, or a base
+  that two verbs share and no family names. It does not report a verb with no row.
+
 ## Status and history (from PRD §8)
 
 - Source: **wordfreq** frequency ranking ⋈ **CC-CEDICT** (CC-BY-SA 4.0) for pinyin + glosses. A curation tool for the quiz's `matching` deck, **not** a full-export deck: the deck stays `source: manual` (protected from the clear + orchestrator sync; carries live FSRS history), so — like equations' curated content — heavy lifting is done once and **committed as data**, then `build` assembles the artifact deterministically (offline, no API key).

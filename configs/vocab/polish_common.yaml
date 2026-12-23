@@ -32,6 +32,9 @@ semantic: polish_common.semantic.jsonl # semantic class per word → artifact `s
 ipa: polish_common.ipa.tsv # IPA per word → artifact `ipa` + `ipa_source`; written by `deck-vocab --ipa` (Wiktionary via cache/kaikki_*)
 ipa_llm: polish_common.ipa_llm.jsonl # LLM IPA for words Wiktionary lacks (source `llm`)
 etymology: polish_common.etymology.jsonl # brief etymology per NON-cognate word → artifact `etymology`; rules in polish_common.etymology.policy.md
+verb_families: # prefixes + base verb per verb → artifact `verb_family` + names; rules in polish_common.verb_families.policy.md
+  rows: polish_common.verb_families.jsonl
+  names: polish_common.verb_families.yaml
 policy: configs/vocab/polish_common.policy.md
 artifact: vocab_polish_common.json
 config_path: manual/vocab_polish_common.yaml
