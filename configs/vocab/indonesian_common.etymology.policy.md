@@ -66,20 +66,32 @@ true one exists (Tagalog, Hawaiian, Māori, Malagasy, Javanese):
 - `Proto-Malayo-Polynesian *lima ‘hand; five’; Hawaiian lima ‘five; hand’`
 - `Proto-Malayo-Polynesian *mata ‘eye’; Hawaiian maka, Māori mata`
 
+**A Proto- form alone is not a hook.** With no meaning that differs, no relative and no family word in Indonesian, use
+`none` (`besar`: "Proto-Malayic *bəsar" teaches nothing).
+
 **`none`** — no evidence, and you know nothing reliable: `ety: null, src: null`.
+
+**The evidence can be wrong.** `parts` and `base` are often a homonym or a wrong affix (*sekarang* is not karang ‘coral’).
+Reject a part whose meaning does not lead to the word.
+
+`src` stays `wiktionary` when the only addition is a gloss from the table below.
 
 ## Gloss table (use these, for consistency across chunks)
 
 | Affix | Gloss | Affix | Gloss |
 |---|---|---|---|
 | meN- | ‘(active verb)’ | di- | ‘(passive)’ |
-| ber- | ‘have; do’ — say which | ter- (adjective) | ‘most’ |
+| ber- | ‘have’, ‘do’ or ‘be’ — say which | ter- (adjective) | ‘most’ |
 | ter- (verb) | ‘(state; by accident)’ — say which | peN- | ‘-er; tool’ — say which |
 | peN- -an | ‘-ing; process of’ | per- -an | ‘(noun)’ |
 | ke- -an (noun) | ‘-ness’ | ke- -an (verb) | ‘suffer; too’ — say which |
 | -an | ‘(result; thing)’ | -kan | ‘(do to something)’ or ‘cause to’ |
 | -i | ‘(do to, at)’ | memper- | ‘make more’ or ‘treat as’ |
-| se- | ‘one; same; as … as’ — say which | -nya | ‘the; its’ |
+| se- | ‘one’, ‘same’ or ‘as … as’ — say which | -nya | ‘the; its’ |
+| se- (setelah, sebelum, selama) | ‘at the point of’ | se- -nya | ‘(adverb)’ |
+| ke- (ordinal) | ‘-th’ | ke- -i | ‘(do to something)’ |
+| -lah | ‘(emphasis)’ | -kah | ‘(question)’ |
+| -isasi, -isme, -is | ‘-ization’, ‘-ism’, ‘-ist’ | antar- | ‘between’ |
 | per- | ‘(cause)’ | reduplication | ‘(repeated; many)’ |
 | -wan/-man, -wati | ‘person’ | maha-, pra-, pasca-, tuna- | ‘great’, ‘before’, ‘after’, ‘without’ |
 

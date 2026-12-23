@@ -65,7 +65,21 @@ its meaning when the evidence has it, then **a relative that the learner may kno
 - `Proto-Bantu *mʊ̀ntʊ̀ ‘person’; same stem as utu ‘humanity’, Zulu ubuntu`
 - `Proto-Bantu *-dɪ́- ‘eat’; also chakula ‘food’, mlo ‘meal’`
 
+**A word family is a good hook without a known origin**: `Same stem as msemo ‘saying’, msemaji ‘speaker’` (kind
+`inherited`). Use 1–3 common words that really share the stem. **A Proto- form alone is not a hook**: with no meaning that
+differs, no relative and no family word, use `none`.
+
 **`none`** — no evidence, and you know nothing reliable: `ety: null, src: null`. Use it freely for an opaque Bantu word.
+
+## Details
+
+- **Nouns in m-…-o** of class 3 (`mchezo`, `mpango`) are `derived`: `← -cheza ‘play’`. Nouns in ki-…-o, u-…-o, ma-…-o and
+  bare -o (`lengo`) are `parts`.
+- When a vowel merges or is lost, add the full verb in parentheses: `-za- ‘give birth’ (-zaa) + -o ‘(result)’`.
+- Arabic letters: ʿ, ʾ (not at the start of a word), ḥ, ḵ, ḡ, ḏ, ṯ, š, ṣ, ḍ, ṭ, ẓ, q, long vowels ā ī ū.
+- **The evidence can be wrong.** `parts` often holds a homonym: -i is not "negative marker" in a noun, `amba` is ‘say’,
+  `panga` is ‘arrange’. Reject a part whose meaning does not lead to the word.
+- `src` stays `wiktionary` when the only addition is a gloss from the table below.
 
 ## Gloss table (use these, for consistency across chunks)
 
@@ -82,6 +96,11 @@ its meaning when the evidence has it, then **a relative that the learner may kno
 | -ikana/-ekana | ‘be -able’ | ji- | ‘self’ |
 | -ni | ‘in, at’ | ji-/ma- (big) | ‘(large)’ |
 | -mana | ‘(joined state)’ | redoubling | ‘(repeated)’ |
+| ki-, kiji- (small) | ‘(small)’ | ki- (kiongozi) | ‘(noun)’ |
+| -zi, -i (action: uchaguzi) | ‘(action)’ | -o (kituo) | ‘(place)’ when it names a place |
+| pa-, ku- (place) | ‘(place)’ | -po / -mo | ‘(at a place)’ / ‘(inside a place)’ |
+| -elea | ‘(keep on)’ | ha- | ‘not’ |
+| -yo, -o (hiyo, ndiyo) | ‘(the one mentioned)’ | si- | ‘not’ |
 
 ## Checks before you write a row
 
