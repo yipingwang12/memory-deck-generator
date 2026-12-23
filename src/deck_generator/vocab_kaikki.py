@@ -628,6 +628,10 @@ def make_hint(spec: LangSpec, part: dict) -> str:
     pos, g = part["pos"], part.get("gender")
     if spec.code == "he":
         return _he_hint(part)
+    if spec.code == "sw":
+        return vocab_swahili.sw_hint(part, _POS_ABBR.get(pos, pos))
+    if spec.code == "id":
+        return vocab_indonesian.id_hint(part, _POS_ABBR.get(pos, pos))
     if pos == "noun" and part.get("plural_only"):
         return "die (pl.)" if spec.code == "de" else "pl. only"
     if pos == "noun" and g and spec.code == "de":
@@ -637,10 +641,6 @@ def make_hint(spec: LangSpec, part: dict) -> str:
         return f"{g}."
     if spec.code == "tr":
         return _tr_hint(part)
-    if spec.code == "sw":
-        return vocab_swahili.sw_hint(part, _POS_ABBR.get(pos, pos))
-    if spec.code == "id":
-        return vocab_indonesian.id_hint(part, _POS_ABBR.get(pos, pos))
     if pos == "verb" and part.get("aspect"):
         a = f"{part['aspect']}."
         return f"{a} ↔ {part['partner']}" if part.get("partner") else a
