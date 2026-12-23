@@ -119,7 +119,9 @@ def _is_stem_entry(entry: dict) -> bool:
     heads = [h.get("expansion") or "" for h in entry.get("head_templates") or ()]
     if any(_INFINITIVE.search(h) for h in heads):
         return True
-    meaning = any((s.get("glosses") or [""])[0].startswith("to ") for s in entry.get("senses") or ())
+    glosses = [(s.get("glosses") or [""])[0] for s in entry.get("senses") or ()]
+    meaning = any(_WITH_MEANING.sub("", g).startswith("to ") or _DERIVED.match(g)
+                  or _PASSIVE.match(g) for g in glosses)
     return meaning and any(h.startswith(f"-{entry['word']}") for h in heads)
 
 
@@ -229,7 +231,8 @@ def _head(entry: dict, stem_entry: bool) -> dict:
         classes = [_ARABIC_CLASS[c] for c in _CLASS.findall(expansion) if c in _ARABIC_CLASS]
         plural = next((f["form"] for f in entry.get("forms") or ()
                        if "plural" in (f.get("tags") or ()) and "source" not in f
-                       and f["form"] != entry["word"]), None)
+                       and f["form"] != entry["word"]
+                       and f["form"] not in _ARABIC_CLASS), None)
         return {"sw_classes": classes[:2], "plural": plural}
     return {"sw_stem": entry["word"]} if "declinable" in expansion.replace(
         "indeclinable", "") and f"-{entry['word']}" in expansion else {}
@@ -244,6 +247,16 @@ def sw_hint(part: dict, abbr: str) -> str:
         plural = part.get("plural")
         return f"{hint}, pl. {plural}" if plural else hint
     return f"{abbr}, -{part['sw_stem']}" if part.get("sw_stem") else abbr
+
+
+def drop_verb_claims(forms: dict[str, set[str]], pos: dict[str, set[str]]) -> None:
+    """A surface that a noun, adjective or other word lists is no conjugated verb form:
+    wahalifu is the plural of mhalifu "criminal", though the table of kuhalifu has it too.
+    `pos`: headword → its parts of speech."""
+    for s, ws in forms.items():
+        verbs = {w for w in ws if pos.get(w) == {"verb"} and w != s}
+        if verbs and any(pos.get(w, set()) - {"verb"} for w in ws):
+            ws -= verbs
 
 
 def add_analysed_forms(forms: dict[str, set[str]], wanted: Iterable[str],

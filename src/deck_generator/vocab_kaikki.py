@@ -458,6 +458,8 @@ def load_lexicon(path: Path, wanted: set[str], headwords: Iterable[str] = ()) ->
         if form not in all_parts:
             forms[form] |= ws
     if sw_stems:
+        vocab_swahili.drop_verb_claims(
+            forms, {w: {p["pos"] for p in ps} for w, ps in all_parts.items()})
         vocab_swahili.add_analysed_forms(forms, wanted, sw_stems, all_parts.keys())
     if path.name == LANGS["id"].cache_path.name:
         vocab_indonesian.add_analysed_forms(forms, wanted, all_parts.keys())
