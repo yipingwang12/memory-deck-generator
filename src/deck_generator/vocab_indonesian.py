@@ -53,10 +53,15 @@ def _without_clitics(word: str) -> Iterator[str]:
 
 def analyse(surface: str, forms: dict[str, set[str]]) -> set[str]:
     """Headwords for a surface that Wiktionary does not list. `forms`: listed surface →
-    headwords. First without clitics, then as a passive of a meN- verb."""
+    headwords. First without clitics, then as the bare
+    base of a meN- verb, then as its passive."""
     for w in _without_clitics(surface):
         if w != surface and w in forms:
             return forms[w]
+        if w.endswith(("kan", "i")):  # a bare base: miliki → memiliki
+            for active in active_forms(w):
+                if active in forms:
+                    return forms[active]
         for p in _PASSIVES:
             base = w[len(p):]
             if not w.startswith(p) or len(base) < 3:
