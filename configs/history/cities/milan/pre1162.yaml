@@ -1,0 +1,524 @@
+# City: Milan x before 1162 (the Insubres, Roman Mediolanum, the imperial capital, Ambrose, the sacks of the 5th and 6th
+# centuries, the Lombards at Milan and Monza, Ansperto, Aribert and the carroccio, the Pataria, the great fires, the first
+# consuls, Chiaravalle and Morimondo, and the war with Barbarossa up to the start of the last siege).
+# DRAFT 2026-12-24.
+# Area: the Metropolitan City of Milan plus the comune of Monza (rules/milan.md). Region: western_europe.
+# Rules: cities.md, then policy.md. Grouped by theme ("Theme of each subject"). Acts of the emperors for the empire, royal
+# ceremonies and battles outside the area -> out_refs. The destruction of the city (March 1162) is in 1162_1534.
+# Dates: memory pass + web check (about 29 of 35 searches; no unauthorised book copies). Main sources: "SdM" =
+# storiadimilano.it, Cronologia di Milano (M. G. Tolfo); Wikipedia at wikipedia.org (it, en); G. Giulini, Memorie, vol. 3,
+# and P. Verri, Storia di Milano (both archive.org). A card that rests on SdM alone is medium at most.
+# "search" in a source = the search summary was read, the page was not opened.
+# Calendar: Julian year of the event as the sources give it.
+# A building -> its completion or consecration, else the start that the source names; a first record -> the year of the document.
+# Peg: last two digits of the year; approximate year ending 00 -> first two digits.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: -222, peg: nun, confidence: high, source: "WP it: Storia di Milano; SdM",
+     event: "Two Roman consuls storm Mediolanum, the chief town of the Insubres",
+     place: "Mediolanum",
+     scene: "A NUN with a battering ram breaks the gate of Mediolanum, and two Roman consuls charge past her at the Insubres."}
+  - {year: -89, peg: fob, confidence: high, source: "WP it: Storia di Milano; SdM",
+     event: "Milan gets Latin rights and a town senate",
+     place: "Mediolanum",
+     scene: "A Roman officer hangs a gold FOB on each Insubrian elder, and it makes him a town senator with Latin rights."}
+  - {year: -77, peg: cake, confidence: medium, source: "SdM; WP it: Storia di Milano",
+     event: "Pompey's soldiers kill the whole senate of Milan for its support of Lepidus",
+     place: "Senate",
+     scene: "Pompey's soldiers burst out of a CAKE at the senate's dinner and kill every Milanese senator who backed Lepidus."}
+  - {year: -49, peg: rope, confidence: high, source: "SdM; WP it: Mediolanum",
+     event: "The people of Milan become Roman citizens",
+     place: "Mediolanum",
+     scene: "One long ROPE pulls all the free men of Milan across a painted line, and on the far side they are Roman citizens."}
+  - {year: -49, peg: rope, confidence: medium, source: "WP it: Mura romane di Milano",
+     event: "The first Roman wall goes up around Milan (approximate)",
+     place: "Roman wall",
+     scene: "Masons stretch a ROPE around the whole town and lay the bricks of its first Roman wall along the line."}
+  - {year: 213, peg: tomb, confidence: medium, source: "SdM",
+     event: "Milan receives the title of Roman colony from Caracalla",
+     place: "Forum",
+     scene: "Citizens drag an old TOMB into the forum and carve the new title on it: Milan is now a colony of Caracalla."}
+  - {year: 271, peg: cat, confidence: high, source: "SdM; WP it: Mediolanum",
+     event: "Aurelian frees Milan from the Germanic invaders who ravage its land",
+     place: "City walls",
+     scene: "Aurelian throws a furious CAT over the walls, and the Marcomanni drop their loot and run from the fields of Milan."}
+  - {year: 293, peg: palm, confidence: medium, source: "SdM: 293; WP it Mura romane: after 291",
+     event: "Maximian extends the city wall to take in new quarters (approximate)",
+     place: "Via Montenapoleone",
+     scene: "Emperor Maximian bends a PALM tree outward, and the city wall stretches with it around the new quarters to the north-east."}
+  - {year: 385, peg: waffle, confidence: medium, source: "SdM (Ambrose, letter 75A)",
+     event: "A crowd storms the palace to stop the court taking a church for the Arians",
+     place: "Imperial palace",
+     scene: "A crowd hurls a hot WAFFLE through the palace door and storms in: Ambrose's church will not go to the Arians."}
+  - {year: 402, peg: sun, confidence: high, source: "SdM; WP it: Mediolanum",
+     event: "Alaric's Visigoths besiege Milan until Stilicho relieves it",
+     place: "City walls",
+     scene: "Stilicho rolls the SUN down from the Alps in winter, and it scorches Alaric's Visigoths away from the walls of Milan."}
+  - {year: 452, peg: lion, confidence: high, source: "SdM; WP it: Mediolanum",
+     event: "Attila takes Milan and plunders it",
+     place: "Imperial palace",
+     scene: "A LION rides in with Attila's Huns, plunders Milan and licks the emperor's face off the palace painting."}
+  - {year: 489, peg: fob, confidence: medium, source: "SdM",
+     event: "Theodoric enters Milan, and most of Odoacer's army submits to him",
+     place: "City gate",
+     scene: "Odoacer's soldiers at the gate of Milan drop a FOB each into Theodoric's helmet and join his Goths."}
+  - {year: 491, peg: boot, confidence: medium, source: "SdM (from Ennodius)",
+     event: "Burgundian raiders plunder Milan",
+     place: "Milan",
+     scene: "A Burgundian fills his BOOT with Milan's silver, and it tears the last lamp out of a wrecked church."}
+  - {year: 538, peg: movie, confidence: high, source: "SdM; WP it: Storia di Milano",
+     event: "A small Byzantine force under Mundila occupies Milan",
+     place: "City gate",
+     scene: "Mundila's thousand men walk in while Milan watches a MOVIE, and its last frame shows Byzantium's flag on the gate."}
+  - {year: 539, peg: map, confidence: high, source: "WP it: Storia di Milano; Verri; SdM",
+     event: "Goths and Burgundians under Uraias destroy Milan and kill its men",
+     place: "Milan",
+     scene: "Uraias the Goth burns a MAP of Milan street by street, and his men kill the citizens in each street he burns."}
+  - {year: 556, peg: leech, confidence: medium, source: "SdM; WP it Mura romane: 556-568",
+     event: "Narses starts to repair the walls of ruined Milan (approximate)",
+     place: "City walls",
+     scene: "Narses the Byzantine sticks a giant LEECH over each hole in the walls of Milan, and it seals the gap."}
+  - {year: 569, peg: ship, confidence: high, source: "WP it: Storia di Milano; SdM",
+     event: "Alboin's Lombards enter Milan, and its bishop flees to Genoa",
+     place: "Porta Romana",
+     scene: "Alboin's Lombards drag a SHIP in through one gate, while Bishop Honoratus slips out of another towards Genoa."}
+  - {year: 590, peg: bees, confidence: medium, source: "SdM; WP en: Monza",
+     event: "Agilulf and Theodelinda move the Lombard royal seat to Milan",
+     place: "Royal palace",
+     scene: "Agilulf and Theodelinda carry a nest of BEES to Lombardy, and where the swarm settles in Milan they set their throne."}
+  - {year: 876, peg: cage, confidence: medium, source: "SdM",
+     event: "Lambert of Spoleto besieges Milan",
+     place: "City walls",
+     scene: "Lambert of Spoleto lowers an iron CAGE over the whole of Milan so that nobody can leave the besieged city."}
+  - {year: 881, peg: foot, confidence: medium, source: "WP it: Mura romane di Milano (868-881)",
+     event: "Archbishop Ansperto repairs the old Roman walls (approximate)",
+     place: "City walls",
+     scene: "Archbishop Ansperto sets his huge FOOT against the crumbling Roman wall and pushes it upright while masons fill the cracks."}
+  - {year: 897, peg: pig, confidence: medium, source: "WP it: Storia di Milano",
+     event: "Milan surrenders to Emperor Lambert, who beheads its rebel count",
+     place: "City gate",
+     scene: "A white PIG carries Milan's keys out to Emperor Lambert, who takes them and beheads the rebel Count Maginfred."}
+  - {year: 979, peg: cowboy, confidence: medium, source: "SdM; WP en Landulf: exiled 983",
+     event: "The Milanese revolt and drive out Archbishop Landulf",
+     place: "Archbishop's palace",
+     scene: "A COWBOY leads the armed Milanese to the palace and chases Archbishop Landulf out of the city."}
+  - {year: 983, peg: foam, confidence: medium, source: "SdM; WP en: Landulf of Carcano",
+     event: "Archbishop Landulf buys back his city with church land for the nobles",
+     place: "Archbishop's palace",
+     scene: "Exiled Landulf blows FOAM off a beer barrel onto the nobles, and each fleck turns into a church estate for them."}
+  - {year: 1035, peg: mill, confidence: medium, source: "SdM",
+     event: "The lesser vassals of Milan revolt against Archbishop Aribert",
+     place: "Milan",
+     scene: "The lesser vassals jam their swords into Archbishop Aribert's MILL and refuse to grind one more sack for him."}
+  - {year: 1037, peg: mug, confidence: high, source: "SdM; WP en: Aribert",
+     event: "Emperor Conrad II besieges Milan in vain",
+     place: "Porta Romana",
+     scene: "Conrad II hammers at Porta Romana with a beer MUG for ten days, but the mug breaks first and he leaves."}
+  - {year: 1038, peg: movie, confidence: medium, source: "WP en Aribert: 1038; SdM: 1037; WP it: 1037-39",
+     event: "Aribert rallies the Milanese army around the carroccio, a wagon with a cross",
+     place: "Milan",
+     scene: "Aribert projects a MOVIE onto a sail on an ox wagon, and all Milan marches behind this first carroccio."}
+  - {year: 1042, peg: rhino, confidence: high, source: "Verri; SdM",
+     event: "The common people under Lanzo drive the nobles out of Milan",
+     place: "Milan",
+     scene: "Lanzo rides a RHINO at the head of the common people, and it pushes the nobles and their archbishop out of town."}
+  - {year: 1043, peg: ram, confidence: medium, source: "SdM; Verri",
+     event: "The exiled nobles besiege Milan from forts at its gates",
+     place: "City gates",
+     scene: "The exiled nobles tie a RAM at each gate of Milan, and it butts back every citizen who comes out for food."}
+  - {year: 1044, peg: warrior, confidence: medium, source: "SdM",
+     event: "Nobles and people make peace and share the government of Milan",
+     place: "Milan",
+     scene: "A WARRIOR saws his council chair in two, keeps one half for the nobles and gives the other half to the people."}
+  - {year: 1066, peg: judge, confidence: high, source: "SdM; WP en: Pataria",
+     event: "Reformers and the archbishop's men fight inside the cathedral at Pentecost",
+     place: "Cathedral",
+     scene: "A JUDGE swings a candlestick in the cathedral at Pentecost, where the Patarenes and Archbishop Guido's men beat each other."}
+  - {year: 1072, peg: coin, confidence: high, source: "SdM; WP en: Erlembald",
+     event: "A mob forces the new Patarene archbishop, Atto, to resign on his first day",
+     place: "Archbishop's palace",
+     scene: "A mob presses a hot COIN on Atto's lips until he gives up the archbishop's seat on his first day."}
+  - {year: 1075, peg: eagle, confidence: high, source: "WP en: Erlembald; SdM",
+     event: "The Patarene leader Erlembald is killed in a street fight",
+     place: "Milan",
+     scene: "An EAGLE dives on Erlembald in a Milan street and knocks him from his horse, and the nobles kill him."}
+  - {year: 1097, peg: pig, confidence: medium, source: "SdM; WP it names consuls first in 1117",
+     event: "A deed names the rule of the consuls in Milan for the first time",
+     place: "Santa Maria",
+     scene: "A PIG dips its tail in ink beside the church of Santa Maria and writes the first deed that names Milan's consuls."}
+  - {year: 1100, peg: sauce, confidence: high, source: "Giulini, Memorie, vol. 2 (13 September)",
+     event: "Archbishop Anselm the Fourth leads an army of Lombard crusaders out of the city",
+     place: "Milan",
+     scene: "Women on the gate ladle hot SAUCE into the helmets of the crusaders as Archbishop Anselm leads them out to the East."}
+  - {year: 1113, peg: tomb, confidence: medium, source: "SdM",
+     event: "The deposed archbishop Grosolanus seizes Porta Romana and holds it for two weeks",
+     place: "Porta Romana",
+     scene: "Deposed Archbishop Grosolanus blocks Porta Romana with a stone TOMB and fights from behind it for fifteen days."}
+  - {year: 1117, peg: dog, confidence: high, source: "SdM; Manaresi (search)",
+     event: "The consuls of Milan give a judgment in an open-air assembly",
+     place: "Arengo",
+     scene: "A DOG barks for silence in the open square, and eighteen consuls of Milan give their judgment."}
+  - {year: 1128, peg: knife, confidence: high, source: "Verri, Storia di Milano, vol. 1; WP it: Corona Ferrea",
+     event: "The Milanese crown Conrad of Swabia king of Italy at Monza and again in Sant'Ambrogio",
+     place: "Sant'Ambrogio",
+     scene: "Conrad of Swabia kneels, and the archbishop balances the crown on the flat of a KNIFE and slides it onto his head."}
+  - {year: 1130, peg: mouse, confidence: high, source: "SdM; WP it: Teatro romano di Milano",
+     event: "Consuls of three classes sit in court together in the old Roman theatre",
+     place: "Roman theatre",
+     scene: "A MOUSE leads captains, lesser vassals and citizens to one bench in the Roman theatre, where they judge as fellow consuls."}
+  - {year: 1135, peg: mill, confidence: medium, source: "SdM",
+     event: "The consuls have their own house, next to the archbishop's garden",
+     place: "Broletto",
+     scene: "The consuls move their desks into a MILL in the archbishop's garden, and it becomes the first house of the commune."}
+  - {year: 1153, peg: llama, confidence: medium, source: "SdM",
+     event: "Milan elects separate consuls of justice",
+     place: "Broletto",
+     scene: "A LLAMA walks between the consuls and splits them: one half governs Milan, the other half only judges."}
+  - {year: 1156, peg: leech, confidence: medium, source: "Lombardia Beni Culturali, WP en: 1156; SdM: 1157",
+     event: "Master Guitelmo surrounds the suburbs with a new moat and earth rampart",
+     place: "Cerchia dei Navigli",
+     scene: "Master Guitelmo digs a ring round the suburbs, and a LEECH as long as the moat sucks river water into it."}
+  - {year: 1158, peg: wolf, confidence: high, source: "Giulini, Memorie, vol. 3",
+     event: "Barbarossa's army forces the Adda at Cassano and takes Trezzo castle",
+     place: "Cassano d'Adda",
+     scene: "A WOLF swims the Adda ahead of Barbarossa's knights, scares the Milanese off Cassano bridge and leaps into Trezzo castle."}
+  - {year: 1158, peg: wolf, confidence: medium, source: "SdM",
+     event: "Barbarossa takes Monza away from Milan and places it under the empire",
+     place: "Monza",
+     scene: "Barbarossa's WOLF bites through the chain that ties Monza to Milan and carries the loose end to the emperor."}
+  - {year: 1159, peg: elbow, confidence: high, source: "WP it: Battaglia di Siziano; WP en: Rainald; SdM",
+     event: "A riot drives out the envoys who come to give Milan an imperial governor",
+     place: "Milan",
+     scene: "One angry citizen's ELBOW breaks Rainald of Dassel's door, and the envoys flee before they can name a governor."}
+  - {year: 1159, peg: elbow, confidence: high, source: "WP it: Assedio di Milano (1162); Giulini",
+     event: "The Milanese capture Trezzo castle and its German garrison",
+     place: "Trezzo sull'Adda",
+     scene: "The Milanese knock in the gate of Trezzo castle with one giant ELBOW and lead two hundred German knights away."}
+  - {year: 1161, peg: jet, confidence: high, source: "WP it: Assedio di Milano (1162); SdM",
+     event: "Barbarossa begins his final siege of Milan",
+     place: "City walls",
+     scene: "Barbarossa's JET circles Milan and burns the crops on every side, and the final siege of the city begins."}
+  # science
+  - {year: 382, peg: oven, confidence: medium, source: "SdM; WP it: Mediolanum",
+     event: "A colonnaded avenue with a triumphal arch leads into Milan (approximate)",
+     place: "Porta Romana",
+     scene: "Builders pull hot columns from an OVEN and stand them in two rows along the road to Porta Romana."}
+  - {year: 787, peg: fox, confidence: high, source: "SdM; Maggioni (search)",
+     event: "The archpriest Dateo founds a home for abandoned babies",
+     place: "Cathedral",
+     scene: "A FOX carries an abandoned baby from the street to the archpriest Dateo, who opens a home for foundlings beside the cathedral."}
+  - {year: 1068, peg: chef, confidence: medium, source: "SdM",
+     event: "A hospital for sick pilgrims opens at Sant'Eustorgio",
+     place: "Sant'Eustorgio",
+     scene: "A CHEF sets beds between his stoves at Sant'Eustorgio and nurses sick pilgrims there: the hospital is open."}
+  - {year: 1091, peg: boot, confidence: medium, source: "SdM",
+     event: "Lanfranco de la Pila founds a hospital for poor pilgrims at San Simpliciano",
+     place: "San Simpliciano",
+     scene: "Lanfranco de la Pila pulls the worn BOOT off a poor pilgrim and puts him in a new hospital at San Simpliciano."}
+  - {year: 1145, peg: railway, confidence: medium, source: "SdM; Giulini (year from an old chronicle)",
+     event: "Goffredo da Bussero founds the hospital that grows into the Brolo",
+     place: "Brolo",
+     scene: "Goffredo da Bussero lays a RAILWAY into the Brolo meadow, and it brings the poor sick to his new hospital."}
+  # religion
+  - {year: 314, peg: tower, confidence: medium, source: "SdM; WP it: Santa Tecla",
+     event: "The Christians of Milan found their first cathedral, the old basilica (approximate)",
+     place: "Piazza del Duomo",
+     scene: "The Christians come out of hiding and pull down a pagan TOWER for the stones of their first cathedral."}
+  - {year: 344, peg: warrior, confidence: low, source: "WP it: Basilica di Sant'Eustorgio",
+     event: "The church of Sant'Eustorgio is founded (approximate)",
+     place: "Sant'Eustorgio",
+     scene: "A WARRIOR plants his spear outside Porta Ticinese, and Bishop Eustorgius founds his church on the spot."}
+  - {year: 350, peg: lasso, confidence: medium, source: "WP en, others (search): c. 350; Structurae 345; SdM 343",
+     event: "The huge new basilica, later Santa Tecla, rises (approximate)",
+     place: "Piazza del Duomo",
+     scene: "A bishop throws a LASSO round a marble column and hauls it upright for the huge new basilica on the Piazza del Duomo."}
+  - {year: 386, peg: fish, confidence: high, source: "SdM; WP it: Basilica di Sant'Ambrogio",
+     event: "Ambrose consecrates the Basilica of the Martyrs, later Sant'Ambrogio",
+     place: "Sant'Ambrogio",
+     scene: "Ambrose dips a FISH in holy water and sprinkles the walls of his new Basilica of the Martyrs with its tail."}
+  - {year: 386, peg: fish, confidence: high, source: "WP it: San Nazaro in Brolo; SdM",
+     event: "Ambrose consecrates the Basilica of the Apostles, later San Nazaro",
+     place: "San Nazaro",
+     scene: "A silver FISH opens its mouth under the altar of San Nazaro, and Ambrose lays the relics of the apostles inside."}
+  - {year: 395, peg: bell, confidence: medium, source: "SdM; WP it: San Nazaro (395 or 396)",
+     event: "Ambrose moves the body of Saint Nazarius into the Basilica of the Apostles",
+     place: "San Nazaro",
+     scene: "A BELL rings under a garden outside the walls, and Ambrose digs there and carries Saint Nazarius to his basilica."}
+  - {year: 397, peg: pig, confidence: high, source: "WP en: Ambrose; SdM",
+     event: "Bishop Ambrose dies",
+     place: "Sant'Ambrogio",
+     scene: "A PIG lies down beside the bed of old Bishop Ambrose and stays until he dies on the eve of Easter."}
+  - {year: 410, peg: dice, confidence: medium, source: "WP it: Basilica di San Lorenzo (390-410)",
+     event: "The great round church of San Lorenzo is consecrated (approximate)",
+     place: "San Lorenzo",
+     scene: "Builders roll stone DICE from the ruined amphitheatre and stack them into the great round church of San Lorenzo."}
+  - {year: 451, peg: wallet, confidence: medium, source: "SdM",
+     event: "The bishops of northern Italy meet at Milan and support Pope Leo",
+     place: "Milan",
+     scene: "The bishops at Milan put their signed letter into a WALLET and send it to Pope Leo with their full support."}
+  - {year: 595, peg: bell, confidence: medium, source: "WP en: Monza; SdM: 594",
+     event: "Queen Theodelinda founds the church of Saint John at Monza (approximate)",
+     place: "Duomo di Monza",
+     scene: "Queen Theodelinda drops a golden BELL beside the Lambro and builds Saint John's church at Monza around it."}
+  - {year: 649, peg: rope, confidence: medium, source: "SdM (bishop from 641, at Genoa)",
+     event: "John the Good is the first bishop to return from exile in Genoa",
+     place: "Milan",
+     scene: "The people of Milan throw a ROPE to Genoa and pull Bishop John the Good home after eighty years of exile."}
+  - {year: 679, peg: cowboy, confidence: medium, source: "SdM",
+     event: "Bishop Mansuetus gathers a synod that writes to the emperor in Constantinople",
+     place: "Milan",
+     scene: "A COWBOY rounds up the bishops for Mansuetus at Milan and gallops off with their letter to Constantinople."}
+  - {year: 784, peg: fairy, confidence: high, source: "WP it: Basilica di Sant'Ambrogio; SdM",
+     event: "Archbishop Peter founds the Benedictine monastery of Sant'Ambrogio",
+     place: "Sant'Ambrogio",
+     scene: "A FAIRY taps the floor of Sant'Ambrogio for Archbishop Peter, and Benedictine monks rise from it to fill their new abbey."}
+  - {year: 833, peg: mummy, confidence: medium, source: "SdM; WP en: Timeline of Milan",
+     event: "The abbey of San Vincenzo in Prato stands in its meadow (approximate)",
+     place: "San Vincenzo in Prato",
+     scene: "A MUMMY sits up in a meadow, and Archbishop Angilbert builds the abbey of San Vincenzo in Prato over it."}
+  - {year: 836, peg: match, confidence: medium, source: "SdM",
+     event: "The winter cathedral of Santa Maria Maggiore is consecrated",
+     place: "Piazza del Duomo",
+     scene: "The archbishop strikes a MATCH in the cold and consecrates Santa Maria Maggiore as the cathedral for winter."}
+  - {year: 871, peg: cat, confidence: medium, source: "SdM",
+     event: "The nobleman Podone endows the church that still has his name",
+     place: "Santa Maria Podone",
+     scene: "Lord Podone empties his purse for his own new church, and a CAT guards the gold on the altar of Santa Maria Podone."}
+  - {year: 879, peg: cowboy, confidence: medium, source: "SdM; WP it: San Satiro (868-876)",
+     event: "Archbishop Ansperto leaves his chapel of San Satiro and its hospice to monks",
+     place: "San Satiro",
+     scene: "A COWBOY reads out Ansperto's will and hands monks the keys to San Satiro chapel and its hospice."}
+  - {year: 996, peg: peach, confidence: medium, source: "WP en: Landulf of Carcano",
+     event: "Archbishop Landulf founds the monastery of San Celso",
+     place: "San Celso",
+     scene: "Archbishop Landulf buries a PEACH stone where Saint Celsus lay, and a whole monastery grows from it."}
+  - {year: 1007, peg: ski, confidence: medium, source: "WP it Sant'Ambrogio: 1007; SdM: 1000-1002",
+     event: "The bronze serpent arrives in Sant'Ambrogio from Constantinople",
+     place: "Sant'Ambrogio",
+     scene: "The bronze serpent from Constantinople slides into Sant'Ambrogio on one SKI and coils on top of a column."}
+  - {year: 1023, peg: gnome, confidence: medium, source: "SdM",
+     event: "Archbishop Aribert founds the monastery of San Dionigi",
+     place: "San Dionigi",
+     scene: "Aribert digs up a garden GNOME outside Porta Orientale, dresses it as a monk and founds San Dionigi for it."}
+  - {year: 1030, peg: mouse, confidence: high, source: "WP it: San Sepolcro (Milano); SdM",
+     event: "The mint master Benedetto Rozone founds Holy Trinity, later San Sepolcro",
+     place: "San Sepolcro",
+     scene: "A MOUSE steals silver from the mint next door and pays for mint master Rozone's new church, the later San Sepolcro."}
+  - {year: 1059, peg: elbow, confidence: high, source: "SdM; WP en: Pataria",
+     event: "Peter Damian makes the Milanese clergy swear to stop selling church offices",
+     place: "Cathedral",
+     scene: "Peter Damian presses his ELBOW on the archbishop's price list until all the clergy swear to sell no more offices."}
+  - {year: 1067, peg: jockey, confidence: high, source: "WP en: Erlembald; SdM",
+     event: "The body of the murdered reformer Ariald is brought home to San Celso",
+     place: "San Celso",
+     scene: "A JOCKEY gallops from Lake Maggiore with the body of murdered Ariald and lays it in San Celso."}
+  - {year: 1095, peg: bell, confidence: high, source: "WP en: Erlembald; SdM",
+     event: "Pope Urban II visits Milan and honours Erlembald as a saint",
+     place: "San Dionigi",
+     scene: "Pope Urban II strikes a BELL in San Dionigi, and at its sound the dead Patarene knight Erlembald becomes a saint."}
+  - {year: 1098, peg: beehive, confidence: medium, source: "SdM",
+     event: "Archbishop Anselm IV holds a council to clean up the clergy",
+     place: "Milan",
+     scene: "Archbishop Anselm IV kicks a BEEHIVE at his council, and the swarm chases every priest who paid for his post."}
+  - {year: 1099, peg: pipe, confidence: medium, source: "WP it: Sant'Ambrogio (1088 to 1099 or later)",
+     event: "Sant'Ambrogio is largely rebuilt in the Romanesque style (approximate)",
+     place: "Sant'Ambrogio",
+     scene: "A mason puffs round brick arches out of his PIPE, and they replace the old church of Sant'Ambrogio."}
+  - {year: 1100, peg: sauce, confidence: high, source: "WP it: San Sepolcro (Milano); SdM",
+     event: "The archbishop rededicates Holy Trinity to the Holy Sepulchre, with a yearly fair",
+     place: "San Sepolcro",
+     scene: "Archbishop Anselm pours SAUCE over the old name of Holy Trinity and writes a new one in it: San Sepolcro."}
+  - {year: 1103, peg: sumo, confidence: medium, source: "SdM (from Landulf the Younger)",
+     event: "The priest Liprand walks through fire to prove that the archbishop bought his office",
+     place: "Milan",
+     scene: "The priest Liprand, big as a SUMO wrestler, walks through fire to prove that Archbishop Grosolanus bought his post."}
+  - {year: 1128, peg: knife, confidence: high, source: "SdM; WP it: Basilica di Sant'Ambrogio",
+     event: "The canons of Sant'Ambrogio get their own bell tower, apart from the monks",
+     place: "Sant'Ambrogio",
+     scene: "The archbishop's KNIFE cuts the quarrel over one bell tower in two: the canons now get a tower of their own."}
+  - {year: 1134, peg: hammer, confidence: high, source: "WP it: Abbazia di Morimondo; Giulini",
+     event: "French Cistercians arrive to found the abbey of Morimondo",
+     place: "Morimondo",
+     scene: "French monks from Morimond arrive with one HAMMER and drive in the first stake of Morimondo abbey."}
+  - {year: 1135, peg: mill, confidence: high, source: "WP it: Abbazia di Chiaravalle; Giulini",
+     event: "The Cistercian abbey of Chiaravalle is founded",
+     place: "Chiaravalle",
+     scene: "Cistercian monks set a water MILL turning in the marsh at Rovegnano, and it drains the ground for Chiaravalle abbey."}
+  - {year: 1135, peg: mill, confidence: medium, source: "SdM; Giulini",
+     event: "Bernard of Clairvaux wins Milan over to Pope Innocent II",
+     place: "San Lorenzo",
+     scene: "Bernard of Clairvaux turns the MILL of San Lorenzo the other way, and all Milan turns with it to Pope Innocent."}
+  - {year: 1160, peg: cheese, confidence: high, source: "Giulini, Memorie, vol. 3",
+     event: "Archbishop Oberto and the papal legate excommunicate Barbarossa in the cathedral",
+     place: "Cathedral",
+     scene: "Archbishop Oberto snuffs a candle in a round CHEESE that bears Barbarossa's face, and the cathedral hears the emperor cursed."}
+  # arts
+  - {year: 14, peg: tower, confidence: low, source: "WP it: Teatro romano (Augustan age, no year)",
+     event: "The Roman theatre of Milan stands by the end of Augustus's reign (approximate)",
+     place: "Roman theatre",
+     scene: "Roman actors lay a TOWER on its side and curve it into rows of seats, the first theatre of Milan."}
+  - {year: 80, peg: vase, confidence: medium, source: "Soprintendenza papers (search): c. 80; SdM: c. 98",
+     event: "The great amphitheatre opens outside Porta Ticinese (approximate)",
+     place: "Amphitheatre",
+     scene: "A gladiator smashes a VASE as big as a house, and its oval rim stays standing as Milan's new amphitheatre."}
+  - {year: 293, peg: palm, confidence: medium, source: "SdM; WP it: Mediolanum",
+     event: "Maximian builds a palace and a circus for chariot races (approximate)",
+     place: "Via Circo",
+     scene: "Chariots race around one PALM tree beside Maximian's new palace, and their wheels mark out the circus of Milan."}
+  - {year: 388, peg: fife, confidence: medium, source: "SdM: 388; WP it Mediolanum: 390",
+     event: "The poet Ausonius praises the theatre, circus and walls of Milan (approximate)",
+     place: "Milan",
+     scene: "Ausonius puts down his FIFE between verses to praise the walls, the circus and the theatre of Milan."}
+  - {year: 399, peg: pipe, confidence: medium, source: "WP it: Teatro romano di Milano",
+     event: "The consul Manlius Theodorus gives the last known show in the Roman theatre",
+     place: "Roman theatre",
+     scene: "A burst PIPE floods the Roman theatre, and consul Manlius Theodorus stages a sea battle there as its last show."}
+  - {year: 739, peg: map, confidence: medium, source: "SdM",
+     event: "A Latin poem praises Milan, its walls and its saints (approximate)",
+     place: "City walls",
+     scene: "A cleric draws a MAP of Milan in Latin verse, with praise for its walls and a saint at every gate."}
+  # economy
+  - {year: -150, peg: lasso, confidence: low, source: "SdM (approximate year)",
+     event: "The Insubres of Milan begin to strike their own silver coins (approximate)",
+     place: "Mediolanum",
+     scene: "An Insubrian smith cuts his silver LASSO into slices and strikes each slice into the first coin of Milan."}
+  - {year: 260, peg: cheese, confidence: medium, source: "WP it: c. 260; Coins Weekly: 259; SdM: 261",
+     event: "Gallienus opens an imperial mint at Milan (approximate)",
+     place: "Mint",
+     scene: "Gallienus slices a round CHEESE at Milan, and each slice drops into his new mint and comes out a coin."}
+  - {year: 931, peg: moth, confidence: medium, source: "SdM",
+     event: "King Hugh strikes silver coins at Milan with his name and a pious motto",
+     place: "Mint",
+     scene: "A MOTH lands on a hot silver coin in Milan's mint, and its wings print the name of King Hugh."}
+  - {year: 1148, peg: reef, confidence: medium, source: "SdM",
+     event: "A friar of the Umiliati brings the art of silk from Palermo",
+     place: "Brera",
+     scene: "Friar Daniele peels silk threads off a Sicilian REEF and carries them to Brera, where his brothers learn to weave them."}
+  - {year: 1155, peg: lily, confidence: medium, source: "SdM",
+     event: "Barbarossa strips Milan of its mint and its tolls",
+     place: "Mint",
+     scene: "Barbarossa pulls the mint and the toll gates out of Milan like a LILY by its roots and replants them in Cremona."}
+  - {year: 1159, peg: elbow, confidence: medium, source: "SdM",
+     event: "Milan creates consuls of the merchants",
+     place: "Market",
+     scene: "Merchants lean each ELBOW on one market table and elect consuls of their own to guard Milan's trade."}
+  # society
+  - {year: -1300, peg: tomb, confidence: medium, source: "WP it: Canegrate; WP en: History of Legnano",
+     event: "People at Canegrate bury the ashes of their dead in urns (approximate)",
+     place: "Canegrate",
+     scene: "A Bronze Age family opens a TOMB at Canegrate and sets an urn with their grandfather's ashes inside."}
+  - {year: -500, peg: lasso, confidence: medium, source: "Univ. of Milan paper (search): 5th c. BCE",
+     event: "The first houses of Milan stand near Via Moneta (approximate)",
+     place: "Via Moneta",
+     scene: "A herder's LASSO lies in a ring on dry ground at Via Moneta, and families build Milan's first houses inside it."}
+  - {year: 253, peg: llama, confidence: medium, source: "SdM",
+     event: "The plague that sweeps Italy strikes Milan",
+     place: "Milan",
+     scene: "A coughing LLAMA wanders in from the south and breathes on Milan, and the plague fells house after house."}
+  - {year: 384, peg: fairy, confidence: medium, source: "SdM",
+     event: "Augustine comes to Milan as the city's teacher of rhetoric",
+     place: "School",
+     scene: "A FAIRY flies young Augustine from Rome to Milan and sets him in the city's chair of rhetoric."}
+  - {year: 536, peg: match, confidence: medium, source: "SdM (from Cassiodorus)",
+     event: "Famine strikes Milan, and the state granaries open for the hungry",
+     place: "Granaries",
+     scene: "A guard strikes a MATCH in the dark state granary, and starving Milanese rush in for the grain."}
+  - {year: 627, peg: ink, confidence: high, source: "WP en: Monza, Theodelinda; SdM",
+     event: "Queen Theodelinda is buried in her church at Monza",
+     place: "Duomo di Monza",
+     scene: "Monks pour black INK over the floor of Saint John's at Monza and lower Queen Theodelinda into her grave."}
+  - {year: 789, peg: fob, confidence: high, source: "WP en: History of Legnano",
+     event: "A deed gives the first sure written mention of Legnano",
+     place: "Legnano",
+     scene: "A monk of Sant'Ambrogio dips a FOB in wax and seals the oldest deed that names Legnano."}
+  - {year: 883, peg: foam, confidence: medium, source: "SdM",
+     event: "Plague strikes Milan again under Charles the Fat",
+     place: "Milan",
+     scene: "Grey FOAM bubbles from the wells of Milan, and everyone who drinks it falls down with the plague."}
+  - {year: 964, peg: cherry, confidence: medium, source: "SdM",
+     event: "A summer plague kills many people in Milan",
+     place: "Milan",
+     scene: "In the summer heat a rotten CHERRY rolls from door to door through Milan and leaves the plague in each house."}
+  - {year: 1005, peg: seal, confidence: medium, source: "SdM",
+     event: "Plague returns to Milan soon after the turn of the millennium",
+     place: "Milan",
+     scene: "A sick SEAL drags itself through the lanes of Milan, and plague breaks out behind it."}
+  - {year: 1071, peg: cat, confidence: high, source: "Verri; WP it: San Lorenzo; SdM",
+     event: "The \"fire of Castiglione\" burns Milan and wrecks San Lorenzo",
+     place: "San Lorenzo",
+     scene: "A CAT with a burning tail leaps over the roofs of Milan and sets San Lorenzo and its mosaics on fire."}
+  - {year: 1075, peg: eagle, confidence: high, source: "Verri; WP it: San Nazaro in Brolo; SdM",
+     event: "A second great fire burns the cathedral and San Nazaro",
+     place: "Piazza del Duomo",
+     scene: "An EAGLE beats its wings in a storm and fans sparks over Milan until the cathedral and San Nazaro burn."}
+  - {year: 1076, peg: cage, confidence: medium, source: "SdM",
+     event: "Another fire destroys the summer cathedral, Santa Tecla",
+     place: "Santa Tecla",
+     scene: "Fire bursts out of its iron CAGE in Santa Tecla and burns the summer cathedral to the ground."}
+  - {year: 1104, peg: sewer, confidence: high, source: "Verri; SdM",
+     event: "Fire spreads through Milan and badly damages San Lorenzo again",
+     place: "San Lorenzo",
+     scene: "Flames shoot up from a SEWER beside San Lorenzo and burn the church and the houses around it."}
+  - {year: 1112, peg: tongue, confidence: medium, source: "SdM",
+     event: "A spring fire burns part of Milan",
+     place: "Milan",
+     scene: "A TONGUE of flame licks along a lane of Milan one spring and swallows the wooden houses."}
+  - {year: 1117, peg: dog, confidence: high, source: "Giulini, Memorie, vol. 3; SdM",
+     event: "A great earthquake brings down houses and churches in Milan",
+     place: "Milan",
+     scene: "A giant DOG shakes itself dry under Milan, and the earthquake throws down houses, towers and churches."}
+  - {year: 1124, peg: hanger, confidence: high, source: "WP it: Basilica di San Lorenzo; SdM",
+     event: "San Lorenzo burns once more in a summer fire",
+     place: "San Lorenzo",
+     scene: "A priest's robe catches fire on its HANGER in August, and San Lorenzo burns down around it once more."}
+  - {year: 1136, peg: match, confidence: medium, source: "SdM",
+     event: "A violent storm and the plague kill great numbers in Milan",
+     place: "Milan",
+     scene: "A July storm blows out the sick people's last MATCH, and storm and plague together kill crowds in Milan."}
+  - {year: 1147, peg: rock, confidence: medium, source: "SdM",
+     event: "A famine year leaves Milan without enough bread",
+     place: "Milan",
+     scene: "A baker in Milan has no flour and puts a ROCK in his oven, and the hungry crowd breaks its teeth on it."}
+  - {year: 1160, peg: cheese, confidence: high, source: "Verri; SdM",
+     event: "Fire burns about a third of Milan and most of its food stores",
+     place: "Porta Comasina",
+     scene: "Burning CHEESE runs from a store at Porta Comasina, and it sets a third of Milan and its food on fire."}
+world_refs:
+  - {year: 259, event: "Battle of Mediolanum", cell: western_europe_politics_500bce_500ce}
+  - {year: 268, event: "Gallienus killed outside Milan", cell: western_europe_politics_500bce_500ce}
+  - {year: 286, event: "Maximian, emperor of the West, takes Milan as his seat", cell: western_europe_politics_500bce_500ce}
+  - {year: 305, event: "Maximian abdicates at Milan", cell: western_europe_politics_500bce_500ce}
+  - {year: 313, event: "Edict of Milan", cell: western_europe_religion_500bce_500ce}
+  - {year: 355, event: "Council of Milan", cell: western_europe_religion_500bce_500ce}
+  - {year: 355, event: "Julian made Caesar at Milan", cell: western_europe_politics_500bce_500ce}
+  - {year: 374, event: "Ambrose acclaimed bishop", cell: western_europe_religion_500bce_500ce}
+  - {year: 384, event: "Ambrose answers Symmachus on the Altar of Victory", cell: western_europe_religion_500bce_500ce}
+  - {year: 386, event: "Bones of Gervasius and Protasius found", cell: western_europe_religion_500bce_500ce}
+  - {year: 386, event: "Conversion of Augustine", cell: western_europe_religion_500bce_500ce}
+  - {year: 386, event: "Ambrose's hymns in the besieged basilica", cell: western_europe_arts_500bce_500ce}
+  - {year: 387, event: "Ambrose baptises Augustine", cell: western_europe_religion_500bce_500ce}
+  - {year: 390, event: "Penance of Theodosius", cell: western_europe_religion_500bce_500ce}
+  - {year: 402, event: "Court leaves Milan for Ravenna", cell: western_europe_politics_500bce_500ce}
+  - {year: 603, event: "Baptism of Adaloald at Monza", cell: western_europe_religion_500_1500}
+  - {year: 835, event: "Golden altar of Sant'Ambrogio", cell: western_europe_arts_500_1500}
+  - {year: 1057, event: "Rise of the Pataria", cell: western_europe_religion_500_1500}
+  - {year: 1158, event: "Barbarossa besieges Milan, which surrenders", cell: western_europe_politics_500_1500}
+out_refs:
+  - {year: -590, event: "Bellovesus founds Mediolanum", reason: "legend, no real date"}
+  - {year: -197, event: "Treaty between Rome and the Insubres", reason: "treaty"}
+  - {year: 291, event: "Diocletian and Maximian meet at Milan", reason: "imperial visit"}
+  - {year: 313, event: "Licinius marries Constantia", reason: "imperial marriage"}
+  - {year: 352, event: "Constantius II marries Eusebia", reason: "imperial marriage"}
+  - {year: 391, event: "Theodosius bans pagan sacrifice", reason: "law for the empire"}
+  - {year: 395, event: "Theodosius dies in the palace; Ambrose preaches at the funeral", reason: "imperial death"}
+  - {year: 604, event: "Adaloald crowned in the circus", reason: "royal ceremony"}
+  - {year: 1036, event: "Battle of Campomalo", reason: "battle outside the area"}
+  - {year: 1037, event: "Conrad II's edict on fiefs from the siege camp", reason: "law for the empire"}
+  - {year: 1061, event: "Milan defeats Pavia at Campomorto", reason: "battle outside the area"}
+  - {year: 1066, event: "Ariald murdered on Lake Maggiore", reason: "outside the area"}
+  - {year: 1111, event: "Milan destroys Lodi", reason: "war elsewhere"}
+  - {year: 1118, event: "War of Milan against Como begins", reason: "war elsewhere"}
+  - {year: 1158, event: "Diet of Roncaglia", reason: "national assembly outside the area"}
+  - {year: 1159, event: "Battle of Siziano", reason: "battle outside the area"}
+  - {year: 1160, event: "Battle of Carcano", reason: "battle outside the area"}
