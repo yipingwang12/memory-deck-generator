@@ -179,7 +179,7 @@ Collection config: top-level `collection_title` + `poems` list, each with `poem_
 
 ### 15. History dates (`deck-history-check`) — *grid complete* (432 of 432 cells, 74,312 dates, 2026-11-13)
 - **World grid**: topic cells (region × theme × period) of dated events with Major System pegs and scenes, built by agents with the `history-cell` skill. **Complete**: 432 of 432 cells, 74,312 dates (2026-11-13). Next: the fix pass listed in `grid.md`.
-- **City timelines**: one city × its own eras, same pegs and scenes, skill `city-timeline`. *In progress*: 94 cities, 577 eras, 85,885 cards (2026-12-22). Tiers 1–3 and Groups A–C are complete; Group D has 10 cities left, all in Western Europe.
+- **City timelines**: one city × its own eras, same pegs and scenes, skill `city-timeline`. *In progress*: 104 cities, 636 eras, 96,204 cards (2026-12-24). Tiers 1–3 and Groups A–D are complete; Group E (29 cities and 11 groups of ruins) is approved and has just begun.
   - **Scope**: the area is one named unit of today's metropolitan area. IN = an explicit list of city subjects. OUT = acts of a higher government while it sits in the city.
   - **Three lists per era file**: `dates` (cards), `world_refs` (events a world cell already holds), `out_refs` (events the OUT rule leaves out, with a reason). No event is a card twice.
 - `deck-history-check` checks pegs, scenes and references; `deck-history-dups` reports reworded duplicates. There is no quiz artifact yet.
