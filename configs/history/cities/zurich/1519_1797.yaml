@@ -1,0 +1,567 @@
+# City: Zurich x 1519 to 1797 (Zwingli and the Reformation, the end of the convents, Froschauer's press, Gessner, the refugees and the
+# silk trade, the plagues, the witch trials, the baroque bastions, the Rathaus, the guild houses, Bodmer, Lavater, the Zürcher Zeitung).
+# DRAFT 2026-12-24.
+# Area: today's 12 districts of Zurich plus Kloten airport (cities.md, Zurich section). Küsnacht, Kilchberg, Winterthur are OUT.
+# Rules: cities.md (Zurich section), then policy.md. Grouped by theme ("Theme of each subject").
+# World-grid events -> world_refs. Rule of the countryside, purchases, alliances, wars outside the city -> out_refs.
+# Dates: web check, 38 of 45 searches. WP = German Wikipedia (en WP = English). HLS = Historisches Lexikon der Schweiz (article number).
+# ZB = Zentralbibliothek Zürich. Rudio = F. Rudio, Die naturforschende Gesellschaft in Zürich 1746-1896 (archive.org), read directly.
+# "search" = search summary only.
+# Edge events: Zwingli starts on 1 January 1519 (world_ref here); the fall of the old order (February 1798) -> 1798_1892.
+# Protestant Zurich took the Gregorian calendar in January 1701; earlier days are Julian.
+# Peg: last two digits of the year (approximate year ending 00: first two digits).
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1521, peg: ant, confidence: high, source: "WP: Stadtbefestigung Zürich",
+     event: "A bulwark with two round towers replaces the Rennweg gate",
+     place: "Rennweg",
+     scene: "An ANT army tears down the old Rennweg gate and piles up two round towers in its place."}
+  - {year: 1526, peg: nacho, confidence: high, source: "HLS 018149; WP: Conrad Grebel",
+     event: "Councillor Jakob Grebel is beheaded because he took foreign pensions",
+     scene: "Old councillor Grebel hides foreign gold under a NACHO, the council bites into it, and he loses his head."}
+  - {year: 1533, peg: mummy, confidence: high, source: "HLS 000171; WP: Barfüsserkloster Zürich",
+     event: "The council creates the Obmannamt, which manages the surplus of the closed monasteries",
+     place: "Obere Zäune",
+     scene: "A MUMMY in a monk's habit unlocks the empty friary and hands its grain and wine to the new city office."}
+  - {year: 1586, peg: fish, confidence: high, source: "WP: Stadtbefestigung Zürich",
+     event: "The municipal building yard, the Bauhaus, is complete on the Kratz ravelin",
+     place: "Kratz",
+     scene: "A FISH in a carpenter's apron nails the last roof tile on the city's new building yard beside the lake."}
+  - {year: 1620, peg: nose, confidence: high, source: "HLS 018116",
+     event: "Johann Ardüser enters the service of Zurich as its fortification engineer",
+     scene: "Engineer Ardüser signs his contract with the NOSE of a cannon, and Zurich hires him to plan its forts."}
+  - {year: 1624, peg: hanger, confidence: high, source: "WP: Geschichte der Stadt Zürich",
+     event: "The council decides to build a modern ring of fortifications",
+     scene: "A councillor bends a coat HANGER into a star with sharp points, and the council votes to build that shape round the city."}
+  - {year: 1637, peg: mug, confidence: high, source: "WP: Kloster Oetenbach",
+     event: "A prison and workhouse opens in the west wing of the Oetenbach convent",
+     place: "Oetenbach",
+     scene: "A warder turns a huge MUG upside down over the thieves in the Oetenbach convent, and the prison is open."}
+  - {year: 1642, peg: rhino, confidence: high, source: "HLS 000171, 018116, 019950",
+     event: "Work starts on the Schanzen, the great baroque ring of bastions",
+     scene: "A RHINO lowers its horn and ploughs the first zigzag ditch, and the bastions of Zurich rise behind it."}
+  - {year: 1648, peg: reef, confidence: high, source: "WP: Geschichte der Stadt Zürich",
+     event: "Zurich drops the title of imperial city and calls itself a republic",
+     scene: "The city clerk smashes the word \"imperial\" on the town sign with a REEF and paints \"republic\" there."}
+  - {year: 1654, peg: lawyer, confidence: high, source: "HLS 000171, 007381",
+     event: "The Sixth Geschworener Brief removes the Empire's name from the city constitution",
+     scene: "A LAWYER cuts the Empire's name out of the sworn charter, and the guildsmen swear on the paper with the hole."}
+  - {year: 1660, peg: cheese, confidence: high, source: "WP: Bauschänzli",
+     event: "The Bauschänzli, a five-sided island bastion, stands in the Limmat (approximate)",
+     place: "Bauschänzli",
+     scene: "Builders drop a five-sided CHEESE into the Limmat, and cannons roll onto it as an island fort."}
+  - {year: 1686, peg: fish, confidence: high, source: "WP: Paradeplatz",
+     event: "The Feldhof arsenal for the city's guns opens on today's Paradeplatz",
+     place: "Paradeplatz",
+     scene: "Gunners roll the city's cannons into the mouth of a giant FISH on the later Paradeplatz, their new arsenal."}
+  - {year: 1698, peg: beehive, confidence: high, source: "WP: Rathaus (Zürich)",
+     event: "The new Rathaus is inaugurated with fireworks",
+     place: "Limmatquai",
+     scene: "A BEEHIVE bursts above the new Rathaus, and its bees glow as fireworks while the councillors walk in."}
+  - {year: 1713, peg: tomb, confidence: high, source: "HLS 000171, 025758",
+     event: "Citizens rally before the Rathaus and win a revised charter, the Seventh Geschworener Brief",
+     place: "Rathaus",
+     scene: "Angry citizens drag a TOMB before the Rathaus and bury the old charter in it, so the council must write a new one."}
+  - {year: 1762, peg: chain, confidence: medium, source: "HLS 010444; lavater.uzh.ch (search)",
+     event: "Lavater and Füssli expose the corrupt bailiff Felix Grebel in a secret pamphlet",
+     scene: "By night Lavater and Füssli hang a CHAIN on each councillor's door, and its links spell the crimes of bailiff Grebel."}
+  - {year: 1777, peg: cake, confidence: high, source: "HLS 025758",
+     event: "Citizens rally before the Rathaus against the secret treaty with France",
+     place: "Rathaus",
+     scene: "A guildsman cuts open a French CAKE before the Rathaus, finds the secret treaty inside, and the crowd roars."}
+  - {year: 1787, peg: fox, confidence: high, source: "WP: Wiedikon",
+     event: "Aussersihl leaves Wiedikon and becomes its own commune",
+     place: "Aussersihl",
+     scene: "A FOX bites through the rope between Wiedikon and Aussersihl, and Aussersihl trots away as its own commune."}
+  # science
+  - {year: 1541, peg: radio, confidence: medium, source: "en WP: Reformation in Zürich",
+     event: "Conrad Gessner starts to teach natural history at the city's high school",
+     place: "Grossmünster",
+     scene: "Gessner tunes a RADIO until it croaks, chirps and roars, and so he teaches his first class in natural history."}
+  - {year: 1545, peg: railway, confidence: high, source: "WP: Conrad Gessner",
+     event: "Gessner publishes the Bibliotheca universalis, a list of all known books",
+     scene: "Gessner loads every known book on a RAILWAY train and writes each title in one catalogue as the wagons pass."}
+  - {year: 1554, peg: lawyer, confidence: high, source: "WP: Jakob Ruf",
+     event: "City surgeon Jakob Ruf publishes his textbook for midwives, the Trostbüchlein",
+     scene: "Ruf hands his new book to a midwife, and she reads it aloud as she delivers a baby LAWYER in a tiny wig."}
+  - {year: 1558, peg: wolf, confidence: high, source: "WP: Conrad Gessner",
+     event: "Gessner publishes the fish volume of his history of animals",
+     scene: "A WOLF dives into the lake, and Gessner prints every fish that it brings up in his new volume."}
+  - {year: 1565, peg: jelly, confidence: high, source: "WP: Conrad Gessner",
+     event: "Gessner publishes a book on fossils with pictures",
+     scene: "Gessner cuts a strange stone out of JELLY and prints its picture in his book on fossils."}
+  - {year: 1576, peg: cage, confidence: high, source: "WP: Murerplan",
+     event: "Jos Murer publishes his great woodcut view of the city",
+     scene: "Jos Murer hangs in a CAGE high above the roofs and cuts every house of Zurich into wood."}
+  - {year: 1615, peg: doll, confidence: high, source: "WP: Kornhaus (Zürich)",
+     event: "The lower Limmat bridge collapses under a grain wagon",
+     place: "Rathausbrücke",
+     scene: "A giant DOLL climbs on the grain wagon, and the lower bridge breaks under it and falls into the Limmat."}
+  - {year: 1663, peg: gem, confidence: high, source: "HLS 019950",
+     event: "Hans Georg Werdmüller starts a pumping works in the Limmat that lifts water to the Lindenhof",
+     place: "Lindenhof",
+     scene: "A wheel in the Limmat lifts a wet GEM up the hill, and water for the Lindenhof follows behind it."}
+  - {year: 1667, peg: jockey, confidence: high, source: "WP: Hans Conrad Gyger",
+     event: "Gyger completes his great relief map of the Zurich lands for the council",
+     scene: "After decades of work, Gyger paints a JOCKEY galloping over every hill, and the great map is complete."}
+  - {year: 1679, peg: cowboy, confidence: high, source: "HLS 007381",
+     event: "Learned citizens found the Collegium Insulanum, the first scholars' society",
+     place: "Wasserkirche",
+     scene: "A COWBOY lassoes the learned men of Zurich and ties them together in one circle, their first society."}
+  - {year: 1705, peg: seal, confidence: high, source: "WP: Johann Jakob Scheuchzer",
+     event: "Scheuchzer starts a weekly paper on the natural wonders of Switzerland",
+     scene: "A SEAL barks a new wonder of the Alps each week, and Scheuchzer prints the bark as his weekly paper."}
+  - {year: 1712, peg: tongue, confidence: high, source: "WP: Johann Jakob Scheuchzer",
+     event: "Scheuchzer publishes his large map of Switzerland",
+     scene: "Scheuchzer licks every valley with a long TONGUE and prints the wet trail as his new map of Switzerland."}
+  - {year: 1726, peg: nacho, confidence: high, source: "WP: Johann Jakob Scheuchzer",
+     event: "Scheuchzer presents a fossil skeleton as a man drowned in the Flood",
+     scene: "Scheuchzer lifts a NACHO of stone with bones in it and declares that this sinner drowned in the Flood."}
+  - {year: 1746, peg: roach, confidence: high, source: "HLS 016423; Rudio, Naturf. Ges. (1896)",
+     event: "Johannes Gessner founds the Physical Society, later the Naturforschende Gesellschaft",
+     place: "Limmatburg",
+     scene: "Johannes Gessner puts a ROACH under a microscope, and the men who queue to see it become the Physical Society."}
+  - {year: 1748, peg: reef, confidence: high, source: "Rudio, Naturforschende Gesellschaft (1896)",
+     event: "The Physical Society lays out the city's first botanical garden",
+     place: "Unterstrass",
+     scene: "Gardeners plant Siberian seeds on a coral REEF outside the Niederdorf gate, and the first botanical garden blooms."}
+  - {year: 1756, peg: leech, confidence: high, source: "Rudio, Naturforschende Gesellschaft (1896)",
+     event: "The Physical Society makes its first count of the population",
+     scene: "A LEECH bites each citizen once, and the Physical Society counts the bites to learn the population."}
+  - {year: 1759, peg: elbow, confidence: high, source: "WP: Zunfthaus zur Meisen; Rudio (1896)",
+     event: "Scholars open an observatory on the roof of the Meisen guild house",
+     place: "Münsterhof",
+     scene: "An astronomer pushes his ELBOW through the roof of the Meisen and sets a telescope in the hole."}
+  - {year: 1766, peg: judge, confidence: high, source: "Rudio, Naturforschende Gesellschaft (1896)",
+     event: "The city buys a house in Wiedikon as a hospital for infectious diseases",
+     place: "Wiedikon",
+     scene: "A JUDGE in a mask sentences every fever to one house in Wiedikon, the new hospital for infections."}
+  - {year: 1777, peg: cake, confidence: high, source: "Rudio, Naturforschende Gesellschaft (1896)",
+     event: "Alessandro Volta shows the Physical Society gas from the Fröschengraben moat",
+     place: "Meisen",
+     scene: "Volta lights the marsh gas from the city moat, and its flame bakes a CAKE before the Physical Society."}
+  - {year: 1778, peg: cave, confidence: high, source: "HLS 000171",
+     event: "Private citizens introduce street lighting",
+     scene: "Citizens hang a lamp on every corner of a street as dark as a CAVE, and Zurich's nights grow bright."}
+  - {year: 1782, peg: oven, confidence: high, source: "HLS 000171",
+     event: "The medical and surgical institute opens to train doctors",
+     scene: "Students at the new institute pull an iron OVEN door out of a dummy's belly and learn their surgery."}
+  - {year: 1788, peg: fife, confidence: high, source: "Rudio, Naturforschende Gesellschaft (1896)",
+     event: "The council orders lightning rods for all towers, magazines and archives",
+     scene: "A roofer fixes an iron FIFE on each tower of the city, and the lightning runs harmlessly down through it."}
+  # religion
+  - {year: 1523, peg: gnome, confidence: high, source: "swissinfo: Klaus Hottinger",
+     event: "Shoemaker Klaus Hottinger topples the wayside crucifix at Stadelhofen",
+     place: "Stadelhofen",
+     scene: "A garden GNOME helps shoemaker Hottinger to dig out the great crucifix at Stadelhofen, and it crashes to the ground."}
+  - {year: 1524, peg: hanger, confidence: high, source: "HLS 013328; WP: Grossmünster",
+     event: "The council has all images removed from the churches",
+     place: "Grossmünster",
+     scene: "Workmen hook every painted saint on a HANGER, carry them out of the churches, and leave bare white walls."}
+  - {year: 1524, peg: hanger, confidence: high, source: "WP: Barfüsserkloster Zürich",
+     event: "The council closes the friaries and moves the last friars into the Franciscan house",
+     place: "Obere Zäune",
+     scene: "The last friars put their habits on one HANGER in the Franciscan house, and the council locks the other friaries."}
+  - {year: 1525, peg: nail, confidence: high, source: "WP: Felix Manz",
+     event: "The first public debate on infant baptism ends with an order to baptise all children",
+     place: "Rathaus",
+     scene: "Zwingli hammers a NAIL through the Anabaptists' paper, and the council orders that every child be baptised."}
+  - {year: 1525, peg: nail, confidence: high, source: "HLS 000171",
+     event: "A city marriage court replaces the bishop's court",
+     scene: "A judge of the new city court joins a couple with a NAIL through both sleeves, and the bishop has no say."}
+  - {year: 1526, peg: nacho, confidence: high, source: "WP: Grossmünster",
+     event: "A new pulpit made of broken altars is set up in the Grossmünster",
+     place: "Grossmünster",
+     scene: "Masons stack broken altars like a NACHO pile in the Grossmünster, and Zwingli climbs up to preach from it."}
+  - {year: 1527, peg: ink, confidence: high, source: "WP: Grossmünster",
+     event: "The organ of the Grossmünster is broken up",
+     place: "Grossmünster",
+     scene: "A verger pours INK into the organ pipes until they gurgle and fall silent, and then he breaks up the organ."}
+  - {year: 1528, peg: knife, confidence: high, source: "HLS 000171",
+     event: "The synod of pastors starts to meet twice a year",
+     scene: "Each pastor lays his sins under the KNIFE at the new synod, and his brothers cut him down to size."}
+  - {year: 1531, peg: moth, confidence: high, source: "HLS 010443; WP: Heinrich Bullinger",
+     event: "Heinrich Bullinger becomes the successor of the dead Zwingli",
+     place: "Grossmünster",
+     scene: "A MOTH rises out of Zwingli's empty robe and settles on young Bullinger, who now leads the church."}
+  - {year: 1555, peg: lily, confidence: high, source: "nationalmuseum.ch blog: Locarno",
+     event: "Protestant refugees from Locarno arrive in the city",
+     scene: "Refugees from Locarno carry a LILY over the snowy Alps and plant it in Zurich, their new home."}
+  - {year: 1563, peg: gem, confidence: medium, source: "WP: St. Peter; Ochino (search)",
+     event: "The council banishes the Italian preacher Bernardino Ochino",
+     scene: "The council finds a forbidden GEM in old Ochino's book and throws the preacher out into the winter."}
+  - {year: 1575, peg: eagle, confidence: high, source: "WP: Heinrich Bullinger; HLS 010443",
+     event: "Heinrich Bullinger dies after more than four decades as head of the church",
+     scene: "An EAGLE lifts the old Bullinger out of his pulpit and carries him to heaven above the weeping city."}
+  - {year: 1598, peg: beehive, confidence: medium, source: "musikzeitung.ch; ZHdK (search)",
+     event: "The council allows congregational singing in church again",
+     scene: "A BEEHIVE hums in the silent church, the people hum with it, and the council lets them sing again."}
+  - {year: 1613, peg: tomb, confidence: high, source: "HLS 010449",
+     event: "Johann Jakob Breitinger becomes head of the Zurich church",
+     scene: "The stone lid of a TOMB slides open in the Grossmünster, and stern Breitinger steps out as the new antistes."}
+  - {year: 1614, peg: tower, confidence: high, source: "WP: Hans Landis",
+     event: "Hans Landis is beheaded, the last Anabaptist executed in the city",
+     scene: "Hans Landis stands on a TOWER and refuses to recant, the sword falls, and no Anabaptist dies here again."}
+  - {year: 1619, peg: tuba, confidence: high, source: "HLS 010449",
+     event: "The church cuts the feast days down to Christmas, Easter and Pentecost",
+     scene: "Breitinger blows the saints' days out of the calendar with a TUBA, and only Christmas, Easter and Pentecost stay."}
+  - {year: 1685, peg: waffle, confidence: high, source: "HLS 000171",
+     event: "A French church starts for the Huguenot refugees",
+     scene: "A Huguenot breaks a WAFFLE as bread at the altar, and the first French service in Zurich begins."}
+  - {year: 1702, peg: sun, confidence: high, source: "WP: Wollishofen",
+     event: "Wollishofen opens its own church",
+     place: "Wollishofen",
+     scene: "The SUN rolls down the hill and stops on a new roof: Wollishofen has its own church."}
+  - {year: 1706, peg: sushi, confidence: high, source: "WP: St. Peter (Zürich)",
+     event: "The new nave of St Peter is consecrated",
+     place: "St. Peter",
+     scene: "The pastor lays a roll of SUSHI on the altar of St Peter and blesses the bright new nave."}
+  - {year: 1732, peg: moon, confidence: high, source: "WP: Fraumünster",
+     event: "The north tower of the Fraumünster is raised after the south tower is pulled down",
+     place: "Fraumünster",
+     scene: "The MOON pulls up the north tower of the Fraumünster by its tip, and the bells go with it."}
+  - {year: 1763, peg: gem, confidence: high, source: "WP: Grossmünster",
+     event: "Lightning burns the bell tower of the Grossmünster",
+     place: "Grossmünster",
+     scene: "Lightning strikes a red GEM on top of the Grossmünster, and the bell tower burns like a torch."}
+  - {year: 1768, peg: chef, confidence: high, source: "HLS 016423",
+     event: "Pastors found the Ascetic Society for pastoral care",
+     scene: "A CHEF serves empty plates to a table of young pastors, who found the Ascetic Society and visit prisoners."}
+  - {year: 1769, peg: ship, confidence: medium, source: "HLS 012104: verdict 1769, book 1768; NDB",
+     event: "The hangman burns Jakob Heinrich Meister's deist book",
+     scene: "The hangman loads Meister's godless book on a paper SHIP, sets it on fire, and the author flees."}
+  - {year: 1787, peg: fox, confidence: high, source: "WP: Grossmünster",
+     event: "The neo-Gothic tops of the Grossmünster towers are complete",
+     place: "Grossmünster",
+     scene: "A FOX climbs the Grossmünster and pulls a pointed Gothic cap down over each of the two towers."}
+  # arts
+  - {year: 1524, peg: hanger, confidence: high, source: "WP: Zürcher Bibel",
+     event: "Froschauer prints the first Zurich edition of the New Testament in German",
+     scene: "Froschauer lifts a wet page on a HANGER, and Zurich reads its own German New Testament for the first time."}
+  - {year: 1531, peg: moth, confidence: high, source: "WP: Zürcher Bibel; ZB",
+     event: "Froschauer prints the large illustrated Zurich Bible",
+     scene: "A MOTH flies out of Froschauer's press with printed wings, and the wings unfold as the whole Zurich Bible."}
+  - {year: 1545, peg: railway, confidence: high, source: "WP: Jakob Ruf",
+     event: "Jakob Ruf's new play about William Tell is performed",
+     scene: "Tell shoots an apple off a RAILWAY signal, and the crowd cheers the first show of Ruf's play."}
+  - {year: 1548, peg: reef, confidence: medium, source: "WP: Christoph Froschauer",
+     event: "Froschauer publishes Johannes Stumpf's great Swiss chronicle",
+     scene: "Stumpf's chronicle rises out of the lake like a REEF, and Froschauer sells its thousands of pictures."}
+  - {year: 1560, peg: cheese, confidence: high, source: "ZB: Wickiana",
+     event: "Canon Johann Jakob Wick starts his collection of news and wonders, the Wickiana",
+     scene: "Canon Wick glues a two-headed CHEESE into a blank book, the first wonder in his collection."}
+  - {year: 1613, peg: tomb, confidence: high, source: "HLS 000171",
+     event: "The music society auf dem Musiksaal is founded",
+     scene: "Citizens blow dust off an old TOMB, find violins in it, and play together as Zurich's new music society."}
+  - {year: 1624, peg: hanger, confidence: high, source: "HLS 000171, 010449: 1624; HLS 011895: 1623",
+     event: "The city bans theatre",
+     scene: "A churchman hooks an actor off the stage with a HANGER, and the city forbids all plays."}
+  - {year: 1715, peg: doll, confidence: high, source: "WP: Fraumünster",
+     event: "A former granary at the Fraumünster becomes a music hall",
+     place: "Fraumünster",
+     scene: "A singing DOLL sweeps the oats out of the Fraumünster granary, and the first concert fills the new hall."}
+  - {year: 1721, peg: ant, confidence: high, source: "WP: Johann Jakob Bodmer",
+     event: "Bodmer and Breitinger start the weekly Discourse der Mahlern",
+     scene: "An ANT dips its legs in paint and writes the first essay of Bodmer and Breitinger's new weekly."}
+  - {year: 1740, peg: horse, confidence: high, source: "WP: Johann Jakob Bodmer",
+     event: "Bodmer publishes his defence of the wonderful in poetry",
+     scene: "Bodmer opens his book, and a winged HORSE flies out to prove that poems may show wonders."}
+  - {year: 1747, peg: rock, confidence: high, source: "HLS 000171",
+     event: "Hans Jakob Leu starts to publish his great Swiss lexicon",
+     scene: "Leu splits a ROCK marked with the letter A, and the first volume of his Swiss lexicon falls out."}
+  - {year: 1750, peg: lasso, confidence: high, source: "HLS 012030, 008651",
+     event: "Klopstock visits Bodmer and writes his ode on a boat trip on the lake",
+     place: "Lake Zurich",
+     scene: "Klopstock throws a LASSO round the setting sun from his boat and pulls an ode out of the lake."}
+  - {year: 1752, peg: lion, confidence: high, source: "HLS 012403",
+     event: "The young poet Wieland comes to live with Bodmer",
+     scene: "A LION cub with a quill moves into Bodmer's house: young Wieland is the poet's new guest."}
+  - {year: 1757, peg: log, confidence: medium, source: "WP: Bodmer (search)",
+     event: "Bodmer publishes part of the forgotten Nibelungenlied",
+     scene: "Bodmer saws through an old LOG, and Kriemhild's lost song pours out for him to print."}
+  - {year: 1766, peg: judge, confidence: high, source: "HLS 041465; WP: Salomon Gessner",
+     event: "The Mozart family visits Zurich, and the children give a concert",
+     scene: "A stern JUDGE bangs his gavel, and the boy Mozart plays the rhythm back to the hall in Zurich."}
+  - {year: 1770, peg: goose, confidence: medium, source: "GSK inventory (search)",
+     event: "The house Zur Krone, later the Rechberg palace, is complete",
+     place: "Hirschengraben",
+     scene: "A GOOSE with a golden crown lays the last stone egg on the roof of the new palace Zur Krone."}
+  - {year: 1775, peg: eagle, confidence: high, source: "HLS 010444; WP: Lavater",
+     event: "Lavater publishes the first volume of his book on faces and character",
+     scene: "Lavater draws the beak of an EAGLE in profile and prints what the nose tells about the soul."}
+  - {year: 1775, peg: eagle, confidence: high, source: "HLS 011638",
+     event: "Goethe comes to Zurich for the first time and stays with Lavater",
+     place: "Old Town",
+     scene: "An EAGLE drops young Goethe at Lavater's door, and the two friends embrace for the first time in Zurich."}
+  - {year: 1780, peg: vase, confidence: high, source: "WP: Platzspitz",
+     event: "The Platzspitz becomes a baroque park",
+     place: "Platzspitz",
+     scene: "Gardeners smash a VASE on the shooting meadow, and avenues of trees spread from it as the Platzspitz park."}
+  - {year: 1780, peg: vase, confidence: high, source: "WP: Lindenhof",
+     event: "The Lindenhof gets a new geometric layout",
+     place: "Lindenhof",
+     scene: "A gardener stamps circles and squares into the Lindenhof with a VASE and plants the lime trees on the lines."}
+  - {year: 1782, peg: oven, confidence: high, source: "WP: Muraltengut",
+     event: "The Muraltengut country house is complete in Enge",
+     place: "Enge",
+     scene: "Builders lift a hot OVEN into the last salon, and the Muraltengut in Enge is ready for guests."}
+  - {year: 1787, peg: fox, confidence: high, source: "HLS 000171",
+     event: "Artists found the Künstlergesellschaft",
+     scene: "A FOX wags its tail as a brush, and the painters around it found the city's artists' society."}
+  - {year: 1793, peg: palm, confidence: high, source: "WP: Platzspitz",
+     event: "A monument to the poet Salomon Gessner stands in the Platzspitz",
+     place: "Platzspitz",
+     scene: "A PALM tree in the Platzspitz bends over and holds up the marble urn of the poet Gessner."}
+  - {year: 1793, peg: palm, confidence: medium, source: "ADB; Fichte (search)",
+     event: "Fichte settles in Zurich and starts private lectures on his philosophy",
+     scene: "Fichte splits a PALM trunk before Lavater's friends and lectures all winter on the \"I\" inside it."}
+  - {year: 1797, peg: pig, confidence: high, source: "HLS 011638",
+     event: "Goethe comes to Zurich for the last time",
+     scene: "Goethe hides behind a PIG in the lane so that his old friend Lavater cannot see him, and leaves Zurich forever."}
+  # economy
+  - {year: 1519, peg: tuba, confidence: high, source: "WP: Christoph Froschauer",
+     event: "Printer Christoph Froschauer becomes a citizen, the root of the Orell Füssli company",
+     scene: "Froschauer pushes a TUBA into his press, prints sheets with each blast, and the city makes him a citizen."}
+  - {year: 1524, peg: hanger, confidence: high, source: "WP: Geschichte der Stadt Zürich",
+     event: "The right to mint coins passes from the abbess to the city",
+     place: "Fraumünster",
+     scene: "The abbess takes her coin dies off a HANGER and hands them to the city, which now strikes the money."}
+  - {year: 1570, peg: goose, confidence: high, source: "WP: Wasserkirche",
+     event: "A new Kaufhaus replaces the old weigh house",
+     scene: "A GOOSE sits down on the old scales, the weigh house breaks, and merchants open the Kaufhaus in its place."}
+  - {year: 1587, peg: fox, confidence: high, source: "HLS 029421",
+     event: "The Werdmüllers and two refugees found a firm for floss silk",
+     scene: "A FOX pulls silk threads from its red tail, and the Werdmüllers and two refugees sell them as one firm."}
+  - {year: 1592, peg: piano, confidence: high, source: "HLS 029421",
+     event: "The Werdmüllers build the first Seidenhof",
+     place: "Sihlstrasse",
+     scene: "A PIANO spins silk from its strings, and the Werdmüllers build the Seidenhof round it."}
+  - {year: 1619, peg: tuba, confidence: high, source: "WP: Kornhaus (Zürich)",
+     event: "The new Kornhaus opens beside the Fraumünster bridge",
+     place: "Münsterhof",
+     scene: "Farmers pour grain into a TUBA, and it blows the corn through the door of the new Kornhaus."}
+  - {year: 1623, peg: gnome, confidence: high, source: "HLS 043378",
+     event: "The first weekly newspaper of the city appears",
+     scene: "A GNOME runs through the lanes with one printed sheet each week, Zurich's first newspaper."}
+  - {year: 1662, peg: chain, confidence: high, source: "HLS 000171",
+     event: "The merchants found the Kaufmännisches Direktorium, their chamber of trade",
+     scene: "The silk merchants link their purses with one CHAIN, and this league now rules wages, post and trade."}
+  - {year: 1665, peg: jelly, confidence: medium, source: "WP: Stadtbefestigung; Blick (search)",
+     event: "The Schiffschopf, the boathouse of the city's war fleet, is complete",
+     place: "Lake Zurich",
+     scene: "A warship slides over JELLY into the new Schiffschopf, and the war fleet has a dry home."}
+  - {year: 1674, peg: car, confidence: high, source: "HLS 043059",
+     event: "Barbara Schaufelberger founds the Ordinari Wochen-Zeitung",
+     scene: "Barbara Schaufelberger throws her new weekly newspaper from a speeding CAR onto every doorstep."}
+  - {year: 1693, peg: palm, confidence: medium, source: "HLS 008582, Blick: 1693; HLS 008651: 1694",
+     event: "The warships Neptun and Seepferd join the city's fleet on the lake",
+     place: "Lake Zurich",
+     scene: "The new warships Neptun and Seepferd each raise a PALM as a mast and sail out to join the fleet."}
+  - {year: 1723, peg: gnome, confidence: high, source: "en WP: Zunfthaus zur Saffran",
+     event: "The new guild house zur Saffran is complete",
+     place: "Limmatquai",
+     scene: "A GNOME paints the last wall with yellow saffron, and the spice merchants enter their new guild house."}
+  - {year: 1735, peg: mill, confidence: high, source: "WP: Orell Füssli",
+     event: "Conrad Orell takes over the old Froschauer printing house",
+     scene: "Conrad Orell turns the wheel of a MILL, old Froschauer's press starts up, and it now prints for him."}
+  - {year: 1742, peg: rhino, confidence: high, source: "WP: Stadtbefestigung Zürich",
+     event: "The shoemakers' new guild house takes in the Bilgeri tower",
+     place: "Neumarkt",
+     scene: "A RHINO in leather shoes pushes the Bilgeri tower into the shoemakers' new guild house."}
+  - {year: 1755, peg: lily, confidence: high, source: "HLS 000171; WP: Bank Leu",
+     event: "The Zinskommission, later Bank Leu, opens as a state bank",
+     place: "Rathaus",
+     scene: "Treasurer Leu plants a LILY in a pot of coins at the Rathaus, and the state bank pays interest in petals."}
+  - {year: 1757, peg: log, confidence: high, source: "WP: Zunfthaus zur Meisen",
+     event: "The guild house zur Meisen is complete",
+     place: "Münsterhof",
+     scene: "A LOG rolls over Münsterhof with wine barrels on it, and the innkeepers drink to their new Meisen palace."}
+  - {year: 1770, peg: goose, confidence: high, source: "WP: Orell Füssli",
+     event: "The publishing firm Orell, Gessner, Füssli & Cie is formed",
+     scene: "Orell, Gessner and Füssli pull quills from the same GOOSE and sign one contract as publishers."}
+  - {year: 1771, peg: cat, confidence: high, source: "Rudio, Naturforschende Gesellschaft (1896)",
+     event: "Caspar Schulthess founds his firm, the later Bank Schulthess",
+     place: "Rechberg",
+     scene: "A CAT purrs on a chest of silver, and Caspar Schulthess opens his own firm behind it."}
+  - {year: 1780, peg: vase, confidence: high, source: "WP: Neue Zürcher Zeitung",
+     event: "The first issue of the Zürcher Zeitung appears",
+     scene: "A printer pulls the first Zürcher Zeitung out of a VASE and hands it to Salomon Gessner."}
+  - {year: 1782, peg: oven, confidence: medium, source: "HLS: fire insurance (search)",
+     event: "Zurich starts the first voluntary fire insurance in Switzerland",
+     scene: "A coal jumps from an OVEN and burns a roof, but the new fire insurance pays the owner."}
+  - {year: 1783, peg: foam, confidence: medium, source: "GSK inventory (search)",
+     event: "The rebuilt noble guild house zum Rüden is complete",
+     place: "Limmatquai",
+     scene: "Nobles spray FOAM over the old Rüden, wash its walls away, and find a rebuilt house beneath."}
+  - {year: 1794, peg: bear, confidence: high, source: "WP: Wasserkirche",
+     event: "The stone Helmhaus replaces the timber hall",
+     place: "Helmhaus",
+     scene: "A BEAR knocks down the timber Helmhaus with one paw, and masons set stone arches in its place."}
+  # society
+  - {year: 1519, peg: tuba, confidence: high, source: "WP: Huldrych Zwingli",
+     event: "Plague strikes the city, and Zwingli falls ill but survives",
+     scene: "Death blows a TUBA through the lanes, many die of plague, and Zwingli sinks to his bed but lives."}
+  - {year: 1525, peg: nail, confidence: high, source: "HLS 000171",
+     event: "A new alms order gives the poor daily food from church funds",
+     scene: "A cook hangs a soup pot on a NAIL in the street, and each poor citizen eats there every day."}
+  - {year: 1525, peg: nail, confidence: high, source: "WP: Prophezei",
+     event: "Zwingli opens the Prophezei, the Bible school in the Grossmünster",
+     place: "Grossmünster",
+     scene: "Zwingli hangs a Hebrew, a Greek and a Latin Bible on one NAIL, and his new school begins."}
+  - {year: 1525, peg: nail, confidence: high, source: "WP: Zentralbibliothek Zürich",
+     event: "A storm on books destroys most of the Grossmünster library",
+     place: "Grossmünster",
+     scene: "Men tear the old Grossmünster books apart and spike the pages on a NAIL to sell as waste paper."}
+  - {year: 1525, peg: nail, confidence: high, source: "WP: Sechseläuten",
+     event: "The council fixes six o'clock as the end of summer work, the root of the Sechseläuten",
+     place: "Grossmünster",
+     scene: "A bell-ringer strikes a NAIL at six on a spring evening, and every craftsman drops his tools."}
+  - {year: 1538, peg: movie, confidence: high, source: "WP: St. Peter (Zürich)",
+     event: "St Peter's tower gets four giant clock faces",
+     place: "St. Peter",
+     scene: "A MOVIE projector throws four giant clock faces onto St Peter's tower, and they stay there."}
+  - {year: 1541, peg: radio, confidence: medium, source: "Stadt Zürich: ZSN 1951 (search)",
+     event: "Plague returns to the city",
+     scene: "A RADIO reads the names of the plague dead all night, and door after door in Zurich closes."}
+  - {year: 1546, peg: roach, confidence: high, source: "ZB: Wickiana",
+     event: "Agatha Studler is condemned as a witch and drowned in the Limmat",
+     place: "Limmat",
+     scene: "The hangman ties Agatha Studler to a giant ROACH, calls both of them witches, and drowns them in the Limmat."}
+  - {year: 1554, peg: lawyer, confidence: high, source: "nationalmuseum.ch blog: Marian exiles",
+     event: "English Protestants who flee Queen Mary find refuge in the city",
+     scene: "An English LAWYER flees Queen Mary with a Bible under his wig, and Froschauer gives him a bed."}
+  - {year: 1562, peg: chain, confidence: high, source: "ZB: Wickiana",
+     event: "A Sihl flood damages the bridge at St Jakob",
+     place: "St. Jakob",
+     scene: "The Sihl whips a CHAIN of tree trunks downstream and smashes the bridge at St Jakob."}
+  - {year: 1564, peg: cherry, confidence: high, source: "WP: Christoph Froschauer; HLS 007980",
+     event: "A severe plague starts, and Froschauer is among the dead",
+     scene: "A CHERRY red spot appears on Froschauer's neck, the great plague takes him, and hundreds follow."}
+  - {year: 1565, peg: jelly, confidence: high, source: "WP: Conrad Gessner",
+     event: "The scholar Conrad Gessner dies of the plague",
+     scene: "Gessner asks to be carried into his study, trembles like JELLY, and dies of the plague among his books."}
+  - {year: 1566, peg: judge, confidence: high, source: "ZB: Wickiana",
+     event: "The upper bridge collapses under a church fair crowd, and eight people drown",
+     place: "Münsterbrücke",
+     scene: "A JUDGE stamps his foot in the church fair parade, the upper bridge breaks, and eight people drown."}
+  - {year: 1571, peg: cat, confidence: high, source: "HLS: Hexenwesen",
+     event: "The peak phase of the witch trials starts",
+     scene: "A black CAT walks into the courtroom, points its tail at a woman, and the great witch trials begin."}
+  - {year: 1572, peg: coin, confidence: high, source: "ZB: Wickiana",
+     event: "Lightning sets a tower of the Grossmünster on fire",
+     place: "Grossmünster",
+     scene: "A red-hot COIN of lightning falls into the Grossmünster tower, and the roof catches fire."}
+  - {year: 1576, peg: cage, confidence: high, source: "WP: Hirsebreifahrt",
+     event: "Zurich men row a pot of hot millet to Strasbourg in one day",
+     place: "Limmat",
+     scene: "Rowers lock a pot of hot millet in a CAGE, race down the rivers, and Strasbourg eats it warm by night."}
+  - {year: 1582, peg: oven, confidence: medium, source: "Stadt Zürich: ZSN 1951 (search)",
+     event: "A new plague breaks out in the city",
+     scene: "The plague creeps out of a cold OVEN and touches each member of the household in turn."}
+  - {year: 1586, peg: fish, confidence: high, source: "ZB: Wickiana",
+     event: "In a famine the city pays three hundred poor men to build roads on the Zürichberg",
+     place: "Zürichberg",
+     scene: "Hungry men build a road up the Zürichberg, and the city pays each of them with a FISH."}
+  - {year: 1601, peg: soda, confidence: high, source: "HLS 000171; WP: Fraumünster",
+     event: "The Collegium humanitatis opens as a school between Latin school and Carolinum",
+     place: "Fraumünster",
+     scene: "A teacher shakes a bottle of SODA in the abbey, and boys shoot up from Latin school to the new college."}
+  - {year: 1611, peg: tattoo, confidence: high, source: "HLS 007381; ZSN 1951 (search)",
+     event: "A severe plague strikes the city",
+     scene: "The plague marks its victims with a black TATTOO, and carts take the marked dead from each lane."}
+  - {year: 1629, peg: knob, confidence: high, source: "WP: Zentralbibliothek Zürich",
+     event: "Young citizens found the Bürgerbibliothek, the later city library",
+     scene: "Four young men turn the KNOB of an empty cupboard, put in their own books, and found the city library."}
+  - {year: 1629, peg: knob, confidence: high, source: "HLS 007381; ZSN 1951 (search)",
+     event: "Plague returns during the Thirty Years' War",
+     scene: "The plague turns the KNOB of each house door at night, and by morning the family is sick."}
+  - {year: 1634, peg: hammer, confidence: high, source: "WP: Zentralbibliothek Zürich",
+     event: "The city library opens in the Wasserkirche",
+     place: "Wasserkirche",
+     scene: "The librarian breaks the Wasserkirche door open with a HAMMER, and the city library moves in."}
+  - {year: 1634, peg: hammer, confidence: high, source: "WP de, Jewish Encyclopedia, EJ: 1634",
+     event: "Samuel Eiron is executed for blasphemy, and the city bans Jews",
+     scene: "A HAMMER nails the ban on all Jews to the gate, minutes after the sword kills Samuel Eiron."}
+  - {year: 1635, peg: mill, confidence: high, source: "HLS 007381; ZSN 1951 (search)",
+     event: "Another plague wave hits the city",
+     scene: "The plague grinds healthy citizens in its MILL and pours them out as pale patients."}
+  - {year: 1637, peg: mug, confidence: high, source: "WP: Kloster Oetenbach",
+     event: "The first orphanage opens in the Oetenbach convent",
+     place: "Oetenbach",
+     scene: "A nurse passes one big MUG of milk along the beds in Oetenbach, the city's first orphanage."}
+  - {year: 1645, peg: railway, confidence: high, source: "HLS 000171; WP: Zentralbibliothek Zürich",
+     event: "The city library gives out the first Neujahrsblatt for young people",
+     place: "Wasserkirche",
+     scene: "A RAILWAY train puffs into the Wasserkirche on New Year's Day and drops a printed sheet for each child."}
+  - {year: 1652, peg: lion, confidence: high, source: "WP: Stadtbefestigung Zürich",
+     event: "Lightning blows up the Geissturm powder tower",
+     place: "Winkelwiese",
+     scene: "A LION of lightning leaps into the Geissturm, the gunpowder roars, and the tower flies over the roofs."}
+  - {year: 1656, peg: leech, confidence: medium, source: "SRF: Elsbetha Bünzli (search)",
+     event: "Elsbetha Bünzli is burned as a witch",
+     scene: "The court finds a LEECH in Elsbetha Bünzli's jar, calls it her devil, and burns her as a witch."}
+  - {year: 1667, peg: jockey, confidence: high, source: "HLS 007980",
+     event: "Strict controls keep the city free while plague rages in Switzerland",
+     scene: "A masked JOCKEY blocks the gate with his horse, sends all plague travellers back, and the city stays healthy."}
+  - {year: 1701, peg: soda, confidence: high, source: "HLS 007381",
+     event: "The last witch trial ends with death sentences for people from Wasterkingen",
+     scene: "Eight villagers stand in a tub of SODA before the judges, who condemn them in the city's last witch trial."}
+  - {year: 1701, peg: soda, confidence: high, source: "HLS 012812",
+     event: "Zurich changes to the Gregorian calendar and skips eleven days",
+     scene: "A burst SODA bottle washes eleven days off the Zurich calendar, and New Year falls on 12 January."}
+  - {year: 1732, peg: moon, confidence: medium, source: "Redinger drawing: Sihl flood (search)",
+     event: "The Sihl floods the land at St Jakob",
+     place: "St. Jakob",
+     scene: "The MOON pulls the Sihl over its banks at St Jakob, and the fields become a lake."}
+  - {year: 1771, peg: cat, confidence: high, source: "WP: Kloster Oetenbach",
+     event: "A large new orphanage opens at Oetenbach",
+     place: "Oetenbach",
+     scene: "A CAT leads a line of orphans out of the prison and into their own bright house next door."}
+  - {year: 1771, peg: cat, confidence: medium, source: "HLS 016226; HLS 007381 (search)",
+     event: "Hunger and high bread prices press the city",
+     scene: "A thin CAT guards the last loaf in the bakery, and the hungry townspeople cannot pay its price."}
+  - {year: 1771, peg: cat, confidence: high, source: "WP: Modestia cum Libertate",
+     event: "The Freemasons' lodge Modestia cum Libertate is founded",
+     scene: "A CAT in a white apron knocks three times, and Zurich's first Freemasons open their lodge."}
+  - {year: 1773, peg: comb, confidence: medium, source: "ZSN 1958 (search), HLS canton: 1773; HLS city: 1774",
+     event: "The Kunstschule opens for the sons of craftsmen",
+     scene: "A teacher draws lines on a blackboard with a COMB, and the sons of craftsmen start at the Kunstschule."}
+  - {year: 1774, peg: car, confidence: high, source: "HLS 000171",
+     event: "The first higher school for girls, the Töchterschule, opens",
+     scene: "A girl steers a CAR full of books through the school door, and the Töchterschule starts."}
+  - {year: 1776, peg: cage, confidence: medium, source: "Zwingliana; Princeton UP (search)",
+     event: "The communion wine in the Grossmünster is said to be poisoned",
+     place: "Grossmünster",
+     scene: "Someone empties a dirty bird CAGE into the communion wine, and the horrified Grossmünster cries poison."}
+  - {year: 1780, peg: vase, confidence: high, source: "WP: Johann Heinrich Waser",
+     event: "Pastor Johann Heinrich Waser is beheaded for the theft and publication of state papers",
+     scene: "Pastor Waser hides state papers in a VASE, the council breaks it, and the sword ends his life."}
+world_refs:
+  - {year: 1519, event: "Zwingli preaches his first sermon at the Grossmünster", cell: western_europe_religion_1500_1800}
+  - {year: 1522, event: "Affair of the Sausages", cell: western_europe_religion_1500_1800}
+  - {year: 1523, event: "First Zurich Disputation, 67 Articles", cell: western_europe_religion_1500_1800}
+  - {year: 1523, event: "Second Zurich Disputation, images and the Mass", cell: western_europe_religion_1500_1800}
+  - {year: 1524, event: "Abbess Katharina von Zimmern gives the Fraumünster to the city", cell: western_europe_religion_1500_1800}
+  - {year: 1525, event: "First Anabaptist adult baptisms", cell: western_europe_religion_1500_1800}
+  - {year: 1525, event: "A new communion service replaces the Mass", cell: western_europe_religion_1500_1800}
+  - {year: 1527, event: "Felix Manz is drowned in the Limmat", cell: western_europe_religion_1500_1800}
+  - {year: 1549, event: "Consensus Tigurinus", cell: western_europe_religion_1500_1800}
+  - {year: 1551, event: "Gessner's Historia animalium, volume 1", cell: western_europe_science_1500_1800}
+  - {year: 1566, event: "Second Helvetic Confession", cell: western_europe_religion_1500_1800}
+  - {year: 1756, event: "Salomon Gessner publishes the Idyllen", cell: western_europe_arts_1500_1800}
+out_refs:
+  - {year: 1529, event: "First Kappel War", reason: "war outside the city"}
+  - {year: 1531, event: "Zwingli dies in the Second Kappel War", reason: "war outside the city"}
+  - {year: 1536, event: "First Helvetic Confession", reason: "made in Basel"}
+  - {year: 1549, event: "Zurich buys Wädenswil", reason: "territorial purchase"}
+  - {year: 1584, event: "Alliance of Zurich and Bern with Geneva", reason: "alliance of the city-state"}
+  - {year: 1614, event: "Zurich joins the French alliance", reason: "alliance of the city-state"}
+  - {year: 1646, event: "Wädenswil tax revolt is put down", reason: "rule of the countryside"}
+  - {year: 1653, event: "Swiss Peasants' War", reason: "war outside the city"}
+  - {year: 1656, event: "Zurich besieges Rapperswil in the First Villmergen War", reason: "war outside the city"}
+  - {year: 1712, event: "Second Villmergen War", reason: "war outside the city"}
+  - {year: 1762, event: "The Helvetic Society first meets in Schinznach", reason: "outside the city"}
+  - {year: 1777, event: "The Confederates renew the French alliance", reason: "act of the Confederation"}
+  - {year: 1794, event: "Stäfa memorial, start of the Stäfner Handel", reason: "rule of the countryside"}
+  - {year: 1795, event: "Troops occupy Stäfa, and the leaders are sentenced", reason: "rule of the countryside"}
