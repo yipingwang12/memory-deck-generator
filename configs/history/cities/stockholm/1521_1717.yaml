@@ -1,0 +1,806 @@
+# City: Stockholm x 1521 to 1717 (Gustav Vasa's siege and entry, the Reformation and the closed convents, the Sun Dog
+# Painting, the war of the dukes in 1568, the Great Fire of 1625 and the new street grids, the Vasa, the Governor's
+# office and the capital's status, the noble palaces, the first lock, the witch trials, the palace fire, the plague).
+# DRAFT 2026-12-24.
+# Area: Stockholm municipality + Solna + Ekero with Drottningholm (cities.md).
+# Region: western_europe.
+# Rules: cities.md (Stockholm section and Group C/D rules), then policy.md. Grouped by theme ("Theme of each
+# subject"). Crown, council and Riksdag acts -> out_refs. World-grid events -> world_refs.
+# Dates: memory pass + web check (about 43 of 45 searches; no unauthorised book copies). Main sources: sv and en
+# wikipedia.org (city history, each church, palace, island and institution), Stockholmskallan and City Museum reports,
+# Riksbank history pages, Geijer's History of the Swedes (Runeberg), web searches.
+# Calendar: Julian to 1700, Swedish calendar 1700-1712, Julian again. Only years are used.
+# A building -> its completion or consecration (a start is named as a start); a phase -> its start.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1521, peg: ant, confidence: high, source: "WP sv: Drottningholms slott",
+     event: "Gustav Vasa's rebels besiege Danish-held Stockholm from a fortified camp at Glia on Lovön",
+     place: "Glia, Lovön (Drottningholm)",
+     scene: "A giant ANT digs trenches round Gustav Vasa's camp at Glia on Lovön and cuts off Danish-held Stockholm."}
+  - {year: 1522, peg: nun, confidence: high, source: "WP en: Naval battle off Stockholm (1522)",
+     event: "A Swedish and Lübeck fleet turns back Søren Norby's Danish relief fleet and takes its supply ships",
+     place: "the sea approach to Stockholm",
+     scene: "A NUN with a cutlass boards Søren Norby's supply ships in the archipelago and sends the Danish relief fleet home empty."}
+  - {year: 1522, peg: nun, confidence: high, source: "Stockholmia: Slussen (City Museum)",
+     event: "Food runs out in the besieged city, and the poor are urged to leave",
+     place: "Södermalmstorg",
+     scene: "A starving NUN leads old priests, maids and farmhands out of the besieged city because the bread has run out."}
+  - {year: 1523, peg: gnome, confidence: high, source: "WP en: Conquest of Stockholm",
+     event: "The Danish garrison signs the surrender of the city and castle to Gustav Vasa",
+     place: "Tre Kronor castle",
+     scene: "A weary GNOME of the Danish garrison signs away city and castle, and may keep his gear and leave."}
+  - {year: 1523, peg: gnome, confidence: high, source: "Stockholmia: Slussen; WP sv: Stockholms historia",
+     event: "Gustav Vasa rides into Stockholm through the South Gate on Midsummer Day",
+     place: "South Gate, Söderström",
+     scene: "A GNOME with a Midsummer wreath rides in through the South Gate as Gustav Vasa, past rows of empty houses."}
+  - {year: 1523, peg: gnome, confidence: medium, source: "WP en: Stockholm Palace",
+     event: "Gustav Vasa sets up a guard to keep order in the city, the root of the Royal Guards",
+     place: "the castle courtyard",
+     scene: "A GNOME with a halberd takes the first watch at the castle, and Gustav Vasa's city guard is born."}
+  - {year: 1529, peg: knob, confidence: high, source: "WP en: Hist. murders and executions in Stockholm",
+     event: "The Västergötland rebel Måns Bryntesson Lilliehöök is beheaded on Stortorget",
+     place: "Stortorget",
+     scene: "The broken-legged rebel Måns Bryntesson loses his head on Stortorget; it rolls off like a loose door KNOB onto a spear."}
+  - {year: 1529, peg: knob, confidence: high, source: "WP en: Stockholm during the early Vasa era",
+     event: "Gustav Vasa gives the city back its privileges and trade monopolies",
+     place: "the town hall, Stortorget",
+     scene: "Gustav Vasa screws the brass KNOB back on the town hall door, and the burghers have their privileges again."}
+  - {year: 1530, peg: mouse, confidence: medium, source: "Stockholmskällan: Birger Jarls torn; WP en: Walls",
+     event: "Gustav Vasa builds two gun towers on Riddarholmen, one now named Birger Jarl's Tower (approximate)",
+     place: "Birger Jarl's Tower, Riddarholmen",
+     scene: "A MOUSE drags bricks from the ruined Klara convent and stacks them into Birger Jarl's Tower on Riddarholmen."}
+  - {year: 1536, peg: match, confidence: high, source: "Geijer, History of the Swedes (Runeberg)",
+     event: "A plot to blow up Gustav Vasa with gunpowder under his church chair is found out",
+     place: "Storkyrkan",
+     scene: "The mint master lays gunpowder under the king's church chair, but the MATCH is snatched from his fingers."}
+  - {year: 1536, peg: match, confidence: high, source: "WP sv: Slottet Tre Kronor",
+     event: "Work starts on a new outer wall and round gun towers for the castle",
+     place: "Tre Kronor castle",
+     scene: "Masons plant a row of MATCH heads round the castle, and each one swells into a round gun tower."}
+  - {year: 1542, peg: rhino, confidence: high, source: "Stockholmskällan: Slottet",
+     event: "More than two hundred Finns dig the castle's dry moat",
+     place: "west side of Tre Kronor",
+     scene: "A RHINO ploughs out the castle's dry moat with its horn while two hundred Finns shovel behind it."}
+  - {year: 1544, peg: warrior, confidence: high, source: "WP sv: Slottet Tre Kronor; Stockholmskällan: Slottet",
+     event: "Gustav Vasa makes the castle keep taller and arms it with cannon",
+     place: "the keep of Tre Kronor",
+     scene: "A stone WARRIOR stands on the keep, makes it eight metres taller, and points cannon from his shoulders."}
+  - {year: 1568, peg: chef, confidence: high, source: "WP en: Hist. murders and executions in Stockholm",
+     event: "Eric XIV beats his secretary Martin Helsingius to death with a poker",
+     place: "Tre Kronor castle",
+     scene: "Mad Eric XIV grabs the poker from the castle CHEF and beats his secretary Martin Helsingius to death."}
+  - {year: 1568, peg: chef, confidence: high, source: "Geijer (Runeberg); WP en: Uprising against Erik XIV",
+     event: "The dukes John and Charles camp at Rörstrand and besiege Eric XIV in the city",
+     place: "Rörstrand",
+     scene: "A CHEF sets up the dukes' field kitchen on Rörstrand meadow, and their army starves Eric XIV's city."}
+  - {year: 1568, peg: chef, confidence: high, source: "WP en: Uprising against Erik XIV; Runeberg",
+     event: "Eric XIV's own men hand over Göran Persson, who is tortured and beheaded outside the city",
+     place: "Brunkeberg gallows",
+     scene: "A CHEF carves up Göran Persson on the gallows hill after the king's own men serve him to the dukes."}
+  - {year: 1568, peg: chef, confidence: high, source: "WP en: Uprising against Erik XIV",
+     event: "The dukes' troops enter the city and win the last fight on Stortorget; Eric XIV gives up",
+     place: "Stortorget",
+     scene: "A CHEF throws open the city gate, chases Eric's last soldiers over Stortorget with a cleaver, and the king surrenders."}
+  - {year: 1573, peg: comb, confidence: high, source: "ExecutedToday: Hugh Cahun",
+     event: "The Scottish officer Hugh Cahun is beheaded after he reports a plot against John III",
+     place: "Stockholm",
+     scene: "Hugh Cahun reports the plot against John III, but the axe drops like a COMB through hair and parts his head."}
+  - {year: 1574, peg: car, confidence: medium, source: "Search: ExecutedToday, Charles de Mornay",
+     event: "Charles de Mornay is executed for a plot to kill John III during a Scottish sword dance",
+     place: "Stockholm",
+     scene: "Charles de Mornay rides a CAR of sword dancers at John III, loses his nerve, and is driven to the block."}
+  - {year: 1588, peg: fife, confidence: high, source: "WP sv: Slottet Tre Kronor",
+     event: "Three gilded crowns go up on the keep and give the castle the name Tre Kronor",
+     place: "the keep of Tre Kronor",
+     scene: "A musician climbs the keep, sets three gilded crowns on his FIFE as a spire, and the castle becomes Tre Kronor."}
+  - {year: 1598, peg: beehive, confidence: high, source: "WP en: War against Sigismund",
+     event: "Sigismund's commander Łaski takes Stockholm Castle",
+     place: "Tre Kronor castle",
+     scene: "Sigismund's man Łaski lobs a BEEHIVE over the castle wall, and the defenders run and leave him Tre Kronor."}
+  - {year: 1599, peg: pipe, confidence: high, source: "WP en: War against Sigismund",
+     event: "Duke Charles puts a new city government in Stockholm and jails his opponents",
+     place: "the town hall, Stortorget",
+     scene: "Duke Charles blows the old councillors out of the town hall through a PIPE and drops a new city government in."}
+  - {year: 1602, peg: sun, confidence: high, source: "WP sv: Norrmalm",
+     event: "Norrmalm becomes a town of its own with its own mayor and seal",
+     place: "Norrmalm",
+     scene: "A second SUN rises north of the river: Norrmalm shines as its own town, with its own mayor and seal."}
+  - {year: 1605, peg: seal, confidence: high, source: "WP sv: Hogenskild Bielke",
+     event: "The old, gout-stricken lord Hogenskild Bielke is carried on a chair to Stortorget and beheaded",
+     place: "Stortorget",
+     scene: "Bearers carry gouty old Hogenskild Bielke like a beached SEAL on a chair to Stortorget, where the axe falls."}
+  - {year: 1623, peg: gnome, confidence: high, source: "WP en: Stockholm riots (1623)",
+     event: "A crowd angry at new taxes and conscription seizes the crown's overseer at the town hall",
+     place: "the town hall, Stortorget",
+     scene: "An angry GNOME pins the crown's overseer to the town hall steps and shouts that he will pay no new tax."}
+  - {year: 1624, peg: hanger, confidence: high, source: "WP sv: Göran Bähr; WP en: 1624 in Sweden",
+     event: "The royal secretary Göran Bähr is executed because he became a Catholic",
+     place: "Stockholm",
+     scene: "Jailers find a rosary on Göran Bähr's coat HANGER, and the royal secretary dies for his Catholic faith."}
+  - {year: 1624, peg: hanger, confidence: medium, source: "WP en: 1624 in Sweden; Nicolaus Olai Campanius",
+     event: "Södertälje's mayor Zacharias Anthelius and the priest Nicolaus Campanius are executed as Catholics",
+     place: "Stockholm",
+     scene: "Mayor Anthelius and the priest Campanius swing their Catholic robes on one HANGER and go to their deaths."}
+  - {year: 1625, peg: nail, confidence: disputed, source: "WP sv: Stora Barnhuset 1625; WP en, archive: 1624",
+     event: "The Barn- och Tukthuset, a joint orphanage and prison, opens in the old Greyfriars' house",
+     place: "Riddarholmen",
+     scene: "One NAIL holds up two signs on the old Greyfriars' house: \"orphans\" on the left, \"prisoners\" on the right."}
+  - {year: 1634, peg: hammer, confidence: high, source: "WP sv: Överståthållarämbetet",
+     event: "The Governor of Stockholm's office is set up, with Clas Fleming as first governor",
+     place: "Tre Kronor castle",
+     scene: "Clas Fleming bangs a HAMMER on the desk as the first Governor of Stockholm and builds the office round himself."}
+  - {year: 1634, peg: hammer, confidence: high, source: "WP sv: Skeppsbron; Stockholms historia",
+     event: "The Instrument of Government makes Stockholm the official capital, seat of all central offices",
+     place: "Gamla stan",
+     scene: "A HAMMER nails the word \"capital\" to the city gate and pins every central office of the realm to Stockholm."}
+  - {year: 1635, peg: mill, confidence: high, source: "WP sv: Norrmalm; Stockholms historia",
+     event: "Norrmalm loses its town rights and joins Stockholm again",
+     place: "Norrmalm",
+     scene: "The millstones of a MILL grind up Norrmalm's own seal, and the flour is baked into Stockholm again."}
+  - {year: 1635, peg: mill, confidence: high, source: "WP en: Hist. murders and executions in Stockholm",
+     event: "The city starts to hire paid guards to patrol the streets",
+     place: "the streets of Gamla stan",
+     scene: "The sails of a MILL lift the first paid guards over the lanes, round and round, on street patrol."}
+  - {year: 1636, peg: match, confidence: high, source: "WP en: Stockholm during the Swedish Empire",
+     event: "Four boards for justice, trade, offices and building replace the medieval city council",
+     place: "the town hall, Stortorget",
+     scene: "A MATCH burns the medieval council table, and four small tables for justice, trade, offices and building take its place."}
+  - {year: 1636, peg: match, confidence: high, source: "WP sv: Nya smedjegården",
+     event: "Work starts on the Nya Smedjegården prison and workhouse",
+     place: "Drottninggatan, Norrmalm",
+     scene: "Prisoners build their own cage, stick by stick, from MATCH wood: the new Nya Smedjegården jail."}
+  - {year: 1650, peg: lasso, confidence: high, source: "WP en: Hist. murders and executions in Stockholm",
+     event: "The city executioner Master Mikael is executed by his own successor for murder",
+     place: "Södermalm",
+     scene: "Master Mikael, the executioner, is caught in a LASSO by his successor and dies on his own block."}
+  - {year: 1651, peg: wallet, confidence: high, source: "WP sv: Arnold Johan Messenius",
+     event: "The historian Arnold Johan Messenius and his young son are beheaded for a libel on Queen Christina",
+     place: "Stockholm",
+     scene: "A libel on Queen Christina falls out of a WALLET and costs the historian Messenius and his son their heads."}
+  - {year: 1663, peg: gem, confidence: high, source: "WP sv: Södra stadshuset",
+     event: "Work starts on Tessin the Elder's Södra Stadshuset, now the City Museum",
+     place: "Ryssgården, Södermalm",
+     scene: "Tessin the Elder sets a huge GEM as the corner stone of Södra Stadshuset at Ryssgården."}
+  - {year: 1667, peg: jockey, confidence: medium, source: "Search: WP en, Grigory Kotoshikhin",
+     event: "The Russian defector Grigory Kotoshikhin is executed for the killing of his landlord",
+     place: "Stockholm",
+     scene: "The Russian defector Kotoshikhin, drunk as a fallen JOCKEY, stabs his landlord and rides to the scaffold."}
+  - {year: 1687, peg: fox, confidence: high, source: "WP en: Walls of Stockholm",
+     event: "The narrow medieval Merchants' Gate is pulled down because it blocks the street",
+     place: "Köpmantorget",
+     scene: "A fat FOX sticks in the narrow Merchants' Gate and bursts the medieval arch, so the street is free at last."}
+  - {year: 1698, peg: beehive, confidence: high, source: "WP sv: Slottsbranden 1697",
+     event: "Three fire guards are sentenced for the palace fire; one dies when he runs the gauntlet",
+     place: "the castle court",
+     scene: "Judges throw a BEEHIVE at the fire guards, who run the gauntlet; old Sven Lindberg dies of the stings."}
+  - {year: 1698, peg: beehive, confidence: high, source: "WP sv: Långholmens spinnhus",
+     event: "The king orders a house of correction where Stockholm's women prisoners must spin",
+     place: "Långholmen",
+     scene: "Charles XII shuts women prisoners in a BEEHIVE of cells where all must spin, spin, spin."}
+  - {year: 1707, peg: ski, confidence: high, source: "ExecutedToday: Otto Arnold Paykull",
+     event: "The Livonian general Otto Arnold von Paykull is beheaded as a traitor",
+     place: "Stockholm",
+     scene: "General Paykull slides on one SKI from the Saxon army into Swedish hands and loses his head as a traitor."}
+  # science
+  - {year: 1531, peg: moth, confidence: high, source: "WP sv: Klara kloster; Riddarholmskyrkan",
+     event: "A hospital opens in the old Greyfriars' convent, and the last nuns must nurse there",
+     place: "Riddarholmen",
+     scene: "A white MOTH spreads its wings as a sheet over the first sickbeds in the old Greyfriars' convent."}
+  - {year: 1535, peg: mill, confidence: high, source: "WP en: Vädersolstavlan",
+     event: "A great halo with sun dogs shines over the city",
+     place: "the sky over Gamla stan",
+     scene: "A wind MILL turns in the sky over the city; its bright sails are the rings and sun dogs of the great halo."}
+  - {year: 1551, peg: wallet, confidence: high, source: "WP sv: Danvikens hospital",
+     event: "Gustav Vasa orders the burghers to move the hospital out of Riddarholmen to Danviken",
+     place: "Riddarholmen",
+     scene: "Gustav Vasa pries open the burghers' WALLET and makes it pay to move the hospital out to Danviken."}
+  - {year: 1552, peg: lion, confidence: high, source: "WP sv: Apoteket Lejonet",
+     event: "A pharmacy opens in the castle for the royal household only",
+     place: "Tre Kronor castle",
+     scene: "A LION guards the castle's new pharmacy and lets only the royal family have pills."}
+  - {year: 1558, peg: wolf, confidence: medium, source: "WP sv: Danvikens hospital (\"probably\")",
+     event: "The city hospital moves to its new home at Danviken",
+     place: "Danviken",
+     scene: "A WOLF pulls sledges of sick people from Riddarholmen to the new hospital at Danviken."}
+  - {year: 1575, peg: eagle, confidence: high, source: "WP sv: Apoteket Lejonet",
+     event: "Sweden's first public pharmacy opens on Stortorget",
+     place: "Stortorget",
+     scene: "An EAGLE drops medicine from the castle to the crowd on Stortorget: the first pharmacy for everyone."}
+  - {year: 1626, peg: nacho, confidence: high, source: "Stockholmskällan: Södermalms stadsplan; blick 2005",
+     event: "Heinrich Thomé draws a grid of straight streets for the burnt quarter",
+     place: "Stora Nygatan",
+     scene: "Heinrich Thomé cuts the burnt quarter into neat blocks with the straight edge of a NACHO."}
+  - {year: 1636, peg: match, confidence: high, source: "WP sv: Stockholms historia; Råberg 1965",
+     event: "Olof Hansson Örnehufvud is told to plan streets \"as broad as he ever can\" for the suburbs",
+     place: "Norrmalm and Södermalm",
+     scene: "Örnehufvud lays each MATCH end to end across the suburbs to measure streets as broad as he ever can."}
+  - {year: 1637, peg: mug, confidence: high, source: "WP sv: Stockholms historia",
+     event: "The first stakes for the grid of Norrmalm go in below Hötorget",
+     place: "Hötorget",
+     scene: "Surveyors bang down a MUG at Hötorget as the first stake, and Norrmalm's new grid spreads from its rim."}
+  - {year: 1637, peg: mug, confidence: high, source: "Stockholmskällan: Södermalms stadsplan (Råberg)",
+     event: "Dutch engineers start work on the city's first lock",
+     place: "Slussen",
+     scene: "Dutch engineers scoop out the Söderström channel with a beer MUG to begin the first lock."}
+  - {year: 1639, peg: map, confidence: high, source: "WP sv: Drottninggatan",
+     event: "The new main street of Norrmalm gets the name Drottninggatan, the Queen's Street",
+     place: "Drottninggatan",
+     scene: "On the city MAP, a clerk crosses out \"Great King's Street\" and writes \"Queen's Street\": Drottninggatan."}
+  - {year: 1641, peg: radio, confidence: high, source: "WP sv: Drottninggatan",
+     event: "Drottninggatan is paved from the toll gate to the present Gustav Adolfs torg",
+     place: "Drottninggatan",
+     scene: "Pavers follow the beat of a RADIO and lay stones down Drottninggatan from the toll gate to the river."}
+  - {year: 1641, peg: radio, confidence: high, source: "WP sv: Stockholms historia; Råberg 1965",
+     event: "The council orders old Södermalm to be torn down for a new street grid",
+     place: "Södermalm",
+     scene: "A RADIO blares the council's order over Södermalm, and its crooked old lanes fall flat for the grid."}
+  - {year: 1642, peg: rhino, confidence: high, source: "Stockholmia: Slussen (City Museum)",
+     event: "Queen Christina's Lock, the city's first lock, opens between lake and sea",
+     place: "Slussen",
+     scene: "A RHINO pushes the gates open with its horn, and the first boats pass Queen Christina's Lock."}
+  - {year: 1645, peg: railway, confidence: high, source: "WP sv: Kungsholmen",
+     event: "Kungsholmen gets its first bridge",
+     place: "Kungsholmen",
+     scene: "A toy RAILWAY sleeper track is laid over the water and becomes the first bridge to Kungsholmen."}
+  - {year: 1663, peg: gem, confidence: medium, source: "Search: ki.se; WP en 1663 in Sweden",
+     event: "The Collegium Medicum is founded to watch over doctors and pharmacists",
+     place: "Gamla stan",
+     scene: "Doctors set a GEM on the scales, swear by it, and found the Collegium Medicum to police quack cures."}
+  - {year: 1665, peg: jelly, confidence: high, source: "WP en: Timeline of Stockholm history",
+     event: "Jean de la Vallée plans a straight street from Norrmalm to Haga, the idea behind Sveavägen",
+     place: "Sveavägen",
+     scene: "Jean de la Vallée squirts a line of JELLY from the river to Haga: his plan for the future Sveavägen."}
+  - {year: 1683, peg: foam, confidence: high, source: "Läkartidningen: Urban Hiärne (1683)",
+     event: "Urban Hjärne's chemical laboratory, Laboratorium Chymicum, is founded",
+     place: "Norrmalm",
+     scene: "FOAM boils over the flasks as Urban Hjärne starts the state's Laboratorium Chymicum."}
+  - {year: 1697, peg: pig, confidence: medium, source: "Search: digitaltmuseum, Royal Model Chamber",
+     event: "Christopher Polhem's Laboratorium Mechanicum, a school of machine models, is set up",
+     place: "Kungsholmen",
+     scene: "Christopher Polhem builds a clockwork PIG with cogs for teeth to teach students in his Laboratorium Mechanicum."}
+  - {year: 1697, peg: pig, confidence: high, source: "WP en: Street lighting in Stockholm",
+     event: "Sweden's first known decree on street lighting orders lamps for Riddarholmen",
+     place: "Riddarholmen",
+     scene: "A PIG with a lantern on its tail trots round Riddarholmen, by order of the first street-light decree."}
+  - {year: 1715, peg: doll, confidence: medium, source: "WP sv: Tidslinje; Search: solar-eclipse.info",
+     event: "A total eclipse of the sun darkens the city for four minutes",
+     place: "the sky over Stockholm",
+     scene: "A black DOLL climbs in front of the sun, and Stockholm goes dark for four minutes."}
+  # religion
+  - {year: 1524, peg: hanger, confidence: disputed, source: "Geijer (Runeberg): 1524; Forsander: 1526",
+     event: "A mob stirred up by Melchior Rink and Knipperdolling storms the churches and convents and smashes the images",
+     place: "the churches of Gamla stan",
+     scene: "A preacher swings a HANGER like a hook, and the mob tears saints and altarpieces off the church walls."}
+  - {year: 1524, peg: hanger, confidence: high, source: "WP en: Vädersolstavlan",
+     event: "Gustav Vasa calls the reformer Olaus Petri to Stockholm as city secretary and preacher",
+     place: "Storkyrkan",
+     scene: "Olaus Petri takes one HANGER for two coats: city secretary by day, Lutheran preacher in Storkyrkan on Sunday."}
+  - {year: 1525, peg: nail, confidence: high, source: "WP en: Storkyrkan",
+     event: "The first Mass in Swedish is said in Storkyrkan",
+     place: "Storkyrkan",
+     scene: "A NAIL pins the Latin Mass book shut on the altar, and Storkyrkan hears its first Mass in Swedish."}
+  - {year: 1527, peg: ink, confidence: high, source: "WP sv: Tidslinje; Riddarholmen",
+     event: "The Greyfriars' convent on Riddarholmen is closed",
+     place: "Riddarholmen",
+     scene: "INK floods the Greyfriars' cells on Riddarholmen, and the grey habits float out through the door for good."}
+  - {year: 1527, peg: ink, confidence: high, source: "WP sv: Klara kloster; Stockholmskällan",
+     event: "The Klara convent and its church are torn down, and the nuns move to Riddarholmen",
+     place: "Klara, Norrmalm",
+     scene: "The king's INK order drips on Klara convent; the walls dissolve, and the nuns carry their beds to Riddarholmen."}
+  - {year: 1527, peg: ink, confidence: high, source: "WP sv: Sankt Jacobs kyrka",
+     event: "The old St James's church on Norrmalm is pulled down",
+     place: "St James's church, Norrmalm",
+     scene: "A bottle of INK blots old St James's church off the map of Norrmalm."}
+  - {year: 1528, peg: knife, confidence: high, source: "Stockholmskällan: Klarissinnor och svartbröder",
+     event: "The Blackfriars' convent in the old town is dissolved",
+     place: "the Blackfriars' convent, Gamla stan",
+     scene: "A KNIFE slits the black cloaks of the Blackfriars, who must leave their convent near the South Gate."}
+  - {year: 1547, peg: rock, confidence: high, source: "Stockholmskällan; WP en: Vädersolstavlan",
+     event: "The empty Blackfriars' convent is pulled down, and its stone goes to the castle",
+     place: "the Blackfriars' convent, Gamla stan",
+     scene: "Workers roll the Blackfriars' convent away ROCK by ROCK and build it into the castle."}
+  - {year: 1564, peg: cherry, confidence: high, source: "WP en: Storkyrkan",
+     event: "St Olaf's helmet and spurs, looted in the war with Denmark, go on show in Storkyrkan",
+     place: "Storkyrkan",
+     scene: "A soldier hangs St Olaf's looted helmet in Storkyrkan like a CHERRY, with two spurs for the stalks."}
+  - {year: 1571, peg: cat, confidence: high, source: "WP sv: Tyska kyrkan",
+     event: "The German parish of St Gertrude is founded",
+     place: "the German guildhall, Gamla stan",
+     scene: "St Gertrude's CAT purrs in German in the old guildhall, and John III gives the Germans their own parish."}
+  - {year: 1588, peg: fife, confidence: high, source: "WP sv: Maria Magdalena kyrka",
+     event: "John III starts the Maria Magdalena church",
+     place: "Maria Magdalena church, Södermalm",
+     scene: "A piper's FIFE calls the first masons up to Södermalm to start John III's Maria Magdalena church."}
+  - {year: 1590, peg: bees, confidence: high, source: "WP sv: Klara kyrka",
+     event: "The new Klara church is finished on the site of the old convent",
+     place: "Klara church, Norrmalm",
+     scene: "BEES build the new Klara church like a comb over the lost convent and seal the last cell."}
+  - {year: 1593, peg: palm, confidence: medium, source: "Geijer (Runeberg): undated, autumn 1593",
+     event: "Poles and Swedes fight with bloodshed at a Catholic burial in Riddarholm church",
+     place: "Riddarholm church",
+     scene: "A burial PALM is snatched at the Catholic grave, and Poles and Swedes beat each other bloody in Riddarholm church."}
+  - {year: 1607, peg: ski, confidence: high, source: "WP sv: Tyska kyrkan",
+     event: "The Germans get their guildhall back as their church",
+     place: "the German church, Gamla stan",
+     scene: "The Germans slide home on one SKI through the guildhall door, for their church is theirs again."}
+  - {year: 1618, peg: dove, confidence: high, source: "WP sv: Tyska kyrkan",
+     event: "The German church gets its first tower",
+     place: "the German church, Gamla stan",
+     scene: "A DOVE lands on Hubert de Besche's brand-new tower, the first that the German church ever had."}
+  - {year: 1634, peg: hammer, confidence: high, source: "WP sv: Riddarholmskyrkan",
+     event: "The Gustavian burial chapel at Riddarholm church is ready for Gustav II Adolf",
+     place: "Riddarholm church",
+     scene: "A HAMMER taps the last stone into the chapel at Riddarholm church where the hero of Lützen will lie."}
+  - {year: 1634, peg: hammer, confidence: medium, source: "WP sv: Maria Magdalena (other sources: 1635)",
+     event: "The Maria Magdalena church is consecrated",
+     place: "Maria Magdalena church, Södermalm",
+     scene: "A bishop knocks with a HAMMER on the door of Maria Magdalena, begun decades before, and consecrates it at last."}
+  - {year: 1642, peg: rhino, confidence: high, source: "WP sv: Tyska kyrkan",
+     event: "The enlarged two-aisled German church is consecrated",
+     place: "the German church, Gamla stan",
+     scene: "A RHINO shoves the wall of the German church outward until there are two aisles, just in time for the consecration."}
+  - {year: 1643, peg: ram, confidence: high, source: "WP sv: Sankt Jacobs kyrka",
+     event: "St James's church is consecrated, and Queen Christina is there",
+     place: "St James's church, Kungsträdgården",
+     scene: "A RAM leads young Queen Christina up the aisle to the consecration of St James's church."}
+  - {year: 1651, peg: wallet, confidence: disputed, source: "Diocese guide: 1649-51; Lignell 1932: 1636",
+     event: "St John's wooden chapel is finished on the Brunkeberg ridge",
+     place: "St John's, Brunkeberg ridge",
+     scene: "A sexton unfolds a WALLET on the Brunkeberg ridge, and St John's small wooden chapel stands up inside."}
+  - {year: 1652, peg: lion, confidence: high, source: "WP en: Storkyrkan",
+     event: "Storkyrkan gets its altar of ebony and silver",
+     place: "Storkyrkan",
+     scene: "A silver LION lies down on black ebony and turns into Storkyrkan's great altar."}
+  - {year: 1654, peg: lawyer, confidence: high, source: "WP en: Södermalm",
+     event: "Katarina parish splits off from Maria Magdalena",
+     place: "Katarina parish, Södermalm",
+     scene: "A LAWYER saws Södermalm's parish in two and hands the eastern half to Katarina."}
+  - {year: 1656, peg: leech, confidence: high, source: "WP sv: Katarina kyrka",
+     event: "Work starts on Katarina church",
+     place: "Katarina church, Södermalm",
+     scene: "A LEECH drains the wet ground on the Katarina hill so that the first foundation stones hold."}
+  - {year: 1666, peg: judge, confidence: high, source: "WP sv: Tyska kyrkan",
+     event: "The German church gets a carillon of twenty-eight bells from Amsterdam",
+     place: "the German church, Gamla stan",
+     scene: "A JUDGE conducts twenty-eight Amsterdam bells with his gavel from the German church tower."}
+  - {year: 1669, peg: ship, confidence: high, source: "WP sv: Hedvig Eleonora kyrka",
+     event: "The foundation is laid for Jean de la Vallée's church on Ladugårdslandet, now Hedvig Eleonora",
+     place: "Ladugårdslandet (Östermalm)",
+     scene: "A SHIP runs aground on Ladugårdslandet, and its hull becomes the foundation of the sailors' new church."}
+  - {year: 1671, peg: cat, confidence: high, source: "WP sv: Kungsholms kyrka",
+     event: "Kungsholmen becomes a parish of its own",
+     place: "Kungsholmen",
+     scene: "A CAT swims to Kungsholmen, sits down, and will not share: the island has its own parish."}
+  - {year: 1674, peg: car, confidence: high, source: "WP sv: Adolf Fredriks kyrka",
+     event: "St Olof's wooden chapel is built, where Adolf Fredrik church now stands",
+     place: "Adolf Fredrik church, Norrmalm",
+     scene: "A CAR unloads planks north of the city, and carpenters nail St Olof's chapel together beside the road."}
+  - {year: 1681, peg: foot, confidence: high, source: "Stockholmskällan: Det stora judedopet",
+     event: "Two Jewish families are baptised in the German church before Charles XI",
+     place: "the German church, Gamla stan",
+     scene: "The dripping FOOT of a new convert leaves the font of the German church as Charles XI looks on."}
+  - {year: 1685, peg: waffle, confidence: medium, source: "Search: EPFL, Jews in Sweden",
+     event: "Charles XI orders the Jews to leave Stockholm and bars them from the city",
+     place: "Gamla stan",
+     scene: "Charles XI stamps the city gate with an iron WAFFLE grid, and no Jew may pass its bars."}
+  - {year: 1688, peg: fife, confidence: high, source: "WP sv: Kungsholms kyrka",
+     event: "Kungsholm church is consecrated with the royal family present",
+     place: "Kungsholm church",
+     scene: "A FIFE plays the royal family across the bridge to the consecration of Kungsholm church."}
+  - {year: 1695, peg: bell, confidence: high, source: "WP sv: Katarina kyrka",
+     event: "Katarina church is finished",
+     place: "Katarina church, Södermalm",
+     scene: "A great BELL swings into place under the dome, and Katarina church is complete after decades of work."}
+  - {year: 1696, peg: peach, confidence: high, source: "WP en: Stockholm Palace",
+     event: "The new Royal Chapel in the north range of the castle opens at Christmas",
+     place: "Tre Kronor castle",
+     scene: "A Christmas PEACH hangs over the altar as Charles XI's new Royal Chapel opens in the north range."}
+  - {year: 1702, peg: sun, confidence: high, source: "WP en: Storkyrkan",
+     event: "Burchard Precht finishes the gilded pulpit of Storkyrkan",
+     place: "Storkyrkan",
+     scene: "A gilded SUN bursts out over the preacher's head: Precht's new pulpit in Storkyrkan is ready."}
+  # arts
+  - {year: 1524, peg: hanger, confidence: high, source: "WP sv: Blodbadstavlan; woodcut Antwerp 1524",
+     event: "Gustav Vasa has the picture of the Stockholm Bloodbath made as propaganda",
+     place: "Stortorget",
+     scene: "Gustav Vasa hangs the picture of the Bloodbath on a HANGER so all can see King Christian's crime on Stortorget."}
+  - {year: 1535, peg: mill, confidence: high, source: "WP en: Vädersolstavlan",
+     event: "The Sun Dog Painting, the oldest colour picture of the city, is ordered for Storkyrkan",
+     place: "Storkyrkan",
+     scene: "Olaus Petri grinds colours in a MILL and has the city painted under its strange suns for Storkyrkan."}
+  - {year: 1579, peg: cowboy, confidence: high, source: "WP sv: Drottningholms slott",
+     event: "John III starts a palace on Lovön and names it Drottningholm for his queen",
+     place: "Drottningholm",
+     scene: "A COWBOY throws his hat to Queen Catherine, and John III marks out Drottningholm, the \"queen's islet\", for her."}
+  - {year: 1619, peg: tuba, confidence: high, source: "WP sv: Humlegården",
+     event: "Gustav II Adolf has the royal garden Humlegården laid out",
+     place: "Humlegården",
+     scene: "A TUBA trumpets seeds over the ground, and Gustav II Adolf's Humlegården sprouts in rows."}
+  - {year: 1627, peg: ink, confidence: high, source: "WP sv: Stora Bollhuset",
+     event: "Stora Bollhuset, a hall for ball games, is built near the castle",
+     place: "Slottsbacken",
+     scene: "A tennis ball dipped in INK leaves blots all over the walls of the brand-new Bollhuset on Slottsbacken."}
+  - {year: 1628, peg: knife, confidence: high, source: "WP sv: Livrustkammaren",
+     event: "Gustav II Adolf founds the Royal Armoury, Sweden's oldest museum",
+     place: "Tre Kronor castle",
+     scene: "Gustav II Adolf puts his KNIFE and his bloody Polish war clothes on show: the Royal Armoury is born."}
+  - {year: 1634, peg: hammer, confidence: high, source: "WP sv: Karlbergs slott",
+     event: "Admiral Gyllenhielm builds the stone house at the core of Karlberg Palace",
+     place: "Karlberg, Solna",
+     scene: "Admiral Gyllenhielm swings a HAMMER at Karlberg and builds the stone house at the heart of the palace."}
+  - {year: 1636, peg: match, confidence: high, source: "WP en: Vädersolstavlan",
+     event: "Jacob Elbfas's workshop makes the Sun Dog Painting that survives today",
+     place: "Storkyrkan",
+     scene: "By the light of a MATCH, Jacob Elbfas copies the worn old Sun Dog Painting, sun by sun."}
+  - {year: 1638, peg: movie, confidence: medium, source: "Search: WP en, Antoine de Beaulieu",
+     event: "The first court ballet in Sweden is danced for young Queen Christina",
+     place: "Tre Kronor castle",
+     scene: "Like the first MOVIE at a palace, de Beaulieu's ballet flickers across the floor before young Queen Christina."}
+  - {year: 1640, peg: horse, confidence: high, source: "WP sv: Björngårdsteatern",
+     event: "Christian Thum gets a state grant for his Björngården theatre",
+     place: "Sankt Paulsgatan, Södermalm",
+     scene: "Christian Thum rides a stage HORSE into his Björngården inn on Södermalm and turns it into a playhouse."}
+  - {year: 1641, peg: radio, confidence: high, source: "Stockholmskällan: Riddarhusets tak",
+     event: "The foundation of the House of Nobility is laid",
+     place: "Riddarhustorget",
+     scene: "A RADIO calls all noble families to Riddarhustorget, where the foundation of their House is laid."}
+  - {year: 1642, peg: rhino, confidence: medium, source: "Search: Simon de la Vallée",
+     event: "A nobleman kills Simon de la Vallée, architect of the House of Nobility",
+     place: "Riddarhustorget (his building site)",
+     scene: "A nobleman charges like a RHINO at the architect Simon de la Vallée, whose House of Nobility stays unfinished."}
+  - {year: 1643, peg: ram, confidence: high, source: "WP sv: Makalös",
+     event: "Jacob De la Gardie's palace Makalös, \"Matchless\", is finished",
+     place: "Kungsträdgården",
+     scene: "A gilded RAM poses on the roof of Makalös, the finished palace that is \"matchless\" in Stockholm."}
+  - {year: 1645, peg: railway, confidence: high, source: "WP sv: Ulriksdals slott",
+     event: "Jacob De la Gardie's Jakobsdal palace, later Ulriksdal, is finished",
+     place: "Ulriksdal, Solna",
+     scene: "A RAILWAY of ox wagons brings the last furniture to Jacob De la Gardie's finished palace, Jakobsdal."}
+  - {year: 1649, peg: rope, confidence: high, source: "WP sv: Lejonkulan",
+     event: "The Lion's Den is built by the castle for a lion taken as war loot in Prague",
+     place: "Slottsbacken",
+     scene: "Königsmarck leads a looted lion from Prague on a ROPE into its new den beside the castle."}
+  - {year: 1650, peg: lasso, confidence: high, source: "WP sv: Louis De Geers palats",
+     event: "Louis De Geer's palace on Götgatan is finished",
+     place: "Götgatan, Södermalm",
+     scene: "The iron king Louis De Geer throws a LASSO round the best plot on Götgatan and finishes his palace."}
+  - {year: 1653, peg: llama, confidence: high, source: "WP sv: Finska kyrkan",
+     event: "Lilla Bollhuset, today the Finnish Church, is finished",
+     place: "Slottsbacken",
+     scene: "A LLAMA spits the first ball across Lilla Bollhuset, the ball house that will become the Finnish Church."}
+  - {year: 1661, peg: jet, confidence: high, source: "WP en: Timeline of Stockholm history",
+     event: "Nicodemus Tessin the Elder becomes the city architect",
+     place: "the town hall, Stortorget",
+     scene: "A toy JET made from a plan lands at Tessin the Elder's feet: he is now city architect."}
+  - {year: 1664, peg: cherry, confidence: high, source: "WP sv: Drottningholms slott",
+     event: "The main building of the new Drottningholm Palace stands at midsummer",
+     place: "Drottningholm",
+     scene: "Tessin the Elder sets a CHERRY on top of Drottningholm's main building, up in time for midsummer."}
+  - {year: 1667, peg: jockey, confidence: high, source: "WP sv: Lejonkulan",
+     event: "The Lion's Den opens as a theatre with Fornenbergh's Dutch troupe",
+     place: "Slottsbacken",
+     scene: "A Dutch actor plays a JOCKEY on the back of a stuffed lion as the Lion's Den opens as a theatre."}
+  - {year: 1670, peg: goose, confidence: high, source: "WP sv: Wrangelska palatset",
+     event: "The rebuilding of the Wrangel Palace is complete",
+     place: "Riddarholmen",
+     scene: "A GOOSE struts through Field Marshal Wrangel's rebuilt palace, the largest private house in town."}
+  - {year: 1673, peg: comb, confidence: high, source: "WP sv: Bondeska palatset",
+     event: "The Bonde Palace by Riddarhustorget is finished",
+     place: "Riddarhustorget",
+     scene: "The treasurer Gustaf Bonde's palace gets wings as straight as the teeth of a COMB."}
+  - {year: 1674, peg: car, confidence: high, source: "WP sv: Riddarhustorget",
+     event: "The House of Nobility palace is finished",
+     place: "Riddarhustorget",
+     scene: "A CAR of knights climbs Jean de la Vallée's curved roof on the finished House of Nobility."}
+  - {year: 1681, peg: foot, confidence: high, source: "WP sv: Drottningholms slott",
+     event: "Tessin the Younger plans the baroque garden of Drottningholm",
+     place: "Drottningholm",
+     scene: "Tessin the Younger paces out Drottningholm's baroque garden with one bare FOOT, bed by bed."}
+  - {year: 1684, peg: fairy, confidence: high, source: "WP sv: Ulriksdals slott",
+     event: "Jakobsdal gets the name Ulriksdal after little Prince Ulrik",
+     place: "Ulriksdal, Solna",
+     scene: "A FAIRY waves her wand over the baby Prince Ulrik, and Jakobsdal turns into Ulriksdal."}
+  - {year: 1686, peg: fish, confidence: high, source: "WP sv: Dän Swänska Theatren",
+     event: "The first Swedish-language theatre company opens at the Lion's Den",
+     place: "Slottsbacken",
+     scene: "A FISH opens its mouth on the stage of the Lion's Den and, for the first time, speaks Swedish."}
+  - {year: 1692, peg: piano, confidence: high, source: "WP en: Stockholm Palace",
+     event: "Tessin the Younger starts to rebuild the castle's north range",
+     place: "Tre Kronor castle",
+     scene: "Tessin the Younger plays the castle's north range like a PIANO: one long, even row of windows."}
+  - {year: 1699, peg: pipe, confidence: high, source: "WP sv: Stora Bollhuset",
+     event: "Stora Bollhuset becomes a real theatre for a French troupe",
+     place: "Slottsbacken",
+     scene: "A tobacco PIPE blows smoke rings over the old tennis court as French actors take the new stage."}
+  - {year: 1700, peg: sauce, confidence: high, source: "WP en: Stockholm Palace",
+     event: "The last of the burnt castle keep is taken down, and its rubble fills Lejonbacken",
+     place: "Lejonbacken",
+     scene: "Wreckers pour the old keep like brown SAUCE down the north slope, and it sets as Lejonbacken."}
+  - {year: 1701, peg: soda, confidence: high, source: "WP sv: Tessinska palatset",
+     event: "Tessin the Younger shows his finished town palace to the queen dowager",
+     place: "Slottsbacken",
+     scene: "Tessin the Younger serves the queen dowager a SODA in the garden of his own finished palace."}
+  - {year: 1701, peg: soda, confidence: high, source: "WP sv: Stora Bollhuset",
+     event: "The French troupe holds the city's first public masquerade",
+     place: "Stora Bollhuset, Slottsbacken",
+     scene: "A masked harlequin sprays SODA over the dancers at the first public masquerade in Stora Bollhuset."}
+  - {year: 1704, peg: sewer, confidence: high, source: "WP en: Stockholm Palace",
+     event: "The bronze lions of Lejonbacken are cast",
+     place: "Lejonbacken",
+     scene: "Molten bronze runs from a SEWER pipe into two moulds and cools into the lions of Lejonbacken."}
+  - {year: 1709, peg: soap, confidence: high, source: "WP en: Stockholm Palace",
+     event: "Work on the new Royal Palace stops for lack of money after Poltava",
+     place: "the Royal Palace",
+     scene: "After Poltava the money slips away like SOAP, and the masons drop their trowels on the half-built palace."}
+  # economy
+  - {year: 1550, peg: lasso, confidence: medium, source: "WP sv: Blasieholmen",
+     event: "The navy yard moves from the castle shore to Blasieholmen (approximate)",
+     place: "Blasieholmen",
+     scene: "A LASSO tows the king's half-built warships from the castle shore over to Blasieholmen."}
+  - {year: 1622, peg: nun, confidence: high, source: "WP en: Stockholm during the Swedish Empire",
+     event: "A toll fence with six customs stations is put up round the city",
+     place: "the city tolls",
+     scene: "A NUN climbs the new toll fence with eggs under her habit, but all six customs stations want their duty."}
+  - {year: 1626, peg: nacho, confidence: high, source: "WP en: Vasa (ship)",
+     event: "The keel of the warship Vasa is laid",
+     place: "the navy yard, Blasieholmen",
+     scene: "Shipwrights lay Vasa's keel on Blasieholmen, long, thin and crisp as a NACHO."}
+  - {year: 1627, peg: ink, confidence: high, source: "WP en: Vasa (ship)",
+     event: "The warship Vasa is launched",
+     place: "the navy yard, Blasieholmen",
+     scene: "Vasa slides down the slip into water as black as INK and floats, for now."}
+  - {year: 1628, peg: knife, confidence: high, source: "WP en: Vasa (ship)",
+     event: "The warship Vasa sinks on her maiden voyage",
+     place: "off Beckholmen",
+     scene: "A gust like a KNIFE pushes Vasa over; water pours in at the gunports, and she sinks off Beckholmen."}
+  - {year: 1628, peg: knife, confidence: high, source: "WP en: Vasa (ship)",
+     event: "Thirty men run across Vasa's deck to test her, and she rolls so much that the test is stopped",
+     place: "the quay below the castle",
+     scene: "Thirty men run across Vasa, and she rocks on her keel as on a KNIFE edge until Admiral Fleming stops them."}
+  - {year: 1628, peg: knife, confidence: high, source: "WP en: Vasa (ship)",
+     event: "The inquest on the loss of Vasa finds nobody guilty",
+     place: "Tre Kronor castle",
+     scene: "At the inquest a KNIFE spins on the table to point at the guilty man, but it stops at nobody."}
+  - {year: 1629, peg: knob, confidence: high, source: "WP en: Vasa (ship)",
+     event: "Vasa's sister ship Äpplet is completed",
+     place: "the navy yard, Blasieholmen",
+     scene: "The builders turn the KNOB a little wider: Vasa's sister ship Äpplet gets more beam and does not sink."}
+  - {year: 1630, peg: mouse, confidence: high, source: "WP sv: Skeppsbron, Stockholm",
+     event: "The city grants the first plot on the new waterfront street Skeppsbron",
+     place: "Skeppsbron",
+     scene: "A MOUSE merchant signs for the first plot on Skeppsbron, and a row of rich gables follows."}
+  - {year: 1636, peg: match, confidence: high, source: "WP en: Stockholm during the Swedish Empire",
+     event: "Foreign trade of the towns to the north is forced to go through Stockholm",
+     place: "Skeppsbron",
+     scene: "A MATCH burns the sea charts of the northern towns, so all their exports must sail to Stockholm."}
+  - {year: 1640, peg: horse, confidence: medium, source: "WP sv: Blasieholmen; Search: Vasamuseet",
+     event: "The navy yard moves from Blasieholmen to Skeppsholmen (approximate)",
+     place: "Skeppsholmen",
+     scene: "A HORSE hauls the navy yard, slip and all, across the water from Blasieholmen to Skeppsholmen."}
+  - {year: 1641, peg: radio, confidence: high, source: "Stockholmskällan: Södra stadshusets omgivning",
+     event: "A trading yard for Russian merchants is ready on Södermalm",
+     place: "Södermalmstorg",
+     scene: "A RADIO in the new Russian yard on Södermalm shouts the price of furs and hides in Russian."}
+  - {year: 1645, peg: railway, confidence: high, source: "WP sv: Post- och Inrikes Tidningar",
+     event: "The newspaper Ordinari Post Tijdender, still published today, starts",
+     place: "Gamla stan",
+     scene: "News rolls in on a toy RAILWAY from every post office, and Ordinari Post Tijdender prints its first issue."}
+  - {year: 1662, peg: chain, confidence: high, source: "Stockholmia: Slussen (City Museum)",
+     event: "The iron weigh-house moves from Järntorget to Södermalm",
+     place: "Järngraven, Södermalmstorg",
+     scene: "Porters drag the great iron scales by a CHAIN from Järntorget over the lock to Södermalm."}
+  - {year: 1663, peg: gem, confidence: high, source: "Riksbank PDF: Stockholms Banco (Sept 1663)",
+     event: "A run empties Stockholms Banco of coin",
+     place: "Gamla stan",
+     scene: "Savers wave banknotes and want coin, but Palmstruch's chest holds only one glass GEM."}
+  - {year: 1663, peg: gem, confidence: high, source: "WP en: Vasa (ship)",
+     event: "Treileben and Peckell start to raise Vasa's guns with a diving bell",
+     place: "off Beckholmen",
+     scene: "A diver under Treileben's bell gropes in the mud for a GEM and pulls up Vasa's bronze guns."}
+  - {year: 1668, peg: chef, confidence: high, source: "Riksbank: Stockholms Banco",
+     event: "The banker Johan Palmstruch is sentenced for the fall of Stockholms Banco",
+     place: "the Svea Court of Appeal",
+     scene: "A CHEF who cooked the books, the banker Palmstruch, hears his sentence in court."}
+  - {year: 1668, peg: chef, confidence: high, source: "WP en: Kronan (ship)",
+     event: "The giant warship Kronan is launched",
+     place: "Skeppsholmen",
+     scene: "A CHEF breaks a bowl of soup on the bow of Kronan, and the giant warship slides into the water."}
+  - {year: 1676, peg: cage, confidence: high, source: "WP sv: Kungsholms glasbruk",
+     event: "The Kungsholm glassworks is founded",
+     place: "Kungsholmen",
+     scene: "Glass-blowers at the new Kungsholm works spin a CAGE of hot glass round a crystal bird."}
+  - {year: 1680, peg: vase, confidence: high, source: "Riksbank: history, Caroline years",
+     event: "The Bank of the Estates moves to Järntorget",
+     place: "Järntorget",
+     scene: "Clerks carry the bank to Järntorget in a VASE so heavy with copper coin that it cracks the paving."}
+  - {year: 1685, peg: waffle, confidence: high, source: "WP sv: Långholmen",
+     event: "A shipyard starts on Långholmen, still at work today",
+     place: "Långholmen",
+     scene: "Shipwrights press planks in a giant WAFFLE iron at the new yard on Långholmen."}
+  - {year: 1688, peg: fife, confidence: medium, source: "Search: WP en, 1688 in Sweden",
+     event: "Coffee is served in public for the first time in the city",
+     place: "Gamla stan",
+     scene: "A FIFE player blows bubbles through the first public cup of coffee in Stockholm."}
+  - {year: 1691, peg: boot, confidence: high, source: "WP sv: Barnängen",
+     event: "The Barnängen textile works is founded on Södermalm",
+     place: "Barnängen, Södermalm",
+     scene: "Weavers at the new Barnängen works knit a stocking for a giant BOOT."}
+  - {year: 1710, peg: dice, confidence: medium, source: "Search: coffee houses in Sweden",
+     event: "The city's first coffee house opens",
+     place: "Gamla stan",
+     scene: "Guests at the first coffee house throw DICE to see who pays for the pot."}
+  # society
+  - {year: 1525, peg: nail, confidence: high, source: "WP sv: Slottet Tre Kronor",
+     event: "Fire burns the king's wing of the castle",
+     place: "Tre Kronor castle",
+     scene: "A red-hot NAIL drops from the smith's tongs, and the king's wing of the castle burns."}
+  - {year: 1552, peg: lion, confidence: high, source: "WP en: Historical fires of Stockholm",
+     event: "Wooden houses in the centre must be replaced by stone ones, against fire",
+     place: "Gamla stan",
+     scene: "A stone LION gulps down the wooden houses of Gamla stan and leaves stone ones in their place."}
+  - {year: 1555, peg: lily, confidence: high, source: "WP en: Historical fires of Stockholm",
+     event: "Fire burns the west shore of the old town as far as Kornhamnstorg",
+     place: "Kornhamnstorg",
+     scene: "A LILY of flame opens on the west shore and drops burning petals down to Kornhamnstorg."}
+  - {year: 1576, peg: cage, confidence: high, source: "WP sv: Collegium regium Stockholmense",
+     event: "John III's college, led by a Jesuit, opens in the old Greyfriars' convent",
+     place: "Riddarholmen",
+     scene: "A disguised Jesuit teaches Latin from inside a CAGE of bookshelves in John III's college on Riddarholmen."}
+  - {year: 1593, peg: palm, confidence: high, source: "WP sv: Collegium regium; WP en",
+     event: "John III's Catholic-minded college on Riddarholmen closes",
+     place: "Riddarholmen",
+     scene: "Lutherans bar the college door with a PALM trunk, and John III's school is over."}
+  - {year: 1612, peg: tongue, confidence: medium, source: "Search: Deutsche Schule Stockholm",
+     event: "The German school gets its royal privilege",
+     place: "the German church quarter",
+     scene: "Pupils stick out a TONGUE to say the umlauts at the newly privileged German school."}
+  - {year: 1618, peg: dove, confidence: high, source: "WP en: Timeline of Stockholm history",
+     event: "Sara Simonsdotter's brothel causes a scandal",
+     place: "Gamla stan",
+     scene: "A DOVE carries love letters to Sara Simonsdotter's secret brothel, and one falls into the judge's lap."}
+  - {year: 1625, peg: nail, confidence: high, source: "WP sv: Stora branden 1625",
+     event: "The Great Fire destroys the southwest quarter of the old town",
+     place: "Kåkbrinken",
+     scene: "A glowing NAIL falls at the foot of Kåkbrinken, and the southwest quarter of Gamla stan burns to the ground."}
+  - {year: 1626, peg: nacho, confidence: high, source: "Svensk Tidskrift: school history (scan)",
+     event: "The Collegium Illustre opens for the sons of nobles",
+     place: "Riddarholmen",
+     scene: "Young nobles at the new Collegium Illustre learn to eat a NACHO with a fork and a sword."}
+  - {year: 1629, peg: knob, confidence: high, source: "Svensk Tidskrift; plague",
+     event: "Plague empties the Collegium Illustre, the school for young nobles",
+     place: "Riddarholmen",
+     scene: "A plague sore as big as a door KNOB sends every young noble of the Collegium Illustre home."}
+  - {year: 1633, peg: mummy, confidence: high, source: "WP sv: Stora Barnhuset",
+     event: "The orphanage Stora Barnhuset is founded on Norrmalm",
+     place: "Drottninggatan, Norrmalm",
+     scene: "An orphan wrapped like a MUMMY in clean sheets gets the first bed in Stora Barnhuset."}
+  - {year: 1639, peg: map, confidence: high, source: "WP sv: Ladugårdslandet",
+     event: "The crown gives the city part of Ladugårdslandet, now Östermalm, for building",
+     place: "Ladugårdslandet (Östermalm)",
+     scene: "The crown tears a strip from its MAP, Ladugårdslandet's cow fields, and the city marks out building plots."}
+  - {year: 1640, peg: horse, confidence: disputed, source: "WP en: Swedish Empire (1640); Historical fires (1642)",
+     event: "A great fire burns the east part of Norrmalm",
+     place: "east Norrmalm",
+     scene: "A HORSE with a burning tail gallops through east Norrmalm and sets the wooden houses alight."}
+  - {year: 1642, peg: rhino, confidence: high, source: "WP en: History of Stockholm",
+     event: "Begging is forbidden in the city",
+     place: "the streets of Gamla stan",
+     scene: "A RHINO in a watchman's hat chases the beggars off the streets, for begging is now forbidden."}
+  - {year: 1642, peg: rhino, confidence: high, source: "WP sv: Slottet Tre Kronor",
+     event: "Fire brings down four castle towers, and Queen Christina flees",
+     place: "Tre Kronor castle",
+     scene: "Queen Christina escapes the burning castle on a RHINO as four towers crash behind her."}
+  - {year: 1643, peg: ram, confidence: high, source: "Svensk Tidskrift: school history (scan)",
+     event: "Queen Christina founds a gymnasium in the city",
+     place: "Riddarholmen",
+     scene: "A RAM butts lazy boys up the steps to Queen Christina's new gymnasium."}
+  - {year: 1644, peg: warrior, confidence: high, source: "WP sv: Kungsholmen",
+     event: "The city is given the eastern part of Kungsholmen",
+     place: "east Kungsholmen",
+     scene: "A WARRIOR cuts Kungsholmen with his sword and gives the eastern slice to the city."}
+  - {year: 1647, peg: rock, confidence: high, source: "WP sv: Beckholmen; Långholmen",
+     event: "Queen Christina gives the city Långholmen, Beckholmen and the rest of Kungsholmen",
+     place: "Långholmen",
+     scene: "Queen Christina skims a ROCK over the water; each island it touches, Långholmen and Beckholmen too, is the city's."}
+  - {year: 1647, peg: rock, confidence: high, source: "WP sv: Stora Barnhuset",
+     event: "Sixteen orphans walk into the castle and complain to Queen Christina",
+     place: "the Hall of State, Tre Kronor",
+     scene: "Elisabet Månsdotter leads sixteen orphans to the queen and shows a ROCK: this is our bread."}
+  - {year: 1650, peg: lasso, confidence: high, source: "WP sv: Adolf Fredriks kyrka",
+     event: "Descartes dies in the city and is buried in St Olof's churchyard",
+     place: "Adolf Fredrik church, Norrmalm",
+     scene: "A LASSO of icy morning air catches Descartes, who thinks no more and is buried in the northern churchyard."}
+  - {year: 1661, peg: jet, confidence: high, source: "WP en: Historical fires of Stockholm",
+     event: "The city gets its first fire ordinance",
+     place: "Gamla stan",
+     scene: "A water JET from a brass squirt signs the city's first fire ordinance."}
+  - {year: 1661, peg: jet, confidence: high, source: "WP sv: Drottningholms slott",
+     event: "The old palace of Drottningholm burns down",
+     place: "Drottningholm",
+     scene: "A JET of flame shoots from the roof and leaves only the walls of the old Drottningholm."}
+  - {year: 1666, peg: judge, confidence: high, source: "WP sv: Adolf Fredriks kyrka",
+     event: "Descartes's bones are dug up and sent to France",
+     place: "Adolf Fredrik church, Norrmalm",
+     scene: "A JUDGE in a wig signs for a small box: Descartes's bones may travel home to France."}
+  - {year: 1674, peg: car, confidence: high, source: "WP sv: Lasse Lucidor",
+     event: "The poet Lasse Lucidor is stabbed to death in the Fimmelstången cellar",
+     place: "Kindstugatan",
+     scene: "A drunken quarrel hits like a CAR in the Fimmelstången cellar, and the poet Lucidor dies by the sword."}
+  - {year: 1675, peg: eagle, confidence: high, source: "WP sv: Häxprocessen i Katarina",
+     event: "The witch trials of Stockholm start after a boy from Gävle tells his stories",
+     place: "Katarina church, Södermalm",
+     scene: "An EAGLE carries children to the Devil's feast, says a boy from Gävle, and Katarina's witch trials begin."}
+  - {year: 1676, peg: cage, confidence: high, source: "WP sv: Häxprocessen i Katarina",
+     event: "Malin Matsdotter is burnt alive as a witch, the only one in the great Swedish witch hunt",
+     place: "Stockholm",
+     scene: "Malin Matsdotter of Södermalm stands in a CAGE of fire and never confesses to witchcraft."}
+  - {year: 1676, peg: cage, confidence: high, source: "WP sv: Häxprocessen i Katarina",
+     event: "The child witnesses confess their lies, and the witch trials collapse",
+     place: "Katarina church, Södermalm",
+     scene: "One child says \"I lied\", the CAGE springs open, and the accused women of Katarina walk free."}
+  - {year: 1676, peg: cage, confidence: high, source: "WP sv: Häxprocessen i Katarina",
+     event: "False witnesses of the witch trials are executed",
+     place: "Hötorget",
+     scene: "The liars now sit in the CAGE themselves, and the false witnesses die on Hötorget."}
+  - {year: 1680, peg: vase, confidence: high, source: "WP sv: Djurgården",
+     event: "Charles XI fences Djurgården as a royal hunting park",
+     place: "Djurgården",
+     scene: "Charles XI turns Djurgården into a giant VASE: a fence for the rim, and deer in place of flowers."}
+  - {year: 1680, peg: vase, confidence: high, source: "WP sv: Södra stadshuset; De Geers palats",
+     event: "Fire on Södermalm damages Södra Stadshuset and the De Geer palace",
+     place: "Götgatan, Södermalm",
+     scene: "A VASE full of lamp oil smashes, and flames run over Södra Stadshuset and De Geer's palace."}
+  - {year: 1692, peg: piano, confidence: high, source: "Svensk Tidskrift: school history (scan)",
+     event: "Houses are to be numbered so that schoolboys can beg for food in turn",
+     place: "Gamla stan",
+     scene: "A hungry schoolboy numbers the houses like PIANO keys and begs at each one in turn."}
+  - {year: 1694, peg: bear, confidence: high, source: "WP sv: Riddarholmskyrkan",
+     event: "Lightning kills two people at evensong in Riddarholm church",
+     place: "Riddarholm church",
+     scene: "Lightning roars like a BEAR down into Riddarholm church and kills two people at evensong."}
+  - {year: 1695, peg: bell, confidence: high, source: "WP sv: Stockholms historia",
+     event: "A decree fines those who keep pigs in the city",
+     place: "the streets of Gamla stan",
+     scene: "A BELL on every pig's neck gives its owner away: forty marks' fine for pigs in the city."}
+  - {year: 1697, peg: pig, confidence: high, source: "WP sv: Slottsbranden 1697",
+     event: "The castle Tre Kronor burns down while Charles XI lies there in state",
+     place: "Tre Kronor castle",
+     scene: "A fiery PIG crashes through the castle attics, and courtiers drag the dead king's coffin out of burning Tre Kronor."}
+  - {year: 1697, peg: pig, confidence: high, source: "WP sv: Riddarholmen; Wrangelska palatset",
+     event: "The homeless royal family moves into the Wrangel Palace",
+     place: "Riddarholmen",
+     scene: "A PIG pulls the royal family's saved furniture over the bridge to the Wrangel Palace on Riddarholmen."}
+  - {year: 1710, peg: dice, confidence: high, source: "WP en: Great Northern War plague outbreak",
+     event: "Collegium Medicum denies the plague until late August, while people already die",
+     place: "the city's poor quarters",
+     scene: "Doctors play DICE and call it fever, but every throw shows the black spots of the plague."}
+  - {year: 1711, peg: tattoo, confidence: high, source: "WP en: Great Northern War plague outbreak",
+     event: "The plague ends after it has killed about two in five people of the city",
+     place: "the plague cemeteries, Södermalm",
+     scene: "Death puts away his needle: the last black TATTOO is done, and two in five Stockholmers lie in graves."}
+
+world_refs:
+  - {year: 1525, event: "Olaus Petri marries", cell: western_europe_religion_1500_1800}
+  - {year: 1526, event: "The Swedish New Testament is published", cell: western_europe_religion_1500_1800}
+  - {year: 1568, event: "Eric XIV is deposed; John III is king", cell: western_europe_politics_1500_1800}
+  - {year: 1657, event: "Stockholms Banco opens", cell: western_europe_economy_1500_1800}
+  - {year: 1661, event: "Stockholms Banco issues Europe's first banknotes", cell: western_europe_economy_1500_1800}
+  - {year: 1662, event: "Tessin the Elder begins Drottningholm Palace", cell: western_europe_arts_1500_1800}
+  - {year: 1668, event: "The Riksbank is founded", cell: western_europe_economy_1500_1800}
+  - {year: 1697, event: "Work begins on the new Royal Palace", cell: western_europe_arts_1500_1800}
+  - {year: 1710, event: "Plague strikes Stockholm", cell: western_europe_society_1500_1800}
+
+out_refs:
+  - {year: 1526, event: "The rebel churchmen Sunnanväder and Master Knut are led into the city in a mock procession", reason: "treason trial of the realm"}
+  - {year: 1540, event: "Olaus Petri and Laurentius Andreae are sentenced to death, then pardoned", reason: "royal treason trial, held at Örebro"}
+  - {year: 1568, event: "Karin Månsdotter, wife of Eric XIV, is crowned in Storkyrkan", reason: "coronation"}
+  - {year: 1599, event: "A Riksdag in Stockholm deposes Sigismund", reason: "national Riksdag"}
+  - {year: 1620, event: "Queen Maria Eleonora is crowned in Storkyrkan", reason: "coronation"}
+  - {year: 1634, event: "Gustav II Adolf is buried in Riddarholm church", reason: "royal funeral"}
+  - {year: 1636, event: "A national postal service is set up", reason: "national decree"}
+  - {year: 1650, event: "Queen Christina is crowned in Storkyrkan", reason: "coronation"}
+  - {year: 1672, event: "Charles XI's carousel for his coming of age", reason: "royal ceremony"}
+  - {year: 1680, event: "The Riksdag in Stockholm decides the great reduction of noble lands", reason: "national Riksdag"}
+  - {year: 1697, event: "Charles XII is crowned in Storkyrkan", reason: "coronation"}

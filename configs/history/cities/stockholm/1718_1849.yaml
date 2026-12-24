@@ -1,0 +1,875 @@
+# City: Stockholm x 1718 to 1849 (the Russian galleys and the riots of 1719, the fires of 1723, 1751 and 1759, the
+# new Royal Palace, Polhem's lock, the Dalecarlian march, the executions of 1756, Gustav III's theatres and his
+# murder, the killing of Fersen, Norrbro, steamers and the first factories, cholera, the riots of 1838 and 1848).
+# DRAFT 2026-12-24.
+# Area: Stockholm municipality + Solna + Ekero with Drottningholm (cities.md). Nacka is out.
+# Region: western_europe.
+# Rules: cities.md (Stockholm section and Group C/D rules), then policy.md. Grouped by theme ("Theme of each
+# subject"). Crown, council and Riksdag acts -> out_refs. World-grid events -> world_refs.
+# Dates: memory pass + web check (about 31 of 45 searches; no unauthorised book copies). Main sources: saved sv and
+# en wikipedia.org pages (city history, each fire, church, palace, theatre, yard and institution), Stockholmskallan
+# and City Museum reports, web searches.
+# Calendar: Julian to February 1753, then Gregorian. Only years are used, and no year changes.
+# A building -> its completion, opening or consecration (a start is named as a start); a phase -> its start.
+# Edges: the death of Charles XII (1718) -> out_refs; Ericson's new lock (opened 1850) -> next era.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1719, peg: tuba, confidence: medium, source: "WP en: 1719 in Sweden; Berglund, Massans röst",
+     event: "Three evenings of riots shake Södermalm after a fight in a brothel",
+     place: "Södermalm",
+     scene: "A brass TUBA blares through the brothel fight and calls poor Södermalm out to riot for three evenings."}
+  - {year: 1719, peg: tuba, confidence: medium, source: "WP en: 1719 in Sweden; Lex.dk: Görtz",
+     event: "Görtz, the hated minister of Charles XII, is beheaded",
+     place: "Stockholm",
+     scene: "The executioner hides his axe in a TUBA, and then beheads Görtz, the hated minister of the dead king."}
+  - {year: 1719, peg: tuba, confidence: high, source: "WP en: Russian Pillage; Timeline of Stockholm",
+     event: "A Russian galley fleet threatens the city, and an army forms to defend it",
+     place: "the sea approach to Stockholm",
+     scene: "A giant TUBA booms the alarm as Russian galleys row toward Stockholm, and soldiers run to defend the city."}
+  - {year: 1724, peg: hanger, confidence: high, source: "WP sv: Långholmens centralfängelse",
+     event: "A spinning house for women prisoners opens in the Alstavik mansion",
+     place: "Långholmen",
+     scene: "A wire HANGER hooks women by the collar and hangs them at spinning wheels in the new prison on Långholmen."}
+  - {year: 1730, peg: mouse, confidence: high, source: "WP sv: Bondeska palatset",
+     event: "The city buys the Bonde Palace for its town hall",
+     place: "Riddarhustorget",
+     scene: "A rich MOUSE pushes coins across Riddarhustorget and buys the Bonde Palace for the city."}
+  - {year: 1742, peg: rhino, confidence: high, source: "WP sv: Stora daldansen",
+     event: "Recruits from Dalarna mutiny in the city in May",
+     place: "Stockholm",
+     scene: "A RHINO in a Dalarna recruit's coat throws down its musket and starts a mutiny in the capital."}
+  - {year: 1743, peg: ram, confidence: high, source: "WP sv: Stora daldansen",
+     event: "The Dalecarlian marchers enter by the north gate and take the cannon there",
+     place: "Norrtull",
+     scene: "A RAM butts open the Norrtull gate, and thousands of Dalarna farmers seize the cannon behind it."}
+  - {year: 1743, peg: ram, confidence: high, source: "WP sv: Stora daldansen",
+     event: "Troops shoot down the Dalecarlian marchers in the square",
+     place: "Norrmalmstorg (Gustav Adolfs torg)",
+     scene: "A RAM leads the Dalarna farmers against the soldiers on Norrmalmstorg, and a volley shoots it down."}
+  - {year: 1756, peg: leech, confidence: high, source: "WP sv: Kuppen 1756",
+     event: "A coup by the royal couple's friends fails in June",
+     place: "Royal Palace area",
+     scene: "A fat LEECH whispers the queen's coup plan to drunk soldiers, and the plot leaks before it starts."}
+  - {year: 1756, peg: leech, confidence: high, source: "WP sv: Kuppen 1756",
+     event: "Erik Brahe and three other royalist plotters are beheaded",
+     place: "Riddarholmstorget (Birger Jarls torg)",
+     scene: "A black LEECH climbs the scaffold on Riddarholmen and sucks up the blood of the beheaded Count Brahe."}
+  - {year: 1772, peg: coin, confidence: high, source: "WP sv: Gustav III:s statskupp",
+     event: "Gustav III wins the oath of the artillery, and his men tie on white armbands",
+     place: "Artillerigården",
+     scene: "A silver COIN rolls into Artillerigården and ties a white cloth on the arm of every gunner who joins the king."}
+  - {year: 1772, peg: coin, confidence: high, source: "WP sv: Rosenkammaren",
+     event: "Gustav III abolishes torture and orders the Rosenkammaren chamber destroyed",
+     place: "Rosenkammaren, Norrmalm",
+     scene: "A huge COIN rolls over the racks of the Rosenkammaren and crushes the torture chamber flat."}
+  - {year: 1773, peg: comb, confidence: high, source: "WP sv: Tessinska palatset",
+     event: "The city buys the Tessin Palace as the governor's home",
+     place: "Tessin Palace, Slottsbacken",
+     scene: "A giant COMB rakes daler into a heap on Slottsbacken and buys the Tessin Palace for the governor."}
+  - {year: 1776, peg: cage, confidence: high, source: "WP en: Historical murders (Stockholm)",
+     event: "The Royal Police Chamber starts work in the Tessin Palace",
+     place: "Tessin Palace, Slottsbacken",
+     scene: "An iron CAGE rolls out of the Tessin Palace and swallows a thief for the new Police Chamber."}
+  - {year: 1789, peg: fob, confidence: medium, source: "web search: Berglund, Stockholm riots",
+     event: "Journeymen demonstrate through the old town in April",
+     place: "Gamla stan",
+     scene: "A watch FOB swings at the head of the journeymen and leads their protest through the lanes of Gamla stan."}
+  - {year: 1792, peg: piano, confidence: high, source: "WP sv: Jacob Johan Anckarström",
+     event: "Anckarström, killer of Gustav III, is flogged and then beheaded",
+     place: "Riddarhustorget to Hammarbyhöjden",
+     scene: "A PIANO chained to Anckarström takes each lash on Riddarhustorget, then rolls with him to the axe at Hammarbyhöjden."}
+  - {year: 1793, peg: palm, confidence: high, source: "WP sv: Ebelska upploppet",
+     event: "The Ebel riot: a crowd storms the palace courtyard, and dragoons clear it",
+     place: "Royal Palace courtyard",
+     scene: "A PALM tree in Ebel's hat leads the crowd into the palace courtyard, and dragoons chop it down."}
+  - {year: 1809, peg: soap, confidence: high, source: "WP sv: Statskuppen 1809",
+     event: "Adlercreutz and other officers arrest King Gustav IV Adolf in his palace",
+     place: "Royal Palace",
+     scene: "A bar of SOAP slides under the feet of Gustav IV Adolf, and Adlercreutz grabs him in the palace."}
+  - {year: 1810, peg: dice, confidence: high, source: "WP sv: Fersenska mordet",
+     event: "A mob kills Axel von Fersen while the guards stand by",
+     place: "Riddarhustorget and the Bonde Palace",
+     scene: "A stone DICE flies from the mob on Riddarhustorget and knocks down Axel von Fersen beside the idle guards."}
+  - {year: 1810, peg: dice, confidence: high, source: "WP sv: Stockholms tullar",
+     event: "The tolls at the city gates end",
+     place: "the city toll gates",
+     scene: "A rolling DICE knocks down the toll bar at the city gate, and farm carts enter free of charge."}
+  - {year: 1818, peg: dove, confidence: high, source: "WP en: Historical murders (Stockholm)",
+     event: "The last hanging in the city's history",
+     place: "Hammarbyhöjden",
+     scene: "A white DOVE cuts the last hanged body from the gallows at Hammarbyhöjden."}
+  - {year: 1838, peg: movie, confidence: high, source: "WP sv: Crusenstolpe-kravallerna",
+     event: "The Crusenstolpe riots start: a crowd breaks the chancellor of justice's windows",
+     place: "Norrmalm",
+     scene: "A MOVIE about the jailed writer Crusenstolpe ends in fury, and its audience smashes the justice chancellor's windows."}
+  - {year: 1838, peg: movie, confidence: high, source: "WP sv: Crusenstolpe-kravallerna",
+     event: "Troops fire in the 'Battle of Södermalmstorg', and two people die",
+     place: "Södermalmstorg",
+     scene: "A MOVIE camera on Södermalmstorg films the crowd at the old town hall until soldiers shoot two people dead."}
+  - {year: 1838, peg: movie, confidence: high, source: "Stockholmia: Hultman, Judiska kvinnor (2022)",
+     event: "Crowds stone Jewish homes after news of the end of the Jewish regulation",
+     place: "Järntorget and Gamla stan",
+     scene: "A hateful MOVIE on Järntorget sends apprentices out to break the windows of Jewish homes."}
+  - {year: 1845, peg: railway, confidence: high, source: "WP sv: Kastellet, Stockholm",
+     event: "The powder store of the citadel explodes",
+     place: "Kastellholmen",
+     scene: "A RAILWAY engine throws one spark into the powder store on Kastellholmen and blows up the citadel."}
+  - {year: 1848, peg: reef, confidence: high, source: "WP sv: Marsoroligheterna",
+     event: "A reform banquet starts the March riots, and a crowd stones a politician's house",
+     place: "Brunkebergstorg and Storkyrkobrinken",
+     scene: "A coral REEF bursts through the reform banquet floor and arms the crowd with stones for Hartmansdorff's windows."}
+  - {year: 1848, peg: reef, confidence: high, source: "WP sv: Marsoroligheterna",
+     event: "Troops fire on the March rioters at their barricades and kill up to thirty",
+     place: "Gamla stan and Norrmalm",
+     scene: "The rioters drag a REEF across the street as a barricade, and the soldiers' bullets chip it and kill up to thirty."}
+  - {year: 1848, peg: reef, confidence: high, source: "WP sv: Kastellet, Stockholm",
+     event: "The new citadel, with its red walls, stands complete",
+     place: "Kastellholmen",
+     scene: "A red REEF rises from the harbour and grows into the round tower of the new citadel on Kastellholmen."}
+  - {year: 1849, peg: rope, confidence: high, source: "WP sv: Nya smedjegården",
+     event: "Nya smedjegården becomes a forced-labour prison for women",
+     place: "Norra Bantorget area",
+     scene: "A long ROPE pulls women workers in a line through the gate of the Nya smedjegården prison."}
+  # science
+  - {year: 1725, peg: nail, confidence: high, source: "WP sv: Danvikens hospital",
+     event: "The new Danviken hospital building stands complete",
+     place: "Danviken",
+     scene: "A giant NAIL drops through the last roof beam and completes the great Danviken hospital."}
+  - {year: 1744, peg: warrior, confidence: high, source: "WP sv: Slussens historia",
+     event: "Christopher Polhem, aged eighty-three, starts a new lock",
+     place: "Slussen",
+     scene: "A WARRIOR drives his spear into the mud at Slussen, and old Polhem starts his new lock on that mark."}
+  - {year: 1745, peg: railway, confidence: high, source: "WP sv: Djurgårdsbron",
+     event: "The Djurgården bridge breaks while King Fredrik I crosses it",
+     place: "Djurgårdsbron",
+     scene: "A RAILWAY engine follows King Fredrik's coach onto the Djurgården bridge and breaks it under him."}
+  - {year: 1749, peg: rope, confidence: high, source: "WP en: Street lighting in Stockholm",
+     event: "A royal decree orders street lamps throughout the city",
+     place: "Gamla stan",
+     scene: "A ROPE climbs from house to house in Gamla stan and hoists the lanterns that the new decree demands."}
+  - {year: 1752, peg: lion, confidence: high, source: "WP sv: Serafimerlasarettet",
+     event: "Sweden's first hospital, the Serafimer, opens with eight beds",
+     place: "Kungsholmen",
+     scene: "A LION in a nurse's cap opens the Serafimer hospital and tucks patients into its eight beds."}
+  - {year: 1753, peg: llama, confidence: high, source: "WP sv: Stockholms gamla observatorium",
+     event: "The Academy's observatory stands complete on its hill",
+     place: "Brunkeberg ridge (Observatorielunden)",
+     scene: "A LLAMA carries the last telescope up Brunkeberg ridge and completes the new observatory."}
+  - {year: 1755, peg: lily, confidence: high, source: "WP sv: Slussens historia",
+     event: "Polhem's lock, the 'Red Lock', opens with a drawbridge and four towers",
+     place: "Slussen",
+     scene: "A red LILY unfolds its petals as the drawbridge of Polhem's new lock, and the first boat passes."}
+  - {year: 1756, peg: leech, confidence: high, source: "WP sv: Stockholms gamla observatorium",
+     event: "Wargentin starts his daily weather records",
+     place: "Old Observatory",
+     scene: "A LEECH climbs Wargentin's thermometer each morning, and he writes its height in his first weather record."}
+  - {year: 1756, peg: leech, confidence: medium, source: "search: article on inoculation in Sweden",
+     event: "David Schultz makes his first smallpox inoculations in the city, on orphans",
+     place: "Stockholm orphanage",
+     scene: "A LEECH bites a pinch of smallpox into each orphan's arm, and Dr Schultz records his first inoculations."}
+  - {year: 1761, peg: jet, confidence: high, source: "WP sv: Stockholms gamla observatorium",
+     event: "Astronomers watch Venus cross the Sun",
+     place: "Old Observatory",
+     scene: "A tiny black JET crosses the Sun as Venus, and Wargentin follows it from the observatory hill."}
+  - {year: 1766, peg: judge, confidence: high, source: "Indiana Univ. Libraries: smallpox exhibit",
+     event: "A house for smallpox inoculation opens",
+     place: "Stockholm",
+     scene: "A JUDGE sentences a line of healthy people to a small scratch and opens the city's inoculation house."}
+  - {year: 1775, peg: eagle, confidence: high, source: "WP sv: Allmänna BB",
+     event: "A public maternity hospital opens in the Sparre palace",
+     place: "Riddarholmen",
+     scene: "An EAGLE spreads its wings over mothers in the Sparre palace and hatches the city's maternity hospital."}
+  - {year: 1778, peg: cave, confidence: high, source: "WP sv: Kungl. Vetenskapsakademien",
+     event: "The Academy of Sciences buys its own house in the old town",
+     place: "Stora Nygatan",
+     scene: "A CAVE opens behind a door on Stora Nygatan, and the Academy of Sciences buys it for its rocks."}
+  - {year: 1784, peg: fairy, confidence: medium, source: "search: Swedish flight history PDF",
+     event: "A hydrogen balloon rises over the city with a cat on board",
+     place: "Munkbron",
+     scene: "A FAIRY ties a cat below a hydrogen balloon and sends it up from Munkbron."}
+  - {year: 1791, peg: boot, confidence: high, source: "WP sv: Bergianska trädgården",
+     event: "The Academy of Sciences receives the Bergius brothers' garden",
+     place: "Bergielund, Vasastan",
+     scene: "A muddy BOOT full of seedlings hands the Bergius garden to the Academy of Sciences."}
+  - {year: 1794, peg: bear, confidence: medium, source: "search: Tekniska museet; digitaltmuseum",
+     event: "Edelcrantz's optical telegraph sends a message to Drottningholm",
+     place: "Stockholm to Drottningholm",
+     scene: "A BEAR flaps wooden shutters on a roof and sends Edelcrantz's first optical telegram to Drottningholm."}
+  - {year: 1798, peg: beehive, confidence: high, source: "WP sv: KTH",
+     event: "A mechanical school opens to train builders of machines",
+     place: "Stockholm",
+     scene: "A BEEHIVE full of brass gears opens as the Mechanical School, and each bee learns to build a machine."}
+  - {year: 1806, peg: sushi, confidence: high, source: "Stockholmskällan: Flygtrafik; search: flight history",
+     event: "Robertson makes the first manned balloon flight from the city",
+     place: "Humlegården",
+     scene: "A roll of SUSHI swells into a balloon and lifts Robertson out of Humlegården."}
+  - {year: 1807, peg: ski, confidence: high, source: "WP sv: Norrbro",
+     event: "The finished stone bridge Norrbro opens",
+     place: "Norrström",
+     scene: "A giant SKI glides across the whole stone Norrbro and opens the road to the palace."}
+  - {year: 1808, peg: sofa, confidence: high, source: "WP sv: Svenska Läkaresällskapet",
+     event: "Berzelius and other doctors found the Swedish Society of Medicine",
+     place: "Stockholm",
+     scene: "Berzelius and six doctors squeeze onto one SOFA, and the SOFA founds the Swedish Society of Medicine."}
+  - {year: 1810, peg: dice, confidence: high, source: "WP sv: Karolinska institutet",
+     event: "The Karolinska Institute is founded",
+     place: "Stockholm",
+     scene: "A DICE lands on a wounded soldier, and the king founds the Karolinska Institute to train better surgeons."}
+  - {year: 1811, peg: tattoo, confidence: high, source: "WP sv: Skogs- och lantbruksakademien",
+     event: "The Academy of Agriculture is founded",
+     place: "Stockholm",
+     scene: "A farmer shows a plough TATTOO on his arm, and it founds the Academy of Agriculture."}
+  - {year: 1816, peg: dish, confidence: disputed, source: "Stockholmskällan: Sjukhus, 1816 (WP sv: 1814)",
+     event: "A hospital for venereal disease opens",
+     place: "Kungsholmen",
+     scene: "A doctor on Kungsholmen fills a DISH with mercury paste and calls the first syphilis patient into the new Kurhuset."}
+  - {year: 1817, peg: dog, confidence: high, source: "WP sv: Karolinska institutet",
+     event: "The Karolinska Institute starts to teach in an old glassworks",
+     place: "Kungsholmen",
+     scene: "A DOG drags a skeleton into the old Kungsholm glassworks, and the Karolinska teachers start class there."}
+  - {year: 1818, peg: dove, confidence: high, source: "WP sv: Danvikens hospital",
+     event: "A hospital for disabled soldiers opens at Danviken",
+     place: "Danviken",
+     scene: "A one-legged DOVE unlocks the Danviken doors and leads disabled soldiers into their new hospital."}
+  - {year: 1819, peg: tuba, confidence: high, source: "WP sv: Naturhistoriska riksmuseet",
+     event: "The Natural History Museum is founded",
+     place: "Academy of Sciences, Gamla stan",
+     scene: "A TUBA sucks in stuffed birds and beetles and becomes the Natural History Museum."}
+  - {year: 1821, peg: ant, confidence: high, source: "WP sv: Veterinärhögskolan",
+     event: "A veterinary school starts work",
+     place: "Ladugårdslandet (Östermalm)",
+     scene: "An ANT with a stethoscope listens to a sick cavalry horse and starts the veterinary school."}
+  - {year: 1828, peg: knife, confidence: high, source: "WP sv: Skogsinstitutet",
+     event: "Israel af Ström opens the Forestry Institute",
+     place: "Djurgården",
+     scene: "A KNIFE carves a tree-felling lesson into an oak, and Israel af Ström opens the Forestry Institute."}
+  - {year: 1831, peg: moth, confidence: high, source: "WP sv: Naturhistoriska riksmuseet",
+     event: "The Natural History Museum opens to the public",
+     place: "Westman palace, Norrmalm",
+     scene: "A live MOTH flies at the museum lamp and opens the case doors to the first public visitors."}
+  - {year: 1831, peg: moth, confidence: medium, source: "search: WP en Buses in Stockholm County",
+     event: "A horse omnibus starts to run to Djurgården",
+     place: "Djurgården",
+     scene: "A giant MOTH in harness pulls the first omnibus out to Djurgården."}
+  - {year: 1834, peg: hammer, confidence: high, source: "WP sv: Garnisonssjukhuset",
+     event: "The Garrison Hospital, the largest in the Nordic lands, opens",
+     place: "Hantverkargatan, Kungsholmen",
+     scene: "A HAMMER taps the knee of every soldier who enters the huge new Garrison Hospital."}
+  - {year: 1834, peg: hammer, confidence: high, source: "WP sv: Djurgårdsbrunnskanalen",
+     event: "The Djurgårdsbrunn canal opens",
+     place: "Djurgårdsbrunn",
+     scene: "A HAMMER smashes the last bank of earth, and water fills the Djurgårdsbrunn canal."}
+  - {year: 1835, peg: mill, confidence: medium, source: "search: WP en Buses in Stockholm County",
+     event: "The first omnibus line inside the city, 'the Experiment', starts",
+     place: "Stockholm",
+     scene: "A MILL on four wheels turns its sails and pulls the city's first omnibus, 'the Experiment'."}
+  - {year: 1837, peg: mug, confidence: high, source: "WP sv: Farmaceutiska institutet",
+     event: "The Pharmaceutical Institute opens a school for pharmacists",
+     place: "Stockholm",
+     scene: "A MUG grinds pills with its own handle and opens the school of the Pharmaceutical Institute."}
+  - {year: 1849, peg: rope, confidence: high, source: "WP sv: Djurgårdsbron",
+     event: "An iron bridge with three arches replaces the timber bridge to Djurgården",
+     place: "Djurgårdsbron",
+     scene: "A ROPE lowers three iron arches onto the water and completes the new Djurgården bridge."}
+  # religion
+  - {year: 1724, peg: hanger, confidence: high, source: "WP sv: Katarina kyrka",
+     event: "The rebuilt Katarina church, with a taller tower, is consecrated",
+     place: "Katarina, Södermalm",
+     scene: "A tall wire HANGER lifts the new tower onto the burnt Katarina church in time for its consecration."}
+  - {year: 1725, peg: nail, confidence: high, source: "WP sv: Finska kyrkan",
+     event: "The Finnish church opens in a former royal ball-game hall",
+     place: "Slottsbacken, Gamla stan",
+     scene: "A NAIL pins a cross over the old ball court on Slottsbacken and turns it into the Finnish church."}
+  - {year: 1731, peg: moth, confidence: high, source: "WP en: Timeline of Stockholm",
+     event: "Members of the dissenting 'Grey Coats' go to prison",
+     place: "Stockholm",
+     scene: "A grey MOTH leads the Grey Coats in prayer, and guards lock the whole sect in prison."}
+  - {year: 1737, peg: mug, confidence: high, source: "WP sv: Hedvig Eleonora kyrka",
+     event: "The Hedvig Eleonora church is consecrated after long work",
+     place: "Östermalm",
+     scene: "A MUG pours holy water over the finished walls and consecrates the round Hedvig Eleonora church."}
+  - {year: 1739, peg: map, confidence: high, source: "WP sv: Sankt Jacobs kyrka",
+     event: "St Jacob's church gets a new central tower after its fire",
+     place: "Norrmalm",
+     scene: "A rolled MAP stands on end above St Jacob's, stiffens into copper and completes the church's new central tower."}
+  - {year: 1742, peg: rhino, confidence: high, source: "WP sv: Storkyrkan",
+     event: "Carlberg finishes the Baroque outer walls of the cathedral",
+     place: "Storkyrkan",
+     scene: "A RHINO scrapes the medieval buttresses off Storkyrkan and leaves smooth Baroque walls to match the palace."}
+  - {year: 1754, peg: lawyer, confidence: high, source: "WP sv: Stockholms slott",
+     event: "The new palace chapel opens with the royal move",
+     place: "Royal Palace",
+     scene: "A LAWYER reads the first lesson in the new palace chapel and declares it open."}
+  - {year: 1763, peg: gem, confidence: high, source: "WP sv: Mariabranden 1759",
+     event: "Maria Magdalena church reopens after the great fire",
+     place: "Södermalm",
+     scene: "A bright GEM rolls down the aisle and reopens the burnt Maria Magdalena church."}
+  - {year: 1774, peg: car, confidence: high, source: "WP sv: Adolf Fredriks kyrka",
+     event: "Adolf Fredrik church is consecrated",
+     place: "Norrmalm",
+     scene: "A CAR drives the bishop round the new dome of Adolf Fredrik church, and he consecrates it."}
+  - {year: 1775, peg: eagle, confidence: high, source: "WP sv: Norra begravningsplatsen; Hultman 2022",
+     event: "Aaron Isaac gets leave to settle, and a Jewish congregation begins",
+     place: "Stockholm",
+     scene: "An EAGLE brings Aaron Isaac the king's letter, and he gathers the first Jewish congregation under its wings."}
+  - {year: 1776, peg: cage, confidence: high, source: "Stockholmia: Hultman, Judiska kvinnor (2022)",
+     event: "The first Jewish cemetery is laid out",
+     place: "Aronsberg, Kungsholmen",
+     scene: "An empty bird CAGE marks out the edge of the first Jewish cemetery on Kungsholmen."}
+  - {year: 1790, peg: bees, confidence: high, source: "WP sv: Stockholms synagoga",
+     event: "A larger synagogue opens and serves for eighty years",
+     place: "Tyska brunnsplan, Gamla stan",
+     scene: "A swarm of BEES hums the evening prayer and opens the synagogue at Tyska brunnsplan."}
+  - {year: 1796, peg: peach, confidence: high, source: "WP sv: Storkyrkan",
+     event: "Olof Schwan's great organ is inaugurated in the cathedral",
+     place: "Storkyrkan",
+     scene: "A PEACH rolls across all four keyboards and plays the first notes on Schwan's great organ in Storkyrkan."}
+  - {year: 1815, peg: doll, confidence: high, source: "WP sv: Svenska Bibelsällskapet",
+     event: "The Swedish Bible Society is founded",
+     place: "Stockholm",
+     scene: "A DOLL hands a cheap Bible to every poor child and founds the Swedish Bible Society."}
+  - {year: 1822, peg: nun, confidence: high, source: "WP sv: Skeppsholmskyrkan",
+     event: "The wooden Holm church burns down",
+     place: "Kyrkholmen (Blasieholmen)",
+     scene: "A NUN drops her candle in the navy's Holm church, and the whole wooden church burns down."}
+  - {year: 1825, peg: nail, confidence: high, source: "WP sv: Maria Magdalena kyrka",
+     event: "Maria Magdalena church gets its new spire",
+     place: "Södermalm",
+     scene: "A NAIL as tall as a mast becomes the new copper spire of Maria Magdalena church."}
+  - {year: 1830, peg: mouse, confidence: high, source: "WP sv: Betlehemskyrkan",
+     event: "The British Methodist George Scott starts to preach in the city",
+     place: "Stockholm",
+     scene: "A MOUSE turns the Bible's pages while George Scott preaches his first Methodist sermon to the workers."}
+  - {year: 1837, peg: mug, confidence: medium, source: "web search: S:ta Eugenia church history",
+     event: "The Catholic church of St Eugenia is consecrated",
+     place: "Norra Smedjegatan, Norrmalm",
+     scene: "A MUG of incense smokes at the altar of St Eugenia and consecrates the Catholic church."}
+  - {year: 1840, peg: horse, confidence: high, source: "WP sv: Betlehemskyrkan",
+     event: "George Scott opens the English Chapel, the first free-church building",
+     place: "near Hötorget, Norrmalm",
+     scene: "A HORSE kicks open the doors of the English Chapel and lets in the first free-church crowd."}
+  - {year: 1841, peg: radio, confidence: high, source: "WP sv: Riddarholmskyrkan",
+     event: "A cast-iron spire completes the repair of Riddarholm church",
+     place: "Riddarholmen",
+     scene: "A RADIO mast of cast iron rises through the clouds and becomes the new spire of Riddarholm church."}
+  - {year: 1842, peg: rhino, confidence: high, source: "WP sv: Betlehemskyrkan",
+     event: "A Palm Sunday mob storms the English Chapel, and Scott flees",
+     place: "near Hötorget, Norrmalm",
+     scene: "A RHINO charges through the English Chapel with the Palm Sunday mob, and George Scott flees."}
+  - {year: 1842, peg: rhino, confidence: high, source: "WP sv: Skeppsholmskyrkan",
+     event: "The domed Skeppsholm church is consecrated",
+     place: "Skeppsholmen",
+     scene: "A RHINO pushes the last lantern onto the dome, and the bishop consecrates the Skeppsholm church."}
+  - {year: 1847, peg: rock, confidence: high, source: "WP sv: Norra begravningsplatsen",
+     event: "A Catholic cemetery opens",
+     place: "Norra begravningsplatsen, Solna",
+     scene: "A ROCK rolls aside in Solna and opens the first grave of the new Catholic cemetery."}
+  # arts
+  - {year: 1723, peg: gnome, confidence: high, source: "WP sv: Stora Bollhuset",
+     event: "A French theatre troupe comes to play",
+     place: "Stora Bollhuset, Slottsbacken",
+     scene: "A GNOME in a French wig bows on the stage of Stora Bollhuset and brings Paris comedy to the city."}
+  - {year: 1727, peg: ink, confidence: high, source: "WP sv: Stockholms slott",
+     event: "Work on the new Royal Palace starts again after eighteen years",
+     place: "Royal Palace",
+     scene: "A bottle of INK spills over Tessin's old plans, and the builders start again on the half-built palace."}
+  - {year: 1728, peg: knife, confidence: high, source: "WP sv: Stockholms slott",
+     event: "Tessin the Younger dies, and Carl Hårleman takes over the palace works",
+     place: "Royal Palace",
+     scene: "A KNIFE falls from dead Tessin's hand, and Hårleman picks it up to carve the rest of the palace."}
+  - {year: 1731, peg: moth, confidence: high, source: "WP en: House of Nobility; Uppsala University",
+     event: "Johan Helmich Roman starts public concerts",
+     place: "House of Nobility, Riddarhustorget",
+     scene: "A MOTH circles Roman's violin bow in the House of Nobility and beats time for Sweden's first public concert."}
+  - {year: 1735, peg: mill, confidence: high, source: "WP sv: Konstakademien",
+     event: "A royal drawing school, the later Academy of Arts, opens",
+     place: "Royal Palace area",
+     scene: "A MILL grinds chalk for the young palace draughtsmen and opens the Royal Drawing Academy."}
+  - {year: 1737, peg: mug, confidence: high, source: "WP sv: Kungliga svenska skådeplatsen",
+     event: "The first theatre with Swedish actors opens",
+     place: "Stora Bollhuset, Slottsbacken",
+     scene: "A MUG of beer steps on stage at Stora Bollhuset and speaks Swedish in the first national theatre."}
+  - {year: 1744, peg: warrior, confidence: high, source: "WP sv: Johan Helmich Roman",
+     event: "Roman's Drottningholm Music plays at the royal wedding feast",
+     place: "Drottningholm",
+     scene: "A WARRIOR lays down his sword at Drottningholm and conducts Roman's new wedding music."}
+  - {year: 1752, peg: lion, confidence: high, source: "WP sv: Johan Helmich Roman",
+     event: "Roman's Swedish Mass is first performed",
+     place: "Stockholm",
+     scene: "A LION roars the first Kyrie in Swedish and gives Roman's Swedish Mass its first performance."}
+  - {year: 1753, peg: llama, confidence: high, source: "WP sv: Kina slott",
+     event: "The queen receives a small Chinese pavilion as a birthday surprise",
+     place: "Drottningholm park",
+     scene: "A LLAMA in a silk robe carries a Chinese pavilion into the park and gives it to the queen."}
+  - {year: 1753, peg: llama, confidence: high, source: "WP sv: Confidencen",
+     event: "The Confidencen theatre opens at Ulriksdal",
+     place: "Ulriksdal, Solna",
+     scene: "A LLAMA rises through the floor on the famous lift table and opens the Confidencen theatre at Ulriksdal."}
+  - {year: 1754, peg: lawyer, confidence: high, source: "WP sv: Stockholms slott",
+     event: "The royal family moves into the new palace",
+     place: "Royal Palace",
+     scene: "A LAWYER hands the king the keys at the new palace, and the royal family moves in for Christmas."}
+  - {year: 1754, peg: lawyer, confidence: high, source: "WP sv: Drottningholms slottsteater",
+     event: "The first Drottningholm theatre opens",
+     place: "Drottningholm",
+     scene: "A LAWYER pleads his case to an empty hall and so opens the first Drottningholm theatre."}
+  - {year: 1762, peg: chain, confidence: high, source: "WP sv: Drottningholms slottsteater",
+     event: "The first Drottningholm theatre burns down during a performance",
+     place: "Drottningholm",
+     scene: "A CHAIN pulls the audience out in mid-play as the first Drottningholm theatre burns down behind them."}
+  - {year: 1764, peg: cherry, confidence: high, source: "WP sv: Humlegården",
+     event: "The royal hop garden Humlegården opens in part to the public",
+     place: "Humlegården",
+     scene: "A CHERRY rolls out the gate bar at Humlegården and opens the royal garden to every citizen."}
+  - {year: 1769, peg: ship, confidence: high, source: "WP sv: Kina slott",
+     event: "The present China Palace is finished",
+     place: "Drottningholm park",
+     scene: "A SHIP from Canton sails into the Drottningholm park and unloads the last screens of the finished China Palace."}
+  - {year: 1771, peg: cat, confidence: high, source: "WP sv: Stockholms slott",
+     event: "The Royal Palace counts as complete",
+     place: "Royal Palace",
+     scene: "A CAT lies down on the finished quay terrace, the last stone of the Royal Palace."}
+  - {year: 1771, peg: cat, confidence: high, source: "WP sv: Kungliga Musikaliska Akademien",
+     event: "The Royal Academy of Music is founded",
+     place: "Stockholm",
+     scene: "A CAT walks along a harpsichord, and the king founds the Royal Academy of Music to correct it."}
+  - {year: 1772, peg: coin, confidence: high, source: "WP sv: Kungsträdgården",
+     event: "A Vauxhall pleasure hall opens in the old orangery",
+     place: "Kungsträdgården",
+     scene: "A gold COIN buys the first ticket and opens the Vauxhall dance hall in the Kungsträdgården orangery."}
+  - {year: 1773, peg: comb, confidence: high, source: "WP sv: Humlegården",
+     event: "A theatre opens in the round pavilion of Humlegården",
+     place: "Humlegården",
+     scene: "A COMB parts the green curtain in the Humlegården pavilion and opens the new theatre."}
+  - {year: 1773, peg: comb, confidence: medium, source: "waymarking.com: base 1773 (WP en list: 1774)",
+     event: "The statue of Gustav Vasa stands on Riddarhustorget",
+     place: "Riddarhustorget",
+     scene: "On Riddarhustorget, a sculptor drags a COMB through the wet clay beard of Gustav Vasa, and the bronze king stands ready."}
+  - {year: 1777, peg: cake, confidence: high, source: "WP sv: Drottningholms slott",
+     event: "The queen dowager sells Drottningholm Palace to the state",
+     place: "Drottningholm",
+     scene: "A CAKE shaped like Drottningholm slides over the table, and the queen sells it to the state."}
+  - {year: 1780, peg: vase, confidence: high, source: "WP sv: Konstakademien",
+     event: "The Academy of Arts moves into its own house",
+     place: "Fredsgatan",
+     scene: "A VASE poses for the drawing class and opens the Academy's new house on Fredsgatan."}
+  - {year: 1782, peg: oven, confidence: high, source: "WP sv: Gustav III:s opera",
+     event: "The Gustavian Opera House opens with 'Cora och Alonzo'",
+     place: "Gustav Adolfs torg",
+     scene: "An OVEN on the opera stage erupts as Peru's volcano and opens the new house with 'Cora och Alonzo'."}
+  - {year: 1784, peg: fairy, confidence: high, source: "WP sv: Stenborgs teater",
+     event: "Stenborg's theatre opens at Munkbron",
+     place: "Munkbron, Gamla stan",
+     scene: "A FAIRY waves the curtain up at Munkbron and opens Stenborg's popular theatre."}
+  - {year: 1785, peg: waffle, confidence: high, source: "WP sv: Stenborgs teater",
+     event: "'The Barber of Seville' has its Swedish premiere",
+     place: "Munkbron, Gamla stan",
+     scene: "A barber shaves a creamy WAFFLE at Munkbron in the Swedish premiere of 'The Barber of Seville'."}
+  - {year: 1786, peg: fish, confidence: high, source: "WP sv: Gustaf Wasa (opera)",
+     event: "The opera 'Gustaf Wasa', planned by the king, has its premiere",
+     place: "Gustavian Opera House",
+     scene: "A FISH in Danish armour drowns on the opera stage at the premiere of 'Gustaf Wasa'."}
+  - {year: 1786, peg: fish, confidence: high, source: "WP sv: Hagaparken",
+     event: "Work starts on a great palace at Haga that will never be finished",
+     place: "Hagaparken, Solna",
+     scene: "A FISH digs the huge cellars of the Haga palace, and the work stops when it runs out of money."}
+  - {year: 1787, peg: fox, confidence: high, source: "WP sv: Hagaparken",
+     event: "Work starts on the Copper Tents for the king's guards",
+     place: "Hagaparken, Solna",
+     scene: "A FOX paints blue stripes on copper sheets and starts the Copper Tents for the guards at Haga."}
+  - {year: 1792, peg: piano, confidence: high, source: "WP sv: Stenborgs teater",
+     event: "'The Marriage of Figaro' has its Swedish premiere as a play",
+     place: "Munkbron, Gamla stan",
+     scene: "A PIANO marries a chambermaid on the Munkbron stage in the Swedish premiere of 'Figaro'."}
+  - {year: 1793, peg: palm, confidence: high, source: "WP sv: Makalös; Dramaten",
+     event: "The national theatre opens in the Makalös palace as the Arsenal Theatre",
+     place: "Makalös, by Kungsträdgården",
+     scene: "A PALM leaf fans the first audience in the Arsenal Theatre inside the old Makalös palace."}
+  - {year: 1794, peg: bear, confidence: high, source: "WP sv: Stockholms slott; Nationalmuseum",
+     event: "The Royal Museum opens its ancient statues to the public",
+     place: "Royal Palace",
+     scene: "A BEAR takes tickets at the palace and lets the public in to Gustav III's Roman statues."}
+  - {year: 1794, peg: bear, confidence: high, source: "WP sv: Arvfurstens palats",
+     event: "Princess Sofia Albertina's palace stands complete",
+     place: "Gustav Adolfs torg",
+     scene: "A BEAR sweeps the last wood shavings from the new palace, and Princess Sofia Albertina walks in."}
+  - {year: 1796, peg: peach, confidence: high, source: "WP sv: Gustav II Adolfs staty",
+     event: "The equestrian statue of Gustav II Adolf is unveiled",
+     place: "Gustav Adolfs torg",
+     scene: "A ripe PEACH pulls off the cloth and unveils the bronze Gustav II Adolf on his horse."}
+  - {year: 1798, peg: beehive, confidence: high, source: "WP sv: Djurgårdsteatern",
+     event: "The royal theatres get a monopoly inside the city",
+     place: "Stockholm",
+     scene: "A royal BEEHIVE stings every private actor and keeps the whole city's stage for itself."}
+  - {year: 1801, peg: soda, confidence: high, source: "WP sv: Djurgårdsteatern",
+     event: "The Djurgård theatre opens",
+     place: "Djurgården",
+     scene: "A bottle of SODA pops its cork on Djurgården and opens the wooden summer theatre."}
+  - {year: 1805, peg: seal, confidence: high, source: "WP sv: Haga slott",
+     event: "Haga Palace, 'the Queen's Pavilion', is finished",
+     place: "Hagaparken, Solna",
+     scene: "A SEAL balances the last roof tile on its nose and completes Haga Palace."}
+  - {year: 1806, peg: sushi, confidence: high, source: "WP sv: Gustav III:s opera",
+     event: "Gustav IV Adolf closes the Opera",
+     place: "Gustav Adolfs torg",
+     scene: "A roll of SUSHI plugs the keyhole of the Opera on the orders of the angry Gustav IV Adolf."}
+  - {year: 1808, peg: sofa, confidence: high, source: "WP sv: Gustav III:s staty",
+     event: "Sergel's statue of Gustav III is unveiled on the quay",
+     place: "Skeppsbron",
+     scene: "A SOFA lifts the bronze Gustav III onto his base at Skeppsbron, and Sergel pulls off the cloth."}
+  - {year: 1811, peg: tattoo, confidence: high, source: "WP sv: Götiska förbundet",
+     event: "Young patriots found the Gothic Society to revive the Norse past",
+     place: "Stockholm",
+     scene: "A Viking TATTOO on Jakob Adlerbeth's chest founds the Gothic Society and shouts for more mead."}
+  - {year: 1812, peg: tongue, confidence: high, source: "WP sv: Gustav III:s opera",
+     event: "The Opera reopens after six silent years",
+     place: "Gustav Adolfs torg",
+     scene: "A giant TONGUE sings the first note after six silent years and reopens the Opera."}
+  - {year: 1821, peg: ant, confidence: high, source: "WP sv: Kungsträdgården",
+     event: "The statue of Charles XIII is unveiled",
+     place: "Kungsträdgården",
+     scene: "An ANT drags the cloth away and unveils the bronze Charles XIII in Kungsträdgården."}
+  - {year: 1825, peg: nail, confidence: high, source: "WP sv: Makalös; Dramaten",
+     event: "The Arsenal Theatre burns during a play, and three people die",
+     place: "Makalös, by Kungsträdgården",
+     scene: "A red-hot NAIL drops from the scenery into the crowd and burns down the Arsenal Theatre in mid-play."}
+  - {year: 1826, peg: nacho, confidence: high, source: "WP sv: Rosendals slott",
+     event: "Charles XIV John moves into his new Rosendal Palace",
+     place: "Rosendal, Djurgården",
+     scene: "A NACHO in a French uniform carries Charles XIV John's bags into his new Rosendal Palace."}
+  - {year: 1829, peg: knob, confidence: high, source: "WP sv: Bellmansbysten",
+     event: "A bronze bust of the poet Bellman is unveiled",
+     place: "Djurgården",
+     scene: "A brass KNOB turns on the oak trunk and reveals the new bust of Bellman, and the crowd sings."}
+  - {year: 1832, peg: moon, confidence: high, source: "WP sv: Strömparterren",
+     event: "The fishery island becomes a public promenade",
+     place: "Strömparterren, Norrbro",
+     scene: "The MOON lights the first evening walk among the new poplars on Strömparterren below Norrbro."}
+  - {year: 1834, peg: hammer, confidence: high, source: "WP sv: Djurgårdsteatern",
+     event: "Actors under Ulrik Torsslow strike at the national theatre",
+     place: "Royal Dramatic Theatre",
+     scene: "A HAMMER bangs the stage door shut, and Torsslow leads his fellow actors out on strike."}
+  - {year: 1838, peg: movie, confidence: high, source: "WP sv: Jenny Lind",
+     event: "Jenny Lind makes her opera debut as Agathe in 'Der Freischütz'",
+     place: "Gustavian Opera House",
+     scene: "A MOVIE star's spotlight finds young Jenny Lind at the Opera, and her first Agathe makes her famous overnight."}
+  - {year: 1840, peg: horse, confidence: medium, source: "web search: early photography in Stockholm",
+     event: "The first daguerreotype is shown in the city",
+     place: "Royal Palace",
+     scene: "A HORSE stands still for ten minutes at the palace show and sees itself on a silver daguerreotype."}
+  - {year: 1842, peg: rhino, confidence: high, source: "WP sv: Mindre teatern",
+     event: "Lindeberg's New Theatre opens and ends the royal monopoly",
+     place: "Kungsträdgårdsgatan",
+     scene: "A RHINO breaks through the royal theatre monopoly and opens Lindeberg's New Theatre."}
+  # economy
+  - {year: 1722, peg: nun, confidence: high, source: "WP sv: Den gyldene freden",
+     event: "The tavern Den gyldene freden opens",
+     place: "Österlånggatan, Gamla stan",
+     scene: "A thirsty NUN draws the first beer in the cellar of Den gyldene freden and opens the tavern."}
+  - {year: 1722, peg: nun, confidence: high, source: "WP sv: Galärvarvet",
+     event: "The navy gets land for a galley yard",
+     place: "Djurgården",
+     scene: "A NUN drags a war galley up the beach of Djurgården and starts the navy's galley yard."}
+  - {year: 1725, peg: nail, confidence: high, source: "WP en: Stockholm during the Age of Liberty",
+     event: "Johan Clason starts a shipyard",
+     place: "Blasieholmen",
+     scene: "A ship's NAIL as long as an oar joins the first keel in Clason's yard on Blasieholmen."}
+  - {year: 1726, peg: nacho, confidence: high, source: "WP sv: Rörstrands porslinsfabrik",
+     event: "A company is formed to make porcelain at Rörstrand",
+     place: "Rörstrand, Vasastan",
+     scene: "A crisp NACHO sits on a plate drawn in blue, and investors form the Rörstrand porcelain company."}
+  - {year: 1731, peg: moth, confidence: high, source: "WP en: Timeline of Stockholm",
+     event: "The inn Clas på Hörnet opens",
+     place: "Surbrunnsgatan, Norrmalm",
+     scene: "A MOTH in an apron pours the first drink at the inn Clas på Hörnet."}
+  - {year: 1738, peg: movie, confidence: high, source: "WP en: Stockholm during the Age of Liberty",
+     event: "The Terra Nova yard builds the East Indiaman 'Götheborg'",
+     place: "Terra Nova yard",
+     scene: "A MOVIE crew films the East Indiaman 'Götheborg' as she slides out of the Terra Nova yard."}
+  - {year: 1739, peg: map, confidence: high, source: "Stadsmuseet: Manufakturer i Stockholm 1740",
+     event: "A special court for factories is set up",
+     place: "Södra stadshuset",
+     scene: "A MAP of every loom and workshop unrolls in the southern town hall and calls the new factory court to order."}
+  - {year: 1746, peg: roach, confidence: high, source: "WP sv: Bränder i Stockholm",
+     event: "The city's fire insurance office opens",
+     place: "Stockholm",
+     scene: "A fireproof ROACH walks out of the flames and sells the first policy of the city's fire insurance office."}
+  - {year: 1758, peg: wolf, confidence: high, source: "WP sv: Tanto sockerbruk",
+     event: "The Tanto sugar mill starts work",
+     place: "Tantolunden, Södermalm",
+     scene: "A WOLF licks a white sugar loaf on the shore and opens the Tanto sugar mill."}
+  - {year: 1759, peg: elbow, confidence: high, source: "WP sv: Mariebergs porslinsfabrik",
+     event: "The new Marieberg porcelain works burns at the start of its work",
+     place: "Marieberg, Kungsholmen",
+     scene: "A clumsy ELBOW knocks over the kiln at Marieberg and burns the new porcelain works."}
+  - {year: 1760, peg: cheese, confidence: high, source: "WP sv: Mariebergs porslinsfabrik",
+     event: "The rebuilt Marieberg works fires its first good wares",
+     place: "Marieberg, Kungsholmen",
+     scene: "A round CHEESE bakes in the rebuilt Marieberg kiln and comes out as a glazed tureen."}
+  - {year: 1767, peg: jockey, confidence: high, source: "Stadsmuseet: Munkbropressen",
+     event: "The advertising sheet Dagligt Allehanda first appears",
+     place: "Munkbron, Gamla stan",
+     scene: "A JOCKEY gallops round Munkbron and throws the first advertising sheets of Dagligt Allehanda."}
+  - {year: 1769, peg: ship, confidence: high, source: "Stadsmuseet: Munkbropressen; WP sv",
+     event: "Dagligt Allehanda becomes Sweden's first daily newspaper",
+     place: "Munkbron, Gamla stan",
+     scene: "A SHIP list fills page one as Dagligt Allehanda starts to print each day, and a paper SHIP carries it off."}
+  - {year: 1769, peg: ship, confidence: high, source: "WP sv: Bergsunds Mekaniska Verkstad",
+     event: "Thomas Lewis founds the Bergsund ironworks",
+     place: "Hornstull, Södermalm",
+     scene: "An iron SHIP anchor drops hot from the mould at Hornstull and starts Lewis's Bergsund works."}
+  - {year: 1770, peg: goose, confidence: high, source: "Stadsmuseet: Munkbropressen",
+     event: "Shoemakers strike and argue with their masters in the newspaper",
+     place: "Munkbron, Gamla stan",
+     scene: "A barefoot GOOSE writes a letter to Dagligt Allehanda and backs the shoemakers in their strike."}
+  - {year: 1776, peg: cage, confidence: high, source: "WP sv: Börshuset",
+     event: "Gustav III opens the Stock Exchange building",
+     place: "Stortorget",
+     scene: "A gold CAGE stands open in the Exchange hall, and Gustav III lets the merchants fly into it."}
+  - {year: 1778, peg: cave, confidence: high, source: "WP sv: Stockholms Posten",
+     event: "The newspaper Stockholms Posten first appears",
+     place: "Storkyrkobrinken, Gamla stan",
+     scene: "A voice from a CAVE dictates the first witty column of Stockholms Posten to Kellgren."}
+  - {year: 1782, peg: oven, confidence: high, source: "WP sv: Mariebergs porslinsfabrik",
+     event: "Rörstrand buys its rival, the Marieberg porcelain works",
+     place: "Marieberg, Kungsholmen",
+     scene: "The big Rörstrand OVEN swallows the little Marieberg kiln and buys up its rival."}
+  - {year: 1787, peg: fox, confidence: high, source: "WP sv: Operakällaren",
+     event: "A cellar restaurant opens in the opera house",
+     place: "Operakällaren, Gustav Adolfs torg",
+     scene: "A FOX in a cook's hat serves hungry singers in the cellar and opens Operakällaren."}
+  - {year: 1805, peg: seal, confidence: high, source: "Stockholmskällan: Stadshuset; WP sv: Eldkvarn",
+     event: "Edelcrantz builds the steam mill Eldkvarn",
+     place: "Kungsholmen (City Hall site)",
+     scene: "A SEAL shovels coal into a British steam engine and turns the first stones of Eldkvarn."}
+  - {year: 1809, peg: soap, confidence: high, source: "WP sv: Samuel Owen",
+     event: "Samuel Owen founds an engineering works",
+     place: "Kungsholmen",
+     scene: "A bar of SOAP greases the first lathe, and Samuel Owen starts his engineering works on Kungsholmen."}
+  - {year: 1816, peg: dish, confidence: high, source: "WP sv: Samuel Owen",
+     event: "Owen tries out his first steamboat, the 'Stockholm Witch'",
+     place: "Lake Mälaren, Kungsholmen",
+     scene: "A steaming DISH spins its paddles past Kungsholmen as Owen tests his 'Stockholm Witch'."}
+  - {year: 1818, peg: dove, confidence: high, source: "WP sv: Samuel Owen",
+     event: "Owen launches 'Amphitrite', Sweden's first regular passenger steamer",
+     place: "Kungsholmen",
+     scene: "A DOVE beats the paddle wheels of 'Amphitrite' and starts regular steam trips for passengers."}
+  - {year: 1821, peg: ant, confidence: medium, source: "Centrum för Näringslivshistoria; web search",
+     event: "The Stockholm savings bank is founded",
+     place: "Stockholm",
+     scene: "An ANT saves one small copper a day and founds the Stockholm savings bank with its heap."}
+  - {year: 1823, peg: gnome, confidence: high, source: "WP sv: Norstedts förlag",
+     event: "The printing house of Norstedt & Söner is founded",
+     place: "Gamla stan",
+     scene: "A GNOME sets the first line of type and founds the printing house of Norstedt & Söner."}
+  - {year: 1823, peg: gnome, confidence: medium, source: "bobdenton.com: 1866 Stockholm; 1889 press (search)",
+     event: "A first industrial exhibition is held",
+     place: "Stockholm",
+     scene: "A GNOME polishes its tiny lathe and wins a prize at the city's first industrial exhibition."}
+  - {year: 1826, peg: nacho, confidence: high, source: "WP sv/en: Barnängen, Södermalm",
+     event: "The Barnängen textile mill closes after more than a century",
+     place: "Barnängen, Södermalm",
+     scene: "A NACHO jams the last loom at Barnängen, and the old cloth mill closes for good."}
+  - {year: 1830, peg: mouse, confidence: high, source: "WP sv: Aftonbladet",
+     event: "Lars Johan Hierta starts the newspaper Aftonbladet",
+     place: "Gamla stan",
+     scene: "A bold MOUSE drags the first evening copy of Aftonbladet from Hierta's press past the censor."}
+  - {year: 1833, peg: mummy, confidence: high, source: "WP sv: Almgrens sidenväveri",
+     event: "K. A. Almgren starts his silk mill",
+     place: "Repslagargatan, Södermalm",
+     scene: "A MUMMY swaps its linen for silk ribbon at Almgren's new mill on Södermalm."}
+  - {year: 1839, peg: map, confidence: high, source: "WP en: Liljeholmens; liljeholmens.se",
+     event: "The Liljeholmen candle factory is founded",
+     place: "Stockholm",
+     scene: "A MAP dipped in wax rolls up round a wick and becomes the first candle of the Liljeholmen factory."}
+  - {year: 1844, peg: warrior, confidence: high, source: "WP sv: Bolinders",
+     event: "The Bolinder brothers found an engineering works",
+     place: "Kungsholmen",
+     scene: "A WARRIOR trades his armour for a cast-iron stove from the brothers' new Bolinder works."}
+  - {year: 1848, peg: reef, confidence: high, source: "WP sv: Beckholmen",
+     event: "Merchants start to blast two dry docks out of the rock",
+     place: "Beckholmen",
+     scene: "The merchants blast a REEF off Beckholmen and begin two dry docks in the hole."}
+  # society
+  - {year: 1719, peg: tuba, confidence: high, source: "WP sv: Bränder i Stockholm",
+     event: "Fire destroys about two hundred houses",
+     place: "Norrmalm",
+     scene: "A TUBA full of hot coals blows sparks over Norrmalm and burns two hundred houses."}
+  - {year: 1723, peg: gnome, confidence: high, source: "WP sv: Katarinabranden 1723",
+     event: "The Katarina fire burns about five hundred houses and the church",
+     place: "Katarina, Södermalm",
+     scene: "A GNOME drops his torch in Hansson's mill, and the fire eats Katarina church and five hundred houses."}
+  - {year: 1723, peg: gnome, confidence: high, source: "WP sv: Bränder i Stockholm",
+     event: "Lightning burns the tower of St Jacob's church",
+     place: "Norrmalm",
+     scene: "A GNOME on the spire of St Jacob's catches the lightning, and the tower burns below him."}
+  - {year: 1725, peg: nail, confidence: high, source: "WP en: Stockholm during the Age of Liberty",
+     event: "The first building code bans wooden houses in the old town",
+     place: "Gamla stan",
+     scene: "A NAIL refuses to enter another plank, for the new code allows only stone houses in the old town."}
+  - {year: 1728, peg: knife, confidence: high, source: "WP sv: Stockholms historia",
+     event: "The first address book of the city appears",
+     place: "Stockholm",
+     scene: "A KNIFE cuts the pages of the first address book and points at every citizen's door."}
+  - {year: 1728, peg: knife, confidence: high, source: "WP sv: Bränder i Stockholm",
+     event: "A fire-alarm rule sets drum, bell and flag signals",
+     place: "Stockholm church towers",
+     scene: "A KNIFE taps the church bell once for each burning district under the new fire-alarm rule."}
+  - {year: 1731, peg: moth, confidence: high, source: "WP sv: Bränder i Stockholm",
+     event: "A fire-watch corps starts to patrol at night",
+     place: "Stockholm",
+     scene: "A MOTH smells smoke before any man does, so it leads the new night fire watch."}
+  - {year: 1733, peg: mummy, confidence: high, source: "WP sv: Stockholms historia",
+     event: "Tillaeus prints a city map with street names",
+     place: "Stockholm",
+     scene: "A MUMMY unrolls its bandage over the table, and Tillaeus prints his great street map on it."}
+  - {year: 1742, peg: rhino, confidence: high, source: "WP sv: Galärvarvet",
+     event: "The navy opens a cemetery beside its galley yard",
+     place: "Djurgården",
+     scene: "A RHINO digs the first sailor's grave with its horn beside the galley yard on Djurgården."}
+  - {year: 1751, peg: wallet, confidence: high, source: "WP sv: Klarabranden 1751",
+     event: "The Klara fire burns more than two hundred properties",
+     place: "Klara, Norrmalm",
+     scene: "A burning WALLET flies from roof to roof in Klara and pays for the fire with two hundred homes."}
+  - {year: 1753, peg: llama, confidence: high, source: "WP sv: Frimurarebarnhuset",
+     event: "The Freemasons found an orphanage",
+     place: "Stockholm",
+     scene: "A LLAMA in a mason's apron collects orphans off the street and founds the Freemasons' orphanage."}
+  - {year: 1759, peg: elbow, confidence: high, source: "WP sv: Mariabranden 1759",
+     event: "The Maria fire burns three hundred buildings and leaves two thousand homeless",
+     place: "Maria, Södermalm",
+     scene: "An ELBOW tips a lamp in Maria parish, and the fire drives two thousand people from their homes."}
+  - {year: 1763, peg: gem, confidence: high, source: "WP sv: Stockholms historia",
+     event: "Signs with street names go up in the city",
+     place: "Stockholm",
+     scene: "A GEM shines from the first street-name sign, and lost visitors at last find their way."}
+  - {year: 1770, peg: goose, confidence: high, source: "WP sv: Allmänna barnhuset",
+     event: "A scandal: orphanage staff steal the food of the starving children",
+     place: "Stora Barnhuset, Norrmalm",
+     scene: "A fat GOOSE vanishes from the orphanage kitchen, and the hungry children expose the thieving staff."}
+  - {year: 1779, peg: cowboy, confidence: high, source: "WP sv: Par Bricole",
+     event: "The drinking and singing order Par Bricole is founded in a tavern",
+     place: "Källaren Kejsarkronan, Drottninggatan",
+     scene: "A COWBOY orders a round in the Kejsarkronan tavern and founds the singing order Par Bricole."}
+  - {year: 1792, peg: piano, confidence: high, source: "WP sv: Karlbergs slott",
+     event: "The War Academy opens at Karlberg Palace",
+     place: "Karlberg, Solna",
+     scene: "A PIANO marches in step across the yard and opens the War Academy at Karlberg."}
+  - {year: 1795, peg: bell, confidence: high, source: "WP sv: Carl Michael Bellman",
+     event: "The poet Bellman dies and is buried in Klara churchyard",
+     place: "Klara churchyard",
+     scene: "A BELL in Klara tolls out of tune, like a drunk song, as they bury the poet Bellman."}
+  - {year: 1802, peg: sun, confidence: high, source: "WP sv: Bränder i Stockholm",
+     event: "A fire breaks out on Riddarholmen",
+     place: "Riddarholmen",
+     scene: "A fallen SUN rolls between the palaces and sets Riddarholmen on fire."}
+  - {year: 1809, peg: soap, confidence: high, source: "WP sv: Manillaskolan",
+     event: "Pär Aron Borg starts a school for deaf and blind pupils",
+     place: "Stockholm",
+     scene: "A bar of SOAP slips through Borg's fingers as he spells his first word to his deaf pupils."}
+  - {year: 1810, peg: dice, confidence: high, source: "WP sv: Fersenska mordet",
+     event: "Fersen, now cleared of guilt, gets a state funeral with a procession through the streets",
+     place: "Riddarholm church",
+     scene: "A black DICE rests on Fersen's coffin and rolls the state procession through the streets to Riddarholm church."}
+  - {year: 1813, peg: tomb, confidence: high, source: "WP sv: Gymnastiska centralinstitutet",
+     event: "Pehr Henrik Ling's Gymnastic Central Institute is founded",
+     place: "Norrmalm",
+     scene: "A TOMB opens, and its dead man does knee bends for Ling at the new Gymnastic Central Institute."}
+  - {year: 1827, peg: ink, confidence: high, source: "WP sv: Kungliga Tekniska högskolan",
+     event: "The Technological Institute, later KTH, gives its first lesson",
+     place: "Stockholm",
+     scene: "A bottle of INK draws a perfect curve on the board and gives the Technological Institute its first lesson."}
+  - {year: 1827, peg: ink, confidence: high, source: "WP sv: Norra begravningsplatsen",
+     event: "The great Northern Cemetery is consecrated",
+     place: "Solna",
+     scene: "Black INK writes the first name in the grave book, and the bishop consecrates the Northern Cemetery."}
+  - {year: 1827, peg: ink, confidence: medium, source: "web search: early swimming baths in Stockholm",
+     event: "The first open-air swimming school opens",
+     place: "Riddarholmen",
+     scene: "A splash of INK dyes the water blue, and swimmers jump in at the new swimming school."}
+  - {year: 1828, peg: knife, confidence: high, source: "WP sv: Nya Elementarskolan",
+     event: "The reform school Nya Elementarskolan opens",
+     place: "Norrmalm",
+     scene: "A KNIFE sharpens the first pen for the pupils at the new reform school, Nya Elementar."}
+  - {year: 1830, peg: mouse, confidence: high, source: "WP sv: Kungliga Svenska Segelsällskapet",
+     event: "A yacht club, later the Royal Swedish Yacht Club, is founded",
+     place: "Stockholm",
+     scene: "A MOUSE steers a walnut shell round the harbour and founds the Swedish yacht club."}
+  - {year: 1831, peg: moth, confidence: high, source: "WP sv/en: Wallinska skolan",
+     event: "The Wallin school gives girls a higher education",
+     place: "Gamla stan",
+     scene: "A MOTH leaves its dark closet for the lamp of the Wallin school, and girls follow it in."}
+  - {year: 1832, peg: moon, confidence: high, source: "WP sv: Stockholms historia",
+     event: "Houses get numbers street by street",
+     place: "Stockholm",
+     scene: "A full MOON paints a number above each door, and every street now counts its own houses."}
+  - {year: 1834, peg: hammer, confidence: high, source: "Stockholmskällan: Kolera 1834",
+     event: "Cholera strikes the city for the first time and kills thousands",
+     place: "Stockholm",
+     scene: "A HAMMER nails coffins shut day and night as cholera kills its first thousands in the city."}
+  - {year: 1835, peg: mill, confidence: high, source: "WP sv: Bränder; Riddarholmskyrkan",
+     event: "Lightning burns the spire of Riddarholm church",
+     place: "Riddarholmen",
+     scene: "Lightning strikes a MILL that spins on the spire, and the burning sails set Riddarholm church alight."}
+  - {year: 1838, peg: movie, confidence: high, source: "WP en: Timeline of Stockholm",
+     event: "The city opens two licensed brothels, 'London' and 'Stadt Hamburg'",
+     place: "Stockholm",
+     scene: "A shady MOVIE poster lights the door of 'London', and the city opens its two licensed brothels."}
+  - {year: 1842, peg: rhino, confidence: high, source: "WP sv: Bränder i Stockholm",
+     event: "Fire destroys a cotton mill and two hundred jobs",
+     place: "Bohnstedt & Bergman cotton mill",
+     scene: "A RHINO overturns the stove in the cotton mill, and the fire leaves two hundred workers with no job."}
+  - {year: 1843, peg: ram, confidence: high, source: "WP sv: Ladugårdsgärdet",
+     event: "'Olympic games' draw a crowd too large to control",
+     place: "Gärdet",
+     scene: "A RAM races the runners at the 'Olympic games' on Gärdet, and the huge crowd blocks the track."}
+  - {year: 1844, peg: warrior, confidence: high, source: "WP sv: Konstfack",
+     event: "Mandelgren starts a Sunday drawing school for craftsmen, later Konstfack",
+     place: "Academy of Arts, Fredsgatan",
+     scene: "A WARRIOR trades his sword for a pencil each Sunday in Mandelgren's drawing school."}
+  - {year: 1846, peg: roach, confidence: high, source: "WP en: Timeline of Stockholm",
+     event: "Rosen and Chiewitz propose to rebuild the old town with new streets",
+     place: "Gamla stan",
+     scene: "A ROACH draws straight streets over Gamla stan, and Rosen and Chiewitz offer the plan to the city."}
+  - {year: 1847, peg: rock, confidence: high, source: "WP en: Prostitution in Sweden; Timeline",
+     event: "An inspection office starts to register and examine prostitutes",
+     place: "Stockholm",
+     scene: "A cold ROCK sits at the new inspection desk and makes each prostitute sign its book."}
+  - {year: 1848, peg: reef, confidence: medium, source: "web search: marxists.org, Götrek",
+     event: "Per Götrek's Swedish version of the 'Communist Manifesto' appears",
+     place: "Stockholm",
+     scene: "A red REEF surfaces in Götrek's room and prints the 'Communist Manifesto' in Swedish."}
+
+world_refs:
+  - {year: 1720, event: "Treaty of Stockholm: Prussia gets Stettin", cell: western_europe_politics_1500_1800}
+  - {year: 1735, event: "Brandt finds cobalt in a Stockholm laboratory", cell: western_europe_science_1500_1800}
+  - {year: 1739, event: "The Royal Swedish Academy of Sciences is founded", cell: western_europe_science_1500_1800}
+  - {year: 1753, event: "Kalm's travels in North America are published in Stockholm", cell: north_america_science_1500_1800}
+  - {year: 1766, event: "The present Drottningholm theatre is finished", cell: western_europe_arts_1500_1800}
+  - {year: 1772, event: "Gustav III's coup", cell: western_europe_politics_1500_1800}
+  - {year: 1773, event: "Gustav III opens the Royal Swedish Opera", cell: western_europe_arts_1500_1800}
+  - {year: 1783, event: "Sparrman's journey to the Cape is published in Stockholm", cell: subsaharan_africa_science_1500_1800}
+  - {year: 1786, event: "The Swedish Academy is founded", cell: western_europe_arts_1500_1800}
+  - {year: 1788, event: "The Royal Dramatic Theatre is founded", cell: western_europe_arts_1500_1800}
+  - {year: 1790, event: "Bellman's 'Fredmans epistlar' appears", cell: western_europe_arts_1500_1800}
+  - {year: 1791, event: "Bellman's 'Fredmans sånger' appears", cell: western_europe_arts_1500_1800}
+  - {year: 1792, event: "Gustav III is shot at a masked ball in the Opera", cell: western_europe_politics_1500_1800}
+  - {year: 1809, event: "Gustav IV Adolf is deposed", cell: western_europe_politics_1800_1945}
+  - {year: 1843, event: "The Scheutz difference engine works in Stockholm", cell: western_europe_science_1800_1945}
+
+out_refs:
+  - {year: 1718, event: "Charles XII is killed in Norway", reason: "war elsewhere; world grid"}
+  - {year: 1719, event: "A new constitution ends absolute rule", reason: "national law"}
+  - {year: 1719, event: "Battle of Stäket stops the Russian galleys", reason: "Nacka, outside the area"}
+  - {year: 1743, event: "The leaders of the Dalecarlian march are sentenced to death", reason: "state trial; the march is carded"}
+  - {year: 1768, event: "December Crisis: the king stops his work", reason: "crown politics"}
+  - {year: 1772, event: "Gustav III is crowned in Storkyrkan", reason: "coronation"}
+  - {year: 1782, event: "The Jewish regulation limits where Jews may live", reason: "national law"}
+  - {year: 1789, event: "Union and Security Act", reason: "national law"}
+  - {year: 1792, event: "Gustav III is buried in Riddarholm church", reason: "royal funeral"}
+  - {year: 1809, event: "Instrument of Government", reason: "national law; world grid"}
+  - {year: 1818, event: "Charles XIV John is crowned in Storkyrkan", reason: "coronation"}
+  - {year: 1834, event: "Anders Lindeberg is sentenced to death for insult to the king", reason: "state trial"}
+  - {year: 1838, event: "The Jewish regulation is abolished", reason: "national law; the riots are carded"}
