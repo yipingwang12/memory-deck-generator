@@ -4886,3 +4886,330 @@ OUT. The Nansha side of the Bogue (Shangxiahengdang, Dajiao forts) is IN. Region
 | `1949_present` | the PLA entry, the Canton Fair (1957), the Cultural Revolution, the Nanyue tomb discovery (1983), White Swan Hotel (1983), Tianhe, the Metro (1997), the new airport (2004), University Town (2004), the 2003 cases, the Asian Games, Canton Tower, the Opera House (2010), the African traders of Xiaobei, the football club titles, the urban villages (Xian), the 2010 Cantonese-language protest, COVID-19, the 2022 protests, the 2025 National Games | 45 | ~230 |
 
 Expected cards are a guide, not a target.
+
+### Milan (2026-12-24)
+
+Area: the Metropolitan City of Milan (Milan with its nine municipi: the Duomo, the Castello Sforzesco, Brera, the Navigli, Porta
+Nuova, San Siro, Bicocca, Lambrate, Chiaravalle; Sesto San Giovanni, Rho with the fair and the Expo site, Legnano, Magenta,
+Melegnano/Marignano, Abbiategrasso with Morimondo, Cassano d'Adda, Linate and Segrate) plus the comune of Monza (the cathedral and
+the Iron Crown, the royal villa and park, the race track). Pavia, Como, Lodi, Bergamo, Seveso, Saronno and Malpensa airport are OUT.
+Region: western_europe.
+
+- Dates: the founding by Bellovesus is legendary: leave it out. Gregorian calendar from October 1582. The medieval Milanese year began
+  at Christmas: check events of 25–31 December. The Duomo has many partial dates: card the first stone (1386), consecrations,
+  the spire and the facade, not each altar. Edge events: Barbarossa's siege ends and the city is destroyed (March 1162) in
+  `1162_1534`; Francesco II Sforza dies (November 1535) in `1535_1795`; the French enter (May 1796) in `1796_1858`; Magenta and the
+  allied entry (June 1859) in `1859_1944`; the liberation and Piazzale Loreto (April 1945) in `1945_present`; the shooting of fifteen
+  partisans at Piazzale Loreto (August 1944) in `1859_1944`.
+- The OUT rule covers each court and government seated in the city: the Western Roman court (286–402), the Visconti and Sforza dukes'
+  acts for the duchy, the Spanish and Austrian governors, the Cisalpine and Italian Republics and the Kingdom of Italy (1797–1814),
+  the Lombardy–Venetia government (1815–1859), the Lombardy region (from 1970): laws, wars elsewhere, dynastic marriages and
+  treaties for the state. Their works in the city are IN. The commune, the Ambrosian Republic (1447–1450) as the city's own
+  government, and the mayors are IN. Archbishops: acts for the city and its churches IN, for the province or the Church OUT.
+- Battles fought inside the area are IN: Legnano (1176), Marignano (1515), Bicocca (1522), Cassano (1705, 1799), Magenta and Melegnano (1859).
+- Main stage (IN as cards; a world_ref when the world grid holds the event): the Edict of Milan (313), Ambrose (374, the basilica
+  conflict 385–386), Augustine's baptism (387), Theodosius's penance (390), the Gothic sack (538–539), the Lombard capture (569), the
+  Pataria, the siege and destruction (1158–1162), the murder of Galeazzo Maria Sforza (1476), the French entries (1499, 1500, 1515), the plagues of 1576
+  and 1630, the coronation of Napoleon (1805), the Prina lynching (1814), the Five Days (March 1848), the February 1853 rising, Bava
+  Beccaris (1898), Umberto I's murder at Monza (1900), the founding of the Fasci at Piazza San Sepolcro (1919), the Diana bombing (1921),
+  the fair bombing (1928), the air raids (1942–1943), the March 1943 strikes at Sesto (unsure of the plant: list), San Vittore and Platform 21, Piazza
+  Fontana (1969), Pinelli and Calabresi, Tangentopoli (1992), via Palestro (1993), the Linate collision (2001), the Pirelli tower
+  crash (2002), COVID-19 in the city.
+- International congresses, fairs and games held in the area are IN (the 1881 exhibition, the 1906 Expo, the Triennale from 1933, the 1990 World
+  Cup matches, Expo 2015, the 2026 Winter Olympics opening, the Monza Grand Prix as firsts and fatal accidents only).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1162` | Mediolanum of the Insubres, the Roman capture (222 BCE), the imperial city with its circus, baths and walls, the four Ambrosian basilicas, the Edict, Ambrose, Augustine, Attila (452), the Gothic sack, the Lombards, Theodelinda's Monza, Sant'Ambrogio, Aribert and the Carroccio, the Pataria, the first foundling home (787), the commune, the great fires (1071, 1075), the sieges of 1158–1162 | 35 | ~100 |
+| `1162_1534` | the destruction and rebuilding, Legnano, the Naviglio Grande, the Broletto, the Della Torre and the Visconti, Azzone's clock and mint, the Duomo, the Castello, the Certosa di Garegnano, the Ambrosian Republic, the Ca' Granda (1456), the first printed books, Santa Maria delle Grazie and the Last Supper, Bramante, the lazzaretto, Galeazzo Maria's murder, the French entries, Marignano, Bicocca | 45 | ~190 |
+| `1535_1795` | the Spanish walls, Carlo Borromeo's seminaries and churches, the plague of 1576, the Ambrosian Library (1609) and gallery, the 1628 bread riot, the plague and the Infamous Column (1630), the Palazzo di Brera, the Austrians (1706), the Regio Ducal theatre and Mozart, La Scala (1778), the public gardens, the Brera academy, observatory and botanic garden, the Monza royal villa, street names and lamps, Il Caffè | 45 | ~160 |
+| `1796_1858` | the French entry, the Cisalpine capital, the Foro Bonaparte, the Arena (1807), the Brera gallery (1809), the coronation, the Duomo facade, the Arch of Peace, the Conservatory, the Prina lynching, the premieres at La Scala, the Caffè and newspapers, the Naviglio Pavese (1819), the Milan–Monza railway (1840), gas light, the Five Days, the 1853 rising, the Venice railway | 45 | ~150 |
+| `1859_1944` | Magenta, the Galleria (1865–1877), the Politecnico (1863), the Corriere (1876), Edison's power station (1883), the trams, the master plan, Pirelli, Breda, Falck and Alfa, AC Milan and Inter, Bava Beccaris, Monza 1900, the 1906 Expo, Futurism, the Fasci, the race track (1922), San Siro (1926), the Catholic and State universities, the Central Station (1931), the Triennale, the canals covered, the bombings, the 1944 strikes and shootings | 45 | ~270 |
+| `1945_present` | the liberation and Loreto, La Scala reopened (1946), the Piccolo Teatro (1947), the Velasca and Pirelli towers, the first supermarket (1957), the metro (1964), Piazza Fontana and the years of lead, fashion week, Tangentopoli, via Palestro, Linate, the new fair at Rho, Porta Nuova and the Bosco Verticale, CityLife, Expo 2015, the congestion charge, COVID-19, the 2026 Winter Olympics | 45 | ~270 |
+
+Expected cards are a guide, not a target.
+
+### Frankfurt (2026-12-24)
+
+Area: the city as it is today, all its districts (the Altstadt with the Römer and the Cathedral, the Neustadt, Sachsenhausen, the Ostend, Bornheim,
+Bockenheim, the Westend, the Gallus, the Riederwald, Römerstadt, Heddernheim with Roman Nida, Höchst, Griesheim, Fechenheim, Bergen-Enkheim, Niederrad with the
+Waldstadion, the airport and the city forest). Mainz, Wiesbaden, Offenbach, Hanau, Darmstadt, Bad Homburg and Rüsselsheim are OUT.
+Region: western_europe.
+
+- Dates: the Gregorian change of Protestant Frankfurt is 1700 (18 February → 1 March): give the Gregorian year for earlier January dates
+  only when the year changes. The medieval new year varies: use the modern year that the source gives. The first mention is the Synod of 794.
+  Edge events: Frederick I's election (March 1152) in `1152_1805`; the end of the free imperial city and Dalberg (1806) in `1806_1866`; the Prussian
+  entry (July 1866) in `1806_1866`; the cathedral fire (August 1867) in `1867_1932`; the Nazis take the city hall (March 1933) in
+  `1933_1948`; the vote for Bonn (1949) in `1949_present`.
+- City status: Frankfurt was its own government as an imperial city (to 1806) and Free City (1815–1866): its councils, laws and
+  constitutions are IN. The emperor did not reside there, so the royal elections and the coronations (from 1562) held in the city are IN as city events; a
+  Reichstag or synod held there is IN as a meeting, its decisions OUT. The OUT rule covers the Carolingian and later royal acts issued at the
+  palace, the Grand Duchy of Frankfurt (1810–1813) for the state, the German Confederation's Federal Diet (from 1816), the laws of the National Assembly
+  (1848–1849), the Bizone administration (1947–1949) for the zone, the Bundesbank and the ECB for the currency (their founding in the city and buildings are IN).
+- Main stage (IN as cards; a world_ref when the world grid holds the event): the Jewish pogroms (1241, 1349), the guild revolts (1355–1366, 1525), the Schmalkaldic
+  siege (1552), the Fettmilch rising (1612–1616), the battle of Höchst (1622), the Swedes (1631–1635), the great Jewish-quarter
+  fire (1711) and Christian-quarter fire (1719), the French occupation (1759–1763), Custine and the Hessian storm (1792), the bombardment of 1796, the
+  Wachensturm (1833), the National Assembly's opening (1848) and the September riots with the murder of Lichnowsky and Auerswald, the Princes' Congress (1863), the Prussian
+  occupation (1866), the Peace of Frankfurt (1871), the beer riot (1873), the French occupation (1920), the book burning (1933), November 1938, the deportations from the Grossmarkthalle
+  (1941–), the air raids (October 1943, March 1944), the American capture (March 1945), the Auschwitz trial (1963–1965), the 1968 store arson, the housing struggle (1970–1974), the 1972 V Corps
+  bombing, the Startbahn West protests and shootings (1981–1987), the 1985 airport bombing, Blockupy (2012–2015).
+- International congresses, fairs and games held in the area are IN (the 1891 Electrotechnical Exhibition, the 1909 airship exhibition, the 1925 Workers' Olympiad,
+  the book fair from 1949, the IAA from 1951, the World Cup and European Championship matches).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1152` | the Bronze Age and Hallstatt graves in the city forest, the Roman fort and town of Nida at Heddernheim, the Roman post on the cathedral hill, the Merovingian girl's grave, the Synod of 794, the royal palace, Louis the Pious and Louis the German, the Salvator church (852), the Jewish and market first mentions (1074), the Höchst Justinus church | 30 | ~45 |
+| `1152_1805` | the elections, the Saalhof, the fair privileges (1240, 1330), the Old Bridge, the pogroms, the Golden Bull's role, the city buys its Schultheiss office (1372), the Römer (1405), the Judengasse (1462), the book fair, the Reformation, the coronations, the stock exchange (1585), the Fettmilch rising, the first newspaper (1615), Höchst porcelain (1746), Senckenberg (1763), Goethe (1749), the Rothschilds, the Hauptwache, the Paulskirche begun, the French wars | 45 | ~220 |
+| `1806_1866` | Dalberg, the walls pulled down, the Jewish emancipations, the Free City, the Federal Diet's seat, the Städel (1815), the Senckenberg society (1817), the Paulskirche (1833), the Wachensturm, the Taunus railway (1840), the National Assembly, the September riots, the zoo (1858), Reis's telephone (1861), the Princes' Congress, the Frankfurter Zeitung (1856), the Prussian occupation | 45 | ~120 |
+| `1867_1932` | the cathedral fire, the Peace of Frankfurt, the Palmengarten (1871), the Frankfurter Hof, the Opera (1880), the main station (1888), the 1891 exhibition, Höchst's dye works and Ehrlich, the horse and electric trams, the Osthafen, the Festhalle (1909), the university (1914), the French occupation, the Institute for Social Research, Ernst May's New Frankfurt, Höchst joins (1928), the IG Farben building, the Waldstadion, the Schauspiel | 45 | ~210 |
+| `1933_1948` | the Nazi takeover, the boycott, the airport (1936), the Hindenburg flights, the Roma camps, November 1938, the synagogues, the deportations, the forced-labour camp Katzbach, the air raids, the American capture and headquarters, the bizonal bodies, the Paulskirche rebuilt (1948), the Bank deutscher Länder (1948), the Frankfurt Documents | 45 | ~100 |
+| `1949_present` | the Bonn vote, the book fair and Peace Prize, Hessischer Rundfunk, the airport terminals, the Auschwitz trial, the 1968 movement, the U-Bahn (1968), the S-Bahn (1978), the high-rise towers, the housing struggle, the Römerberg rebuilt, the museum bank, the Alte Oper (1981), the Greens and the first red–green councils, the ECB, the Messeturm, the marathon and Eintracht's titles, the new Old Town (2018), Terminal 3 | 45 | ~270 |
+
+Expected cards are a guide, not a target.
+
+### Luxembourg (2026-12-24)
+
+Area: Luxembourg City, all its quarters (the Ville Haute with the palace, the cathedral and the Place d'Armes, the Bock and its casemates, the Grund,
+Clausen, Pfaffenthal, the Kirchberg with the EU buildings, Limpertsberg, Hollerich, Bonnevoie and Gare, Belair, Merl, Cents, Dommeldange, Eich,
+Hamm with the American cemetery, Gasperich with the Cloche d'Or). Esch, Echternach, Findel airport's sites outside the city limits, Schengen and the rest of the Grand Duchy are OUT.
+Region: western_europe.
+
+- Dates: Siegfried's exchange charter is dated 963 (Palm Sunday, 12 April): it opens `963_1683`. The Melusina story is legend: leave it out. The Trier
+  diocese's new year was 25 March: check January–March dates before about 1580. The Spanish Netherlands took the Gregorian calendar in December 1582.
+  Edge events: the French bombardment (December 1683) in `963_1683`; the siege and fall (April–June 1684) in `1684_1866`; the Treaty of London and
+  the garrison's departure (1867) in `1867_1944`; the liberation (10 September 1944) in `1867_1944`; the V-3 shelling (30 December 1944 to February 1945):
+  the first shells in `1867_1944`, any 1945 event in `1945_present`.
+- The OUT rule covers the counts and dukes, the Burgundian, Spanish and Austrian provincial council, the Department of Forêts (1795–1814), the Grand Duchy's government and chamber,
+  the grand dukes (accessions, abdications, weddings, funerals), and the EU institutions (acts for the Union): OUT. Their buildings, the seating of an institution in the city, city laws,
+  and the demolition of the fortress are IN. The fortress garrisons (French, Austrian, Prussian) and their works are city subjects: IN.
+- Main stage (IN as cards; a world_ref when the world grid holds the event): the Burgundian night capture (November 1443), the French captures (1542, 1543), the powder explosion (1554), the
+  sieges of 1684 and 1794–1795, the 1807 powder explosion, the German entry (2 August 1914), the air raids of the First World War, the January 1919 revolt,
+  the German entry (10 May 1940), the synagogue destroyed (1941–1943), the 1942 strike and executions only where the event is in the city, the deportations from the city's stations, the liberation, the V-3 shells, the
+  1985–1986 bomb attacks in the city, the 2009 union protests, the EU farm protests.
+- International congresses and games held in the city are IN (the European Councils of 1980–2005 as meetings, the Eurovision contests of 1962, 1966, 1973 and 1984, the
+  European Capital of Culture years 1995 and 2007, the Small States Games).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre963` | the Roman road crossing and the watchtower on the Fish Market, Gallo-Roman finds in the city, the Merovingian graves, the Weimerskirch church, the first mentions before Siegfried | 25 | ~8 |
+| `963_1683` | Siegfried's castle, St Michael's (987), Altmünster (1083), the first and later walls, the charter of freedom (1244), the Grund hospice (1309), the Schueberfouer (1340), the Jewish community, the Burgundian capture, the first ducal palace and town hall, the 1554 explosion, Mansfeld's palace, the Jesuit college (1603) and church (1613–1621), Our Lady the Consoler (1624, 1666), the Spanish bastions and casemates (1644), the 1683 bombardment | 45 | ~90 |
+| `1684_1866` | the siege, Vauban's works, Louis XIV's visit (1687), the Austrian forts and casemates, the 1795 surrender, Napoleon's visit (1804), the Prussian garrison, the theatre, the Congregation, the newspapers, gas light, the first railway and station (1859), the Passerelle (1861), the State Museum's origins, Goethe (1792) and Turner | 45 | ~90 |
+| `1867_1944` | the fortress pulled down, the parks, the horse and electric trams, the synagogue (1894), the Adolphe Bridge (1903), the Cercle, the station (1912), the 1920 merger of the suburbs, the ARBED house (1922), the Gëlle Fra (1923), Radio Luxembourg (1933), the German occupations, Villa Pauly, the liberation, the American headquarters | 45 | ~140 |
+| `1945_present` | the American cemetery and Patton's grave, the ECSC (1952), the Kirchberg plan, the Red Bridge (1966), the Court of Justice, the Grand Theatre (1964), the last old trams (1964), the UNESCO listing (1994), the Philharmonie (2005), MUDAM (2006), the banks, the new tram (2017), free public transport (2020), the Pfaffenthal lift and funicular, the 2020s | 45 | ~160 |
+
+Expected cards are a guide, not a target. This is a thin city: do not fill it with events of the country.
+
+### Brussels (2026-12-24)
+
+Area: the Brussels-Capital Region, all 19 communes (the Pentagon with the Grand-Place, the Coudenberg, the Sablon and the Marolles, Laeken, Haren, Schaerbeek,
+Molenbeek, Anderlecht, Forest, Saint-Gilles, Ixelles, Uccle, Etterbeek, Evere, Jette, Koekelberg, the Woluwes, the Heysel) plus Tervuren (the palace, the park, the
+Africa Museum) and the Waterloo battlefield (Waterloo with Wellington's headquarters, Mont-Saint-Jean, Hougoumont, La Haye Sainte, the Lion's Mound). Zaventem airport, Vilvoorde, Halle, Leuven,
+Mechelen, Ligny and Quatre Bras are OUT; the 2016 attack is one card for the Maelbeek station, which may name the airport.
+Region: western_europe.
+
+- Dates: the founding by Charles of Lower Lorraine (979) is traditional: `disputed`. Brabant's year began at Easter to 1575: convert January–April dates. The Gregorian
+  calendar came in December 1582. Edge events: Henry I's charter (June 1229) in `1229_1530`; the court's move under Mary of Hungary (1531) in `1531_1794`; the second French
+  occupation (July 1794) in `1531_1794`; the annexation (October 1795) in `1795_1829`; the Waterloo campaign in `1795_1829`; the opera riot and the September Days (1830) in
+  `1830_1913`; the German entry (August 1914) in `1914_1957`; the Expo (April 1958) in `1958_present`.
+- The OUT rule covers each court and government seated in the city: the dukes of Brabant and Burgundy, the Habsburg court and the Governors-General (1531–1794), the United Kingdom of the
+  Netherlands when it sat there (1815–1830), Belgium (from 1830), the Flemish and French communities, and the EU and NATO (acts for the members): laws, accessions, wars elsewhere, dynastic events, elections.
+  Their palaces, the arrival of a seat, and acts about the city are IN. The city council, the nine nations and the lineages, the communes and the Brussels-Capital Region (from 1989) as the area's own government are IN.
+  Congo: decisions for the colony are OUT; the colonial exhibitions, statues and museum in the area are IN.
+- Main stage (IN as cards; a world_ref when the world grid holds the event): the craft risings (1303–1306, 1360, 1421), Everard t'Serclaes (1356, 1388), the 1370 burning of Jews, the
+  abdication of Charles V (1555), the nobles' petition (1566), Egmont and Horn (1568), the Calvinist republic (1577–1585), the bombardment (1695), Anneessens (1719), the Coudenberg fire (1731), the siege of 1746, the Brabant Revolution in
+  the city (1789–1790), the battle of Waterloo (1815), the September Days (1830), Leopold I's oath (1831, unsure: list), the 1902 suffrage shootings, the German occupations, Edith Cavell (1915), the November 1918 soldiers' council, the 1942 round-ups in the Marolles, the
+  liberation (September 1944), the royal question (1950), the language marches (1961–1962), the Innovation fire (1967), the Heysel disaster (1985), the White March (1996), the Jewish Museum shooting (2014), the lockdown
+  (2015) and the attacks (2016), the 2023 shooting of Swedish supporters.
+- International congresses, fairs and games held in the area are IN (the congresses of 1874 and 1890 as meetings, the Solvay Conferences from 1911, the Expos of 1897, 1910, 1935 and 1958, the 1920 Olympics only for events in the area, EU and NATO summits that have
+  a city side).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1229` | the Neolithic camp at Boitsfort, the Roman villas (Jette, Laeken, Anderlecht), the Merovingian graves, the castle on the island, St Géry, the chapter of St Gudula (1047), St Nicholas, the first port and market, the Coudenberg castle, St John's hospital, the first wall, Forest Abbey (about 1105), the Waterloo area's first mentions, La Cambre Abbey (1201) | 30 | ~40 |
+| `1229_1530` | the charters, the collegiate church, the beguinage (about 1245), the craft risings, the second wall (1357–1383), the Cloth Hall, the 1370 burnings, the Town Hall (1402–1455), the Coudenberg palace and hall, Rogier van der Weyden, the 1421 constitution, the guild houses, the Ommegang, Notre-Dame du Sablon, the plague, the 1488–1489 revolt, the tapestry trade, the Augustinian martyrs (1523) | 45 | ~110 |
+| `1531_1794` | the court, the Willebroek canal (1561), the abdication, Egmont and Horn, the Calvinist republic, Bruegel, the archdukes, the Jesuits, Manneken Pis (1619), Fort Monterey, the bombardment and the new Grand-Place, La Monnaie (1700), Anneessens, the palace fire, the 1746 siege, the Place Royale and the Park, the Theresian Academy, the lace and coach trades, the Brabant Revolution, the French | 45 | ~190 |
+| `1795_1829` | the Department capital, the convents closed, the walls and boulevards (1810–), the museum, Napoleon's visits, the Allied entry (1814), the Richmond ball, Waterloo, the wounded in the city, the Lion's Mound (1826), the new Monnaie (1819), the gas light (1819), the Charleroi canal, the Botanical Garden, Jacques-Louis David's exile | 45 | ~100 |
+| `1830_1913` | the riot and the September Days, the Free University (1834), the first railway (1835), the Saint-Hubert Galleries (1847), the Leopold Quarter, the Senne covered (1867–1871), the cholera, the Law Courts (1883), the Stock Exchange, the trams, the Cinquantenaire, Horta and Art Nouveau, Marx's Manifesto years, the Verlaine shooting (1873), the 1897 and 1910 Expos, the Africa Museum, the Tour de France stages as firsts, Anderlecht (1908), the People's House | 45 | ~270 |
+| `1914_1957` | the occupation, Max, Cavell, the Free Press, the 1921 annexations, the Palace of Fine Arts (1928), the garden suburbs, the Solvay Conferences, the 1935 Expo and Heysel, the INR building, the 1940 entry, the deportations, the Gestapo building attack (1943), the liberation, the royal question, the North–South link (1952), the first Atomium work | 45 | ~200 |
+| `1958_present` | Expo 58, the EEC and Berlaymont, NATO at Evere (1967), the Innovation fire, Brusselization and the Marolles battle (1969), the metro (1976), the language law disputes, Heysel (1985), the Region (1989), the Parliament buildings, the Eurostar, the White March, King Baudouin's wake (1993), the Grand-Place listing (1998), the comics walls, the attacks, the pedestrian zone (2015), Good Move, Kanal | 45 | ~270 |
+
+Expected cards are a guide, not a target.
+
+### Zurich (2026-12-24)
+
+Area: the city as it is today, all twelve districts (the Altstadt with the Lindenhof, Grossmünster, Fraumünster, St Peter and the Niederdorf, Enge, Wiedikon, Aussersihl, Industriequartier, Hottingen, Fluntern, Riesbach,
+Wipkingen, Altstetten, Oerlikon, Schwamendingen, Witikon, the Uetliberg slope) plus Zurich airport at Kloten. Winterthur, Uster, Kappel, Küsnacht, Rüschlikon, Dübendorf and the lake shore outside the city are OUT.
+Region: western_europe.
+
+- Dates: Protestant Zurich took the Gregorian calendar in January 1701: give the year as the sources do, and check late December dates. The martyrdom of Felix and Regula is legend: card the cult's first
+  record, not the martyrdom. Pile dwellings have tree-ring dates: use them. Edge events: the Zähringen line ends and the city becomes imperial (1218) in `1218_1518`; Zwingli starts at the
+  Grossmünster (1 January 1519) in `1519_1797`; the old order falls (February–March 1798) and the French enter (April 1798) in `1798_1892`; the first incorporation (1 January 1893) in
+  `1893_1945`; the American bombing (4 March 1945) in `1893_1945`; Churchill's speech (September 1946) in `1946_present`.
+- The OUT rule: Zurich was a city-state to 1798. Its council, guilds, city laws and Reformation mandates are IN; its territorial purchases, wars fought elsewhere (Kappel, Näfels, Villmergen), its rule of the countryside and the
+  Confederation's Diets are OUT. The Canton of Zurich (from 1803), the Confederation when Zurich was the presiding canton, and the federal state are OUT for acts that are not about the city.
+  Federal institutions seated in the city (ETH, the National Museum, the National Bank's office) are IN as foundings and buildings.
+- Main stage (IN as cards; a world_ref when the world grid holds the event): Brun's guild revolution (1336), the pogrom (1349), the Night of Murder (1350), the oath with the Confederates (1351), the sieges of 1351–1354, the battle of St Jakob an der
+  Sihl (1443) and the siege of 1444, Hans Waldmann (1489), the sausage affair (1522), the disputations (1523), the images removed (1524), Felix Manz (1527), the two battles of Zurich (1799), the
+  bombardment of 1802, the Züriputsch (1839), the Tonhalle riot (1871), the Italian riot (1896), the general strikes (1912, 1918), the November 1917 riot, the 1932 plumbers' strike clash, the 1945 bombing, the Globus riot (1968), the opera
+  house riots (1980), the needle park (1987–1992) and Letten (1995), the El Al attack at Kloten (1969), the Crossair and Swissair events at the airport, FIFA arrests (2015), the Credit Suisse takeover (2023, unsure: list).
+- International congresses, fairs and games held in the area are IN (the Peace of Zurich (1859), the 1883 and 1939 national exhibitions, the 1893 Socialist congress, the 1897 first mathematicians' congress, the 1954 World Cup
+  and 2008 European Championship matches, the 2024 road cycling world championships).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1218` | the lake dwellings (Kleiner Hafner, Alpenquai, Opéra), the Celtic Lindenhof, the Uetliberg grave, Roman Turicum and its customs post, the late Roman fort, the Alemannic graves, the Fraumünster (853), the Pfalz, the Grossmünster (about 1100), the first mention as a town (929), the Zähringen, Arnold of Brescia, the city as a market and mint | 30 | ~50 |
+| `1218_1518` | the free city, the friars, the first town hall and wall, the Manesse manuscript, the fires (1280, 1313), Brun, the pogrom, the Night of Murder, the oath, the guild houses, the plague, the Water Church, St Jakob, Waldmann, the 1504 shooting festival, the first printing | 45 | ~90 |
+| `1519_1797` | Zwingli, the disputations, the Anabaptists, the Froschauer Bible, the Carolinum, Bullinger, the refugees of Locarno (1555) and the silk trade, the witch trials, the Schanzen works (1642), the Town Hall (1698), the orphanage, the Zunfthaus zur Meisen, the societies, Gessner, Bodmer, Lavater, the NZZ (1780), the botanical garden, the plague (1611), Goethe's visits, Leu's bank (1755) | 45 | ~140 |
+| `1798_1892` | the French and the battles, the 1802 bombardment, the walls pulled down (1833), the university (1833), the Züriputsch, Büchner, Escher Wyss, the first steamer (1835), the first railway (1847), ETH (1855), Credit Suisse (1856), Wagner's exile, the main station (1871), the Bahnhofstrasse, the typhoid epidemic (1884), the quays (1887), the first women graduates, the trams (1882), the opera house (1891), the stock exchange, the 1883 exhibition | 45 | ~190 |
+| `1893_1945` | the incorporations (1893, 1934), the National Museum (1898), the Tonhalle, the Kunsthaus (1910), Einstein, Lenin, Dada (1916), Joyce, FCZ and Grasshoppers, the strikes, Red Zurich and its housing, the Sechseläuten bonfire, the zoo (1929), the Schauspielhaus exiles, the Hallenstadion (1939), the Landi (1939), the war-time blackouts and bombings | 45 | ~210 |
+| `1946_present` | Churchill, Kloten (1948) and its disasters, the tram and the lost U-Bahn votes (1962, 1973), the Globus riot, the 1980 movement, the Rote Fabrik, the S-Bahn (1990), the needle park, the Sihlcity and Zürich West, the Prime Tower (2011), Street Parade (1992), the UBS merger (1998), Swissair's grounding (2001), the crash landings, the Durchmesserlinie (2014), the Kunsthaus extension (2021) and the Bührle dispute, the stadium votes, Credit Suisse | 45 | ~230 |
+
+Expected cards are a guide, not a target.
+
+### Düsseldorf (2026-12-24)
+
+Area: the city as it is today, all its districts (the Altstadt with St Lambertus and the castle tower, the Karlstadt, the Königsallee and Hofgarten, Pempelfort, Golzheim, Oberkassel, Bilk, Flingern, Gerresheim with its
+abbey, Benrath with its palace, Kaiserswerth with the imperial palace, Oberbilk, Reisholz, Lohausen with the airport, the Medienhafen). Neuss, Duisburg, Ratingen, Erkrath and the Neanderthal find site, Cologne and Krefeld are OUT.
+Region: western_europe.
+
+- Dates: the first mention ("Dusseldorp") is in a document of 1135 to 1159: approximate. Catholic Berg took the Gregorian calendar in November 1583. Edge events: the battle of Worringen (June 1288; outside the area: OUT) and the town
+  rights (14 August 1288) in `1288_1805`; Berg passes to France and Murat enters (March 1806) in `1806_1918`; the November 1918 council in `1806_1918`; the Spartacist seizure (January 1919) in `1919_1945`; the American entry (17 April
+  1945) in `1919_1945`; the state capital decision (1946) in `1946_present`.
+- The OUT rule covers each court and government seated in the city: the counts and dukes of Berg and Jülich-Cleves-Berg, the Palatine electors (Johann Wilhelm's court to 1716), the Grand Duchy of Berg (1806–1813), the Prussian
+  Regierungsbezirk and the Rhine province's diet, the state of North Rhine-Westphalia (from 1946): laws, dynastic events, wars elsewhere, state elections. Their palaces, collections, monuments, the arrival of a seat, and acts about the
+  city are IN. A court wedding with a public feast in the city (1585) is IN.
+- Kaiserswerth before 1929 is IN as a place of the area; its imperial acts for the Empire are OUT, but the abduction of Henry IV (1062) and the sieges are IN.
+- Main stage (IN as cards; a world_ref when the world grid holds the event): the abduction of Henry IV (1062), the sieges of Kaiserswerth (1688–1689, 1702), the bombardment of 1758, the French capture (1795), Napoleon's visit (1811), the 1848–1849 unrest and
+  barricades, the Spartacist months (1919), the Kapp days (1920), the French occupation (1921–1925), Schlageter's execution (1923), the separatist Bloody Sunday (1923), Peter Kürten's murders and arrest (1929–1930), Hitler at the Industry
+  Club (1932), the book burning (1933), November 1938, the Degenerate Music exhibition (1938), the deportations from Derendorf (1941–), the air raids (1942–1943), Aktion Rheinland (April 1945), the hunger protests (1947), the Majdanek trial (1975–1981), the
+  1987 or later RAF events only where they took place in the city (Detlev Rohwedder, 1991, in Oberkassel), the airport fire (1996), the Wehrhahn bombing (2000), the synagogue arson (2000), the Mannesmann trial (2004).
+- Fairs, congresses and games held in the city are IN (the exhibitions of 1852, 1880, 1902, GeSoLei 1926, Schaffendes Volk 1937, drupa from 1951, the 2011 Eurovision contest, the 2017 Tour de France start, the 2023 Invictus Games,
+  the World Cup 1974 and European Championship matches).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1288` | prehistoric finds inside the city, Germanic Rhine settlements, Suitbert's monastery at Kaiserswerth (about 695), the Gerresheim convent (about 870), the 1062 abduction, Barbarossa's palace (1184), Bilk's first mention, the first mention of the village, the Rhine toll, Gerresheim's basilica (1236) | 30 | ~30 |
+| `1288_1805` | the town rights, the collegiate church, the town extensions (1384, 1394), the castle, the Black Mother of God, the Town Hall (1573), the 1585 wedding, the Counter-Reformation orders, the 1634 powder tower explosion, the first post and flying bridge, Jan Wellem's gallery, opera, lamps and statue, the sieges, Benrath palace, the Hofgarten (1769), the Karlstadt, the Art Academy (1773), Goethe at Pempelfort, the French occupation, the walls razed, the Königsallee, Heine's birth (1797) | 45 | ~130 |
+| `1806_1918` | the Grand Duchy's capital, Napoleon's visit, the gallery lost to Munich, Prussia, the painting school, Mendelssohn and the music festivals, the carnival, the first railway (1838), Fliedner's deaconesses at Kaiserswerth (1836), Schumann (1850–1854), the Malkasten, the steel tube works, Henkel (1878), the Persil launch (1907), the Rhine bridges (1870, 1898), the main station (1891), the exhibitions, the theatre, the zeppelins, Fortuna (1895), the incorporations of 1908–1909 | 45 | ~190 |
+| `1919_1945` | the Spartacists, the French occupation, Schlageter, the separatists, Kürten, the Wilhelm-Marx-Haus (1924), GeSoLei, the planetarium, the airport (1927), the 1929 incorporations, Klee's dismissal, the Nazi takeover, Schaffendes Volk, the 1938 events, the deportations, the raids, the resistance and the capture | 45 | ~130 |
+| `1946_present` | the state capital, the denazification and hunger protests, the banks and trade fairs, the Beuys and ZERO years, Kraftwerk and Kling Klang, Beuys's dismissal (1972), the Dreischeibenhaus (1960), the Schauspielhaus (1970), the bridge family, the Japanese community, the U-Bahn (1981, 1988), the Rhine Tower (1982), the new Landtag (1988), the Rhine embankment tunnel (1993), the airport fire, Gehry's buildings, the arena, the Wehrhahn line (2016), Kö-Bogen, COVID-19 | 45 | ~250 |
+
+Expected cards are a guide, not a target.
+
+### Stockholm (2026-12-24)
+
+Area: Stockholm municipality (Gamla stan with the palace and Storkyrkan, Riddarholmen, Norrmalm, Östermalm, Södermalm, Kungsholmen, Djurgården, Vasastan, the southern and western suburbs with Skogskyrkogården, Vällingby and Kista, Bromma airport) plus Solna
+(Karolinska, Ulriksdal, Haga, Råsunda, Friends Arena) and Ekerö (Drottningholm, Birka on Björkö, Hovgården on Adelsö). Sigtuna with Arlanda, Uppsala, Södertälje, Nacka with Stäket, Lidingö, Vaxholm, Sundbyberg and Gripsholm are OUT.
+Region: western_europe.
+
+- Dates: Sweden used the Julian calendar to 1700, its own calendar in 1700–1712, the Julian calendar again to February 1753, then the Gregorian: convert only when the year changes. The founding story (the floating log, the
+  revenge for Sigtuna) is legend: leave it out. Birka's dates (about 750 to 975) are approximate. The Käpplinge murders (1389) are `disputed`. Edge events: the first written mentions (1252) in `1252_1520`; the
+  Bloodbath (November 1520) in `1252_1520`; Gustav Vasa's siege (1521–1523) in `1521_1717`; Charles XII's death (1718; outside: OUT) and the 1719 events in `1718_1849`; the 1848 March riots in `1718_1849`; the end of the war (May 1945) in
+  `1850_1945`.
+- The OUT rule covers the crown, the council, the Estates and the Riksdag, the union kings and regents, and the government: accessions, coronations, national laws, wars elsewhere, royal weddings and births, elections. The palaces, a new seat in the city, city laws
+  and royal events with a city stage (the palace fire, an assassination, a riot at a funeral) are IN. The Nobel Prizes each year are OUT; the first ceremony, the foundation and firsts of the event are IN.
+- Main stage (IN as cards; a world_ref when the world grid holds the event): Ansgar at Birka (829–831, 852), the sieges of the city (1389–1395, 1434–1436, 1471 Brunkeberg, 1501–1502, 1517–1520), the Bloodbath, Gustav Vasa's entry (1523), the iconoclast riot (1524), the Storkyrkan
+  debates, the Vasa sinking (1628), the palace fire (1697), the plague (1710), the Dalecarlian march (1743), the executions of 1756, the coup of 1772, the shooting of Gustav III (1792), Ankarström, the coup of 1809, the killing of Axel von Fersen (1810), the
+  Crusenstolpe riots (1838), the March riots (1848), the 1909 general strike in the city, the Courtyard crisis (1914), the 1917 hunger riots, the Kreuger crash (1932), the Soviet bombs on Eriksdal (1944), the Easter riots (1948, 1951), the elm battle (1971), the Norrmalmstorg robbery (1973), the embassy siege (1975), Palme's murder (1986), Anna Lindh's murder (2003), the 2010 bombing, the Husby riots (2013), the lorry attack (2017), the school strike
+  (2018), the Koran burnings (2023).
+- International congresses, fairs and games held in the area are IN (the 1866, 1897, 1909 and 1930 exhibitions, the 1912 Olympics, the 1956 equestrian Olympics, the 1958 final, the 1917 socialist conference, the 1950 peace appeal, the 1967 Russell Tribunal, the 1972 UN
+  conference, the 1984–1986 and 2019 security talks, Eurovision 1975, 2000, 2016).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1252` | the island's land rise, the Stone Age sites inside the area, the Bronze Age cairns, the Iron Age hillforts, Helgö in Ekerö, Birka's trade town, garrison and graves, Hovgården and the Adelsö rune stone, Ansgar, Adam of Bremen, the Sigtuna raid (1187; OUT), Bromma and Solna round churches | 30 | ~35 |
+| `1252_1520` | Birger Jarl's town, the Klara convent, the Greyfriars on Riddarholmen, Storkyrkan (1279, 1306), the castle Tre Kronor, the Magnus Eriksson town law, the Black Death, the great fires, the Käpplinge murders, the Hanseatic holding, Engelbrekt, Brunkeberg, St George and the Dragon (1489), the first printed book (1483), the end of the German half of the council (1471), the sieges, the Bloodbath | 45 | ~100 |
+| `1521_1717` | the siege and entry, the Reformation, the Vädersolstavlan (1535), the executions, the convents closed, the 1625 fire, the Vasa, the city governor (1634), the street plan and the ore suburbs, the capital's status, the House of Nobility, the Bank of Sweden (1668), Drottningholm (1662–), the witch trials (1676), the navy yard, Katarina church (1695) and the 1723 fire (next era), the palace fire, the plague | 45 | ~170 |
+| `1718_1849` | the Russian threat (1719), the palace rebuilt (1754), the 1723, 1751 and 1759 fires, the Academy of Sciences (1739), the observatory (1753), the coup, the Royal Opera (1782), Drottningholm's theatre (1766), Bellman, the masquerade, Fersen, the Karolinska Institute (1810), the first steamers, Djurgården, the cholera (1834), Slussen (1850 is next era), the Aftonbladet riots, Jenny Lind, the 1848 riots | 45 | ~190 |
+| `1850_1945` | Nils Ericson's Slussen, gas light, the waterworks (1861), the railways and Central Station (1871), the Lindhagen plan (1866), the National Museum, Ericsson, Nobel's Heleneborg explosion (1864), the telephone tower, Skansen (1891), the Katarina lift, Gröna Lund, the 1897 fair, the Nobel Prize, the Olympics, AIK and Djurgården, City Hall (1923), the Concert Hall, the 1930 fair, Skogskyrkogården, the Western Bridge (1935), Bromma airport, the war years | 45 | ~270 |
+| `1946_present` | the metro (1950), Vällingby (1954), the Hötorget towers, the Klara clearance, the Vasa raised (1961), right-hand traffic in the city (1967), the elm battle, Sergels torg, the 1970s crimes, ABBA, Palme, the Globe (1989), the Vasa Museum (1990), the UNESCO listings, the Million Programme suburbs, the congestion charge (2006–2007), Citybanan (2017), the new Karolinska, the new Slussen, the attacks, COVID-19, the gang shootings, the 2020s venues | 45 | ~270 |
+
+Expected cards are a guide, not a target.
+
+### Munich (2026-12-24)
+
+Area: the city as it is today, all 25 districts (the Altstadt with the Marienplatz, Frauenkirche and Residenz, the Lehel, Maxvorstadt, Schwabing, the English Garden, Au, Haidhausen, Giesing with Stadelheim, Sendling, the Theresienwiese, Nymphenburg, Pasing with Blutenburg,
+Oberföhring, Riem, the Olympic Park, Fröttmaning, Allach) plus the town of Dachau (the palace, the artists' colony, the camp) and Oberschleissheim (the palaces, the airfield). Freising, the present airport, Fürstenfeldbruck, Garching, Starnberg, Pullach, Grünwald and Putzbrunn
+are OUT.
+Region: western_europe.
+
+- Dates: Catholic Bavaria took the Gregorian calendar in October 1583. Edge events: the Augsburg ruling on the market and bridge (14 June 1158) in `1158_1505`; the primogeniture law (1506; OUT as an act for the duchy) and the reunited capital in `1506_1805`;
+  the kingdom proclaimed (1 January 1806) in `1806_1918`; the revolution (7–8 November 1918) in `1806_1918`; Eisner's murder (February 1919) in `1919_1945`; the liberation of Dachau (29 April) and the American entry (30 April 1945) in `1919_1945`;
+  the Dachau trials (from November 1945) by year.
+- The OUT rule covers each court and government seated in the city: the dukes, electors and kings of Bavaria, the emperor Ludwig IV when he sat there, the Bavarian state (from 1918), the Nazi Party's leadership (acts for the party or Reich): laws, accessions,
+  dynastic weddings, wars elsewhere, elections. Their palaces, museums, squares, monuments, city laws, and events with a city stage are IN. The Reinheitsgebot (1516) was issued at Ingolstadt: OUT.
+  Dachau camp: its founding, structure, prisoner groups, subcamp events inside the area, executions, epidemics, liberation, trials and memorial are IN; orders for the whole camp system are OUT. Dachau and other atrocity scenes must be sober: no comic scene about victims.
+- Main stage (IN as cards; a world_ref when the world grid holds the event): the pogroms (1285, 1349), the burgher risings (1385, 1397–1403), the Swedish occupation (1632), the plague (1634), the Austrian occupations (1705, 1742–1744), the Sendling massacre (25 December 1705), the
+  Treaty of Nymphenburg (1741), Mozart's Idomeneo (1781), the French (1800), Lola Montez and the 1848 events, the beer riots (1844, 1888), the 1918 revolution, the Soviet Republic and its fall (1919), the putsch (1923) and trial (1924), Hitler's early
+  meetings in the city (1919–1920), the Dachau camp (1933), the Röhm arrests at Stadelheim (1934), the Degenerate Art show (1937), the main synagogue pulled down (June 1938), the Munich Agreement (1938), the November 1938 speech, Elser's bomb (1939), the deportations (1941–),
+  the White Rose (1943), the air raids, the Freedom Action (April 1945), the air disaster (1958), the bomber crash (1960), the Schwabing riots (1962), the 1970 arson and airport attack, the Olympic attack (1972; the last act was at Fürstenfeldbruck), the
+  Oktoberfest bomb (1980), the refugees' welcome (2015), the 2016 shooting, the NSU trial (2013–2018), the 2024 shooting at the Israeli consulate, the 2025 car attack.
+- International congresses, fairs and games held in the area are IN (the 1854 and 1908 exhibitions, the 1960 Eucharistic Congress, the 1972 Olympics, the 1974 final, Euro 1988, 2006, 2020 and 2024 matches, the Security Conference as its founding and city events).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1158` | the Bronze Age hoards and graves, the Celtic and Roman farms inside the city, the Bavarian row graves (Aubing, Sendling, Giesing), the first mentions of Pasing (763), Schwabing and Sendling (782), Oberföhring and its bridge, Dachau (805), Schäftlarn's 'Munichen' monks, Schleissheim (775) | 30 | ~30 |
+| `1158_1505` | the bridge and market, the 1180 ruling, the wall, the Wittelsbach seat (1255), the Alter Hof, St Peter, the Isar gate and the second wall, the Heilig-Geist hospital, the pogroms, the fire (1327), the salt monopoly (1332), the risings, the plague, the Old Town Hall (1470–), the Frauenkirche (1468–1494), Erasmus Grasser, the first printing (1482), the brewers' rules (1487), the Passion and Schäffler dances (legend: check) | 45 | ~90 |
+| `1506_1805` | the Residenz, the Antiquarium, the Hofbräuhaus (1589), St Michael (1583–1597), the Jesuit college, the 1568 wedding feast, the witch burnings (1600), Gustavus Adolphus, the Marian column (1638), the opera, Theatinerkirche, Nymphenburg and its porcelain, Schleissheim, the Asam church, Dachau palace, the Cuvilliés Theatre (1753), the Academy of Sciences (1759), Rumford and the English Garden (1789), the walls opened (Karlstor 1791), the first Protestant citizen (1801) | 45 | ~190 |
+| `1806_1918` | the kingdom's buildings, the Oktoberfest (1810), the National Theatre (1818, fire 1823), the Glyptothek and Alte Pinakothek, the university moves (1826), the Ludwigstrasse, Bavaria (1850), the railway (1839), Lola Montez, the Glaspalast, cholera (1854, 1873) and Pettenkofer's sewers, Wagner premieres, the tram, the New Town Hall, the Jugendstil and Secession, the Blue Rider, the Deutsches Museum, 1860 München and FC Bayern, BMW, Hellabrunn, Lenin and Kandinsky in Schwabing, the revolution | 45 | ~290 |
+| `1919_1945` | Eisner, the Soviet Republic, the early Nazi Party, the putsch, the Brown House, the Glaspalast fire (1931), Thomas Mann's exile, Dachau, the House of German Art, the synagogue, the Agreement, Elser, Riem airport (1939), the White Rose, the bombings, the forced labour, the liberation | 45 | ~190 |
+| `1946_present` | the rebuilding, Radio Free Europe, the air disaster, the Schwabing riots, the U-Bahn and S-Bahn (1971–1972), the pedestrian zone, the Olympics, the BMW tower, the Oktoberfest attack, the Gasteig, the Pinakothek der Moderne, the new synagogue (2006), the Riem fair, the Allianz Arena, Bayern's titles, the tower vote (2004), the second S-Bahn tunnel, the NS Documentation Centre (2015), the attacks, COVID-19 at Webasto (Stockdorf: OUT), the 2020s | 45 | ~290 |
+
+Expected cards are a guide, not a target. The capital of Bavaria and of the Nazi movement: the world grid holds many of the national events.
+
+### Dublin (2026-12-24)
+
+Area: County Dublin as decided: Dublin city (the Castle, Christ Church, St Patrick's, Trinity, the Liberties, the quays, Phoenix Park, Glasnevin, Kilmainham, Clontarf, Ballymun, Docklands), Dún Laoghaire–Rathdown (Kingstown, Dalkey, Booterstown, Sandyford), Fingal (Swords, Howth,
+Lusk, Malahide, Balbriggan, Skerries, the airport, Lambay) and South Dublin (Tallaght, Lucan, Clondalkin, Rathfarnham). Bray, Maynooth, Leixlip, Celbridge, Naas, Tara and Drogheda are OUT.
+Region: western_europe.
+
+- Dates: Ireland used the Julian calendar to September 1752 with the year from 25 March: give the modern year. Irish annals before about 1013 are often one or more years early: use the corrected year. Tradition only (St Patrick's visit in 448): leave it out or `disputed`. Edge events:
+  the longphort (841) in `841_1169`; the capture by Strongbow and Diarmait (September 1170) in `1170_1648`; the battle of Rathmines and Cromwell's landing (August 1649) in `1649_1800`; the Union in force (1 January 1801) in
+  `1801_1912`; the Lockout (August 1913) in `1913_1922`; the Four Courts and O'Connell Street fighting (June–July 1922) in `1913_1922`; the Free State in force (6 December 1922; OUT as a national act, unsure: list).
+- The OUT rule covers the Norse kings of Dublin outside the town, the Lordship and Kingdom of Ireland's government in the Castle (lord lieutenants, acts for Ireland), the Irish Parliament (to 1800), the Dublin Castle administration (to 1922), Dáil and government (from 1922), and the
+  archbishops' acts for the province: laws, elections, accessions, campaigns elsewhere, treaties. The buildings, the corporation and guilds, acts about the city (the Wide Streets Commission), and events with a city stage are IN. The first Dáil's meeting at the Mansion House (1919) is IN.
+- Main stage (IN as cards; a world_ref when the world grid holds the event): the Viking expulsion (902) and return (917), the sacks (944, 980–981, 1000), Clontarf (1014), Strongbow's capture (1170) and the 1171 siege, Henry II's winter (1171–1172), Black Monday (1209, tradition), Bruce's
+  approach (1317), Simnel's crowning (1487), Silken Thomas's siege (1534), the martyrs, the powder explosion (1597), the 1641 plot, Rathmines (1649), James II's parliament and William's entry (1689–1690), the Volunteers at College Green (1779), the 1798 arrests and executions, Emmet's rising (1803), George IV's
+  visit (1821), the Clontarf meeting ban (1843), the 1848–1849 and 1867 events in the county (Tallaght), the Phoenix Park murders (1882), the Playboy riots (1907), the Lockout, the Church Street collapse (1913), Howth and Bachelor's Walk (1914), the Rising and executions (1916), Ashe's funeral
+  (1917), the sinking of the RMS Leinster (1918), Bloody Sunday (1920), the Custom House (1921), the Castle handover (1922), Collins's funeral (1922), O'Higgins's murder (1927), the Eucharistic Congress (1932), the 1941 bombings, the Pillar blown up (1966), the embassy burned (1972), the bombings (1972–1974), the
+  papal mass (1979), Stardust (1981), Guerin (1996), the 2006 and 2023 riots.
+- International congresses and games held in the area are IN (the 1853, 1865 and 1907 exhibitions, the Tailteann Games (1924), the Eurovision contests held in the city, the 2003 Special Olympics, EU councils held at the Castle, the 1998 Tour de France start).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre841` | the Mesolithic middens (Howth, Dalkey Island, Sutton), the Neolithic tombs of the hills, Bronze Age gold and graves, Drumanagh and the Roman finds, the Liffey fish traps, Ath Cliath and Dubhlinn, Lusk, Swords, Finglas, Tallaght (769–774) and the Céli Dé, Clondalkin, Glasnevin, the first Viking raid on Lambay (795) and Howth (821) | 30 | ~50 |
+| `841_1169` | the longphort, Olaf and Ivar, the Kilmainham graves, the expulsion and return, Wood Quay's plots, Sitric's coins (about 997), the sacks, Clontarf, Christ Church (about 1030), the bishops, the wall, St Mary's Abbey (1139), All Hallows (1166), the Thingmote, the slave trade, the Synod seat (1152) | 45 | ~80 |
+| `1170_1648` | the charters, St Thomas's, St Patrick's (1191, 1220), the Castle (1204), the mayor (1229), the bridge, the friaries, the water supply (1244), Bruce, the Black Death, the 1320 university, Simnel, Silken Thomas, the dissolution, the relics burned (1538), Archbishop O'Hurley (1584), Trinity (1592), the 1597 explosion, the custom house, the first theatre (1637), the 1641 plot, the siege of 1646–1647 | 45 | ~150 |
+| `1649_1800` | Cromwell, the Royal Hospital (1680), Phoenix Park (1662), Smock Alley (1662), the quays and bridges, the Huguenots, Marsh's Library (1707), the Linen Hall, Parliament House (1729), Dr Steevens' and the Rotunda (1745), Swift, the Messiah (1742), Guinness (1759), the Wide Streets Commission (1757), Leinster House, Gandon's Custom House and Four Courts, the canals, the Royal Dublin Society, the frost (1740), the Volunteers, the 1798 arrests, the Union votes (unsure: list) | 45 | ~220 |
+| `1801_1912` | Emmet, Nelson's Pillar (1809), the GPO (1818), Kingstown harbour, the Bottle Riot (1822), the zoo (1831), the first railway (1834), Glasnevin cemetery (1832), the cholera, the Catholic University (1854), the National Gallery (1864), the Vartry water (1868), the 1853 and 1865 fairs, the trams, the GAA at Croke Park, the Phoenix Park murders, the National Library and Museum (1890), Bloomsday (1904), the Abbey (1904), the 1907 crown jewels theft, the Marconi and Volta cinema (1909) | 45 | ~270 |
+| `1913_1922` | the Lockout, Church Street, the Citizen Army and Volunteers, Howth, the war hospitals, the Rising day by day, the executions, the 1918 flu, the Leinster, the first Dáil, the Squad's killings, Bloody Sunday, Kevin Barry (1920), the Custom House, the truce, the handover, the Four Courts, the executions of November 1922 | 45 | ~130 |
+| `1923_present` | the Civil War's last acts in the county, 2RN radio (1926), the Gate (1928), the new suburbs (Marino, Crumlin, Cabra), the Congress, the airport (1940), the bombs, Busáras (1953), the Theatre and Film festivals, Ballymun (1966–2004), the Pillar, Wood Quay (1978), DART (1984), the Millennium (1988), Temple Bar, the IFSC, Croke Park rebuilt, the Spire (2003), Luas (2004), the Port Tunnel, the Beckett Bridge (2009), the 2011 royal visit, the docklands firms, Portrane and Regina Coeli homes, the 2023 riot, the 2020s | 45 | ~290 |
+
+Expected cards are a guide, not a target.
+
+### Córdoba (2026-12-24)
+
+Area: the municipality of Córdoba in Andalusia (the Mosque–Cathedral, the Alcázar, the Roman bridge and the Calahorra, the Judería, the Axerquía, the Roman temple, Cercadilla, Medina Azahara, Medina Alzahira and the caliphal suburbs, the Sierra hermitages, Alcolea with its bridge, Santa María de Trassierra,
+El Higuerón, Cerro Muriano's part of the municipality, the airport). Montilla, Lucena, Almodóvar del Río, Adamuz, Cabra, Seville, Granada and Córdoba in Argentina are OUT.
+Region: western_europe. Also grep the west_asia and north_africa cells: al-Andalus events may be there. Grep "Córdoba", "Cordoba", "Cordova", "Corduba" and "Qurtuba".
+
+- Dates: Claudius Marcellus's founding (169 or 152 BCE) is `disputed`. Convert Hijri dates per policy.md: a Hijri year that covers two CE years with no month is approximate. Castilian documents use the Spanish Era (minus 38) to 1383: convert. Gregorian calendar from October 1582.
+  Edge events: Mughith's capture (autumn 711) in `711_1030`; the caliphate abolished (November 1031) in `1031_1235`; the Castilian capture (June 1236) in `1236_1807`; the French sack (June 1808) in `1808_present`.
+- The OUT rule covers each court seated in the city: the Roman governors of Baetica, the governors of al-Andalus (from 716), the Umayyad emirs and caliphs, al-Mansur (campaigns elsewhere are OUT), the Almohad court of 1162, the Catholic Monarchs' stays during the Granada war, and the province (from 1833):
+  accessions, campaigns, embassies about other lands, laws. The rulers' works in the city (the mosque's enlargements, Medina Azahara, libraries, pavements, the mint), embassies received at Medina Azahara as city scenes, riots, sieges and the persecution or execution of people in the city are IN. The taifa of the
+  Jahwarids is a city government: IN.
+- Persons: card a birth or death in the city only for persons whom the city is known for (Seneca, Lucan, Ibn Hazm, Averroes, Maimonides, Góngora, Manolete); a scholar's book is a card only when written in the city with a sourced year.
+- Main stage (IN as cards; a world_ref when the world grid holds the event): the Roman civil-war siege and Caesar's sack (45 BCE), Agila's defeat (550), Leovigild's capture (572), the capture of 711, the battle of al-Musara (756), the revolt of the Suburb (818), Ziryab (822), the martyrs (850–859), the Viking alarm only if in the city, the
+  caliphate proclaimed (929; mosque of Córdoba), Medina Azahara (936), the embassies (949, 956), the bells of Santiago (997), the 1009 revolution and the sack (1010–1013), the taifa, the Sevillan capture (1070), the Almoravids (1091), the 1121 revolt, Alfonso VII's entry (1146), the
+  Almohads (1148), Averroes's exile (1195), the capture of 1236, the siege of 1368, the 1391 pogrom, the 1473 massacre, the Inquisition (1482) and Lucero's burnings, the 1506 riot, Columbus's audiences (1486), the 1652 bread riot, the plagues, the sack of 1808, Gómez's Carlist raid (1836), the battle of
+  Alcolea (1868), the 1919 strikes, the July 1936 coup in the city and its shootings, the 1937–1939 bombings, the 1979 Communist mayor, the 1996 police murders, the 2025 fire in the Mosque–Cathedral.
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre711` | the Bronze Age and Tartessian hill settlement (Colina de los Quemados), Corduba's founding, the winter quarters, the siege and sack, Colonia Patricia, the walls and forum, the bridge, the theatre, the temple, the aqueducts, the amphitheatre, the Senecas and Lucan, Cercadilla (about 293–305), Hosius, the early martyrs, St Vincent's church, the Visigoths and Byzantines, Theodemir's palace | 30 | ~50 |
+| `711_1030` | the capture, the capital, the bridge repaired (719), Abd al-Rahman I, the Great Mosque and its enlargements, Rusafa, the Suburb revolt, Ziryab, the mint, the martyrs, the caliphate, Medina Azahara, the embassies, the library, Abulcasis, the astronomers and poets, Medina Alzahira, the bells, the revolution and sack, the last caliphs | 45 | ~130 |
+| `1031_1235` | the Jahwarids, Wallada and Ibn Zaydun, Ibn Hazm, the Sevillan capture, the Almoravids, al-Ghafiqi, the burning of al-Ghazali's books (1109), Averroes, Maimonides, the 1121 revolt, the 1146 entry, the Almohad capital plan, the Calahorra, the last Muslim rulers | 45 | ~50 |
+| `1236_1807` | the capture and the mosque made cathedral, the parish churches, the fuero, the synagogue (1315), the Alcázar (1328), the 1368 siege, the pogroms, the Inquisition, the cathedral nave (1523–1607), the royal stables, the Puerta del Puente, Góngora, the Corredera (1683), the plagues (1649), the 1652 riot, the Triunfo columns, the leather trade, the Mercy convent, the academies, the earthquake of 1755 | 45 | ~150 |
+| `1808_present` | the sack and occupation, the convents closed, the 1836 raid, the railways (1859, 1868), Alcolea, the Gran Capitán, Julio Romero de Torres, Manolete, the excavation of Medina Azahara (1911), the patio contest (1921), the war, the housing estates, the UNESCO listings (1984, 1994, 2012, 2018), the university (1972), Anguita, the AVE (1992), the new bridges, the Archaeological Museum, the 2010 floods, the 2016 culture bid (2011), the 2025 fire | 45 | ~200 |
+
+Expected cards are a guide, not a target. The world grid holds many caliphal events; the city cards are the buildings, the riots, the sieges and the scholars.
