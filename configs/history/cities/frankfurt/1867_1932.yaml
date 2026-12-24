@@ -1,0 +1,946 @@
+# City: Frankfurt x 1867 to 1932 (local government and unrest, infrastructure, science, religion, arts, economy, society). DRAFT 2026-12-24.
+# Area: today's city, with Höchst, Griesheim, Fechenheim, Schwanheim, Bergen-Enkheim and the City Forest.
+# Rules: cities.md, then policy.md. Grouped by theme, in date order inside each theme.
+# World-grid events -> world_refs. Dates: memory pass + web check (searches: see report; no unauthorised book copies).
+# Main sources: ISG Stadtchronik Frankfurt (city archive chronicle), Frankfurt am Main und seine Bauten (1886), de.wikipedia.org.
+# A work -> first public appearance; a building -> opening; a phase -> its start.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1869, peg: ship, confidence: high, source: "de.WP: Geschichte von Frankfurt am Main",
+     event: "Frankfurt and the Prussian state divide the old Free City's property in a treaty, the Rezess",
+     place: "Römer",
+     scene: "At the Römer a SHIP splits its cargo of old Free City property, half for Prussia and half for Frankfurt."}
+  - {year: 1873, peg: comb, confidence: high, source: "de.WP: Frankfurter Bierkrawall",
+     event: "Beer riot: crowds wreck breweries over a price rise, and soldiers shoot into the people",
+     place: "the breweries of the old town",
+     scene: "A giant COMB rakes the windows out of the old-town breweries because the beer price rose."}
+  - {year: 1880, peg: vase, confidence: high, source: "de.WP: Alte Oper",
+     event: "Johannes Miquel takes office as mayor",
+     place: "Römer",
+     scene: "A tall VASE moves into the mayor's chair at the Römer, with Johannes Miquel inside it."}
+  - {year: 1881, peg: foot, confidence: medium, source: "Friedländer, Kriminal-Prozesse (search)",
+     event: "Anarchists try to blow up the police headquarters",
+     place: "police headquarters",
+     scene: "A bare FOOT kicks a bomb at the door of the Frankfurt police headquarters."}
+  - {year: 1885, peg: waffle, confidence: medium, source: "Bebel; Friedländer on the Rumpff case (search)",
+     event: "Anarchist attack: police councillor Rumpff is stabbed to death at his front door",
+     place: "Rumpff's house",
+     scene: "A hot WAFFLE iron falls beside police councillor Rumpff as a killer stabs him at his own door."}
+  - {year: 1885, peg: waffle, confidence: medium, source: "Stadtlexikon Wiesbaden: Hergenhahn (search)",
+     event: "Police break up the funeral of the Social Democrat Hugo Hiller at the main cemetery",
+     place: "Hauptfriedhof",
+     scene: "Police sabres chop a WAFFLE to crumbs over Hugo Hiller's open grave at the Hauptfriedhof."}
+  - {year: 1889, peg: fob, confidence: high, source: "ISG Stadtchronik Frankfurt 1889",
+     event: "The new Palace of Justice is ready for the courts",
+     place: "Justice quarter, near the Zeil",
+     scene: "A judge pins his watch FOB on the wall and opens the first case in the new Palace of Justice."}
+  - {year: 1890, peg: bees, confidence: high, source: "ISG Stadtchronik Frankfurt 1890",
+     event: "The city council elects Franz Adickes mayor after Miquel leaves to be finance minister",
+     place: "Haus Limpurg, Römer",
+     scene: "BEES in the council chamber drop their votes in the box and elect Franz Adickes."}
+  - {year: 1902, peg: sun, confidence: high, source: "ISG Stadtchronik Frankfurt 1902",
+     event: "The new City Hall behind the Römer has its topping-out feast",
+     place: "New City Hall",
+     scene: "The SUN sits as the topping-out wreath on the roof frame of the new City Hall."}
+  - {year: 1908, peg: sofa, confidence: high, source: "ISG Stadtchronik Frankfurt 1908",
+     event: "Germany's first juvenile court sits in Frankfurt",
+     place: "Seilerstraße",
+     scene: "A boy sinks into a soft SOFA in Seilerstraße as Germany's first juvenile court hears his case."}
+  - {year: 1910, peg: dice, confidence: high, source: "ISG Stadtchronik Frankfurt 1910",
+     event: "A mass rally on the Hundswiese demands an end to the Prussian three-class vote",
+     place: "Hundswiese",
+     scene: "Three unequal DICE roll over the Hundswiese, and the crowd throws them out as an unfair three-class vote."}
+  - {year: 1912, peg: tongue, confidence: high, source: "ISG Stadtchronik Frankfurt 1927",
+     event: "Georg Voigt follows Adickes as mayor",
+     place: "Römer",
+     scene: "A long TONGUE reads out the oath at the Römer for the new mayor, Georg Voigt."}
+  - {year: 1914, peg: tower, confidence: high, source: "ISG Stadtchronik Frankfurt 1914",
+     event: "A Frankfurt court gives Rosa Luxemburg a year in prison for her anti-war speeches",
+     place: "Frankfurt criminal court",
+     scene: "The judge locks Rosa Luxemburg's anti-war speech in a TOWER for one year."}
+  - {year: 1917, peg: dog, confidence: high, source: "ISG Stadtchronik Frankfurt 1917",
+     event: "The first large air raid on Frankfurt kills four people",
+     place: "city centre",
+     scene: "A DOG howls in the city centre as the first bombs of the war fall on Frankfurt."}
+  - {year: 1918, peg: dove, confidence: high, source: "ISG Stadtchronik Frankfurt 1918",
+     event: "An August morning air raid with fire bombs kills sixteen people",
+     place: "Frankfurt",
+     scene: "A burning DOVE drops from an August morning sky, and sixteen people die where the fire bombs land."}
+  - {year: 1918, peg: dove, confidence: high, source: "ISG Stadtchronik Frankfurt 1918",
+     event: "The city council recognises the Workers' and Soldiers' Council as the highest power in the city",
+     place: "Haus Limpurg, Römer",
+     scene: "A DOVE in a red armband takes the top seat at Haus Limpurg, and the councillors bow to it."}
+  - {year: 1918, peg: dove, confidence: high, source: "ISG Stadtchronik Frankfurt 1918",
+     event: "French troops march into Höchst, which becomes part of the Mainz bridgehead",
+     place: "Höchst barracks",
+     scene: "A DOVE flees its nest in the Höchst barracks as French soldiers march in."}
+  - {year: 1919, peg: tuba, confidence: high, source: "ISG Stadtchronik Frankfurt 1919",
+     event: "Hunger riot: a crowd storms the Börneplatz police post, frees prisoners and loots shops",
+     place: "Börneplatz; Hammelsgasse prison",
+     scene: "A TUBA rams the Börneplatz police post open, and the hungry crowd storms through."}
+  - {year: 1920, peg: nose, confidence: high, source: "ISG Stadtchronik Frankfurt 1920",
+     event: "Workers answer the Kapp Putsch with a general strike and disarm the security police",
+     place: "Bismarck monument, Gallusanlage",
+     scene: "A red NOSE sniffs out police rifles near the Bismarck monument, and workers pull them away."}
+  - {year: 1920, peg: nose, confidence: high, source: "ISG Stadtchronik Frankfurt 1920",
+     event: "French troops occupy Frankfurt for six weeks in answer to the German army's march into the Ruhr",
+     place: "Römer; main post office; Hauptwache",
+     scene: "A huge French NOSE pushes through the Römer door and stays for six weeks."}
+  - {year: 1920, peg: nose, confidence: high, source: "ISG Stadtchronik Frankfurt 1920",
+     event: "French occupation soldiers shoot into the crowd at the Hauptwache; at least eight people die",
+     place: "Hauptwache",
+     scene: "A soldier's NOSE twitches at the Hauptwache, his gun fires, and people in the crowd fall."}
+  - {year: 1922, peg: nun, confidence: high, source: "ISG Stadtchronik Frankfurt 1922",
+     event: "The Frankfurt SA is founded after a Hermann Esser speech in the old town",
+     place: "Kompostellhof",
+     scene: "A NUN in the Kompostellhof watches brown-shirted men sign up for the first Frankfurt SA."}
+  - {year: 1922, peg: nun, confidence: high, source: "ISG Stadtchronik Frankfurt 1922",
+     event: "Sixty thousand people protest on the Opernplatz at the murder of Walther Rathenau",
+     place: "Opernplatz",
+     scene: "A NUN lowers a flag on the Opernplatz while sixty thousand people protest at Rathenau's murder."}
+  - {year: 1923, peg: gnome, confidence: high, source: "ISG Stadtchronik Frankfurt 1923",
+     event: "The republic marks seventy-five years since the National Assembly with a feast in St Paul's Church",
+     place: "Paulskirche",
+     scene: "A GNOME lights seventy-five candles in the Paulskirche for the first National Assembly."}
+  - {year: 1924, peg: hanger, confidence: high, source: "ISG Stadtchronik Frankfurt 1924",
+     event: "Ludwig Landmann is elected mayor",
+     place: "Römer",
+     scene: "The council hangs the mayor's chain on a HANGER, and Ludwig Landmann steps into it."}
+  - {year: 1925, peg: nail, confidence: high, source: "ISG Stadtchronik Frankfurt 1925",
+     event: "Police break up a Nazi march at the Hauptwache after a Gregor Strasser speech",
+     place: "Börse; Hauptwache",
+     scene: "A policeman drives a NAIL through the boot of a Nazi march at the Hauptwache, and it stops."}
+  - {year: 1927, peg: ink, confidence: high, source: "ISG Stadtchronik Frankfurt 1927",
+     event: "Goebbels speaks at the first Nazi mass meeting in Frankfurt",
+     place: "Volksbildungsheim",
+     scene: "Black INK pours from Goebbels' mouth over the first Nazi mass meeting in the Volksbildungsheim."}
+  - {year: 1929, peg: knob, confidence: high, source: "ISG Stadtchronik Frankfurt 1929",
+     event: "The League against Imperialism holds its second world congress",
+     place: "Zoo society house",
+     scene: "Delegates from the colonies pull the KNOB off an empire's door at the Zoo society house congress."}
+  - {year: 1929, peg: knob, confidence: high, source: "ISG Stadtchronik Frankfurt 1929",
+     event: "The last French troops leave Höchst",
+     place: "Höchst barracks",
+     scene: "A French soldier turns the KNOB of the Höchst barracks for the last time and gives back the key."}
+  - {year: 1930, peg: mouse, confidence: high, source: "ISG Stadtchronik Frankfurt 1930",
+     event: "Hitler speaks to seventeen thousand people in the Festhalle",
+     place: "Festhalle",
+     scene: "A MOUSE squeaks under the stage, and Hitler shouts over it to a full Festhalle."}
+  - {year: 1931, peg: moth, confidence: high, source: "ISG Stadtchronik Frankfurt 1931",
+     event: "A Nazi throws a hand grenade into the Roxy cinema against the film All Quiet on the Western Front",
+     place: "Roxy-Palast, Große Friedberger Straße",
+     scene: "A MOTH leaves the Roxy film beam just before a Nazi's grenade explodes in the foyer."}
+  - {year: 1932, peg: moon, confidence: high, source: "ISG Stadtchronik Frankfurt 1932",
+     event: "The Iron Front gathers thirty-five thousand people against the Nazis",
+     place: "Festhalle grounds",
+     scene: "An iron MOON rises over the Festhalle grounds and calls thirty-five thousand people against the Nazis."}
+  - {year: 1932, peg: moon, confidence: high, source: "ISG Stadtchronik Frankfurt 1932",
+     event: "The League of Nations arts and letters committee meets in Frankfurt with Paul Valéry",
+     place: "New City Hall, Bürgersaal",
+     scene: "A paper MOON hangs in the Bürgersaal while Paul Valéry and the League committee talk about Goethe."}
+  # science
+  - {year: 1867, peg: jockey, confidence: high, source: "de.WP: Geschichte von Frankfurt am Main",
+     event: "Work starts on the city's sewers",
+     place: "Frankfurt streets",
+     scene: "A JOCKEY rides his horse into a deep new trench, where men start to lay the first modern sewer."}
+  - {year: 1869, peg: ship, confidence: high, source: "de.WP: Eiserner Steg",
+     event: "The Eiserner Steg opens as an iron footbridge paid for by the citizens",
+     place: "Eiserner Steg",
+     scene: "An iron SHIP turns sideways across the Main, and people walk over it on the new Eiserner Steg."}
+  - {year: 1872, peg: coin, confidence: high, source: "de.WP: Straßenbahn Frankfurt am Main",
+     event: "The first horse tram line runs, from Schönhof to the Hauptwache",
+     place: "Schönhof, Bockenheim; Hauptwache",
+     scene: "A passenger pays with a big COIN and rides the first horse tram to the Hauptwache."}
+  - {year: 1873, peg: comb, confidence: high, source: "Frankfurt und seine Bauten (UB)",
+     event: "Spring water from the Vogelsberg hills reaches the city",
+     place: "Friedberger Landstraße",
+     scene: "A COMB parts a mountain stream, and Vogelsberg spring water runs down into Frankfurt."}
+  - {year: 1873, peg: comb, confidence: high, source: "Frankfurt und seine Bauten (UB)",
+     event: "The Bebra railway reaches Frankfurt by way of Sachsenhausen",
+     place: "Sachsenhausen station",
+     scene: "A steam engine rolls over the teeth of a COMB from Hanau into Sachsenhausen."}
+  - {year: 1874, peg: car, confidence: high, source: "de.WP: Untermainbrücke",
+     event: "The Untermainbrücke opens as the second road bridge over the Main",
+     place: "Untermainbrücke",
+     scene: "The first CAR in a toy parade crosses the new Untermainbrücke to Sachsenhausen."}
+  - {year: 1874, peg: car, confidence: high, source: "Frankfurt und seine Bauten (UB)",
+     event: "The railway to Kronberg opens",
+     place: "Rödelheim; line to Kronberg",
+     scene: "A railway CAR climbs from Rödelheim to the Taunus hills on the new Kronberg line."}
+  - {year: 1875, peg: eagle, confidence: high, source: "Frankfurt und seine Bauten (UB)",
+     event: "The Clementine children's hospital is completed",
+     place: "Bornheimer Landwehrweg",
+     scene: "An EAGLE carries a sick child up to a bed in the new Clementine hospital."}
+  - {year: 1878, peg: cave, confidence: high, source: "de.WP: Ignatz-Bubis-Brücke",
+     event: "The Obermainbrücke is completed",
+     place: "Obermainbrücke",
+     scene: "Water arches out of a CAVE and hardens into the new Obermainbrücke over the Main."}
+  - {year: 1881, peg: foot, confidence: high, source: "de.WP: Geschichte von Frankfurt am Main",
+     event: "The telephone network starts",
+     place: "Frankfurt",
+     scene: "A FOOT kicks a bell in Frankfurt, and the first telephone subscribers pick up."}
+  - {year: 1881, peg: foot, confidence: high, source: "de.WP: Straßenbahn Frankfurt am Main",
+     event: "Siemens shows an electric railway at the patent exhibition",
+     place: "exhibition grounds by the Palmengarten",
+     scene: "A bare FOOT touches a live rail beside the Palmengarten, and Siemens' small electric train moves."}
+  - {year: 1882, peg: oven, confidence: high, source: "Frankfurt und seine Bauten (UB)",
+     event: "A railway with a new Main bridge links Goldstein, Niederrad and Griesheim",
+     place: "Main bridge at Niederrad",
+     scene: "An OVEN on wheels steams over the new Main bridge from Niederrad to Griesheim."}
+  - {year: 1883, peg: foam, confidence: medium, source: "Cüno and Gutzmer study (search)",
+     event: "Work starts to canalise the Main from Frankfurt to the Rhine",
+     place: "Main below Frankfurt",
+     scene: "White FOAM boils up where men drive the first weir posts into the Main."}
+  - {year: 1883, peg: foam, confidence: medium, source: "industriepark-hoechst.com",
+     event: "The Höchst dye works start to make medicines and sell Kairin against fever",
+     place: "Höchst",
+     scene: "White FOAM rises in a Höchst dye vat and cools into the works' first fever medicine."}
+  - {year: 1884, peg: fairy, confidence: high, source: "de.WP: Straßenbahn Frankfurt am Main",
+     event: "An electric tram with its own power station runs from Sachsenhausen towards Offenbach",
+     place: "Alte Brücke; Oberrad",
+     scene: "A FAIRY taps a tram with her wand at the Alte Brücke, and it glides off without a horse."}
+  - {year: 1885, peg: waffle, confidence: high, source: "Frankfurt und seine Bauten (UB)",
+     event: "Groundwater works in the City Forest start to supply the city",
+     place: "Stadtwald",
+     scene: "A WAFFLE in the City Forest soaks up groundwater, and pumps squeeze it out for Frankfurt."}
+  - {year: 1886, peg: fish, confidence: medium, source: "EconBiz text on the Main canal (search)",
+     event: "The canalised Main opens, and Rhine ships reach Frankfurt",
+     place: "Main; Westhafen",
+     scene: "A Rhine FISH swims up through the new locks and brings big ships to Frankfurt."}
+  - {year: 1887, peg: fox, confidence: medium, source: "Stadtentwässerung Frankfurt (search)",
+     event: "The Niederrad sewage works start, called the first mechanical large plant on the continent",
+     place: "Niederrad",
+     scene: "A FOX sieves the city's dirty water through four basins at the new Niederrad works."}
+  - {year: 1888, peg: fife, confidence: high, source: "de.WP: Frankfurt (Main) Hauptbahnhof",
+     event: "The Central Station opens and replaces the old west stations",
+     place: "Hauptbahnhof",
+     scene: "A FIFE blows the first departure under the three iron halls of the new Hauptbahnhof."}
+  - {year: 1888, peg: fife, confidence: high, source: "de.WP: Geschichte der Straßenbahn",
+     event: "A steam tram starts to run to Eschersheim",
+     place: "Eschersheimer Landstraße",
+     scene: "A FIFE whistles steam as the first tram engine puffs out to Eschersheim."}
+  - {year: 1889, peg: fob, confidence: high, source: "ISG Stadtchronik Frankfurt 1889",
+     event: "The Waldbahn opens through the City Forest to Neu-Isenburg and Schwanheim",
+     place: "Stadtwald; Schwanheim",
+     scene: "A watch FOB swings from the Waldbahn engine as it steams through the City Forest to Schwanheim."}
+  - {year: 1890, peg: bees, confidence: high, source: "ISG Stadtchronik Frankfurt 1890",
+     event: "Louise von Rothschild founds the Carolinum, a public dental clinic",
+     place: "Carolinum",
+     scene: "BEES drill a bad tooth for free in Louise von Rothschild's new clinic, the Carolinum."}
+  - {year: 1891, peg: boot, confidence: high, source: "ISG Stadtchronik Frankfurt 1891",
+     event: "Three-phase current from Lauffen, a hundred miles away, reaches the Frankfurt exhibition",
+     place: "exhibition grounds near the Hauptbahnhof",
+     scene: "A BOOT stands on a wire from Lauffen, and its sole sparks a thousand lamps in Frankfurt."}
+  - {year: 1891, peg: boot, confidence: high, source: "de.WP: Friedensbrücke",
+     event: "The old Main-Neckar rail bridge reopens as a road bridge, the Wilhelmsbrücke",
+     place: "Wilhelmsbrücke, now Friedensbrücke",
+     scene: "A BOOT kicks the rails off the old train bridge and walks across the new Wilhelmsbrücke."}
+  - {year: 1893, peg: palm, confidence: high, source: "ISG Stadtchronik Frankfurt 1893",
+     event: "The Association of German Electrical Engineers, the VDE, takes its seat in Frankfurt",
+     place: "Frankfurt",
+     scene: "Electrical engineers wire up a PALM in Frankfurt and sit under it as their new VDE."}
+  - {year: 1894, peg: bear, confidence: medium, source: "VDE history: Umspannwerk Ost (search)",
+     event: "The city's own power station starts to supply current",
+     place: "Gutleutstraße",
+     scene: "A BEAR turns a wheel in Gutleutstraße and sends the city's own current down the wires."}
+  - {year: 1894, peg: bear, confidence: high, source: "de.WP: Paul Ehrlich",
+     event: "The Höchst works bring Behring's diphtheria serum to market",
+     place: "Höchst",
+     scene: "A BEAR in the Höchst works bottles serum that saves children from diphtheria."}
+  - {year: 1895, peg: bell, confidence: high, source: "ISG Stadtchronik Frankfurt 1895",
+     event: "Carl von Noorden opens Europe's first diabetes clinic",
+     place: "Schifferstraße, Sachsenhausen",
+     scene: "A BELL made of sugar melts at the door as von Noorden opens his diabetes clinic."}
+  - {year: 1899, peg: pipe, confidence: high, source: "de.WP: Straßenbahn Frankfurt am Main",
+     event: "The first electric line of the city tramway runs from the Palmengarten to Bornheim",
+     place: "Palmengarten; Sachsenhausen; Bornheim",
+     scene: "A PIPE on a tram roof sucks current from the wire and pulls passengers to Bornheim."}
+  - {year: 1899, peg: pipe, confidence: high, source: "ISG Stadtchronik Frankfurt 1899",
+     event: "Paul Ehrlich opens the Institute for Experimental Therapy",
+     place: "Sandhofstraße",
+     scene: "Paul Ehrlich blows blue dye through a PIPE into cells at his new institute."}
+  - {year: 1901, peg: soda, confidence: high, source: "de.WP: Frankfurt (Main) Hauptbahnhof",
+     event: "The Ostend-Vienna Express breaks through the buffer into the station dining room",
+     place: "Hauptbahnhof",
+     scene: "The Ostend-Vienna Express crashes into the station dining room and knocks over a glass of SODA."}
+  - {year: 1904, peg: sewer, confidence: high, source: "de.WP: Straßenbahn Frankfurt am Main",
+     event: "The last horse tram runs",
+     place: "Frankfurt",
+     scene: "The last tram horse trots past an open SEWER and goes home to its stable for good."}
+  - {year: 1905, peg: seal, confidence: medium, source: "industriepark-hoechst.com",
+     event: "The Höchst works develop the local anaesthetic Novocain",
+     place: "Höchst",
+     scene: "A SEAL gets a needle of new Novocain in Höchst and feels nothing as it loses a tooth."}
+  - {year: 1906, peg: sushi, confidence: high, source: "ISG Stadtchronik Frankfurt 1906",
+     event: "The Georg-Speyer-Haus opens for Ehrlich's research on chemical cures",
+     place: "Sandhofstraße",
+     scene: "Paul Ehrlich picks dyes like SUSHI from a tray in the new Georg-Speyer-Haus."}
+  - {year: 1908, peg: sofa, confidence: high, source: "de.WP: Paul Ehrlich",
+     event: "Paul Ehrlich wins the Nobel Prize in medicine",
+     place: "Institute for Experimental Therapy",
+     scene: "Paul Ehrlich falls back on his cigar-filled SOFA when the Nobel Prize telegram arrives."}
+  - {year: 1909, peg: soap, confidence: high, source: "ISG Stadtchronik Frankfurt 1909",
+     event: "Count Zeppelin lands an airship in Frankfurt for the first time",
+     place: "Rebstock",
+     scene: "A silver bar of SOAP as long as a street floats down at the Rebstock with Count Zeppelin aboard."}
+  - {year: 1910, peg: dice, confidence: high, source: "ISG Stadtchronik Frankfurt 1910",
+     event: "The electric Taunus railway starts, from Heddernheim to Homburg",
+     place: "Heddernheim",
+     scene: "DICE roll on tram wheels from Heddernheim to the foot of the Taunus at Homburg."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "ISG Stadtchronik Frankfurt 1911",
+     event: "A second spring-water main, from Inheiden, starts to supply Frankfurt",
+     place: "Frankfurt waterworks",
+     scene: "A blue TATTOO of a pipe runs from Inheiden to Frankfurt and starts to drip fresh water."}
+  - {year: 1912, peg: tongue, confidence: high, source: "ISG Stadtchronik Frankfurt 1912",
+     event: "The biplane Gelber Hund takes off on Germany's first official airmail flight",
+     place: "Euler airfield, Niederrad",
+     scene: "A TONGUE licks a stamp, and the biplane Gelber Hund flies the letter off to Darmstadt."}
+  - {year: 1912, peg: tongue, confidence: high, source: "de.WP: Eiserner Steg",
+     event: "The Eiserner Steg is rebuilt in its present form",
+     place: "Eiserner Steg",
+     scene: "A TONGUE of new steel stretches over the Main and takes the place of the first Eiserner Steg."}
+  - {year: 1913, peg: tomb, confidence: high, source: "ISG Stadtchronik Frankfurt 1913",
+     event: "The new East Station opens and the old one closes",
+     place: "Ostbahnhof",
+     scene: "A train rolls out of a TOMB, the shut old East Station, into the bright new one."}
+  - {year: 1914, peg: tower, confidence: high, source: "ISG Stadtchronik Frankfurt 1914",
+     event: "The medieval bridge closes, and a wooden emergency bridge takes its traffic",
+     place: "Alte Brücke",
+     scene: "The guard TOWER drops its gate on the Alte Brücke and sends everyone to a wooden bridge."}
+  - {year: 1914, peg: tower, confidence: high, source: "ISG Stadtchronik Frankfurt 1914",
+     event: "The Jewish community hospital opens in Gagernstraße",
+     place: "Gagernstraße, Ostend",
+     scene: "Doctors light a lamp in a white TOWER as the Jewish hospital opens in Gagernstraße."}
+  - {year: 1914, peg: tower, confidence: high, source: "de.WP: Frankfurt-Höchst",
+     event: "The Jugendstil station building at Höchst opens",
+     place: "Höchst station",
+     scene: "A clock TOWER grows Jugendstil leaves and rings the first train into Höchst station."}
+  - {year: 1917, peg: dog, confidence: high, source: "ISG Stadtchronik Frankfurt 1917",
+     event: "Albert Einstein lectures on relativity at the Physical Society",
+     place: "Physikalischer Verein",
+     scene: "Einstein tells the Physical Society why a running DOG's watch goes slow."}
+  - {year: 1923, peg: gnome, confidence: medium, source: "industriepark-hoechst.com",
+     event: "The Höchst works start to sell insulin",
+     place: "Höchst",
+     scene: "A GNOME in Höchst fills the first vials of insulin for diabetics."}
+  - {year: 1924, peg: hanger, confidence: high, source: "de.WP: Frankfurt (Main) Hauptbahnhof",
+     event: "The Central Station gets two outer halls",
+     place: "Hauptbahnhof",
+     scene: "A giant HANGER stretches its two arms and holds up new halls on both sides of the Hauptbahnhof."}
+  - {year: 1926, peg: nacho, confidence: high, source: "ISG Stadtchronik Frankfurt 1926",
+     event: "The New Old Bridge opens over the Main",
+     place: "Alte Brücke",
+     scene: "A crisp NACHO bends into arches over the Main, and the crowd crosses the New Old Bridge."}
+  - {year: 1926, peg: nacho, confidence: high, source: "ISG Stadtchronik Frankfurt 1926",
+     event: "The Rebstock becomes the city's central airport",
+     place: "Rebstock",
+     scene: "A NACHO lands point first at the Rebstock, and Mayor Landmann opens the central airport."}
+  - {year: 1926, peg: nacho, confidence: high, source: "ISG Stadtchronik Frankfurt 1926",
+     event: "The HaFraBa society is founded to plan a motorway through Frankfurt",
+     place: "Frankfurt",
+     scene: "A NACHO rolls melted cheese in one long straight road from Hamburg past Frankfurt to Basel."}
+  - {year: 1929, peg: knob, confidence: medium, source: "en.WP: Opel RAK.1 (search)",
+     event: "Fritz von Opel flies a rocket plane at the Rebstock",
+     place: "Rebstock",
+     scene: "Fritz von Opel turns a KNOB, sixteen rockets fire, and his plane jumps over the Rebstock."}
+  - {year: 1930, peg: mouse, confidence: high, source: "ISG Stadtchronik Frankfurt 1930",
+     event: "The first traffic light in Frankfurt goes into service",
+     place: "Kaiserstraße and Neue Mainzer Straße",
+     scene: "A MOUSE waits at red in Kaiserstraße, then runs on green under Frankfurt's first traffic light."}
+  - {year: 1931, peg: moth, confidence: high, source: "ISG Stadtchronik Frankfurt 1931",
+     event: "The Griesheim lock and dam go into service",
+     place: "Griesheim",
+     scene: "A MOTH as wide as the Main shuts its wings at Griesheim and dams the river."}
+  # religion
+  - {year: 1876, peg: cage, confidence: high, source: "Frankfurt und seine Bauten (UB)",
+     event: "St Joseph's Church in Bornheim is completed",
+     place: "Berger Straße, Bornheim",
+     scene: "A carpenter opens a CAGE of scaffolding and lets St Joseph's Church stand free in Bornheim."}
+  - {year: 1877, peg: cake, confidence: high, source: "de.WP: Kaiserdom St. Bartholomäus",
+     event: "The cathedral tower is at last completed, to the old medieval plan",
+     place: "Kaiserdom",
+     scene: "A baker sets the top tier on a stone CAKE, and the cathedral tower is complete at last."}
+  - {year: 1878, peg: cave, confidence: high, source: "de.WP: Kaiserdom St. Bartholomäus",
+     event: "The cathedral reopens after the fire and the repairs",
+     place: "Kaiserdom",
+     scene: "The burnt cathedral, dark as a CAVE for years, opens its doors, and light and people pour in."}
+  - {year: 1881, peg: foot, confidence: high, source: "Frankfurt und seine Bauten (UB)",
+     event: "The new Dreikönigskirche is completed on the Sachsenhausen bank",
+     place: "Dreikönigskirche, Sachsenhausen",
+     scene: "Three kings each lift a FOOT over the step of the new Dreikönigskirche."}
+  - {year: 1882, peg: oven, confidence: high, source: "Frankfurt und seine Bauten (UB)",
+     event: "The Börneplatz Synagogue is completed",
+     place: "Börneplatz",
+     scene: "A Sabbath loaf rises in an OVEN on Börneplatz and lifts the dome of the new synagogue."}
+  - {year: 1895, peg: bell, confidence: high, source: "ISG Stadtchronik Frankfurt 1920",
+     event: "The new St Peter's Church opens",
+     place: "Peterskirche",
+     scene: "A BELL swings for the first time in the tower of the new Peterskirche."}
+  - {year: 1905, peg: seal, confidence: high, source: "de.WP: Frankfurt-Höchst",
+     event: "The Jewish community of Höchst builds a synagogue",
+     place: "Höchst market",
+     scene: "A SEAL lays the last stone of the Höchst synagogue beside the present market square."}
+  - {year: 1907, peg: ski, confidence: high, source: "ISG Stadtchronik Frankfurt 1907",
+     event: "The Orthodox synagogue on the Friedberger Anlage opens",
+     place: "Friedberger Anlage",
+     scene: "A worshipper leans his SKI on the wall and enters the great new synagogue on the Friedberger Anlage."}
+  - {year: 1910, peg: dice, confidence: high, source: "ISG Stadtchronik Frankfurt 1910",
+     event: "The Westend Synagogue opens for the liberal Jewish community",
+     place: "Westend Synagogue",
+     scene: "DICE stack into a blue dome, and the liberal community walks into the new Westend Synagogue."}
+  - {year: 1920, peg: nose, confidence: high, source: "ISG Stadtchronik Frankfurt 1920",
+     event: "Franz Rosenzweig opens the Free Jewish House of Learning",
+     place: "Freies Jüdisches Lehrhaus",
+     scene: "Franz Rosenzweig puts his NOSE in a Hebrew book and opens the Lehrhaus to all adults."}
+  # arts
+  - {year: 1867, peg: jockey, confidence: high, source: "Frankfurt und seine Bauten (UB)",
+     event: "The city's collection of antiquities opens to the public in the Saalhof",
+     place: "Saalhof",
+     scene: "A JOCKEY gallops into the Saalhof with an old helmet and hands it to the city's new public collection."}
+  - {year: 1871, peg: cat, confidence: high, source: "de.WP: Palmengarten Frankfurt",
+     event: "The Palmengarten opens around the plants of the Duke of Nassau",
+     place: "Palmengarten",
+     scene: "A CAT climbs a duke's palm tree and watches the first visitors enter the Palmengarten."}
+  - {year: 1876, peg: cage, confidence: high, source: "de.WP: Zoo Frankfurt",
+     event: "The Zoo society house is completed",
+     place: "Zoo society house",
+     scene: "A singer bows from a golden CAGE in the ballroom of the new Zoo society house."}
+  - {year: 1877, peg: cake, confidence: high, source: "ISG Stadtchronik Frankfurt 1902",
+     event: "A monument to the writer Ludwig Börne is unveiled",
+     place: "Bockenheimer Anlage",
+     scene: "The guests cut a cloth like icing off a CAKE and unveil the monument of Ludwig Börne."}
+  - {year: 1878, peg: cave, confidence: high, source: "Frankfurt und seine Bauten (UB)",
+     event: "The Städel moves to its new building on the Sachsenhausen bank",
+     place: "Städel, Schaumainkai",
+     scene: "Painters carry their pictures out of a dark CAVE and hang them in the new Städel on the Main."}
+  - {year: 1878, peg: cave, confidence: high, source: "ISG Stadtchronik Frankfurt 1903",
+     event: "The Historical Museum opens",
+     place: "Historical Museum",
+     scene: "A knight in armour walks out of a CAVE and takes his stand in the new Historical Museum."}
+  - {year: 1878, peg: cave, confidence: medium, source: "en.WP: Hoch Conservatory (search)",
+     event: "Dr. Hoch's Conservatory opens with Clara Schumann as a piano teacher",
+     place: "Saalhof",
+     scene: "Clara Schumann's scales echo in a CAVE as Dr. Hoch's Conservatory starts its first lessons."}
+  - {year: 1880, peg: vase, confidence: high, source: "de.WP: Alte Oper",
+     event: "The Opera House opens with Mozart's Don Giovanni",
+     place: "Alte Oper",
+     scene: "A stone VASE cracks on the new Opera stage, and Don Giovanni climbs out to sing."}
+  - {year: 1888, peg: fife, confidence: high, source: "ISG Stadtchronik Frankfurt 1913",
+     event: "The Rothschild family's public library opens",
+     place: "Rothschild Library",
+     scene: "A reader plays a FIFE by the door to call everyone into the new free Rothschild library."}
+  - {year: 1889, peg: fob, confidence: high, source: "ISG Stadtchronik Frankfurt 1889",
+     event: "Tchaikovsky conducts his own music at a Museum Society concert",
+     place: "Saalbau",
+     scene: "Tchaikovsky swings his watch FOB as a baton and leads the Frankfurt orchestra in his Third Suite."}
+  - {year: 1892, peg: piano, confidence: high, source: "ISG Stadtchronik Frankfurt 1892",
+     event: "The Günthersburgpark opens to the people on former Rothschild land",
+     place: "Günthersburgpark, Bornheim",
+     scene: "Movers roll a Rothschild PIANO out on the lawn, and the Günthersburgpark opens to all."}
+  - {year: 1895, peg: bell, confidence: high, source: "ISG Stadtchronik Frankfurt 1895",
+     event: "The Schopenhauer monument is unveiled",
+     place: "Rechneigraben",
+     scene: "Schopenhauer's bronze head glares at a noisy BELL that rings as his monument is unveiled."}
+  - {year: 1896, peg: peach, confidence: medium, source: "Strauss works lists (search)",
+     event: "Richard Strauss conducts the first performance of Also sprach Zarathustra",
+     place: "Saalbau",
+     scene: "A PEACH rises like the sun over the Saalbau stage as Strauss first conducts Also sprach Zarathustra."}
+  - {year: 1896, peg: peach, confidence: high, source: "ISG Stadtchronik Frankfurt 1896",
+     event: "The equestrian monument of Emperor Wilhelm I is unveiled near the Opera",
+     place: "Opernplatz",
+     scene: "A PEACH rolls from the cloth on the Opernplatz and shows Wilhelm I in bronze."}
+  - {year: 1899, peg: pipe, confidence: medium, source: "Strauss works lists (search)",
+     event: "Richard Strauss conducts the first performance of Ein Heldenleben",
+     place: "Saalbau",
+     scene: "A hero smokes his PIPE on the Saalbau stage while Strauss first conducts Ein Heldenleben."}
+  - {year: 1902, peg: sun, confidence: high, source: "ISG Stadtchronik Frankfurt 1902",
+     event: "The new Schauspielhaus opens with Goethe's Faust",
+     place: "Schauspielhaus",
+     scene: "The devil snatches the SUN for a spotlight, and Faust opens the new Schauspielhaus."}
+  - {year: 1902, peg: sun, confidence: medium, source: "Oper Frankfurt: History",
+     event: "The Opera gives the first performance of Humperdinck's Dornröschen",
+     place: "Opera House",
+     scene: "The SUN shines on Sleeping Beauty for the first time and wakes her on the Opera stage."}
+  - {year: 1903, peg: sumo, confidence: high, source: "ISG Stadtchronik Frankfurt 1903",
+     event: "The Unity Monument is unveiled before St Paul's Church",
+     place: "Paulsplatz",
+     scene: "A SUMO wrestler heaves the Unity Monument onto Paulsplatz and holds all Germany on his back."}
+  - {year: 1904, peg: sewer, confidence: high, source: "ISG Stadtchronik Frankfurt 1904",
+     event: "The Museum of Ethnology opens",
+     place: "Völkermuseum",
+     scene: "Masks from far islands float out of a SEWER and hang themselves in the new Völkermuseum."}
+  - {year: 1905, peg: seal, confidence: high, source: "ISG Stadtchronik Frankfurt 1905",
+     event: "The Schumann Theatre opens as a circus and variety hall at the station",
+     place: "Bahnhofsplatz",
+     scene: "A SEAL juggles a ball before the first-night crowd at the Schumann Theatre."}
+  - {year: 1907, peg: ski, confidence: high, source: "ISG Stadtchronik Frankfurt 1907",
+     event: "The new Senckenberg natural history museum opens",
+     place: "Senckenberg Museum",
+     scene: "A dinosaur puts its bony foot in a SKI and slides into the new Senckenberg Museum."}
+  - {year: 1908, peg: sofa, confidence: high, source: "ISG Stadtchronik Frankfurt 1908",
+     event: "The Festhalle shell opens with the German Gymnastics Festival",
+     place: "Festhalle",
+     scene: "Gymnasts bounce on a huge SOFA under the dome of the unfinished Festhalle."}
+  - {year: 1909, peg: soap, confidence: high, source: "ISG Stadtchronik Frankfurt 1909",
+     event: "The Liebieghaus opens as the city's sculpture museum",
+     place: "Liebieghaus, Schaumainkai",
+     scene: "Curators wash a marble goddess with SOAP and stand her in the new Liebieghaus."}
+  - {year: 1911, peg: tattoo, confidence: medium, source: "ISG Stadtchronik Frankfurt 1911",
+     event: "The Neues Theater opens as a stage for modern plays",
+     place: "Neues Theater, Mainzer Landstraße",
+     scene: "An actor shows his fresh TATTOO as he speaks the first lines in the Neues Theater."}
+  - {year: 1912, peg: tongue, confidence: medium, source: "Oper Frankfurt: History",
+     event: "The Opera gives the first performance of Schreker's Der ferne Klang",
+     place: "Opera House",
+     scene: "A TONGUE sings a far-off sound at the Opera, the first night of Schreker's Der ferne Klang."}
+  - {year: 1913, peg: tomb, confidence: high, source: "ISG Stadtchronik Frankfurt 1913",
+     event: "A monument to Heinrich Heine is unveiled",
+     place: "Friedberger Anlage",
+     scene: "Two stone dancers step out of a TOMB in the Friedberger Anlage in honour of Heinrich Heine."}
+  - {year: 1918, peg: dove, confidence: medium, source: "Oper Frankfurt: History",
+     event: "The Opera gives the first performance of Schreker's Die Gezeichneten",
+     place: "Opera House",
+     scene: "A marked DOVE sings on the Opera stage in the first night of Schreker's Die Gezeichneten."}
+  - {year: 1919, peg: tuba, confidence: high, source: "ISG Stadtchronik Frankfurt 1919",
+     event: "A monument to Philipp Reis, a maker of the telephone, is unveiled",
+     place: "Eschenheimer Anlage",
+     scene: "Philipp Reis listens to a TUBA as if to a telephone when his monument is unveiled."}
+  - {year: 1919, peg: tuba, confidence: medium, source: "Oper Frankfurt: History",
+     event: "The Opera gives the first performance of Delius's Fennimore and Gerda",
+     place: "Opera House",
+     scene: "A TUBA sighs under two sad women as Delius's Fennimore and Gerda is first sung."}
+  - {year: 1920, peg: nose, confidence: high, source: "ISG Stadtchronik Frankfurt 1920",
+     event: "Benno Elkan's memorial To the Victims is unveiled for the dead of the war",
+     place: "Gallusanlage",
+     scene: "A stone mother hides her NOSE and weeps as Benno Elkan's memorial To the Victims is unveiled."}
+  - {year: 1920, peg: nose, confidence: medium, source: "Oper Frankfurt: History",
+     event: "The Opera gives the first performance of Schreker's Der Schatzgräber",
+     place: "Opera House",
+     scene: "A minstrel's NOSE points to buried gold in the first night of Schreker's Der Schatzgräber."}
+  - {year: 1921, peg: ant, confidence: high, source: "ISG Stadtchronik Frankfurt 1921",
+     event: "The Städel opens a new gallery wing in its hundredth year",
+     place: "Städel",
+     scene: "An ANT drags one more gilded frame into the Städel, and the new gallery wing opens."}
+  - {year: 1922, peg: nun, confidence: high, source: "ISG Stadtchronik Frankfurt 1922",
+     event: "Hindemith's opera Sancta Susanna shocks the first-night audience",
+     place: "Opera House",
+     scene: "A NUN tears off her veil before the cross and shocks the Opera in Hindemith's Sancta Susanna."}
+  - {year: 1922, peg: nun, confidence: high, source: "ISG Stadtchronik Frankfurt 1922",
+     event: "Fried Lübbecke founds a league to save the old town",
+     place: "New City Hall, Bürgersaal",
+     scene: "A NUN sweeps an old-town courtyard, and Fried Lübbecke founds a league to save such houses."}
+  - {year: 1924, peg: hanger, confidence: high, source: "ISG Stadtchronik Frankfurt 1924",
+     event: "The Frankfurt station broadcasts the first German radio play, Magic on the Air",
+     place: "Frankfurt radio station",
+     scene: "A HANGER floats from the microphone by magic in Hans Flesch's first German radio play."}
+  - {year: 1927, peg: ink, confidence: high, source: "ISG Stadtchronik Frankfurt 1927",
+     event: "The city gives its first Goethe Prize to Stefan George",
+     place: "Frankfurt",
+     scene: "Stefan George dips his pen in INK, waits long, and signs for the first Goethe Prize."}
+  - {year: 1927, peg: ink, confidence: high, source: "ISG Stadtchronik Frankfurt 1927",
+     event: "The exhibition Music in the Life of the Peoples fills the fairground",
+     place: "fairground",
+     scene: "INK notes jump off the page and dance through the fairground's Summer of Music."}
+  - {year: 1929, peg: knob, confidence: high, source: "de.WP: Neues Frankfurt",
+     event: "The second CIAM congress of modern architects meets on the minimum dwelling",
+     place: "Palmengarten",
+     scene: "Architects argue over one door KNOB at the Palmengarten and plan the smallest good flat."}
+  - {year: 1930, peg: mouse, confidence: high, source: "ISG Stadtchronik Frankfurt 1930",
+     event: "The Opera gives the first performance of Schoenberg's Von heute auf morgen",
+     place: "Opera House",
+     scene: "A MOUSE squeaks twelve tones in the first night of Schoenberg's comic opera."}
+  - {year: 1930, peg: mouse, confidence: high, source: "ISG Stadtchronik Frankfurt 1930",
+     event: "George Antheil's opera Transatlantic has its first performance",
+     place: "Opera House",
+     scene: "A MOUSE in a top hat runs for president in the first night of Antheil's Transatlantic."}
+  - {year: 1930, peg: mouse, confidence: high, source: "ISG Stadtchronik Frankfurt 1930",
+     event: "Sigmund Freud receives the Goethe Prize",
+     place: "Goethe House",
+     scene: "A MOUSE lies on Freud's couch and hands him the Goethe Prize."}
+  - {year: 1931, peg: moth, confidence: high, source: "ISG Stadtchronik Frankfurt 1931",
+     event: "The new wooden Goethe Tower opens in the City Forest",
+     place: "Goethe Tower, Sachsenhausen",
+     scene: "A MOTH eats at the old tower's stump while people climb the new wooden Goethe Tower."}
+  - {year: 1932, peg: moon, confidence: high, source: "ISG Stadtchronik Frankfurt 1932",
+     event: "Thomas Mann opens the enlarged Goethe Museum",
+     place: "Goethe House",
+     scene: "Thomas Mann lights the MOON over the Goethe House and opens the larger museum."}
+  - {year: 1932, peg: moon, confidence: high, source: "ISG Stadtchronik Frankfurt 1932",
+     event: "Goethe's Egmont opens the first open-air plays on the Römerberg",
+     place: "Römerberg",
+     scene: "The real MOON lights the stage as Egmont opens the first open-air plays on the Römerberg."}
+  # economy
+  - {year: 1868, peg: chef, confidence: medium, source: "Evonik history: Frankfurt",
+     event: "The Roessler brothers take over the city's precious-metal refinery as their own firm",
+     place: "Münzgasse",
+     scene: "A CHEF boils old coins in acid in the Münzgasse and skims pure gold off for the Roessler brothers."}
+  - {year: 1869, peg: ship, confidence: medium, source: "industriepark-hoechst.com",
+     event: "The Höchst dye works make the red dye alizarin on a large scale",
+     place: "Höchst",
+     scene: "A SHIP full of madder roots turns back at Höchst, for the works now make that red themselves."}
+  - {year: 1873, peg: comb, confidence: medium, source: "Evonik history: Frankfurt",
+     event: "The Roessler refinery becomes the joint-stock company Degussa",
+     place: "Münzgasse",
+     scene: "A COMB with gold and silver teeth parts the metals at the new company Degussa."}
+  - {year: 1876, peg: cage, confidence: high, source: "Frankfurt und seine Bauten (UB)",
+     event: "The grand hotel Frankfurter Hof is completed",
+     place: "Kaiserplatz",
+     scene: "A porter carries a guest's bird CAGE up the steps of the brand-new Frankfurter Hof."}
+  - {year: 1879, peg: cowboy, confidence: high, source: "Frankfurt und seine Bauten (UB)",
+     event: "The New Stock Exchange opens",
+     place: "Börsenplatz",
+     scene: "A COWBOY rides a bull up the steps and rings in trade at the New Stock Exchange."}
+  - {year: 1879, peg: cowboy, confidence: high, source: "en.WP: Timeline of Frankfurt",
+     event: "The covered market hall opens in the Hasengasse",
+     place: "Hasengasse",
+     scene: "A COWBOY drives vegetable carts like cattle off the squares into the new market hall."}
+  - {year: 1881, peg: foot, confidence: high, source: "Frankfurt und seine Bauten (UB)",
+     event: "The General German Patent and Design Exhibition opens",
+     place: "grounds by the Palmengarten",
+     scene: "A FOOT steps on a mousetrap, one of the new inventions at the Patent Exhibition."}
+  - {year: 1881, peg: foot, confidence: medium, source: "Metallgesellschaft history (search)",
+     event: "Wilhelm Merton founds the metal trading company Metallgesellschaft",
+     place: "Frankfurt",
+     scene: "Wilhelm Merton drops a copper bar on his FOOT and founds the Metallgesellschaft to sell it."}
+  - {year: 1885, peg: waffle, confidence: high, source: "Frankfurt und seine Bauten (UB)",
+     event: "The city slaughterhouse and cattle yard is completed",
+     place: "Deutschherrnufer, Sachsenhausen",
+     scene: "Butchers press beef like a WAFFLE in the new city slaughterhouse on the Main bank."}
+  - {year: 1889, peg: fob, confidence: medium, source: "kultur-frankfurt.de: Adlerwerke (search)",
+     event: "Kleyer opens a large bicycle factory in the Gallus quarter",
+     place: "Kleyerstraße, Gallus",
+     scene: "Heinrich Kleyer hooks a tiny bicycle on his watch FOB and opens the gates of his Gallus factory."}
+  - {year: 1891, peg: boot, confidence: high, source: "ISG Stadtchronik Frankfurt 1891",
+     event: "The International Electrotechnical Exhibition opens",
+     place: "former west stations ground",
+     scene: "A BOOT steps on a switch by the Hauptbahnhof, and the whole Electrotechnical Exhibition lights up."}
+  - {year: 1891, peg: boot, confidence: high, source: "ISG Stadtchronik Frankfurt 1927",
+     event: "Hermann Wronker opens his department store",
+     place: "Zeil",
+     scene: "A shopper buys one BOOT and a hat at the same till in Hermann Wronker's new store."}
+  - {year: 1892, peg: piano, confidence: medium, source: "Griesheim-Elektron history (search)",
+     event: "The Elektron works in Griesheim start the first chlorine electrolysis",
+     place: "Griesheim",
+     scene: "Current runs through PIANO strings in salt water at Griesheim and splits off green chlorine."}
+  - {year: 1895, peg: bell, confidence: high, source: "ISG Stadtchronik Frankfurt 1895",
+     event: "The new Main Post Office opens",
+     place: "Zeil",
+     scene: "A BELL drops into the letter slot and rings through the new Main Post Office on the Zeil."}
+  - {year: 1898, peg: beehive, confidence: high, source: "de.WP: Straßenbahn Frankfurt am Main",
+     event: "The city takes over the tramway company",
+     place: "Frankfurt tram depots",
+     scene: "The city beekeeper buys the whole tram BEEHIVE and sends out its horse cars as his own."}
+  - {year: 1898, peg: beehive, confidence: medium, source: "Griesheim-Elektron history (search)",
+     event: "Two Griesheim chemical firms merge as Griesheim-Elektron",
+     place: "Griesheim",
+     scene: "Two swarms at Griesheim fly into one BEEHIVE and make the company Griesheim-Elektron."}
+  - {year: 1900, peg: sauce, confidence: medium, source: "Handbuch der deutschen AG: Adler (search)",
+     event: "The Adler bicycle works start to build cars",
+     place: "Gallus",
+     scene: "Adler workers pour brown SAUCE into a bicycle, and it swells into the firm's first car."}
+  - {year: 1900, peg: sauce, confidence: high, source: "ISG Stadtchronik Frankfurt 1900",
+     event: "The city holds its first motor show",
+     place: "Agricultural Hall, Ostendstraße",
+     scene: "A waiter in the farm hall lifts a SAUCE lid, and Frankfurt's first motor show roars out."}
+  - {year: 1909, peg: soap, confidence: medium, source: "DELAG history (search)",
+     event: "DELAG, the first airline in the world, is founded in Frankfurt",
+     place: "Frankfurt",
+     scene: "Passengers buy tickets for a flying bar of SOAP at DELAG, the world's first airline."}
+  - {year: 1909, peg: soap, confidence: high, source: "ISG Stadtchronik Frankfurt 1909",
+     event: "The International Airship Exhibition, the ILA, opens for three months",
+     place: "Festhalle to the Rebstock",
+     scene: "SOAP bubbles float from the Festhalle to the Rebstock and draw crowds to the airship show."}
+  - {year: 1909, peg: soap, confidence: high, source: "ISG Stadtchronik Frankfurt 1909",
+     event: "The finished Festhalle is handed over",
+     place: "Festhalle",
+     scene: "Cleaners scrub the great dome with SOAP, and singers fill the finished Festhalle."}
+  - {year: 1910, peg: dice, confidence: high, source: "de.WP: Paul Ehrlich",
+     event: "The Höchst works bring Ehrlich's syphilis drug Salvarsan to market",
+     place: "Höchst",
+     scene: "Paul Ehrlich throws two DICE marked with sixes, and the Höchst works sell drug number six-oh-six."}
+  - {year: 1912, peg: tongue, confidence: high, source: "ISG Stadtchronik Frankfurt 1912",
+     event: "The Osthafen, the big new east harbour, opens",
+     place: "Osthafen",
+     scene: "Barges slide down a long wet TONGUE into the four basins of the new Osthafen."}
+  - {year: 1912, peg: tongue, confidence: high, source: "ISG Stadtchronik Frankfurt 1912",
+     event: "August Euler founds his aircraft works at Niederrad",
+     place: "Schwanheimer Straße, Niederrad",
+     scene: "August Euler bends a wooden TONGUE into a wing at his new aircraft works."}
+  - {year: 1919, peg: tuba, confidence: high, source: "ISG Stadtchronik Frankfurt 1919",
+     event: "The first Frankfurt International Fair opens after the war",
+     place: "Festhalle",
+     scene: "A brass TUBA blasts from the Festhalle and calls foreign merchants to the first international fair."}
+  - {year: 1924, peg: hanger, confidence: high, source: "ISG Stadtchronik Frankfurt 1924",
+     event: "Radio Frankfurt starts its daily programme",
+     place: "Frankfurt radio station",
+     scene: "An engineer bends a coat HANGER into an aerial, and Radio Frankfurt goes on air."}
+  - {year: 1924, peg: hanger, confidence: medium, source: "en.WP: Technical Administration Building (search)",
+     event: "Peter Behrens' brick office building for the Höchst works opens",
+     place: "Höchst",
+     scene: "Rainbow bricks hang like shirts on a HANGER in the tall hall that Peter Behrens built at Höchst."}
+  - {year: 1924, peg: hanger, confidence: high, source: "ISG Stadtchronik Frankfurt 1924",
+     event: "The company that later runs Frankfurt Airport is founded",
+     place: "Rebstock",
+     scene: "The city buys a HANGER for aeroplanes and founds the company that will run its airport."}
+  - {year: 1928, peg: knife, confidence: high, source: "ISG Stadtchronik Frankfurt 1928",
+     event: "The Grossmarkthalle, the great wholesale market, opens",
+     place: "Grossmarkthalle, Ostend",
+     scene: "A KNIFE slices melons all day under the thin concrete vaults of the new Grossmarkthalle."}
+  - {year: 1929, peg: knob, confidence: medium, source: "Allianz history (search)",
+     event: "The insurance giant Favag collapses in a scandal",
+     place: "Frankfurt",
+     scene: "A clerk pulls the KNOB of the Favag safe, finds it empty, and the insurance giant falls."}
+  - {year: 1931, peg: moth, confidence: high, source: "uni-frankfurt.de: Construction; de.WP: IG-Farben-Haus",
+     event: "The IG Farben Building is completed as Hans Poelzig's giant office block",
+     place: "Grüneburg, Westend",
+     scene: "A MOTH flies past nine floors of lit windows in Hans Poelzig's finished IG Farben Building."}
+  # society
+  - {year: 1867, peg: jockey, confidence: high, source: "de.WP: Kaiserdom St. Bartholomäus",
+     event: "A fire from the Fahrgasse burns the cathedral roof and tower on the eve of the Prussian king's visit",
+     place: "Kaiserdom",
+     scene: "A JOCKEY in red gallops from the Fahrgasse over the roofs and sets the cathedral on fire."}
+  - {year: 1868, peg: chef, confidence: high, source: "Frankfurt und seine Bauten (UB)",
+     event: "The new South Cemetery in Sachsenhausen takes its first graves",
+     place: "Darmstädter Landstraße",
+     scene: "A CHEF in black digs the first grave with his ladle in the new Sachsenhausen cemetery."}
+  - {year: 1870, peg: goose, confidence: high, source: "Frankfurt und seine Bauten (UB)",
+     event: "Barracks for the wounded of the war with France go up on the Pfingstweide",
+     place: "Pfingstweide, now the Zoo",
+     scene: "A GOOSE gives its feathers for pillows in the rows of huts for wounded soldiers on the Pfingstweide."}
+  - {year: 1874, peg: car, confidence: high, source: "de.WP: Zoo Frankfurt",
+     event: "The Zoo moves from the Bockenheimer Landstraße to the Pfingstweide",
+     place: "Zoo",
+     scene: "A giraffe rides in an open CAR across town to the new Zoo on the Pfingstweide."}
+  - {year: 1874, peg: car, confidence: high, source: "ISG Stadtchronik Frankfurt 1924",
+     event: "The city sets up a professional fire brigade",
+     place: "Münzgasse",
+     scene: "Paid firemen jump on a red CAR in the Münzgasse, the first professional brigade of the city."}
+  - {year: 1875, peg: eagle, confidence: high, source: "en.WP: Timeline of Frankfurt",
+     event: "The census counts more than a hundred thousand people in Frankfurt",
+     place: "Frankfurt",
+     scene: "An EAGLE counts heads from above the Römer and passes a hundred thousand."}
+  - {year: 1877, peg: cake, confidence: high, source: "de.WP: Geschichte von Frankfurt am Main",
+     event: "Bornheim joins the city",
+     place: "Bornheim",
+     scene: "Frankfurt eats a slice of CAKE called Bornheim, and the merry village becomes part of the city."}
+  - {year: 1878, peg: cave, confidence: high, source: "ISG Stadtchronik Frankfurt 1904",
+     event: "Fire destroys the society house of the Palmengarten",
+     place: "Palmengarten",
+     scene: "The ballroom of the Palmengarten burns out until only a black CAVE is left."}
+  - {year: 1880, peg: vase, confidence: high, source: "ISG Stadtchronik Frankfurt 1880",
+     event: "A firework mortar bursts at the German Gymnastics Festival and kills visitors",
+     place: "Friedberger Landstraße",
+     scene: "An iron VASE full of fireworks bursts at the Gymnastics Festival and kills people in the crowd."}
+  - {year: 1882, peg: oven, confidence: medium, source: "Stadtgeschichte photo: Große Fischergasse (search)",
+     event: "A great flood of the Main fills the old town",
+     place: "Große Fischergasse",
+     scene: "Brown Main water pours into an OVEN in the Große Fischergasse and drowns the baker's fire."}
+  - {year: 1882, peg: oven, confidence: high, source: "ISG Stadtchronik Frankfurt 1907",
+     event: "The German Colonial Association is founded in Frankfurt",
+     place: "Frankfurt",
+     scene: "Rich men slide a globe into an OVEN and wait for colonies as they found the Colonial Association."}
+  - {year: 1884, peg: fairy, confidence: high, source: "Frankfurt und seine Bauten (UB)",
+     event: "The city pulls down most of the old Judengasse",
+     place: "Judengasse",
+     scene: "A FAIRY touches the dark old houses of the Judengasse with her wand, and they fall down."}
+  - {year: 1886, peg: fish, confidence: high, source: "en.WP: Timeline of Frankfurt",
+     event: "Frankfurt citizens found a peace society",
+     place: "Frankfurt",
+     scene: "A FISH swallows a sword on the Main bank, and the new peace society claps."}
+  - {year: 1887, peg: fox, confidence: high, source: "ISG Stadtchronik Frankfurt 1887",
+     event: "Riflemen from all Germany meet for the federal shooting festival",
+     place: "Frankfurt festival ground",
+     scene: "A FOX wearing a target dodges the riflemen at the German shooting festival."}
+  - {year: 1890, peg: bees, confidence: high, source: "ISG Stadtchronik Frankfurt 1890",
+     event: "A great fire burns the Henninger brewery",
+     place: "Henninger brewery, Sachsenhausen",
+     scene: "BEES flee the brewhouse as fire eats the Henninger brewery in Sachsenhausen."}
+  - {year: 1890, peg: bees, confidence: high, source: "ISG Stadtchronik Frankfurt 1890",
+     event: "Wilhelm Merton founds the Institute for the Common Good",
+     place: "Frankfurt",
+     scene: "BEES share their honey with the poor at Wilhelm Merton's new Institute for the Common Good."}
+  - {year: 1894, peg: bear, confidence: high, source: "ISG Stadtchronik Frankfurt 1894",
+     event: "Frankfurt passes two hundred thousand people",
+     place: "Frankfurt",
+     scene: "A BEAR walks into Frankfurt, and the city clerk writes him down as citizen two hundred thousand."}
+  - {year: 1894, peg: bear, confidence: high, source: "ISG Stadtchronik Frankfurt 1894",
+     event: "The Social Democrats hold their national congress in Bornheim",
+     place: "Weiße Lilie, Bornheim",
+     scene: "A red BEAR growls for order at the Social Democrats' congress in a Bornheim inn."}
+  - {year: 1894, peg: bear, confidence: high, source: "ISG Stadtchronik Frankfurt 1894",
+     event: "Fire in the former Hotel Britannia kills eight people",
+     place: "Gutleutstraße",
+     scene: "A BEAR beats at the door of the burning Britannia house, where eight people die."}
+  - {year: 1895, peg: bell, confidence: high, source: "ISG Stadtchronik Frankfurt 1895",
+     event: "Bockenheim, a town of its own, joins Frankfurt",
+     place: "Bockenheimer Warte",
+     scene: "A BELL at the Bockenheimer Warte rings twenty thousand new people into Frankfurt."}
+  - {year: 1896, peg: peach, confidence: high, source: "ISG Stadtchronik Frankfurt 1896",
+     event: "The first municipal indoor swimming pool opens",
+     place: "Städtisches Schwimmbad",
+     scene: "A PEACH bobs in the warm water of the city's first indoor pool as children dive in."}
+  - {year: 1899, peg: pipe, confidence: high, source: "ISG Stadtchronik Frankfurt 1899",
+     event: "Victoria, the football club that grows into Eintracht Frankfurt, is founded",
+     place: "Hundswiese",
+     scene: "A player kicks a PIPE across the Hundswiese and founds the club that becomes Eintracht."}
+  - {year: 1899, peg: pipe, confidence: high, source: "ISG Stadtchronik Frankfurt 1899",
+     event: "The Bornheim football club FSV Frankfurt is founded",
+     place: "Bornheim",
+     scene: "Bornheim boys puff up a leather ball with a PIPE and found FSV Frankfurt."}
+  - {year: 1900, peg: sauce, confidence: medium, source: "de.WP: Geschichte von Frankfurt am Main",
+     event: "Niederrad, Oberrad and Seckbach join the city",
+     place: "Oberrad",
+     scene: "Green SAUCE herbs from the Oberrad fields flow into the city as three villages join."}
+  - {year: 1901, peg: soda, confidence: high, source: "ISG Stadtchronik Frankfurt 1901",
+     event: "A huge explosion at Griesheim-Elektron kills twenty-six people",
+     place: "Griesheim",
+     scene: "A SODA bottle shaken too hard blows up the Griesheim works, and twenty-six people die."}
+  - {year: 1901, peg: soda, confidence: high, source: "ISG Stadtchronik Frankfurt 1901",
+     event: "The Academy of Social and Commercial Sciences opens, the seed of the university",
+     place: "Frankfurt",
+     scene: "A teacher opens a SODA bottle, and bubbles of trade and law rise in the new Academy."}
+  - {year: 1901, peg: soda, confidence: high, source: "ISG Stadtchronik Frankfurt 1901",
+     event: "The trade unions open their own house with a workers' hostel",
+     place: "Am Schwimmbad",
+     scene: "A tired worker gets a bed and a cold SODA in the new trade union house."}
+  - {year: 1904, peg: sewer, confidence: high, source: "ISG Stadtchronik Frankfurt 1904",
+     event: "The piano dealer Hermann Lichtenstein is robbed and killed in his shop",
+     place: "Zeil",
+     scene: "Two killers rob the piano dealer on the Zeil and vanish like rats down a SEWER."}
+  - {year: 1907, peg: ski, confidence: high, source: "ISG Stadtchronik Frankfurt 1907",
+     event: "The world championships in weightlifting and wrestling are held in Frankfurt",
+     place: "Landwirtschaftliche Halle, Ostend",
+     scene: "A strongman lifts a steel SKI over his head at the world championships in the Ostend."}
+  - {year: 1908, peg: sofa, confidence: high, source: "de.WP: Philanthropin",
+     event: "The Philanthropin, the Jewish school, moves to its new building",
+     place: "Hebelstraße, Nordend",
+     scene: "Pupils carry the headmaster on his SOFA through Hebelstraße into the new Philanthropin."}
+  - {year: 1909, peg: soap, confidence: high, source: "ISG Stadtchronik Frankfurt 1909",
+     event: "A balloon hall collapses on the airship exhibition ground and kills two men",
+     place: "exhibition ground",
+     scene: "A hall as thin as a SOAP bubble falls on the builders at the airship ground, and two men die."}
+  - {year: 1910, peg: dice, confidence: high, source: "ISG Stadtchronik Frankfurt 1910",
+     event: "Eleven villages north and west of the city join Frankfurt",
+     place: "Rödelheim; Heddernheim; Eschersheim",
+     scene: "Mayor Adickes throws the DICE and wins eleven villages for Frankfurt in one throw."}
+  - {year: 1912, peg: tongue, confidence: high, source: "ISG Stadtchronik Frankfurt 1912",
+     event: "A petrol explosion in the Opel sales yard kills several people",
+     place: "Mainzer Landstraße",
+     scene: "A TONGUE of flame licks the petrol barrels in the Opel yard, and the blast kills the men."}
+  - {year: 1914, peg: tower, confidence: high, source: "ISG Stadtchronik Frankfurt 1914",
+     event: "The university, paid for by citizens, starts work in the first autumn of the war",
+     place: "University, Bockenheim",
+     scene: "Citizens pile coins into an ivory TOWER in Bockenheim, and the first students climb in."}
+  - {year: 1914, peg: tower, confidence: high, source: "ISG Stadtchronik Frankfurt 1914",
+     event: "A hundred thousand people crowd to the Central Station as the army mobilises",
+     place: "Hauptbahnhof",
+     scene: "A TOWER of army field kitchens steams at the Hauptbahnhof while a hundred thousand people cheer the war."}
+  - {year: 1915, peg: doll, confidence: high, source: "ISG Stadtchronik Frankfurt 1915",
+     event: "The Forest Cemetery opens near Oberrad",
+     place: "Oberrad",
+     scene: "A girl lays her DOLL under the trees on one of the first graves in the Forest Cemetery."}
+  - {year: 1915, peg: doll, confidence: high, source: "ISG Stadtchronik Frankfurt 1915",
+     event: "The city takes over the starving Zoo",
+     place: "Zoo",
+     scene: "A hungry monkey hugs a DOLL until the city takes over the Zoo and feeds him."}
+  - {year: 1917, peg: dog, confidence: high, source: "de.WP: Frankfurt-Höchst",
+     event: "Höchst takes in Unterliederbach, Sindlingen and Zeilsheim",
+     place: "Höchst",
+     scene: "A DOG named Höchst snaps up three small villages in one bite."}
+  - {year: 1918, peg: dove, confidence: high, source: "ISG Stadtchronik Frankfurt 1918",
+     event: "The Spanish flu spreads through the city in early summer",
+     place: "Frankfurt",
+     scene: "A coughing DOVE flies from factory to factory and spreads the Spanish flu through Frankfurt."}
+  - {year: 1919, peg: tuba, confidence: medium, source: "Goethe University sociology history (search)",
+     event: "Franz Oppenheimer takes Germany's first chair of sociology",
+     place: "University, Bockenheim",
+     scene: "Franz Oppenheimer climbs into a TUBA for a chair and gives the first sociology lecture."}
+  - {year: 1920, peg: nose, confidence: high, source: "ISG Stadtchronik Frankfurt 1920",
+     event: "The Main floods the old town in January",
+     place: "Römerberg and Main bank",
+     scene: "Only a NOSE sticks out of the water as the Main floods the old town."}
+  - {year: 1921, peg: ant, confidence: high, source: "ISG Stadtchronik Frankfurt 1921",
+     event: "The Academy of Labour opens as a college for workers",
+     place: "Senckenberg hall; University",
+     scene: "An ANT in overalls takes a front-row seat at the opening of the Academy of Labour."}
+  - {year: 1922, peg: nun, confidence: high, source: "ISG Stadtchronik Frankfurt 1922",
+     event: "The first German judo club is founded",
+     place: "Frankfurt",
+     scene: "A NUN throws a big man over her hip in Alfred Rhode's new judo club, the first in Germany."}
+  - {year: 1923, peg: gnome, confidence: high, source: "ISG Stadtchronik Frankfurt 1923",
+     event: "Hermann and Felix Weil found the Institute for Social Research",
+     place: "Institute for Social Research, Bockenheim",
+     scene: "A GNOME with Marx's beard gets a bag of Hermann Weil's money and founds the Institute for Social Research."}
+  - {year: 1925, peg: nail, confidence: high, source: "ISG Stadtchronik Frankfurt 1925",
+     event: "The Forest Stadium opens",
+     place: "Waldstadion",
+     scene: "A runner's shoe NAIL scratches the fresh track, and the Waldstadion opens in the forest."}
+  - {year: 1925, peg: nail, confidence: high, source: "ISG Stadtchronik Frankfurt 1925",
+     event: "The first International Workers' Olympiad is held",
+     place: "Waldstadion",
+     scene: "A worker drops his hammer and NAIL and wins a race at the first Workers' Olympiad."}
+  - {year: 1925, peg: nail, confidence: high, source: "ISG Stadtchronik Frankfurt 1925",
+     event: "Ernst May takes office as head of city building",
+     place: "New City Hall",
+     scene: "Ernst May drives the first NAIL into his plan for thousands of new flats."}
+  - {year: 1926, peg: nacho, confidence: medium, source: "en.WP: Frankfurt kitchen (search)",
+     event: "Margarete Schütte-Lihotzky designs the Frankfurt Kitchen",
+     place: "May estates",
+     scene: "Margarete Schütte-Lihotzky fits a NACHO tray, sink and stove into one tiny Frankfurt Kitchen."}
+  - {year: 1926, peg: nacho, confidence: high, source: "de.WP: Neues Frankfurt",
+     event: "Work starts on the zigzag estate in the Bruchfeldstraße",
+     place: "Bruchfeldstraße, Niederrad",
+     scene: "Ernst May lays NACHO beside NACHO in a zigzag, and builders copy it in Niederrad."}
+  - {year: 1926, peg: nacho, confidence: high, source: "de.WP: Neues Frankfurt",
+     event: "Ernst May's magazine Das Neue Frankfurt starts",
+     place: "Frankfurt",
+     scene: "A reader finds a NACHO between the first pages of the magazine Das Neue Frankfurt."}
+  - {year: 1927, peg: ink, confidence: high, source: "de.WP: Neues Frankfurt",
+     event: "Work starts on the Römerstadt estate above the Nidda",
+     place: "Römerstadt, Heddernheim",
+     scene: "Ernst May draws a curved wall in INK over the Nidda, and Römerstadt starts to rise."}
+  - {year: 1928, peg: knife, confidence: high, source: "ISG Stadtchronik Frankfurt 1928",
+     event: "Höchst, Griesheim, Schwanheim, Nied, Sossenheim and Fechenheim join the city",
+     place: "Höchst; Fechenheim",
+     scene: "A KNIFE cuts Höchst and Fechenheim out of the map, and Frankfurt sticks them to itself."}
+  - {year: 1928, peg: knife, confidence: high, source: "ISG Stadtchronik Frankfurt 1928",
+     event: "St Mark's Hospital opens in Bockenheim",
+     place: "St.-Markus-Krankenhaus, Bockenheim",
+     scene: "A surgeon lifts the first KNIFE in the new St Mark's Hospital in Bockenheim."}
+  - {year: 1929, peg: knob, confidence: high, source: "ISG Stadtchronik Frankfurt 1929",
+     event: "Anne Frank is born in Frankfurt",
+     place: "Frankfurt",
+     scene: "Otto Frank turns the KNOB of the birth room and meets his new daughter, Anne."}
+  - {year: 1929, peg: knob, confidence: high, source: "ISG Stadtchronik Frankfurt 1929",
+     event: "Three workers die when steel of the new IG Farben Building falls",
+     place: "Grüneburg, Westend",
+     scene: "A loose steel KNOB pops out, the frame of the IG Farben Building falls, and three workers die."}
+  - {year: 1929, peg: knob, confidence: high, source: "ISG Stadtchronik Frankfurt 1929",
+     event: "The Frankfurt Psychoanalytic Institute opens",
+     place: "Frankfurt",
+     scene: "A patient turns the KNOB of a dream door at the new Psychoanalytic Institute."}
+  - {year: 1931, peg: moth, confidence: high, source: "ISG Stadtchronik Frankfurt 1931",
+     event: "A society sets up soup kitchens for the unemployed",
+     place: "Niederrad",
+     scene: "A MOTH flies out of an empty purse at the first soup kitchen for the unemployed in Niederrad."}
+  - {year: 1931, peg: moth, confidence: high, source: "ISG Stadtchronik 1931; de.WP: Gewerkschaftshaus",
+     event: "Max Taut's new trade union house opens",
+     place: "Bürgerstraße, today Wilhelm-Leuschner-Straße",
+     scene: "Union men chase a MOTH off their flag and raise it on the new trade union house."}
+
+world_refs:
+  - {year: 1871, event: "Armistice and Treaty of Frankfurt: France cedes Alsace and Lorraine", cell: western_europe_politics_1800_1945}
+  - {year: 1906, event: "Alzheimer reports the first case of Alzheimer's disease", cell: western_europe_science_1800_1945}
+  - {year: 1909, event: "Ehrlich discovers Salvarsan", cell: western_europe_science_1800_1945}
+  - {year: 1912, event: "Gestalt psychology begins with Wertheimer's phi phenomenon", cell: western_europe_science_1800_1945}
+  - {year: 1922, event: "Stern and Gerlach show space quantisation in Frankfurt", cell: western_europe_science_1800_1945}
+  - {year: 1925, event: "IG Farben chemical trust formed", cell: western_europe_economy_1800_1945}
+
+out_refs:
+  - {year: 1889, event: "Wilhelm II visits the city and opens the longer Kaiserstraße", reason: "imperial visit"}
+  - {year: 1903, event: "Wilhelm II sees the new City Hall", reason: "imperial visit"}
+  - {year: 1912, event: "Wilhelm II visits the Osthafen", reason: "imperial visit"}
+  - {year: 1925, event: "President Hindenburg greets the crowd from the Römer balcony", reason: "state visit"}
+  - {year: 1932, event: "Reich presidential election: Hindenburg leads Hitler in Frankfurt", reason: "national election"}
