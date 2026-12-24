@@ -565,7 +565,7 @@ the Umayyads (711), the caliphate ends (1031), Castile (1236), the French sack (
 (1803), the Union capture (1862), Storyville closes (1917), Betsy (1965). Seattle — Alki (1851), the Great Fire
 (1889), the general strike (1919), the world's fair (1962), the WTO protests (1999).
 
-### Group E cities (chosen by the user 2026-12-24; areas and eras proposed by Claude, not yet approved)
+### Group E cities (chosen by the user 2026-12-24; areas and eras approved by the user the same day)
 
 Source of the list: a survey of reference books (Norwich, *The Great Cities in History* and *Cities That Shaped the Ancient World*; Hall, *Cities in
 Civilization*: contents read in full; DK *Great Cities*, Bosworth, Dumper and Stanley, Wilson: partial contents only), Wikipedia's list of the largest cities in history, and Claude's own
@@ -626,7 +626,7 @@ Court OUT rule applies to each seat of government: Copenhagen, Palermo (the Musl
 (Ilkhanids, Qara Qoyunlu, Aq Qoyunlu, Safavids), Bukhara (Samanids, the khans and emirs), Karachi (1947–1959), Ho Chi Minh City (Cochinchina, South Vietnam), Salvador (to 1763), Bogotá, Nairobi (from 1905), Aden (South Yemen; the government from
 2015), Baku, Benin City (the Obas: works in the city IN). Lübeck, Hamburg and Genoa as city-states: city government IN, wars and colonies elsewhere OUT.
 
-### Group E eras (proposed by Claude 2026-12-24, not yet approved)
+### Group E eras (approved 2026-12-24)
 
 - **Copenhagen (`copenhagen`)**: `pre1167`, `1167_1535`, `1536_1727`, `1728_1848`, `1849_1944`, `1945_present`
 - **Palermo (`palermo`)**: `pre831`, `831_1071`, `1072_1281`, `1282_1733`, `1734_1859`, `1860_1945`, `1946_present`
@@ -5317,3 +5317,121 @@ Region: western_europe. Also grep the west_asia and north_africa cells: al-Andal
 | `1808_present` | the sack and occupation, the convents closed, the 1836 raid, the railways (1859, 1868), Alcolea, the Gran Capitán, Julio Romero de Torres, Manolete, the excavation of Medina Azahara (1911), the patio contest (1921), the war, the housing estates, the UNESCO listings (1984, 1994, 2012, 2018), the university (1972), Anguita, the AVE (1992), the new bridges, the Archaeological Museum, the 2010 floods, the 2016 culture bid (2011), the 2025 fire | 45 | ~200 |
 
 Expected cards are a guide, not a target. The world grid holds many caliphal events; the city cards are the buildings, the riots, the sieges and the scholars.
+
+### Copenhagen (2026-12-24)
+
+Area: Copenhagen and Frederiksberg municipalities (Slotsholmen, the Old Town, Christianshavn with Christiania, Nyboder, Kastellet, Vesterbro, Nørrebro, Østerbro, Valby, Ørestad), Amager with Kastrup airport and Dragør, and Kongens Lyngby.
+Roskilde, Helsingør, Malmö, Hillerød and Køge Bay's battles are OUT. Region: western_europe.
+
+- Dates: Denmark took the Gregorian calendar on 1 March 1700. Absalon's founding (1167) is traditional: `disputed` or approximate as the source says. Edge events: the siege ends (July 1536) in `1536_1727`; the Great Fire (October 1728) in
+  `1728_1848`; the constitution (June 1849; OUT as a national act, unsure: list); the Shellhus raid (March 1945) and the liberation (May 1945) in `1945_present`.
+- The OUT rule covers the crown, the council, the Rigsdag and Folketing, the government, and rule over Norway, Iceland and the colonies: accessions, national laws, wars elsewhere, royal weddings and births. Palaces, city laws, sieges and court events with a city stage are IN.
+- Main stage (IN as cards; a world_ref when the world grid holds the event): the Hanseatic captures (1249, 1368), the siege of 1535–1536, the Swedish siege and storm (1658–1660), the plague (1711), the fires (1728, 1794, 1795), Struensee's execution (1772), the battle of 1801, the
+  bombardment (1807), the 1819 anti-Jewish riot, the cholera (1853), the Battle of the Common (1872), the 1918 stock exchange storm, the Easter Crisis (1920), the German entry (1940), the People's Strike (1944), the Shellhus raid, the founding of Christiania (1971), the 1993 Nørrebro shots, the Youth House riots (2007), the
+  2015 and 2022 shootings, the Exchange fire (2024).
+- Congresses, exhibitions and games held in the area are IN (the 1888 exhibition, the 1910 Socialist congress, the 1995 UN social summit, the 2009 climate conference, Euro 2020 matches, Eurovision 1964, 2001, 2014).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1167` | Stone Age sites on Amager and at Valby, the fishing village Havn, the first mention (1043), the early church and graves | 30 | ~20 |
+| `1167_1535` | Absalon's castle, the charters (1254), the Hanseatic raids, the new castle, the royal purchase (1417), the friaries, the university (1479), the guilds, the first printed book, the iconoclasm (1530) | 45 | ~70 |
+| `1536_1727` | the siege, the Reformation, Christian IV's buildings (Rosenborg, the Exchange, the Round Tower), Christianshavn, Nyboder, the siege of 1658–1660, Kastellet, Nyhavn, the 1689 opera fire, street lamps, Tycho and Ole Rømer, the plague, the first theatre (1722) | 45 | ~150 |
+| `1728_1848` | the fires, Christiansborg, Frederiksstaden, the Royal Theatre, the botanical garden, Struensee, the naval battles, the bombardment, Bertel Thorvaldsen, Andersen, Kierkegaard, the banks, Tivoli (1843), the first railway (1847), Carlsberg (1847) | 45 | ~160 |
+| `1849_1944` | the walls opened, the cholera, water and gas, the bridge quarters, the trams, the Glyptotek, City Hall (1905), the Little Mermaid (1913), the airport (1925), Bohr's institute (1921), the strikes, the occupation, the rescue of the Jews | 45 | ~250 |
+| `1945_present` | the liberation, the Finger Plan (1947), Louis Poulsen and design, the pedestrian street (1962), Christiania, the squatters, the metro (2002), the Øresund Bridge (2000), the Opera (2005), the harbour baths, the attacks, the climate conference, the Exchange fire | 45 | ~240 |
+
+Expected cards are a guide, not a target.
+
+### Palermo (2026-12-24)
+
+Area: the comune of Palermo (the Kalsa, Albergheria with the Norman Palace, Capo, Vucciria, the Cala, Monte Pellegrino, Mondello, the Favorita, Zen) plus Monreale, Bagheria and Solunto. The airport at Punta Raisi, Capaci, Cefalù, Agrigento, Segesta and Corleone are OUT.
+Region: western_europe. Also grep the north_africa cells for the Muslim centuries.
+
+- Dates: convert Hijri dates for 831–1071. Gregorian calendar from October 1582. Edge events: the Muslim capture (831) in `831_1071`; the Norman capture (January 1072) in `1072_1281`; the Vespers (30 March 1282) in `1282_1733`; the Bourbon entry (1734) in `1734_1859`; Garibaldi's
+  entry (27 May 1860) in `1860_1945`.
+- The OUT rule covers the emirs, the Norman and Hohenstaufen kings, the viceroys, the Sicilian parliament (to 1816 and 1848–1849) and the Sicilian Region (from 1947): laws, wars elsewhere, dynastic events. The royal buildings, the court's works in the city, and city revolts are IN. Mafia events count only when they happen in the area; the
+  Capaci bombing (1992) is OUT (list it), the funerals in the city are IN.
+- Main stage (IN as cards; a world_ref when the world grid holds the event): the Roman capture (254 BCE), the Gothic and Byzantine captures, the siege of 831, the Norman siege, Roger II's coronation (1130, unsure: list), the 1160–1161 revolts, the Vespers, the Jews' expulsion (1492–1493), the 1516–1517 and 1647 revolts, the autos-da-fé, the plague of 1624
+  and Santa Rosalia, the earthquakes (1726, 1823, 1940, 1968), the risings of 1820, January 1848 and April 1860, Garibaldi, the 1866 revolt, Petrosino's murder (1909), the bombings and the American entry (1943), the bread massacre (1944), Ciaculli (1963), the murders of Mattarella, La Torre, Dalla Chiesa and Chinnici, the
+  Maxi Trial (1986–1987), via D'Amelio (1992), Puglisi (1993), Provenzano's and Messina Denaro's arrests only where in the area (2023).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre831` | the Addaura cave engravings, Phoenician Ziz, the walls, Solunto, the Punic wars, Roman Panormus, the early bishops, the Vandals, Goths and Byzantines | 30 | ~40 |
+| `831_1071` | the siege, the mosque, the Kalsa (937), the revolts, Ibn Hawqal's visit (973), the palaces, the Pisan raid (1063) | 30 | ~30 |
+| `1072_1281` | the Norman capture, the Palatine Chapel, the Martorana, San Giovanni degli Eremiti, the Zisa and Cuba, the cathedral (1185), Monreale, al-Idrisi, the silk workshop, the revolts, Frederick II | 45 | ~70 |
+| `1282_1733` | the Vespers, the Chiaramonte palace, the Inquisition, the big hospital, the Cala, the Quattro Canti, the Pretoria fountain, the Capuchin catacombs, the plague, the revolts, the Jesuits, Serpotta, Villa Palagonia (1715) | 45 | ~130 |
+| `1734_1859` | the academy, the observatory (1790) and Ceres (1801), the botanical garden (1795), the court in exile, Bentinck, the Chinese Palace, the Florio firm, the cholera (1837), the 1820 and 1848 risings | 45 | ~110 |
+| `1860_1945` | Garibaldi, the 1866 revolt, the railway, the Teatro Massimo (1897), the Politeama, the 1891 exhibition, the Florios and Liberty villas, the port, the bombings, the 1943 capture | 45 | ~150 |
+| `1946_present` | the "Sack of Palermo", the Mafia wars, the Maxi Trial, 1992, the Palermo Spring, the Massimo reopened (1997), the Vucciria, the trams, the UNESCO listing (2015), Manifesta (2018), the Capital of Culture, football | 45 | ~180 |
+
+Expected cards are a guide, not a target.
+
+### Lübeck (2026-12-24)
+
+Area: the Hanseatic City of Lübeck as it is today (the old-town island with St Mary's, the cathedral, the Holsten Gate and the Burgtor, St Lorenz, St Jürgen, Travemünde with Priwall, Old Lübeck (Alt Lübeck) at the Schwartau mouth, Schlutup, Blankensee airport). Hamburg, Ratzeburg, Neustadt
+(the Cap Arcona) and Schwartau are OUT. Region: western_europe.
+
+- Dates: Protestant Lübeck took the Gregorian calendar in 1700. Tree-ring dates give the buildings' years: use them. Edge events: Adolf II's founding (1143) in `1143_1225`; Henry the Lion's refounding (1159) there; the imperial freedom (June 1226) in `1226_1529`; the Reformation (1530–1531) in
+  `1530_1805`; the French storm (6 November 1806) in `1806_1936`; the loss of statehood (1 April 1937) in `1937_present`.
+- City status: Lübeck was a free city (1226–1937): its council, laws, guild revolts and constitutions are IN. The Hanseatic diets held in the city are IN as meetings (their decisions, and the League's wars and offices elsewhere, are OUT). The bishops' and Holstein's acts outside the city are OUT.
+- Main stage (IN as cards; a world_ref when the world grid holds the event): the sacks of Old Lübeck (1127, 1138), the fire of 1157, the Danish years (1201–1226), the fires (1251, 1276), the plague (1350, 1367), the Butchers' revolt (1380–1384), the old council's exile (1408–1416), Bernt Notke's Dance of Death (1463), Wullenwever (1533–1535), the Peace of Lübeck (1629), the
+  last Hanseatic diet (1669), the 1806 battle and sack, the 1843–1848 unrest, the vaccine disaster (1930), the air raid (28–29 March 1942), the Lübeck martyrs' arrest, the British entry (2 May 1945), the refugees, the synagogue arsons (1994, 1995), the hostel fire (1996).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1143` | Slavic Liubice, its ring wall, church and mint, Henry of the Obotrites, the sacks | 25 | ~12 |
+| `1143_1225` | the founding, the fire, Henry the Lion, the bishop's seat (1160), the cathedral, the first charters, Barbarossa (1181, 1188), the Danes | 30 | ~25 |
+| `1226_1529` | the freedom, the Lübeck law, St Mary's, the Holy Spirit Hospital (1286), the salt road and the Stecknitz Canal (1398), the diets, the revolts, the Holsten Gate (1478), the Dance of Death, the printers, the merchants' houses | 45 | ~150 |
+| `1530_1805` | the Reformation, Bugenhagen, the Katharineum, Wullenwever, the Adler von Lübeck (1566), the Schiffergesellschaft, the bastions, the Peace, Buxtehude and Bach (1705), the last diet, the orphanage, the first newspaper (1751) | 45 | ~110 |
+| `1806_1936` | the sack, the French department, the railway (1851), the gate saved (1863), the Elbe–Lübeck Canal (1900), the blast furnace, Mann's Buddenbrooks, Travemünde's seaside and flying, the theatre (1908), the 1926 jubilee, the vaccine disaster | 45 | ~150 |
+| `1937_present` | the end of statehood, the raid, the refugees, the fallen bells, the border zone, the ferry port, the music academy, the UNESCO listing (1987), the forged frescoes (1952), the arsons, the Hansemuseum (2015), the Grass and Brandt houses | 45 | ~130 |
+
+Expected cards are a guide, not a target.
+
+### Manchester (2026-12-24)
+
+Area: Greater Manchester, all ten boroughs (Manchester, Salford, Trafford, Stockport, Tameside, Oldham, Rochdale, Bury, Bolton, Wigan) with the airport at Ringway. Liverpool, Warrington, Macclesfield, Quarry Bank at Styal and Saddleworth Moor's crimes outside the area are OUT. Region: western_europe.
+
+- Dates: the year began on 25 March to 1751; Gregorian calendar from September 1752. Edge events: the charter (May 1301) in `1301_1760`; the Bridgewater Canal opens (July 1761) in `1761_1837`; the borough's incorporation (October 1838) in `1838_1893`; the Ship Canal opens (January 1894) in `1894_1945`; the Pan-African Congress (October 1945) in
+  `1894_1945`.
+- The OUT rule: Manchester was never a seat of a higher government. OUT = national laws and elections, wars elsewhere, strikes and trials outside the area. The court leet, the boroughs, the county council (1974–1986) and the combined authority are IN. Firms and inventions count when the work was done in the area.
+- Main stage (IN as cards; a world_ref when the world grid holds the event): the siege (1642), the Bolton massacre (1644), the Jacobites (1745), the cotton riots (1779, 1812, 1826), the Blanketeers (1817), Peterloo (1819), the cholera (1832), the Plug riots (1842), the Anti-Corn Law League, the Cotton Famine, the Manchester Martyrs (1867), the Free Trade Hall protest (1905), the
+  Westhoughton pit disaster (1910), the 1940 Blitz, the Burnden Park disaster (1946), the 1957 and 1967 air crashes, the Moss Side riots (1981), the airport fire (1985), Strangeways (1990), the IRA bomb (1996), the Shipman murders, the Arena bombing (2017), the 2025 synagogue attack.
+- Exhibitions, congresses and games held in the area are IN (the Art Treasures exhibition (1857), the first Trades Union Congress (1868), the 1887 jubilee exhibition, the 2002 Commonwealth Games).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1301` | the Bronze Age finds, Mamucium (about 79), Wigan's Coccium, the Saxon and Danish years (919), the Domesday entries, the barony, the first fairs (1222), the boroughs of Salford, Stockport and Wigan | 30 | ~40 |
+| `1301_1760` | the charter, the collegiate church (1421), the Flemish weavers, the grammar school (1515), Chetham's Library (1653), the siege, John Dee, the first exchange (1729), the Mersey navigation, the infirmary (1752), John Wesley | 45 | ~110 |
+| `1761_1837` | the canals, the first mills, Arkwright and Crompton, the Lit and Phil (1781), Dalton, gas light, the police commissioners, the Guardian (1821), Peterloo, the railway (1830), the cholera, the Mechanics' Institute (1824) | 45 | ~190 |
+| `1838_1893` | the borough, the Free Trade Hall, Engels, the public library (1852), the Hallé (1858), Owens College (1851), Joule, the Town Hall (1877), the parks, Longdendale's water, the synagogues, Newton Heath and City football, Beyer Peacock | 45 | ~210 |
+| `1894_1945` | the Ship Canal, Trafford Park (1896), Rutherford, the suffragettes, Old Trafford (1910), Rylands Library (1900), Hallé, the first airport (Barton, 1930; Ringway, 1938), the garden city Wythenshawe, Alcock and Brown's firm, the Blitz, the 1945 congress | 45 | ~210 |
+| `1946_present` | the Baby computer (1948), the smokeless zone, Coronation Street (1960), Granada, the clearances, the Haçienda (1982), Factory Records, the Metrolink (1992), the bomb, graphene (2004), MediaCity, the football titles, the Arena | 45 | ~270 |
+
+Expected cards are a guide, not a target.
+
+### Glasgow (2026-12-24)
+
+Area: the City of Glasgow (the Cathedral and High Street, the Merchant City, the Gorbals, Govan, Partick, Pollok, Easterhouse, Drumchapel) plus Clydebank, Paisley with the airport at Abbotsinch, and Rutherglen. Greenock, Port Glasgow, Dumbarton, Hamilton, Motherwell and Loch Katrine itself (the waterworks' opening is IN) are
+OUT. Region: western_europe.
+
+- Dates: Scotland's year began on 25 March to 1599; Gregorian calendar from September 1752. St Mungo (6th century) is mostly legend: card only what a source dates, `disputed`. Edge events: the burgh charter (1175–1178) in `1175_1706`; the Union riots (1706) in `1175_1706`; the Union (1707) is a world matter; the Comet (1812) in `1812_1887`; the
+  1888 exhibition and City Chambers (August 1888) in `1888_1945`.
+- The OUT rule: Glasgow was never a national seat. OUT = Scottish and British laws, wars elsewhere, the archbishops' acts for the province. The burgh, the city corporation and Strathclyde (1975–1996) acts about the city are IN. The 1638 General Assembly is IN as a meeting. Ships: launches of famous ships in the area are IN, their later life is
+  OUT.
+- Main stage (IN as cards; a world_ref when the world grid holds the event): the battle of Langside (1568), the 1638 Assembly, the plague (1645–1646), the fires (1652, 1677), the malt tax riots (1725), the Jacobites (1745–1746), the weavers' strike and shootings at Calton (1787), the Radical War (1820), the cholera (1832), the Bread Riot (1848), the City Bank crash
+  (1878), the Ibrox disasters (1902, 1971), the rent strikes (1915), George Square (1919), the Iona Community, the Clydebank Blitz (1941), the Cheapside Street fire (1960), the 1968 storm, the Upper Clyde work-in (1971), the bin strike army (1975), the Bible John and Ice Cream murders, the airport attack (2007), the Clutha crash (2013), the bin lorry crash (2014), the
+  School of Art fires (2014, 2018), Kenmure Street (2021).
+- Exhibitions, congresses and games held in the area are IN (the exhibitions of 1888, 1901, 1911 and 1938, the 1988 Garden Festival, the 1990 City of Culture, the 2014 and 2026 Commonwealth Games, COP26).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1175` | the Antonine Wall forts at the edge (Old Kilpatrick, Castlehill), the Clyde log boats, Govan's stones, the first cathedral (1136), Paisley Abbey (1163), Rutherglen's charter | 30 | ~25 |
+| `1175_1706` | the charters and fair, the cathedral, the bridge, the university (1451), the archbishopric (1492), the Provand's Lordship, the Reformation, Langside, the Tolbooth (1626), the Assembly, the witches of Paisley (1697), the fires, the Merchants House, Port Glasgow's purchase, the Union riots | 45 | ~110 |
+| `1707_1811` | the tobacco trade, the malt tax riots, the Foulis press and academy, Adam Smith, Watt's idea (1765), Black, the Clyde deepened, the Forth and Clyde Canal, the Trades Hall, the Chamber of Commerce (1783), the Royal Infirmary (1794), the Calton weavers | 45 | ~120 |
+| `1812_1887` | the Comet, the Radical War, the Necropolis (1833), the first railways, the shipyards, Lister (1865), Kelvin, Loch Katrine's water (1859), Celtic and Rangers, the City Improvement Trust, the university at Gilmorehill (1870), Singer (1885), the Mitchell Library, the City Bank | 45 | ~210 |
+| `1888_1945` | the exhibitions, the City Chambers, the subway (1896), Kelvingrove (1901), Mackintosh, the great liners, the annexations, Red Clydeside, the housing schemes, the Empire Exhibition, the Blitz | 45 | ~240 |
+| `1946_present` | the Bruce plan, the last tram (1962), the motorway, the Red Road flats, the Burrell (1983), Celtic's homecoming (1967), the work-in, the subway reopened (1980), the "Miles Better" years, the City of Culture, the Riverside Museum, the attacks and disasters, COP26, the 2026 Games | 45 | ~260 |
+
+Expected cards are a guide, not a target.
