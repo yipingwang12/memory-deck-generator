@@ -1,0 +1,512 @@
+# City: Luxembourg x 1867 to 1944 (the fortress pulled down, the parks, the theatre, the horse and electric trams, the
+# railways, the Adolphe Bridge, the synagogue, the Cercle, the banks and ARBED, both German occupations, the air raids of
+# the First World War, the 1919 revolt, the 1920 merger of the suburbs, the Gelle Fra, Radio Luxembourg, the deportations,
+# the liberation and the American headquarters).
+# DRAFT 2026-12-24.
+# Area: Luxembourg City, all its quarters of today (Eich, Hamm, Hollerich, Rollingergrund and Bonnevoie count before the
+# 1920 merger too). Esch, Echternach, Findel airport and the rest of the Grand Duchy are OUT.
+# Rules: cities.md (section Luxembourg), then policy.md. Grouped by theme ("Theme of each subject").
+# World-grid events -> world_refs. Dates: memory pass + web check (45 searches at most; no unauthorised book copies).
+# Main sources: the city magazine ons stad (www.vdl.lu, issue number after the name), lb/en/fr.wikipedia.org (WP),
+# the city tourist office pages (LCTO), forum.lu, the VDL brochures. All dates are Gregorian.
+# A building or line -> its opening; a phase -> its start; a separate start of work is named in the event.
+# Edge events: the garrison's departure (1867), the liberation (10 September 1944) and the first V-3 shells (30 December
+# 1944) are cards here; the Treaty of London is a world_ref; 1945 events belong to 1945_present.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 1867, peg: jockey, confidence: high, source: "en.WP Fortress of Luxembourg",
+     event: "The last Prussian garrison troops leave the fortress", place: "Fortress of Luxembourg",
+     scene: "The last Prussian JOCKEY gallops out of the fortress gate and takes the garrison's flag away for ever."}
+  - {year: 1867, peg: jockey, confidence: high, source: "en.WP Fortress of Luxembourg",
+     event: "Workers begin to pull the fortress down, a task of sixteen years", place: "Fortress walls",
+     scene: "A JOCKEY backs his horse against the fortress wall and kicks out the first stones of the demolition."}
+  - {year: 1867, peg: jockey, confidence: high, source: "lb.WP Groussherzogleche Palais",
+     event: "The government moves its seat into the Refuge Saint-Maximin", place: "Refuge Saint-Maximin",
+     scene: "A JOCKEY herds the ministers' galloping desks across the old town into the Refuge Saint-Maximin."}
+  - {year: 1871, peg: cat, confidence: high, source: "ons stad 132, Aux origines du tram",
+     event: "The Porte Neuve, the fortress gate toward Limpertsberg, is demolished", place: "Porte Neuve",
+     scene: "A giant CAT claws the Porte Neuve to rubble and clears the way to Limpertsberg."}
+  - {year: 1875, peg: eagle, confidence: high, source: "fr.WP Luxembourg (ville)",
+     event: "The fortifications on the Bock are razed", place: "Bock",
+     scene: "An EAGLE bites the fort off the top of the Bock and drops it into the Alzette."}
+  - {year: 1883, peg: foam, confidence: high, source: "M3E museum page on the dismantling",
+     event: "The dismantling of the fortress is solemnly declared complete", place: "Fortress of Luxembourg",
+     scene: "A wave of FOAM swallows the last condemned fortress wall and ends sixteen years of demolition."}
+  - {year: 1909, peg: soap, confidence: high, source: "cerclecite.lu history page",
+     event: "The new Cercle on the Place d'Armes becomes the municipal palace", place: "Cercle, Place d'Armes",
+     scene: "City clerks slide their desks on wet SOAP across the Place d'Armes into the new Cercle."}
+  - {year: 1914, peg: tower, confidence: high, source: "en.WP German occupation in WW I; ons stad 118",
+     event: "German troops occupy the neutral city; the Grand Duchess meets their officer on the Adolphe Bridge",
+     place: "Adolphe Bridge",
+     scene: "A German siege TOWER rolls over the Adolphe Bridge and occupies the city before the young Grand Duchess's eyes."}
+  - {year: 1914, peg: tower, confidence: high, source: "ons stad 118, Stadt Luxemburg und der Luftkrieg",
+     event: "A French airman drops the first bombs near the station by night and hurts nobody", place: "Railway station",
+     scene: "A signal TOWER at the station ducks as the first French bomb bursts beside it at midnight."}
+  - {year: 1914, peg: tower, confidence: high, source: "ons stad 118, Les autorites communales",
+     event: "The German supreme headquarters moves into the Aldringen school", place: "Aldringen school",
+     scene: "General Moltke folds a watch TOWER into the Aldringen school and directs the western front from its top."}
+  - {year: 1915, peg: doll, confidence: high, source: "ons stad 118, Stadt Luxemburg und der Luftkrieg",
+     event: "A French squadron drops twenty-four bombs from Limpertsberg to Hollerich and wounds four people",
+     place: "Limpertsberg to Hollerich",
+     scene: "A phosphorus DOLL falls from a French plane, and its splinters wound four people below."}
+  - {year: 1916, peg: dish, confidence: high, source: "ons stad 118, Stadt Luxemburg und der Luftkrieg",
+     event: "A French night raid kills two people because the sirens do not sound", place: "Station quarter and Hollerich",
+     scene: "A burning DISH spins down on the lit streets of Hollerich and kills two people under silent sirens."}
+  - {year: 1917, peg: dog, confidence: high, source: "ons stad 118, Stadt Luxemburg und der Luftkrieg",
+     event: "A night bomb pierces the malthouse at Clausen", place: "Clausen malthouse",
+     scene: "An iron DOG falls through the roof of the Clausen malthouse and bites a steel girder in two."}
+  - {year: 1918, peg: dove, confidence: high, source: "ons stad 118; lb.WP Gare Letzebuerg",
+     event: "Two British noon raids on the crowded station quarter kill fifteen people", place: "Station quarter",
+     scene: "A steel DOVE dives on the station quarter at noon and kills fifteen people in two raids."}
+  - {year: 1918, peg: dove, confidence: high, source: "ons stad 118; en.WP German occupation in WW I",
+     event: "Twelve British planes bomb Clausen and kill ten people", place: "Clausen",
+     scene: "Clausen looks up at a grey morning DOVE, which lays a bomb and kills ten neighbours."}
+  - {year: 1918, peg: dove, confidence: high, source: "en.WP Luxembourg rebellions",
+     event: "A workers' and soldiers' council proclaims a republic in the city, which lasts only hours",
+     place: "Luxembourg City",
+     scene: "A red-painted DOVE screeches the birth of a republic from a roof and loses its voice within hours."}
+  - {year: 1918, peg: dove, confidence: high, source: "ons stad 118, Les autorites communales",
+     event: "American troops enter the city ten days after the armistice", place: "Luxembourg City",
+     scene: "A giant DOVE leads the American troops into the streets that the Germans have just left."}
+  - {year: 1918, peg: dove, confidence: high, source: "en.WP Luxembourg rebellions",
+     event: "The company of volunteers mutinies in its barracks", place: "Saint-Esprit barracks",
+     scene: "The volunteers bake the officers' DOVE of peace in a pie and mutiny in their barracks."}
+  - {year: 1919, peg: tuba, confidence: high, source: "en.WP Luxembourg rebellions",
+     event: "A crowd invades the Chamber and forms a Committee of Public Safety to set up a republic",
+     place: "Chamber of Deputies",
+     scene: "Protesters ram the Chamber door open with a TUBA and form a Committee of Public Safety."}
+  - {year: 1919, peg: tuba, confidence: high, source: "en.WP Luxembourg rebellions; forum 391",
+     event: "French troops clear the crowd and end the republican revolt", place: "Chamber of Deputies",
+     scene: "A French soldier stuffs his helmet into the rebels' TUBA and silences the new republic."}
+  - {year: 1920, peg: nose, confidence: high, source: "ons stad 123, La fusion communale; forum 404",
+     event: "Hollerich, Rollingergrund, Hamm and Eich merge into the city", place: "Luxembourg City",
+     scene: "The city stretches its NOSE over Hollerich, Rollingergrund, Eich and Hamm and sniffs all four inside."}
+  - {year: 1921, peg: ant, confidence: high, source: "ons stad 123, La fusion communale",
+     event: "The enlarged city elects its first council, with its first two women councillors", place: "Town hall",
+     scene: "A giant ANT carries the first two women councillors up the town hall steps to their seats."}
+  - {year: 1940, peg: horse, confidence: high, source: "ons stad 71; LCTO Second World War circuit",
+     event: "Gauleiter Gustav Simon appears on the Place d'Armes before massed police to show his power",
+     place: "Place d'Armes",
+     scene: "Gauleiter Simon climbs a wooden HORSE on the Place d'Armes and shouts his orders over hundreds of policemen."}
+  - {year: 1940, peg: horse, confidence: high, source: "ons stad 71; LCTO Second World War circuit",
+     event: "The Avenue de la Liberte becomes the Adolf-Hitler-Strasse", place: "Avenue de la Liberte",
+     scene: "A brown cart HORSE kicks the Liberty sign off the avenue and stamps Hitler's name in its place."}
+  - {year: 1940, peg: horse, confidence: high, source: "en.WP Villa Pauly; LCTO Villa Pauly",
+     event: "The Gestapo takes the Villa Pauly as its headquarters", place: "Villa Pauly",
+     scene: "The Gestapo rides a black HORSE through Doctor Pauly's front door and stables terror in his cellar."}
+  - {year: 1940, peg: horse, confidence: high, source: "ons stad 71",
+     event: "The pin war: Nazi youths tear national badges from people in the streets", place: "City streets",
+     scene: "A Nazi youth tears the national pin from a HORSE's mane in the Grand-Rue and gets a bite."}
+  - {year: 1940, peg: horse, confidence: high, source: "ons stad 60, Die Zerstoerung der Gelle Fra",
+     event: "The Germans pull down the Gelle Fra before an angry crowd", place: "Place de la Constitution",
+     scene: "An iron HORSE pulls the Gelle Fra down by a steel cable, and she breaks into three pieces."}
+  - {year: 1940, peg: horse, confidence: high, source: "ons stad 71",
+     event: "The Germans send the Volunteer Company from the station to Weimar for police training",
+     place: "Railway station",
+     scene: "A grey HORSE drags the Volunteer Company's carriage out of the station toward Weimar."}
+  - {year: 1940, peg: horse, confidence: high, source: "ons stad 123, Die Nicht-Eingemeindung von 1943",
+     event: "The German Richard Hengst replaces Mayor Gaston Diderich", place: "Town hall",
+     scene: "Hengst, a stallion of a HORSE, bucks Mayor Diderich off his chair in the town hall and sits on it."}
+  - {year: 1940, peg: horse, confidence: high, source: "en.WP Volksdeutsche Bewegung",
+     event: "Collaborators found the Volksdeutsche Bewegung, the pro-German movement",
+     place: "Luxembourg City",
+     scene: "The teacher Kratzenberg harnesses a HORSE to a cart marked 'Home to the Reich' and calls collaborators to climb on."}
+  - {year: 1942, peg: rhino, confidence: high, source: "ons stad 71; postgroup.lu history",
+     event: "Staff of the main post office strike against forced conscription", place: "Main post office, rue Aldringen",
+     scene: "Postal workers push a RHINO against the sorting-room door and stop work against Hitler's draft."}
+  - {year: 1943, peg: ram, confidence: high, source: "ons stad 123, Die Nicht-Eingemeindung von 1943",
+     event: "A Nazi decree adds Strassen, Walferdange and parts of Hesperange to the city, until the liberation",
+     place: "Strassen and Walferdange",
+     scene: "The Nazi mayor's RAM butts Strassen and Walferdange over the city boundary against their will."}
+  - {year: 1943, peg: ram, confidence: high, source: "ons stad 71, Nationalsozialistische Architektur",
+     event: "Gauleiter Simon approves Hubert Ritter's plan to rebuild the city in Nazi style", place: "Town hall",
+     scene: "Architect Ritter drives a clay RAM through his city model and flattens space for Nazi party halls."}
+  - {year: 1944, peg: warrior, confidence: high, source: "ons stad 71",
+     event: "City officials stop the Germans from blowing up the Adolphe Bridge", place: "Adolphe Bridge",
+     scene: "City officials trip a German WARRIOR on the Adolphe Bridge before he can light the explosives."}
+  - {year: 1944, peg: warrior, confidence: high, source: "gouvernement.lu, 80 years of liberation; ons stad 71",
+     event: "The American 5th Armored Division liberates the city, and Prince Felix returns", place: "Luxembourg City",
+     scene: "An American WARRIOR drives his tank into the cheering city with Prince Felix and sets it free."}
+  - {year: 1944, peg: warrior, confidence: high, source: "ons stad 71",
+     event: "General Bradley opens his forward headquarters, Eagle Tac, in the railway building", place: "Place de Metz",
+     scene: "General Bradley sits a WARRIOR with an eagle's head at the Place de Metz and commands an army group."}
+  - {year: 1944, peg: warrior, confidence: high, source: "patton.lu",
+     event: "General Patton sets up his headquarters in the Fondation Pescatore", place: "Fondation Pescatore",
+     scene: "Patton, the white-haired WARRIOR, spreads his battle maps over the old people's dining tables at the Pescatore."}
+  - {year: 1944, peg: warrior, confidence: high, source: "en.WP V-3 cannon",
+     event: "The German V-3 gun at Lampaden fires its first shells at the city", place: "Luxembourg City",
+     scene: "A distant German WARRIOR lights the long V-3 gun and throws its first shells onto the city."}
+  - {year: 1944, peg: warrior, confidence: high, source: "en.WP Unio'n (March; founded at Bonnevoie)",
+     event: "Resistance groups unite as the Unio'n",
+     place: "Bonnevoie",
+     scene: "Rival resistance groups bolt their armour together at Bonnevoie and build one tall WARRIOR, the Unio'n."}
+
+  # science
+  - {year: 1867, peg: jockey, confidence: high, source: "lb.WP Clinique Saint-Francois",
+     event: "An eye clinic opens in the convent of the Franciscan sisters", place: "Franciscan convent",
+     scene: "Doctor Zartmann lifts a cataract from a JOCKEY's eye in his new clinic at the Franciscan convent."}
+  - {year: 1868, peg: chef, confidence: high, source: "en.WP Timeline of Luxembourg City",
+     event: "The Royal Grand-Ducal Institute joins the learned societies", place: "Luxembourg City",
+     scene: "A CHEF stirs historians, doctors and naturalists into one pot and serves the Royal Grand-Ducal Institute."}
+  - {year: 1869, peg: ship, confidence: high, source: "ons stad 132, Aux origines du tram",
+     event: "The Avenue de l'Arsenal opens as the first avenue over the old ramparts", place: "Avenue de l'Arsenal",
+     scene: "A SHIP ploughs through the old ramparts and leaves the straight Avenue de l'Arsenal in its wake."}
+  - {year: 1875, peg: eagle, confidence: high, source: "ons stad 132; fr.WP Ancien tramway de Luxembourg",
+     event: "The first horse tram runs between the station and the upper town", place: "Station to the upper town",
+     scene: "An EAGLE hauls the first horse tram, horses and all, from the station up to the old town."}
+  - {year: 1875, peg: eagle, confidence: medium, source: "ons stad 132 (date in the stone); en/lb.WP say 1877",
+     event: "Two round locomotive sheds, the Rotondes, rise at Bonnevoie", place: "Rotondes, Bonnevoie",
+     scene: "An EAGLE spreads its iron wings into a round roof over eighteen steam engines at Bonnevoie."}
+  - {year: 1882, peg: oven, confidence: high, source: "lb.WP Jangeli",
+     event: "The narrow-gauge line to Remich opens from the station", place: "Railway station",
+     scene: "A small OVEN on wheels puffs away from the station and opens the narrow-gauge line to Remich."}
+  - {year: 1885, peg: waffle, confidence: medium, source: "C2DH telephone project page (search summary)",
+     event: "The city gets its telephone network", place: "Luxembourg City",
+     scene: "An operator plugs cables into the squares of a giant WAFFLE and connects the city's first callers."}
+  - {year: 1886, peg: fish, confidence: medium, source: "VDL press file 2021; VDL towers page says 1884",
+     event: "The city builds the great reservoir on Limpertsberg",
+     place: "Limpertsberg",
+     scene: "A giant stone FISH spits spring water into the city's new reservoir on Limpertsberg until the basin is full."}
+  - {year: 1896, peg: peach, confidence: high, source: "lb.WP Clinique Saint-Francois",
+     event: "The Clinique Saint-Francois is officially inaugurated", place: "Clinique Saint-Francois",
+     scene: "A Franciscan sister bandages a bruised PEACH, the first patient at the inauguration of her clinic."}
+  - {year: 1900, peg: sauce, confidence: high, source: "en.WP Adolphe Bridge",
+     event: "The first stone of the Adolphe Bridge is laid", place: "Petrusse valley",
+     scene: "Masons pour thick SAUCE for mortar and set the first stone of the Adolphe Bridge in it."}
+  - {year: 1900, peg: sauce, confidence: high, source: "lb.WP Gare Hollerech",
+     event: "The Prince-Henri railway opens its line to Petange with a station at Hollerich", place: "Hollerich station",
+     scene: "A tidal wave of SAUCE pushes the first Petange train out of the new Hollerich station."}
+  - {year: 1903, peg: sumo, confidence: high, source: "en.WP Adolphe Bridge",
+     event: "The Adolphe Bridge opens with the largest stone arch in the world", place: "Adolphe Bridge",
+     scene: "A stone SUMO plants a foot on each side of the Petrusse and becomes the world's widest arch."}
+  - {year: 1904, peg: sewer, confidence: high, source: "lb.WP Charly; ons stad 72",
+     event: "The Charly railway to Echternach opens through the city", place: "Railway station",
+     scene: "The Charly train bursts out of a SEWER beside the station and steams off to Echternach."}
+  - {year: 1907, peg: ski, confidence: high, source: "ons stad 72",
+     event: "The city buys the horse tramway from its private company", place: "Tram depot",
+     scene: "The city straps one SKI under the private horse tram and tows it into public ownership."}
+  - {year: 1908, peg: sofa, confidence: high, source: "ons stad 72; fr.WP Ancien tramway de Luxembourg",
+     event: "The electric tram starts service over the Adolphe Bridge", place: "Adolphe Bridge",
+     scene: "A SOFA with a trolley pole sparks, hums and carries passengers over the Adolphe Bridge."}
+  - {year: 1908, peg: sofa, confidence: high, source: "ons stad 72",
+     event: "The last horse trams stop running", place: "Tram depot, Limpertsberg",
+     scene: "The last tram horse sinks into a SOFA at the depot and retires from the rails."}
+  - {year: 1908, peg: sofa, confidence: high, source: "ons stad 72",
+     event: "The municipal electricity works starts to supply homes", place: "Municipal electricity works",
+     scene: "A municipal electrician plugs a family's SOFA into the new network, and its cushions light the room."}
+  - {year: 1910, peg: dice, confidence: high, source: "lb.WP Gare Letzebuerg",
+     event: "The main hall of the new railway station opens", place: "Railway station",
+     scene: "A giant hollow DICE rolls up to the platforms and opens as the main hall of the station."}
+  - {year: 1913, peg: tomb, confidence: high, source: "lb.WP Gare Letzebuerg; ons stad 132",
+     event: "Builders finish the new stone station in place of the wooden one", place: "Railway station",
+     scene: "Builders bury the old wooden station in a TOMB and complete its stone successor on top."}
+  - {year: 1913, peg: tomb, confidence: high, source: "fr.WP Ancien tramway; lb.WP Letzebuerger Tram",
+     event: "The tram reaches Eich and Dommeldange", place: "Eich and Dommeldange",
+     scene: "The electric tram shunts a TOMB off its new rails at Eich and rolls on to Dommeldange."}
+  - {year: 1922, peg: nun, confidence: high, source: "postgroup.lu history timeline",
+     event: "The city's telephone network gets an automatic switchboard", place: "Luxembourg City",
+     scene: "A robot NUN with a hundred arms sends the operators home and connects every call herself."}
+  - {year: 1922, peg: nun, confidence: high, source: "fr.WP Ancien tramway; lb.WP Letzebuerger Tram",
+     event: "The tram line to Beggen opens", place: "Beggen",
+     scene: "A NUN cranks the tram handle, rings the bell and drives the first tram to Beggen."}
+  - {year: 1923, peg: gnome, confidence: high, source: "fr.WP Ancien tramway; lb.WP Letzebuerger Tram",
+     event: "Trams reach Neudorf and Hollerich", place: "Neudorf and Hollerich",
+     scene: "A GNOME unrolls rails like ribbon from his sack and leads the tram to Neudorf and Hollerich."}
+  - {year: 1924, peg: hanger, confidence: high, source: "fr.WP Ancien tramway; lb.WP Letzebuerger Tram",
+     event: "The tram line to Bonnevoie opens", place: "Bonnevoie",
+     scene: "A tram hooks itself onto a giant HANGER and swings over the railway tracks to Bonnevoie."}
+  - {year: 1926, peg: nacho, confidence: high, source: "ons stad 132; ons stad 72",
+     event: "The first municipal bus line opens, to Hamm", place: "Hamm",
+     scene: "A crisp NACHO on rubber tyres leaves the tram rails behind and opens the bus line to Hamm."}
+  - {year: 1926, peg: nacho, confidence: high, source: "fr.WP Ancien tramway; lb.WP Letzebuerger Tram",
+     event: "The tram line to Merl opens", place: "Merl",
+     scene: "A tram crunches through a giant NACHO that blocks the road and arrives in Merl."}
+  - {year: 1928, peg: knife, confidence: high, source: "ons stad 72; fr.WP Ancien tramway",
+     event: "A tram line opens between Eich and Rollingergrund", place: "Rollingergrund",
+     scene: "A KNIFE slices a groove from Eich to Rollingergrund, and the new tram slides along it."}
+  - {year: 1930, peg: mouse, confidence: high, source: "ons stad 132; fr.WP Ancien tramway",
+     event: "The tram reaches Heisdorf, and the network has its greatest length", place: "Tram line to Heisdorf",
+     scene: "A MOUSE pulls the tram wire all the way to Heisdorf and stretches the network to its limit."}
+  - {year: 1936, peg: match, confidence: medium, source: "gouvernement.lu speech 2015 (search summary)",
+     event: "The Grand Duchess Charlotte Maternity opens", place: "Route d'Arlon",
+     scene: "A midwife strikes a MATCH, warms the first cradle and opens the Charlotte Maternity."}
+
+  # religion
+  - {year: 1870, peg: goose, confidence: high, source: "lb.WP Kathedral Notre-Dame",
+     event: "Pope Pius IX creates the diocese, and Notre-Dame becomes its cathedral", place: "Notre-Dame",
+     scene: "A white GOOSE flies from Rome, drops a mitre on Notre-Dame and turns the church into a cathedral."}
+  - {year: 1873, peg: comb, confidence: high, source: "lb.WP Kierch Letzebuerg-Hollerech",
+     event: "Charles Arendt's neo-Gothic church at Hollerich is finished", place: "Hollerich",
+     scene: "Architect Arendt stands a giant COMB on its back at Hollerich and turns the teeth into Gothic spires."}
+  - {year: 1882, peg: oven, confidence: high, source: "lb.WP Kierch Letzebuerg-Maerel",
+     event: "The village of Merl gets its parish church", place: "Merl",
+     scene: "The villagers of Merl pull a freshly baked church out of a giant OVEN."}
+  - {year: 1888, peg: fife, confidence: high, source: "lb.WP Kierch Letzebuerg-Bouneweg",
+     event: "Saint Joseph's Church at Bonnevoie is finished", place: "Bonnevoie",
+     scene: "Railwaymen of Bonnevoie hoist a giant FIFE upright and blow the first call from their church steeple."}
+  - {year: 1894, peg: bear, confidence: high, source: "lb.WP Synagog; de.WP Synagoge (Luxemburg)",
+     event: "The Moorish-style synagogue is inaugurated", place: "Rue Notre-Dame",
+     scene: "A BEAR lifts a Moorish dome onto the new synagogue, and Rabbi Blumenstein blesses it."}
+  - {year: 1913, peg: tomb, confidence: high, source: "lb.WP Jousefskierch um Lampertsbierg",
+     event: "Saint Joseph's Church at Limpertsberg is finished", place: "Limpertsberg",
+     scene: "Limpertsberg's parishioners roll the stone off a bright TOMB and find their new Saint Joseph's Church inside."}
+  - {year: 1932, peg: moon, confidence: high, source: "lb.WP Kierch Letzebuerg-Gare",
+     event: "The Sacred Heart Church in the station quarter is blessed on Christmas Eve", place: "Station quarter",
+     scene: "On Christmas Eve a heart-shaped MOON lands in the station quarter, and the priest blesses it as a church."}
+  - {year: 1938, peg: movie, confidence: high, source: "lb.WP Kathedral Notre-Dame",
+     event: "The enlarged cathedral opens a new entrance toward the boulevard", place: "Notre-Dame Cathedral",
+     scene: "A MOVIE screen on the boulevard tears open, and pilgrims walk through it into the enlarged cathedral."}
+  - {year: 1941, peg: radio, confidence: high, source: "ons stad 63",
+     event: "The Germans expel the Dominican nuns from Limpertsberg and make their convent a barracks",
+     place: "Limpertsberg",
+     scene: "A barking RADIO drives the Dominican nuns out of their Limpertsberg convent and calls soldiers in."}
+  - {year: 1941, peg: radio, confidence: high, source: "lb.WP Synagog; hmdb.org plaque text",
+     event: "The Gestapo closes the synagogue in May and orders its demolition", place: "Rue Notre-Dame",
+     scene: "A Gestapo RADIO screams through the Friday prayers and orders the synagogue shut and torn down."}
+  - {year: 1943, peg: ram, confidence: high, source: "ons stad 71; lb.WP Synagog",
+     event: "The Nazis finish the destruction of the synagogue", place: "Rue Notre-Dame",
+     scene: "An iron RAM smashes the last wall of the synagogue into the rue Notre-Dame."}
+  - {year: 1944, peg: warrior, confidence: high, source: "lb.WP Kierch Letzebuerg-Bouneweg",
+     event: "An air raid destroys Saint Joseph's Church at Bonnevoie", place: "Bonnevoie",
+     scene: "A stone WARRIOR drops from a bomber over Bonnevoie and crushes Saint Joseph's Church."}
+
+  # arts
+  - {year: 1869, peg: ship, confidence: high, source: "ons stad 74, Wir haben ein Theater",
+     event: "The city theatre opens in the former Capuchin church", place: "Capuchin Theatre",
+     scene: "A painted SHIP sails across the stage of the old Capuchin church and opens the city theatre."}
+  - {year: 1871, peg: cat, confidence: high, source: "ons stad 58; lb.WP Parc municipal",
+     event: "Edouard Andre draws his green crown of parks for the old glacis", place: "Municipal Park",
+     scene: "Edouard Andre dips a CAT's tail in green ink and paints a crown of parks round the city."}
+  - {year: 1872, peg: coin, confidence: high, source: "en.WP Timeline of Luxembourg City",
+     event: "The Pescatore Museum opens", place: "Luxembourg City",
+     scene: "A giant COIN from the banker Pescatore's purse rolls aside and reveals his paintings to the city."}
+  - {year: 1873, peg: comb, confidence: high, source: "lb.WP Villa Vauban",
+     event: "The Villa Vauban is built on the remains of a fortress redoubt", place: "Villa Vauban",
+     scene: "A glove maker combs the ruins of Fort Vauban with a giant COMB and plants his villa there."}
+  - {year: 1876, peg: cage, confidence: high, source: "ons stad 58, Guy Hoffmann; lb.WP Amalia-Monument",
+     event: "The monument to Princess Amalia is unveiled in the park", place: "Municipal Park",
+     scene: "Prince Henri opens a CAGE in the park and shows the crowd his bronze Princess Amalia."}
+  - {year: 1882, peg: oven, confidence: high, source: "lb.WP Casino Luxembourg",
+     event: "The Casino Bourgeois opens for balls and concerts", place: "Casino, rue Notre-Dame",
+     scene: "An OVEN in the rue Notre-Dame opens its door, and dancers waltz into the warm new Casino."}
+  - {year: 1884, peg: fairy, confidence: high, source: "lb.WP Wellem-II.-Monument",
+     event: "The equestrian statue of King William the Second is unveiled", place: "Place Guillaume",
+     scene: "A FAIRY touches a bronze horse on the Knuedler and lifts King William the Second into its saddle."}
+  - {year: 1886, peg: fish, confidence: high, source: "lb.WP Casino Luxembourg",
+     event: "Franz Liszt gives his last public concert", place: "Casino Bourgeois",
+     scene: "Old Franz Liszt plays the silver scales of a FISH at the Casino in his last concert."}
+  - {year: 1891, peg: boot, confidence: high, source: "lb.WP Groussherzogleche Palais",
+     event: "Builders begin to turn the government building into the Grand Ducal Palace", place: "Grand Ducal Palace",
+     scene: "Grand Duke Adolphe kicks the office walls down with a BOOT and has his palace built there."}
+  - {year: 1892, peg: piano, confidence: high, source: "en.WP Timeline of Luxembourg City",
+     event: "The Natural History Museum opens", place: "Pfaffenthal",
+     scene: "A stuffed bear plays the PIANO in Pfaffenthal and calls visitors into the new Natural History Museum."}
+  - {year: 1893, peg: palm, confidence: high, source: "en.WP Cercle artistique de Luxembourg",
+     event: "Artists found the Cercle artistique de Luxembourg", place: "Luxembourg City",
+     scene: "Painters set their easels in a ring round a PALM and found the Cercle artistique."}
+  - {year: 1896, peg: peach, confidence: high, source: "ons stad 87, Die Anfaenge des Kinos",
+     event: "Adolphe Amberg shows moving pictures at the Cafe Metropole", place: "Place d'Armes",
+     scene: "Amberg cranks a glowing PEACH at the Cafe Metropole and throws moving pictures on the wall."}
+  - {year: 1903, peg: sumo, confidence: high, source: "lb.WP Dicks-Lentz-Monument",
+     event: "The monument to the national poets Dicks and Lentz is unveiled", place: "Place d'Armes",
+     scene: "A SUMO tears the cloth off the Dicks and Lentz monument and bellows their verses at the crowd."}
+  - {year: 1906, peg: sushi, confidence: high, source: "lb.WP Conservatoire",
+     event: "The city founds its Conservatory of Music", place: "Conservatory",
+     scene: "A professor rolls violins, flutes and pupils into one giant SUSHI and founds the city Conservatory."}
+  - {year: 1907, peg: ski, confidence: high, source: "ons stad 87, Die Anfaenge des Kinos",
+     event: "The Medingers open the country's first permanent cinema in the Hotel du Luxembourg",
+     place: "Hotel du Luxembourg, behind the palace",
+     scene: "The Medingers screw a SKI to the hotel floor as the first seat of the country's first permanent cinema."}
+  - {year: 1923, peg: gnome, confidence: high, source: "ons stad 60; en.WP Gelle Fra",
+     event: "Claus Cito's war memorial, the Gelle Fra, is unveiled", place: "Place de la Constitution",
+     scene: "A GNOME climbs the tall obelisk and pulls the veil from Claus Cito's golden lady."}
+  - {year: 1923, peg: gnome, confidence: high, source: "en.WP Villa Pauly",
+     event: "The surgeon Norbert Pauly builds his turreted villa", place: "Boulevard de la Petrusse",
+     scene: "A GNOME stacks corner towers on Doctor Pauly's villa until it looks like a small castle."}
+  - {year: 1924, peg: hanger, confidence: high, source: "ons stad 118; lb.WP Mausoleum",
+     event: "The mausoleum of the French soldiers is inaugurated in Notre-Dame cemetery", place: "Notre-Dame cemetery",
+     scene: "A French officer hangs a fallen soldier's coat on a stone HANGER and inaugurates the mausoleum."}
+  - {year: 1928, peg: knife, confidence: high, source: "ons stad 87",
+     event: "The modern cinemas Marivaux and L'Ecran open", place: "Marivaux and L'Ecran cinemas",
+     scene: "A KNIFE slits two white screens in the city, and the cinemas Marivaux and L'Ecran open behind them."}
+  - {year: 1931, peg: moth, confidence: high, source: "ons stad 87; lb.WP Kino Capitole",
+     event: "The Capitole cinema opens near the station", place: "Avenue de la Gare",
+     scene: "A MOTH flies into the first beam of the new Capitole cinema and fills its screen with wings."}
+  - {year: 1932, peg: moon, confidence: high, source: "ons stad 63, Roger Muller",
+     event: "The monument to the poet Michel Rodange is unveiled on the Knuedler", place: "Place Guillaume",
+     scene: "Rodange's sly fox bites a slice of the MOON and lands on the poet's new monument."}
+  - {year: 1933, peg: mummy, confidence: high, source: "en.WP Timeline of Luxembourg City",
+     event: "The Radio Luxembourg Symphony Orchestra is founded", place: "Luxembourg City",
+     scene: "A MUMMY conductor waves a loose bandage and brings Radio Luxembourg's new orchestra to life."}
+  - {year: 1939, peg: map, confidence: high, source: "lb.WP Nationalmusee um Feschmaart",
+     event: "The State Museum takes up its home on the Fish Market", place: "Fish Market",
+     scene: "Director Joseph Meyers unrolls an ancient MAP on the Fish Market and hangs it in his State Museum."}
+
+  # economy
+  - {year: 1869, peg: ship, confidence: high, source: "lb.WP Postgebai Stad Letzebuerg",
+     event: "A post office opens in a former Prussian barracks", place: "Piquet",
+     scene: "A mail SHIP runs aground in the empty Prussian barracks and unloads its letters as a post office."}
+  - {year: 1870, peg: goose, confidence: high, source: "lb.WP Paul Wurth S.A.",
+     event: "Eugene Muller builds a boiler works at Hollerich", place: "Hollerich",
+     scene: "Eugene Muller rivets iron plates round a fat GOOSE and starts his boiler works at Hollerich."}
+  - {year: 1876, peg: cage, confidence: high, source: "lb.WP Hollerecher Schluechthaus",
+     event: "The municipal slaughterhouse opens in Pfaffenthal", place: "Pfaffenthal",
+     scene: "A butcher rolls a cattle CAGE under the Pfaffenthal viaduct and opens the city slaughterhouse."}
+  - {year: 1879, peg: cowboy, confidence: high, source: "en.WP Dommeldange",
+     event: "Metz and Company buys the Thomas steel licence and starts tests at Dommeldange", place: "Dommeldange",
+     scene: "A COWBOY lassoes the phosphorus out of Dommeldange's molten iron with the new Thomas method."}
+  - {year: 1891, peg: boot, confidence: high, source: "lb.WP Paul Wurth S.A.",
+     event: "The young engineer Paul Wurth takes over the Hollerich boiler works", place: "Hollerich",
+     scene: "Engineer Paul Wurth plants his BOOT on the biggest boiler at Hollerich and claims the works."}
+  - {year: 1898, peg: beehive, confidence: high, source: "lb.WP Casino Luxembourg (plaque)",
+     event: "Touring clubs found the International Touring Alliance at the Casino", place: "Casino Bourgeois",
+     scene: "Travellers from many countries swarm into one BEEHIVE at the Casino and found the Touring Alliance."}
+  - {year: 1902, peg: sun, confidence: high, source: "lb.WP Hollerecher Schluechthaus",
+     event: "Hollerich opens its modern slaughterhouse with the country's first refrigeration plant", place: "Hollerich",
+     scene: "The SUN glares at the meat in Hollerich's new slaughterhouse, but the refrigeration plant freezes its rays."}
+  - {year: 1908, peg: sofa, confidence: high, source: "en.WP Dommeldange",
+     event: "The Dommeldange works installs electric steel furnaces", place: "Dommeldange",
+     scene: "Engineers at Dommeldange send current through an iron SOFA and melt it into pure electric steel."}
+  - {year: 1910, peg: dice, confidence: high, source: "lb.WP Postgebai Stad Letzebuerg",
+     event: "The main post office opens in rue Aldringen", place: "Rue Aldringen",
+     scene: "A clerk stamps a giant DICE and posts it through the door of the new main post office."}
+  - {year: 1913, peg: tomb, confidence: high, source: "lb.WP Spuerkeessgebai",
+     event: "The State Savings Bank opens its palace on the Bourbon plateau", place: "Place de Metz",
+     scene: "A cashier slides open a marble TOMB on the Place de Metz and banks the first savings inside."}
+  - {year: 1919, peg: tuba, confidence: medium, source: "BNP Paribas, BGL 100 years (search summary)",
+     event: "The Banque Generale du Luxembourg is founded", place: "Luxembourg City",
+     scene: "Two lawyers pour Belgian money into a TUBA and found the Banque Generale du Luxembourg."}
+  - {year: 1922, peg: nun, confidence: high, source: "lb.WP Arbedsgebai",
+     event: "The steel company ARBED inaugurates its palace", place: "Avenue de la Liberte",
+     scene: "A steel NUN pushes open the heavy doors of the ARBED palace at its inauguration."}
+  - {year: 1929, peg: knob, confidence: high, source: "en.WP Luxembourg Stock Exchange",
+     event: "The Luxembourg Stock Exchange holds its first trading session", place: "Luxembourg City",
+     scene: "A broker turns a brass KNOB, and shouting traders pour into the first session of the Stock Exchange."}
+  - {year: 1930, peg: mouse, confidence: high, source: "lb.WP Hollerecher Schluechthaus",
+     event: "Mayor Diderich inaugurates the central slaughterhouse at Hollerich", place: "Hollerich",
+     scene: "A MOUSE in a butcher's apron welcomes Mayor Diderich to the new central slaughterhouse at Hollerich."}
+  - {year: 1930, peg: mouse, confidence: high, source: "lb.WP Hotel Alfa",
+     event: "The Hotel Alfa rises opposite the station", place: "Place de la Gare",
+     scene: "A MOUSE in a porter's cap drags the first suitcase across the square into the new Hotel Alfa."}
+  - {year: 1933, peg: mummy, confidence: high, source: "en.WP Radio Luxembourg; lb.WP Villa Louvigny",
+     event: "Radio Luxembourg starts regular broadcasts", place: "Luxembourg City",
+     scene: "A MUMMY rips the bandage off its mouth and speaks the first programme of Radio Luxembourg."}
+  - {year: 1937, peg: mug, confidence: high, source: "lb.WP Villa Louvigny",
+     event: "The radio company buys the Villa Louvigny in the park", place: "Villa Louvigny",
+     scene: "The radio company tips a MUG of coins over the Villa Louvigny and buys it for its studios."}
+  - {year: 1939, peg: map, confidence: medium, source: "Radio history pages (search summary)",
+     event: "Radio Luxembourg falls silent to protect the country's neutrality", place: "Villa Louvigny",
+     scene: "An official folds a MAP of neutral Luxembourg over the microphone and silences the radio."}
+  - {year: 1944, peg: warrior, confidence: high, source: "en.WP Radio Luxembourg; LCTO Villa Louvigny",
+     event: "The Americans take over the Radio Luxembourg studios and repair them", place: "Villa Louvigny",
+     scene: "An American WARRIOR splices the cut studio cables at the Villa Louvigny and broadcasts to German soldiers."}
+
+  # society
+  - {year: 1875, peg: eagle, confidence: high, source: "lb.WP Badanstalt",
+     event: "The first public baths and laundry are finished", place: "Rue des Bains",
+     scene: "A muddy EAGLE splashes into a tub and comes out white at the city's first public baths."}
+  - {year: 1883, peg: foam, confidence: high, source: "ons stad 82",
+     event: "The Knuedler hosts the country's first international gymnastics festival", place: "Place Guillaume",
+     scene: "Gymnasts from abroad somersault into a mountain of FOAM on the Knuedler at the festival."}
+  - {year: 1890, peg: bees, confidence: high, source: "lb.WP Waassertierm",
+     event: "Typhus germs are found in the Limpertsberg water basin", place: "Limpertsberg",
+     scene: "Black BEES rise from the Limpertsberg basin and warn the city of typhus in its water."}
+  - {year: 1892, peg: piano, confidence: high, source: "lb.WP Fondation Pescatore",
+     event: "The Fondation Pescatore opens as a home for old people", place: "Fondation Pescatore",
+     scene: "Old citizens wheel a PIANO up the drive and move into the grand new Fondation Pescatore."}
+  - {year: 1892, peg: piano, confidence: high, source: "lb.WP Stater Jongelycee; ons stad 133",
+     event: "The industrial school separates from the Athenee", place: "Athenee",
+     scene: "The headmaster saws the Athenee's PIANO in two and gives half to the new industrial school."}
+  - {year: 1902, peg: sun, confidence: high, source: "ons stad 123",
+     event: "The planner Joseph Stuebben designs the new streets of Limpertsberg", place: "Limpertsberg",
+     scene: "Planner Stuebben presses a SUN onto Limpertsberg's rose fields, and its rays burn in the new streets."}
+  - {year: 1907, peg: ski, confidence: high, source: "ons stad 82",
+     event: "Players found the Sporting Club, the city's first football and athletics club", place: "Luxembourg City",
+     scene: "A footballer scores with one SKI and founds the Sporting Club."}
+  - {year: 1908, peg: sofa, confidence: high, source: "lb.WP Badanstalt",
+     event: "The municipal Art Nouveau baths open", place: "Badanstalt, rue des Bains",
+     scene: "A bather bounces off a wet SOFA into the first water of the Art Nouveau baths."}
+  - {year: 1908, peg: sofa, confidence: high, source: "lb.WP Stater Jongelycee",
+     event: "The industrial and commercial school moves into its new building at Limpertsberg", place: "Limpertsberg",
+     scene: "Four hundred pupils carry one enormous SOFA up to Limpertsberg and occupy their new school."}
+  - {year: 1909, peg: soap, confidence: high, source: "en.WP Association for Women's Interests",
+     event: "A women's association starts the first girls' lycee as a trial", place: "Luxembourg City",
+     scene: "Women scrub the word boys off a school door with SOAP and open the first girls' lycee."}
+  - {year: 1911, peg: tattoo, confidence: high, source: "en.WP Association for Women's Interests",
+     event: "The girls' lycee becomes a state school at Limpertsberg", place: "Limpertsberg",
+     scene: "The state inks its seal as a TATTOO on the girls' lycee and makes it a public school."}
+  - {year: 1911, peg: tattoo, confidence: medium, source: "UEFA and match lists (search summary)",
+     event: "Luxembourg plays its first football international, against France, and loses", place: "Luxembourg City",
+     scene: "A French forward inks four goals as a TATTOO on Luxembourg's shin in its first international."}
+  - {year: 1917, peg: dog, confidence: high, source: "ons stad 118, Les autorites communales",
+     event: "Workers of the city's electricity and gas services strike for higher pay", place: "Municipal works",
+     scene: "The gasworks guard DOG joins the strike, sits on the main valve and barks for higher pay."}
+  - {year: 1919, peg: tuba, confidence: high, source: "ons stad 72",
+     event: "A city tram hits the Charly locomotive in the first serious tram accident", place: "Luxembourg City",
+     scene: "A TUBA blares too late, and a city tram crashes into the Charly locomotive."}
+  - {year: 1921, peg: ant, confidence: high, source: "ons stad 90, Chronik des Fuhrparks",
+     event: "Four great fires alarm the city, and it gets a motor fire engine", place: "Luxembourg City",
+     scene: "A red ANT sprays four burning houses from its jaws as the city's first motor fire engine."}
+  - {year: 1922, peg: nun, confidence: high, source: "ons stad 90",
+     event: "Nine men form the city's professional fire brigade", place: "Luxembourg City",
+     scene: "A NUN slides down the pole and turns nine volunteers into the city's first paid firemen."}
+  - {year: 1923, peg: gnome, confidence: high, source: "ons stad 82; en.WP CA Spora Luxembourg",
+     event: "The Sporting and Racing clubs merge as CA Spora", place: "Cafe du Commerce, Place d'Armes",
+     scene: "A GNOME sews the Sporting and Racing shirts together on a cafe table and creates Spora."}
+  - {year: 1925, peg: nail, confidence: high, source: "en.WP Union Luxembourg",
+     event: "Two football clubs merge as Union Luxembourg", place: "Luxembourg City",
+     scene: "One long NAIL pierces two football clubs and fixes them together as Union Luxembourg."}
+  - {year: 1926, peg: nacho, confidence: medium, source: "lesfrontaliers.lu (search summary)",
+     event: "The girls' lycee gets its new building at Limpertsberg", place: "Limpertsberg",
+     scene: "A giant NACHO rises at Limpertsberg as the gable of the girls' new lycee."}
+  - {year: 1931, peg: moth, confidence: medium, source: "en.WP Stade Josy Barthel; ons stad 82 says 1930",
+     event: "The Municipal Stadium opens on the route d'Arlon", place: "Route d'Arlon",
+     scene: "A giant MOTH folds its wings into a grandstand and opens the Municipal Stadium."}
+  - {year: 1939, peg: map, confidence: medium, source: "luxracines.lu: Cortège historique, 22 April",
+     event: "A historical procession marks the centenary of the country's independence",
+     place: "Luxembourg City",
+     scene: "Costumed marchers carry a hundred-year-old MAP of the free country at the head of the centenary procession."}
+  - {year: 1941, peg: radio, confidence: high, source: "lb.WP Hotel des Terres Rouges",
+     event: "A fire damages the Terres Rouges building, and firemen come from Trier", place: "Hotel des Terres Rouges",
+     scene: "A RADIO bursts into flames in the Terres Rouges building and calls firemen from Trier."}
+  - {year: 1941, peg: radio, confidence: high, source: "LCTO Central Station - Deportations; ons stad 71",
+     event: "The first train deports over three hundred Jews to the Litzmannstadt ghetto", place: "Railway station",
+     scene: "A station RADIO calls three hundred Jews by name onto the night train to Litzmannstadt."}
+  - {year: 1942, peg: rhino, confidence: high, source: "LCTO Central Station - Deportations",
+     event: "A train takes elderly Jews from the city to the Theresienstadt ghetto", place: "Railway station",
+     scene: "A RHINO blocks the station exit while the Gestapo loads elderly Jews for Theresienstadt."}
+  - {year: 1942, peg: rhino, confidence: high, source: "ons stad 72; ons stad 132",
+     event: "The first train of resettled families leaves Hollerich for the east", place: "Hollerich station",
+     scene: "A RHINO shoves whole families with their suitcases into the first resettlement train at Hollerich."}
+  - {year: 1942, peg: rhino, confidence: high, source: "ons stad 71; ons stad 132",
+     event: "The first forced conscripts leave the city by train for the German army", place: "Hollerich station",
+     scene: "A RHINO in a German helmet drives the first forced conscripts along the platform into the train."}
+  - {year: 1943, peg: ram, confidence: high, source: "LCTO Central Station - Deportations",
+     event: "The seventh and last train deports ten Jews from the city", place: "Railway station",
+     scene: "A RAM butts the wagon door shut behind the last ten Jews whom the Nazis deport."}
+  - {year: 1944, peg: warrior, confidence: high, source: "ons stad 71; lb.WP Gare Letzebuerg",
+     event: "Allied raids on the station yards from May to September kill over a hundred people",
+     place: "Station and Zwickau marshalling yard",
+     scene: "A railway WARRIOR raises his shield over the marshalling yard, but the Allied bombs smash it."}
+  - {year: 1944, peg: warrior, confidence: high, source: "en.WP Luxembourg American Cemetery",
+     event: "American soldiers lay out a military cemetery at Hamm", place: "Hamm",
+     scene: "Soldiers bury the first fallen American WARRIOR in the frozen field at Hamm."}
+
+# Events that a world cell already holds (no card here; the year is the world cell's year).
+world_refs:
+  - {year: 1867, event: "The Treaty of London ends the Luxembourg crisis and orders the fortress demolished", cell: western_europe_politics_1800_1945}
+  - {year: 1890, event: "Luxembourg separates from the Netherlands", cell: western_europe_politics_1800_1945}
+  - {year: 1919, event: "Luxembourg gives women the vote", cell: western_europe_society_1800_1945}
+  - {year: 1921, event: "The Belgium-Luxembourg Economic Union", cell: western_europe_economy_1800_1945}
+  - {year: 1940, event: "Germany invades Luxembourg and occupies the capital", cell: western_europe_politics_1800_1945}
+
+# Events left out of the cards, with the reason.
+out_refs:
+  - {year: 1890, event: "Adolphe becomes Grand Duke", reason: "accession; the rebuilt palace is a card"}
+  - {year: 1911, event: "ARBED is founded by merger", reason: "national company; its city palace is a card"}
+  - {year: 1912, event: "Marie-Adelaide becomes Grand Duchess", reason: "accession"}
+  - {year: 1919, event: "Marie-Adelaide abdicates and Charlotte succeeds", reason: "abdication and accession"}
+  - {year: 1941, event: "The census becomes a vote against Germany", reason: "national event"}
+  - {year: 1942, event: "The general strike against conscription", reason: "starts at Wiltz; the city post strike is a card"}
