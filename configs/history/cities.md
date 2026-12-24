@@ -565,6 +565,110 @@ the Umayyads (711), the caliphate ends (1031), Castile (1236), the French sack (
 (1803), the Union capture (1862), Storyville closes (1917), Betsy (1965). Seattle — Alki (1851), the Great Fire
 (1889), the general strike (1919), the world's fair (1962), the WTO protests (1999).
 
+### Group E cities (chosen by the user 2026-12-24; areas and eras proposed by Claude, not yet approved)
+
+Source of the list: a survey of reference books (Norwich, *The Great Cities in History* and *Cities That Shaped the Ancient World*; Hall, *Cities in
+Civilization*: contents read in full; DK *Great Cities*, Bosworth, Dumper and Stanley, Wilson: partial contents only), Wikipedia's list of the largest cities in history, and Claude's own
+additions. The user took all of them. Living cities come first; ruins are grouped by region, one timeline per group.
+
+| City | Area | Region | From |
+|---|---|---|---|
+| Copenhagen (`copenhagen`) | Copenhagen and Frederiksberg municipalities + Amager with Kastrup airport and Dragør + Kongens Lyngby; Roskilde, Helsingør and Malmö OUT | western_europe | Norwich |
+| Palermo (`palermo`) | the comune of Palermo + Monreale + Bagheria and Solunto; Cefalù and Agrigento OUT | western_europe | Norwich |
+| Lübeck (`lubeck`) | the Hanseatic city with Travemünde and Old Lübeck (Alt Lübeck); Hamburg and Ratzeburg OUT | western_europe | Norwich, Wilson |
+| Manchester (`manchester`) | Greater Manchester (Manchester, Salford, Stockport, Bolton, Oldham, Rochdale, Wigan …); Liverpool OUT | western_europe | Hall |
+| Glasgow (`glasgow`) | the City of Glasgow + Clydebank, Paisley, Rutherglen and Govan; Greenock OUT | western_europe | Hall |
+| Detroit (`detroit`) | Wayne, Oakland and Macomb counties (Dearborn, Highland Park, Hamtramck, Pontiac, Warren); Windsor, Flint and Ann Arbor OUT | north_america | Hall |
+| Memphis, Tennessee (`memphis_tennessee`) | Shelby County; Fort Pillow and the Mississippi and Arkansas suburbs OUT | north_america | Hall |
+| Agra (`agra`) | Agra district (the fort, the Taj Mahal, Sikandra) + Fatehpur Sikri; Mathura OUT | south_asia | Norwich |
+| Mecca (`mecca`) | Mecca city with Mina, Muzdalifah, Arafat and Hudaybiyyah; Jeddah, Ta'if and Medina OUT | west_asia | Norwich |
+| Aleppo (`aleppo`) | Aleppo city and its suburbs; Ain Dara and the Dead Cities OUT | west_asia | Dumper and Stanley |
+| Fez (`fez`) | the city (Fes el-Bali, Fes el-Jdid, the Mellah, the Ville Nouvelle); Volubilis, Moulay Idriss and Meknes OUT | north_africa | largest cities |
+| Luoyang (`luoyang`) | Luoyang prefecture-level city (Erlitou, Yanshi, Mangshan, Longmen, the White Horse Temple); Shaolin (Dengfeng) OUT | east_asia | largest cities |
+| Luxor (`luxor`) | Luxor governorate (Karnak, the west bank with the Valley of the Kings, Medinet Habu, Armant, Esna) + Amarna as a named exception; Dendera and Edfu OUT | north_africa | Norwich |
+| Trier (`trier`) | the city with Pfalzel, Igel and St Matthias; Luxembourg OUT | western_europe | Norwich |
+| Naples (`naples`) | the Metropolitan City of Naples (Vesuvius, Pompeii, Herculaneum, Pozzuoli, Cumae, Baiae, Capri, Ischia); Caserta, Salerno and Paestum OUT | western_europe | Claude; Pompeii: Norwich |
+| Hamburg (`hamburg`) | the city-state (Altona, Harburg, Wandsbek, Neuengamme, Finkenwerder); Neuwerk OUT | western_europe | Claude |
+| Genoa (`genoa`) | the comune of Genoa (Sampierdarena, Sestri, Nervi, Pegli); Portofino and the colonies OUT | western_europe | Claude |
+| Seville (`seville`) | the municipality + Santiponce (Italica) + Camas (the Carambolo treasure); Carmona, Cádiz and Córdoba OUT | western_europe | Claude |
+| Granada (`granada`) | the municipality (the Alhambra, the Albaicín, Sacromonte) + Santa Fe + Víznar and Alfacar (the 1936 shootings) | western_europe | Claude |
+| Tabriz (`tabriz`) | Tabriz county (the Ark, the Blue Mosque, the bazaar, Rab'-e Rashidi, Shanb-e Ghazan); Maragheh, Soltaniyeh and Ardabil OUT | west_asia | Claude |
+| Bukhara (`bukhara`) | the city + Varakhsha, Paykend, Vobkent and Gijduvan (the oasis); Samarkand OUT | central_asia | Claude |
+| Karachi (`karachi`) | Karachi Division (with Manora, Bhambore/Banbhore as a named exception, Chaukhandi); Thatta and Hyderabad OUT | south_asia | Claude |
+| Ho Chi Minh City (`ho_chi_minh_city`) | the city in its limits before the 2025 merger (Saigon, Chợ Lớn, Gia Định, Củ Chi, Cần Giờ); Biên Hòa and Vũng Tàu OUT | southeast_asia | Claude |
+| Salvador (`salvador`) | the municipality (incl. Itaparica as a named exception); the Recôncavo towns OUT | latin_america | Claude |
+| Bogotá (`bogota`) | the Capital District + Soacha; Guatavita, Zipaquirá and Chía OUT | latin_america | Claude |
+| Nairobi (`nairobi`) | Nairobi County (incl. Karen, Langata, Kibera, the national park) + Kikuyu town; Thika and Limuru OUT | subsaharan_africa | Claude |
+| Aden (`aden`) | Aden governorate (Crater, Ma'alla, Tawahi, Little Aden, Sheikh Othman); Lahij OUT | west_asia | Dumper and Stanley |
+| Baku (`baku`) | Baku and the Absheron peninsula (Icherisheher, Bibi-Heybat, Ateshgah, Balakhani, Sumgait) + Gobustan rock art | west_asia | Dumper and Stanley |
+| Benin City (`benin_city`) | the city with the Iya (walls and moats) and Gwato/Ughoton, its port; Lagos OUT | subsaharan_africa | Norwich |
+
+| Ruins, by region | Sites | Region |
+|---|---|---|
+| Mesopotamian cities (`mesopotamia`) | Uruk, Ur, Eridu, Nippur, Girsu/Lagash, Babylon, Assur, Nimrud, Nineveh | west_asia |
+| Aegean and Anatolian cities (`aegean_anatolia`) | Knossos, Mycenae, Çatalhöyük, Hattusa, Troy, Ephesus, Pergamum | eastern_europe + west_asia |
+| Caravan cities and Persian capitals (`petra_palmyra_persepolis`) | Petra, Palmyra, Persepolis, Pasargadae | west_asia |
+| Greek and Roman provincial cities (`greek_roman_provinces`) | Akragas (Agrigento), Paestum, Nîmes with the Pont du Gard, Leptis Magna | western_europe + north_africa |
+| Nubia and Aksum (`meroe_aksum`) | Kerma, Napata, Meroë, Aksum | north_africa + subsaharan_africa |
+| Mesoamerican cities (`mesoamerica`) | La Venta, San Lorenzo, Monte Albán, Tikal, Palenque, Calakmul, Copán, Chichén Itzá | latin_america |
+| Caral and the Peruvian coast (`caral`) | Caral-Supe, Chan Chan, Moche | latin_america |
+| South Asian ruined cities (`south_asia_ruins`) | Mohenjo-daro, Harappa, Anuradhapura, Polonnaruwa, Hampi (Vijayanagara) | south_asia |
+| Angkor and Ayutthaya (`angkor_ayutthaya`) | Angkor with Hariharalaya and Koh Ker, Ayutthaya | southeast_asia |
+| Early Chinese capitals (`linzi_anyang`) | Linzi, Anyang (Yinxu) | east_asia |
+| Merv (`merv`) | Erk Kala, Gyaur Kala, Sultan Kala, Bayramaly | central_asia |
+
+Rules for the ruins: a card is an event at the site (a building, a siege, a sack, a named king's work at the site, a dated inscription, the discovery and digs, damage and conservation); wars and laws of the
+state are OUT. The world grid holds many of these events (Mecca, Babylon, Aleppo, Fez, Tikal, Aksum, Ayutthaya, Saigon most of all): `world_refs`, not cards. A date by one named chronology (middle
+chronology for the Bronze Age Near East, the GMT correlation for the Maya); the event text names the site, because the file holds several.
+
+Court OUT rule applies to each seat of government: Copenhagen, Palermo (the Muslim emirs, the Norman kings, the viceroys), Agra (the Lodis and Mughals), Mecca (the Sharifs' acts outside the city, the Saudi state), Aleppo
+(Hamdanids, Zengids, Ayyubids), Fez (Idrisids, Marinids, Wattasids, Alaouites), Luoyang (all dynasties), Luxor (the pharaohs), Trier (the Tetrarchs, the electors), Naples (the kingdom), Granada (Zirids, Nasrids), Tabriz
+(Ilkhanids, Qara Qoyunlu, Aq Qoyunlu, Safavids), Bukhara (Samanids, the khans and emirs), Karachi (1947–1959), Ho Chi Minh City (Cochinchina, South Vietnam), Salvador (to 1763), Bogotá, Nairobi (from 1905), Aden (South Yemen; the government from
+2015), Baku, Benin City (the Obas: works in the city IN). Lübeck, Hamburg and Genoa as city-states: city government IN, wars and colonies elsewhere OUT.
+
+### Group E eras (proposed by Claude 2026-12-24, not yet approved)
+
+- **Copenhagen (`copenhagen`)**: `pre1167`, `1167_1535`, `1536_1727`, `1728_1848`, `1849_1944`, `1945_present`
+- **Palermo (`palermo`)**: `pre831`, `831_1071`, `1072_1281`, `1282_1733`, `1734_1859`, `1860_1945`, `1946_present`
+- **Lübeck (`lubeck`)**: `pre1143`, `1143_1225`, `1226_1529`, `1530_1805`, `1806_1936`, `1937_present`
+- **Manchester (`manchester`)**: `pre1301`, `1301_1760`, `1761_1837`, `1838_1893`, `1894_1945`, `1946_present`
+- **Glasgow (`glasgow`)**: `pre1175`, `1175_1706`, `1707_1811`, `1812_1887`, `1888_1945`, `1946_present`
+- **Detroit (`detroit`)**: `pre1701`, `1701_1804`, `1805_1902`, `1903_1945`, `1946_1973`, `1974_present`
+- **Memphis, Tennessee (`memphis_tennessee`)**: `pre1819`, `1819_1877`, `1878_1947`, `1948_1977`, `1978_present`
+- **Agra (`agra`)**: `pre1504`, `1504_1647`, `1648_1802`, `1803_1946`, `1947_present`
+- **Mecca (`mecca`)**: `pre610`, `610_692`, `693_1516`, `1517_1802`, `1803_1923`, `1924_present`
+- **Aleppo (`aleppo`)**: `pre333bce`, `333bce_636`, `637_1259`, `1260_1515`, `1516_1919`, `1920_2010`, `2011_present`
+- **Fez (`fez`)**: `789_1068`, `1069_1275`, `1276_1548`, `1549_1911`, `1912_present`
+- **Luoyang (`luoyang`)**: `pre770bce`, `770bce_24`, `25_493`, `494_617`, `618_906`, `907_1948`, `1949_present`
+- **Luxor (`luxor`)**: `pre1550bce`, `1550bce_1070bce`, `1069bce_31bce`, `30bce_1797`, `1798_1921`, `1922_present`
+- **Trier (`trier`)**: `pre286`, `286_485`, `486_1306`, `1307_1793`, `1794_present`
+- **Naples (`naples`)**: `pre79`, `79_1138`, `1139_1502`, `1503_1733`, `1734_1860`, `1861_1945`, `1946_present`
+- **Hamburg (`hamburg`)**: `pre1189`, `1189_1528`, `1529_1805`, `1806_1870`, `1871_1932`, `1933_1945`, `1946_present`
+- **Genoa (`genoa`)**: `pre1099`, `1099_1338`, `1339_1527`, `1528_1796`, `1797_1914`, `1915_present`
+- **Seville (`seville`)**: `pre712`, `712_1247`, `1248_1502`, `1503_1716`, `1717_1928`, `1929_present`
+- **Granada (`granada`)**: `pre1013`, `1013_1237`, `1238_1491`, `1492_1807`, `1808_present`
+- **Tabriz (`tabriz`)**: `pre1265`, `1265_1500`, `1501_1779`, `1780_1904`, `1905_present`
+- **Bukhara (`bukhara`)**: `pre709`, `709_1219`, `1220_1499`, `1500_1867`, `1868_1919`, `1920_present`
+- **Karachi (`karachi`)**: `pre1839`, `1839_1946`, `1947_1978`, `1979_present`
+- **Ho Chi Minh City (`ho_chi_minh_city`)**: `pre1859`, `1859_1944`, `1945_1975`, `1976_present`
+- **Salvador (`salvador`)**: `pre1549`, `1549_1762`, `1763_1888`, `1889_present`
+- **Bogotá (`bogota`)**: `pre1538`, `1538_1809`, `1810_1947`, `1948_present`
+- **Nairobi (`nairobi`)**: `pre1899`, `1899_1962`, `1963_present`
+- **Aden (`aden`)**: `pre1839`, `1839_1966`, `1967_present`
+- **Baku (`baku`)**: `pre1806`, `1806_1919`, `1920_1990`, `1991_present`
+- **Benin City (`benin_city`)**: `pre1897`, `1897_present`
+- **Mesopotamian cities (`mesopotamia`)**: `pre2334bce`, `2334bce_1595bce`, `1594bce_539bce`, `538bce_present`
+- **Aegean and Anatolian cities (`aegean_anatolia`)**: `pre1180bce`, `1180bce_133bce`, `132bce_1869`, `1870_present`
+- **Caravan cities and Persian capitals (`petra_palmyra_persepolis`)**: `pre330bce`, `330bce_273`, `274_present`
+- **Greek and Roman provincial cities (`greek_roman_provinces`)**: `pre210bce`, `210bce_476`, `477_present`
+- **Nubia and Aksum (`meroe_aksum`)**: `pre270bce`, `270bce_350`, `351_present`
+- **Mesoamerican cities (`mesoamerica`)**: `pre378`, `378_899`, `900_present`
+- **Caral and the Peruvian coast (`caral`)**: `pre1470`, `1470_present`
+- **South Asian ruined cities (`south_asia_ruins`)**: `pre993`, `993_1564`, `1565_present`
+- **Angkor and Ayutthaya (`angkor_ayutthaya`)**: `pre1351`, `1351_1766`, `1767_present`
+- **Early Chinese capitals (`linzi_anyang`)**: `pre221bce`, `221bce_present`
+- **Merv (`merv`)**: `pre1221`, `1221_present`
+
 ## Cities and eras
 
 ### London (2026-11-12)
