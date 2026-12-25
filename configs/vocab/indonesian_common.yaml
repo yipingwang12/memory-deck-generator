@@ -18,6 +18,9 @@ semantic: indonesian_common.semantic.jsonl # semantic class per word → artifac
 ipa: indonesian_common.ipa.tsv # IPA per word; written by `deck-vocab --ipa` (Wiktionary, then ipa_llm, then spelling rules)
 ipa_llm: indonesian_common.ipa_llm.jsonl # LLM IPA for loans and for words whose `e` no rule can settle
 etymology: indonesian_common.etymology.jsonl # brief etymology per NON-cognate word; rules in indonesian_common.etymology.policy.md
+verb_patterns: # base + affixes per verb → artifact `verb_family` + names; rules in indonesian_common.verb_patterns.policy.md
+  rows: indonesian_common.verb_patterns.jsonl
+  names: indonesian_common.verb_patterns.yaml
 policy: configs/vocab/indonesian_common.policy.md
 artifact: vocab_indonesian_common.json
 config_path: manual/vocab_indonesian_common.yaml

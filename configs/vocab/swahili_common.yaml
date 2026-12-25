@@ -26,6 +26,9 @@ cognates: swahili_common.cognates.jsonl # English cognates (borrowings) → arti
 semantic: swahili_common.semantic.jsonl # semantic class per word → artifact `semantic` + `semantic_labels`; rules + codes in semantic_classes.policy.md
 ipa: swahili_common.ipa.tsv # IPA per word; written by `deck-vocab --ipa` (Wiktionary, then ipa_llm, then spelling rules)
 etymology: swahili_common.etymology.jsonl # brief etymology per NON-cognate word; rules in swahili_common.etymology.policy.md
+verb_patterns: # base + affixes per verb → artifact `verb_family` + names; rules in swahili_common.verb_patterns.policy.md
+  rows: swahili_common.verb_patterns.jsonl
+  names: swahili_common.verb_patterns.yaml
 policy: configs/vocab/swahili_common.policy.md
 artifact: vocab_swahili_common.json
 config_path: manual/vocab_swahili_common.yaml

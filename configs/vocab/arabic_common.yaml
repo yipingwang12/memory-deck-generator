@@ -31,6 +31,9 @@ tagger_pos: true            # LLM records show the tagger's POS shares (noun ʕa
 clitic_shares: true         # a prefix (و ف ب ل ك س) also earns each token it is written on
 curated: arabic_common.curated.jsonl
 audit: arabic_common.audit.jsonl
+verb_patterns: # base + affixes per verb → artifact `verb_family` + names; rules in arabic_common.verb_patterns.policy.md
+  rows: arabic_common.verb_patterns.jsonl
+  names: arabic_common.verb_patterns.yaml
 policy: configs/vocab/arabic_common.policy.md
 artifact: vocab_arabic_common.json
 config_path: manual/vocab_arabic_common.yaml
