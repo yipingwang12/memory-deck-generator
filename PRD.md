@@ -185,6 +185,14 @@ Collection config: top-level `collection_title` + `poems` list, each with `poem_
 - `deck-history-check` checks pegs, scenes and references; `deck-history-dups` reports reworded duplicates. There is no quiz artifact yet.
 - Rules: `configs/history/policy.md` (grid), `configs/history/cities.md` (cities). Waves and open items: `configs/history/grid.md`, [`docs/history/city-waves.md`](docs/history/city-waves.md). Design: [`docs/design/city-timelines.md`](docs/design/city-timelines.md).
 
+### Exploration: vocabulary from dense texts (2026-12-24)
+Learn deck words from coherent text instead of a list. Used for Polish: 23 poems cover 90.5% of the deck (`configs/vocab/poems/polish/`, Word file from `scripts/build_vocab_poems.py`). Undecided for the other languages.
+- **Written poems work as a format**: three poems covered every target word (Chinese top 100, German top 300, German 3000–3100 without cognates). Their effect on recall is not tested.
+- **Real literature is about as dense**: the *Duineser Elegien* bring one off-deck word per 8 words, against one target word per 7 in the 3000–3100 poem. They rank 10th of 22 literary texts for variety; *Der Tod in Venedig* ranks first.
+- **Before any build**: compare recall from a poem with recall from the matching deck on similar word bands.
+
+Method, full table and the poems: [docs/design/vocab-in-context.md](docs/design/vocab-in-context.md).
+
 ## Output
 Excel `.xlsx` workbook, two sheets:
 - Detail sheet — one row per entry with initials and chunk acronym highlighted on first row of each chunk
