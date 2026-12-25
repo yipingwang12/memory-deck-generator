@@ -557,6 +557,38 @@ Each of the 1,138 Polish verbs has its prefixes, its base verb and the role of t
 - **When the deck grows**, add a row per new verb. The build fails on a stale word, an unknown prefix, or a base
   that two verbs share and no family names. It does not report a verb with no row.
 
+## Verb patterns (Arabic, Turkish, Indonesian, Swahili, 2026-12-24)
+
+Each verb of these four decks has its base and its affixes, each affix with a name. A family is the verbs that share
+a base. Only verbs are in it, not the nouns and adjectives of the same root. Config key `verb_patterns: {rows, names}`;
+files `<lang>_common.verb_patterns.{jsonl,yaml,policy.md}`. Code: `vocab_verb_patterns.py`. Display only: item
+identities do not change. Polish keeps its own `verb_families`.
+
+| Deck | Verbs | Families of 2+ (verbs in them) | Second and third labels | `clear: false` |
+|---|---|---|---|---|
+| Arabic | 708 | 128 (290) | form I–X; role of the form (causative, reflexive …); root type (sound, hollow …) | 22 |
+| Turkish | 583 | 133 (305) | suffixes; built from a verb, a noun or adjective, or simple | 30 |
+| Indonesian | 978 | 207 (489) | affix pattern (`meN-…-kan`, `ber-` …) | 4 |
+| Swahili | 1,268 | 303 (805) | extensions; origin of the base | 9 |
+
+- **Families are small.** Polish has 63 families of five or more; these decks have 19 (Swahili), 3, 3 and 1. The
+  affix or form is the more useful filter here.
+- **Draft by script, judged by agents**, sorted by draft base so that one agent sees a whole family.
+- **Check**: an Opus agent analysed 120 random verbs per deck without the answers.
+
+| Deck | Same base | Same affixes | Other label |
+|---|---|---|---|
+| Arabic | 119 | 120 | role 110 |
+| Turkish | 115 | 114 | – |
+| Indonesian | 118 | 120 | – |
+| Swahili | 109 | 112 | origin 114 |
+
+  The numbers are from before the corrections that the check caused. The check and the first pass are both language
+  models, so they can share an error. No speaker of the languages has read the rows.
+- **Least certain**: the role of an Arabic form, the origin of a Swahili base (52 are `unknown`), and Swahili bases
+  where the simple verb is rare.
+- **When the deck grows**, add a row per new verb.
+
 ## Status and history (from PRD §8)
 
 - Source: **wordfreq** frequency ranking ⋈ **CC-CEDICT** (CC-BY-SA 4.0) for pinyin + glosses. A curation tool for the quiz's `matching` deck, **not** a full-export deck: the deck stays `source: manual` (protected from the clear + orchestrator sync; carries live FSRS history), so — like equations' curated content — heavy lifting is done once and **committed as data**, then `build` assembles the artifact deterministically (offline, no API key).

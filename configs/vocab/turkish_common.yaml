@@ -29,6 +29,9 @@ semantic: turkish_common.semantic.jsonl # semantic class per word → artifact `
 ipa: turkish_common.ipa.tsv # IPA per word → artifact `ipa` + `ipa_source`; written by `deck-vocab --ipa` (Wiktionary via cache/kaikki_tr)
 ipa_llm: turkish_common.ipa_llm.jsonl # LLM IPA for words Wiktionary lacks (source `llm`)
 etymology: turkish_common.etymology.jsonl # brief etymology per NON-cognate word → artifact `etymology`; rules in turkish_common.etymology.policy.md
+verb_patterns: # base + affixes per verb → artifact `verb_family` + names; rules in turkish_common.verb_patterns.policy.md
+  rows: turkish_common.verb_patterns.jsonl
+  names: turkish_common.verb_patterns.yaml
 policy: configs/vocab/turkish_common.policy.md
 artifact: vocab_turkish_common.json
 config_path: manual/vocab_turkish_common.yaml

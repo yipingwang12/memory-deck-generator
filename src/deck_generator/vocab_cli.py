@@ -42,7 +42,7 @@ from .deck_export import DEFAULT_DECKS_DIR, config_hash
 from wordfreq import top_n_list, word_frequency
 
 from . import vocab, vocab_etymology, vocab_families, vocab_ipa, vocab_ipa_rules, vocab_kaikki, vocab_lemmas
-from . import vocab_arabic, vocab_swahili
+from . import vocab_arabic, vocab_swahili, vocab_verb_patterns
 
 _DEFAULT_ARTIFACT = "vocab_chinese_common.json"
 
@@ -595,6 +595,10 @@ def _build(cfg: dict, curated_path: Path, config_path: Path, out_dir: Path) -> N
         names = vocab_families.load_names(base / cfg["verb_families"]["names"])
         entries = vocab_families.load_families(base / cfg["verb_families"]["rows"], names, words)
         art |= {"verb_family": entries, **vocab_families.used_names(entries, names)}
+    if cfg.get("verb_patterns"):
+        paths = {key: config_path.parent / name for key, name in cfg["verb_patterns"].items()}
+        art |= vocab_verb_patterns.artifact_fields(
+            paths["rows"], vocab_verb_patterns.load_names(paths["names"]), words)
     out_dir.mkdir(parents=True, exist_ok=True)
     out = out_dir / cfg.get("artifact", _DEFAULT_ARTIFACT)
     out.write_text(json.dumps(art, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
