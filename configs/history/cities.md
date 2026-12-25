@@ -5435,3 +5435,110 @@ OUT. Region: western_europe.
 | `1946_present` | the Bruce plan, the last tram (1962), the motorway, the Red Road flats, the Burrell (1983), Celtic's homecoming (1967), the work-in, the subway reopened (1980), the "Miles Better" years, the City of Culture, the Riverside Museum, the attacks and disasters, COP26, the 2026 Games | 45 | ~260 |
 
 Expected cards are a guide, not a target.
+
+### Benin City (2026-12-24)
+
+Area: Benin City in Edo State, Nigeria: the Oredo, Egor and Ikpoba-Okha local government areas (the Oba's palace, Ring Road (King's Square), Igun Street, Ogbe, Uselu, Ugbowo with the university, the airport), the Iya (the city walls and moats, with their outer enclosures round the city), and Ughoton (Gwato), the old river port.
+Lagos, Sapele, Warri, Ife, Owo and the rest of Edo State (Auchi, Ekpoma, Okada) are OUT. The modern Republic of Benin (Dahomey) is another country: check each search hit. Region: subsaharan_africa.
+
+- Dates: the king list and its reign years come mostly from Egharevba's *Short History of Benin* (1934) and are schematic before the 18th century. An event dated only from it: `(traditional date)` in the event, confidence `low`. The Ogiso kings, Oranmiyan and other founding legends are OUT. European visits and mission letters
+  carry firmer dates; Portuguese dates before October 1582 are Julian. The Iya dates are radiocarbon: calibrated date first. Edge events: all of 1897 is in `1897_present` (the killing of Phillips's party, the capture, the fire, the Oba's surrender, trial and exile); the Gallwey treaty (1892) is in `pre1897`.
+- The OUT rule covers the kingdom's court while Benin City is its seat (to 1897): accessions, deaths, court titles, the Oba's laws for the kingdom, and wars elsewhere (Idah, Eko/Lagos, Akure, Ekiti). An Oba's walls, gates, streets, palace, guild quarters, shrines and markets in the city are IN, and so are a rebellion or civil war fought in the city, a foreign visit to the city or Ughoton, and a
+  European trade post or church there. From 1914 the Oba rules no state: restorations, coronations and deaths with a city stage are IN. The Mid-West Region, Bendel State and Edo State have their seat here (from 1963): their governors, elections and state laws are OUT unless the city is the subject.
+- Bronzes: the looting (1897), the casters' work in the city, museums in the city and objects returned to the city or its palace are IN. Sales, displays and handovers elsewhere (London, Berlin, Abuja) are OUT.
+- Main stage (IN as cards; a world_ref when the world grid holds the event): the great wall and moat and the palace rebuilding of Ewuare, the first Portuguese visit (1472 or 1485–1486), the Portuguese church and mission (1515–1516), Windham and Pinteado (1553), Bird and Newton, and Welsh (1588–1591), the Capuchin mission (1651), the civil war and the ruined city seen by van Nyendael (about 1700), Landolphe's land grant at Ughoton (1778; his fort on Borodo island is OUT), Belzoni's death at Gwato (1823), Burton's visit (1862), the Gallwey treaty (1892), the 1897 killing, capture, fire, looting and trial, the restoration (1914), the water-rate protests (1937–1940), the capture by Biafran troops (August 1967), the "Republic of Benin" and the federal recapture (September 1967), the prison break of October 2020, the coronation of 2016, the protest at the new
+  museum (MOWAA, November 2025).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1897` | the earthworks, the walls and nine gates, the palace, the guild quarters and Igun Street, the Portuguese and the church, Ughoton's trade posts, the English, Dutch, French and Capuchin visitors, the civil war, the queen mother's palace at Uselu, Burton, the treaty | 40 | ~70 |
+| `1897_present` | the expedition, the British station and hospital, the golf course, the mission and Holy Aruosa church, the schools (Edo College, 1937), the restoration, the palace rebuilt, Egharevba and the museum, the water scheme, Goodwin's and Connah's digs, the regional capital (1963), the war, the university (1970), the teaching hospital, the stadium, the airport, the brewery, the moats listed and damaged, Erediauwa and Ewuare II, the returned bronzes, MOWAA | 45 | ~150 |
+
+Expected cards are a guide, not a target.
+
+### Aden (2026-12-24)
+
+Area: Aden governorate, Yemen: Crater (Seera with its fort and island, the Tawila Tanks, the Aidrus mosque), Ma'alla, Tawahi (Steamer Point), Khormaksar with the airport, Sheikh Othman, Dar Saad, Al-Mansoura, Little Aden (Al-Buraiqa) with the refinery, Madinat ash-Sha'b (Al-Ittihad), the harbour and its roads.
+Lahij, Abyan (Zinjibar), Perim, Socotra, Mocha, Sana'a and the Radfan mountains are OUT. Region: west_asia. Also grep the south_asia cells for the years under Bombay and India (1839–1937).
+
+- Dates: convert Hijri dates for the Islamic centuries. Portuguese dates before October 1582 are Julian. The legends (Cain's grave, Shaddad's city) are OUT. The age of the Tanks is not known: `disputed`, or approximate as the source says. Edge events: the British capture (19 January 1839) in `1839_1966`; all of 1967 is in `1967_present`.
+- The OUT rule covers each government seated in the area: the Zuray'ids (acts outside the city), the Aden Colony and Protectorate (treaties and wars with the inland states), the Federation of South Arabia (seat at Al-Ittihad), South Yemen (1967–1990: national laws, congresses' decisions, wars with the north elsewhere), and the government of Yemen in Aden from 2015 (cabinets, decrees). A ruler's walls, tanks, mosques,
+  customs house, port and city laws are IN. The settlement's own government (the Resident's city works, the Township and Municipality, the 1959 legislative election riots) is IN. A coup, battle, strike or attack fought in the city is IN.
+- Main stage (IN as cards; a world_ref when the world grid holds the event): the *Periplus* on Eudaemon Arabia, the Kish blockade (1135), the Ayyubid, Rasulid and Tahirid captures, the Ming fleet's visits, Albuquerque's failed assault (1513), the Mamluk attack (1516), the Ottoman capture (1538) and recapture (1548), the Lahij sultan's rule, the wreck of the *Duria Dawlat* (1837), Haines's capture (1839), the Arab attacks
+  (1839–1841), Haines's fall (1854), Rimbaud (1880), the Turkish advance to Sheikh Othman (1915), the 1932 riots, the Italian air raids (1940), the 1947 riots against the Jews, the airlift of the Jews, the strikes (1956–1960), the Queen's visit (1954), the airport grenade (December 1963), the UN mission, the Crater mutiny and reoccupation (June–July 1967), the British departure (November 1967), the
+  Lufthansa and other hijacked aircraft at Aden (1972, 1977), the January 1986 fighting, unity proclaimed (May 1990), the hotel bombings (December 1992), the capture of July 1994, the USS *Cole* (October 2000), the battle of Aden (March–July 2015), the attacks of 2015–2019, the fighting of January 2018 and August 2019, the airport attack (30 December 2020), the events of 2025–2026 (each needs two independent outlets).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1839` | Eudaemon Arabia, the incense and India trade, the Persians, the Zuray'ids, the walls and customs house, the Jewish merchants of the Geniza, Ibn Battuta and Marco Polo, the Rasulid port, the Tahirids and al-Aydarus, the Portuguese, the Ottomans, the English and Dutch ships, Lahij's rule, Haines's survey | 40 | ~70 |
+| `1839_1966` | the capture, the new town and forts, the free port, the coaling station, the Tanks cleared (1850s), the cables, the churches, synagogues and schools, the Crescent and its hotels, the salt works, the Hunter account (1877), Khormaksar airfield, the crown colony, the newspapers, the riots, the refinery, the trade unions, the flats of Ma'alla, the hospital, the radio and television, the Emergency | 45 | ~170 |
+| `1967_present` | the Crater mutiny, the withdrawal, the Suez closure and the empty port, the university (1970s), the museums, the brewery, the 1986 fighting, the oil finds' effect, unity, the free zone and container terminal (1999), the wars, the *Cole*, the Gulf Cup (2010), the southern movement, the battle, the attacks, the floods (2020), the epidemics, the airport | 45 | ~130 |
+
+Expected cards are a guide, not a target.
+
+### Bukhara (2026-12-24)
+
+Area: the city of Bukhara (the Ark, the shahristan, Lab-i Hauz, the trading domes, Po-i Kalyan, the Samanid Mausoleum park, Bolo Hauz, Sitorai Mohi Hosa, the Naqshband shrine at Qasr-i Arifan, Chor-Bakr at Sumitan, Fayzabad) and its oasis: Varakhsha, Paykend, Vobkent, Gijduvan, Romitan, Afshana, Kagan (New Bukhara) with its station and the emir's palace, the airport.
+Samarkand, Karshi, Kermine (Navoi), Rabat-i Malik, Karakul, Charjuy and the Gazli gas field are OUT (the Gazli earthquakes' damage in the city is IN). Region: central_asia.
+
+- Dates: convert Hijri dates. Russian Turkestan dates before February 1918 are Julian. Narshakhi's stories of the founding (Afrasiab, Siyavush) are legendary: OUT. Digs at Bukhara and Paykend give archaeological dates. Edge events: Qutayba's capture (709) in `709_1219`; the Mongol capture (February 1220) in `1220_1499`; Shaybani's capture (1500 or 1501, the grid has 1501) in `1500_1867`;
+  the treaty of 1868 in `1868_1919`; the Red Army's storm (September 1920) in `1920_present`.
+- The OUT rule covers each government seated in the city: the Samanids (892–999), the Shaybanid, Janid and Manghit khans and emirs (to 1920), the Bukharan People's Soviet Republic (1920–1924): accessions, coin reforms, wars and treaties elsewhere are OUT. Walls, gates, the Ark, madrasas, mosques, baths, bazaars, pools and canals are IN; so are sieges, revolts, executions and embassies received in the city.
+  The oasis's Bukhar Khudahs count as city rulers.
+- Main stage (IN as cards; a world_ref when the world grid holds the event): the sack of Paykend (706), Qutayba's capture and the first mosque, the rising of Sharik (750–751), Muqanna's followers in the oasis, the fires of the 10th century, the Karakhanid entries, the Khwarazmshah's captures, the Mongol sack (1220), Mahmud Tarabi's revolt (1238), the Ilkhanid sack (1273), Jenkinson (1558), the Kazakh siege (1598), Nader Shah (1740), Nasrullah's siege (1826–1827),
+  Burnes (1832), Stoddart and Conolly's execution (1842), Vámbéry (1863), the railway (1888), the riots of January 1910, the Jadids' procession (1917), Kolesov's attack (March 1918), the storm and fire of 1920, the capital moved away (1924–1925), the UNESCO listing (1993), the 2,500-year jubilee (1997).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre709` | the oasis's first settlements, the citadel and the shahristan, Paykend, Varakhsha and its paintings, the Bukhar Khudah coins, the Zoroastrian and Buddhist traces, the first Arab raids (674–706) | 30 | ~20 |
+| `709_1219` | the mosques, the walls, the Samanid mausoleum, the library, al-Bukhari and Ibn Sina in the city, the fires, the earthquake or collapse of the mosque, the Karakhanid buildings (the Kalyan and Vobkent minarets, Magok-i Attari), the Burhan sadrs, the revolt of Sinjar | 40 | ~60 |
+| `1220_1499` | the sack, Mas'ud Beg's madrasa, Tarabi, the second sack, Sayf al-Din Bakharzi's shrine, Buyan Quli Khan's tomb, Ibn Battuta, the Naqshbandis, Ulugh Beg | 30 | ~25 |
+| `1500_1867` | the Kalyan mosque (1514), Mir-i Arab, the domes, Kosh-madrasa, Chor-Bakr, Lab-i Hauz, Nadir Divan-begi, Abdulaziz Khan's madrasa, the Jewish quarter, the envoys, the Manghit works, the slaves, the travellers | 45 | ~90 |
+| `1868_1919` | the Russian agency, New Bukhara, the railway, the banks, the bacteriologists, the hospital, the Jadid schools, the first newspapers, the riots, Sitorai Mohi Hosa, the revolution, Kolesov | 40 | ~50 |
+| `1920_present` | the storm, the republic's schools and museum, the pools drained, the water tower, the theatre, the mosques closed, the digs and restorations, the evacuees, the airport, the pedagogic institute, the earthquakes of 1976 and 1984, independence, the UNESCO listing, the Silk and Spices festival, the fast train, the biennial (2025) | 45 | ~100 |
+
+Expected cards are a guide, not a target.
+
+### Agra (2026-12-24)
+
+Area: Agra district, Uttar Pradesh: Agra city (the fort, the Taj Mahal, Itimad-ud-Daulah, the Ram Bagh, the cantonment, Civil Lines, Dayalbagh, Tajganj), Sikandra, Fatehpur Sikri, Samugarh, Bah and Bateshwar, Kheragarh, the Kheria airfield.
+Mathura, Bharatpur, Dholpur, Firozabad and Etawah are OUT. Region: south_asia.
+
+- Dates: convert Hijri dates; English dates before September 1752 are Julian. Edge events: Sikandar Lodi's founding (1504 or 1505) and the earthquake (July 1505) in `1504_1647`; the court's move to Delhi (1648) in `1648_1802`; Lake's capture (October 1803) in `1803_1946`; the Taj's completion years (1643, 1648, 1653) as the sources give them, the grid has 1653.
+- The OUT rule covers the Lodi and Mughal courts while Agra or Fatehpur Sikri is the seat (1504–1648 with breaks, and Shah Jahan's court): accessions, laws, land and coin reforms, wars elsewhere, court births and weddings are OUT; forts, palaces, tombs, gardens, mosques, sieges and embassies received in the city are IN. The North-Western Provinces had their seat here (1836–1858, high court to 1869): provincial acts OUT, the arrival of the
+  seat and its buildings IN.
+- Main stage (IN as cards; a world_ref when the world grid holds the event): the earthquake of 1505, the captures of 1526, 1540, 1555 and 1556, Akbar's fort and Fatehpur Sikri, Hawkins's visit (1609; Roe met the court at Ajmer: OUT), the plagues, the battle of Samugarh (1658), Shah Jahan's captivity, Shivaji's escape (1666), the Jats' raid on Akbar's tomb (1680s), the Jat capture (1761), Najaf Khan's capture (1773–1774), the Maratha years, Lake's siege (1803), the
+  famine (1837–1838), the 1857 siege and battle, the scaffolds on the Taj (1942), the Taj verdict (1996), the summit (2001), the Dalit protests and riots, the storms that damaged the Taj (2018).
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre1504` | the painted-pottery finds, Fatehpur Sikri's older sites and Jain images, Bateshwar, the fort of Badalgarh, Salman's poem and the Ghaznavid raid | 25 | ~8 |
+| `1504_1647` | the Lodi city, Babur's gardens, Sher Shah and Humayun, Akbar's fort, Fatehpur Sikri, the Jesuits and their church, the English and Dutch houses, Akbar's tomb, Nur Jahan's works, the Jama Masjid (1648; edge), the Taj | 45 | ~65 |
+| `1648_1802` | the court's leaving, the Moti Masjid, Aurangzeb's outer wall, Samugarh, the captivity, Shivaji, the travellers (Bernier, Tavernier), the Jats, the Marathas, Hessing's tomb, the poets Mir and Nazir | 40 | ~50 |
+| `1803_1946` | the capture, Agra College (1823), St John's College (1850), the medical school, the bank, the presidency, the famine, 1857, the church and cathedral, the Central Jail, the railways and bridges, the Radha Soami faith and Dayalbagh, Curzon's restorations, the university, the shoe trade, the airfield | 45 | ~110 |
+| `1947_present` | the refugees, the university institutes, the hotels, the Taj and pollution, the UNESCO listings (1983, 1986), the Kheria air base, Yanni's concert (1997), the expressways (2012, 2016), the metro (2024), the riots, the epidemics, the air crash of 2024 in the district | 45 | ~130 |
+
+Expected cards are a guide, not a target.
+
+### Mecca (2026-12-24)
+
+Area: the city of Mecca with the Grand Mosque and the Kaaba, Ajyad, Jabal al-Nour (Hira), Jabal Thawr, Mina with the Jamarat, Muzdalifah, Arafat with Nimrah and Namirah mosques, Hudaybiyyah, al-Tan'im, Abraj al-Bait, Jabal Omar.
+Medina, Jeddah, Ta'if, Badr, Rabigh and Hunayn's battle are OUT. Region: west_asia. Also grep the north_africa cells for the Fatimid, Ayyubid and Mamluk centuries.
+
+- Dates: convert Hijri dates; give the CE year of the month when the source has it. Events of the Prophet's life come from the later tradition: `(traditional date)` in the event and confidence `medium` at most, unless a world cell holds them. The stories of Adam, Abraham and Ishmael at the Kaaba are legendary: OUT. Edge events: the first revelation (610) and the Hijra (622) in `610_692`; al-Hajjaj's capture (692) in `610_692`, Abd al-Malik's
+  rebuilt Kaaba (693) in `693_1516`; the Ottoman takeover (1517) in `1517_1802`; the Saudi capture (1803) in `1803_1923`; the Ikhwan entry (October 1924) in `1924_present`.
+- The OUT rule covers the sharifs' acts outside the city (accessions, wars in the Hejaz and Najd), the caliphs and sultans elsewhere, the Kingdom of Hejaz (1916–1925: national acts) and the Saudi state (seat in Riyadh: its laws are OUT unless Mecca is the subject). Fights in the city, works on the mosque, water, roads, schools, the pilgrimage's events and disasters in the area are IN. A famous pilgrim's visit counts only when the visit itself is well dated and
+  leaves a mark on the city (a building, a riot, a written account).
+- Main stage (IN as cards; a world_ref when the world grid holds the event): the Kaaba rebuilt (about 605), Hudaybiyyah (628), the conquest (630), the farewell pilgrimage (632), the sieges (683, 692), al-Mahdi's enlargement (777–783), Zubayda's water, the Alid risings (786, 815), the Qarmatian sack (930), the floods and the fires (1399–1400), the Ottoman works (1570s), the collapse and rebuilding of 1629–1631, the Saudi occupation (1803–1813), the
+  cholera years (1831, 1865, 1893), the 1916 fight, the Ikhwan entry, the Grand Mosque seizure (1979), 1987, the Mina fires (1975, 1997), the stampedes (1990, 1994, 1998, 2004, 2006, 2015), the crane collapse (September 2015), the closing of 2020, the heat deaths of 2024.
+
+| era slug | years | searches | expected cards |
+|---|---|---|---|
+| `pre610` | the settlement and Quraysh, Zamzam dug again, Hashim's trade, the Fijar wars, the Kaaba's covers | 25 | ~6 |
+| `610_692` | the early Muslims, the boycott, the conquest, the first enlargements (638, 646), the dams, the sieges, Ibn al-Zubayr | 35 | ~20 |
+| `693_1516` | the Umayyad and Abbasid enlargements, the colonnades, Zubayda, the risings, al-Azraqi and al-Fasi's histories, the Qarmatians, the sharifs in the city, the travellers (Nasir-i Khusraw, Ibn Jubayr, Ibn Battuta), the Rasulid and Mamluk madrasas, the fire of 1400, the coffee ban | 45 | ~85 |
+| `1517_1802` | Suleiman's minbar, minaret and aqueduct (1570s), Sinan's arcades, Qutb al-Din's history, the flood of 1630, the fights of sharifs in the streets, the fort of Ajyad (1780s) | 40 | ~50 |
+| `1803_1923` | the Wahhabi years, the Egyptians, Burckhardt, Burton, the cholera, Snouck Hurgronje and the first photographs, the first recording, the printing press (1880s), the Sawlatiyya school (1875), the hospital, the 1909 constitution, the Arab Revolt | 45 | ~65 |
+| `1924_present` | the Saudi entry, the kiswa factory, the newspapers, the floods, the schools and university, the mosque's enlargements (1955, 1988, 2011), the tunnels and tents, the seizure, the disasters, Abraj al-Bait (2012), the metro (2010), the fast train, the closing of 2020 | 45 | ~150 |
+
+Expected cards are a guide, not a target.
