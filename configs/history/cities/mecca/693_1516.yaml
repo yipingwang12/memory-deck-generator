@@ -1,0 +1,739 @@
+# City: Mecca x 693 to 1516 (Umayyad and Abbasid Mecca, the Alid risings, the first sharifs, Ayyubids and Rasulids,
+# the Mamluk protectorate). DRAFT 2026-12-24.
+# Area: Mecca with the Hajj sites (Mina, Muzdalifah, Arafat, Hudaybiyyah, Tan'im, Jabal al-Nour, Jabal Thawr).
+# Rules: cities.md, rules/mecca.md, policy.md. OUT rule: accessions, wars and court of the sharifs outside the city,
+# caliphs and sultans elsewhere, Medina, Jeddah, Ta'if -> out_refs. World-grid events -> world_refs.
+# Main sources: F. Wuestenfeld, Geschichte der Stadt Mekka (Chroniken IV, 1861, public domain, after al-Azraqi,
+# al-Fasi and Qutb al-Din); German WP on the Great Mosque ("mosque, de") and on Qaytbay's madrasa; English WP;
+# floods: Cengiz 2022 (to 750), Atas 2023 (Abbasid), Erol 2020 (Mamluk).
+# Hijri dates: a stated Hijri day or month -> its CE year (tabular calendar), medium when only Wuestenfeld has it.
+# A Hijri year alone -> the CE year of the source; if the source has none, the CE year with most of the Hijri year,
+# always medium. Hajj = Dhu l-Hijja of the Hijri year. A building -> its completion; a phase -> its start.
+# Peg: last two digits of the year.
+# confidence: high | medium | low | disputed | unverified (no source found)
+dates:
+  # politics
+  - {year: 712, peg: tongue, confidence: medium, source: "Wuestenfeld IV §150 (AH 93)",
+     event: "Governor Khalid al-Qasri threatens from the pulpit all who shelter fugitives; the scholar Sa'id ibn Jubayr is seized",
+     place: "Great Mosque pulpit",
+     scene: "Khalid al-Qasri's TONGUE cracks like a whip from the pulpit and drags the scholar Sa'id ibn Jubayr out of hiding."}
+  - {year: 748, peg: reef, confidence: medium, source: "Wuestenfeld IV §157 (AH 130)",
+     event: "Umayyad troops storm Mecca back from the Kharijites and kill their general Abu Hamza",
+     place: "Maymun's Well",
+     scene: "Abu Hamza trips on a dry REEF at Maymun's Well, and the Umayyad troops kill him and retake Mecca."}
+  - {year: 762, peg: chain, confidence: medium, source: "Wuestenfeld IV §160 (AH 145)",
+     event: "Supporters of the Medinan rebel Muhammad al-Nafs al-Zakiyya take Mecca from the Abbasid governor",
+     scene: "The Medinan rebels snap the CHAIN across the road into Mecca, and the Abbasid governor runs."}
+  - {year: 775, peg: eagle, confidence: medium, source: "Wuestenfeld IV §162 (7 Dhu l-Hijja 158)",
+     event: "Caliph al-Mansur dies at the edge of Mecca; a hundred graves are dug to hide which one is his",
+     place: "Maymun's Well",
+     scene: "An EAGLE digs a hundred graves near Mecca with its claws, and nobody can tell which one hides Caliph al-Mansur."}
+  - {year: 786, peg: fish, confidence: high, source: "WP: Battle of Fakhkh (11 June 786)",
+     event: "Battle of Fakhkh: Abbasid troops crush the Alid rebels at the edge of Mecca and kill their leader al-Husayn ibn Ali",
+     place: "Fakhkh valley",
+     scene: "Abbasid soldiers net the Alid rebels like FISH in the dry valley of Fakhkh and kill their leader al-Husayn."}
+  - {year: 802, peg: sun, confidence: medium, source: "Wuestenfeld IV §177 (Dhu l-Hijja 186)",
+     event: "Harun al-Rashid hangs the pacts of succession of his sons al-Amin and al-Ma'mun inside the Kaaba",
+     place: "Kaaba",
+     scene: "Harun al-Rashid nails the SUN to the wall inside the Kaaba, and on its face stand the pacts of his two sons."}
+  - {year: 812, peg: tongue, confidence: medium, source: "Wuestenfeld IV §182 (Rajab 196)",
+     event: "Governor Dawud ibn Isa declares Caliph al-Amin deposed and has Mecca swear loyalty to al-Ma'mun",
+     place: "Hijr, beside the Kaaba",
+     scene: "Governor Dawud bites his TONGUE on the name al-Amin, spits it out, and makes Mecca swear to al-Ma'mun."}
+  - {year: 815, peg: doll, confidence: medium, source: "Wuestenfeld IV §183 (Hajj 199)",
+     event: "The Alid rebel al-Husayn al-Aftas takes Mecca and strips the Kaaba of its hangings and gold",
+     place: "Kaaba",
+     scene: "Al-Aftas undresses the Kaaba like a DOLL: he pulls off its hangings and scrapes the gold from its door."}
+  - {year: 815, peg: doll, confidence: medium, source: "Wuestenfeld IV §184 (Rabi I 200)",
+     event: "The Alid rebels in Mecca proclaim Muhammad al-Dibaj caliph",
+     scene: "The Alid rebels put a crown on an old DOLL of a man, Muhammad al-Dibaj, and shout that he is caliph."}
+  - {year: 816, peg: dish, confidence: medium, source: "Wuestenfeld IV §184 (20 Dhu l-Hijja 200)",
+     event: "After the Abbasids retake Mecca, the anti-caliph Muhammad al-Dibaj gives up his claim from the pulpit",
+     place: "Great Mosque pulpit",
+     scene: "On the pulpit, Muhammad al-Dibaj smashes a DISH marked caliph, and his claim to the title is gone."}
+  - {year: 818, peg: dove, confidence: medium, source: "Wuestenfeld IV §187 (after the flood of 202)",
+     event: "Ibrahim ibn Musa of the Alids comes from Yemen, takes Mecca by force and kills the deputy governor",
+     scene: "A war DOVE from Yemen flies Ibrahim ibn Musa into Mecca by force and pecks the deputy governor to death."}
+  - {year: 865, peg: jelly, confidence: medium, source: "Wuestenfeld IV §198 (AH 251); WP: Mosque (de)",
+     event: "Isma'il ibn Yusuf plunders Mecca for fifty days, then comes back and starves the city in a long siege",
+     scene: "Isma'il ibn Yusuf eats the last JELLY in Mecca outside the walls, while the besieged people pay silver for bread."}
+  - {year: 866, peg: judge, confidence: medium, source: "Wuestenfeld IV §198 (Arafat day 251)",
+     event: "Isma'il ibn Yusuf attacks the pilgrims at Arafat and kills about eleven hundred",
+     place: "Arafat",
+     scene: "Isma'il ibn Yusuf rides onto the plain of Arafat as a hanging JUDGE and condemns eleven hundred pilgrims to the sword."}
+  - {year: 876, peg: cage, confidence: medium, source: "Wuestenfeld IV §200 (8 Dhu l-Hijja 262)",
+     event: "The butchers and the corn dealers of Mecca fight in the streets; nineteen people die",
+     scene: "A Mecca butcher locks a corn dealer in a hen CAGE, and the street fight of the two trades kills nineteen."}
+  - {year: 883, peg: foam, confidence: medium, source: "Wuestenfeld IV §201 (Dhu l-Hijja 269)",
+     event: "Troops of Ibn Tulun of Egypt are beaten near Mecca, and Ibn Tulun is cursed in the Great Mosque",
+     place: "Great Mosque",
+     scene: "FOAM flies from the preacher's lips as he curses Ibn Tulun in the Great Mosque, and it washes the beaten Egyptians away."}
+  - {year: 885, peg: waffle, confidence: medium, source: "Wuestenfeld IV §201 (Hajj 271)",
+     event: "Pilgrims and soldiers fight at the gates of the Great Mosque, and Governor Yusuf is taken prisoner",
+     place: "Gates of the Great Mosque",
+     scene: "The pilgrims' soldiers press Governor Yusuf flat as a WAFFLE between the two mosque doors and take him prisoner."}
+  - {year: 908, peg: sofa, confidence: medium, source: "Wuestenfeld IV §204 (12 Dhu l-Hijja 295)",
+     event: "Troops at Mina refuse to swear loyalty to the new boy caliph al-Muqtadir, and a deadly fight follows",
+     place: "Mina",
+     scene: "The troops at Mina hack to pieces the SOFA set out for the oath to the boy caliph, and the loyal men strike back."}
+  - {year: 952, peg: lion, confidence: medium, source: "Wuestenfeld IV §210 (Hajj 340)",
+     event: "Iraqi and Egyptian pilgrim troops fight over who leads the Hajj and its prayers",
+     place: "Arafat road",
+     scene: "The Egyptian troops roar like a LION, carry off the pulpit, and beat the Iraqi troops for the lead of the Hajj."}
+  - {year: 976, peg: cage, confidence: medium, source: "Wuestenfeld IV §211 (AH 365)",
+     event: "Fatimid troops from Egypt besiege Mecca until it names their caliph in the prayers",
+     scene: "The Fatimid troops shut Mecca like a CAGE and give it food only when it prays for their caliph."}
+  - {year: 1012, peg: tongue, confidence: high, source: "WP: Sharifate of Mecca (1012); Wuestenfeld §216",
+     event: "The sharif Abu'l-Futuh declares himself caliph, but soon gives up the title",
+     scene: "Sharif Abu'l-Futuh tastes the word caliph on his TONGUE, finds it too hot, and spits it out within months."}
+  - {year: 1063, peg: gem, confidence: medium, source: "Wuestenfeld IV §219 (Hajj 455)",
+     event: "Ali al-Sulayhi of Yemen takes Mecca and covers the Kaaba in white",
+     place: "Kaaba",
+     scene: "Ali al-Sulayhi of Yemen pins a white cover on the Kaaba with one huge GEM, and Mecca is his."}
+  - {year: 1070, peg: goose, confidence: medium, source: "Wuestenfeld IV §220 (AH 462)",
+     event: "The sharif Ibn Abi Hashim turns the Friday prayer from the Fatimids to the Abbasids and the Seljuk sultan",
+     scene: "A fat GOOSE stuffed with Seljuk gold lands before Sharif Ibn Abi Hashim, and he drops the Fatimids from the Friday prayer."}
+  - {year: 1077, peg: cake, confidence: medium, source: "WP: al-Haram mosque, de (1077); Wuestenfeld §220",
+     event: "Meccans loyal to the Fatimids burn the rich new pulpit that the Baghdad vizier sent",
+     place: "Great Mosque",
+     scene: "The rich Baghdad pulpit arrives like a layer CAKE, and the Meccans light its steps as candles until it burns away."}
+  - {year: 1091, peg: boot, confidence: medium, source: "Wuestenfeld IV §220 (AH 484)",
+     event: "Turkish troops plunder Mecca",
+     scene: "A Turkish soldier fills his empty BOOT with Meccan silver, then goes back to plunder the next house."}
+  - {year: 1094, peg: bear, confidence: medium, source: "Wuestenfeld IV §221 (Shawwal 487)",
+     event: "The sharif Qasim drives out the Turkish commander Ispahbad and takes Mecca back",
+     scene: "Sharif Qasim lets a BEAR loose on the Turkish commander Ispahbad, who runs out of Mecca."}
+  - {year: 1145, peg: railway, confidence: medium, source: "Wuestenfeld IV §222 (Hajj 539)",
+     event: "The men of Sharif Hashim rob the Iraqi pilgrims inside the Great Mosque",
+     place: "Great Mosque",
+     scene: "Sharif Hashim's men load the pilgrims' purses on a toy RAILWAY that runs round the Kaaba and out of the gate."}
+  - {year: 1162, peg: chain, confidence: medium, source: "Wuestenfeld IV §224 (Hajj 557)",
+     event: "Meccans and Iraqi pilgrims fight, and the Meccans take about a thousand camels",
+     scene: "The Meccans pull a CHAIN of a thousand camels away from the Iraqi pilgrims."}
+  - {year: 1170, peg: goose, confidence: medium, source: "Wuestenfeld IV §225 (10 Muharram 566)",
+     event: "The sharif's brother Malik attacks Mecca for a day and fails",
+     scene: "Malik leads the attack on his brother's city, and an angry GOOSE at the gate drives him off by night."}
+  - {year: 1176, peg: cage, confidence: medium, source: "Wuestenfeld IV §226 (Hajj 571)",
+     event: "The Iraqi pilgrim commander Tashtakin storms Mecca, and Sharif Mukaththir flees his castle",
+     place: "Mount Abu Qubays",
+     scene: "Tashtakin breaks open the castle on Abu Qubays, but Sharif Mukaththir has left the CAGE and houses burn below."}
+  - {year: 1188, peg: fife, confidence: medium, source: "Wuestenfeld IV §228 (Hajj 583)",
+     event: "The Syrian emir Ibn al-Muqaddam and the Iraqi commander fight for first place at Arafat, and Ibn al-Muqaddam is killed",
+     place: "Arafat",
+     scene: "Ibn al-Muqaddam blows a FIFE to lead the march from Arafat, and the Iraqi escort, which wants first place, kills him."}
+  - {year: 1210, peg: dice, confidence: medium, source: "Wuestenfeld IV §276 (AH 607)",
+     event: "The lord of Arbil pays for the wall and gate at al-Shubayka, on the west side of Mecca",
+     place: "Al-Shubayka",
+     scene: "The lord of Arbil stacks giant DICE across the Shubayka valley, and they become Mecca's west wall."}
+  - {year: 1212, peg: tongue, confidence: high, source: "WP: Qatada ibn Idris (1212); Wuestenfeld §230",
+     event: "Killers sent for Sharif Qatada murder his cousin at Mina, and Qatada's men plunder the Iraqi caravan",
+     place: "Mina",
+     scene: "A killer stabs Qatada's cousin by mistake at Mina; Qatada's TONGUE cries revenge and his men plunder the Iraqi caravan."}
+  - {year: 1221, peg: ant, confidence: medium, source: "Wuestenfeld IV §232 (Hajj 617)",
+     event: "Sharif Hasan's men kill the caliph's emir Aqbash and set up his head on the street of the Sa'y",
+     place: "Mas'a street",
+     scene: "Sharif Hasan's soldier ANT bites off the head of the caliph's emir Aqbash and sets it up on the Mas'a."}
+  - {year: 1223, peg: gnome, confidence: medium, source: "Wuestenfeld IV §233 (Hajj 619)",
+     event: "Al-Mas'ud, the Ayyubid prince of Yemen, defeats Sharif Hasan on the Mas'a and takes Mecca",
+     place: "Mas'a street",
+     scene: "Sharif Hasan stands on the Mas'a like its garden GNOME, until al-Mas'ud of Yemen kicks him over and takes Mecca."}
+  - {year: 1232, peg: moon, confidence: medium, source: "Wuestenfeld IV §236 (Rabi II and Ramadan 629)",
+     event: "The Rasulids of Yemen take Mecca, and an Egyptian army takes it back in the same year",
+     scene: "The Yemeni Rasulids win Mecca under one MOON, and the Egyptians drag that moon down again in a street fight."}
+  - {year: 1238, peg: movie, confidence: medium, source: "Wuestenfeld IV §236 (Rajab 635)",
+     event: "The Rasulid sultan of Yemen enters Mecca in person and drives out the Egyptian garrison",
+     scene: "The Rasulid sultan rides into Mecca himself as a MOVIE hero and chases the Egyptian garrison off the set."}
+  - {year: 1255, peg: lily, confidence: medium, source: "Wuestenfeld IV §238 (26 Muharram 653)",
+     event: "A fight in the streets of Mecca spills blood in the Great Mosque; the Yemeni emir Ibn Birtas is captured",
+     place: "Great Mosque",
+     scene: "A LILY in the Great Mosque drinks the blood of the street fight and coils round the captured Yemeni emir Ibn Birtas."}
+  - {year: 1271, peg: cat, confidence: medium, source: "WP: Sharif of Mecca, list (670 AH)",
+     event: "Jammaz, the emir of Medina, holds Mecca for forty days",
+     scene: "The CAT of Medina, Emir Jammaz, pounces on Mecca and sits in the sharif's chair for forty days."}
+  - {year: 1285, peg: waffle, confidence: medium, source: "Wuestenfeld IV §242 (8 Dhu l-Hijja 683)",
+     event: "Shut-out pilgrims burn the upper gate of Mecca and break in",
+     place: "Bab al-Ma'la, upper gate",
+     scene: "The shut-out pilgrims toast the upper gate of Mecca like a WAFFLE until it falls, then rush in."}
+  - {year: 1288, peg: fife, confidence: medium, source: "WP: Sharif of Mecca, list (687 AH)",
+     event: "Jammaz of Medina takes Mecca with Mamluk troops, then has himself named in the Friday prayer",
+     scene: "Jammaz of Medina plays a FIFE for the Mamluk troops who win him Mecca, then plays only his own name."}
+  - {year: 1290, peg: bees, confidence: medium, source: "Wuestenfeld IV §243 (Hajj 689)",
+     event: "A quarrel over a horse grows into a battle of Meccans and pilgrims; more than forty people die",
+     scene: "A quarrel over one horse stirs up both camps like BEES, and forty pilgrims and Meccans die in the swarm."}
+  - {year: 1299, peg: pipe, confidence: medium, source: "Wuestenfeld IV §244 (Hajj 698)",
+     event: "Robbers strip the pilgrims in a tumult at Arafat and in the city; eleven people die",
+     scene: "A robbers' PIPE sucks the pilgrims out of their clothes and purses, and eleven people die in the tumult."}
+  - {year: 1306, peg: sushi, confidence: medium, source: "Wuestenfeld IV §245 (Hajj 705)",
+     event: "Meccans and Egyptian soldiers fight in the market at Mina",
+     place: "Mina market",
+     scene: "An Egyptian blade slices through the crowded market at Mina as if it were SUSHI, and the Meccans fight back."}
+  - {year: 1318, peg: dove, confidence: medium, source: "Wuestenfeld IV §246; WP list (early 718 AH)",
+     event: "Humaydah seizes Mecca and has the Friday prayer said for the Mongol Ilkhan Abu Sa'id",
+     scene: "Humaydah takes Mecca and teaches the pulpit DOVE to coo the name of the Mongol Ilkhan Abu Sa'id."}
+  - {year: 1330, peg: mouse, confidence: medium, source: "Wuestenfeld IV §249-251 (14 Dhu l-Hijja 730)",
+     event: "A riot breaks out during Friday prayer, and the Egyptian emir Aldamur is killed",
+     place: "Great Mosque",
+     scene: "A MOUSE with a sword leaps out of the rows at Friday prayer, starts the riot, and stabs the Egyptian emir Aldamur."}
+  - {year: 1336, peg: match, confidence: medium, source: "Wuestenfeld IV §251 (Ramadan 736)",
+     event: "Rumaytha attacks Mecca to drive out his brother Utayfa and is beaten off",
+     scene: "Rumaytha strikes a MATCH at Mecca's gate, but his brother Utayfa blows it out and beats him off."}
+  - {year: 1343, peg: ram, confidence: medium, source: "Wuestenfeld IV §252 (Hajj 743)",
+     event: "Meccans and Egyptian pilgrim troops fight a battle on the day of Arafat",
+     place: "Arafat",
+     scene: "A Meccan RAM butts the Egyptian line at Arafat, and the holy day becomes a battle."}
+  - {year: 1351, peg: wallet, confidence: high, source: "WP: Sharif list; Wuestenfeld §254; Varisco 2021",
+     event: "The Egyptian emirs capture al-Mujahid, the Rasulid sultan of Yemen, on a hill at Mina",
+     place: "Mina",
+     scene: "On a hill at Mina, the Egyptian emirs snap Sultan al-Mujahid of Yemen shut in a WALLET and carry him off."}
+  - {year: 1359, peg: elbow, confidence: medium, source: "Wuestenfeld IV §256 (AH 760)",
+     event: "The Mamluks send an army, change the sharifs, and keep a garrison in Mecca",
+     scene: "The Mamluk army shoves an ELBOW into Mecca, knocks the sharifs off their seat, and leaves that elbow there as a garrison."}
+  - {year: 1360, peg: cheese, confidence: medium, source: "Wuestenfeld IV §257 (after Hajj 761)",
+     event: "The sharifs drive the Mamluk garrison out of Mecca after it barricades itself in the Great Mosque",
+     place: "Great Mosque",
+     scene: "The Turkish garrison blocks the mosque doors with wheels of CHEESE, until the sharifs drive it out of Mecca."}
+  - {year: 1386, peg: fish, confidence: medium, source: "Wuestenfeld IV §263 (Dhu l-Hijja 788)",
+     event: "An assassin kills the young sharif Muhammad as he welcomes the new Kaaba cover",
+     scene: "Young Sharif Muhammad bends to greet the camel with the new Kaaba cover, and an assassin guts him like a FISH."}
+  - {year: 1387, peg: fox, confidence: medium, source: "Wuestenfeld IV §264 (29 Sha'ban 789)",
+     event: "Two parties of sharifs fight at the lower gate of Mecca, and the raider Kubaysh is killed",
+     place: "Bab al-Majin, lower gate",
+     scene: "Kubaysh creeps to the lower gate like a FOX, and Inan's horsemen kill him there."}
+  - {year: 1395, peg: bell, confidence: medium, source: "Wuestenfeld IV §266 (Hajj 797)",
+     event: "A theft in the Great Mosque starts a fight, and the pilgrims are plundered",
+     place: "Great Mosque",
+     scene: "An official steals a camel BELL in the Great Mosque, the pilgrims shout, and the swords come out."}
+  - {year: 1410, peg: dice, confidence: medium, source: "Wuestenfeld IV §271; WP: Hasan ibn Ajlan",
+     event: "The Egyptian emir Baysaq brings cannon to depose Sharif Hasan, but the sultan calls off the attack",
+     scene: "Baysaq loads his cannon at Mecca with DICE, but the sultan's letter stops the shot at Sharif Hasan."}
+  - {year: 1413, peg: tomb, confidence: medium, source: "Wuestenfeld IV §276 (24 Jumada II 816)",
+     event: "Rumaytha holds Mecca for one hour; Sharif Hasan then repairs the city walls",
+     scene: "Rumaytha's rule over Mecca goes into its TOMB after one hour, and Sharif Hasan mends the city walls with the tombstones."}
+  - {year: 1415, peg: doll, confidence: high, source: "WP: al-Haram mosque, de (1415); Wuestenfeld §277",
+     event: "Egyptian troops fight the sharif's guards inside the Great Mosque and stable their horses there",
+     place: "Great Mosque",
+     scene: "A wooden DOLL on horseback leads the Egyptian troops into the Great Mosque, beats the guards, and stables its horse there."}
+  - {year: 1416, peg: dish, confidence: medium, source: "Wuestenfeld IV §280 (25 Shawwal 819)",
+     event: "Sharif Hasan's men burn the upper gate and break the wall; his rival then gives up Mecca",
+     place: "Upper gate",
+     scene: "Hasan hurls a flaming DISH of oil at the upper gate; gate and wall break, and his rival gives up Mecca."}
+  - {year: 1503, peg: sumo, confidence: medium, source: "Wuestenfeld IV §296 (Shawwal 908)",
+     event: "Ahmad Jazan drives his brother Sharif Barakat out of Mecca and sacks the city",
+     scene: "Ahmad Jazan throws his brother Barakat out of Mecca like a SUMO wrestler, then sacks the houses."}
+  - {year: 1503, peg: sumo, confidence: medium, source: "Wuestenfeld IV §296 (10 Rajab 909)",
+     event: "The Circassian soldiers of the garrison murder Sharif Ahmad Jazan as he walks round the Kaaba",
+     scene: "A Circassian SUMO wrestler steps into the ring round the Kaaba and crushes Sharif Jazan on his walk."}
+  # science
+  - {year: 700, peg: sauce, confidence: medium, source: "Wuestenfeld IV §146 (after the flood of 80)",
+     event: "After the great flood, Caliph Abd al-Malik pays for dams and stone banks along the valley of Mecca",
+     place: "Wadi Ibrahim",
+     scene: "Abd al-Malik's builders thicken the flood water like a SAUCE behind new stone dams in the valley of Mecca."}
+  - {year: 750, peg: lasso, confidence: medium, source: "Wuestenfeld IV §158 (AH 132)",
+     event: "The first Abbasid governor destroys the marble water basin that rivalled the Zamzam well",
+     place: "Between Zamzam and the Black Stone",
+     scene: "Governor Dawud throws a LASSO round the marble basin beside the Zamzam well and pulls it down."}
+  - {year: 810, peg: dice, confidence: high, source: "WP: Timeline of Mecca (810); Wuestenfeld §181",
+     event: "Zubayda's aqueduct brings spring water over the hills from Hunayn to Mecca",
+     scene: "Zubayda bets that each stroke of the spade may cost a gold coin; her DICE roll, and Hunayn's water reaches Mecca."}
+  - {year: 825, peg: nail, confidence: medium, source: "Wuestenfeld IV §189 (AH 210)",
+     event: "Governor Salih builds five cisterns in Mecca, so that people need not walk to one pool",
+     scene: "Governor Salih knocks a NAIL into the city water pipe, and it feeds five new cisterns in five quarters."}
+  - {year: 834, peg: hammer, confidence: medium, source: "Wuestenfeld IV §191 (Hajj 219)",
+     event: "Oil lamps light the Mas'a and the road to Arafat for the pilgrims",
+     place: "Mas'a street",
+     scene: "A HAMMER strikes sparks along the Mas'a and the Arafat road, and each spark lights an oil lamp for the pilgrims."}
+  - {year: 915, peg: doll, confidence: medium, source: "Wuestenfeld IV §205 (AH 302)",
+     event: "The official al-Jukhi builds a new water conduit for Mecca",
+     place: "Al-Jukhi's well",
+     scene: "A clay DOLL at al-Jukhi's well opens its mouth, and the water of his new conduit pours out for Mecca."}
+  - {year: 927, peg: ink, confidence: medium, source: "Wuestenfeld IV §205 (AH 315)",
+     event: "Five ponds are dug on the road to Arafat for the pilgrims",
+     place: "Arafat road",
+     scene: "Five giant drops of INK fall on the road to Arafat, and each blot becomes a pond for the pilgrims."}
+  - {year: 1198, peg: beehive, confidence: medium, source: "Wuestenfeld IV §228 (AH 594)",
+     event: "The lord of Arbil has ponds built on the road to Arafat",
+     place: "Arafat road",
+     scene: "The lord of Arbil lays a BEEHIVE along the road to Arafat, and each cell becomes a pond of water."}
+  - {year: 1231, peg: moth, confidence: medium, source: "Wuestenfeld IV §237 (AH 628)",
+     event: "Caliph al-Mustansir founds a hospital on the north side of the Great Mosque",
+     place: "North side of the Great Mosque",
+     scene: "A giant MOTH spins white beds and bandages, and Caliph al-Mustansir founds his hospital beside the Great Mosque in its cocoon."}
+  - {year: 1245, peg: railway, confidence: medium, source: "WP: Mecca (aqueduct repairs 1245)",
+     event: "Zubayda's old aqueduct gets an extensive repair (approximate)",
+     place: "Arafat to Mecca",
+     scene: "Masons lay new channel stones like a RAILWAY track from Arafat, and Zubayda's water runs to Mecca again."}
+  - {year: 1326, peg: nacho, confidence: medium, source: "Wuestenfeld IV §248 (Jumada 726)",
+     event: "Bazan, agent of the Mongol emir Chupan, brings the water of Arafat back to Mecca",
+     scene: "Bazan pulls a NACHO out of the blocked channel, and Emir Chupan's money brings the Arafat water back to Mecca."}
+  - {year: 1328, peg: knife, confidence: medium, source: "Wuestenfeld IV §248 (AH 728)",
+     event: "Sultan al-Nasir Muhammad has a conduit built from Jabal Thaqaba to Mecca",
+     place: "Jabal Thaqaba",
+     scene: "Sultan al-Nasir's KNIFE cuts a channel in Mount Thaqaba, and its water runs down to Mecca."}
+  - {year: 1408, peg: sofa, confidence: medium, source: "Wuestenfeld IV §286 (AH 811)",
+     event: "Sharif Hasan restores the Hunayn aqueduct",
+     scene: "Sharif Hasan drags an old SOFA out of the Hunayn aqueduct, and the water flows past him to Mecca."}
+  - {year: 1413, peg: tomb, confidence: medium, source: "Wuestenfeld IV §286 (10 Safar 816)",
+     event: "Sharif Hasan leases and rebuilds the ruined hospital beside the Great Mosque",
+     place: "North side of the Great Mosque",
+     scene: "Sharif Hasan finds al-Mustansir's hospital silent as a TOMB, signs the lease, and rebuilds the wards."}
+  - {year: 1419, peg: tuba, confidence: medium, source: "Wuestenfeld IV §281 (AH 822)",
+     event: "The Bazan water channel is repaired and cleaned",
+     scene: "A workman blows a TUBA down the Bazan channel, and the mud shoots out before the water."}
+  - {year: 1446, peg: roach, confidence: medium, source: "Wuestenfeld IV §288 (AH 850)",
+     event: "Bayram Khoja, inspector of the Great Mosque, builds a conduit and a cistern at the upper gate",
+     place: "Upper gate",
+     scene: "Inspector Bayram's ROACH burrows a conduit to the upper gate and spits out the water that fills his new cistern."}
+  - {year: 1474, peg: car, confidence: medium, source: "WP: Mecca (1474); Wuestenfeld §290",
+     event: "Sultan Qaytbay restores the Arafat aqueduct",
+     place: "Arafat",
+     scene: "Qaytbay drives a CAR through the broken Arafat aqueduct, its wheels press the channel smooth, and the water follows it."}
+  - {year: 1510, peg: dice, confidence: high, source: "Erol 2020 (16 Ramadan 916 = 17 Dec 1510)",
+     event: "Sultan al-Ghawri orders a dam near Mount Hira to protect Mecca from floods",
+     place: "Near Jabal al-Nour",
+     scene: "Al-Ghawri's commander sets stone blocks like DICE below Mount Hira to stop the flood water."}
+  # religion
+  - {year: 710, peg: dice, confidence: medium, source: "Wuestenfeld IV §151 (AH 91); WP: mosque (de)",
+     event: "Caliph al-Walid rebuilds the Great Mosque with its first marble columns and mosaics",
+     place: "Great Mosque",
+     scene: "Caliph al-Walid sets marble columns on square bases like DICE and wins the first arcade of the Great Mosque."}
+  - {year: 754, peg: lawyer, confidence: medium, source: "Wuestenfeld IV §159 (Muharram 137)",
+     event: "Caliph al-Mansur starts to enlarge the Great Mosque",
+     place: "North side of the Great Mosque",
+     scene: "A LAWYER buys up the houses north of the Great Mosque for al-Mansur, and the wreckers start."}
+  - {year: 758, peg: wolf, confidence: medium, source: "Wuestenfeld IV §159 (Dhu l-Hijja 140)",
+     event: "Al-Mansur's enlarged mosque is complete, with its first minaret and marble in the Hijr",
+     place: "Great Mosque",
+     scene: "A stone WOLF rises as the first minaret of the Great Mosque and howls that al-Mansur's enlargement is complete."}
+  - {year: 777, peg: cake, confidence: high, source: "WP: Kiswah (777); Wuestenfeld §163",
+     event: "Caliph al-Mahdi strips the heavy pile of old covers off the Kaaba and orders a larger mosque",
+     place: "Kaaba",
+     scene: "Al-Mahdi cuts the Kaaba's old covers like a layer CAKE, lifts them off, and orders a larger mosque."}
+  - {year: 781, peg: foot, confidence: medium, source: "Wuestenfeld §164 (AH 164 = 781); WP mosque, de (780)",
+     event: "Al-Mahdi orders the mosque widened to the south, so that the Kaaba stands in the middle",
+     place: "South side of the Great Mosque",
+     scene: "Al-Mahdi puts one FOOT against the south wall and pushes until the Kaaba stands in the middle of the mosque."}
+  - {year: 785, peg: waffle, confidence: medium, source: "WP: mosque, de (785); Wuestenfeld IV §167 (Muharram 169)",
+     event: "Al-Mahdi dies before his enlargement of the Great Mosque is complete; masons finish it fast, with plastered stone instead of marble",
+     place: "Great Mosque",
+     scene: "Al-Mahdi dies, and his mosque stays a half-baked WAFFLE; hurried masons fill its square holes with cheap stone and plaster."}
+  - {year: 788, peg: fife, confidence: medium, source: "Wuestenfeld IV §175 (Hajj 171)",
+     event: "Al-Khayzuran, mother of Harun al-Rashid, turns the Prophet's birthplace into a prayer house",
+     place: "Suq al-Layl",
+     scene: "Al-Khayzuran plays her FIFE through the Prophet's birthplace, and each note turns a room into a prayer hall."}
+  - {year: 816, peg: dish, confidence: medium, source: "Wuestenfeld IV §185 (AH 200)",
+     event: "The throne of the Kabul king, who became a Muslim, arrives as a gift to the Kaaba",
+     place: "Kaaba",
+     scene: "The Kabul king becomes a Muslim, turns his throne upside down, and serves it to the Kaaba as a gift DISH."}
+  - {year: 817, peg: dog, confidence: medium, source: "Wuestenfeld IV §186 (Hajj 201)",
+     event: "The idol and silver throne of a converted king of Tibet stand on show for three days",
+     place: "Between Safa and Marwa",
+     scene: "The king of Tibet's idol becomes a show DOG: it sits on a silver throne for three days between Safa and Marwa."}
+  - {year: 834, peg: hammer, confidence: medium, source: "Wuestenfeld IV §191 (AH 219)",
+     event: "Caliph al-Mu'tasim sends a gold key for the Kaaba door",
+     place: "Kaaba door",
+     scene: "Al-Mu'tasim's HAMMER beats a lump of gold into a key, and the key opens the Kaaba door."}
+  - {year: 851, peg: wallet, confidence: medium, source: "Wuestenfeld IV §193 (AH 236)",
+     event: "Caliph al-Mutawakkil has the Station of Abraham covered in richer gold",
+     place: "Maqam Ibrahim",
+     scene: "Al-Mutawakkil empties his WALLET of gold coins over the Station of Abraham, and a smith melts them on."}
+  - {year: 856, peg: leech, confidence: medium, source: "Wuestenfeld IV §194-196 (mid-Sha'ban 242)",
+     event: "Workmen finish the great repair of the Kaaba and the shrines at Mina",
+     place: "Kaaba",
+     scene: "The master mason sticks to the Kaaba wall like a LEECH until the last crack is filled."}
+  - {year: 870, peg: goose, confidence: medium, source: "WP: al-Haram mosque, de (869/870); Wuestenfeld §199",
+     event: "Governor Ali al-Hashimi stretches ropes in the Great Mosque to seat women apart from men",
+     place: "Great Mosque",
+     scene: "A GOOSE runs through the Great Mosque with Governor Ali's rope in its beak and parts the women from the men."}
+  - {year: 894, peg: bear, confidence: medium, source: "WP: al-Haram mosque, de (894); Wuestenfeld §202",
+     event: "Caliph al-Mu'tadid pulls down the ruined Dar al-Nadwa and adds its ground to the mosque",
+     place: "Dar al-Nadwa, north side",
+     scene: "Al-Mu'tadid's BEAR claws down the ruined Dar al-Nadwa and stamps its ground flat as new mosque floor."}
+  - {year: 918, peg: dove, confidence: medium, source: "WP: mosque, de (918; its table 914); Wuestenfeld §205",
+     event: "The western annex with the Ibrahim Gate is added to the Great Mosque",
+     place: "Bab Ibrahim",
+     scene: "A DOVE flies through the broken west wall into the new annex, and builders frame its path as the Ibrahim Gate."}
+  - {year: 1024, peg: hanger, confidence: medium, source: "Wuestenfeld IV §217 (Hajj 414)",
+     event: "A follower of the Fatimid caliph al-Hakim strikes the Black Stone three times, and the crowd kills him",
+     place: "Black Stone",
+     scene: "A man strikes the Black Stone with a coat HANGER three times, and the pilgrims kill him."}
+  - {year: 1104, peg: sewer, confidence: high, source: "WP: al-Haram mosque, de (1104)",
+     event: "Abu Tahir al-Silafi records that the law schools pray in separate groups in the Great Mosque",
+     place: "Great Mosque",
+     scene: "Al-Silafi sees the prayer rows split like water in a SEWER: each law school follows its own imam."}
+  - {year: 1156, peg: leech, confidence: medium, source: "WP: al-Haram mosque, de; Wuestenfeld (551 AH)",
+     event: "Jamal al-Din, vizier of Mosul, rebuilds a minaret of the Great Mosque",
+     place: "Great Mosque",
+     scene: "Jamal al-Din of Mosul lets one LEECH suck his purse dry, and that purse is the new minaret."}
+  - {year: 1261, peg: jet, confidence: medium, source: "Wuestenfeld IV §240 (Hajj 659)",
+     event: "Sultan al-Muzaffar of Yemen washes the Kaaba and hangs its first new cover since the fall of Baghdad",
+     place: "Kaaba",
+     scene: "Al-Muzaffar of Yemen flies in like a JET and drops a new cover on the Kaaba, bare since Baghdad fell."}
+  - {year: 1269, peg: ship, confidence: medium, source: "Wuestenfeld IV §241 (Hajj 667)",
+     event: "Sultan Baybars washes the Kaaba with rose water with his own hands",
+     place: "Kaaba",
+     scene: "Baybars scrubs the Kaaba floor like the deck of a SHIP, with rose water and his own hands."}
+  - {year: 1320, peg: nose, confidence: medium, source: "Wuestenfeld IV §247 (Hajj 719)",
+     event: "Sultan al-Nasir Muhammad washes the Kaaba with his own hands",
+     place: "Kaaba",
+     scene: "Sultan al-Nasir washes the Kaaba with his own hands and wipes the last wet corner with his NOSE."}
+  - {year: 1321, peg: ant, confidence: medium, source: "Wuestenfeld IV §247 (Hajj 720)",
+     event: "The Iraqi caravan brings a Kaaba cover set with gold and jewels",
+     place: "Kaaba",
+     scene: "One strong ANT hauls a Kaaba cover, heavy with gold and jewels, at the head of the Iraqi caravan."}
+  - {year: 1326, peg: nacho, confidence: high, source: "WP: al-Haram mosque, de (1326)",
+     event: "The Mamluk sultan abolishes the Zaydi prayer station and drives its imam from the Great Mosque",
+     place: "Great Mosque",
+     scene: "Mamluk soldiers crush the Zaydi prayer station like a NACHO and drive its imam out of the mosque."}
+  - {year: 1399, peg: pipe, confidence: high, source: "WP: al-Haram mosque, de (1399)",
+     event: "The Mamluks replace the wooden Hanafi prayer station with a stone building on four columns",
+     place: "Hanafi maqam",
+     scene: "Mamluk masons set four columns, each round as a PIPE, under the new stone roof of the Hanafi prayer station."}
+  - {year: 1402, peg: sun, confidence: high, source: "WP: mosque, de (end Sha'ban 804 = March 1402)",
+     event: "Emir Baysaq finishes the new arcades of the Great Mosque after the fire",
+     place: "West side of the Great Mosque",
+     scene: "The SUN shines through Baysaq's new granite arcades, for the roof over them must wait for timber."}
+  - {year: 1407, peg: ski, confidence: medium, source: "WP: al-Haram mosque, de (Feb 1407)",
+     event: "A minaret of the Great Mosque falls down; Sultan Faraj has it rebuilt within about two years",
+     place: "South-east corner",
+     scene: "One giant SKI slides under the south-east minaret, and it crashes beside the Great Mosque."}
+  - {year: 1408, peg: sofa, confidence: high, source: "WP: al-Haram mosque, de (Hajj 1408)",
+     event: "Sultan Faraj orders that only the Shafi'i imam may lead the sunset prayer",
+     place: "Great Mosque",
+     scene: "Sultan Faraj leaves one SOFA for the sunset prayer in the Great Mosque, and only the Shafi'i imam may use it."}
+  - {year: 1411, peg: tattoo, confidence: medium, source: "Wuestenfeld IV §273 (AH 814)",
+     event: "The roof of the Kaaba leaks and gets new beams",
+     place: "Kaaba roof",
+     scene: "Rain draws a TATTOO on the inner wall of the Kaaba, and carpenters lift new beams onto the leaking roof."}
+  - {year: 1415, peg: doll, confidence: high, source: "WP: al-Haram mosque, de (1415)",
+     event: "Emir Taghribirmish bans night hymns from the minarets and torches on the prayer stations of the Great Mosque",
+     place: "Great Mosque",
+     scene: "Emir Taghribirmish takes the singing DOLL off the minaret and forbids the night hymns."}
+  - {year: 1416, peg: dish, confidence: medium, source: "WP: mosque, de; Wuestenfeld §279 (Hajj 818)",
+     event: "Sultan al-Mu'ayyad sends a new pulpit and new stairs for the Kaaba door",
+     place: "Great Mosque",
+     scene: "Al-Mu'ayyad serves Mecca a giant DISH: on it stand a new pulpit and new stairs for the Kaaba door."}
+  - {year: 1419, peg: tuba, confidence: medium, source: "Wuestenfeld IV §281 (AH 822)",
+     event: "The canopy over the Zamzam well is rebuilt in stone",
+     place: "Zamzam well",
+     scene: "A mason turns a TUBA upside down over the Zamzam well and copies its shape in stone as the new canopy."}
+  - {year: 1426, peg: nacho, confidence: medium, source: "WP: al-Haram mosque, de (1426/27)",
+     event: "Officials plough up the mosque floor, spread new gravel and put flood steps at the gates",
+     place: "Great Mosque",
+     scene: "The mosque floor breaks up like a NACHO under the plough, and officials pour new gravel over the crumbs."}
+  - {year: 1427, peg: ink, confidence: high, source: "WP: al-Haram mosque, de (1427)",
+     event: "A decree of Sultan Barsbay replaces the judges who hold the gate posts of the mosque with real gatekeepers",
+     place: "Gates of the Great Mosque",
+     scene: "Barsbay's INK wipes the absent judges off the list of mosque gatekeepers and writes in men who stand guard."}
+  - {year: 1439, peg: map, confidence: medium, source: "Wuestenfeld IV §287 (AH 843)",
+     event: "The Kaaba stands bare for two days while its roof is repaired",
+     place: "Kaaba",
+     scene: "Roofers lift the cover, and the bare Kaaba shows its stones like a MAP for two days."}
+  - {year: 1445, peg: railway, confidence: medium, source: "Wuestenfeld IV §288 (10 Dhu l-Hijja 848)",
+     event: "The Kaaba cover sent by Shah Rukh of Herat is hung",
+     place: "Kaaba",
+     scene: "A RAILWAY runs from Herat to the Kaaba, and its one train unrolls Shah Rukh's cover over the walls."}
+  - {year: 1470, peg: goose, confidence: medium, source: "WP: Madrasat al-Ashraf Qaytbay, de (874 AH)",
+     event: "Sultan Qaytbay renews the Khayf Mosque at Mina",
+     place: "Mina",
+     scene: "Qaytbay's GOOSE lays building stones like eggs at Mina, until the Khayf Mosque stands renewed."}
+  - {year: 1475, peg: eagle, confidence: medium, source: "WP: Qaytbay madrasa, de (879 AH); Wuestenfeld §292",
+     event: "Sultan Qaytbay sends a new pulpit for the Great Mosque",
+     place: "Great Mosque",
+     scene: "An EAGLE flies in from Sultan Qaytbay with a new pulpit in its claws and sets it down in the Great Mosque."}
+  - {year: 1501, peg: soda, confidence: medium, source: "Wuestenfeld IV §297 (AH 906)",
+     event: "Sultan al-Ghawri rebuilds the Ibrahim Gate with a tall arch and dwellings over it",
+     place: "Bab Ibrahim",
+     scene: "Al-Ghawri shakes a SODA under the Ibrahim Gate, and the jet lifts it into a tall arch with dwellings on top."}
+  - {year: 1504, peg: sewer, confidence: high, source: "WP: al-Haram mosque, de (May 1504)",
+     event: "Lightning damages the minaret of Qaytbay's school, and it is mended in the same year",
+     place: "Qaytbay minaret",
+     scene: "Lightning splits Qaytbay's minaret into an open SEWER that pours rubble, and masons close it in the same year."}
+  - {year: 1511, peg: tattoo, confidence: medium, source: "Wuestenfeld IV §297 (AH 917)",
+     event: "Marble slabs with the name of Sultan al-Ghawri are laid beside the Kaaba",
+     place: "Hijr",
+     scene: "Al-Ghawri gives the marble beside the Kaaba a TATTOO of his own name."}
+  # arts
+  - {year: 1051, peg: wallet, confidence: high, source: "Safarnama, tr. in M. Wolfe (simerg.com), to 5 May 1051",
+     event: "Nasir-i Khusraw ends a stay of about six months and describes the town, its markets and water in his Book of Travels",
+     scene: "Nasir-i Khusraw leaves Mecca with an empty WALLET and a notebook that holds the whole town."}
+  - {year: 1134, peg: hammer, confidence: medium, source: "WP: Al-Kashshaaf (begun 1132, two years)",
+     event: "Al-Zamakhshari finishes his Qur'an commentary al-Kashshaf in Mecca",
+     scene: "Al-Zamakhshari cracks each word of the Qur'an with a small HAMMER and finishes al-Kashshaf in Mecca."}
+  - {year: 1183, peg: foam, confidence: medium, source: "WP: Ibn Jubayr (1183-1185)",
+     event: "The Andalusian pilgrim Ibn Jubayr comes to Mecca and writes a detailed account of it",
+     scene: "Ibn Jubayr of Andalusia dips his pen in sea FOAM, and a detailed picture of Mecca bubbles up on his page."}
+  - {year: 1202, peg: sun, confidence: high, source: "WP: Ibn Arabi (Hajj 1202)",
+     event: "Ibn Arabi comes to Mecca, where he begins the Meccan Revelations",
+     scene: "The SUN over the Kaaba writes in rays, and Ibn Arabi copies them down as the Meccan Revelations."}
+  - {year: 1326, peg: nacho, confidence: high, source: "WP: Timeline of Mecca (1326)",
+     event: "Ibn Battuta makes his first Hajj; his Travels describe the people of Mecca",
+     scene: "On his first Hajj, Ibn Battuta scoops up the people of Mecca with a NACHO and serves them in his Travels."}
+  - {year: 1429, peg: knob, confidence: high, source: "WP: Taqi al-Din al-Fasi (6 July 1429)",
+     event: "Taqi al-Din al-Fasi, the great historian of Mecca, dies in the city",
+     scene: "Al-Fasi turns the KNOB of his study for the last time and leaves Mecca's history on the desk."}
+  - {year: 1470, peg: goose, confidence: high, source: "WP: Ibn Jubayr (875 AH, 1470)",
+     event: "A scribe in Mecca copies the only known manuscript of Ibn Jubayr's travels, now in Leiden",
+     scene: "A scribe in Mecca plucks a GOOSE for quills and copies Ibn Jubayr's travels so fast that he skips words."}
+  - {year: 1503, peg: sumo, confidence: high, source: "WP: Ludovico di Varthema (April-June 1503)",
+     event: "Ludovico di Varthema of Bologna enters Mecca in disguise and later prints one of the first European accounts",
+     scene: "Varthema of Bologna slips into Mecca inside a SUMO wrestler's costume, then takes it off and prints what he saw."}
+  # economy
+  - {year: 719, peg: tuba, confidence: medium, source: "Wuestenfeld IV §155 (AH 100)",
+     event: "Caliph Umar II forbids the Meccans to charge pilgrims rent",
+     scene: "A Meccan landlord asks for rent, but Umar II's TUBA drowns him out: pilgrims sleep free."}
+  - {year: 1166, peg: judge, confidence: medium, source: "Wuestenfeld IV §224 (AH 561)",
+     event: "The pilgrims pay no entry dues, in honour of a prince of Aden who paid a great sum and died on the way",
+     scene: "A JUDGE tears up the toll list at Mecca, for the dead prince of Aden has paid for everyone."}
+  - {year: 1177, peg: cake, confidence: medium, source: "Wuestenfeld IV §227 (AH 572)",
+     event: "Saladin ends the pilgrim toll and pays the sharif in grain and money instead",
+     scene: "Saladin sends the sharif a CAKE of Egyptian grain each year, and the sharif stops the pilgrim toll."}
+  - {year: 1242, peg: rhino, confidence: medium, source: "Wuestenfeld IV §236 (Ramadan 639)",
+     event: "The Rasulid sultan of Yemen retakes Mecca and abolishes its taxes",
+     scene: "The Rasulid sultan's RHINO tramples the tax collectors' table in Mecca."}
+  - {year: 1301, peg: soda, confidence: medium, source: "Erol 2020 (AH 700 = 1301)",
+     event: "Emir Baktamur sends seven ships of grain, sugar and oil, and the food is shared out in Mecca",
+     scene: "Emir Baktamur's seven ships burst open like shaken SODA, and grain, sugar and oil spray over all Mecca."}
+  - {year: 1322, peg: nun, confidence: high, source: "Erol 2020 (722 = 1322); Wuestenfeld §247",
+     event: "Sultan al-Nasir Muhammad abolishes the food duty of Mecca and sends grain in a famine",
+     scene: "A hungry NUN carries a sack of Egyptian wheat past the Mecca customs man, who may charge nothing now."}
+  - {year: 1365, peg: jelly, confidence: medium, source: "Wuestenfeld IV §259 (AH 766)",
+     event: "Yalbugha abolishes the taxes of Mecca and has the order cut on columns of the Great Mosque",
+     place: "Safa Gate",
+     scene: "Mecca's taxes melt like JELLY when Yalbugha's order is cut into the columns at the Safa Gate."}
+  - {year: 1421, peg: ant, confidence: medium, source: "Wuestenfeld IV §283 (AH 824)",
+     event: "Sultan Tatar abolishes the duty on food brought into Mecca, and his decree is cut in stone",
+     place: "Great Mosque",
+     scene: "An ANT gnaws Sultan Tatar's decree into the stone of the Great Mosque: no more duty on Mecca's food."}
+  - {year: 1468, peg: chef, confidence: medium, source: "Wuestenfeld IV §290 (AH 872)",
+     event: "Sultan Qaytbay ends the pilgrim dues and has the order cut on a pillar",
+     place: "Bab al-Salam",
+     scene: "A CHEF carves Qaytbay's order into a pillar of the Peace Gate with a kitchen knife: no more pilgrim dues."}
+  # society
+  - {year: 700, peg: sauce, confidence: high, source: "Cengiz 2022 (80 = 699/700); Wuestenfeld §146",
+     event: "The Juhaf flood sweeps away pilgrims and camels on the first day of the Hajj",
+     scene: "The Juhaf flood pours down the valley like brown SAUCE and carries off pilgrims and their loaded camels."}
+  - {year: 703, peg: sumo, confidence: medium, source: "Cengiz 2022 (84 = 703/704); Wuestenfeld §146",
+     event: "The Mukhabbil flood enters the mosque; a disease follows that lames bodies and tongues",
+     scene: "The Mukhabbil flood knocks down a SUMO wrestler, and the disease after it leaves him lame and stammering."}
+  - {year: 738, peg: movie, confidence: medium, source: "Cengiz 2022 (120 = 737/738); Wuestenfeld §156",
+     event: "The Abu Shakir flood hits Mecca just after the Hajj and fills the Zamzam well",
+     scene: "The Hajj ends, and a disaster MOVIE bursts its screen: the Abu Shakir flood pours out and fills the Zamzam well."}
+  - {year: 818, peg: dove, confidence: medium, source: "Atas 2023; Wuestenfeld §187 (Shawwal 202)",
+     event: "The Ibn Hanzala flood wrecks houses and kills many; the Station of Abraham is carried to safety",
+     scene: "A giant DOVE lifts the Station of Abraham out of the Ibn Hanzala flood and flies it to safety over the wrecked houses."}
+  - {year: 824, peg: hanger, confidence: medium, source: "Atas 2023; Wuestenfeld §188 (Shawwal 208)",
+     event: "A larger flood breaks the dams; the people clear the mosque of mud by hand, day and night",
+     place: "Great Mosque",
+     scene: "The flood leaves the mosque full of mud, and the women scoop it out with a bent HANGER, day and night."}
+  - {year: 867, peg: jockey, confidence: high, source: "Atas 2023 (253 = 867)",
+     event: "A flood rises to the Black Stone and washes away the walls of houses",
+     place: "Great Mosque",
+     scene: "A JOCKEY rides the flood wave into the Great Mosque and touches the Black Stone from his saddle."}
+  - {year: 874, peg: car, confidence: medium, source: "Wuestenfeld IV (AH 260)",
+     event: "Famine strikes Mecca and drives many people out of the city",
+     scene: "A hungry family pushes its loaded CAR out of Mecca, for the famine has emptied the bread shops."}
+  - {year: 875, peg: eagle, confidence: high, source: "WP: al-Haram mosque, de (875); Atas 2023",
+     event: "A flood washes away the whole gravel floor of the Great Mosque",
+     place: "Great Mosque",
+     scene: "An EAGLE carries home the last pebble of the mosque floor after the flood takes the rest."}
+  - {year: 884, peg: fairy, confidence: medium, source: "Wuestenfeld IV §201 (AH 271)",
+     event: "Zubayda's old house falls through the roof of the Great Mosque and kills ten people",
+     place: "West side of the Great Mosque",
+     scene: "A FAIRY stamps on the balcony of Zubayda's house, and it falls through the mosque roof on ten people."}
+  - {year: 892, peg: piano, confidence: high, source: "Atas 2023 (279 = 892), after al-Mas'udi",
+     event: "A flood covers all sides of the mosque court and makes the Zamzam water sweet",
+     place: "Zamzam well",
+     scene: "The flood drops a PIANO into the Zamzam well, and its sweet notes turn the water sweet all over the mosque court."}
+  - {year: 977, peg: cake, confidence: medium, source: "Wuestenfeld IV §212 (Hajj 366)",
+     event: "The Hamdanid princess Jamila makes a Hajj of proverbial splendour and scatters gold in the mosque",
+     scene: "Princess Jamila cuts a CAKE of gold coins in the mosque and throws the slices to the people."}
+  - {year: 1048, peg: reef, confidence: medium, source: "Wuestenfeld IV §218 (AH 440)",
+     event: "Plague and famine strike Mecca together",
+     scene: "Plague and famine meet at Mecca like ships on a REEF, and the city is wrecked between them."}
+  - {year: 1055, peg: lily, confidence: medium, source: "Wuestenfeld IV §218 (AH 447)",
+     event: "Bread is so dear in a famine that the people eat locusts",
+     scene: "Nobody in Mecca can pay for bread, so a giant LILY opens over the famine and feeds the people with locusts."}
+  - {year: 1099, peg: pipe, confidence: medium, source: "Wuestenfeld IV §221 (AH 492)",
+     event: "The nurse of Caliph al-Muqtadi founds a hospice for single women, the Fuqqa'iyya",
+     scene: "The caliph's nurse blows a hospice out of her PIPE like a smoke ring, and only single women may live in it."}
+  - {year: 1134, peg: hammer, confidence: high, source: "Atas 2023 (528 = 1134)",
+     event: "Seven days of rain in February end in a flood that kills people under falling houses",
+     scene: "Rain beats on Mecca like a HAMMER for seven days, and the houses fall on the people inside."}
+  - {year: 1135, peg: mill, confidence: medium, source: "Wuestenfeld IV §222 (AH 529)",
+     event: "Sheikh Ramusht founds a hospice for Sufis beside the Great Mosque",
+     place: "Hazwara Gate",
+     scene: "Ramusht grinds his wealth in a MILL and bakes a hospice for poor Sufis beside the mosque."}
+  - {year: 1154, peg: lawyer, confidence: high, source: "Atas 2023 (549 = 1154); Wuestenfeld §222",
+     event: "A flood fills the valley, and hail as big as eggs falls on Mecca",
+     scene: "A LAWYER sues the sky over Mecca, and it answers with a flood and hail as big as eggs."}
+  - {year: 1174, peg: car, confidence: medium, source: "Wuestenfeld IV §225 (28 Jumada II 569)",
+     event: "Relief food reaches Mecca at the end of a deadly famine",
+     scene: "A CAR full of bread rolls into Mecca, and the starving people climb on it before it stops."}
+  - {year: 1183, peg: foam, confidence: medium, source: "Wuestenfeld IV (AH 579)",
+     event: "Al-Zanjabili, the governor of Aden, founds a Hanafi school beside the Umra Gate",
+     place: "Umra Gate",
+     scene: "Al-Zanjabili of Aden whips FOAM until it sets hard, and it stands at the Umra Gate as his Hanafi school."}
+  - {year: 1186, peg: fish, confidence: medium, source: "Wuestenfeld IV §228 (Hajj 581)",
+     event: "Thirty-four pilgrims are crushed to death in the crowd of the Hajj",
+     scene: "The crowd of the Hajj packs itself as tight as FISH in a barrel, and thirty-four pilgrims are crushed to death."}
+  - {year: 1196, peg: peach, confidence: medium, source: "Atas 2023 (8 Safar 593); Wuestenfeld §228",
+     event: "A flood rises above the Black Stone and carries off a pillar of the Ibrahim Gate",
+     place: "Bab Ibrahim",
+     scene: "A giant PEACH rides the flood above the Black Stone and knocks a pillar out of the Ibrahim Gate."}
+  - {year: 1204, peg: sewer, confidence: medium, source: "Wuestenfeld IV §229 (AH 600)",
+     event: "A plague begins that lasts nearly two years in Mecca",
+     scene: "The first rain fills every SEWER in Mecca, and a plague climbs out and stays nearly two years."}
+  - {year: 1223, peg: gnome, confidence: medium, source: "Wuestenfeld IV §233 (Hajj 619)",
+     event: "A crush on the Mas'a kills several pilgrims in a year of great crowds",
+     place: "Mas'a street",
+     scene: "A GNOME trips the great crowd on the Mas'a, and the falling people crush several pilgrims to death."}
+  - {year: 1243, peg: ram, confidence: medium, source: "Wuestenfeld IV §237 (AH 641)",
+     event: "The Rasulid sultan al-Mansur of Yemen founds the Mansuriyya school",
+     scene: "Al-Mansur of Yemen's RAM pulls the first load of books into his new Mansuriyya school."}
+  - {year: 1271, peg: cat, confidence: high, source: "Erol 2020 (14 Sha'ban 669 = 28 March 1271)",
+     event: "In a great flood only one man can circle the Kaaba, and he swims",
+     place: "Kaaba",
+     scene: "The flood is so deep that only one man circles the Kaaba: he swims round it with a CAT as his float."}
+  - {year: 1273, peg: comb, confidence: high, source: "Erol 2020 (Rajab 671 = Jan-Feb 1273)",
+     event: "An epidemic kills about a thousand people in Mecca in one month",
+     scene: "The undertaker counts the month's dead on the teeth of a COMB and needs a thousand teeth."}
+  - {year: 1279, peg: cowboy, confidence: medium, source: "Wuestenfeld IV §241 (Hajj 677)",
+     event: "About eighty pilgrims are crushed to death at the Umra Gate",
+     place: "Umra Gate",
+     scene: "A COWBOY drives the pilgrims like cattle into the narrow Umra Gate, and about eighty are crushed to death."}
+  - {year: 1288, peg: fife, confidence: medium, source: "Erol 2020 (14 Dhu l-Qa'da 687 = 10 Dec 1288)",
+     event: "The greatest flood in the memory of Mecca stands four days in the mosque and kills over five hundred",
+     place: "Great Mosque",
+     scene: "A FIFE pipes the greatest flood in memory into the Great Mosque, holds it there four days, and drowns over five hundred."}
+  - {year: 1330, peg: mouse, confidence: medium, source: "Wuestenfeld IV §250 (Hajj 730)",
+     event: "The Mongol Ilkhan Abu Sa'id sends an elephant, which goes round all the stations of the Hajj",
+     scene: "A MOUSE leads the Ilkhan's elephant to Arafat, Muzdalifah and Mina, and the pilgrims fear a bad omen."}
+  - {year: 1330, peg: mouse, confidence: high, source: "Erol 2020 (26 Dhu l-Hijja 730 = 10 Oct 1330)",
+     event: "A flood fills the mosque for two days, although no rain fell on the city",
+     place: "Great Mosque",
+     scene: "A MOUSE gnaws a hole into the dry city, and a flood without a drop of rain fills the mosque for two days."}
+  - {year: 1332, peg: moon, confidence: high, source: "Erol 2020 (29 Dhu l-Hijja 732 = 21 Sept 1332)",
+     event: "Lightning strikes Abu Qubays, Mina and Ji'rana and kills four people",
+     scene: "The MOON throws lightning at Abu Qubays, Mina and Ji'rana, and its bolts kill four people."}
+  - {year: 1338, peg: movie, confidence: high, source: "Erol 2020 (15 Jumada II 738 = 8 Jan 1338)",
+     event: "The Flood of the Lamps puts out the mosque lamps, ruins books and kills over seventy",
+     place: "Great Mosque",
+     scene: "The lights go out as before a MOVIE: the flood has reached the mosque lamps, and seventy people die."}
+  - {year: 1339, peg: map, confidence: medium, source: "Wuestenfeld IV §252 (AH 739)",
+     event: "The Rasulid sultan al-Mujahid of Yemen founds the Mujahidiyya school",
+     scene: "Al-Mujahid of Yemen puts one finger on a MAP of Mecca, and his law school rises at that place."}
+  - {year: 1346, peg: roach, confidence: high, source: "Erol 2020 (19 Rajab 747 = 5 Nov 1346)",
+     event: "A flood tears off the wooden Ibrahim Gate, which floats about in the mosque",
+     place: "Bab Ibrahim",
+     scene: "In the flood, a giant ROACH tears off the wooden Ibrahim Gate and sails it round the mosque."}
+  - {year: 1358, peg: wolf, confidence: medium, source: "Wuestenfeld IV §256 (AH 759)",
+     event: "The Mamluk emir Sarghitmish has a public bath built in Mecca",
+     scene: "A WOLF digs the pool of Emir Sarghitmish's new public bath in Mecca, and its hot breath fills it with steam."}
+  - {year: 1365, peg: jelly, confidence: medium, source: "Wuestenfeld IV §259 (AH 766)",
+     event: "A famine year in Mecca is called the Year of the Mange, after the disease of the animals",
+     scene: "Donkeys with the mange shake like JELLY and drop in the streets, and Mecca names the hungry year after them."}
+  - {year: 1369, peg: ship, confidence: medium, source: "Erol 2020 (771 = 1369-70); WP mosque, de (1369)",
+     event: "A flood kills over a thousand people; the minaret at the Hazwara Gate also falls",
+     place: "Hazwara Gate",
+     scene: "A SHIP rides the flood into the mosque, rams down the Hazwara minaret, and leaves over a thousand people drowned behind it."}
+  - {year: 1370, peg: goose, confidence: medium, source: "Wuestenfeld IV (AH 771)",
+     event: "Shah Shuja of Shiraz founds a hospice opposite the Safa Gate",
+     place: "Safa Gate",
+     scene: "Shah Shuja of Shiraz sends a GOOSE to Mecca, and opposite the Safa Gate it hatches his hospice."}
+  - {year: 1379, peg: cowboy, confidence: medium, source: "Wuestenfeld IV §262 (AH 781)",
+     event: "The Mamluk regent Baraka has a new public bath built at the perfumers' market",
+     place: "Perfumers' market",
+     scene: "Baraka's COWBOY herds hot water like cattle into a new public bath at the perfumers' market."}
+  - {year: 1400, peg: sauce, confidence: high, source: "Erol 2020 (10 Jumada I 802 = 8 Jan 1400)",
+     event: "A flood drowns about sixty people, and two columns of the Great Mosque fall",
+     place: "Great Mosque",
+     scene: "The January flood pours into the mosque like SAUCE, pulls down two columns and drowns sixty people."}
+  - {year: 1400, peg: sauce, confidence: medium, source: "Wuestenfeld IV §268 (28 Shawwal 802); WP mosque, de",
+     event: "A lamp fire from the Ramusht hospice burns about a third of the Great Mosque with its columns",
+     place: "West side of the Great Mosque",
+     scene: "Lamp oil runs out of the Ramusht hospice like burning SAUCE and eats a third of the Great Mosque with its columns."}
+  - {year: 1411, peg: tattoo, confidence: medium, source: "Wuestenfeld IV §273 (7 Jumada 814)",
+     event: "The school of the sultan of Bengal opens with sixty students of the four law schools",
+     scene: "Sixty students roll up their sleeves for a TATTOO of a Bengal tiger, the badge of the new school in Mecca."}
+  - {year: 1412, peg: tongue, confidence: high, source: "Erol 2020 (22 Dhu l-Hijja 814 = 5 April 1412)",
+     event: "A flood covers two thirds of the pulpit in the Great Mosque",
+     place: "Great Mosque",
+     scene: "The flood licks up the pulpit of the Great Mosque like a brown TONGUE and stops at two thirds."}
+  - {year: 1422, peg: nun, confidence: high, source: "Erol 2020 (27 Dhu l-Hijja 825 = 12 Dec 1422)",
+     event: "A flood carries off the Kaaba stairs, and a man saves people in a wooden crate",
+     place: "Great Mosque",
+     scene: "A NUN rides the Kaaba stairs away on the flood, while a man in a wooden crate pulls people out of the water."}
+  - {year: 1424, peg: hanger, confidence: medium, source: "Wuestenfeld IV §285 (AH 827)",
+     event: "Plague kills more than twenty people on some days, close to two hundred notables among them",
+     place: "Bab al-Jana'iz",
+     scene: "The keeper of the Funeral Gate has one coat HANGER, and the plague brings him twenty dead men's coats a day."}
+  - {year: 1433, peg: mummy, confidence: high, source: "Erol 2020 (16 Jumada I 837 = 29 Dec 1433)",
+     event: "A night flood wrecks over a thousand houses and leaves mud knee-deep in the mosque",
+     place: "Great Mosque",
+     scene: "The morning finds a MUMMY of mud in the mosque; the night flood has wrecked a thousand houses."}
+  - {year: 1438, peg: movie, confidence: high, source: "Erol 2020 (13 Dhu l-Qa'da 841 = 8 May 1438)",
+     event: "A flood bursts in during the afternoon prayer, and the worshippers run from the mosque",
+     place: "Great Mosque",
+     scene: "The flood breaks into the afternoon prayer like a villain in a MOVIE, and the rows of worshippers run."}
+  - {year: 1456, peg: leech, confidence: high, source: "Erol 2020 (10 Dhu l-Hijja 860 = 9 Nov 1456)",
+     event: "Hail almost as big as apples falls on the pilgrims at Muzdalifah",
+     place: "Muzdalifah",
+     scene: "A LEECH as big as a cloud spits hail almost the size of apples at the pilgrims in Muzdalifah."}
+  - {year: 1463, peg: gem, confidence: high, source: "Erol 2020 (28 Rabi II 867 = 20 Jan 1463)",
+     event: "A flood destroys many houses and the shops of the Suq al-Layl",
+     place: "Suq al-Layl",
+     scene: "The flood sweeps a GEM seller's stall out of the Suq al-Layl, and the houses follow it."}
+  - {year: 1476, peg: cage, confidence: high, source: "Erol 2020 (880 = 1476)",
+     event: "A flood just before the Hajj kills a hundred and eighty people in the mosque",
+     place: "Great Mosque",
+     scene: "The flood turns the Great Mosque into a water CAGE, and a hundred and eighty people drown in it."}
+  - {year: 1480, peg: vase, confidence: high, source: "WP: Madrasat al-Ashraf Qaytbay, de (25 Feb 1480)",
+     event: "Sultan Qaytbay opens his great school, library and hospice in person",
+     place: "East side of the Great Mosque",
+     scene: "Qaytbay himself pulls the stopper from a giant VASE beside the mosque, and his school, library and hospice open out of it."}
+  - {year: 1482, peg: oven, confidence: medium, source: "Erol 2020 (15 Dhu l-Qa'da 887 = 26 Dec 1482)",
+     event: "A flood fills the mosque to a man's height and kills more than a hundred people",
+     place: "Great Mosque",
+     scene: "The flood fills the Great Mosque like a shut OVEN, as high as a man, and more than a hundred people die inside."}
+  - {year: 1483, peg: foam, confidence: medium, source: "Erol 2020 (888 = 1483-84)",
+     event: "One year after the great flood, another one drowns a hundred people in the mosque",
+     place: "Great Mosque",
+     scene: "FOAM still marks the mosque walls from last year when a new flood drowns a hundred more."}
+  - {year: 1494, peg: bear, confidence: high, source: "Erol 2020 (4 Rabi I 900 = 3 Dec 1494)",
+     event: "A flood carries off the pulpit and the Hanafi prayer station",
+     place: "Great Mosque",
+     scene: "A swimming BEAR of brown water hugs the pulpit and carries it out of the Great Mosque."}
+  - {year: 1514, peg: tower, confidence: high, source: "Erol 2020 (10 Safar 920 = 6 April 1514)",
+     event: "The last flood of Mamluk times covers the Zamzam well and enters the Kaaba door",
+     place: "Zamzam well",
+     scene: "Only a TOWER stands clear of the flood that covers the Zamzam well and enters the Kaaba door."}
+world_refs:
+  - {year: 693, event: "Abd al-Malik rebuilds the Kaaba", cell: west_asia_religion_500_1500}
+  - {year: 712, event: "The Meccan poet Umar ibn Abi Rabi'a dies", cell: west_asia_arts_500_1500}
+  - {year: 746, event: "Talib al-Haqq's Kharijites take Mecca and Medina", cell: west_asia_politics_500_1500}
+  - {year: 930, event: "The Qarmatians sack Mecca and take the Black Stone", cell: west_asia_politics_500_1500}
+  - {year: 952, event: "The Black Stone is returned", cell: west_asia_politics_500_1500}
+  - {year: 967, event: "Ja'far al-Hasani becomes the first sharif of Mecca", cell: west_asia_politics_500_1500}
+  - {year: 1201, event: "Qatada takes Mecca", cell: west_asia_politics_500_1500}
+  - {year: 1269, event: "The Friday sermon in Mecca names Baybars", cell: west_asia_politics_500_1500}
+  - {year: 1324, event: "Mansa Musa's pilgrimage", cell: subsaharan_africa_religion_500_1500}
+  - {year: 1349, event: "The Black Death reaches Mecca", cell: west_asia_society_500_1500}
+  - {year: 1416, event: "Takrur pilgrims bring slaves to Mecca", cell: subsaharan_africa_society_500_1500}
+  - {year: 1423, event: "Barsbay's marble slab in the Kaaba", cell: west_asia_religion_500_1500}
+  - {year: 1432, event: "Envoys of Zheng He visit Mecca", cell: west_asia_economy_500_1500}
+  - {year: 1473, event: "Barakat II becomes sharif", cell: west_asia_politics_500_1500}
+  - {year: 1479, event: "Qaytbay's marble slab in the Kaaba", cell: west_asia_religion_500_1500}
+  - {year: 1511, event: "Khair Beg's council forbids coffee", cell: west_asia_religion_1500_1800}
+out_refs:
+  - {year: 1220, event: "Sharif Qatada is strangled by his son Hasan", reason: "court murder and accession"}
+  - {year: 1254, event: "Abu Numayy I begins his long rule as sharif", reason: "accession"}
+  - {year: 1301, event: "Abu Numayy I dies, and his sons fight for the sharifate", reason: "accession"}
+  - {year: 1315, event: "Humaydah and Abu'l-Ghayth fight outside Mecca", reason: "battle of sharifs outside the city"}
+  - {year: 1346, event: "Ajlan becomes sharif", reason: "accession"}
+  - {year: 1396, event: "Hasan ibn Ajlan becomes sharif", reason: "accession"}
+  - {year: 1396, event: "Battle of Zibara between Hasan and rival sharifs", reason: "battle outside the area"}
+  - {year: 1408, event: "Hasan is made vice-sultan of the whole Hejaz", reason: "provincial government"}
+  - {year: 1426, event: "Barakat I becomes sharif", reason: "accession"}
+  - {year: 1455, event: "Muhammad ibn Barakat becomes sharif", reason: "accession"}
+  - {year: 1497, event: "Barakat II succeeds his father Muhammad as sharif", reason: "accession"}
+  - {year: 1511, event: "Al-Ghawri has the wall of Jeddah built", reason: "outside the area"}
